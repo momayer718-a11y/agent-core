@@ -39,7 +39,7 @@ def run(laws, rows, teacher, grader, *, reference=True):
     forbidden = set(rows)
     if (
         not all(permitted(t, f) for t, f in rows)
-        or set((x, f) for x, f, _ in history) & forbidden
+        or {(x, f) for x, f, _ in history} & forbidden
         or len(forbidden) != len(rows)
     ):
         raise AssertionError("invalid holdout")

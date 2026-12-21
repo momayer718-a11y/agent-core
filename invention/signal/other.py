@@ -47,10 +47,16 @@ def answer(ticket, flags, law):
 def truth(ticket, flags, law):
     if law not in OTHER:
         return independent(ticket, flags, law)
-    # For the holdout only: times are distinct, all bots are on time, and
-    # the human is late. Derive necessary ranks directly.
-    rows = [(t, x) for (k, t), x in zip(ticket[1], flags, strict=True) if k == "A"]
-    stamps = {sum(t > earlier for earlier, _ in rows) + 1 for t, x in rows if x[4]}
+    now, events = ticket
+    anchor = min(t for k, t in events if k == "C")
+    if now - anchor < 11 or any(t - anchor < 11 and k == "H" for k, t in events):
+        return False
+    rows = [
+        (t, x[4], i)
+        for i, ((k, t), x) in enumerate(zip(events, flags, strict=True))
+        if k == "A" and t - anchor < 11
+    ]
+    stamps = {sum(item > other for other in rows) + 1 for item in rows if item[1]}
     if law == "third":
         return 3 not in stamps if len(rows) >= 3 else not stamps
     return len(rows) not in stamps or (law == "ends" and 1 not in stamps)
