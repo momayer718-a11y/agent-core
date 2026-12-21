@@ -18,13 +18,19 @@ def members(x):
         x -= i
 
 
-def maximal_safe(full, proposed):
+class FrontierLimit(Exception):
+    """Bound the verifier separately from the number of physical probes."""
+
+
+def maximal_safe(full, proposed, *, cap=32768):
     # Consider each putative obstruction in turn. A still-conflicting set
     # must omit at least one member. Suppress dominated smaller candidates.
     frontier = {full}
     for obstacle in sorted(proposed, key=lambda x: (x.bit_count(), x)):
         hits = {q for q in frontier if included(obstacle, q)}
         keep = frontier - hits
+        if len(hits) * obstacle.bit_count() + len(keep) > cap:
+            raise FrontierLimit
         additions = {q ^ bit for q in hits for bit in members(obstacle)}
         for size in sorted({v.bit_count() for v in additions}, reverse=True):
             bigger = [q for q in keep if q.bit_count() > size]
@@ -77,7 +83,11 @@ def check(full, proposed, transcript, *, monotone=True):
             return Verdict("unknown", "missing-positive", edge)
     # Any hypothesized safe set is contained in one of these frontier sets.
     # A larger observed safe set crossing the frontier contradicts a proposal.
-    for q in maximal_safe(full, proposed):
+    try:
+        frontier = maximal_safe(full, proposed)
+    except FrontierLimit:
+        return Verdict("unknown", "verifier-limit")
+    for q in frontier:
         if q not in negative:
             return Verdict("unknown", "missing-negative", q)
     return Verdict("verified", "full-coverage")

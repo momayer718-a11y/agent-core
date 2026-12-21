@@ -50,7 +50,7 @@ def _minimize(candidate, negatives, probe, edges):
 
         # Split heuristic only. Mix small sizes with a weak uniform-size
         # prior. No size assumption affects which side survives a probe.
-        def weight(t):
+        def weight(t, q=q):
             if t < 0:
                 return 0
             sparse = sum(comb(t, r) * w for r, w in enumerate(prior[q:]))

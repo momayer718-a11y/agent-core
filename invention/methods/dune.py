@@ -12,7 +12,7 @@ def _split(mask, fanout):
     bits = list(_bits(mask))
     width = (len(bits) + fanout - 1) // fanout
     for i in range(0, len(bits), width):
-        yield sum(bits[i:i + width])
+        yield sum(bits[i : i + width])
 
 
 def _maximal(mask, edges, universe):
@@ -72,7 +72,7 @@ def _run(items, ask, fanout, merge):
             # a past negative if they are equal.
             ordered = sorted(frontier)
             for i in range(0, len(ordered), 32):
-                probe(ordered[i:i + 32])
+                probe(ordered[i : i + 32])
                 if pending:
                     break
             continue

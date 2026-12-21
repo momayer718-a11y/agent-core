@@ -4,7 +4,7 @@ from unittest import TestCase
 from .baseline import sequential
 from .proof import check, maximal_safe
 from .theatre import World, canonical, suite
-from .trial import trial
+from .trial import certificate_size, trial
 
 
 def powerset(s):
@@ -67,6 +67,7 @@ class Independent(TestCase):
         self.assertEqual(guessed["status"], "unknown")
         for solve in (
             lambda i, q: q([["c"]]),
+            lambda i, q: q([frozenset(i)]),
             lambda i, q: q([["a", "a"]]),
             lambda i, q: q([[]] * 33),
             lambda i, q: [("a",), ("a",)],
@@ -75,6 +76,24 @@ class Independent(TestCase):
         self.assertEqual(trial(w, sequential, limit=0)["reason"], "limit")
         self.assertEqual(check(3, (), [(3, False), (1, True)]).state, "unknown")
         self.assertEqual(check(3, (), [(3, False)], monotone=False).state, "unknown")
+
+    def test_format_and_independent_limits(self):
+        single = World("single", ("first",), (1,))
+        for output in ([["first"]], [{"first"}], (("first",),)):
+
+            def worker(items, ask, r=output):
+                ask([items])
+                return r
+
+            self.assertEqual(trial(single, worker)["status"], "reject")
+        huge = tuple(3 << (2 * i) for i in range(32))
+        full = 2**64 - 1
+        self.assertEqual(
+            check(full, huge, [(x, True) for x in huge]).reason, "verifier-limit"
+        )
+        self.assertEqual(certificate_size(full, huge), 32 + 2**32)
+        self.assertEqual(certificate_size(3, (1, 2)), 2)
+        self.assertEqual(certificate_size(3, ()), 1)
 
     def test_fixtures(self):
         for split, n in (("dev", 24), ("test", 96), ("shift", 32)):

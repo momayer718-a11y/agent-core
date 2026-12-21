@@ -2,8 +2,9 @@
 
 from dataclasses import asdict, dataclass
 from itertools import islice
+from math import prod
 
-from .proof import check, maximal_safe
+from .proof import FrontierLimit, check, maximal_safe
 
 
 class Limit(Exception):
@@ -25,7 +26,7 @@ def indices(items):
 
 
 def group(row, index):
-    if type(row) not in (list, tuple, set, frozenset):
+    if type(row) not in (list, tuple, set):
         raise Malformed("a group must be a collection")
     if any(type(key) is not str or key not in index for key in row) or len(
         set(row)
@@ -42,8 +43,8 @@ def queries(batch, index):
 
 
 def proposal(answer, index):
-    if not isinstance(answer, (list, tuple)):
-        raise Malformed("expect a list of groups")
+    if type(answer) is not list or any(type(row) is not tuple for row in answer):
+        raise Malformed("expect a list of tuples")
     return tuple(sorted(group(row, index) for row in answer))
 
 
@@ -86,7 +87,26 @@ class Result:
     unique: int
     rounds: int
     entries: int
-    minimum: int
+    minimum: int | None
+
+
+def certificate_size(full, truth):
+    # For disjoint groups each maximal safe set excludes exactly one member
+    # per group. Otherwise count only within the separate verifier allowance.
+    union = 0
+    for x in truth:
+        if x & union:
+            try:
+                return len(truth) + sum(bool(x) for x in maximal_safe(full, truth))
+            except FrontierLimit:
+                return None
+        union |= x
+    safe = prod(x.bit_count() for x in truth)
+    return (
+        len(truth)
+        + safe
+        - int(union == full and all(x.bit_count() == 1 for x in truth))
+    )
 
 
 def trial(w, solve, *, limit=8192, monotone=True, reader=None, keep=False):
@@ -119,7 +139,7 @@ def trial(w, solve, *, limit=8192, monotone=True, reader=None, keep=False):
     exact = reply == tuple(sorted(w.truth))
     if status == "verified" and not exact and reader is None:
         raise AssertionError("incorrect certificate")
-    minimum = len(truth) + sum(bool(x) for x in maximal_safe(full, truth))
+    minimum = certificate_size(full, truth)
     data = Result(
         w.label,
         status,
