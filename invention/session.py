@@ -9,6 +9,7 @@ from agent_core import Store, sha
 
 from . import baseline, lookahead, proof, trial
 from .host import Contract, Workspace
+from .learn import fit
 from .methods import oak
 from .theatre import World
 
@@ -116,7 +117,7 @@ class Rehearsal:
 def example():
     w = World("rehearsal", tuple("ABCDEFGH"), (7, 24))
     scope = contract(w.items)
-    rule = lookahead.Rule(("above-1/2", "same"))
+    rule, training = fit()
     new_method = version(oak, lookahead)
     calls = []
 
@@ -144,6 +145,8 @@ def example():
             "draft": draft,
             "challenge": counter,
             "revised": final,
+            "rule": rule.conditions,
+            "training_candidates": training["candidates"],
             "physical_batches": before,
             "charged": book["used"],
             "held": book["held"],
