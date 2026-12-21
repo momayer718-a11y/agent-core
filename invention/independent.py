@@ -3,7 +3,7 @@
 import json
 from itertools import combinations, islice
 
-from .methods import dune, oak, rain
+from .methods import dune, loom, oak, rain
 
 
 def antichains(choices):
@@ -63,7 +63,12 @@ def run(solve, items, truth, conflicts, boundary):
 
 
 def main():
-    solvers = {"dune": dune.solve, "oak": oak.solve, "rain": rain.solve}
+    solvers = {
+        "dune": dune.solve,
+        "oak": oak.solve,
+        "rain": rain.solve,
+        "loom": loom.solve,
+    }
     counts = {}
     stats = {name: {"verified": 0, "repeat_queries": 0} for name in solvers}
     for n, expected in enumerate((2, 5, 19, 167, 7580), 1):
