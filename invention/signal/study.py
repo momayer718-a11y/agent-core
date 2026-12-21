@@ -21,8 +21,9 @@ from .plan import BITS, LAWS, archive, build, fresh, referee
 
 
 class Consultant:
-    def __init__(self, space, method, law, online, unseen):
+    def __init__(self, space, method, law, online, unseen, judge=referee):
         self.space, self.method, self.law, self.online = space, method, law, online
+        self.judge = judge
         self.live = True
         self.refs = []
         self.used = set()
@@ -40,7 +41,7 @@ class Consultant:
             raise ValueError("invalid consultation")
 
         def observe(question):
-            return {"label": referee(*question, self.law) if self.online else None}
+            return {"label": self.judge(*question, self.law) if self.online else None}
 
         key, answer = self.space.observe(self.method, (ticket, flags), 1, observe)
         self.refs.append(key)
