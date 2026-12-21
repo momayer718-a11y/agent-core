@@ -15,7 +15,7 @@ _CONTROLS = (
 
 def _cell(ticket, skip_ties=()):
     now, events = ticket
-    start = min(t for k, t in events if k == 'C')
+    start = min(t for k, t in events if k == "C")
     end = start + _LIMIT
     if now < end:
         return None
@@ -24,22 +24,22 @@ def _cell(ticket, skip_ties=()):
     for kind, t in events:
         if t > end or (t == start and kind in skip_ties):
             continue
-        if kind == 'H':
+        if kind == "H":
             if t < end:
                 return None
             no_human = 0
-        if kind == 'A':
+        if kind == "A":
             bot = min(bot, int(t == end))
     return (int(now > end), no_human, bot)
 
 
 def _example(cell, start):
     after, no_human, bot = cell
-    events = [('C', start)]
+    events = [("C", start)]
     if not no_human:
-        events.append(('H', start + _LIMIT))
+        events.append(("H", start + _LIMIT))
     if bot != 2:
-        events.append(('A', start + (4 if bot == 0 else _LIMIT)))
+        events.append(("A", start + (4 if bot == 0 else _LIMIT)))
     return start + _LIMIT + 5 * after, tuple(events)
 
 
@@ -83,14 +83,13 @@ def learn(history, desk):
     # A bot may matter only in conjunction with a human at the deadline.
     skip_ties = set()
     if answered:
-        if desk((39, (('C', 21), ('H', 21)))) is True:
-            skip_ties.add('H')
+        if desk((39, (("C", 21), ("H", 21)))) is True:
+            skip_ties.add("H")
         for after, no_human in ((1, 1), (0, 1), (1, 0), (0, 0)):
-            if (table[after, no_human, 0] is False
-                    and table[after, no_human, 2] is True):
+            if table[after, no_human, 0] is False and table[after, no_human, 2] is True:
                 now, events = _example((after, no_human, 2), 21)
-                if desk((now, events + (('A', 21),))) is True:
-                    skip_ties.add('A')
+                if desk((now, events + (("A", 21),))) is True:
+                    skip_ties.add("A")
                 break
 
     def predict(ticket):

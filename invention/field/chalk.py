@@ -34,11 +34,20 @@ def _probes():
     # Relative times. First separate robot eligibility, completed and pending
     # deadlines. Then check interactions instead of presuming they agree.
     for elapsed, h, a in (
-        (23, None, 4), (23, 10, None), (10, None, None),
-        (23, None, 10), (23, 13, 4), (10, 10, None),
-        (10, None, 4), (10, None, 10), (23, 14, 10),
-        (23, 10, 4), (23, 10, 10), (23, 10, 15),
-        (10, 10, 4), (10, 10, 10),
+        (23, None, 4),
+        (23, 10, None),
+        (10, None, None),
+        (23, None, 10),
+        (23, 13, 4),
+        (10, 10, None),
+        (10, None, 4),
+        (10, None, 10),
+        (23, 14, 10),
+        (23, 10, 4),
+        (23, 10, 10),
+        (23, 10, 15),
+        (10, 10, 4),
+        (10, 10, 10),
     ):
         events = (("C", 7),)
         if h is not None:
@@ -66,9 +75,9 @@ def learn(history, desk):
 
     # Limit 0 means bots are ignored. Other limits are the last timely minute.
     rules = tuple(
-        rule for rule in product((9, 10), (0, 9, 10), (False, True))
-        if all(verdicts == {_classify(cell, rule)}
-               for cell, verdicts in labels.items())
+        rule
+        for rule in product((9, 10), (0, 9, 10), (False, True))
+        if all(verdicts == {_classify(cell, rule)} for cell, verdicts in labels.items())
     )
     decisions = {}
     for cell in product((9, 10, 11), (9, 10, 11, 12), (9, 10, 11, 12)):

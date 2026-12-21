@@ -25,10 +25,11 @@ def tally(pred, truth):
 
 
 class Desk:
-    def __init__(self, space, identity, rule, online):
+    def __init__(self, space, identity, rule, online, judge):
         self.space = space
         self.method = identity
         self.rule = rule
+        self.judge = judge
         self.online = online
         self.questions = []
         self.refs = []
@@ -44,18 +45,30 @@ class Desk:
         def observe(value):
             if not self.online:
                 return {"label": None}
-            return {"label": expected(value, self.rule)}
+            return {"label": self.judge(value, self.rule)}
 
         key, answer = self.space.observe(self.method, x, 1, observe)
         self.refs.append(key)
         return answer["label"]
 
 
-def run_case(folder, name, rule, online, history, held, new, actors):
+def run_case(
+    folder,
+    name,
+    rule,
+    online,
+    history,
+    held,
+    new,
+    actors,
+    *,
+    judge=expected,
+    compare=(),
+):
     scope = Contract(
         GOAL,
         "service-sample",
-        sha([history, held, new, name]),
+        sha([history, held, new, name, rule, online]),
         "investigator",
         1,
         "offline-" + name,
@@ -69,7 +82,7 @@ def run_case(folder, name, rule, online, history, held, new, actors):
     for label, author in actors.items():
         version = sha(Path(author.__file__).read_text(encoding="utf-8"))
         identity = space.offer(label, version, {"provided": sha(history)})
-        desk = Desk(space, identity, rule, online)
+        desk = Desk(space, identity, rule, online, judge)
         predict = author.learn(history, desk.ask)
         desk.closed = True
         answers = {k: [predict(x) for x in rows] for k, rows in views.items()}
@@ -88,7 +101,7 @@ def run_case(folder, name, rule, online, history, held, new, actors):
 
         def score(p=answers):
             return {
-                k: tally(p[k], [expected(x, rule) for x in cases])
+                k: tally(p[k], [judge(x, rule) for x in cases])
                 for k, cases in views.items()
             }
 
@@ -99,8 +112,18 @@ def run_case(folder, name, rule, online, history, held, new, actors):
             votes = {v[k][i] for _, _, v in predictions.values()}
             agreed.append(next(iter(votes)) if len(votes) == 1 else None)
         outcomes.setdefault("consensus", {})[k] = tally(
-            agreed, [expected(x, rule) for x in rows]
+            agreed, [judge(x, rule) for x in rows]
         )
+        for old, updated in compare:
+            before, after = (predictions[who][2][k] for who in (old, updated))
+            truth = [judge(x, rule) for x in rows]
+            delta = [
+                (a, b)
+                for a, b, y in zip(before, after, truth, strict=True)
+                if a == y and b != y
+            ]
+            outcomes[updated][k]["new_errors"] = sum(b is not None for _, b in delta)
+            outcomes[updated][k]["new_unknown"] = sum(b is None for _, b in delta)
     outcomes["charged"] = space.store.get(name)["used"]
     return outcomes
 

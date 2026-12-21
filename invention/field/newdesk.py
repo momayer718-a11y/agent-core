@@ -2,7 +2,7 @@
 
 from itertools import product
 
-from .environment import expected, setup, valid, EXTRA
+from .environment import EXTRA, expected, setup, valid
 
 RULES = tuple(product((*range(12), "second"), (False, True)))
 
