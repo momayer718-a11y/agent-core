@@ -30,9 +30,7 @@ def referee(ticket, flags, law):
             if policy(meta, law):
                 return False
             flags_in_time.append(meta[2:4])
-    if law == "pair" and len(set(flags_in_time)) >= 2:
-        return False
-    return True
+    return not (law == "pair" and len(set(flags_in_time)) >= 2)
 
 
 def build(origin, age, human, auto, noise=False):
