@@ -17,8 +17,14 @@ def confirm(witness, raw):
     by_context = {}
     for ticket, flags, late in raw:
         xs = appeal.relevant(ticket, flags)
-        if xs:
+        # The original reader could inspect *all* A rows, including late
+        # messages. Do not omit a side channel when matching witnesses.
+        if xs and len(xs) == sum(k == "A" for k, _ in ticket[1]):
             by_context.setdefault(ticket, set()).add((xs, not late))
+    if any(type(y) is not bool for xs, y in witness) or len(dict(witness)) != len(
+        witness
+    ):
+        return False
     for n in {len(xs) for xs, _ in witness}:
         needed = {(xs, v) for xs, v in witness if len(xs) == n}
         if not any(needed <= group for group in by_context.values()):
