@@ -32,9 +32,10 @@ def expected(ticket, rule):
     robot, early = (True, False) if rule == EXTRA else rule
     deadline = start + (10 if early else 11)
     for kind, t in events:
-        if kind == "H" or (kind == "A" and robot and (rule != EXTRA or t >= start + 2)):
-            if t < deadline:
-                return False
+        if t < deadline and (
+            kind == "H" or (kind == "A" and robot and (rule != EXTRA or t >= start + 2))
+        ):
+            return False
     return now >= deadline
 
 
