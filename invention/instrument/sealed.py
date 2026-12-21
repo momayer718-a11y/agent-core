@@ -105,5 +105,17 @@ def initial():
     }
 
 
+def run():
+    from .followup import development, discover, measure, unseen
+
+    _, trained, _ = development()
+    data = {(x, y) for _, x, y in bank()}
+    previous = set(trained).union(*(set(g) for g in unseen().values()))
+    if len(data) != 512 or data & previous:
+        raise AssertionError("contaminated")
+    obj = discover()
+    return examine({**initial(), "recombined": lambda x, y: measure(obj, x, y)})
+
+
 if __name__ == "__main__":
-    print(json.dumps(examine(initial()), sort_keys=True, indent=2))
+    print(json.dumps(run(), sort_keys=True, indent=2))
