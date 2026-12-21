@@ -26,7 +26,7 @@ def respects_swaps(history, ask):
     raise ValueError("no matched observations")
 
 
-def collect(history, forbidden, law, old, new, mode):
+def collect(history, forbidden, law, old, new, mode, judge=answer):
     left = 26 if mode == "room" else 24
     trace = []
     live = True
@@ -36,7 +36,7 @@ def collect(history, forbidden, law, old, new, mode):
             raise ValueError("outside scope")
         if len(trace) >= left:
             return None
-        y = answer(t, f, law)
+        y = judge(t, f, law)
         trace.append((t, f, y))
         return y
 
