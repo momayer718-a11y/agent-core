@@ -1,0 +1,45 @@
+import json,sys
+def compare(one,two):
+    assert one['issue']==two['issue'] and one['stock']==two['stock'] and one['links']==two['links']
+    assert one['orders'].keys().isdisjoint(two['orders'])
+    cap=tuple(one['stock'].values())
+    cross=[(a,b,s) if a in one['orders'] else (b,a,s) for a,b,s in one['links'] if (a in one['orders'])^(b in one['orders'])]
+    def choices(data):
+        orders=data['orders']
+        inside=[(a,b,s) for a,b,s in data['links'] if a in orders and b in orders]
+        rows=[(0,cap,{},0)]
+        for event,order in orders.items():
+            nxt=rows.copy()
+            for m,mode in order['modes'].items():
+                delta=tuple(mode['use'].get(r,0) for r in data['stock'])
+                gain=mode['points']
+                bit=sum(1<<j for j,(a,b,s) in enumerate(cross) if event in (a,b))
+                for score,rem,plan,bits in rows:
+                    left=tuple(v-d for v,d in zip(rem,delta))
+                    if min(left)>=0:
+                        nxt.append((score+gain,left,plan|{event:m},bits|bit))
+            rows=nxt
+        return [(score+sum(s for a,b,s in inside if a in plan and b in plan),rem,plan,bits) for score,rem,plan,bits in rows]
+    left=choices(one)
+    right=choices(two)
+    masks=[]
+    for j,c in enumerate(cap):
+        res=[0]*(c+1)
+        for k,(_,rem,_,_) in enumerate(left):res[rem[j]]|=1<<k
+        for i in range(c-1,-1,-1):res[i]|=res[i+1]
+        masks.append(res)
+    bonus=[sum(p for j,(a,b,p) in enumerate(cross) if (1<<j)&bits) for bits in range(1<<len(cross))]
+    best=[(0,{}) for _ in left]
+    for score,rem,plan,mask in right:
+        match=(1<<len(left))-1
+        for r,c,t in zip(masks,cap,rem):match&=r[c-t]
+        while match:
+            bit=match&-match
+            match^=bit
+            i=bit.bit_length()-1
+            gain=score+bonus[left[i][3]&mask]
+            if gain>best[i][0]:best[i]=(gain,plan)
+    return [(s+v,p,q) for (s,_,p,_),(v,q) in zip(left,best)]
+if __name__=='__main__':
+    for s,p,q in sorted(compare(*[json.load(open(k)) for k in sys.argv[1:]]),key=lambda row:-row[0])[:3]:
+        print(s,json.dumps(p),json.dumps(q))

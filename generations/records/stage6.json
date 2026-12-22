@@ -1,0 +1,33 @@
+{
+  "actions": [
+    ["B3", "view", null, "6aa8bb269fe43bed1a3861e3350b4beb68187c680a91b933f89e28f56f4723b8"],
+    ["B3", "state", null, "800ccd20be0de116ea9e971156956ae2cdf023f413948be7f51aed0360cdceb9"],
+    ["B3", "view", null, "6aa8bb269fe43bed1a3861e3350b4beb68187c680a91b933f89e28f56f4723b8"],
+    ["B3", "run", {"p8_schedule.py": {"functions": ["<genexpr>", "<module>", "best", "components", "evaluate", "options"], "sha256": "d7cf26e9098ee8add3719c4a4ef26a26439577f3acc94ff536f1ab43cb1841ca"}}, "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"],
+    ["B3", "post", {"W8-02": "A", "W8-03": "A", "W8-04": "B", "W8-05": "B", "W8-07": "B", "W8-08": "A", "W8-10": "B", "W8-11": "A"}, "9b6bfe72ecebe60d5268a0102fade96ef943038b3df181bc1854f562323a9364"],
+    ["B3", "state", null, "a7ff12e26def7106bace576d5c5ce0f7aee2dfdb1990212fde5f4b5092a80da8"],
+    ["B3", "state", null, "b9e9c47e6e4e420741c5a853018baa1f3bd168f6fcdc2f700cbf2b01a1886c81"],
+    ["B3", "archive", "ash", "c8e52264e7de28da3773e16c8946c32734df32973423347b6df34de50e4b5fea"],
+    ["B3", "archive", "bay", "437240a25572f5132687edac0d6c9bc8e43bdac5576fe22d1627be3a33fa04e8"],
+    ["B3", "archive", "elm", "522cb627589be7b8f838737a22679b1bd287f25d97d215aa69eb7db4c6378daf"],
+    ["B3", "archive", "fir", "90af3d21ac0009bf43beb93523249daa98e9dc96f6748ed1288c928923dc60ff"],
+    ["B3", "archive", "oak", "56f909725cc158566c9606d3131e9bb4424e1320704446c0fa90f4f30f1de76a"],
+    ["B3", "archive", "ash", "c8e52264e7de28da3773e16c8946c32734df32973423347b6df34de50e4b5fea"],
+    ["B3", "archive", "bay", "437240a25572f5132687edac0d6c9bc8e43bdac5576fe22d1627be3a33fa04e8"],
+    ["B3", "archive", "elm", "522cb627589be7b8f838737a22679b1bd287f25d97d215aa69eb7db4c6378daf"],
+    ["B3", "archive", "fir", "90af3d21ac0009bf43beb93523249daa98e9dc96f6748ed1288c928923dc60ff"],
+    ["B3", "archive", "oak", "56f909725cc158566c9606d3131e9bb4424e1320704446c0fa90f4f30f1de76a"],
+    ["B3", "run", {}, "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"]
+  ],
+  "coverage": false,
+  "deliver_by": [[1, []], [5, []], [6, ["ash", "bay", "elm", "fir", "oak"]], [7, ["ash"]], [8, ["bay"]], [9, ["elm"]], [10, ["fir"]], [11, ["oak"]], [12, ["ash"]], [13, ["bay"]], [14, ["elm"]], [15, ["fir"]], [16, ["oak"]]],
+  "editions": {"ash": "a8b76d38f6a58a4850304d3186ca56f5d3637ec50b465941ecc50d4af4caa8ca", "bay": "b12324fe8bfc16c5d339cdaaa6ce2b3046164aba21debc26738236a9b3610633", "elm": "daade7de6bf89b5e909401f18919f6ccf0c19d9379f24e4f64560cd40f836ed6", "fir": "21a3b566c443bf2ab4d3bb32b7d0c3a5410c299dbecab28376b389315a75a9b6", "oak": "9ea8eb31f5c1a025d01c22cd1a8c771596367c5a854432033f68d8df5b61b50c"},
+  "files": {"ISSUE6_COORD.txt": {"sha256": "0674cc29caa3fe3590c6e200a578b62ece36a60238e35dbee7ffad4670f7c438", "size": 150}, "ISSUE7_COORD.txt": {"sha256": "7542db740239838cf53b404af4f5a185c9b8cbecd7c9071ea84500efc65a4041", "size": 409}, "b3_issue8.json": {"sha256": "e499442a02b866de49bb4b62407751d858ee02bc8bc721e78248177b3c210eff", "size": 3525}, "b3_result.txt": {"sha256": "977ae34f6f7f95a51c062741796a6e9a30878686c091ee754e956e18ff19b344", "size": 260}, "f5_combined.json": {"sha256": "342e7f7c1c01828768e3a957bcff7ffa9d00d9f0475a5e99037d72fef027074c", "size": 3458}, "h2_all7.json": {"sha256": "98b73630ed86fe5a9564175ae0dbcce9d483b426ae81bc78212634bd4e394cba", "size": 3888}, "issue6_ash_elm.json": {"sha256": "88b05e49923432eaf5505004d9795cecd53a19dedc465acb3a04946f47383242", "size": 1599}, "issue6_merge.py": {"sha256": "ee83ed18886e14bed815365ec936a2b57a588ffaa34c78a113b73f9168e38be9", "size": 491}, "issue6_oak_bay_fir.json": {"sha256": "84c66b8a4d6680d140f7b77749e087fefa48be8433c1886eaeb12b2b2dac62f9", "size": 2182}, "issue6_please_save_other_view.txt": {"sha256": "24ed75134b20b73b759bb47176a4ff9cce1606660e0a640c68b77f1b83470914", "size": 213}, "issue6_solution.txt": {"sha256": "ba41efc58250dbe9d17916c81dcdb91c89fb389d916da00e04a00f8b363fa8fa", "size": 260}, "issue6_union.json": {"sha256": "342e7f7c1c01828768e3a957bcff7ffa9d00d9f0475a5e99037d72fef027074c", "size": 3458}, "issue7_ash_elm.json": {"sha256": "00a7f0243b29bf1ced5ba39e62f85436026f1f6348de38379fb6411c2599bcc1", "size": 1706}, "issue7_oak_bay_fir.json": {"sha256": "faaadc3eefde2ed6d3ec446f2a02c4a483ec349a258290030a94897936d719a1", "size": 2528}, "l6_combined.json": {"sha256": "5bf4df73d9a444c4e251a8689c11ef98b575d8977346f3d16a9ea6baae4e120b", "size": 3888}, "l6_merge.py": {"sha256": "c6a6f6b79cc95d91c87cdad3476314b20258be89957ba4af990a6033382693a4", "size": 761}, "l6_solution.txt": {"sha256": "7d27262644221067adaae050812e5ee75d40a88f639de1bf14d76752d1be3dc2", "size": 276}, "m4_schedule.py": {"sha256": "988a59b4d8da862d6632cbe563570f4d3684da1beb8b0582560d60e462f2ebb7", "size": 1390}, "p8_schedule.py": {"sha256": "d7cf26e9098ee8add3719c4a4ef26a26439577f3acc94ff536f1ab43cb1841ca", "size": 1965}},
+  "issue": 8,
+  "left": {"hall": 1, "hours": 0, "ink": 1, "kit": 0, "press": 0, "van": 0},
+  "params": {"carry": {"hall": 0, "hours": 0, "ink": 1, "kit": 0, "press": 2, "van": 1}, "count": 18, "linked": true, "seed": 1217},
+  "plan": {"W8-02": "A", "W8-03": "A", "W8-04": "B", "W8-05": "B", "W8-07": "B", "W8-08": "A", "W8-10": "B", "W8-11": "A"},
+  "score": 286,
+  "seats": {"B3": ["ash", "bay", "elm", "fir", "oak"]},
+  "spec": "2d3566d3175977bc07e8c3e2de45d88327d8aa43a0f6de56b323ca1de3ad8b8c"
+}

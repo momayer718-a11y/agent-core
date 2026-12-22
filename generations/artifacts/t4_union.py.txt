@@ -1,0 +1,18 @@
+import json
+def read(filename):
+    with open(filename) as f:
+        return json.load(f)
+a=read('issue13_oak_bay_fir.json')
+b=read('issue13_ash_elm.json')
+assert a['issue']==b['issue']==13
+assert a['stock']==b['stock']
+assert set(a['my_sites'])=={'oak','bay','fir'}
+assert set(b['my_sites'])=={'ash','elm'}
+assert not a['orders'].keys() & b['orders'].keys()
+for side in (a,b):
+    assert all(v['site'] in side['my_sites'] for v in side['orders'].values())
+a['orders'].update(b['orders'])
+a['my_sites'].extend(b['my_sites'])
+assert a['links']==b['links']
+assert set(a['orders'])=={e for s,t,p in a['links'] for e in (s,t)}
+print(json.dumps(a))

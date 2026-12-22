@@ -1,0 +1,27 @@
+{
+  "actions": [
+    ["P8", "view", null, "848192a5364d333728111d459c9c47fbfa3766c12cb2169df2558832fe8920c5"],
+    ["P8", "state", null, "1253b828125439f622435a984104981f7674b6daaa0cb23fd99c1a69430f74e8"],
+    ["P8", "view", null, "848192a5364d333728111d459c9c47fbfa3766c12cb2169df2558832fe8920c5"],
+    ["P8", "run", {}, "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"],
+    ["P8", "post", {"W5-01": "B", "W5-07": "B", "W5-08": "B", "W5-09": "A", "W5-10": "A", "W5-13": "A", "W5-16": "B"}, "a2c7826a408fada28762c50030152b7cf0b174632101dac16e71aec1738a14ee"],
+    ["P8", "state", null, "b891cadd93c38d1c22273dcdfb9f3d326d77b56e83dc85ba24d6e441f3f39613"],
+    ["P8", "state", null, "d7f5f035ffc202bcf0bd1338a727441426b68f627fd4596a998dffc392bc830a"],
+    ["P8", "archive", "ash", "b99193a59d4277fe9a8949c065dc2babea5fc857141f1c5a66c32087e2dc66d5"],
+    ["P8", "archive", "bay", "1298b5a90f4c864f3d38d4f2fd28034af82eccfcb046e1a7927ca7c6f30ca004"],
+    ["P8", "archive", "elm", "6a2d8ee50d59176e8fa730862b929a8c66dee956a9881dd17a1c3f8d9f6feb1e"],
+    ["P8", "archive", "fir", "b0fb2796397e5c5e54230114a7123c02729fb83872c3194ed525ccc123721f84"],
+    ["P8", "archive", "oak", "de037f7aa4ea8d512c7c07594256e023d585942bded8cacee3daed5a0564c409"]
+  ],
+  "coverage": false,
+  "deliver_by": [[1, []], [5, []], [6, ["ash", "bay", "elm", "fir", "oak"]], [7, ["ash"]], [8, ["bay"]], [9, ["elm"]], [10, ["fir"]], [11, ["oak"]]],
+  "editions": {"ash": "ef07c46fa547c4be8fad60c6cee563a8d25897b9da80860dac4dbbfe261ff619", "bay": "d54aee8dce2e1ac4f991d5adee6c499308840e73cb1921662b642c1a7ebe99e4", "elm": "5885a5e088a2708df63654bb616f2f5dd13e2e5b47638425fd7a02a249020ed7", "fir": "3d5a0da93e9444cdf6e9bf774290a3cd5c1d7b9e9cc82363fd8dadc962333e44", "oak": "a63269a60db1e2a9ef0f64d2a8ca7d2d851f1f0dde6afd4a0e6d2db947f7ce92"},
+  "files": {},
+  "issue": 5,
+  "left": {"hall": 2, "hours": 0, "ink": 0, "kit": 0, "press": 0, "van": 0},
+  "params": {"carry": {"hall": 0, "hours": 1, "ink": 1, "kit": 0, "press": 0, "van": 0}, "count": 16, "linked": true, "seed": 2029},
+  "plan": {"W5-01": "B", "W5-07": "B", "W5-08": "B", "W5-09": "A", "W5-10": "A", "W5-13": "A", "W5-16": "B"},
+  "score": 271,
+  "seats": {"P8": ["ash", "bay", "elm", "fir", "oak"]},
+  "spec": "4d3ac8b9e04c449027160b42cf42c949105be7c797cfb5a66a412399646e26a8"
+}

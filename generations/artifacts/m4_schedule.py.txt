@@ -1,0 +1,32 @@
+import json,sys
+from functools import lru_cache
+data=json.load(sys.stdin)
+resources=tuple(data["stock"])
+events=tuple(sorted(data["orders"]))
+sites=sorted(data["my_sites"])
+assert not data.get('links')
+opts=[[(key,mode['points'],tuple(mode['use'].get(r,0) for r in resources)) for key,mode in data["orders"][ev]['modes'].items()] for ev in events]
+stock=tuple(data['stock'][r] for r in resources)
+@lru_cache(None)
+def best(i,remaining):
+    if i==len(events): return 0,1,[()]
+    val,count,schedules=best(i+1,remaining)
+    for key,points,used in opts[i]:
+        after=tuple(x-y for x,y in zip(remaining,used))
+        if min(after)<0: continue
+        score,number,ways=best(i+1,after)
+        score+=points
+        if score<val: continue
+        if score>val: val,count,schedules=score,0,[]
+        count+=number
+        schedules=schedules+[((events[i],key),)+s for s in ways]
+    return val,count,schedules
+value,n,plans=best(0,stock)
+def breadth(plan):return len({data['orders'][e]['site'] for e,k in plan})
+print(value,n,best.cache_info())
+for plan in sorted(plans,key=breadth,reverse=True)[:5]:
+    modes=[data['orders'][e]['modes'][k] for e,k in plan]
+    assert sum(m['points'] for m in modes)==value
+    used={r:sum(m['use'].get(r,0) for m in modes) for r in resources}
+    assert all(used[r]<=data["stock"][r] for r in used)
+    print(breadth(plan),json.dumps(dict(plan)),used)

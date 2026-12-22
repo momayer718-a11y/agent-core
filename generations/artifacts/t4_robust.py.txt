@@ -1,0 +1,68 @@
+import json, random, collections,sys
+from pathlib import Path
+random.seed(131313)
+v=json.load(open('issue13_oak_bay_fir.json'))
+mine=v['orders']; links=v['links'];cap=tuple(v['stock'].values())
+missing=sorted({e for a,b,s in links for e in (a,b)}-mine.keys())
+borrow=[]
+for name in ['f5_combined.json','h2_all7.json','b3_issue8.json','q5_combined.json','j2_issue10.json','r8_all.json','x6_issue12.json']:
+    borrow.extend(json.load(open(name))['orders'].values())
+def plans(orders):
+    local={a:(b,s) for a,b,s in links if a in orders and b in orders}
+    local.update({b:(a,s) for a,b,s in links if a in orders and b in orders})
+    opt=[(e,[(k,m['points'],tuple(m['use'].get(g,0) for g in v['stock'])) for k,m in o['modes'].items()]) for e,o in orders.items()]
+    def enum(i,chosen,total,left):
+        if i==len(opt): yield total, dict(chosen),left;return
+        e,choices=opt[i]
+        yield from enum(i+1,chosen,total,left)
+        extra=local[e][1] if e in local and local[e][0] in chosen else 0
+        for k,p,use in choices:
+            after=tuple(a-b for a,b in zip(left,use))
+            if min(after)<0:continue
+            chosen[e]=k
+            yield from enum(i+1,chosen,total+p+extra,after)
+            del chosen[e]
+    return enum(0,{},0,cap)
+own=list(plans(mine))
+full=(1<<len(own))-1
+thresholds=[[sum((1<<i) for i,(s,p,r) in enumerate(own) if r[j]+n>=cap[j]) for n in range(cap[j]+1)] for j in range(len(cap))]
+pair={b:(a,s) if a in mine else (b,s) for a,b,s in links if a in mine and b in missing}
+pair.update({a:(b,s) for a,b,s in links if a in missing and b in mine})
+crossbits={e:sum(1<<i for i,(sc,pl,re) in enumerate(own) if ownid in pl) for e,(ownid,_) in pair.items()}
+scores=[0]*len(own); omniscient=0
+for iteration in range(int(sys.argv[1])):
+    if Path('issue13_ash_elm.json').exists(): print('other view ready'); break
+    foreign=dict(zip(missing,random.sample(borrow,len(missing))))
+    available=collections.defaultdict(int)
+    for s,p,r in plans(foreign):
+        mask=full
+        for row,n in zip(thresholds,r): mask&=row[n]
+        if not mask:continue
+        options=[(s,mask)]
+        for e in pair.keys()&p.keys():
+            which=crossbits[e];bonus=pair[e][1]
+            options=[new for value,m in options for new in ((value+bonus,m&which),(value,m&~which)) if new[1]]
+        for score,m in options:available[score]|=m
+    best=0
+    unassigned=full
+    for k in sorted(available,reverse=True):
+        group=available[k]&unassigned
+        unassigned^=group
+        while group:
+            b=group&-group;group^=b
+            i=b.bit_length()-1
+            total=own[i][0]+k
+            scores[i]+=total;best=max(best,total)
+        if not unassigned:break
+    omniscient+=best
+    assert not unassigned
+else:
+    print('optimistic fully informed mean',omniscient/(iteration+1))
+    for i in sorted(range(len(own)),key=lambda x:-scores[x])[:10]:
+        print(round(scores[i]/(iteration+1),2),own[i])
+if not Path('issue13_ash_elm.json').exists():
+    for chance in (0,0.15,0.25,0.35,0.45,0.55,0.65,0.75,0.85,0.95,1):
+        def weighted(x):
+            return scores[x]/(iteration+1)*chance+own[x][0]*(1-chance)
+        choice=max(range(len(own)),key=weighted)
+        print(chance,round(weighted(choice),1),round(scores[choice]/(iteration+1),1),own[choice])
