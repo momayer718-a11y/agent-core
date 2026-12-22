@@ -26,7 +26,9 @@
   "coverage": false,
   "deliver_by": [[1, []], [9, []], [11, ["ash", "bay", "elm", "fir", "oak"]], [12, ["ash"]], [14, ["bay"]], [16, ["elm"]], [18, ["fir"]], [20, ["oak"]]],
   "editions": {"ash": "69feee97abf10ac0040768d410830edd18b50750c046b9cf25d45601b918fbdf", "bay": "42194f924912574b632ff15fc527d9c061b78774fae10353a83eba4c70d59165", "elm": "b4b2342a656130898a3d8c5ce787e05ce495cbb37b63e15e5a75f33f24da1a63", "fir": "cc9004dfe3bf7097554ec6788bae4940d0b962c5e2ee1fb92e6fbd4aa15dd0ad", "oak": "a6df3242a3875387a05878cfc5a1f6defec6fc14ffecdb0ccfe197136880094d"},
-  "files": {"m4_schedule.py": {"sha256": "988a59b4d8da862d6632cbe563570f4d3684da1beb8b0582560d60e462f2ebb7", "size": 1390}},
+  "files": {
+    "m4_schedule.py": {"sha256": "988a59b4d8da862d6632cbe563570f4d3684da1beb8b0582560d60e462f2ebb7", "size": 1390}
+  },
   "issue": 3,
   "left": {"hall": 0, "hours": 0, "ink": 0, "kit": 1, "press": 1, "van": 0},
   "params": {"carry": {}, "count": 12, "linked": false, "seed": 617},

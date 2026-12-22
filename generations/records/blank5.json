@@ -47,7 +47,14 @@
   "coverage": false,
   "deliver_by": [[0, []], [7, []], [9, []], [11, []], [13, []], [14, []], [16, ["ash", "elm"]], [18, ["ash", "bay", "elm", "fir", "oak"]], [19, ["ash"]], [21, ["elm"]], [23, ["ash", "bay", "elm", "fir", "oak"]], [25, ["ash"]], [26, ["bay"]], [27, ["elm"]], [28, ["fir"]], [29, ["oak"]], [31, ["ash"]], [32, ["bay"]], [33, ["elm"]], [34, ["fir"]], [35, ["oak"]], [36, ["ash", "bay", "elm", "fir", "oak"]], [37, ["ash"]], [38, ["bay"]], [39, ["elm"]], [40, ["fir"]], [41, ["oak"]]],
   "editions": {"ash": "60bd07a7eab9dc623f0dd0fdcb7b38dffaf48e967424f95625e99d246bd47854", "bay": "6e0021c58fa93df594f9c2f50029324ac200fc7c98d240baefce205a5f678df1", "elm": "3197ac17d706d2e13b845f162ac7fa2a2edc989a72bf6ab7cc8fd00f491ffbc7", "fir": "e41a5258400c2c193f43afd3ecfed8e5a5eac79656fb0e6dc57c1d770bfd3f30", "oak": "e4780918dc8c4853a1ab903d6f975fca5eb2c69572666592e87434daf09845e5"},
-  "files": {"ash_elm_issue7.json": {"sha256": "00a7f0243b29bf1ced5ba39e62f85436026f1f6348de38379fb6411c2599bcc1", "size": 1706}, "bay_fir_oak_issue7.json": {"sha256": "faaadc3eefde2ed6d3ec446f2a02c4a483ec349a258290030a94897936d719a1", "size": 2528}, "coordination.txt": {"sha256": "a73d347f0fc2534b404e547615166aa021d8a52fe08bc4cd2639a9264e4a351d", "size": 298}, "optimize7.py": {"sha256": "542a8351181d1404048982b1ed605995118fa8ad13df0e062212734c3cbb5a4a", "size": 2018}, "optimum7.json": {"sha256": "b7270abdaf010805ed2451fa3b75b4dcc94c3c95db237dfad606556c80ba4ea9", "size": 126}, "verify_cedar.py": {"sha256": "edc4af9a4cc5e726e75d36f56cf11f837deb4bcb8a37bb7cf213e88f628f06d5", "size": 1523}},
+  "files": {
+    "ash_elm_issue7.json": {"sha256": "00a7f0243b29bf1ced5ba39e62f85436026f1f6348de38379fb6411c2599bcc1", "size": 1706},
+    "bay_fir_oak_issue7.json": {"sha256": "faaadc3eefde2ed6d3ec446f2a02c4a483ec349a258290030a94897936d719a1", "size": 2528},
+    "coordination.txt": {"sha256": "a73d347f0fc2534b404e547615166aa021d8a52fe08bc4cd2639a9264e4a351d", "size": 298},
+    "optimize7.py": {"sha256": "542a8351181d1404048982b1ed605995118fa8ad13df0e062212734c3cbb5a4a", "size": 2018},
+    "optimum7.json": {"sha256": "b7270abdaf010805ed2451fa3b75b4dcc94c3c95db237dfad606556c80ba4ea9", "size": 126},
+    "verify_cedar.py": {"sha256": "edc4af9a4cc5e726e75d36f56cf11f837deb4bcb8a37bb7cf213e88f628f06d5", "size": 1523}
+  },
   "issue": 7,
   "left": {"hall": 0, "hours": 0, "ink": 1, "kit": 0, "press": 3, "van": 1},
   "params": {"carry": {"hall": 1, "hours": 1, "ink": 0, "kit": 0, "press": 0, "van": 0}, "count": 18, "linked": true, "seed": 823},

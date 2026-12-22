@@ -91,7 +91,7 @@ def play(root, name):
         "best": target,
         "unrestricted": limit,
         "open_sites": sorted({doc["orders"][key]["site"] for key in plan}),
-        "actors": len(record["seats"]),
+        "seats": len(record["seats"]),
         "actions": len(record["actions"]),
         "observations": sha(record["actions"]),
         "publications": sha(record["editions"]),
@@ -144,7 +144,7 @@ def report():
         trials = series(Path(path))
     return {
         "main_generations": MAIN,
-        "actors": sum(row["actors"] for row in trials.values()),
+        "publishing_seats": sum(row["seats"] for row in trials.values()),
         "actions": sum(row["actions"] for row in trials.values()),
         "new_publications": len(trials) * len(STATIONS),
         "trials": trials,

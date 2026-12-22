@@ -60,6 +60,14 @@ def save(name, data):
                 )
                 + "\n  ]"
             )
+        elif k == "files" and v:
+            rows = [
+                json.dumps(key, ensure_ascii=False)
+                + ": "
+                + json.dumps(info, sort_keys=True, ensure_ascii=False)
+                for key, info in sorted(v.items())
+            ]
+            value = "{\n    " + ",\n    ".join(rows) + "\n  }"
         else:
             value = json.dumps(v, sort_keys=True, ensure_ascii=False)
         groups.append("  " + json.dumps(k) + ": " + value)

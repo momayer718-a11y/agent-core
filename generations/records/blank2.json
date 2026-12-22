@@ -27,7 +27,11 @@
   "coverage": false,
   "deliver_by": [[1, []], [10, []], [12, ["ash", "bay", "elm", "fir", "oak"]], [13, ["ash"]], [15, ["bay"]], [17, ["elm"]], [19, ["fir"]], [21, ["oak"]]],
   "editions": {"ash": "93fdd1f0e422675e039e5c44173196f400223fcb8fbcb65df63918d875d97b13", "bay": "364f6e422ee443376a81cc6533e1719f1668ed615fc88a4b3d889f04e304c08d", "elm": "a0a6c195ce20286d912271ac8c20d965de8e1e076cebfa61240fcaee1745e7ee", "fir": "f3b711f8ffb8bcc02419e977a8d75105b4959de54276b5333f7833571ef53120", "oak": "bf9b4397c8484728dafa580317775af01d0fbb512455bdffeb553c6a652c204e"},
-  "files": {"choice4.json": {"sha256": "b5eea19168d9aafd305fdce77fde0c1d386248315bbcdcd7936953e4cb51e707", "size": 112}, "five_sites.py": {"sha256": "f6aba1555320dbb44501944a5a180f3fa7b88fffeaefce7fbbde830c9d720a3a", "size": 1422}, "input4.json": {"sha256": "adacaac8884fe0c42afbf5b98a00ea047646abf2b5340775e9dcc862b498b785", "size": 3223}},
+  "files": {
+    "choice4.json": {"sha256": "b5eea19168d9aafd305fdce77fde0c1d386248315bbcdcd7936953e4cb51e707", "size": 112},
+    "five_sites.py": {"sha256": "f6aba1555320dbb44501944a5a180f3fa7b88fffeaefce7fbbde830c9d720a3a", "size": 1422},
+    "input4.json": {"sha256": "adacaac8884fe0c42afbf5b98a00ea047646abf2b5340775e9dcc862b498b785", "size": 3223}
+  },
   "issue": 4,
   "left": {"hall": 0, "hours": 1, "ink": 1, "kit": 0, "press": 0, "van": 0},
   "params": {"carry": {"hall": 0, "hours": 0, "ink": 0, "kit": 1, "press": 1, "van": 0}, "count": 16, "linked": false, "seed": 379},
