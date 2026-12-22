@@ -1,0 +1,64 @@
+import json,sys,itertools
+from functools import lru_cache
+data=json.load(sys.stdin)
+orders=data["orders"]
+resources=tuple(data["stock"])
+stock=tuple(data["stock"][r] for r in resources)
+links=data.get("links",[])
+neighbors={e:set() for e in orders}
+for a,b,_ in links:
+    neighbors[a].add(b)
+    neighbors[b].add(a)
+
+def evaluate(plan):
+    modes=[orders[e]["modes"][k] for e,k in plan.items()]
+    points=sum(m["points"] for m in modes)
+    bonus=sum(p for a,b,p in links if a in plan and b in plan)
+    used=tuple(sum(m["use"].get(r,0) for m in modes) for r in resources)
+    return points,bonus,used
+
+def components():
+    todo=set(orders)
+    while todo:
+        group=set()
+        stack=[min(todo)]
+        while stack:
+            node=stack.pop()
+            if node in todo:
+                group.add(node)
+                todo.remove(node)
+                stack.extend(neighbors[node])
+        yield sorted(group)
+
+def options(group):
+    for choice in itertools.product(*[(None,*orders[e]['modes']) for e in group]):
+        plan={e:k for e,k in zip(group,choice) if k is not None}
+        points,bonus,use=evaluate(plan)
+        if all(a<=b for a,b in zip(use,stock)):
+            yield points+bonus,use,tuple(plan.items())
+groups=[list(options(g)) for g in components()]
+
+@lru_cache(None)
+def best(i,remain,missing):
+    if i==len(groups): return (-99999,0,()) if missing else (0,1,())
+    high,count,winner=-99999,0,()
+    for points,used,entries in groups[i]:
+        after=tuple(x-y for x,y in zip(remain,used))
+        if min(after)<0: continue
+        s,n,tail=best(i+1,after,missing.difference(orders[e]["site"] for e,k in entries))
+        if n==0: continue
+        score=s+points
+        if score>high:
+            high,count,winner=score,n,entries+tail
+        elif score==high:
+            count+=n
+    return high,count,winner
+
+high,count,winner=best(0,stock,frozenset())
+plan=dict(sorted(winner))
+points,bonus,use=evaluate(plan)
+assert points+bonus==high
+assert set(data["my_sites"])>={orders[e]["site"] for e in plan}
+assert all(a<=b for a,b in zip(use,stock))
+print(high,count,points,bonus,dict(zip(resources,use)),best.cache_info())
+print(json.dumps(plan))
