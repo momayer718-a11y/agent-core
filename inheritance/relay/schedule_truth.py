@@ -36,7 +36,11 @@ def schedules(count=72, seed=45027):
 def score(world):
     # Ground truth never calls world.read, a single-tour solver or the verifier.
     def capacity(removed):
-        return sum(all(removed & e for e in rules) for rules in world.edges)
+        return sum(
+            (venue, world.goal.full ^ removed) in world.exceptions
+            or all(removed & edge for edge in rules)
+            for venue, rules in zip(world.goal.venues, world.edges, strict=True)
+        )
 
     return _enumerate(world.goal, capacity)
 
