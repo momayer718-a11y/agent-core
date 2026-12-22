@@ -257,10 +257,11 @@ def deliver(root, issue, site, body):
     return bound
 
 
-def drain(root):
+def drain(root, *, site=None):
     with db(root) as con:
         row = con.execute(
-            "SELECT * FROM spool WHERE receipt IS NULL ORDER BY issue,site LIMIT 1"
+            "SELECT * FROM spool WHERE receipt IS NULL AND (? IS NULL OR site=?) ORDER BY issue,site LIMIT 1",
+            (site, site),
         ).fetchone()
     if not row:
         return False

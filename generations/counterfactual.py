@@ -23,7 +23,7 @@ def completions(doc, first):
     ceiling = [0] * (len(rows) + 1)
     for i in reversed(range(len(rows))):
         ceiling[i] = ceiling[i + 1] + max(
-            m["points"] for m in rows[i][1]["modes"].values()
+            0, *(m["points"] for m in rows[i][1]["modes"].values())
         )
 
     def search(i, now, used, partial):

@@ -60,7 +60,9 @@ def inspect(root, issue):
     traces = {}
     for site in STATIONS:
         item = board.read(root / site, "issue")
-        if [r["revision"] for r in item] != list(range(1, issue + 1)):
+        if [r["revision"] for r in item] != list(range(1, len(item) + 1)) or len(
+            item
+        ) < issue:
             raise ValueError("missing, out of order or repeated edition")
         expected = dump(draft(doc, plan, site))
         post = item[issue - 1]
