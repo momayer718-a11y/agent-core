@@ -20,6 +20,7 @@ class Installed:
     provides: str
     needs: tuple[str, ...] = ()
     assumptions: tuple[str, ...] = ()
+    review_version: str = ""
 
     def descriptor(self):
         # This experiment uses pure, single-module implementations and stdlib.
@@ -30,6 +31,7 @@ class Installed:
             "provides": self.provides,
             "needs": list(self.needs),
             "assumptions": list(self.assumptions),
+            **({"review_version": self.review_version} if self.review_version else {}),
         }
 
 

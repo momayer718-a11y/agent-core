@@ -15,6 +15,7 @@ from . import (
     evidence,
     extension,
     independent,
+    quote_proof,
     repair,
     schedule_truth,
     successor,
@@ -160,10 +161,17 @@ class Permit:
     limit: int = 8000
 
 
-def execute(lib, batch, worker, scene, root, interface, lookup, *, probe=None):
+def execute(
+    lib, batch, worker, scene, root, interface, lookup, *, offers=None, probe=None
+):
     """One synthetic scene per job. Completion requires the independent checker."""
     snapshot = sha(asdict(scene))
-    if interface not in ("tour", "schedule"):
+    if interface == "quotes":
+        quote_proof.validate(scene.goal, offers)
+        snapshot = sha([snapshot, offers])
+    elif offers is not None:
+        raise Halt("unexpected price list")
+    if interface not in ("tour", "schedule", "quotes"):
         raise Halt("not a dispatchable interface")
     g = scene.goal
     if len(g.items) > 14 or (
@@ -177,7 +185,7 @@ def execute(lib, batch, worker, scene, root, interface, lookup, *, probe=None):
         raise Halt("outside the finite verifier")
     calls = []
 
-    def current():
+    def permission():
         permit = lookup(worker)
         if permit is None or (
             permit.worker,
@@ -186,9 +194,17 @@ def execute(lib, batch, worker, scene, root, interface, lookup, *, probe=None):
             permit.interface,
         ) != (worker, snapshot, root, interface):
             raise Halt("missing fresh authority")
+        return permit
+
+    def current():
+        permit = permission()
         lib.resolve(root, interface=interface, facts=permit.facts)
         return Contract(
-            "minimum loss" if interface == "tour" else "irreversible plan",
+            {
+                "tour": "minimum loss",
+                "schedule": "irreversible plan",
+                "quotes": "minimum worst-case checks",
+            }[interface],
             interface,
             snapshot,
             worker,
@@ -199,9 +215,7 @@ def execute(lib, batch, worker, scene, root, interface, lookup, *, probe=None):
         )
 
     contract = current()
-    plan = lib.resolve(
-        root, interface=interface, facts=lookup(worker).facts, trace=calls
-    )
+    plan = lib.resolve(root, interface=interface, facts=permission().facts, trace=calls)
     space = Workspace(lib.store, batch, contract, current)
     method = space.offer("linked-" + interface, root, {"chain": plan.chain})
     refs = []
@@ -229,11 +243,17 @@ def execute(lib, batch, worker, scene, root, interface, lookup, *, probe=None):
         rows.extend((venue, q, y) for q, y in zip(masks, answers, strict=True))
         return tuple(answers)
 
-    output = plan.run(*g.inputs(), ask)
+    output = (
+        plan.run(*g.inputs(), ask, offers)
+        if interface == "quotes"
+        else plan.run(*g.inputs(), ask)
+    )
 
     def review():
         if interface == "tour":
             verdict = evidence.judge(g, rows, g.normalize(output))
+        elif interface == "quotes":
+            verdict = quote_proof.judge(g, offers, rows, output)
         else:
             verdict = schedule_truth.judge(g, rows, output)
         return {"state": verdict}
