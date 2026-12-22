@@ -1,56 +1,50 @@
-# Agent Core · Method Invention
+# Agent Core · Capability Inheritance
 
-**Can an agent learn how to solve an unfamiliar problem when given a goal and no procedure?**
+**一个 Agent 发明的方法，能成为下一个 Agent 发明新方法的起点吗？**
 
-给 Agent 一个目标，让它自己提出问题、试验方法、寻找反例。旧工具丢失了关键信息时，它能否证明缺口，提出一项新的计算，并在获得授权后验证它？
+We handed working methods from one author to the next. A conflict detector became part of a cancellation planner. Later authors built a touring optimizer, an irreversible schedule and a way to decide whom to ask about uncertain prices. Every handoff has a counterexample or a way to test what it contributed.
 
-[中文研究记录](invention/README.md) · [Independent trials / 独立盲测](invention/signal/README.md) · [Ledger on main](https://github.com/momayer718-a11y/agent-core/tree/main)
+[中文实验记录](inheritance/README.md) · [Five generations / 五代实验与数据](inheritance/relay/README.md) · [Previous study](invention/README.md) · [Main branch](https://github.com/momayer718-a11y/agent-core/tree/main)
 
-This research branch builds on the existing SQLite ledger. The host fixes the goal, permitted operations and acceptance criteria. Workers can propose a method after the job starts, collect observations and challenge a previous answer. A separate checker scores the result. A request for a new operation still needs a matching grant.
+## Try the handoff
 
-## Run the experiment
-
-从仓库根目录运行下方命令。对比输出中的 `denied` 和 `accepted`，可以看到同一项计算请求在两种授权下如何改变结果。`falsified` 保留了新规则推翻原方法的例子。
-
-Use the Python standard library. We tested CPython 3.12 and 3.14. From the repository root, run
+Use CPython 3.12 or 3.14 and the standard library from the repository root. Runs use synthetic data and temporary SQLite stores.
 
 ```sh
-python3 -B -m invention.mission
+python3 -B -m inheritance.demo
+python3 -B -m inheritance.relay.quotes
+python3 -B -m inheritance.transfer
 ```
 
-The goal is to identify support tickets that missed a ten-minute first response. The simulated data owner initially returns just one bit per bot message. The learner constructs five examples showing why that view cannot preserve a particular relationship between messages. It proposes a calculation over the whole ticket and asks the owner to run it.
+第一个演示重开一项任务，撤回祖先能力，再切换到另一条单独验收过的路线。第二个演示把排期变成核价策略。第三个演示把依赖关系交给空白数据库，在接收方重新验收和授权。
 
-| JSON key | What to look for | Correct | Wrong | Unresolved |
-|---|---|---:|---:|---:|
-| `ordinary` | A per-message rule suffices | 1,730 | 0 | 0 |
-| `denied` | The new calculation is refused | 706 | 0 | 1,024 |
-| `accepted` | The owner approves that calculation | 1,730 | 0 | 0 |
-| `transfer` | The same expression is tested on new tickets | 2,048 | 0 | 0 |
-| `falsified` | An unseen exception defeats the learned rule | 1,866 | 182 | 0 |
+## Five generations
 
-Compare `requested`, `granted` and `executed`. Each run reopens its ledger and checks that replay adds zero observation charges. A sample pass applies only to the tested cases.
-
-## Explore the evidence
-
-| Question | Entry point |
+| Given a way to… | A later author worked out how to… |
 |---|---|
-| What can a worker propose after a job starts? | [Host contract](invention/host.py) and [the end-to-end example](invention/mission.py) |
-| Can a single counterexample change a method? | [Independent first-response proposals and revisions](invention/field/README.md) |
-| Which observations fail when order matters? | [Eight held-out policies](invention/signal/README.md) and [post-test diagnosis](invention/signal/diagnosis.py) |
-| How can a checker establish that no conflict was missed? | [Rehearsal protocol](invention/PROTOCOL.md) and [coverage checker](invention/proof.py) |
-| Can a rejected method contribute a useful subprogram? | [Arithmetic synthesis](invention/instrument/README.md) and [regression study](invention/instrument/FOLLOWUP.md) |
+| [Ask whether a lineup fails](invention/GOAL.txt) | [Find every minimal conflict](invention/methods/oak.py) |
+| Find conflicts in one venue | [Return all least-cost cancellations](inheritance/relay/repair.py) |
+| Repair a single lineup | [Meet a threshold across venues](inheritance/relay/successor.py) |
+| Optimize each threshold separately | [Plan ahead when cancellations cannot be undone](inheritance/relay/extension.py) |
+| Make a binding plan for a known set of prices | [Choose the next price to check under uncertainty](inheritance/relay/pricing.py) |
+
+**The most revealing test** uses [two worlds](inheritance/relay/paths.py) with identical first answers and the same 25 individual observations. They need different schedules. The fourth author’s program asks what would happen if a particular performer had to stay. That new question separates the two worlds.
+
+An [independent audit](inheritance/relay/audit.py) matched 22,328 small synthetic scheduling cases. In 3,775 cases all four generations actually ran. On 240 fresh pricing cases, adaptive questions strictly improved on the best fixed question set in seven. In 130 cases no price question was needed. The numbers describe these fixtures only.
+
+Other experiments cover [rule changes in support tickets](inheritance/retention/README.md) and [inheriting a program across four lamp controllers](inheritance/search/README.md). Both include cases where inheritance makes the result worse.
+
+## Replay and boundaries
 
 ```sh
-python3 -B -m invention.session
 python3 -B -m unittest -q
+python3 -B -m inheritance.reproduce
 python3 -B -m invention.reproduce
 ```
 
-The last command reruns [18 reports](invention/reproduce.py) and checks their [expected digests](invention/expected.json). Floating-point results can depend on the runtime. Investigate changed reports before updating any reference.
+Independent agents authored the programs during the study. Replay runs reviewed code without calling a model. The host supplies interfaces, limited assumptions and acceptance checks. A [recipe](inheritance/catalog.py) pins locally installed implementations and dependencies. It conveys no rights. A recipient has to have the matching code, review it locally and grant a new job. Disconnected installations do not share revocations. A source that silently violates an assumption can still lead to a wrong decision.
 
-**Scope.** The tasks, supervisor and approvals are synthetic. Independent agents wrote candidate programs during the study. The commands rerun reviewed Python and finite search procedures offline, with no model or service credentials. The environment, expression languages and evaluation rules are supplied. These trials do not establish open-ended invention from arbitrary natural language or safe execution of untrusted code.
-
-本分支保留了实验各阶段的提交顺序，便于核对出题、提交方案和验收的先后。运行示例不会调用模型、联系真实主管或改动生产系统。执行账本的接口说明见下文。
+This is an offline research branch for trusted local workers. It provides no isolation for untrusted code or production integrations. The original execution ledger is unchanged.
 
 ## Execution ledger
 
