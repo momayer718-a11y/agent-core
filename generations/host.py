@@ -12,6 +12,10 @@ from . import city
 
 def install(root):
     launcher = root / "floor" / "desk"
+    if launcher.is_symlink():
+        raise ValueError("launcher must be a regular file")
+    if launcher.exists():
+        launcher.chmod(0o700)
     launcher.write_text(
         f"""#!{sys.executable} -I
 import sys
