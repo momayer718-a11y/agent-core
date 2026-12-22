@@ -1,50 +1,30 @@
-# Agent Core · Capability Inheritance
+# Agent Core · Capability Discovery
 
-**一个 Agent 发明的方法，能成为下一个 Agent 发明新方法的起点吗？**
+**原作者离开后，接班者能自己找到旧能力，判断哪些部分值得继承吗？**
 
-We handed working methods from one author to the next. A conflict detector became part of a cancellation planner. Later authors built a touring optimizer, an irreversible schedule and a way to decide whom to ask about uncertain prices. Every handoff has a counterexample or a way to test what it contributed.
+Eight independent author contexts worked on three goals. The first three chose to write their own solvers. Later authors used a planner as a source of observations, discarded its question order and built a new purchasing policy. The last two had to choose physical viewpoints in a synthetic world with unreliable historical correlations.
 
-[中文实验记录](inheritance/README.md) · [Five generations / 五代实验与数据](inheritance/relay/README.md) · [Previous study](invention/README.md) · [Main branch](https://github.com/momayer718-a11y/agent-core/tree/main)
+[中文实验报告](capability_discovery/README.md) · [Protocol](capability_discovery/PROTOCOL.md) · [Previous handoff](inheritance/README.md) · [Executable environment](https://github.com/momayer718-a11y/agent-core/tree/research/agent-simulation) · [Main](https://github.com/momayer718-a11y/agent-core/tree/main)
 
-## Try the handoff
+## Try the same unranked directory
 
-Use CPython 3.12 or 3.14 and the standard library from the repository root. Runs use synthetic data and temporary SQLite stores.
-
-```sh
-python3 -B -m inheritance.demo
-python3 -B -m inheritance.relay.quotes
-python3 -B -m inheritance.transfer
-```
-
-第一个演示重开一项任务，撤回祖先能力，再切换到另一条单独验收过的路线。第二个演示把排期变成核价策略。第三个演示把依赖关系交给空白数据库，在接收方重新验收和授权。
-
-## Five generations
-
-| Given a way to… | A later author worked out how to… |
-|---|---|
-| [Ask whether a lineup fails](invention/GOAL.txt) | [Find every minimal conflict](invention/methods/oak.py) |
-| Find conflicts in one venue | [Return all least-cost cancellations](inheritance/relay/repair.py) |
-| Repair a single lineup | [Meet a threshold across venues](inheritance/relay/successor.py) |
-| Optimize each threshold separately | [Plan ahead when cancellations cannot be undone](inheritance/relay/extension.py) |
-| Make a binding plan for a known set of prices | [Choose the next price to check under uncertainty](inheritance/relay/pricing.py) |
-
-**The most revealing test** uses [two worlds](inheritance/relay/paths.py) with identical first answers and the same 25 individual observations. They need different schedules. The fourth author’s program asks what would happen if a particular performer had to stay. That new question separates the two worlds.
-
-An [independent audit](inheritance/relay/audit.py) matched 22,328 small synthetic scheduling cases. In 3,775 cases all four generations actually ran. On 240 fresh pricing cases, adaptive questions strictly improved on the best fixed question set in seven. In 130 cases no price question was needed. The numbers describe these fixtures only.
-
-Other experiments cover [rule changes in support tickets](inheritance/retention/README.md) and [inheriting a program across four lamp controllers](inheritance/search/README.md). Both include cases where inheritance makes the result worse.
-
-## Replay and boundaries
+Use CPython 3.12 or 3.14 with the standard library from the repository root. Runs use disposable SQLite databases and synthetic inputs.
 
 ```sh
+python3 -B -m capability_discovery.explore fern list
+python3 -B -m capability_discovery.trace
+python3 -B -m capability_discovery.handoff
+python3 -B -m capability_discovery.registry
+python3 -B -m capability_discovery.reproduce
 python3 -B -m unittest -q
-python3 -B -m inheritance.reproduce
-python3 -B -m invention.reproduce
 ```
 
-Independent agents authored the programs during the study. Replay runs reviewed code without calling a model. The host supplies interfaces, limited assumptions and acceptance checks. A [recipe](inheritance/catalog.py) pins locally installed implementations and dependencies. It conveys no rights. A recipient has to have the matching code, review it locally and grant a new job. Disconnected installations do not share revocations. A source that silently violates an assumption can still lead to a wrong decision.
+- [What could the next author see?](capability_discovery/tasks/pass.md) The same two entries returned identical answers until an author changed the fees. One then spent 20 units and the other spent 1.
+- [What did the delivered code rely on?](capability_discovery/passes.py) Changing the reported costs or tree order preserved every answer. Changing one binding leaf invalidated all 96 decisions for each submission.
+- [What survived withdrawal?](capability_discovery/REGISTRY.md) New authors found alternatives. Existing handles tied to withdrawn parents stopped working.
+- [Can an agent learn which measurement to take?](capability_discovery/CALIBRATION.md) Two successful strategies still made correlated errors when one camera changed its coding.
 
-This is an offline research branch for trusted local workers. It provides no isolation for untrusted code or production integrations. The original execution ledger is unchanged.
+The host supplies interfaces, permissions and independent acceptance tests. Development requests are replayable. Frozen code runs without a model. These experiments assume trusted local workers and establish no general discovery rate. The original ledger and previous experiments are unchanged.
 
 ## Execution ledger
 
