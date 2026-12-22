@@ -31,7 +31,7 @@ def configuration(**changes):
 
 class TargetTests(unittest.TestCase):
     def setUp(self):
-        directory = tempfile.TemporaryDirectory(dir=Path(__file__).parent)
+        directory = tempfile.TemporaryDirectory()
         self.addCleanup(directory.cleanup)
         self.directory = Path(directory.name)
         self.path = self.directory / "target.db"

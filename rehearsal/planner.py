@@ -133,7 +133,7 @@ def _evaluate(plan, cases, horizon):
     """Host scoring. Only step() results cross into the policy."""
     n = correct = deferred = incorrect = duplicate = retries = steps = 0
     proof_pairs = {("lookup", "exact"), ("audit", "applied"), ("retry", "accepted")}
-    with TemporaryDirectory(dir=Path(__file__).resolve().parent) as directory:
+    with TemporaryDirectory() as directory:
         for case in cases:
             target = Target(Path(directory) / f"case-{n}.db", case.config())
             terminal, history = _execute(plan, target.step, horizon)
