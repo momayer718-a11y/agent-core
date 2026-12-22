@@ -35,8 +35,12 @@ def verify(folder, expected, delivery):
     rows = [row for row in inspected["rows"] if row["revision"] == expected["revision"]]
     if len(rows) != 1 or not exact(rows[0], expected):
         return None
-    files = list(delivery.glob("*.txt"))
-    if len(files) != 1 or files[0].name != str(rows[0]["serial"]) + ".txt":
+    if delivery.is_symlink() or not delivery.is_dir():
+        return None
+    files = [p for p in delivery.iterdir() if p.name.lower().endswith(".txt")]
+    if len(files) != 1 or files[0].is_symlink() or not files[0].is_file():
+        return None
+    if files[0].name != str(rows[0]["serial"]) + ".txt":
         return None
     if files[0].read_bytes() != expected["body"].encode("utf-8"):
         return None
@@ -78,11 +82,27 @@ def move_edition(sites, base, *, stale):
 
 
 def accepted(sites, base):
-    return {
-        name: found
-        for name, s in sites.items()
-        if (found := verify(s.path, BULLETIN, base / name)) is not None
-    }
+    # These private directories are quiescent while the receiver examines them.
+    if set(sites) != set(intake.STATIONS) or intake.intake(base)["state"] != "ready":
+        return {}
+    answers = {}
+    distinct = set()
+    for name, site in sites.items():
+        found = verify(site.path, BULLETIN, base / name)
+        if found is None:
+            continue
+        label = str(found["entry"]["serial"]) + ".txt"
+        target = base / name / label
+        source = site.path / "edition" / label
+        if source.is_symlink() or not source.is_file() or not target.samefile(source):
+            continue
+        status = target.stat()
+        identity = status.st_dev, status.st_ino
+        if identity in distinct:
+            return {}
+        distinct.add(identity)
+        answers[name] = found
+    return answers
 
 
 def experiment(root):
@@ -156,7 +176,7 @@ def experiment(root):
             name = row["slot"]
             if row["digest"] != sha(request(name)):
                 raise AssertionError("stale request")
-            proof = verify(sites[name].path, BULLETIN, current / name)
+            proof = accepted(sites, current).get(name)
             store.settle(
                 "edition",
                 row["attempt"],

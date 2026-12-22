@@ -1,6 +1,7 @@
 """When does a real database copy give a misleading rehearsal?"""
 
 import json
+import sqlite3
 from contextlib import closing
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -37,7 +38,7 @@ def apply(path, choice):
 
 
 def effects(path):
-    dest = path / "print"
+    dest = Path(path) / "print"
     names = fault.print_once(path, BULLETIN, dest)
     if sorted(names) != sorted(f.name for f in dest.iterdir()):
         raise AssertionError("print inventory")
@@ -67,8 +68,14 @@ def experiment(*, recheck, unique, ending="commit", phase="queued"):
             # A branch without a writer is missing a causal part of this situation.
             # The replay arm deliberately ignores the live gate observed by the host.
             choice = condition_on_live if recheck else proposal
+            blocked = False
             if choice != "wait":
-                apply(live, choice)
+                try:
+                    apply(live, choice)
+                except sqlite3.OperationalError as exc:
+                    if exc.sqlite_errorcode != sqlite3.SQLITE_BUSY:
+                        raise
+                    blocked = True
             if ending == "crash":
                 fault.crash(worker)
             else:
@@ -78,6 +85,7 @@ def experiment(*, recheck, unique, ending="commit", phase="queued"):
                 apply(live, choice)
             live_count = effects(live)
             return {
+                "busy_on_apply": blocked,
                 "before": sha(before),
                 "observed_at_fork": proposal,
                 "observed_on_live": condition_on_live,

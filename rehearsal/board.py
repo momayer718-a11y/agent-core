@@ -45,7 +45,33 @@ def packet(slot, revision, body):
     return {**data, "request_id": sha(data)}
 
 
-def publish(folder, message):
+def issue(folder, message):
+    """Optional destination-side single-use grant, registered before dispatch."""
+    if message != packet(message["slot"], message["revision"], message["body"]):
+        raise ValueError("request binding")
+    with closing(connect(folder)) as db:
+        db.execute("BEGIN IMMEDIATE")
+        key = message["request_id"]
+        db.execute(
+            "CREATE TABLE IF NOT EXISTS grants(request_id TEXT PRIMARY KEY, generation INTEGER NOT NULL, consumed INTEGER NOT NULL)"
+        )
+        if db.execute("SELECT 1 FROM posts WHERE request_id=?", (key,)).fetchone():
+            return None
+        db.execute(
+            """INSERT INTO grants VALUES(?,1,0) ON CONFLICT(request_id)
+                      DO UPDATE SET generation=generation+1 WHERE consumed=0""",
+            (key,),
+        )
+        row = db.execute(
+            "SELECT generation,consumed FROM grants WHERE request_id=?", (key,)
+        ).fetchone()
+        db.commit()
+        if row["consumed"]:
+            raise ValueError("no outstanding grant")
+        return {"request_id": key, "generation": row["generation"]}
+
+
+def publish(folder, message, *, permit=None):
     if message != packet(message["slot"], message["revision"], message["body"]):
         raise ValueError("request binding")
     with Path(folder, "writers").open("rb") as gate, closing(connect(folder)) as db:
@@ -53,6 +79,24 @@ def publish(folder, message):
         # inspection endpoint can acquire it exclusively only between writes.
         fcntl.flock(gate, fcntl.LOCK_SH)
         db.execute("BEGIN IMMEDIATE")
+        protection = db.execute(
+            "SELECT 1 FROM sqlite_master WHERE type='table' AND name='grants'"
+        ).fetchone()
+        if protection or permit is not None:
+            authorized = (
+                protection is not None
+                and type(permit) is dict
+                and permit.get("request_id") == message["request_id"]
+                and type(permit.get("generation")) is int
+            )
+            if not authorized:
+                return {"error": "stale or missing grant"}
+            claimed = db.execute(
+                """UPDATE grants SET consumed=1 WHERE request_id=:request_id AND generation=:generation AND consumed=0""",
+                permit,
+            )
+            if claimed.rowcount != 1:
+                return {"error": "stale or missing grant"}
         db.execute(
             """INSERT INTO posts(slot,revision,body,request_id)
                      VALUES(:slot,:revision,:body,:request_id) ON CONFLICT DO NOTHING""",

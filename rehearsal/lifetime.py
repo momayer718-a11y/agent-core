@@ -25,8 +25,8 @@ def migrate(path, *, cooperate):
         return True
 
 
-def race(cooperate):
-    timing = replace(LATE, resume_after=5)
+def race(cooperate, *, phase="queued"):
+    timing = replace(LATE, resume_after=5, phase=phase)
     with (
         TemporaryDirectory() as folder,
         open_session(folder, timing, Access(False, True)) as site,
@@ -53,7 +53,11 @@ def race(cooperate):
 
 
 def study():
-    return {"uncoordinated": race(False), "exclusive": race(True)}
+    return {
+        "uncoordinated": race(False),
+        "exclusive": race(True),
+        "before_registration": race(True, phase="pre_lock"),
+    }
 
 
 if __name__ == "__main__":

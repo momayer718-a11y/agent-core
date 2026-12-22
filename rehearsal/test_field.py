@@ -17,7 +17,9 @@ class RealEffects(unittest.TestCase):
             with self.subTest(phase), TemporaryDirectory() as root:
                 board.create(root, unique=False)
                 with fault.stalled(root, BULLETIN, phase) as worker:
-                    self.assertTrue(board.inspect(root, "issue")["busy"])
+                    self.assertEqual(
+                        board.inspect(root, "issue")["busy"], phase != "pre_lock"
+                    )
                     self.assertEqual(
                         len(board.read(root, "issue")), int(phase == "committed")
                     )
@@ -78,6 +80,7 @@ class RealEffects(unittest.TestCase):
             self.assertEqual(r["receipt"], "accepted")
         self.assertEqual(len({r["after"] for r in result.values()}), 1)
         self.assertEqual(result["exclusive"]["printed"], 1)
+        self.assertEqual(result["before_registration"]["printed"], 2)
         self.assertEqual(result["uncoordinated"]["printed"], 2)
 
 
