@@ -61,6 +61,8 @@ class Trace:
     fault: bool = False
 
     def ask(self, venue, batch):
+        if self.fault:
+            raise ValueError("invalid prior call")
         self.fault = True
         if venue not in self.world.goal.venues:
             raise ValueError("bad venue")
@@ -110,7 +112,7 @@ def run(
         elif direct:
             output = planner(*g.inputs(), trace.ask)
         else:
-            output = planner(*g.inputs(), trace.ask, fix)
+            output = planner(*g.inputs(), trace.ask, None if middle is None else fix)
         if trace.fault:
             raise ValueError("invalid call")
         answer = g.normalize(output)
