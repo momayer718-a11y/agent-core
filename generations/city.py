@@ -70,7 +70,7 @@ def init(root, prior=None):
     Store(root)
 
 
-def start(root, codes, seed, count, linked):
+def start(root, codes, seed, count, linked, *, overlap=False):
     if type(seed) is not int or type(count) is not int or count < 1:
         raise ValueError("expected a seed and positive order count")
     if not codes or any(type(code) is not str or not code.strip() for code in codes):
@@ -91,7 +91,9 @@ def start(root, codes, seed, count, linked):
             carry = carryover(total(doc, selected)[1])
             issue = prev["issue"] + 1
         params = {"seed": seed, "count": count, "linked": linked, "carry": carry}
-        doc = build(seed, count, carry, linked=linked, version=issue)
+        if overlap:
+            params["overlap"] = True
+        doc = build(seed, count, carry, linked=linked, version=issue, overlap=overlap)
         con.execute(
             "INSERT INTO issues(issue,doc,params) VALUES (?,?,?)",
             (issue, dump(doc), dump(params)),

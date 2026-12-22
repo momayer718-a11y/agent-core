@@ -117,6 +117,7 @@ def main():
     ap.add_argument("--seed", type=int)
     ap.add_argument("--count", type=int)
     ap.add_argument("--linked", action="store_true")
+    ap.add_argument("--overlap", action="store_true")
     args = ap.parse_args()
     root = args.root.resolve()
     if args.command != "init" and not (root / "world.sqlite").is_file():
@@ -145,7 +146,9 @@ def main():
     if args.command == "start":
         if not args.seats or args.count is None or args.seed is None:
             ap.error("start needs --seats, --count and --seed")
-        doc = city.start(root, args.seats, args.seed, args.count, args.linked)
+        doc = city.start(
+            root, args.seats, args.seed, args.count, args.linked, overlap=args.overlap
+        )
         print(doc["issue"], doc["stock"])
     if args.command == "serve":
         serve(root)

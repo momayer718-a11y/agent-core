@@ -13,7 +13,9 @@ TRIO = (("ash", "elm"), ("bay", "fir"), ("oak",))
 SEATING = {1: SOLO, 2: PAIR, 3: TRIO}
 
 
-def build(seed, count, carry, *, linked=False, version=3):
+def build(seed, count, carry, *, linked=False, version=3, overlap=False):
+    if overlap and (not linked or count < 6):
+        raise ValueError("overlap requires at least three pairs")
     rng = Random(seed)
     deliveries = {key: rng.randint(3, 5) + count // 7 for key in RESOURCES}
     stock = {k: deliveries[k] + carry.get(k, 0) for k in RESOURCES}
@@ -42,6 +44,8 @@ def build(seed, count, carry, *, linked=False, version=3):
             doc["links"].append(
                 [*sorted(keys[i : i + 2]), rng.choice([-31, -18, 22, 28, 39])]
             )
+        if overlap:
+            doc["links"].extend([[*sorted(keys[1:3]), 39], [*sorted(keys[3:5]), -31]])
     return doc
 
 

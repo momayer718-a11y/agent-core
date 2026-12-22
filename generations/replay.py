@@ -23,7 +23,12 @@ FORKS = {
 def document(record):
     p = record["params"]
     doc = orders.build(
-        p["seed"], p["count"], p["carry"], linked=p["linked"], version=record["issue"]
+        p["seed"],
+        p["count"],
+        p["carry"],
+        linked=p["linked"],
+        version=record["issue"],
+        overlap=p.get("overlap", False),
     )
     if record["issue"] == 7 and sha(doc) != record["spec"]:
         doc = interventions.alternative(doc)
@@ -39,7 +44,14 @@ def open_record(root, name, record):
         next(k for k, v in seats.items() if list(sites) == v)
         for sites in orders.SEATING[len(seats)]
     ]
-    doc = city.start(root, codes, params["seed"], params["count"], params["linked"])
+    doc = city.start(
+        root,
+        codes,
+        params["seed"],
+        params["count"],
+        params["linked"],
+        overlap=params.get("overlap", False),
+    )
     if name in ("changed5", "stale5"):
         doc = interventions.amend_seven(root)
     if doc != document(record):
