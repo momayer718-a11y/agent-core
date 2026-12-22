@@ -10,13 +10,15 @@ from rehearsal.intake import STATIONS
 from . import city, counterfactual, coverage, interventions, oracle, orders, study
 from .record import load
 
-MAIN = 13
+MAIN = 15
 FORKS = {
     2: ["blank2"],
     3: ["blank3"],
     5: ["blank5", "renamed5", "stale5", "changed5"],
     10: ["kept10"],
     11: ["missing11"],
+    14: ["short14", "register14"],
+    15: ["short15"],
 }
 
 
@@ -121,6 +123,8 @@ def series(parent):
             branch = parent / name
             study.replicate(main, branch, empty=True)
             results[name] = play(branch, name)
+            if name == "register14":
+                results["memory15"] = play(branch, "memory15")
             if name == "changed5":
                 other = parent / "repeat6"
                 study.replicate(branch, other, empty=True)

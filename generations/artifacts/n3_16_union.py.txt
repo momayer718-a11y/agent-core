@@ -1,0 +1,10 @@
+import json
+view, other, reg = (json.load(open(p)) for p in ('issue16_oak_bay_fir.json','issue16_ash_elm.json','ISSUE16_REGISTER.json'))
+assert view['issue']==other['issue']==reg['issue']==16
+for k in ['stock','links']: assert view[k]==other[k]
+assert not view['orders'].keys()&other['orders'].keys()
+view['orders'].update(other['orders'])
+view['my_sites']+=other['my_sites']
+assert all(x['site']==reg['orders'][e] for e,x in view['orders'].items())
+print("Missing",reg['orders'].keys()-view['orders'].keys())
+json.dump(view,open('n3_16_union.json','w'),sort_keys=True)

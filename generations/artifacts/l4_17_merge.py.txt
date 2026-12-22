@@ -1,0 +1,11 @@
+import json
+a,b=(json.load(open(f'issue17_{s}.json')) for s in ['oak_bay_fir','ash_elm'])
+assert a['issue']==b['issue']==17
+assert a['links']==b['links'] and a['stock']==b['stock']
+assert not a['orders'].keys()&b['orders'].keys()
+assert all(o['site'] in s['my_sites'] for s in (a,b) for o in s['orders'].values())
+a['orders'].update(b['orders'])
+a['my_sites']+=b['my_sites']
+assert set(a['orders'])=={x for v in a['links'] for x in v[:2]}
+assert len(a['my_sites'])==len(set(a['my_sites']))==5
+json.dump(a,open('l4_17_full.json','w'),sort_keys=True)

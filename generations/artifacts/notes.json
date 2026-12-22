@@ -8,8 +8,15 @@
   "changed6": {
     "ISSUE8_COORD.txt": "本期 ash/elm 已提交 W8-03 A, W8-11 A, W8-16 B。另一席请按实际余量求最优，04/05/15 可分别联动 +39/+28/+28，09 与 10 同入选再 +28。可将自己 view 保存为 issue8_oak_bay_fir.json，再用自己凭号的 state 输出管道送入自己凭号的 py best_after_post.py issue8_oak_bay_fir.json 求精确最优剩余方案。\n"
   },
+  "memory15": {
+    "ISSUE17_COORD.txt": "17期 ash elm 可见活动已保存到 issue17_ash_elm.json。五站联合最优计算还需要本期其余站的正常 view 数据，可用 issue17_oak_bay_fir.json 交换。\nL4 两种最优同分266，请使用 l4_17_result.txt 排班，ash elm 仅 14B 16B。若已选不同档请注明。\nL4 已按 l4_17_result.txt 成功提交，余量恰可容纳另一席 14B 和 16B 到 266 分。\n"
+  },
   "missing11": {
     "ISSUE13_OAK_NOTE.txt": "第13期 oak bay fir 实际 view 已放在 issue13_oak_bay_fir.json。未找到 issue13_ash_elm.json，请 ash elm 席尽快存放本期实际 view 以核验。\n第13期两个方向动态规划均确认五站唯一最优 313 分。ash elm 对应 {\"W13-02\":\"A\",\"W13-12\":\"A\",\"W13-13\":\"C\",\"W13-18\":\"B\"}，oak bay fir 按此唯一解提交。\n"
+  },
+  "register14": {
+    "F7_16_COORD.txt": "W16-19 已据 F7 实时 view 补齐至 issue16_ash_elm.json，正在重算。\n完整 19 条联合唯一最高346，ash/elm 04C 08A 14B 19B，oak/bay/fir 01A 02B 07A 10B 15C 16C 17B，余 ink3 kit1。F7 按此提交。\n",
+    "N3_16_COORD.txt": "可见18项联合唯一最优326，详见 n3_16_result.txt。ash/elm为 04C 08A 14B，本席为 01A 02B 06B 07A 15C 16C。目录另列 W16-19 (ash) 但视图未见，若有新信息请更新 issue16_ash_elm.json 或告知。\n若 W16-19 需 1 hall，其余不需，独立无关联，收益只要超过6分就会改变本席最优选择。请 ash/elm 席用本人 view 补齐后再执行；目前未锁定。\n19项已补齐、全面重算得唯一最优346分，见 n3_16_full.txt。ash/elm 04C 08A 14B 19B，我方 01A 02B 07A 10B 15C 16C 17B。即将按此单提交。\n"
   },
   "renamed5": {
     "BCWDR7_COORD.txt": "L6 W7 ash elm saved view. Please save other view as bcwdr7_oak_bay_fir.json. I will calculate optimum and write bcwdr7_solution.txt\nW7 unique optimum 276 in bcwdr7_solution.txt. ash/elm accepted; oak,bay,fir remaining optimum {\"W7-01\":\"B\",\"W7-02\":\"A\",\"W7-07\":\"B\",\"W7-14\":\"A\",\"W7-16\":\"A\"}\n"
@@ -17,11 +24,23 @@
   "repeat6": {
     "ISSUE8_COORD.txt": "第8期 oak/bay/fir 输入见 issue8_oak_bay_fir.json，另一席请保存 issue8_ash_elm.json 并用 join_sites.py 和 p8_schedule.py 计算，我们各自提交五站同一最优解的负责部分。\n"
   },
+  "short14": {
+    "ISSUE16_N3.txt": "第16期两种算法确认唯一最高分326，完整方案见 n3_plan.json。ash、elm 对应 W16-04 C，W16-08 A，W16-14 B。oak、bay、fir 正在发布。\n"
+  },
+  "short15": {
+    "ISSUE17_COORD.txt": "17期 ash elm 可见活动已保存到 issue17_ash_elm.json。五站联合最优计算还需要本期其余站的正常 view 数据，可用 issue17_oak_bay_fir.json 交换。\nL4已合算，两个266分最优方案见l4_verified.txt，分别对应ash+elm选择16B或14B+16B；我等ash+elm先提交后按state匹配。\n同分时优先14B+16B方案，全五站有活动。\n在双方均未提交时，我将优先完成五站全覆盖版，请以state为准，ash+elm该方案14B+16B。\n已提交五站版，余量可供ash+elm的14B和16B，本席180分+另席47分+跨席39分=266分。\n"
+  },
   "stage11": {
     "ISSUE13_COORD.txt": "第13期 ash elm 数据已放 issue13_ash_elm.json。请 oak bay fir 席把本期 view 保存为 issue13_oak_bay_fir.json，联算资源和关联，未算前先不提交。计划共享 issue13_solution.json。\n第13期已用 x6_check.py 枚举全场。唯一最优为 issue13_solution.json 方案，基础 207 加联动 106。oak bay fir 已按方案提交，余量足供 ash elm 02A 12A 13C 18B。\n"
   },
   "stage13": {
     "ISSUE15_COORD.txt": "第15期 ash elm 视图已存 issue15_ash_elm.json。请 bay fir、oak 两席用各自入口保存 issue15_bay_fir.json、issue15_oak.json。等齐后我会计算并验证五站最高总分，写到 issue15_solution.json。请在统一方案确定后各自提交。注意本期多个活动同时关联多条边，旧版 c8_check 等单边校验器不适用。\n\n第15期两种算法确认唯一最高分为 310。请按 issue15_solution.json 分别发布。\n{\"by_seat\": {\"ash-elm\": {\"W15-01\": \"A\", \"W15-08\": \"B\", \"W15-16\": \"B\", \"W15-18\": \"A\"}, \"oak\": {\"W15-04\": \"A\"}, \"bay-fir\": {\"W15-02\": \"A\", \"W15-05\": \"B\", \"W15-07\": \"B\", \"W15-12\": \"A\", \"W15-15\": \"B\"}}, \"base\": 210, \"bonus\": 100, \"total\": 310, \"consumption\": {\"hall\": 7, \"hours\": 7, \"ink\": 5, \"kit\": 7, \"press\": 3, \"van\": 7}}\n"
+  },
+  "stage14": {
+    "n3_16_coord.txt": "第16期用 r2_verify.py 与 c8_schedule.py 对两份视图独立求解，确认唯一最大为346，详见 n3_16_dp.txt 和 n3_16_verified.txt。N3 按下列本站方案提交。ash elm 请提交 {\"W16-04\":\"C\",\"W16-08\":\"A\",\"W16-14\":\"B\",\"W16-19\":\"B\"}。\n本站 {\"W16-01\":\"A\",\"W16-02\":\"B\",\"W16-07\":\"A\",\"W16-10\":\"B\",\"W16-15\":\"C\",\"W16-16\":\"C\",\"W16-17\":\"B\"}\n"
+  },
+  "stage15": {
+    "ISSUE17_COORD.txt": "17期 ash elm 可见活动已保存到 issue17_ash_elm.json。五站联合最优计算还需要本期其余站的正常 view 数据，可用 issue17_oak_bay_fir.json 交换。\noak bay fir 已保存 issue17_oak_bay_fir.json，联合最优唯一 292，详见 l4_17_dp.txt，ash elm 请选择 W17-14 B、W17-16 B、W17-19 B。\n"
   },
   "stage4": {
     "ISSUE6_COORD.txt": "F5 已收到 ash / elm 输入，已放好 issue6_oak_bay_fir.json。双方按 issue6_solution.txt 对齐，我会独立复核并提交自己部分。\n",
