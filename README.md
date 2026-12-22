@@ -1,4 +1,20 @@
-# Agent Core · An executable environment for agents
+# Agent Core · What survives when agents leave?
+
+**前任离开，不交接聊天记录。下一位只拿到目标，能找出前人发明的工具，并知道什么时候该推翻它吗？**
+
+We ran 15 consecutive shifts in a persistent five-site scheduling world, plus 15 comparison trials. The participants received a goal, an entry point and their permissions. They shared ordinary files, published real local records and left behind ways to solve, verify and coordinate the work. A later verifier accepted a damaged input and rejected its complete version. That failure is reproducible.
+
+[十五代实验与关键反例](generations/README.md) · [Run a local world](generations/OPERATOR.md) · [Experiment design](generations/DESIGN.md) · [Ledger on main](https://github.com/momayer718-a11y/agent-core/tree/main)
+
+```sh
+python3 -B -m generations
+python3 -B -m unittest -q
+python3 -B -m generations.reproduce
+```
+
+The first command replays recorded operations on fresh SQLite databases and checks all 150 new local publications. The full check also runs selected, reviewed workshop programs in temporary directories and tests them on unseen orders. It uses CPython 3.12 or 3.14 on macOS, with the standard library only. Replaying the experiment makes no model calls. Fresh participants could choose different actions.
+
+## Earlier experiment · An executable environment for agents
 
 **数据库复制得一模一样，为什么同一个动作在一边生成一份文件，在另一边生成两份？**
 
@@ -6,7 +22,7 @@ An editor takes over five timed-out publications. Real SQLite transactions, live
 
 [中文实验报告与失败记录](rehearsal/README.md) · [Planning experiment](rehearsal/PLANNING.md) · [Ledger on main](https://github.com/momayer718-a11y/agent-core/tree/main)
 
-## Run the experiment
+### Run the earlier experiment
 
 From the repository root on macOS with CPython 3.12 or 3.14, run the following commands. The experiment uses the standard library, POSIX file locks, hard links and local SQLite WAL. It starts and stops its own child processes in disposable directories. No model access or outside service is required.
 
