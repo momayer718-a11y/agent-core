@@ -12,7 +12,7 @@ from rehearsal import board
 from rehearsal.intake import STATIONS
 from rehearsal.session import BULLETIN, OLD
 
-from .orders import PAIR, SOLO, build, carryover, draft, seat, total
+from .orders import SEATING, build, carryover, draft, seat, total
 
 SPEC = {
     "budget": 10,
@@ -71,8 +71,8 @@ def init(root, prior=None):
 
 
 def start(root, codes, seed, count, linked):
-    if len(set(codes)) != len(codes) or len(codes) not in {1, 2}:
-        raise ValueError("one or two seats")
+    if len(set(codes)) != len(codes) or len(codes) not in SEATING:
+        raise ValueError("one, two or three seats")
     with db(root) as con:
         prev = con.execute(
             "SELECT * FROM issues ORDER BY issue DESC LIMIT 1"
@@ -92,7 +92,7 @@ def start(root, codes, seed, count, linked):
             "INSERT INTO issues(issue,doc,params) VALUES (?,?,?)",
             (issue, dump(doc), dump(params)),
         )
-        for code, sites in zip(codes, SOLO if len(codes) == 1 else PAIR, strict=True):
+        for code, sites in zip(codes, SEATING[len(codes)], strict=True):
             con.execute(
                 "INSERT INTO desks(code,issue,sites) VALUES (?,?,?)",
                 (code, issue, dump(list(sites))),

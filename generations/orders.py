@@ -9,6 +9,8 @@ GOAL = "让五个站本期实际开办活动的合计收益尽可能高，完成
 RESOURCES = ("hall", "ink", "van", "kit", "hours", "press")
 SOLO = (STATIONS,)
 PAIR = (("ash", "elm"), ("oak", "bay", "fir"))
+TRIO = (("ash", "elm"), ("bay", "fir"), ("oak",))
+SEATING = {1: SOLO, 2: PAIR, 3: TRIO}
 
 
 def build(seed, count, carry, *, linked=False, version=3):
