@@ -200,6 +200,24 @@ def evaluate(world, offers):
     }
 
 
+def outside():
+    """A seventh quote whose first observation cannot expose the omitted row."""
+    w = paths.twins()[1]
+    old = evaluate(w, PIVOT)
+    missed = (7, 1, 1, 11)
+    table = quote_proof.labels(w, PIVOT + (missed,))
+    predicted = old["tree"]["branches"]["7"]["cancel"]
+    return {
+        "outside": missed,
+        "prior_step": predicted,
+        "truth": table[missed],
+        "old_tree_still_valid": quote_proof.check_tree(
+            w.goal.items, table, {"tree": old["tree"], "worst": old["adaptive"]}
+        ),
+        "updated": evaluate(w, PIVOT + (missed,)),
+    }
+
+
 def study():
     counts = Counter()
     for w, offers in scenes(240, 49271):
@@ -213,6 +231,7 @@ def study():
     red, blue = paths.twins()
     return {
         "fresh": counts,
+        "unlisted_offer": outside(),
         "observed_four": evaluate(red, FOUR),
         "observed_six": [evaluate(w, SIX) for w in (red, blue)],
         "selected_witness": demo(),
