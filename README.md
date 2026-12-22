@@ -1,4 +1,29 @@
-# Agent Core
+# Agent Core · An executable environment for agents
+
+**数据库复制得一模一样，为什么同一个动作在一边生成一份文件，在另一边生成两份？**
+
+An editor takes over five timed-out publications. Real SQLite transactions, live processes and independent readers determine what happens next. A second author receives only the resulting files and uses them to make a staffing decision. A deliberately stale delivery exposes the difference between a consistent answer and the requested result.
+
+[中文实验报告与失败记录](rehearsal/README.md) · [Planning experiment](rehearsal/PLANNING.md) · [Ledger on main](https://github.com/momayer718-a11y/agent-core/tree/main)
+
+## Run the experiment
+
+From the repository root on macOS with CPython 3.12 or 3.14, run the following commands. The experiment uses the standard library, POSIX file locks, hard links and local SQLite WAL. It starts and stops its own child processes in disposable directories. No model access or outside service is required.
+
+```sh
+python3 -B -m rehearsal
+python3 -B -m rehearsal.reproduce
+python3 -B -m unittest -q
+```
+
+- [Two copies, different futures](rehearsal/forks.py) — a live writer survives outside a database backup.
+- [A fresh operator](rehearsal/GOAL.md) — the operator saw ordinary commands and a delivery goal. [Recorded observations](rehearsal/pilot.json) can be replayed against fresh processes.
+- [A later counterexample](rehearsal/issuance.py) — checking for a writer too early can miss a request. Test a single-use grant at the destination.
+- [Two independent roles](rehearsal/chain.py) — five identical but outdated bulletins pass a downstream check. Bind current deliveries to the original work orders and reconcile them.
+
+The experiment uses synthetic scenarios and costs with actual local file and database operations. The research assumes trusted programs on one machine and makes no transfers to production. The execution ledger below is unchanged.
+
+## Execution ledger
 
 A small SQLite execution ledger for AI agents. Keep progress, work ownership
 and spending outside the model's conversation history. Python standard library
