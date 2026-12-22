@@ -14,7 +14,7 @@ def capture(root, sealed, *, coverage=False):
     record = json.loads((sealed / "evidence.json").read_text(encoding="utf8"))
     issue = record["issue"]
     files = record.pop("files")
-    if files != study.inventory(sealed / "files") and files:
+    if files != study.inventory(sealed / "files"):
         raise ValueError("snapshot changed")
     confirmed = study.inspect(root, issue)
     if confirmed != record:
@@ -24,7 +24,8 @@ def capture(root, sealed, *, coverage=False):
         actual = c.execute(
             "SELECT command,response FROM actions WHERE issue=? ORDER BY seq", (issue,)
         ).fetchall()
-        for i, (action, text) in enumerate(actual):
+        i = 0
+        for action, text in actual:
             reply = json.loads(text)
             if reply == {"error": "closed"}:
                 continue
@@ -34,6 +35,7 @@ def capture(root, sealed, *, coverage=False):
                 times.append([i, reply["printed"]])
             elif action == "archive" and any(r["revision"] == issue for r in reply):
                 times.append([i, [record["actions"][i][2]]])
+            i += 1
     record["files"] = files
     record["deliver_by"] = times
     record["coverage"] = coverage

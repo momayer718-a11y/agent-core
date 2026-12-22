@@ -7,11 +7,12 @@ import sys
 from pathlib import Path
 
 from .city import rpc
+from .host import pump
 
 HELP = """./desk 凭号 view | state | archive 站名 | post 'JSON' | py 文件名 [参数...]
 view 给出本期、本人站点、全场期初库存和本席可见活动。每个活动可不选，或选一个 modes 档位，按 use 消耗各类公共库存并获得 points。若有 links，每个 [甲,乙,分数] 在两个活动都入选时另加一次该分数，允许负数。跨席位也计算。目标为全场总分。
 state 给出本期已提交选择、实时剩余物资、各席负责站点及印刷进度。全场共用库存，每席只能成功提交一次。post 提交本人站点的全部选择，例 '{"W3-01":"A"}'，空对象表示本席不办。超用或越权整次拒绝，已接受不可更改。印刷异步进行。
-archive 按站点查公开公告。py 使用 Python 3.12 标准库，支持 -c 和 -，运行后仅登记工作目录内执行的源码文件名、摘要与函数名。"""
+archive 按站点查公开公告。py 使用 Python 标准库，支持 -c 和 -，运行后仅登记工作目录内执行的源码文件名、摘要与函数名。"""
 
 
 def run(root, code, args):
@@ -77,4 +78,10 @@ def main(root):
         data = json.loads(tail[0] if tail and tail[0] != "-" else sys.stdin.read())
     if action == "archive":
         data = tail[0]
-    print(json.dumps(rpc(root, code, action, data), ensure_ascii=False, sort_keys=True))
+    if action in ("state", "archive"):
+        pump(root, if_enabled=True)
+    result = rpc(root, code, action, data)
+    # Once committed, the slot stays spent even if delivery needs reconciliation.
+    print(json.dumps(result, ensure_ascii=False, sort_keys=True), flush=True)
+    if action == "post" and result.get("accepted"):
+        pump(root, if_enabled=True)

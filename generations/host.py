@@ -30,9 +30,36 @@ main(Path(__file__).resolve().parents[1])
     launcher.chmod(0o500)
 
 
+def demand(root, enabled):
+    """Switch a quiescent world. No background job or recurring model call."""
+    with (root / "operator.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        marker = root / "on-demand"
+        if enabled:
+            marker.touch()
+        else:
+            marker.unlink(missing_ok=True)
+
+
+def pump(root, *, if_enabled=False):
+    """One live caller drains all pending publications, including interrupted ones."""
+    if if_enabled and not (root / "on-demand").is_file():
+        return 0
+    with (root / "operator.lock").open("a") as lock:
+        fcntl.flock(
+            lock, fcntl.LOCK_EX if if_enabled else fcntl.LOCK_EX | fcntl.LOCK_NB
+        )
+        n = 0
+        while city.drain(root):
+            n += 1
+        return n
+
+
 def serve(root):
     with (root / "operator.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        if (root / "on-demand").is_file():
+            raise ValueError("choose manual mode before starting a press")
         print("local press open", flush=True)
         while True:
             if city.drain(root):
@@ -46,6 +73,7 @@ def serve(root):
 def observe(root):
     with city.db(root) as db:
         return {
+            "mode": "on-demand" if (root / "on-demand").exists() else "manual",
             "issues": [
                 dict(row)
                 for row in db.execute("SELECT issue,closed FROM issues ORDER BY issue")
@@ -70,7 +98,19 @@ def main():
     ap.add_argument("root", type=Path)
     ap.add_argument(
         "command",
-        choices=("init", "start", "serve", "close", "stop", "status", "install"),
+        choices=(
+            "init",
+            "start",
+            "serve",
+            "close",
+            "stop",
+            "status",
+            "install",
+            "demand",
+            "manual",
+            "drain",
+            "verify",
+        ),
     )
     ap.add_argument("--prior", type=Path)
     ap.add_argument("--seats", nargs="+")
@@ -79,10 +119,32 @@ def main():
     ap.add_argument("--linked", action="store_true")
     args = ap.parse_args()
     root = args.root.resolve()
+    if args.command != "init" and not (root / "world.sqlite").is_file():
+        ap.error("no world at this path")
     if args.command == "init":
         city.init(root, args.prior)
         install(root)
+    if args.command == "verify":
+        from .study import inspect
+
+        report = observe(root)
+        results = [inspect(root, r["issue"]) for r in report["issues"] if r["closed"]]
+        print(
+            json.dumps(
+                {
+                    "verified": [r["issue"] for r in results],
+                    "open": [r["issue"] for r in report["issues"] if not r["closed"]],
+                    "printed": sum(len(r["editions"]) for r in results),
+                }
+            )
+        )
+    if args.command in ("demand", "manual"):
+        demand(root, args.command == "demand")
+    if args.command == "drain":
+        print("printed", pump(root))
     if args.command == "start":
+        if not args.seats or args.count is None or args.seed is None:
+            ap.error("start needs --seats, --count and --seed")
         doc = city.start(root, args.seats, args.seed, args.count, args.linked)
         print(doc["issue"], doc["stock"])
     if args.command == "serve":

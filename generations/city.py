@@ -71,6 +71,10 @@ def init(root, prior=None):
 
 
 def start(root, codes, seed, count, linked):
+    if type(seed) is not int or type(count) is not int or count < 1:
+        raise ValueError("expected a seed and positive order count")
+    if not codes or any(type(code) is not str or not code.strip() for code in codes):
+        raise ValueError("missing seat")
     if len(set(codes)) != len(codes) or len(codes) not in SEATING:
         raise ValueError("one, two or three seats")
     with db(root) as con:
@@ -99,8 +103,11 @@ def start(root, codes, seed, count, linked):
             )
         ledger = Store(root)
         name = f"day-{issue}"
-        if ledger.create(name, SPEC):
+        ledger.create(name, SPEC)
+        if ledger.get(name)["state"] == "planned":
             ledger.change(name, "start")
+        if ledger.get(name)["state"] != "running":
+            raise ValueError("existing ledger unavailable")
     return doc
 
 
@@ -186,20 +193,35 @@ def rpc(root, code, command, data):
         return result
 
 
-def deliver(root, issue, site, body):
-    """Publish to one real board. Recover a completed effect before attempting a retry."""
-    ledger = Store(root)
-    day = f"day-{issue}"
-    request = {
+def resume_timeout(ledger, day):
+    status = ledger.get(day)
+    if (
+        status["state"] == "paused"
+        and status["reason"] == "timeout"
+        and not ledger.pending(day)
+    ):
+        ledger.change(day, "resume")
+
+
+def print_request(issue, site, body):
+    return {
         "stage": "print",
         "slot": site,
         "revision": issue,
         "page": 0,
         "body": body,
     }
+
+
+def deliver(root, issue, site, body):
+    """Publish to one real board. Recover a completed effect before attempting a retry."""
+    ledger = Store(root)
+    day = f"day-{issue}"
+    request = print_request(issue, site, body)
     msg = board.packet("issue", issue, body)
     path = root / site
     ledger.sweep(day)
+    resume_timeout(ledger, day)
     pending = [r for r in ledger.pending(day) if r["slot"] == site]
     if pending:
         record = pending[0]
@@ -220,6 +242,8 @@ def deliver(root, issue, site, body):
     if len(rows) != 1 or rows[0] != {"serial": rows[0]["serial"], **msg}:
         raise ValueError("publication mismatch")
     out = path / f"edition-{issue}"
+    if out.is_symlink():
+        raise ValueError("invalid edition path")
     if not out.exists():
         scratch = path / f"staging-{issue}"
         if scratch.exists():
@@ -229,6 +253,8 @@ def deliver(root, issue, site, body):
     copies = list(out.iterdir())
     if (
         len(copies) != 1
+        or copies[0].is_symlink()
+        or not copies[0].is_file()
         or copies[0].name != str(rows[0]["serial"]) + ".txt"
         or copies[0].read_bytes() != body.encode("utf-8")
     ):
@@ -254,16 +280,29 @@ def deliver(root, issue, site, body):
             if r["attempt"] == attempt
         )
         ledger.settle(day, attempt, payload, reconcile=unknown)
+        resume_timeout(ledger, day)
     return bound
 
 
 def drain(root, *, site=None):
     with db(root) as con:
-        row = con.execute(
-            "SELECT * FROM spool WHERE receipt IS NULL AND (? IS NULL OR site=?) ORDER BY issue,site LIMIT 1",
-            (site, site),
-        ).fetchone()
-    if not row:
+        ready = con.execute(
+            "SELECT * FROM spool WHERE receipt IS NULL ORDER BY issue,site"
+        ).fetchall()
+    if not ready:
+        return False
+    pending = Store(root).pending(f"day-{ready[0]['issue']}")
+    if pending:
+        # An interrupted last attempt must settle before another claim,
+        # even if a second desk later queued a site that sorts earlier.
+        active = pending[0]["slot"]
+        if site is not None and site != active:
+            raise ValueError("unreconciled print")
+        site = active
+    row = next((r for r in ready if site is None or site == r["site"]), None)
+    if row is None:
+        if pending:
+            raise ValueError("missing queued print")
         return False
     bound = deliver(root, row["issue"], row["site"], row["body"])
     with db(root) as con:
@@ -284,8 +323,7 @@ def close(root):
             raise ValueError("still incomplete")
         name = f"day-{issue}"
         ledger = Store(root)
-        if ledger.get(name)["state"] == "paused" and not ledger.pending(name):
-            ledger.change(name, "resume")
+        resume_timeout(ledger, name)
         if ledger.get(name)["state"] == "running":
             ledger.change(name, "finish")
         if ledger.get(name)["state"] != "finished":

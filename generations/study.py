@@ -29,10 +29,54 @@ def inventory(floor):
     return paths
 
 
+def check_print_ledger(root, issue, bodies, received):
+    store = Store(root)
+    day = f"day-{issue}"
+    ledger = store.get(day)
+    if (ledger["state"], ledger["held"], ledger["used"]) != (
+        "finished",
+        0,
+        5,
+    ) or ledger["spec"] != city.SPEC:
+        raise ValueError("ledger")
+    with store.tx() as con:
+        calls = con.execute("SELECT * FROM calls WHERE batch=?", (day,)).fetchall()
+    if len(calls) != len(STATIONS) or {c["slot"] for c in calls} != set(STATIONS):
+        raise ValueError("print attempts differ")
+    for row in calls:
+        site = row["slot"]
+        request = city.print_request(issue, site, bodies[site])
+        expected = {
+            "attempt": row["attempt"],
+            "input": sha(request),
+            "model": "local",
+            "cost": 1,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "output": received[site],
+        }
+        if (
+            row["request"] != dump(request)
+            or row["digest"] != sha(request)
+            or row["receipt"] != dump({"body": expected, "digest": sha(expected)})
+            or (
+                row["rev"],
+                row["page"],
+                row["stage"],
+                row["role"],
+                row["reserve"],
+                row["model"],
+                row["state"],
+            )
+            != (issue, 0, "print", "local_press", 2, "local", "done")
+        ):
+            raise ValueError("unbound ledger receipt")
+
+
 def inspect(root, issue):
     with city.db(root) as con:
         row = con.execute("SELECT * FROM issues WHERE issue=?", (issue,)).fetchone()
-        if not row["closed"]:
+        if row is None or not row["closed"]:
             raise ValueError("not sealed")
         params = json.loads(row["params"])
         doc = json.loads(row["doc"])
@@ -51,6 +95,10 @@ def inspect(root, issue):
             if reply == {"error": "closed"}:
                 continue
             actions.append([actor, cmd, args, sha(reply)])
+        bodies = {
+            s["site"]: s["body"]
+            for s in con.execute("SELECT * FROM spool WHERE issue=?", (issue,))
+        }
         received = {
             s["site"]: json.loads(s["receipt"])
             for s in con.execute("SELECT * FROM spool WHERE issue=?", (issue,))
@@ -68,7 +116,9 @@ def inspect(root, issue):
         post = item[issue - 1]
         docs = list((root / site / f"edition-{issue}").iterdir())
         if (
-            len(docs) != 1
+            bodies[site] != expected
+            or (root / site / f"edition-{issue}").is_symlink()
+            or len(docs) != 1
             or not docs[0].is_file()
             or docs[0].is_symlink()
             or docs[0].name != f"{post['serial']}.txt"
@@ -84,9 +134,7 @@ def inspect(root, issue):
         ):
             raise ValueError("receipt or file mismatch")
         traces[site] = sha(post)
-    ledger = Store(root).get(f"day-{issue}")
-    if (ledger["state"], ledger["held"], ledger["used"]) != ("finished", 0, 5):
-        raise ValueError("ledger")
+    check_print_ledger(root, issue, bodies, received)
     score, left = total(doc, plan)
     return {
         "issue": issue,
