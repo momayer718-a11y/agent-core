@@ -34,17 +34,23 @@ def schedules(count=72, seed=45027):
 
 
 def score(world):
-    g = world.goal
+    # Ground truth never calls world.read, a single-tour solver or the verifier.
+    def capacity(removed):
+        return sum(all(removed & e for e in rules) for rules in world.edges)
+
+    return _enumerate(world.goal, capacity)
+
+
+def _enumerate(g, capacity_for):
     upper = len(g.venues)
     options = [i for i in range(len(g.items)) if not g.protected >> i & 1]
-    if len(options) > 8 or upper > 5:
+    if len(g.items) > 10 or len(options) > 8 or upper > 5:
         raise ValueError("small exhaustive referee only")
     feasible = {}
     for removed in range(g.full + 1):
         if g.protected & removed:
             continue
-        # This implementation never calls world.read or a single-tour solver.
-        count = sum(all(removed & e for e in obstacles) for obstacles in world.edges)
+        count = capacity_for(removed)
         cast = tuple(sorted(x for i, x in enumerate(g.items) if removed >> i & 1))
         price = sum(x for i, x in enumerate(g.values) if removed >> i & 1)
         feasible[removed] = (count, price, cast)
@@ -97,3 +103,48 @@ def score(world):
     if winner is None:
         raise AssertionError("maximum feasible prefix must have a constant schedule")
     return answer
+
+
+def bounds(g, rows):
+    """Capacity at both extremes of all compatible monotone completions."""
+    if len(g.items) > 10 or len(g.venues) > 5 or (g.full ^ g.protected).bit_count() > 8:
+        raise OverflowError("exhaustive verifier limit")
+    yes = {v: {0} for v in g.venues}
+    no = {v: set() for v in g.venues}
+    for v, mask, conflict in rows:
+        if (
+            v not in no
+            or type(mask) is not int
+            or not 0 <= mask <= g.full
+            or type(conflict) is not bool
+        ):
+            raise ValueError("invalid receipt")
+        (no if conflict else yes)[v].add(mask)
+    if any(bad & good == bad for v in g.venues for good in yes[v] for bad in no[v]):
+        return None
+
+    def low(removed):
+        keep = g.full ^ removed
+        return sum(any(x & keep == keep for x in vs) for vs in yes.values())
+
+    def high(removed):
+        keep = g.full ^ removed
+        return sum(not any(x & keep == x for x in vs) for vs in no.values())
+
+    return _enumerate(g, low), _enumerate(g, high)
+
+
+def judge(g, rows, answer, *, monotone=True):
+    from agent_core import dump
+
+    if not monotone:
+        return "unsupported"
+    try:
+        ends = bounds(g, rows)
+    except OverflowError:
+        return "limit"
+    if ends is None:
+        return "inconsistent"
+    if ends[0] != ends[1]:
+        return "unknown"
+    return "proved" if dump(ends[0]) == dump(answer) else "wrong"
