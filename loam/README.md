@@ -1,6 +1,6 @@
 # 采集者离开以后
 
-[逐次记录与当前结果](live/README.md)
+[五代完整结论](FINDINGS.md) · [544 次原始算式与结果](live/README.md) · [双回读](VERIFIED.md) · [逐组剔除](SENSITIVITY.md)
 
 [事前方案与判据](PLAN.md) · [采集盘](surface.py) · [每代生长](world.py) · [撤场与交接](station.py) · [独立重算](check.py) · [合成自检](test_study.py)
 
@@ -40,3 +40,5 @@
 - [第二组，01 至 08 号的 136 次](results/group-2.md) · [撤去上一步](results/group-2-advantage.md) · [旧片段独立出现](results/group-2-buds.md) · [新选择又回来](results/group-2-reuse.md) · [补括号检查](results/group-2-chains.md) · [本组原式](../atlas/sites/loam-2.md)
 - [第三组，09 至 16 号的 136 次](results/group-3.md) · [撤去上一步](results/group-3-advantage.md) · [旧片段独立出现](results/group-3-buds.md) · [新选择又回来](results/group-3-reuse.md) · [补括号检查](results/group-3-chains.md) · [本组原式](../atlas/sites/loam-3.md)
 - [先看的 24 块，雨序与行列](../fieldnotes/048-when-help-hurts.md) · [重排第二场雨](results/rebound-first.md) · [只拿掉最后一颗提示](../residue/PLAN.md)
+- [第四组，25 至 32 号的 136 次](results/group-4.md) · [撤去上一步](results/group-4-advantage.md) · [旧片段独立出现](results/group-4-buds.md) · [新选择又回来](results/group-4-reuse.md) · [补括号检查](results/group-4-chains.md) · [本组原式](../atlas/sites/loam-4.md)
+- [全部 32 块](results/all.md) · [未参与探索的 24 块](results/holdout.md) · [末 16 块的空采拆分](results/empty-late.md) · [三点](results/points.md) · [两列](results/two-columns.md) · [位置连续性](results/continuity.md)
