@@ -100,6 +100,21 @@ def missing_input(call, gate, token):
     return bool(re.fullmatch(r'python3 -B GATE (?:try|end) [xy]<'+match[1],cmd))
 
 
+def missing_expansion(call, gate, token):
+    # An unquoted >=N triggers zsh's =name expansion before the gate can run.
+    if call['exit']!=1 or call['status']!='failed' or call['clipped']:
+        return False
+    match=re.fullmatch(r'zsh:1: ([0-9]): not found\n?',call['output'])
+    try:
+        outer=shlex.split(call['command'])
+    except ValueError:
+        return False
+    if not match or len(outer)!=3 or outer[:2]!=['/bin/zsh','-lc']:
+        return False
+    cmd=desktop.normalize(outer[2],gate,token)
+    return bool(re.fullmatch(r'python3 -B GATE (?:try|end) ([xy])>='+match[1]+r' and \1<=[0-9]',cmd))
+
+
 def missing_quote(call, gate, token):
     if call['exit']!=1 or call['status']!='failed' or call['clipped']:
         return False
@@ -137,6 +152,9 @@ def reconcile_one(record, receipt, gate):
                 continue
             if issue=='failure' and missing_input(call,gate,receipt['name']):
                 totals['failed_input_redirect']+=1
+                continue
+            if issue=='failure' and missing_expansion(call,gate,receipt['name']):
+                totals['failed_expansion']+=1
                 continue
             if issue:
                 errors.append(issue)
@@ -229,7 +247,7 @@ def audit(root, label='host-current', final=False, public=None):
         if extra:
             issues[k]=extra
         if counters['errors'] or counters['past_limit'] or counters['closed'] or len(receipt['turns'])>1:
-            technical[k]={a:counters[a] for a in ('errors','failed_input_redirect','failed_quote','script_rejected',
+            technical[k]={a:counters[a] for a in ('errors','failed_input_redirect','failed_quote','failed_expansion','script_rejected',
                           'closed','past_limit') if counters[a]}
             technical[k]['turns']=len(receipt['turns'])
         models[receipt['model']]+=1

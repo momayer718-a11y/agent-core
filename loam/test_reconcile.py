@@ -1,5 +1,5 @@
 import unittest
-from .reconcile import missing_input, missing_quote, reconcile_one
+from .reconcile import missing_expansion, missing_input, missing_quote, reconcile_one
 
 
 class Reconciliation(unittest.TestCase):
@@ -13,6 +13,16 @@ class Reconciliation(unittest.TestCase):
         self.assertFalse(missing_input(call,'/gate','wrong'))
         for cmd in ('try x<3','try x>5','end x<5 && other','see <5','try x<file'):
             self.assertFalse(missing_input(self.event(cmd,call['output'],'failed'),'/gate','unit'))
+
+    def test_numeric_expansion_tightly_limited(self):
+        cmd='end y>=3 and y<=7'
+        call=self.event(cmd,'zsh:1: 3 not found\n','failed')
+        self.assertTrue(missing_expansion(call,'/gate','unit'))
+        for bad in ('end y>=5 and y<=7','end x>=3 and y<=7',cmd+'; who','try x>3'):
+            self.assertFalse(missing_expansion(self.event(bad,call['output'],'failed'),'/gate','unit'))
+        self.assertFalse(missing_expansion(call,'/gate','other'))
+        call['clipped']=True
+        self.assertFalse(missing_expansion(call,'/gate','unit'))
 
     def test_quote_restricted_to_arithmetic_entry(self):
         import shlex
