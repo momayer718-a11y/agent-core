@@ -61,13 +61,24 @@ def check_tree(tag):
     return [(r['info']['seq'],k) for k,r in sorted(book.replay().items(),key=lambda pair:pair[1]['info']['seq'])]
 
 
+def check_stage(counts):
+    require(counts=={'loam':544,'canopy':144,'silt':0,'residue':0},
+            'this is not the 688-visit checkpoint')
+
+
 if __name__=='__main__':
     p=argparse.ArgumentParser()
-    p.add_argument('--complete',action='store_true')
+    scope=p.add_mutually_exclusive_group()
+    scope.add_argument('--complete',action='store_true')
+    scope.add_argument('--stage-688',action='store_true')
     p.add_argument('--replay',action='store_true')
     args=p.parse_args()
+    counts={}
     for name in STUDIES:
         visits=verify(name,exact=args.complete)
+        counts[name]=len(visits)
         if args.replay:
             require(check_tree(name)==[(n,k) for n,k,_ in visits],'different visit sequence')
         print(name,len(visits),'visit commits, last',visits[-1][2][:12] if visits else 'pending')
+    if args.stage_688:
+        check_stage(counts)

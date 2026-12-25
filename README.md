@@ -20,7 +20,7 @@
 - [抛物线补了三颗果子](fieldnotes/049-parabola.md)。删掉一处，四条路都看不出差别。[下一位只把一点单独写了出来](fieldnotes/051-one-of-three.md)。
 - [两条余数条件](fieldnotes/050-two-columns.md)都改变了地面，其中一条与新条件组合起来又出现。
 
-**再改三个条件**。[把斜纹整片平移或拆分](canopy/README.md) · [让下一位继续改变现场，再清零一次](silt/README.md) · [只拿掉一条线上最后一个提示](residue/README.md)。各项的分发和结果分别记录，合成自检不算实访。
+本阶段继续完成[斜纹的六路对照](canopy/README.md)后收束。[再清零一次](silt/README.md)和[只拿掉一条线上最后一个提示](residue/README.md)仅保留方案，两组均未启动。[阶段边界与核查方法](fieldnotes/074-close-scope.md)。
 
 ## 从第 22 块地读起
 
