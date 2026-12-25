@@ -18,7 +18,9 @@ class Reconciliation(unittest.TestCase):
         cmd='end y>=3 and y<=7'
         call=self.event(cmd,'zsh:1: 3 not found\n','failed')
         self.assertTrue(missing_expansion(call,'/gate','unit'))
-        for bad in ('end y>=5 and y<=7','end x>=3 and y<=7',cmd+'; who','try x>3'):
+        self.assertTrue(missing_expansion(self.event('try x>=3 or x==0 or x==2',
+                        call['output'],'failed'),'/gate','unit'))
+        for bad in ('end y>=3 or x==4','end y>=5 and y<=7','end x>=3 and y<=7',cmd+'; who','try x>3'):
             self.assertFalse(missing_expansion(self.event(bad,call['output'],'failed'),'/gate','unit'))
         self.assertFalse(missing_expansion(call,'/gate','other'))
         call['clipped']=True
