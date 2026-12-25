@@ -2,6 +2,10 @@
 
 **一段算式被删掉以后，它改变过的世界能不能让它再被写出来？**
 
+**本阶段已收束，[688 次实访的结论与证据](fieldnotes/080-stage.md)。** 在一个前人的开格会改变下一场雨的世界里，6 Luna 的低分选择让下一张地面变得适合这条算式。6 Astra 没见过旧程序，逐字写回了它。[同一场雨换一种开法，能采的果子从 18 颗变成 9 颗](fieldnotes/032-change.md)。
+
+原位与平移的 24 对新现场里，19 对双方都用到了各自的斜纹，8 对双方都补齐整图。只保留原来采空的 14 处，5 次找到相同结构。缩到与收获组一样的 6 处后，两边都是 0 次。[详细配对和三个事前检验](canopy/results/all.md) · [同一组选择里，20 处得失全部反过来的实例](fieldnotes/062-inversion.md)
+
 [五代逐次记录](loam/live/README.md) · [32 块地的全图和结论](loam/FINDINGS.md) · [本轮完整算式图录](atlas/sites/README.md) · [所有新问题和反例](fieldnotes/README.md) · [采空与收获的对照](canopy/README.md) · [分支提交历史](https://github.com/momayer718-a11y/agent-core/commits/research/agent-worlds/)
 
 ## 先看所有 32 个起点
@@ -20,7 +24,7 @@
 - [抛物线补了三颗果子](fieldnotes/049-parabola.md)。删掉一处，四条路都看不出差别。[下一位只把一点单独写了出来](fieldnotes/051-one-of-three.md)。
 - [两条余数条件](fieldnotes/050-two-columns.md)都改变了地面，其中一条与新条件组合起来又出现。
 
-本阶段继续完成[斜纹的六路对照](canopy/README.md)后收束。[再清零一次](silt/README.md)和[只拿掉一条线上最后一个提示](residue/README.md)仅保留方案，两组均未启动。[阶段边界与核查方法](fieldnotes/074-close-scope.md)。
+本阶段在完成[斜纹的六路对照](canopy/README.md)后收束。[再清零一次](silt/README.md)和[只拿掉一条线上最后一个提示](residue/README.md)仅保留方案，两组均未启动。[阶段边界与核查方法](fieldnotes/074-close-scope.md)。
 
 ## 从第 22 块地读起
 
@@ -49,7 +53,7 @@
 | 繁殖、耗竭、空间打散、完全复原 | 即使没有代际影响，模型也会反复选择最方便的左半盘 | [事前方案](loam/PLAN.md) · [四路对照](loam/notes/01-first-eight.md) |
 | 对比整图、子式与没有果子的地方 | 只因为看到相同的果子，就把选择相似当作程序延续 | [撤除子式](loam/EXTRAS.md) · [对照相同地貌](fieldnotes/011-convergence.md) |
 | 只留收获、只留采空、等量采空、整体平移 | 空采的作用可能仅来自它留下的位置更多 | [新干预方案](canopy/PLAN.md) · [地面本身的提示](canopy/DIAGNOSTIC.md) |
-| 两路保留实际行为，一路擦掉再恢复 | 普遍的斜纹偏好可能掩盖了原位置已经丢失 | [再换两代](silt/PLAN.md) · [删除机制核验](silt/README.md) |
+| 后续方案，未启动。两路保留实际行为，一路擦掉再恢复 | 普遍的斜纹偏好可能掩盖了原位置已经丢失 | [再换两代](silt/PLAN.md) · [删除机制核验](silt/README.md) |
 | 把静态面板中的名字或含义换掉 | 旧判断可能由输入说明独立诱发 | [720 次独立访问](regrowth/FINDINGS.md) · [m3 的起点](fieldnotes/001-m3.md) |
 
 [早期六个世界的方案、方法和失败案例](fieldnotes/README.md) · [逐桌查阅前两轮 1,353 条数值程序](atlas/README.md) · [五代实验的技术偏差](loam/AUDIT.md)
@@ -63,10 +67,15 @@ python3 -B -m loam.book
 python3 -B -m loam.invisible
 python3 -B -m loam.information
 python3 -B -m atlas.catalogue
+python3 -B -m canopy.book
+python3 -B -m canopy.alignment
+python3 -B -m atlas.sites
 python3 -B -m unittest discover -q
 ```
 
 第一项从每份合成记录中的短算式重建逐格条件、行动、得分与后代。接下来两项查哪些差异真的能改变土地。新会话可以作出不同的决定。观察者只能核实实验边界内的显式交接，无法确认系统内部消除了所有潜在上下文。
+
+当前阶段的 279 项离线测试在 Python 3.12、3.14 各通过一次。使用完整 Git 检出还可运行 `python3 -B -m fieldnotes.history --stage-688 --replay`，检查逐次提交和两个未启动目录。详见[发布回读与延时](fieldnotes/HISTORY.md)和[三次范围偏差](fieldnotes/079-closed.md)。
 
 本研究分支从 `7940700` 单独检出，使用离线合成数据和内置独立会话。模型身份与命令在原机回读。只发布可审查的代码、合成数值程序、地貌与分析，私人会话、原始数据库及访问入口留在研究分支之外。
 
