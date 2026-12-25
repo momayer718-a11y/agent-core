@@ -6,7 +6,7 @@ import subprocess
 from loam.surface import require
 
 HERE=Path(__file__).resolve().parent.parent
-STUDIES={'loam':('实访',544),'canopy':('追加实访',144),'silt':('再生实访',144)}
+STUDIES={'loam':('实访',544),'canopy':('追加实访',144),'silt':('再生实访',144),'residue':('单格实访',48)}
 
 
 def git(*args):
@@ -54,6 +54,8 @@ def check_tree(tag):
         from loam import book
     elif tag=='canopy':
         from canopy import book
+    elif tag=='residue':
+        from residue import book
     else:
         from silt import book
     return [(r['info']['seq'],k) for k,r in sorted(book.replay().items(),key=lambda pair:pair[1]['info']['seq'])]

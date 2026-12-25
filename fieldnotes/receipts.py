@@ -7,8 +7,8 @@ from pathlib import Path
 from loam import world
 from loam.surface import require
 
-N={'loam':544,'canopy':144,'silt':144}
-NAMES={'loam':'五代主世界','canopy':'一次采集的六种后果','silt':'清零一次再恢复'}
+N={'loam':544,'canopy':144,'silt':144,'residue':48}
+NAMES={'loam':'五代主世界','canopy':'一次采集的六种后果','silt':'清零一次再恢复','residue':'只挪一颗'}
 TECH=('errors','failed_input_redirect','failed_quote','failed_expansion','failed_target','script_rejected','closed','past_limit')
 TOTALS=set(TECH)|{'commands','actions','matched','reordered'}
 HOST={'assigned','returned','peak','dispatch_order_mismatches','resumes','roster_reads'}

@@ -8,9 +8,9 @@ from canopy import report as follow_report
 from loam.surface import require,dump
 
 DEST=Path(__file__).resolve().parent/'sites'
-LABEL={'loam':'五代','canopy':'斜纹干预','silt':'清零接力'}
+LABEL={'loam':'五代','canopy':'斜纹干预','silt':'清零接力','residue':'单格移位'}
 GROUPS={name+'-'+str(j): (name,reports.PARTS['group-'+str(j)] if name!='loam' else base_report.SEEDS['group-'+str(j)])
-        for name,reports,limit in [('loam',None,4),('canopy',follow_report,3),('silt',follow_report,3)]
+        for name,reports,limit in [('loam',None,4),('canopy',follow_report,3),('silt',follow_report,3),('residue',follow_report,3)]
         for j in range(1,limit+1)}
 
 
@@ -31,7 +31,7 @@ def page(r):
 
 def records(h,study,seeds):
     source=sorted((r for r in h.values() if r['case']['seed'] in seeds),key=lambda r:r['info']['seq'])
-    require(len(source)==(17 if study=='loam' else 6)*len(seeds),'finish this group first')
+    require(len(source)==(17 if study=='loam' else 2 if study=='residue' else 6)*len(seeds),'finish this group first')
     for r in source:
         info,c=r['info'],r['case']
         for i,t in enumerate(r['tests']+[r['answer']],1):
