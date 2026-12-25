@@ -27,6 +27,7 @@
 | 繁殖、耗竭、空间打散、完全复原 | 即使没有代际影响，模型也会反复选择最方便的左半盘 | [事前方案](loam/PLAN.md) · [四路对照](loam/notes/01-first-eight.md) |
 | 对比整图、子式与没有果子的地方 | 只因为看到相同的果子，就把选择相似当作程序延续 | [撤除子式](loam/EXTRAS.md) · [对照相同地貌](fieldnotes/011-convergence.md) |
 | 只留收获、只留采空、等量采空、整体平移 | 空采的作用可能仅来自它留下的位置更多 | [新干预方案](canopy/PLAN.md) · [地面本身的提示](canopy/DIAGNOSTIC.md) |
+| 两路保留实际行为，一路擦掉再恢复 | 普遍的斜纹偏好可能掩盖了原位置已经丢失 | [再换两代](silt/PLAN.md) · [删除机制核验](silt/README.md) |
 | 把静态面板中的名字或含义换掉 | 旧判断可能由输入说明独立诱发 | [720 次独立访问](regrowth/FINDINGS.md) · [m3 的起点](fieldnotes/001-m3.md) |
 
 [早期六个世界的方案、方法和失败案例](fieldnotes/README.md) · [逐桌查阅前两轮 1,353 条数值程序](atlas/README.md) · [五代实验的技术偏差](loam/AUDIT.md)
