@@ -32,3 +32,7 @@
 [22 号五代](figures/22-P.svg) · [18 号两条路](figures/18-twins.svg)
 
 从根目录运行 `python3 -B -m loam.figures`，程序把合成记录逐格绘制，再从图中读回每个方格和果子，核对它们所在的位置与实际选择。深绿色表示选择，橙色圆点表示现场有果。绿色无点的格子就是空采。加 `--write` 可重建 SVG。
+
+## 按组查阅
+
+- [第一组，17 至 24 号的 136 次](results/group-1.md) · [五次隔代再现发生在哪里](../fieldnotes/018-first-block.md)
