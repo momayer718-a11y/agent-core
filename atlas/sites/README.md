@@ -1,6 +1,6 @@
 # 所有采集算式
 
-[五代逐次记录](../../loam/live/README.md) · [六种干预](../../canopy/live/README.md) · [清零接力](../../silt/live/README.md) · [早期两轮 1,353 条](../README.md)
+[五代逐次记录](../../loam/live/README.md) · [六种干预](../../canopy/live/README.md) · [清零接力](../../silt/live/README.md) · [单格移位](../../residue/live/README.md) · [早期两轮 1,353 条](../README.md)
 
 已成组收录 544 次独立访问的 **1560 次有效数值程序**。其中 1017 次试算，543 次最终采集。另有 1 次放弃。去重后有 967 种写法，最终采集形成 398 种开格图。
 

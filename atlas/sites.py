@@ -76,7 +76,7 @@ def overview(stages):
     allrows=sum(stages.values(),[])
     total=stats(allrows)
     lines=['# 所有采集算式','',
-           '[五代逐次记录](../../loam/live/README.md) · [六种干预](../../canopy/live/README.md) · [清零接力](../../silt/live/README.md) · [早期两轮 1,353 条](../README.md)','',
+           '[五代逐次记录](../../loam/live/README.md) · [六种干预](../../canopy/live/README.md) · [清零接力](../../silt/live/README.md) · [单格移位](../../residue/live/README.md) · [早期两轮 1,353 条](../README.md)','',
            f"已成组收录 {total['visits']} 次独立访问的 **{total['terms']} 次有效数值程序**。其中 {total['try']} 次试算，{total['take']} 次最终采集。另有 {total['pass']} 次放弃。去重后有 {total['spellings']} 种写法，最终采集形成 {total['shapes']} 种开格图。",'',
            '逐次实验页随每位封存更新，图录按完整组汇入。原式取面板收到的有效表达式，包含重复和超量试算。面板拒绝、终端失败、自由文字和私人入口不收入算式表。','',
            '| 组 | 动作明细 | 访问 | 有效程序 | 其中超量 | 不同原式 | 终局图形种数 | 结构化数据 |',
