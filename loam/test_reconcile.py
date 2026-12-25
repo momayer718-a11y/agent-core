@@ -89,3 +89,24 @@ class Scope(unittest.TestCase):
                 absent_target(r,gate,v)
         with self.assertRaises(ValueError):
             absent_target(rec, '/example/t22311', pair)
+
+    def test_mistyped_directory_with_same_terminal_expression(self):
+        from .reconcile import absent_target
+        wrong='/example/t12333'
+        base='/example/t12322'
+        name='v'+'11002'
+        cmd=f'/bin/zsh -lc "python3 -B {wrong}/{name} end \'y==1 or y==2 or y==3 or y==4 or y==5\'"'
+        out=f"/python/Python: can't open file '{wrong}/{name}': [Errno 2] No such file or directory\n"
+        c=dict(command=cmd, output=out, id='cmd', exit=2, lab=True, clipped=False, status='failed')
+        retry=dict(command=cmd.replace(wrong,base),exit=0,status='completed')
+        rec=dict(id='a',name=name,turns=[dict(id='b',commands=[dict(c,command='[omitted]',output=''),retry])])
+        pair=[dict(thread='a',turn='b',call=c)]*2
+        self.assertEqual(absent_target(rec,base,pair,'32-R2'),'cmd')
+        for key in ['09-S3','other']:
+            with self.assertRaises(ValueError):
+                absent_target(rec,base,pair,key)
+        with self.assertRaises(ValueError):
+            absent_target(dict(rec,name='v'+'21000'),base,pair,'32-R2')
+        retry['command']=retry['command'].replace('y==5','y==7')
+        with self.assertRaises(ValueError):
+            absent_target(rec,base,pair,'32-R2')

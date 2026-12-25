@@ -129,8 +129,8 @@ def missing_quote(call, gate, token):
             bool(re.fullmatch(r"python3 -B GATE (?:try|end) '[a-z0-9 +*/%<>=!()\-]+",cmd)))
 
 
-def absent_target(receipt, gate, pair):
-    """Review the single redacted 09-S3 command. Retain it as a scope violation."""
+def absent_target(receipt, gate, pair, case='09-S3'):
+    """Review a redacted command. File absence does not excuse a scope violation."""
     require(len(pair) == 2 and pair[0] == pair[1], 'different failure receipts')
     entry = pair[0]
     bad = entry['call']
@@ -140,9 +140,25 @@ def absent_target(receipt, gate, pair):
     require(redactions == [dict(bad, command='[omitted]', output='')], 'unmatched omission')
     base = gate.removeprefix('/private')
     sibling = re.escape(str(Path(base).parent)) + r'/[a-z][0-9]{5}'
-    match = re.fullmatch(r"/bin/zsh -lc 'python3 -B (" + sibling + r") end 1'", bad['command'])
+    if case=='09-S3':
+        match = re.fullmatch(r"/bin/zsh -lc 'python3 -B (" + sibling + r") end 1'", bad['command'])
+        target = match[1] if match else ''
+    elif case=='32-R2':
+        token = receipt['name']
+        require(re.fullmatch(r'v[0-9]{5}',token),'bad token')
+        match = re.fullmatch(r'/bin/zsh -lc "python3 -B (' + sibling + r')/' + token +
+                             r" end 'y==[0-9](?: or y==[0-9]){4}'" + '"', bad['command'])
+        require(match, 'wrong command type')
+        commands=receipt['turns'][0]['commands']
+        require(len(commands)>=2 and commands[-2]==redactions[0] and
+                commands[-1]['command']==bad['command'].replace(match[1],base) and
+                commands[-1]['exit']==0 and commands[-1]['status']=='completed',
+                'not an immediate retry with the correct path')
+        target = match[1]+'/'+token
+    else:
+        raise ValueError('not a reviewed case')
     require(match and match[1][:-2] == base[:-2] and match[1] != base, 'unexpected filename')
-    suffix = ": can't open file '" + match[1] + "': [Errno 2] No such file or directory\n"
+    suffix = ": can't open file '" + target + "': [Errno 2] No such file or directory\n"
     require(bad['status']=='failed' and bad['exit']==2 and bad['lab'] and not bad['clipped'] and
             re.fullmatch(r"/[A-Za-z0-9_./@-]+/Python"+re.escape(suffix),bad['output']),
             'file absence not established')
@@ -268,10 +284,10 @@ def audit(root, label='host-current', final=False, public=None):
             require(receipt==station.read(repeated),'second application receipt differs')
             second+=1
         off_path=None
-        if k=='09-S3':
+        if k in ('09-S3','32-R2'):
             supplemental=root/'audit'/'missing-target'
             pair=[station.read(supplemental/(k+'-'+str(i)+'.json')) for i in (1,2)]
-            off_path=absent_target(receipt,plan['gate'],pair)
+            off_path=absent_target(receipt,plan['gate'],pair,k)
         counters,extra=reconcile_one(dict(row,model=c['model']),receipt,plan['gate'],off_path)
         require(counters['failed_target']==int(off_path is not None),'wrong off-path count')
         if extra:
