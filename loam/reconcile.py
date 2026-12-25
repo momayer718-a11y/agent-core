@@ -104,7 +104,7 @@ def missing_expansion(call, gate, token):
     # An unquoted >=N triggers zsh's =name expansion before the gate can run.
     if call['exit']!=1 or call['status']!='failed' or call['clipped']:
         return False
-    match=re.fullmatch(r'zsh:1: ([0-9]): not found\n?',call['output'])
+    match=re.fullmatch(r'zsh:1: ([0-9]) not found\n?',call['output'])
     try:
         outer=shlex.split(call['command'])
     except ValueError:
