@@ -25,3 +25,7 @@
 - [第 3 组逐对结果](results/group-3.md) · [两图对读](figures/group-3.svg) · [试算与终局原式](../atlas/sites/canopy-3.md)。17 至 24，六对两边都用到了对应斜纹，两对两边都开齐 20 格。
 
 [全部 24 份天气的三项主要比较](results/all.md) · [按原来的平移量对齐并换成同场雨](results/alignment.md) · [两份重复画面的实际选择](../fieldnotes/077-twins-return.md)
+
+## 封存与核验
+
+[144 次应用回读](VERIFIED.md) · [17-S 的一次重定向失败与空文件处理](AUDIT.md) · [各次推送与延迟](../fieldnotes/HISTORY.md)

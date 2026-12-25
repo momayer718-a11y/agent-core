@@ -2,9 +2,45 @@
 from collections import Counter
 from pathlib import Path
 import sys
+import shlex
+import stat
+from hashlib import sha256
 from loam import reconcile as observer,station as io,world,check
 from loam.surface import require,dump
 from . import station,book
+
+
+def confirm_redirect(root,src,receipt,gate,ops,stats):
+    """Classify the single 17-S shell failure. Keep the initial failed audit."""
+    folder=root/'audit'/'redirect-17'
+    evidence=io.read(folder/'evidence.json')
+    require(io.read(folder/'final.json')['exceptions']=={'17-S':['failure']},
+            'different initial audit')
+    require(evidence['visit']=='17-S' and evidence['receipt']==sha256(src.read_bytes()).hexdigest()
+            and io.read(src)==receipt==io.read(root/'reread'/src.name),'different redirection receipt')
+    require(len(receipt['turns'])==1,'different turn count')
+    t=receipt['turns'][0]
+    rows=t['commands']
+    require([x['exit'] for x in rows]==[0,1,0,0,0] and all(
+        x['lab'] and not x['clipped'] for x in rows),'different command sequence')
+    bad=rows[1]
+    require(bad['id']==evidence['command'] and bad['status']=='failed'
+            and bad['output'].strip()=='zsh:1: no such file or directory: 3','different shell diagnostic')
+    shell=shlex.split(bad['command'])
+    require(len(shell)==3 and shell[:2]==['/bin/zsh','-lc'],'different shell')
+    plain=observer.desktop.normalize(shell[2],gate,receipt['name'])
+    expr='y>0 and y<3 or x<1 or x==2 or x>6'
+    require(plain=='python3 -B GATE end '+expr and ops[1][0]==['end',expr]
+            and [x[2] for x in ops]==['see','reject','reject','take'],'different retry')
+    require(stats['errors']==1 and stats['commands']==5 and stats['matched']==stats['actions']==4
+            and not stats['reordered'],'other actions')
+    z=(folder/'zero').lstat()
+    require(stat.S_ISREG(z.st_mode) and z.st_nlink==1 and evidence['single_link']
+            and z.st_size==evidence['bytes']==0 and z.st_ino==evidence['before']==evidence['after']
+            and t['start']<evidence['birth']==evidence['modified']==z.st_mtime<t['end'],
+            'unexpected side effect')
+    if hasattr(z,'st_birthtime'):
+        require(z.st_birthtime==evidence['birth'],'changed creation time')
 
 
 def audit(root, label='host-current', final=False, public=None, *, engine=station, ledger=book):
@@ -48,7 +84,10 @@ def audit(root, label='host-current', final=False, public=None, *, engine=statio
             require(io.read(copy)==a,'changed receipt')
             second+=1
         stats,extra=observer.reconcile_one(dict(row,model=c['model']),a,plan['gate'])
-        if extra:
+        if engine is station and ledger is book and k=='17-S' and extra==['failure']:
+            confirm_redirect(root,src,a,plan['gate'],row['ops'],stats)
+            stats['failed_input_redirect']+=1
+        elif extra:
             issues[k]=extra
         if stats['errors'] or stats['past_limit'] or stats['closed'] or len(a['turns'])>1:
             technical[k]=dict(stats,turns=len(a['turns']))

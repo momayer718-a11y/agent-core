@@ -81,6 +81,9 @@ def describe(name,v):
         lines.append('| 无 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |')
     if t['failed_target']:
         lines+=['','错误路径虽然未打开，仍违反只使用指定入口的限制。详见[单独核验](AUDIT.md)。']
+    if v['study']=='canopy' and d.get('17-S',{}).get('failed_input_redirect'):
+        lines+=['','17-S 的输入重定向失败还产生过一个新建的零字节文件。已将它移入私有审计目录。'
+               '保留原核验告警，单独核对文件和面板动作。[偏差与处理](AUDIT.md)。']
     if v['turn_overlap']:
         lines+=['','后代打开时前代会话还未完全退出的记录如下。核实的是前代面板已经封存，不以对话状态代替封存顺序。','',
                 '、'.join(public_path(k) for k in v['turn_overlap'])]
