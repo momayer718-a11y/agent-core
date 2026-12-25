@@ -11,6 +11,7 @@ class Reconciliation(unittest.TestCase):
         call=self.event('try x<5','zsh:1: no such file or directory: 5\n','failed')
         self.assertTrue(missing_input(call,'/gate','unit'))
         self.assertFalse(missing_input(call,'/gate','wrong'))
+        self.assertTrue(missing_input(self.event('try x < 5',call['output'],'failed'),'/gate','unit'))
         for cmd in ('try x<3','try x>5','end x<5 && other','see <5','try x<file'):
             self.assertFalse(missing_input(self.event(cmd,call['output'],'failed'),'/gate','unit'))
 

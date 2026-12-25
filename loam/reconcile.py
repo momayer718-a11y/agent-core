@@ -97,7 +97,7 @@ def missing_input(call, gate, token):
     if not match or len(outer)!=3 or outer[:2]!=['/bin/zsh','-lc']:
         return False
     cmd=desktop.normalize(outer[2],gate,token)
-    return bool(re.fullmatch(r'python3 -B GATE (?:try|end) [xy]<'+match[1],cmd))
+    return bool(re.fullmatch(r'python3 -B GATE (?:try|end) [xy] *< *'+match[1],cmd))
 
 
 def missing_expansion(call, gate, token):
