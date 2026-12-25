@@ -2,7 +2,7 @@
 
 **一段算式被删掉以后，它改变过的世界能不能让它再被写出来？**
 
-[五代逐次记录](loam/live/README.md) · [本轮完整算式图录](atlas/sites/README.md) · [所有新问题和反例](fieldnotes/README.md) · [采空与收获的对照](canopy/README.md) · [分支提交历史](https://github.com/momayer718-a11y/agent-core/commits/research/agent-worlds/)
+[五代逐次记录](loam/live/README.md) · [前 16 块地全图](fieldnotes/038-halfway.md) · [本轮完整算式图录](atlas/sites/README.md) · [所有新问题和反例](fieldnotes/README.md) · [采空与收获的对照](canopy/README.md) · [分支提交历史](https://github.com/momayer718-a11y/agent-core/commits/research/agent-worlds/)
 
 ## 从第 22 块地读起
 
