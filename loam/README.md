@@ -37,3 +37,4 @@
 
 - [第一组，17 至 24 号的 136 次](results/group-1.md) · [五次隔代再现发生在哪里](../fieldnotes/018-first-block.md) · [让上一位放弃的反事实](ADVANTAGE.md)
 - [前 16 块地，采空的数量和位置如何分开](../fieldnotes/029-location.md) · [逐块换位期望](results/empty-early.md)
+- [第二组，01 至 08 号的 136 次](results/group-2.md) · [撤去上一步](results/group-2-advantage.md) · [旧片段独立出现](results/group-2-buds.md) · [新选择又回来](results/group-2-reuse.md) · [补括号检查](results/group-2-chains.md) · [本组原式](../atlas/sites/loam-2.md)
