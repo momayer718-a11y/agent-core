@@ -36,3 +36,4 @@
 ## 按组查阅
 
 - [第一组，17 至 24 号的 136 次](results/group-1.md) · [五次隔代再现发生在哪里](../fieldnotes/018-first-block.md) · [让上一位放弃的反事实](ADVANTAGE.md)
+- [前 16 块地，采空的数量和位置如何分开](../fieldnotes/029-location.md) · [逐块换位期望](results/empty-early.md)
