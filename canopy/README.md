@@ -9,3 +9,7 @@
 - [环境](world.py)直接回读 22 号首代的公开记录，核对摘要，按 24 份天气生成输入。主体只收到当前盘面和计价。控件中没有候选斜纹、得失区标签或前代结果。
 - [分发准备](station.py)和[独立核查](reconcile.py)复用同一套本地封存与指令核验。分发前用合成动作测试全部 144 个入口的存档、撤销、读数和损坏检出。代打测试不计作新来访。
 - 运行 `python3 -B -m unittest -q canopy.test_study` 检查干预、样本配平和故障测试。Python 3.12 与 3.14 各五项通过。用 `python3 -B -m canopy.book` 重算已经发布的访问，用 `python3 -B -m canopy.diagnostic` 只跑不需要新模型的场外对照。
+
+## 分组实访
+
+- [第 1 组逐对结果](results/group-1.md) · [两图对读](figures/group-1.svg) · [试算与终局原式](../atlas/sites/canopy-1.md)。01 至 08，七对在两处都用到了对应斜纹，三对在两处都完整。
