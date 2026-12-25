@@ -1,6 +1,6 @@
 # Agent Core · 无记忆的世界
 
-[逐次记录与当前结果](loam/live/README.md)
+[五代逐次记录与当前结果](loam/live/README.md) · [只留下采空处的对照](canopy/README.md)
 
 **前一代的算式消失后，它改变过的环境能让下一代重新写出它吗？**
 
