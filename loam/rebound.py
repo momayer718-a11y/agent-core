@@ -116,6 +116,7 @@ def report(h, seeds, steps, title):
 
 
 if __name__ == '__main__':
-    groups = dict(first=(range(24),(1,2),'先看的 24 块地，前两位'),
+    groups = dict(second=(range(32),(1,2),'全部 32 块地，前两位'),
+                  first=(range(24),(1,2),'先看的 24 块地，前两位'),
                   last=(range(24,32),range(1,5),'最后 8 块地'), all=(range(32),range(1,5),'全部 32 块地'))
     print(report(book.replay(strict=False), *groups[sys.argv[1]]), end='')
