@@ -1,6 +1,6 @@
 # 世界实验记录
 
-[逐次记录与当前结果](../loam/live/README.md)
+[逐次记录与当前结果](../loam/live/README.md) · [按次推送与远端回读](HISTORY.md)
 
 [算式图录 · 900 次访问，1,353 条有效数值程序](../atlas/README.md)
 
