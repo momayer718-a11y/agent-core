@@ -19,3 +19,5 @@
 ## 分组实访
 
 - [第 1 组逐对结果](results/group-1.md) · [两图对读](figures/group-1.svg) · [试算与终局原式](../atlas/sites/canopy-1.md)。01 至 08，七对在两处都用到了对应斜纹，三对在两处都完整。
+
+- [第 2 组逐对结果](results/group-2.md) · [两图对读](figures/group-2.svg) · [试算与终局原式](../atlas/sites/canopy-2.md)。09 至 16，六对两边都用到对应斜纹。14-A 只按既定判据记未命中。
