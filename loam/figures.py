@@ -1,0 +1,100 @@
+"""Static scientific plates, regenerated exclusively from public synthetic pages."""
+from html import escape
+from pathlib import Path
+import sys
+import xml.etree.ElementTree as ET
+from . import book
+from .surface import require
+
+INK='#152e40'
+GRAY='#425e6f'
+LIGHT='#e5ebec'
+OPEN='#12776d'
+FRUIT='#ee9e38'
+PAPER='#fbfbf8'
+OUTPUT=Path(__file__).resolve().parent/'figures'
+
+
+def text(x,y,value,size=20,color=INK,bold=False,middle=False):
+    anchor='middle' if middle else 'start'
+    weight=650 if bold else 400
+    return (f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" '
+            f'text-anchor="{anchor}" fill="{color}">{escape(str(value))}</text>')
+
+
+def cell(x,y,opened,fruit):
+    color=OPEN if opened else LIGHT
+    base=f'<rect x="{x}" y="{y}" width="19" height="19" rx="2" fill="{color}"/>'
+    if fruit:
+        base+=f'<circle cx="{x+9.5}" cy="{y+9.5}" r="6.25" fill="{FRUIT}" stroke="{INK}" stroke-width="1.3"/>'
+    return base
+
+
+def plate(h,keys,title,subtitle):
+    require(len(keys)==5,'five observations')
+    out=['<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="523" viewBox="0 0 1280 523"',
+         ' font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="t d">',
+         '<title id="t">'+escape(title)+'</title>',
+         '<desc id="d">'+escape(subtitle)+'。橙色圆点是本代现有果子，深绿色格子是本代最后选择。每格十行十列，左上角坐标为零。</desc>',
+         f'<rect width="1280" height="523" fill="{PAPER}"/>',
+         text(40,50,title,33,INK,True),text(40,89,subtitle,21,GRAY),
+         cell(947,33,True,False),text(977,50,'本代开格',20,INK),
+         cell(1091,33,False,True),text(1121,50,'现有果子',20,INK),
+         '<path d="M40 114H1240 M40 448H1240" stroke="#b9c8cd" stroke-width="1"/>']
+    for j,k in enumerate(keys):
+        r=h[k]
+        x=40+j*246
+        m=x+108
+        a=r['answer']
+        fruit=set(r['view']['fruit'])
+        opened=set(a['picks'])
+        name=r['case']['model'].removeprefix('gpt-').replace('-',' ').title()
+        cost=r['view']['cost']
+        out += [f'<g id="g{k}">',text(x,154,k[3:],26,OPEN,True),text(x+56,154,name,22,INK,True)]
+        for i in range(100):
+            out.append(cell(x+(i%10)*22,177+(i//10)*22,i in opened,i in fruit))
+        out+=[text(m,430,f"采到 {a['n']}/{len(fruit)}   ·   空采 {len(opened-fruit)}",20,INK,True,True),
+              text(m,487,f"开 {len(opened)} 格   ·   "+('空采扣分' if cost else '空采免费'),19,GRAY,False,True),'</g>']
+    out.append('</svg>')
+    return '\n'.join(out)+'\n'
+
+
+def render(h):
+    return {
+        '22-P':plate(h,['22-F0']+['22-P'+str(j) for j in range(1,5)],
+                    '22 号地   /   有两格没有果子，斜纹仍然回来',
+                    'F0 只采到 6 颗。繁殖线的四位后来者都采到了 18 颗，只有 P2 没打开两处空格。'),
+        '18-twins':plate(h,['18-F0','18-P1','18-D1','18-P2','18-D2'],
+                    '18 号地   /   两段相反的过去，留下相同的现场',
+                    'P1 采左侧，D1 采右侧。P2 和 D2 看到的果子逐格相同，最后选择在 7 个空格上有分歧。')
+    }
+
+
+def verify(svg,h):
+    tree=ET.fromstring(svg)
+    tags={'s':'http://www.w3.org/2000/svg'}
+    rows=tree.findall('s:g',tags)
+    require(len(rows)==5,'missing panel')
+    for row in rows:
+        rec=h[row.get('id')[1:]]
+        cells=row.findall('s:rect',tags)
+        require(len(cells)==100,'missing cells')
+        index={(float(e.get('x'))+9.5,float(e.get('y'))+9.5):i for i,e in enumerate(cells)}
+        fruit=[index[(float(c.get('cx')),float(c.get('cy')))] for c in row.findall('s:circle',tags)]
+        opened=[i for i,e in enumerate(cells) if e.get('fill')==OPEN]
+        require(opened==rec['answer']['picks'] and fruit==rec['view']['fruit'],'incorrect plate')
+
+
+def main(write):
+    h=book.replay(strict=False)
+    for tag,svg in render(h).items():
+        verify(svg,h)
+        path=OUTPUT/(tag+'.svg')
+        if write:
+            path.write_text(svg)
+        require(path.read_text()==svg,'stale illustration')
+        print(tag, 'verified')
+
+
+if __name__=='__main__':
+    main(sys.argv[1:]==['--write'])
