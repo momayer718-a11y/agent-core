@@ -29,7 +29,7 @@
 
 ## 从公开动作复原采集图
 
-[02 号五代](figures/02-P.svg) · [07 号五代](figures/07-P.svg) · [22 号五代](figures/22-P.svg) · [18 号两条路](figures/18-twins.svg)
+[02 号五代](figures/02-P.svg) · [07 号五代](figures/07-P.svg) · [22 号五代](figures/22-P.svg) · [18 号两条路](figures/18-twins.svg) · [04 和 08 号交替对照](../fieldnotes/034-alternations.md)
 
 从根目录运行 `python3 -B -m loam.figures`，程序把合成记录逐格绘制，再从图中读回每个方格和果子，核对它们所在的位置与实际选择。深绿色表示选择，橙色圆点表示现场有果。绿色无点的格子就是空采。加 `--write` 可重建 SVG。
 
