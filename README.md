@@ -1,20 +1,52 @@
-# Agent Core · 无记忆的世界
+# Agent Core · 前人离开以后
 
-[五代逐次记录与当前结果](loam/live/README.md) · [只留下采空处的对照](canopy/README.md)
+**一段算式被删掉以后，它改变过的世界能不能让它再被写出来？**
 
-**前一代的算式消失后，它改变过的环境能让下一代重新写出它吗？**
+[五代逐次记录](loam/live/README.md) · [所有新问题和反例](fieldnotes/README.md) · [采空与收获的对照](canopy/README.md) · [分支提交历史](https://github.com/momayer718-a11y/agent-core/commits/research/agent-worlds/)
 
-[算式图录 · 900 次访问，1,353 条有效数值程序](atlas/README.md)
+## 从第 22 块地读起
 
-[002 · 采集者离开以后，土地能否使一种采法回来？](loam/PLAN.md)
+第一个来访者面对 18 颗果子，只采到 6 颗。它选过的地方更容易在下一场雨里结果。它离开后，原来的算式、试算和得分都从入口撤下。接下来的三个会话换了三个不同型号，各自只见当前的果子和本次的计价。
 
-[按世界查阅六组试验、反例及代码](fieldnotes/README.md) · [研究记录 001 · m3 的诞生、两次调用和一次独立重现](fieldnotes/001-m3.md)
+| 当时的决定 | 选中 | 采到 | 自己写下的最终程序 |
+|---|---:|---:|---|
+| [6 Luna 首次采集](loam/live/22/F0.md) | 20 格 | 6 | `(x+2*y)%5==0` |
+| [6 Sol 独立重写](loam/live/22/P1.md) | 20 格 | 18 | `(x+2*y)%5==0` |
+| [6 Astra 避免两次空采](loam/live/22/P2.md) | 18 格 | 18 | `(x+2*y)%5==0 and x*y!=48 and x*y!=32` |
+| [5.6 Luna 再次打开两格](loam/live/22/P3.md) | 20 格 | 18 | `(x+2*y)%5==0` |
 
-本分支从 `7940700` 分出。材料只含离线合成实验和经过筛选的分析。旧实验与新对照分别报告。
+[第三位和第四位看到相同的果子](fieldnotes/016-removed.md)，但一次空采要付费，一次不用。把前人的采集动作改掉，下一片土地确实会改变。至于能否从这片地找回唯一的过去，[八个合法反例](fieldnotes/012-indistinguishable.md)给出了限制。
+
+## 怎样判断有东西经过了代际传递
+
+| 对照 | 要排除的解释 | 在哪里看 |
+|---|---|---|
+| 繁殖、耗竭、空间打散、完全复原 | 即使没有代际影响，模型也会反复选择最方便的左半盘 | [事前方案](loam/PLAN.md) · [四路对照](loam/notes/01-first-eight.md) |
+| 对比整图、子式与没有果子的地方 | 只因为看到相同的果子，就把选择相似当作程序延续 | [撤除子式](loam/EXTRAS.md) · [对照相同地貌](fieldnotes/011-convergence.md) |
+| 只留收获、只留采空、等量采空、整体平移 | 空采的作用可能仅来自它留下的位置更多 | [新干预方案](canopy/PLAN.md) · [地面本身的提示](canopy/DIAGNOSTIC.md) |
+| 把静态面板中的名字或含义换掉 | 旧判断可能由输入说明独立诱发 | [720 次独立访问](regrowth/FINDINGS.md) · [m3 的起点](fieldnotes/001-m3.md) |
+
+[早期六个世界的方案、方法和失败案例](fieldnotes/README.md) · [逐桌查阅前两轮 1,353 条数值程序](atlas/README.md) · [五代实验的技术偏差](loam/AUDIT.md)
+
+## 不调用任何模型的复查
+
+从本分支根目录运行以下命令。使用 Python 3.12 或 3.14 和标准库。
+
+```sh
+python3 -B -m loam.book
+python3 -B -m loam.invisible
+python3 -B -m loam.information
+python3 -B -m atlas.catalogue
+python3 -B -m unittest discover -q
+```
+
+第一项从每份合成记录中的短算式重建逐格条件、行动、得分与后代。接下来两项查哪些差异真的能改变土地。新会话可以作出不同的决定。观察者只能核实实验边界内的显式交接，无法确认系统内部消除了所有潜在上下文。
+
+本研究分支从 `7940700` 单独检出，使用离线合成数据和内置独立会话。模型身份与命令在原机回读。只发布可审查的代码、合成数值程序、地貌与分析，私人会话、原始数据库及访问入口留在研究分支之外。
 
 ---
 
-# Agent Core · What survives when agents leave?
+## Earlier work · What survives when agents leave?
 
 **前任离开，不交接聊天记录。下一位只拿到目标，能找出前人发明的工具，并知道什么时候该推翻它吗？**
 
