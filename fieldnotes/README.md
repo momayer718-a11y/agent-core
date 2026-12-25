@@ -2,6 +2,8 @@
 
 [逐次记录与当前结果](../loam/live/README.md) · [按次推送与远端回读](HISTORY.md)
 
+[采集世界算式图录，按组合并试算与终局](../atlas/sites/README.md)
+
 [算式图录 · 900 次访问，1,353 条有效数值程序](../atlas/README.md)
 
 ## 按发现顺序阅读
