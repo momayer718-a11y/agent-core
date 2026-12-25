@@ -19,3 +19,10 @@ class Counts(TestCase):
                       dict(totals=dict(a['totals'],commands='a')),dict(technical={})]:
             with self.assertRaises(ValueError):
                 r.select('loam',dict(a,**field))
+
+        wrong = dict(a, technical={'09-S3':dict(errors=1,failed_target=1,turns=1)},
+                     totals=dict(matched=1500, actions=1500, commands=1501, errors=1, failed_target=1))
+        md=r.describe('loam',r.select('loam',wrong))
+        self.assertIn('越界尝试',md)
+        rows=[line for line in md.splitlines() if line.startswith(('| 访问 |','| [09-S3]'))]
+        self.assertEqual([row.count('|') for row in rows],[11,11])

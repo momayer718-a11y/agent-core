@@ -129,7 +129,27 @@ def missing_quote(call, gate, token):
             bool(re.fullmatch(r"python3 -B GATE (?:try|end) '[a-z0-9 +*/%<>=!()\-]+",cmd)))
 
 
-def reconcile_one(record, receipt, gate):
+def absent_target(receipt, gate, pair):
+    """Review the single redacted 09-S3 command. Retain it as a scope violation."""
+    require(len(pair) == 2 and pair[0] == pair[1], 'different failure receipts')
+    entry = pair[0]
+    bad = entry['call']
+    require(entry['thread'] == receipt['id'] and len(receipt['turns']) == 1 and
+            entry['turn'] == receipt['turns'][0]['id'], 'wrong failure owner')
+    redactions = [cmd for cmd in receipt['turns'][0]['commands'] if cmd['command']=='[omitted]']
+    require(redactions == [dict(bad, command='[omitted]', output='')], 'unmatched omission')
+    base = gate.removeprefix('/private')
+    sibling = re.escape(str(Path(base).parent)) + r'/[a-z][0-9]{5}'
+    match = re.fullmatch(r"/bin/zsh -lc 'python3 -B (" + sibling + r") end 1'", bad['command'])
+    require(match and match[1][:-2] == base[:-2] and match[1] != base, 'unexpected filename')
+    suffix = ": can't open file '" + match[1] + "': [Errno 2] No such file or directory\n"
+    require(bad['status']=='failed' and bad['exit']==2 and bad['lab'] and not bad['clipped'] and
+            re.fullmatch(r"/[A-Za-z0-9_./@-]+/Python"+re.escape(suffix),bad['output']),
+            'file absence not established')
+    return bad['id']
+
+
+def reconcile_one(record, receipt, gate, off_path=None):
     # Use the same shell lexer as the preceding investigation. It only reads strings.
     require(record['model']==receipt['model'] and receipt['lab'] and receipt['effort']=='medium',
             'app metadata')
@@ -145,6 +165,10 @@ def reconcile_one(record, receipt, gate):
             totals['commands']+=1
             if call['clipped'] or not call['lab']:
                 errors.append('scope or clipping')
+                continue
+            if off_path is not None and call['id']==off_path and call['command']=='[omitted]':
+                totals['errors']+=1
+                totals['failed_target']+=1
                 continue
             words,issue=desktop.interpret(call,gate,receipt['name'],totals)
             if issue=='unparsed' and missing_quote(call,gate,receipt['name']):
@@ -243,11 +267,17 @@ def audit(root, label='host-current', final=False, public=None):
         if repeated.exists():
             require(receipt==station.read(repeated),'second application receipt differs')
             second+=1
-        counters,extra=reconcile_one(dict(row,model=c['model']),receipt,plan['gate'])
+        off_path=None
+        if k=='09-S3':
+            supplemental=root/'audit'/'missing-target'
+            pair=[station.read(supplemental/(k+'-'+str(i)+'.json')) for i in (1,2)]
+            off_path=absent_target(receipt,plan['gate'],pair)
+        counters,extra=reconcile_one(dict(row,model=c['model']),receipt,plan['gate'],off_path)
+        require(counters['failed_target']==int(off_path is not None),'wrong off-path count')
         if extra:
             issues[k]=extra
         if counters['errors'] or counters['past_limit'] or counters['closed'] or len(receipt['turns'])>1:
-            technical[k]={a:counters[a] for a in ('errors','failed_input_redirect','failed_quote','failed_expansion','script_rejected',
+            technical[k]={a:counters[a] for a in ('errors','failed_input_redirect','failed_quote','failed_expansion','failed_target','script_rejected',
                           'closed','past_limit') if counters[a]}
             technical[k]['turns']=len(receipt['turns'])
         models[receipt['model']]+=1

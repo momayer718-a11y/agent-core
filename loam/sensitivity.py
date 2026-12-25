@@ -35,7 +35,8 @@ def samples(h,technical):
         pre('排除首代面积恰为 18',lambda s:len(phases(h,s))!=18),
         pre('两项主要路径均无技术事件',lambda s:not dependencies(s,'both')&technical),
         pre('主要路径也无面板拒绝',lambda s:not dependencies(s,'both')&(technical|reject)),
-        pre('该种子所有访问均无技术事件',lambda s:not any(k.startswith(f'{s+1:02d}-') for k in technical))
+        pre('该种子所有访问均无技术事件',lambda s:not any(k.startswith(f'{s+1:02d}-') for k in technical)),
+        pre('单独剔除出现入口越界尝试的 09 号整组',lambda s:s!=8)
     ]
 
 

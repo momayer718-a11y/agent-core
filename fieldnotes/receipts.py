@@ -9,7 +9,7 @@ from loam.surface import require
 
 N={'loam':544,'canopy':144,'silt':144}
 NAMES={'loam':'五代主世界','canopy':'一次采集的六种后果','silt':'清零一次再恢复'}
-TECH=('errors','failed_input_redirect','failed_quote','failed_expansion','script_rejected','closed','past_limit')
+TECH=('errors','failed_input_redirect','failed_quote','failed_expansion','failed_target','script_rejected','closed','past_limit')
 TOTALS=set(TECH)|{'commands','actions','matched','reordered'}
 HOST={'assigned','returned','peak','dispatch_order_mismatches','resumes','roster_reads'}
 
@@ -71,14 +71,16 @@ def describe(name,v):
     lines+=['','| 应用分配型号 | 访问数 |','|---|---:|']+[f'| {m} | {v["models"][m]} |' for m in world.MODELS]
     lines+=['','## 技术偏差保留在哪些访问','',
            f'共 {len(d)} 份访问涉及终端失败、上限提示、已结束提示或原身份重试。一条命令有时能产生多次动作。终端未到达入口的失败、入口主动拒绝的无效输入、已到达操作上限的提示是不同事件。只有面板内有效程序能产生后续开格。','',
-           '| 访问 | 终端失败 | 输入重定向 | 引号 | 数字展开 | 其他已匹配的终端解析失败 | 超出上限 | 已结束 | 总轮次 |',
-           '|---|---:|---:|---:|---:|---:|---:|---:|---:|']
+           '| 访问 | 终端失败 | 输入重定向 | 引号 | 数字展开 | 目标不存在的越界尝试 | 其他已匹配的终端解析失败 | 超出上限 | 已结束 | 总轮次 |',
+           '|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|']
     for k,z in d.items():
         cells=[z.get(t,0) for t in ('errors','failed_input_redirect','failed_quote','failed_expansion',
-                                      'script_rejected','past_limit','closed','turns')]
+                                      'failed_target','script_rejected','past_limit','closed','turns')]
         lines.append(f'| {public_path(k)} | '+' | '.join(map(str,cells))+' |')
     if not d:
-        lines.append('| 无 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |')
+        lines.append('| 无 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |')
+    if t['failed_target']:
+        lines+=['','错误路径虽然未打开，仍违反只使用指定入口的限制。详见[单独核验](AUDIT.md)。']
     if v['turn_overlap']:
         lines+=['','后代打开时前代会话还未完全退出的记录如下。核实的是前代面板已经封存，不以对话状态代替封存顺序。','',
                 '、'.join(public_path(k) for k in v['turn_overlap'])]

@@ -60,3 +60,32 @@ class Reconciliation(unittest.TestCase):
         self.assertEqual(reconcile_one(record,receipt,'/gate')[1],[])
         cmds[1],cmds[3]=cmds[3],cmds[1]
         self.assertTrue(reconcile_one(record,receipt,'/gate')[1])
+
+
+class Scope(unittest.TestCase):
+    def test_missing_target_requires_complete_corroboration(self):
+        from .reconcile import absent_target
+        cmd = "/bin/zsh -lc 'python3 -B /example/t12345 end 1'"
+        msg = "/prefix/Python: can't open file '/example/t12345': [Errno 2] No such file or directory\n"
+        call = dict(command=cmd, output=msg, id='cmd', exit=2, lab=True, clipped=False, status='failed')
+        def inputs(**kw):
+            value=dict(call, **kw)
+            rec=dict(id='a', turns=[dict(id='b', commands=[dict(value,command='[omitted]',output='')])])
+            sup=dict(thread='a',turn='b',call=value)
+            return rec, [sup,sup]
+        gate='/example/t12322'
+        rec, pair=inputs()
+        self.assertEqual(absent_target(rec,gate,pair),'cmd')
+        for key in ('turn','thread'):
+            other=[dict(pair[0],**{key:'wrong'})]*2
+            for p in [other, [pair[0], other[0]]]:
+                with self.assertRaises(ValueError):
+                    absent_target(rec,gate,p)
+        for mod in [dict(command=cmd+'; other'),dict(command=cmd.replace('45','76')),
+                    dict(output=msg+'more'),dict(output=''),dict(lab=False),dict(clipped=True),
+                    dict(exit=0),dict(status='completed'),dict(output=msg.replace('2]','13]'))]:
+            r,v=inputs(**mod)
+            with self.assertRaises(ValueError):
+                absent_target(r,gate,v)
+        with self.assertRaises(ValueError):
+            absent_target(rec, '/example/t22311', pair)
