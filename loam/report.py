@@ -130,7 +130,7 @@ def summary(h,which):
             v=stat['values']
             lines.append(f"| {label} | {len(v)} | {decimals(mean(a for _,a,b in v))} | {decimals(mean(b for _,a,b in v))} | {compact(stat)} | {decimals(stat['mean'])} | {exact_p(stat['p'])} |")
         lines+=['','每项门槛 0.025。两项是在看过探索组后提出的，和两个原问题共享观测。','',
-                '| 线 | 终式共搜索的候选子树 | 有效试算 | 只出现片段 | 原图外的有效片段 | 补集整图或片段 |',
+                '| 线 | 终式共搜索的候选子树 | 有效试算 | 只出现片段 | 首代非左半盘的有效片段 | 补集整图或片段 |',
                 '|---|---:|---:|---:|---:|---:|']
         for a in world.ARMS:
             v=[d[world.key(s,1,a)] for s in seeds]
@@ -138,7 +138,7 @@ def summary(h,which):
                    sum(y['part'] for y in v),sum(y['part'] for y in v if not y['left']),
                    sum(y['reverse'] for y in v)]
             lines.append(f'| {a}1 | '+' | '.join(map(str,items))+' |')
-        lines.append('\n“原图外”一列指首代不是左半盘的地块。完全同图的终式不再搜索子式。')
+        lines.append('\n左半盘指恰好选择最左边的五列。完全同图的终式不再搜索子式。')
     lines+=['','## 哪些地块发生了什么','',
             '每格的四个符号依次表示四位继任者。同为同图，隔为经过一代整图中断后的同图，片为仅有效片段，反为互补，空为没有开格，· 为其他。首代链接能查到具体程序。','',
             '| 首代 | 首代打开 | P | D | S | R |','|---|---:|---|---|---|---|']
@@ -146,6 +146,26 @@ def summary(h,which):
         f=world.key(s,0,'F')
         codes=[''.join(mark(d[world.key(s,g,a)]) for g in range(1,5)) for a in world.ARMS]
         lines.append(f"| {line(f)} | {d[f]['area']} | "+' | '.join(codes)+' |')
+    lines+=['','## 每个种子的配对差','',
+        '前两列分别是 P1 与 S1 的整图差、D2 与 S2 的隔代整图差。随后三列是相对同代 S 的相关系数差。最后三列为同图或有效片段的差，以及 P1 和 S1 分别在无果格的选择偏向。无分母时保留未定义。','',
+        '| 地块 | P1 整图差 | D2 隔代差 | P1 相关差 | D1 相关差 | D2 相关差 | P1 整图或片段差 | P1 空格 | S1 空格 |',
+        '|---|---:|---:|---:|---:|---:|---:|---:|---:|']
+    for s in seeds:
+        p1,d1,d2,s1,s2=(d[world.key(s,g,a)] for a,g in [('P',1),('D',1),('D',2),('S',1),('S',2)])
+        row=[p1['same']-s1['same'],d2['gap']-s2['gap'],decimals(p1['corr']-s1['corr']),
+             decimals(d1['corr']-s1['corr']),decimals(d2['corr']-s2['corr']),p1['either']-s1['either'],
+             decimals(p1['blank']),decimals(s1['blank'])]
+        lines.append(f"| {s+1:02d} | "+' | '.join(map(str,row))+' |')
+    lines+=['','## 最早回来和有效试算后没有采用','',
+            '最早见于第几代按种子计。最后两列按访问计，分别列出试过整图但最终没有采用，以及直接前代打开了恰好 18 格的 P 线现场。后一类会完整显示上一位的采集位置。','',
+            '| 线 | 第 1 代 | 第 2 代 | 第 3 代 | 第 4 代 | 一次也没有 | 试过未采纳 | 上一位完整显形 |',
+            '|---|---:|---:|---:|---:|---:|---:|---:|']
+    for a in world.ARMS:
+        first=Counter(traces.cycles(d,s,a)['first'] for s in seeds)
+        visits=[r for r in h.values() if r['case']['arm']==a]
+        missed=sum(r['tried'] and not r['same'] for r in visits)
+        visible=sum(d[r['case']['parent']]['area']==18 for r in visits) if a=='P' else '—'
+        lines.append(f"| {a} | "+' | '.join(map(str,[first[g] for g in (1,2,3,4,None)]+[missed,visible]))+' |')
     lines+=['','## 程序等价和重复','',
             '| 线 | 同图总次 | 同文字 | 同语法树 | 扩展盘一致 | 扩展未定义 | 连续三次同首代 | 两轮互补交替 |',
             '|---|---:|---:|---:|---:|---:|---:|---:|']
