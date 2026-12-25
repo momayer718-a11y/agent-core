@@ -1,0 +1,219 @@
+{
+  "checked": 544,
+  "host": {
+    "assigned": 544,
+    "dispatch_order_mismatches": 0,
+    "peak": 3,
+    "resumes": 0,
+    "returned": 544,
+    "roster_reads": 71
+  },
+  "models": {
+    "gpt-5.6-luna": 136,
+    "gpt-6-astra": 136,
+    "gpt-6-luna": 136,
+    "gpt-6-sol": 136
+  },
+  "second": 544,
+  "study": "loam",
+  "technical": {
+    "01-D3": {
+      "errors": 1,
+      "failed_quote": 1,
+      "turns": 1
+    },
+    "01-R3": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "01-S1": {
+      "past_limit": 1,
+      "turns": 1
+    },
+    "02-D2": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "02-R2": {
+      "errors": 1,
+      "failed_input_redirect": 1,
+      "turns": 1
+    },
+    "02-S2": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "05-P3": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "06-S2": {
+      "errors": 1,
+      "failed_input_redirect": 1,
+      "turns": 1
+    },
+    "07-R3": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "07-S1": {
+      "errors": 1,
+      "failed_expansion": 1,
+      "turns": 1
+    },
+    "08-F0": {
+      "errors": 1,
+      "failed_input_redirect": 1,
+      "turns": 1
+    },
+    "08-S4": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "09-P1": {
+      "errors": 1,
+      "failed_input_redirect": 1,
+      "turns": 1
+    },
+    "09-P3": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "09-S3": {
+      "errors": 2,
+      "failed_target": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "10-R2": {
+      "errors": 1,
+      "failed_expansion": 1,
+      "turns": 1
+    },
+    "11-S3": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "12-R4": {
+      "errors": 1,
+      "failed_input_redirect": 1,
+      "turns": 1
+    },
+    "13-R1": {
+      "past_limit": 10,
+      "turns": 1
+    },
+    "14-S2": {
+      "errors": 1,
+      "failed_input_redirect": 1,
+      "turns": 1
+    },
+    "16-R4": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "17-D1": {
+      "errors": 2,
+      "failed_quote": 2,
+      "turns": 1
+    },
+    "17-P1": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "17-R1": {
+      "errors": 1,
+      "failed_input_redirect": 1,
+      "turns": 1
+    },
+    "18-S4": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "19-R3": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "22-D4": {
+      "errors": 1,
+      "failed_expansion": 1,
+      "turns": 1
+    },
+    "22-P4": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "22-S4": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "23-D3": {
+      "errors": 1,
+      "failed_quote": 1,
+      "turns": 1
+    },
+    "23-S3": {
+      "errors": 1,
+      "failed_input_redirect": 1,
+      "turns": 1
+    },
+    "24-D2": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "26-P4": {
+      "errors": 1,
+      "failed_input_redirect": 1,
+      "turns": 1
+    },
+    "30-D4": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "31-S3": {
+      "errors": 1,
+      "failed_expansion": 1,
+      "turns": 1
+    },
+    "32-R2": {
+      "errors": 1,
+      "failed_target": 1,
+      "turns": 1
+    },
+    "32-S1": {
+      "errors": 1,
+      "failed_input_redirect": 1,
+      "turns": 1
+    }
+  },
+  "totals": {
+    "actions": 2211,
+    "commands": 2259,
+    "errors": 37,
+    "failed_expansion": 4,
+    "failed_input_redirect": 10,
+    "failed_quote": 4,
+    "failed_target": 2,
+    "matched": 2211,
+    "past_limit": 11,
+    "reordered": 0,
+    "script_rejected": 17
+  },
+  "turn_overlap": []
+}
