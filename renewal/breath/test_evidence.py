@@ -126,3 +126,13 @@ class EvidenceTest(unittest.TestCase):
             self.assertEqual(z['action']['pooled']['tied'],252)
         score = c.rank([m.SMALL-m.BASE]*2,5)
         self.assertEqual(score['winners'],[[0,1,3,6,7]])
+
+    def test_relation_with_changed_shared_rows(self):
+        from . import relation as rel
+        initial = ({100,120},{100})
+        changed = ({110,120},{110})
+        for pair,kind in [(changed,'direct'),(changed[::-1],'reverse'),(({110,120},{111}),'neither')]:
+            result=rel.compare(pair,initial,m.OUTER)
+            self.assertEqual((result['relation'],result['pair']),(kind,'neither'))
+        self.assertEqual(rel.compare(changed,({110},{110}),m.OUTER)['relation'],'indistinct')
+        self.assertIn('不可辨认',rel.table(synthetics()))

@@ -141,3 +141,42 @@ def trajectory_figure(h):
     d.text(40,1212,'方向为最后两行开格数减去上面两行开格数，再取 B 侧减 A 侧。旧式为 +20。同方向不代表同一张图。',17,500)
     d.text(40,1243,'换果按一边独有的颗数计算。再扩大时使用 A0、B0 两条主线。所有小盘算式的离线外推都不进入此图。',16,400,MUTED)
     return d.finish()
+
+
+def relation_figure(h):
+    r = verify.audit(h,strict=False)
+    pairs = (m.early(r,5,1),(r[5,5,'AB'],r[5,5,'BA']))
+    d = Chart(1120,586,'第 5 块调换组 · 共同开格改变，差图未变',
+              '第一代共同采第 10 行，第五代共同采第 11 行。只有左侧开的第 12、13 行逐格相同。')
+    d.text(38,49,'第 5 块地   /   各自的图变了，差别却没有变',29,650)
+    d.text(38,84,'只画新增的四行。上排是第一批新人。下排是三代小盘后，把两份旧外圈对调的结果。',17,400,MUTED)
+    d.path('M38 107 H1082')
+    d.square(758,31,16,INK)
+    d.text(783,45,'实际开格',16)
+    d.square(897,31,16,L)
+    d.text(922,45,'只有左侧开',16)
+    for x,title in [(320,'A 侧'),(601,'B 侧'),(914,'两侧之差')]:
+        d.text(x,144,title,19,650,INK,'middle')
+    for j,pair in enumerate(pairs):
+        y=174+j*164
+        a,b = [m.mask(t)&m.OUTER for t in pair]
+        require(a-b==m.T and not b-a and a&b==set(range(100+10*j,110+10*j)),'shifted common row')
+        d.text(38,y+35,('首次扩大','再次扩大')[j],21,650)
+        d.text(38,y+65,('A  /  B','AB  /  BA')[j],17,400,MUTED)
+        for line in range(4):
+            d.text(181,y+16+22*line,str(10+line),15,500,MUTED,'end')
+        for k,(x,selection) in enumerate(((211,a),(492,b),(805,a-b))):
+            color = L if k==2 else INK
+            for n in range(40):
+                d.square(x+22*(n%10),y+22*(n//10),20,color if n+100 in selection else NEUTRAL)
+            if k<2:
+                desc = f"外圈开 {len(selection)} 格，全盘 {pair[k]['answer']['n']} 分"
+            else:
+                desc = '仅 A 侧开第 12、13 行'
+            d.text(x+109,y+114,desc,16,500,INK if k<2 else L,'middle')
+        d.text(461,y+54,'−',24,500,MUTED,'middle')
+        d.text(757,y+54,'=',23,500,MUTED,'middle')
+    d.path('M38 486 H1082')
+    d.text(38,526,'共同开的行从 10 移到 11。两侧相减，40 个位置的状态全部重合，其中 20 格只在左边打开。',18,600)
+    d.text(38,560,'这是交换旧外圈后的一对。第一批新人与起始程序的方向相反。差图相同不代表整盘、双图或原程序重现。',16,400,MUTED)
+    return d.finish()
