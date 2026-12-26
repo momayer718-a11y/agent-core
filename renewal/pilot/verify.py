@@ -36,7 +36,7 @@ def transfer(prev, order):
         return y
     m = HIDDEN | f
     k = len(y)-len(m & y)
-    z = m & y
+    z = y & m
     for point in order:
         if k and point not in m:
             z.add(point)
