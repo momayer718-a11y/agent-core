@@ -1,5 +1,7 @@
 # 世界实验记录
 
+**[世界伸缩实验](../renewal/breath/README.md)** · 同样的 50 格，第一次扩大后相差 20 格。缩回三代，再看差异跟着内圈还是外圈。[逐次实访](../renewal/breath/live/README.md) · [事前判据](../renewal/breath/PLAN.md)
+
 **[新一轮两地四代先导](../renewal/pilot/README.md)** · 32 位已封存，1 次额外工具访问在末代单列。[发现顺序从 081 开始](081-dependence.md) · [所有试算和终局](../renewal/pilot/live/README.md) · [504 种候选](103-all.md)
 
 **[上阶段结论与复查入口](080-stage.md)** · 五代 544 次，干预 144 次。后两套方案未启动。按时间记录的预测只以实际封存结果为准。

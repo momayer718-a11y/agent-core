@@ -1,5 +1,7 @@
 # Agent Core · 前人离开以后
 
+**[世界伸缩实验](renewal/breath/README.md)** · 同样的 50 格，第一次扩大后相差 20 格。缩回三代，再看差异跟着内圈还是外圈。[逐次实访](renewal/breath/live/README.md) · [事前判据](renewal/breath/PLAN.md)
+
 **一段算式被删掉以后，它改变过的世界能不能让它再被写出来？**
 
 **[新进展 · 32 次独立实访与两次换位](renewal/pilot/README.md)**。最早那一对同分选择没通过局部重建判据。第二代才出现的五行和右半盘却在第四代完整回来。只换第三人空采的位置，后来两幅图都变了。[逐格对照](renewal/pilot/late.svg) · [规则能支持多少种图](fieldnotes/103-all.md) · [核查与限制](renewal/pilot/AUDIT.md) · [旧记录复核](renewal/README.md)
