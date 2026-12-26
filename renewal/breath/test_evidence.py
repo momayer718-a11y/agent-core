@@ -88,3 +88,20 @@ class EvidenceTest(unittest.TestCase):
             self.assertTrue(isclose(x['p_same_numerator']/x['p_same_denominator'],prob))
             for o in orders[::11]:
                 self.assertEqual(cut.transition(o,a,b,n=2)['moved'],len(cut.plate(o,a,2)-cut.plate(o,b,2)))
+
+    def test_all_cuts_on_four_positions(self):
+        domain = range(4)
+        masks = [set(s) for n in range(3) for s in combinations(domain,n)]
+        for a,b in combinations(masks,2):
+            diff = a^b
+            for order in permutations(domain):
+                z = cut.minimal(order,a,b,2)
+                merge = set(z['clear_to_merge'])
+                keep = set(z['keep_for_A']+z['keep_for_B'])
+                orig = [cut.plate(order,x,2) for x in (a,b)]
+                for n in range(len(diff)+1):
+                    for subset in combinations(diff,n):
+                        clears = set(subset)
+                        after = [cut.plate(order,x-clears,2) for x in (a,b)]
+                        self.assertEqual(after[0]==after[1],merge<=clears)
+                        self.assertEqual(orig==after,not (keep&clears))

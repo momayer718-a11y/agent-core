@@ -26,6 +26,25 @@ def transition(order,a,b,n=18):
                 p_same=round(same_orders/orders,10))
 
 
+def minimal(order,a,b,n=18):
+    """Only individual unequal switches may be cleared. Common openings are fixed."""
+    rank = {p:j for j,p in enumerate(order)}
+    require(len(rank)==len(order) and a<=rank.keys() and b<=rank.keys(),'universe')
+    common,delta = a&b,a^b
+    f,g = plate(order,a,n),plate(order,b,n)
+    union_head = plate(order,common,n)
+    erase = delta&union_head
+    def prefix(y,other,fruits):
+        end = max(rank[x] for x in fruits)
+        return {p for p in y-other if rank[p]<end}
+    keep_a,keep_b = prefix(a,b,f),prefix(b,a,g)
+    require(plate(order,a-erase,n)==plate(order,b-erase,n)==union_head,'erasure')
+    require(plate(order,common|keep_a,n)==f and plate(order,common|keep_b,n)==g,'reconstruction')
+    require(erase<=keep_a|keep_b,'cuts')
+    return dict(clear_to_merge=sorted(erase), keep_for_A=sorted(keep_a), keep_for_B=sorted(keep_b),
+                only_A_fruit=sorted(f-g), only_B_fruit=sorted(g-f))
+
+
 def ablate(order,rows):
     """Leave shared switches fixed, remove disagreement at both-dry or at other sites."""
     a,b = (m.mask(r)&m.SMALL for r in rows)
@@ -42,7 +61,7 @@ def ablate(order,rows):
                              d=m.score(v)-m.score(u), outer_moved=len((u^v)&m.OUTER))
     require(results['clear_all_differences']['moved']==0,'leak')
     return dict(both_dry_differences=sorted(dry), other_differences=sorted(other),
-                variations=results, cutoff=transition(order,a,b))
+                variations=results, cutoff=transition(order,a,b), minimal=minimal(order,a,b))
 
 
 def link(routes,block,g,plan=None):
