@@ -180,3 +180,55 @@ def relation_figure(h):
     d.text(38,526,'共同开的行从 10 移到 11。两侧相减，40 个位置的状态全部重合，其中 20 格只在左边打开。',18,600)
     d.text(38,560,'这是交换旧外圈后的一对。第一批新人与起始程序的方向相反。差图相同不代表整盘、双图或原程序重现。',16,400,MUTED)
     return d.finish()
+
+
+def exchange_figure(h):
+    r = verify.audit(h,strict=False)
+    d = Chart(1200,700,'第 3 块地 · 改变内圈与外圈',
+              '每格代表一个真实外圈位置，圆点是果子，青色是实际开格。每个访客都拿到 18 分。')
+    d.text(38,48,'第 3 块地   /   把两份旧外圈互换，会发生什么？',29,650)
+    d.text(38,83,'每幅图只画再次扩大后的四行，位置依次为 100 至 139。六位不同访客都采中全盘的 18 颗。',17,400,MUTED)
+    d.square(887,31,17,L)
+    d.text(913,46,'实际开格',16)
+    d.out.append(f'<circle cx="1038" cy="39" r="8" fill="{R}"/>')
+    d.text(1056,46,'当场有果',16)
+    d.path('M38 109 H1162')
+    markers={}
+    for col,title in enumerate(('外圈全新','接回旧 A 外圈','接回旧 B 外圈')):
+        x=175+332*col
+        d.text(x+144,150,title,21,650,INK,'middle')
+        for j,inner in enumerate('AB'):
+            tag=inner+'0AB'[col]
+            v=r[3,5,tag]
+            y=187+204*j
+            fruit=m.fruit(v)&m.OUTER
+            action=m.mask(v)&m.OUTER
+            require(v['answer']['n']==18 and fruit<=action,'presented scores')
+            if col:
+                require((fruit,action)==((set(),set()) if col==1 else
+                        ({120,129,132,136},m.T)),'physical swap')
+            if not col:
+                d.text(38,y+47,inner+' 内圈',21,650)
+                d.text(38,y+76,'第三代小盘',16,400,MUTED)
+            for i in range(4):
+                d.text(x-12,y+20+i*29,10+i,14,500,MUTED,'end')
+            for p in range(100,140):
+                px,py=x+29*(p%10), y+29*(p//10-10)
+                d.square(px,py,27,L if p in action else NEUTRAL)
+                if p in fruit:
+                    attr=f'{tag}-{p}'
+                    markers[attr]=(px+13.5,py+13.5)
+                    d.out.append(f'<circle data-cell="{attr}" cx="{px+13.5}" cy="{py+13.5}" '
+                                 f'r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>')
+            d.text(x+144,y+149,f'{tag}    {len(fruit)} 颗果，开 {len(action)} 格',18,550,INK,'middle')
+    d.path('M38 580 H1162')
+    d.text(38,620,'看右边两列。换内圈，结果没变。换旧外圈，4 颗果子出现，两位来访者都把它们扩成 20 个开格。',18,600)
+    d.text(38,662,'左列没有恢复旧外圈。两位新人看到相同的 8 颗外圈果，却在 13 格上有不同选择。内圈果子并不相同。',16,400,MUTED)
+    a,z=(r[3,5,t] for t in ('A0','B0'))
+    require(m.fruit(a)&m.OUTER==m.fruit(z)&m.OUTER and len(m.fruit(a)&m.OUTER)==8 and
+            len((m.mask(a)^m.mask(z))&m.OUTER)==13 and m.fruit(a)!=m.fruit(z),'fresh opening')
+    svg=d.finish()
+    doc=ET.fromstring(svg)
+    require({t.get('data-cell'):(float(t.get('cx')),float(t.get('cy'))) for t in doc.iter()
+             if t.get('data-cell')}==markers and len(markers)==24,'markers')
+    return svg

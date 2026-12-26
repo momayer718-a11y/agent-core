@@ -32,7 +32,7 @@ def products(h):
             'COMMON.md':tables.rows_report(h),'RELATION.md':relation.table(h),
             'SAME.md':tables.calibration(h),
             'REENTRY.md':reentry.describe(h),'VISIBILITY.md':visibility.table(h),
-            'trajectory.svg':illustrate.trajectory_figure(h),
+            'trajectory.svg':illustrate.trajectory_figure(h),'exchange.svg':illustrate.exchange_figure(h),
             'channel.svg':illustrate.transfer_figure(h),'shift.svg':illustrate.relation_figure(h)}
 
 

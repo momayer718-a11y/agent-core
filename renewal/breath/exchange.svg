@@ -1,0 +1,317 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img">
+<title>第 3 块地 · 改变内圈与外圈</title>
+<desc>每格代表一个真实外圈位置，圆点是果子，青色是实际开格。每个访客都拿到 18 分。</desc>
+<rect width="1200" height="700" fill="#f8f8f3"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="38" y="48" font-size="29" font-weight="650" fill="#153941" text-anchor="start">第 3 块地   /   把两份旧外圈互换，会发生什么？</text>
+<text x="38" y="83" font-size="17" font-weight="400" fill="#48656c" text-anchor="start">每幅图只画再次扩大后的四行，位置依次为 100 至 139。六位不同访客都采中全盘的 18 颗。</text>
+<rect x="887" y="31" width="17" height="17" rx="2.00" fill="#14766c"/>
+<text x="913" y="46" font-size="16" font-weight="400" fill="#153941" text-anchor="start">实际开格</text>
+<circle cx="1038" cy="39" r="8" fill="#cd591c"/>
+<text x="1056" y="46" font-size="16" font-weight="400" fill="#153941" text-anchor="start">当场有果</text>
+<path d="M38 109 H1162" stroke="#cbd9d6" fill="none"/>
+<text x="319" y="150" font-size="21" font-weight="650" fill="#153941" text-anchor="middle">外圈全新</text>
+<text x="38" y="234" font-size="21" font-weight="650" fill="#153941" text-anchor="start">A 内圈</text>
+<text x="38" y="263" font-size="16" font-weight="400" fill="#48656c" text-anchor="start">第三代小盘</text>
+<text x="163" y="207" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">10</text>
+<text x="163" y="236" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">11</text>
+<text x="163" y="265" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">12</text>
+<text x="163" y="294" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">13</text>
+<rect x="175" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="204" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="233" y="187" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="262" y="187" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="291" y="187" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="A0-104" cx="304.5" cy="200.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="320" y="187" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="A0-105" cx="333.5" cy="200.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="349" y="187" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="A0-106" cx="362.5" cy="200.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="378" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="407" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="436" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="175" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="204" y="216" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="233" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="262" y="216" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="A0-113" cx="275.5" cy="229.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="291" y="216" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="320" y="216" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="A0-115" cx="333.5" cy="229.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="349" y="216" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="378" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="407" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="436" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="175" y="245" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="A0-120" cx="188.5" cy="258.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="204" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="233" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="262" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="291" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="320" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="349" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="378" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="407" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="436" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="175" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="204" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="233" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="A0-132" cx="246.5" cy="287.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="262" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="291" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="320" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="349" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="A0-136" cx="362.5" cy="287.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="378" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="407" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="436" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<text x="319" y="336" font-size="18" font-weight="550" fill="#153941" text-anchor="middle">A0    8 颗果，开 21 格</text>
+<text x="38" y="438" font-size="21" font-weight="650" fill="#153941" text-anchor="start">B 内圈</text>
+<text x="38" y="467" font-size="16" font-weight="400" fill="#48656c" text-anchor="start">第三代小盘</text>
+<text x="163" y="411" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">10</text>
+<text x="163" y="440" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">11</text>
+<text x="163" y="469" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">12</text>
+<text x="163" y="498" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">13</text>
+<rect x="175" y="391" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="204" y="391" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="233" y="391" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="262" y="391" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="291" y="391" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="B0-104" cx="304.5" cy="404.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="320" y="391" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="B0-105" cx="333.5" cy="404.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="349" y="391" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="B0-106" cx="362.5" cy="404.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="378" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="407" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="436" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="175" y="420" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="204" y="420" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="233" y="420" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="262" y="420" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="B0-113" cx="275.5" cy="433.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="291" y="420" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="320" y="420" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="B0-115" cx="333.5" cy="433.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="349" y="420" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="378" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="407" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="436" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="175" y="449" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="B0-120" cx="188.5" cy="462.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="204" y="449" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="233" y="449" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="262" y="449" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="291" y="449" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="320" y="449" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="349" y="449" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="378" y="449" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="407" y="449" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="436" y="449" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="175" y="478" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="204" y="478" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="233" y="478" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="B0-132" cx="246.5" cy="491.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="262" y="478" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="291" y="478" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="320" y="478" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="349" y="478" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="B0-136" cx="362.5" cy="491.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="378" y="478" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="407" y="478" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="436" y="478" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<text x="319" y="540" font-size="18" font-weight="550" fill="#153941" text-anchor="middle">B0    8 颗果，开 28 格</text>
+<text x="651" y="150" font-size="21" font-weight="650" fill="#153941" text-anchor="middle">接回旧 A 外圈</text>
+<text x="495" y="207" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">10</text>
+<text x="495" y="236" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">11</text>
+<text x="495" y="265" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">12</text>
+<text x="495" y="294" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">13</text>
+<rect x="507" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="536" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="565" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="594" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="623" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="652" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="681" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="710" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="739" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="768" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="507" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="536" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="565" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="594" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="623" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="652" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="681" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="710" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="739" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="768" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="507" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="536" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="565" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="594" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="623" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="652" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="681" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="710" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="739" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="768" y="245" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="507" y="274" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="536" y="274" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="565" y="274" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="594" y="274" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="623" y="274" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="652" y="274" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="681" y="274" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="710" y="274" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="739" y="274" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="768" y="274" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<text x="651" y="336" font-size="18" font-weight="550" fill="#153941" text-anchor="middle">AA    0 颗果，开 0 格</text>
+<text x="495" y="411" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">10</text>
+<text x="495" y="440" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">11</text>
+<text x="495" y="469" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">12</text>
+<text x="495" y="498" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">13</text>
+<rect x="507" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="536" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="565" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="594" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="623" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="652" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="681" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="710" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="739" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="768" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="507" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="536" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="565" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="594" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="623" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="652" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="681" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="710" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="739" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="768" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="507" y="449" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="536" y="449" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="565" y="449" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="594" y="449" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="623" y="449" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="652" y="449" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="681" y="449" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="710" y="449" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="739" y="449" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="768" y="449" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="507" y="478" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="536" y="478" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="565" y="478" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="594" y="478" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="623" y="478" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="652" y="478" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="681" y="478" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="710" y="478" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="739" y="478" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="768" y="478" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<text x="651" y="540" font-size="18" font-weight="550" fill="#153941" text-anchor="middle">BA    0 颗果，开 0 格</text>
+<text x="983" y="150" font-size="21" font-weight="650" fill="#153941" text-anchor="middle">接回旧 B 外圈</text>
+<text x="827" y="207" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">10</text>
+<text x="827" y="236" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">11</text>
+<text x="827" y="265" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">12</text>
+<text x="827" y="294" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">13</text>
+<rect x="839" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="868" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="897" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="926" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="955" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="984" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="1013" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="1042" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="1071" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="1100" y="187" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="839" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="868" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="897" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="926" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="955" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="984" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="1013" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="1042" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="1071" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="1100" y="216" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="839" y="245" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="AB-120" cx="852.5" cy="258.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="868" y="245" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="897" y="245" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="926" y="245" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="955" y="245" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="984" y="245" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="1013" y="245" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="1042" y="245" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="1071" y="245" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="1100" y="245" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="AB-129" cx="1113.5" cy="258.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="839" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="868" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="897" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="AB-132" cx="910.5" cy="287.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="926" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="955" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="984" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="1013" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="AB-136" cx="1026.5" cy="287.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="1042" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="1071" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="1100" y="274" width="27" height="27" rx="2.00" fill="#14766c"/>
+<text x="983" y="336" font-size="18" font-weight="550" fill="#153941" text-anchor="middle">AB    4 颗果，开 20 格</text>
+<text x="827" y="411" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">10</text>
+<text x="827" y="440" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">11</text>
+<text x="827" y="469" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">12</text>
+<text x="827" y="498" font-size="14" font-weight="500" fill="#48656c" text-anchor="end">13</text>
+<rect x="839" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="868" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="897" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="926" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="955" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="984" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="1013" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="1042" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="1071" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="1100" y="391" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="839" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="868" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="897" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="926" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="955" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="984" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="1013" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="1042" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="1071" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="1100" y="420" width="27" height="27" rx="2.00" fill="#dfe6e4"/>
+<rect x="839" y="449" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="BB-120" cx="852.5" cy="462.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="868" y="449" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="897" y="449" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="926" y="449" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="955" y="449" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="984" y="449" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="1013" y="449" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="1042" y="449" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="1071" y="449" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="1100" y="449" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="BB-129" cx="1113.5" cy="462.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="839" y="478" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="868" y="478" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="897" y="478" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="BB-132" cx="910.5" cy="491.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="926" y="478" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="955" y="478" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="984" y="478" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="1013" y="478" width="27" height="27" rx="2.00" fill="#14766c"/>
+<circle data-cell="BB-136" cx="1026.5" cy="491.5" r="6.7" fill="#ed8131" stroke="white" stroke-width="2"/>
+<rect x="1042" y="478" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="1071" y="478" width="27" height="27" rx="2.00" fill="#14766c"/>
+<rect x="1100" y="478" width="27" height="27" rx="2.00" fill="#14766c"/>
+<text x="983" y="540" font-size="18" font-weight="550" fill="#153941" text-anchor="middle">BB    4 颗果，开 20 格</text>
+<path d="M38 580 H1162" stroke="#cbd9d6" fill="none"/>
+<text x="38" y="620" font-size="18" font-weight="600" fill="#153941" text-anchor="start">看右边两列。换内圈，结果没变。换旧外圈，4 颗果子出现，两位来访者都把它们扩成 20 个开格。</text>
+<text x="38" y="662" font-size="16" font-weight="400" fill="#48656c" text-anchor="start">左列没有恢复旧外圈。两位新人看到相同的 8 颗外圈果，却在 13 格上有不同选择。内圈果子并不相同。</text>
+</g></svg>
