@@ -6,7 +6,7 @@ from math import comb
 from statistics import mean
 import unittest
 
-from . import evidence, relocate, tail, twins
+from . import criteria, evidence, relocate, tail, twins
 from . import review as r
 
 
@@ -107,6 +107,13 @@ class EmptySiteTests(unittest.TestCase):
                          ('21-R3', 4, 5, (75, 95, 97), (11, 13, 33)))
         self.assertEqual(twins.effects(self.h, a, '15-D3'), ((78,), (80,), 3, 3, 14, 15))
         self.assertEqual(twins.effects(self.h, b, '21-R4'), ((), (), 12, 12, 15, 15))
+        self.assertEqual(set(a.opened_only), criteria.LEFT)
+        self.assertEqual(set(a.trial_only)-criteria.CUES, criteria.RIGHT)
+        old = r.fruits(self.h['15-D3'])
+        other = r.crop(self.h['15-D3'], self.h[a.key]['tests'][a.trial-1]['picks'])
+        self.assertEqual(old ^ other, criteria.CUES)
+        self.assertEqual(len(old & other), 17)
+        self.assertFalse((old | other) & (criteria.LEFT | criteria.RIGHT))
         with self.assertRaises(ValueError):
             twins.effects(self.h, a, '21-R4')
 
