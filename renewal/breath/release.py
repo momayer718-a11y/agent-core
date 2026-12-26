@@ -30,6 +30,7 @@ def products(h):
             'lower.json':json_text(lower_choices(h)),
             'FIFTH.md':tables.comparison(results),'TRACE.md':tables.trajectory(results),
             'COMMON.md':tables.rows_report(h),'RELATION.md':relation.table(h),
+            'SAME.md':tables.calibration(h),
             'REENTRY.md':reentry.describe(h),'VISIBILITY.md':visibility.table(h),
             'trajectory.svg':illustrate.trajectory_figure(h),
             'channel.svg':illustrate.transfer_figure(h),'shift.svg':illustrate.relation_figure(h)}

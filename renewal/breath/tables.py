@@ -175,3 +175,36 @@ def rows_report(h):
     out+=['','该排名只涉及横向五行的家族。旧的相同部分在排名中靠前，不代表旧的分歧恢复。'
           '每条路线只在本行去重，不同行可能共用来访者。','']
     return '\n'.join(out)
+
+
+def calibration(h):
+    from . import cut, verify
+    r=verify.audit(h)
+    plan=verify.spec()
+    out=['# 同盘之下，每一对新人能留下多大差异','',
+         '前两列始终为彼此独立的 00、00r。每对看到同一张盘，连历史开关都已经清空。'
+         '型号、分数上限、表达式语言一致。外圈 N 是事先约定的有方向差。'
+         '全差、内差、外差是实际不一致的格数。共同空位指两边盘上均没有果子却选得不同。','',
+         *heading('两位来访者','得分','全差','内差','外差','共同空位','N')]
+    diagnostics=[]
+    for b in range(1,9):
+        a,z=(r[b,5,t] for t in ('00','00r'))
+        p=m.pair((a,z))
+        y=p['action']
+        out.append(row(' / '.join(map(link,p['ids'])),' / '.join(map(str,p['caught'])),y['diff'],
+                       y['inner'],y['outer'],p['dry'],signed(y['d'])))
+        rain=plan['orders'][f'{b}-2']
+        x,q=m.mask(a)&m.SMALL,m.mask(z)&m.SMALL
+        result=cut.transition(rain,x,q)
+        p_same=result['p_same_numerator']/result['p_same_denominator']
+        diagnostics.append(row(b,len(x),len(q),result['available_both'],result['available_either'],
+                               f'{p_same:.7g}',result['moved']))
+    out+=['','## 只在观察端重放一步','',
+          '从[第一对同盘](../../fieldnotes/127-no-past.md)得到这个问题。只取这两人的内圈动作，不读外圈。'
+          '表中先列两侧各自的开格数。I、U 为双方都能结果和至少一侧能结果的格数。'
+          '同盘概率是假设均匀乱序时，组合数(I,18) 除以组合数(U,18)。最后一列只复用本块第二代的既定雨序重算。'
+          '本次仍在第五代停止，没人进入这次离线假想的盘面。','',
+          *heading('地块','00 内开','00r 内开','I','U','均匀乱序同盘概率','旧雨换果'),
+          *diagnostics,'','一块地只取一对。这里给不出每一种盘面的随机程度。'
+          '先有可持续的物理差异，不足以证实某一种旧差异会按照原样延续。','']
+    return '\n'.join(out)
