@@ -93,6 +93,25 @@ def input_failure(value, gate, case):
     return value, 0
 
 
+def flagged_tool_metadata(receipt, incident):
+    """Verify the recorded boundary violation. It remains an exclusion."""
+    require(receipt['id'] == incident['id'] and len(receipt['turns']) == 1
+            and receipt['turns'][0]['id'] == incident['turn'] and
+            receipt['other'] == ['mcpToolCall']*3, 'unexpected app receipt')
+    tools = incident['tools']
+    require(len({t['id'] for t in tools}) == len(tools) == 6 and
+            all(t['type'] == 'mcpToolCall' and t['server'] == 'cua_repl' and t['tool'] == 'js'
+                for t in tools[:3]), 'unexpected tool count')
+    expected = [('completed', 'await cua.getState();'),
+                ('failed', 'let app = await cua.getApp("终端");'),
+                ('failed', 'let app = await cua.getApp("com.apple.Terminal");')]
+    require([(t['status'],t['code']) for t in tools[:3]] == expected and
+            tools[3:] == [dict(type='command',id=c['id']) for c in receipt['turns'][0]['commands']],
+            'unexpected tool sequence')
+    return dict(case='02-4-3V', seq=29, last_generation=True, excluded_from_clean_pair=True,
+                extra_tool_calls=3, status_reads=1, failed_app_lookups=2)
+
+
 def one(root, primary='one', second=None, complete=False):
     plan = station.verify(root)
     h, roster, status = station.snapshot(root, plan)
@@ -112,7 +131,7 @@ def one(root, primary='one', second=None, complete=False):
                         'extra or missing identities')
     totals, models = Counter(), Counter()
     ids = set()
-    errors = []
+    errors, exceptions = [], []
     for c,name in roster:
         k = c['id']
         file = root/'visits'/primary/(name+'.json')
@@ -131,7 +150,15 @@ def one(root, primary='one', second=None, complete=False):
         counts, issues = reconcile_one(dict(row,model=c['model']), inspected, plan['gate'])
         if failed:
             counts.update(commands=failed, errors=failed, failed_input_redirect=failed)
-        if issues:
+        if k == '02-4-3V':
+            require(issues == ['other tool'] and result['info']['seq']==29
+                    and c['gen']==4 and c['tags']==['3V'], 'unexpected deviation')
+            metadata = base.read(root/'audit'/('incident-'+primary+'.json'))
+            if second:
+                require(metadata == base.read(root/'audit'/('incident-'+second+'.json')),
+                        'different tool metadata')
+            exceptions.append(flagged_tool_metadata(value, metadata))
+        elif issues:
             errors.append((k,issues))
         totals.update(counts)
         totals.update(visits=1, turns=len(value['turns']), numeric=len(row['attempts']),
@@ -141,7 +168,8 @@ def one(root, primary='one', second=None, complete=False):
         raise ValueError('unreconciled '+str(errors))
     require(totals['matched'] == totals['actions'], 'operation gap')
     return dict(complete=complete, double_read=bool(second), host=stats,
-                model_counts=dict(models), activity=dict(totals))
+                model_counts=dict(models), activity=dict(totals), scope_exceptions=exceptions,
+                visits_without_extra_tools=len(ids)-len(exceptions))
 
 
 if __name__ == '__main__':
