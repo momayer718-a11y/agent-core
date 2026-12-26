@@ -1,6 +1,6 @@
 # Agent Core · 前人离开以后
 
-**[世界伸缩实验](renewal/breath/README.md)** · 同样的 50 格，第一次扩大后相差 20 格。缩回三代，再看差异跟着内圈还是外圈。[逐次实访](renewal/breath/live/README.md) · [事前判据](renewal/breath/PLAN.md)
+**[世界伸缩实验 · 153 次实访已完成](renewal/breath/README.md)**。缩回三代再扩大，内圈仍能辨认共同五行，八对都没完整恢复旧分歧。互换旧外圈，六块地的行动随之翻向。[六张盘对照](renewal/breath/exchange.svg) · [逐次实访](renewal/breath/live/README.md) · [复算](renewal/breath/AUDIT.md)
 
 **一段算式被删掉以后，它改变过的世界能不能让它再被写出来？**
 

@@ -1,6 +1,6 @@
 # 世界实验记录
 
-**[世界伸缩实验](../renewal/breath/README.md)** · 同样的 50 格，第一次扩大后相差 20 格。缩回三代，再看差异跟着内圈还是外圈。[逐次实访](../renewal/breath/live/README.md) · [事前判据](../renewal/breath/PLAN.md)
+**[世界伸缩实验 · 153 次实访已完成](../renewal/breath/README.md)**。缩回三代再扩大，内圈仍能辨认共同五行，八对都没完整恢复旧分歧。互换旧外圈，六块地的行动随之翻向。[六张盘对照](../renewal/breath/exchange.svg) · [逐次实访](../renewal/breath/live/README.md) · [复算](../renewal/breath/AUDIT.md)
 
 **[新一轮两地四代先导](../renewal/pilot/README.md)** · 32 位已封存，1 次额外工具访问在末代单列。[发现顺序从 081 开始](081-dependence.md) · [所有试算和终局](../renewal/pilot/live/README.md) · [504 种候选](103-all.md)
 
@@ -285,6 +285,8 @@
 [134 · 不接回旧外圈，原来的 143 处分歧中 23 处同向、23 处反向](134-inner.md)
 
 [135 · 两种清空，两种完全不同的结果](135-empty.md)
+
+[136 · 这一次，世界还记得共同的五行，却没有精确保住两支的区别](136-conclusion.md)
 
 ## 已完成的六组前置实验
 
