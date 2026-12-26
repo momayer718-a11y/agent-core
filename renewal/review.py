@@ -3,7 +3,6 @@ from collections import Counter
 from dataclasses import dataclass
 import json
 from pathlib import Path
-import sys
 
 from atlas import sites
 from loam import book, check, world
@@ -71,7 +70,9 @@ def same(x, y):
 
 def compare_sibling(actual, control):
     a, b = actual['case'], control['case']
-    require(b['arm'] == 'S' and all(a[k] == b[k] for k in ('seed', 'gen', 'model', 'cost'))
+    require(a['arm'] == 'P' and b['arm'] == 'S'
+            and all(a[k] == b[k] for k in ('seed', 'gen', 'model', 'cost'))
+            and a['cost'] == actual['view']['cost'] == control['view']['cost']
             and fruits(control) == crop(actual, ()) == crop(control, ()), 'bad cut comparison')
 
 
@@ -95,15 +96,17 @@ def edge(h, s, arm, g):
     left, right = h[a], h[b]
     x, y, f = picks(left), picks(right), fruits(right)
     fee = right['view']['cost']
-    require(right['case']['parent'] == a and f == crop(right, x), 'wrong transition')
+    require(right['case']['parent'] == a and right['case']['id'] == b
+            and left['case']['id'] == a and f == crop(right, x)
+            and fee == right['case']['cost'], 'wrong transition')
     gain = len(x & f) * (10 if fee else 1) - fee * len(x - f)
     ceiling = min(len(f), 50) * (10 if fee else 1)
     neutral = h[key(s, 'S', g + 1)]
     if arm == 'P':
         compare_sibling(right, neutral)
         require(len(x & f) == min(18, len(x)), 'priority rule')
-    return Edge(a,b,arm,len(x),f <= x,gain == ceiling,same(x,y),x == f,
-                f != crop(right, ()),same(x,picks(neutral)),fee)
+    return Edge(a, b, arm, len(x), f <= x, gain == ceiling, same(x, y), x == f,
+                f != crop(right, ()), same(x, picks(neutral)), fee)
 
 
 @dataclass(frozen=True)
@@ -135,10 +138,10 @@ class Window:
 
 
 def window(h, one, two):
-    require(one.b == two.a and one.arm == two.arm,'unrelated handoffs')
-    a,b,c = [h[k] for k in (one.a,one.b,two.b)]
-    x,y,z = map(picks,(a,b,c))
-    before,after = fruits(b),fruits(c)
+    require(one.b == two.a and one.arm == two.arm, 'unrelated handoffs')
+    a, b, c = (h[k] for k in (one.a, one.b, two.b))
+    x, y, z = map(picks, (a, b, c))
+    before, after = fruits(b), fruits(c)
     cut = h[key(c['case']['seed'], 'S', c['case']['gen'])]
     if one.arm == 'P':
         compare_sibling(c,cut)
@@ -152,10 +155,11 @@ def window(h, one, two):
         require(taken == required, 'single deletion did not remove priority')
     if one.arm in 'RS':
         require(not required and not (one.changed or two.changed), 'feedback in disconnected branch')
-    return Window(one,two,one.exact and two.exact,one.changed and two.changed,
-                  same(x,picks(cut)),bool(z) and z < x,len(x),len(z),len(z & after),
-                  len((z-after)&x),len(z-after-x),*map(lambda t:tuple(sorted(t)),
-                  (filled,grown,taken,required)),len(y))
+    sets = (filled, grown, taken, required)
+    return Window(one, two, one.exact and two.exact, one.changed and two.changed,
+                  same(x, picks(cut)), bool(z) and z < x, len(x), len(z), len(z & after),
+                  len((z - after) & x), len(z - after - x),
+                  *(tuple(sorted(v)) for v in sets), len(y))
 
 
 def inspect(h):
