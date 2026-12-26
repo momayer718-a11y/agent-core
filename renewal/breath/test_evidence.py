@@ -114,3 +114,15 @@ class EvidenceTest(unittest.TestCase):
         self.assertEqual(m.same_places(baseline,baseline)['same'],3)
         self.assertEqual(m.same_places(baseline,baseline[::-1])['net'],-3)
         self.assertEqual(m.same_places((set(),set()),baseline)['lost'],3)
+
+    def test_common_rows_without_or_with_a_signal(self):
+        from . import common as c
+        for j in range(1,6):
+            for obj,expected in [([set()],(1,252)),([m.BASE],(252 if j%2 else 1,1))]:
+                y=c.rank(obj,j)
+                self.assertEqual((y['rank'],y['tied']),expected)
+        for z in c.report(synthetics()).values():
+            self.assertEqual(z['action']['pooled']['rank'],1)
+            self.assertEqual(z['action']['pooled']['tied'],252)
+        score = c.rank([m.SMALL-m.BASE]*2,5)
+        self.assertEqual(score['winners'],[[0,1,3,6,7]])
