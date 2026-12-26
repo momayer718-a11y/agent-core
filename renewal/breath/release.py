@@ -4,7 +4,7 @@ import json
 import sys
 
 from . import (common, illustrate, metrics, pages, reentry, relation, tables,
-               verify, visibility)
+               verify, visibility, witness)
 from .surface import require
 
 
@@ -30,7 +30,7 @@ def products(h):
             'lower.json':json_text(lower_choices(h)),
             'FIFTH.md':tables.comparison(results),'TRACE.md':tables.trajectory(results),
             'COMMON.md':tables.rows_report(h),'RELATION.md':relation.table(h),
-            'SAME.md':tables.calibration(h),
+            'SAME.md':tables.calibration(h),'CHOICES.md':witness.table(h),
             'REENTRY.md':reentry.describe(h),'VISIBILITY.md':visibility.table(h),
             'trajectory.svg':illustrate.trajectory_figure(h),'exchange.svg':illustrate.exchange_figure(h),
             'channel.svg':illustrate.transfer_figure(h),'shift.svg':illustrate.relation_figure(h)}
