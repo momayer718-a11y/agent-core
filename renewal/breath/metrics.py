@@ -116,6 +116,20 @@ def trajectory(routes,b):
     return stages
 
 
+def same_places(current,prior,zone=OUTER):
+    a,b = (p&zone for p in current)
+    u,v = (p&zone for p in prior)
+    stable = ((a-b)&(u-v))|((b-a)&(v-u))
+    reversed_set = ((a-b)&(v-u))|((b-a)&(u-v))
+    lost = (u^v)-(a^b)
+    introduced = (a^b)-(u^v)
+    require(len(u^v)==len(stable)+len(reversed_set)+len(lost),'position totals')
+    margin = len(stable)-len(reversed_set)
+    require(2*margin==len(a^v)+len(b^u)-len(a^u)-len(b^v),'distance comparison')
+    return dict(same=len(stable),reverse=len(reversed_set),lost=len(lost),
+                new=len(introduced),net=margin,original=len(u^v))
+
+
 def outcome(routes,b):
     first_rows = early(routes,b,1)
     initial = tuple(map(mask,first_rows))
@@ -129,7 +143,10 @@ def outcome(routes,b):
     for name,(a,z) in PAIRS.items():
         c = contrasts[name]
         c['alignment'] = alignment(d1,c['action']['d'],noise)
-        c['matches'] = matches((mask(rows[a]),mask(rows[z])),initial)
+        selected = mask(rows[a]),mask(rows[z])
+        c['matches'] = matches(selected,initial)
+        c['position'] = dict(first=same_places(selected,initial),
+                             founders=same_places(selected,FOUNDERS))
     factors = {k:factorial({t:score(fn(z)) for t,z in rows.items()})
                for k,fn in [('action',mask),('fruit',fruit)]}
     collapse = next((p['gen'] for p in stages if not p['moved']),None)

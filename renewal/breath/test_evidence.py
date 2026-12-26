@@ -105,3 +105,12 @@ class EvidenceTest(unittest.TestCase):
                         after = [cut.plate(order,x-clears,2) for x in (a,b)]
                         self.assertEqual(after[0]==after[1],merge<=clears)
                         self.assertEqual(orig==after,not (keep&clears))
+
+    def test_complete_silence_and_split_outside_reference(self):
+        baseline = (set(),{120,121,122})
+        chosen = ({120},{121,119})
+        self.assertEqual(m.same_places(chosen,baseline),dict(
+            same=1,reverse=1,lost=1,new=1,net=0,original=3))
+        self.assertEqual(m.same_places(baseline,baseline)['same'],3)
+        self.assertEqual(m.same_places(baseline,baseline[::-1])['net'],-3)
+        self.assertEqual(m.same_places((set(),set()),baseline)['lost'],3)
