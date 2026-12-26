@@ -144,3 +144,76 @@ def outcome(routes,b):
     return dict(block=b, stages=stages, first_equal_view=collapse, first_equal_core=loss,
                 contrasts=contrasts, factorial=factors,
                 final_sources={t:r['case']['id'] for t,r in rows.items()})
+
+
+def hidden(history):
+    """Only distinct actual respondents count. Cross-site coincidences are separate."""
+    small = [r for r in history.values() if r['view']['height']==10]
+    small.sort(key=lambda r:r['info']['seq'])
+    details = {}
+    for r in small:
+        mode, y = pages.extrapolate(r)
+        details[r['case']['id']] = dict(mode=mode, inner=len(mask(r)),
+            outer=None if y is None else sorted(y&OUTER),
+            s=None if y is None else score(y), equals_common_seed=mask(r)==BASE,
+            full_seed=None if mode!='可用' else next((k for k,shape in zip('AB',FOUNDERS)
+                                                     if y==shape),None))
+    twins = []
+    for u,v in combinations(small,2):
+        if mask(u)!=mask(v):
+            continue
+        i,j = (r['case']['id'] for r in (u,v))
+        x,y = details[i],details[j]
+        possible = x['mode']==y['mode']=='可用'
+        twins.append(dict(ids=[i,j], same_block=u['case']['block']==v['case']['block'],
+                          same_stage=u['case']['gen']==v['case']['gen'],
+                          feasible=possible, split=possible and x['outer']!=y['outer'],
+                          different_text=u['info']['end']!=v['info']['end']))
+    return dict(count=len(small),status=dict(Counter(d['mode'] for d in details.values())),
+                visits=details, identical_small_pairs=twins)
+
+
+def describe(blocks):
+    summary = {}
+    for name in PAIRS:
+        pairs = [block['contrasts'][name] for block in blocks]
+        summary[name] = dict(
+            moved=[p['moved'] for p in pairs], action_change=[p['action']['diff'] for p in pairs],
+            outer_change=[p['action']['outer'] for p in pairs],
+            amount=[p['action']['d'] for p in pairs], fruit_amount=[p['fruit']['d'] for p in pairs],
+            same_view=sum(p['moved']==0 for p in pairs), pooled=sum(p['pooled'] for p in pairs),
+            same_mask=sum(not p['action']['diff'] for p in pairs),
+            same_rim=sum(not p['action']['outer'] for p in pairs),
+            same_direction_first=sum(p['alignment']['first_direction'] for p in pairs),
+            same_direction_origin=sum(p['alignment']['founder_direction'] for p in pairs),
+            above_baseline=sum(p['alignment']['beyond'] for p in pairs),
+            exact={target:{part:dict(Counter(p['matches'][target][part] for p in pairs))
+                   for part in SHAPES} for target in ('founders','first')})
+    return summary
+
+
+def report(h=None):
+    from . import cut
+    h = pages.replay() if h is None else h
+    routes = verify.audit(h)
+    plan = verify.spec()
+    blocks = [outcome(routes,b) for b in range(1,9)]
+    for block in blocks:
+        b = block['block']
+        for j,s in enumerate(block['stages'],1):
+            trace = cut.link(routes,b,j,plan)
+            require(len(trace['both_dry_differences'])==s['dry_inner'] and
+                    trace['variations']['actual']['moved']==s['next_moved'],'link mismatch')
+            s['transmission'] = trace
+    return dict(visit_count=len(h), slot_count=len(routes), by_model=dict(Counter(
+                r['case']['model'] for r in h.values())),
+                counts={str(g):sum(r['case']['gen']==g for r in h.values()) for g in range(1,6)},
+                tries=sum(len(r['tests']) for r in h.values()),
+                passes=sum(r['info']['end'] is None for r in h.values()),
+                rejected=sum(r['info']['reject'] for r in h.values()),
+                full_marks=sum(r['answer']['n']==18 for r in h.values()),
+                extension=hidden(h), contrasts=describe(blocks), blocks=blocks)
+
+
+if __name__=='__main__':
+    print(json.dumps(report(),ensure_ascii=False,indent=2,sort_keys=True,allow_nan=False))
