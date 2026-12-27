@@ -3,7 +3,7 @@ from collections import Counter
 import json
 import sys
 from . import (world as w, pages, verify, history, first, second, third, minimum, independent, matched, labels, renaming, exchange, four, returning, prefix,
-               reassign, authorship, plates, theory, inverse, letters, relay)
+               collision, reassign, authorship, plates, theory, inverse, letters, relay)
 from .surface import dump,require
 
 
@@ -61,6 +61,7 @@ def public(g=3,with_history=False):
     for module in (first,minimum,plates,matched):
         theory.save(module.files(h[1]),False)
     if g>=2:
+        theory.save(collision.files(h[1],h[2]),False)
         theory.save(four.files(h[1],h[2]),False)
         theory.save(exchange.files(h[1],h[2]),False)
         theory.save(matched.files(h[1],h[2]),False)
