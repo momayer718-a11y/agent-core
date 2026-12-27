@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="662" viewBox="0 0 1120 662" role="img" aria-labelledby="tit note">
+<title id="tit">每两张都能找到唯一的过去，三张放在一起却无解</title><desc id="note">三张清单。前两张唯一共同解为 06789，后两张为 02389，第一与第三张为 01368。</desc>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft Yahei, sans-serif">
+<rect x="0" y="0" width="1120" height="662" fill="#F6F6F0"/>
+<text x="42" y="62" font-size="33" font-weight="650" text-anchor="start" fill="#112F41">每两张都能找到唯一的过去，三张放在一起却无解</text>
+<text x="42" y="102" font-size="20" font-weight="450" text-anchor="start" fill="#466374">装置枚举的数学反例 · 每张清单只约束四对。工件编号保持一致，两个槽可以交换。</text>
+<path d="M42 129H1078" stroke="#BECBCB" stroke-width="1.5"/>
+<text x="42" y="194" font-size="23" font-weight="600" text-anchor="start" fill="#112F41">清单 1</text>
+<path d="M263 186h59" stroke="#466374" stroke-width="3"/>
+<circle cx="263" cy="186" r="19" fill="#112F41"/>
+<text x="263" y="193" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">1</text>
+<circle cx="322" cy="186" r="19" fill="#112F41"/>
+<text x="322" y="193" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">3</text>
+<path d="M418 186h59" stroke="#466374" stroke-width="3"/>
+<circle cx="418" cy="186" r="19" fill="#112F41"/>
+<text x="418" y="193" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">4</text>
+<circle cx="477" cy="186" r="19" fill="#112F41"/>
+<text x="477" y="193" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">5</text>
+<path d="M573 186h59" stroke="#466374" stroke-width="3"/>
+<circle cx="573" cy="186" r="19" fill="#112F41"/>
+<text x="573" y="193" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">6</text>
+<circle cx="632" cy="186" r="19" fill="#112F41"/>
+<text x="632" y="193" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">8</text>
+<path d="M728 186h59" stroke="#466374" stroke-width="3"/>
+<circle cx="728" cy="186" r="19" fill="#112F41"/>
+<text x="728" y="193" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">7</text>
+<circle cx="787" cy="186" r="19" fill="#112F41"/>
+<text x="787" y="193" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">9</text>
+<text x="1078" y="194" font-size="20" font-weight="450" text-anchor="end" fill="#466374">允许 6 种分组</text>
+<text x="42" y="275" font-size="23" font-weight="600" text-anchor="start" fill="#112F41">清单 2</text>
+<path d="M263 267h59" stroke="#466374" stroke-width="3"/>
+<circle cx="263" cy="267" r="19" fill="#112F41"/>
+<text x="263" y="274" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">2</text>
+<circle cx="322" cy="267" r="19" fill="#112F41"/>
+<text x="322" y="274" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">3</text>
+<path d="M418 267h59" stroke="#466374" stroke-width="3"/>
+<circle cx="418" cy="267" r="19" fill="#112F41"/>
+<text x="418" y="274" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">4</text>
+<circle cx="477" cy="267" r="19" fill="#112F41"/>
+<text x="477" y="274" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">5</text>
+<path d="M573 267h59" stroke="#466374" stroke-width="3"/>
+<circle cx="573" cy="267" r="19" fill="#112F41"/>
+<text x="573" y="274" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">6</text>
+<circle cx="632" cy="267" r="19" fill="#112F41"/>
+<text x="632" y="274" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">7</text>
+<path d="M728 267h59" stroke="#466374" stroke-width="3"/>
+<circle cx="728" cy="267" r="19" fill="#112F41"/>
+<text x="728" y="274" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">8</text>
+<circle cx="787" cy="267" r="19" fill="#112F41"/>
+<text x="787" y="274" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">9</text>
+<text x="1078" y="275" font-size="20" font-weight="450" text-anchor="end" fill="#466374">允许 6 种分组</text>
+<text x="42" y="356" font-size="23" font-weight="600" text-anchor="start" fill="#112F41">清单 3</text>
+<path d="M263 348h59" stroke="#466374" stroke-width="3"/>
+<circle cx="263" cy="348" r="19" fill="#112F41"/>
+<text x="263" y="355" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">1</text>
+<circle cx="322" cy="348" r="19" fill="#112F41"/>
+<text x="322" y="355" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">6</text>
+<path d="M418 348h59" stroke="#466374" stroke-width="3"/>
+<circle cx="418" cy="348" r="19" fill="#112F41"/>
+<text x="418" y="355" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">2</text>
+<circle cx="477" cy="348" r="19" fill="#112F41"/>
+<text x="477" y="355" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">9</text>
+<path d="M573 348h59" stroke="#466374" stroke-width="3"/>
+<circle cx="573" cy="348" r="19" fill="#112F41"/>
+<text x="573" y="355" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">3</text>
+<circle cx="632" cy="348" r="19" fill="#112F41"/>
+<text x="632" y="355" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">8</text>
+<path d="M728 348h59" stroke="#466374" stroke-width="3"/>
+<circle cx="728" cy="348" r="19" fill="#112F41"/>
+<text x="728" y="355" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">5</text>
+<circle cx="787" cy="348" r="19" fill="#112F41"/>
+<text x="787" y="355" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">7</text>
+<text x="1078" y="356" font-size="20" font-weight="450" text-anchor="end" fill="#466374">允许 6 种分组</text>
+<path d="M42 402H1078" stroke="#BECBCB" stroke-width="1.5"/>
+<text x="196" y="446" font-size="21" font-weight="600" text-anchor="middle" fill="#112F41">清单 1 和 2 的唯一解</text>
+<circle cx="102" cy="489" r="18" fill="#145D84"/>
+<text x="102" y="496" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">0</text>
+<circle cx="149" cy="489" r="18" fill="#145D84"/>
+<text x="149" y="496" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">6</text>
+<circle cx="196" cy="489" r="18" fill="#145D84"/>
+<text x="196" y="496" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">7</text>
+<circle cx="243" cy="489" r="18" fill="#145D84"/>
+<text x="243" y="496" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">8</text>
+<circle cx="290" cy="489" r="18" fill="#145D84"/>
+<text x="290" y="496" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">9</text>
+<rect x="84" y="519" width="36" height="36" fill="#93450B" rx="5"/>
+<text x="102" y="544" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">1</text>
+<rect x="131" y="519" width="36" height="36" fill="#93450B" rx="5"/>
+<text x="149" y="544" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">2</text>
+<rect x="178" y="519" width="36" height="36" fill="#93450B" rx="5"/>
+<text x="196" y="544" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">3</text>
+<rect x="225" y="519" width="36" height="36" fill="#93450B" rx="5"/>
+<text x="243" y="544" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">4</text>
+<rect x="272" y="519" width="36" height="36" fill="#93450B" rx="5"/>
+<text x="290" y="544" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">5</text>
+<text x="560" y="446" font-size="21" font-weight="600" text-anchor="middle" fill="#112F41">清单 2 和 3 的唯一解</text>
+<circle cx="466" cy="489" r="18" fill="#145D84"/>
+<text x="466" y="496" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">0</text>
+<circle cx="513" cy="489" r="18" fill="#145D84"/>
+<text x="513" y="496" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">2</text>
+<circle cx="560" cy="489" r="18" fill="#145D84"/>
+<text x="560" y="496" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">3</text>
+<circle cx="607" cy="489" r="18" fill="#145D84"/>
+<text x="607" y="496" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">8</text>
+<circle cx="654" cy="489" r="18" fill="#145D84"/>
+<text x="654" y="496" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">9</text>
+<rect x="448" y="519" width="36" height="36" fill="#93450B" rx="5"/>
+<text x="466" y="544" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">1</text>
+<rect x="495" y="519" width="36" height="36" fill="#93450B" rx="5"/>
+<text x="513" y="544" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">4</text>
+<rect x="542" y="519" width="36" height="36" fill="#93450B" rx="5"/>
+<text x="560" y="544" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">5</text>
+<rect x="589" y="519" width="36" height="36" fill="#93450B" rx="5"/>
+<text x="607" y="544" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">6</text>
+<rect x="636" y="519" width="36" height="36" fill="#93450B" rx="5"/>
+<text x="654" y="544" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">7</text>
+<text x="924" y="446" font-size="21" font-weight="600" text-anchor="middle" fill="#112F41">清单 1 和 3 的唯一解</text>
+<circle cx="830" cy="489" r="18" fill="#145D84"/>
+<text x="830" y="496" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">0</text>
+<circle cx="877" cy="489" r="18" fill="#145D84"/>
+<text x="877" y="496" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">1</text>
+<circle cx="924" cy="489" r="18" fill="#145D84"/>
+<text x="924" y="496" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">3</text>
+<circle cx="971" cy="489" r="18" fill="#145D84"/>
+<text x="971" y="496" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">6</text>
+<circle cx="1018" cy="489" r="18" fill="#145D84"/>
+<text x="1018" y="496" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">8</text>
+<rect x="812" y="519" width="36" height="36" fill="#93450B" rx="5"/>
+<text x="830" y="544" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">2</text>
+<rect x="859" y="519" width="36" height="36" fill="#93450B" rx="5"/>
+<text x="877" y="544" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">4</text>
+<rect x="906" y="519" width="36" height="36" fill="#93450B" rx="5"/>
+<text x="924" y="544" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">5</text>
+<rect x="953" y="519" width="36" height="36" fill="#93450B" rx="5"/>
+<text x="971" y="544" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">7</text>
+<rect x="1000" y="519" width="36" height="36" fill="#93450B" rx="5"/>
+<text x="1018" y="544" font-size="21" font-weight="630" text-anchor="middle" fill="#FFFFFF">9</text>
+<path d="M42 584H1078" stroke="#BECBCB" stroke-width="1.5"/>
+<text x="42" y="632" font-size="21" font-weight="450" text-anchor="start" fill="#112F41">三个唯一解互相冲突。没有同一种分组，能同时让上面三张清单中的每一对都留在同一槽。</text>
+</g>
+</svg>
