@@ -1,6 +1,6 @@
 # 当所有旧物都撤走，关系能带着什么回来
 
-[首场方案](PLAN.md) · [首场 336 次](live/README.md) · [从动作反推](EXPERIENCE.md) · [第二场 80 次](pulse/README.md) · [两场核验](AUDIT.md)
+[首场方案](PLAN.md) · [首场 336 次](live/README.md) · [从动作反推](EXPERIENCE.md) · [第二场 80 次](pulse/README.md) · [两场核验](AUDIT.md) · [快速复算](../../fieldnotes/200-check.md)
 
 **关系能把过去的差别带进新行动。仅凭这些行动，还不能把真正发生的过去和所有可能的过去分开。**
 
