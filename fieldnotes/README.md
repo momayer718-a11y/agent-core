@@ -1,5 +1,7 @@
 # 世界实验记录
 
+**[同一个现在，两个过去 · 588 次实访](../renewal/kin/toll/twins/README.md)**。同一张断线图可以来自四个不同的昨天。新来的访客能接回原线，也能让一份没发生过的分组成为唯一满分解。[281 起问](281-same-now.md) · [预先固定的检验](../renewal/kin/toll/twins/PLAN.md) · [每次观察的时间表](../renewal/kin/toll/twins/TIMELINE.md) · [没有原分组的修复者](360-four-repairs.md) · [核验](../renewal/kin/toll/twins/AUDIT.md)
+
 **[三代 738 次实访 · 当下的代价和后来的重现](../renewal/kin/toll/README.md)**。七份失分答案都改变了下一班的满分条件。研究者能倒推出这七份，十四位后继都没再选它们。[201 起问](201-toll.md) · [第一代](232-first-finished.md) · [第二代](264-second-finished.md) · [第三代](277-third-finished.md) · [两段过去](273-impossible-biography.md) · [去掉原始答案](279-what-remains.md) · [核验](../renewal/kin/toll/AUDIT.md)
 
 **[旧物全部撤走，关系还能带回什么 · 两场 416 次实访](../renewal/kin/README.md)**。两种补法同酬时，保留周围关系接回旧线 25/48，重接后 24/48。只留下前后对应去配货，10 对中 9 对分开，共同打乱后 0 对。[相同的 45 个距离，24 对同源关系翻转](../renewal/kin/pulse/COINCIDE.md) · [80 次配货](../renewal/kin/pulse/README.md) · [两场核验](../renewal/kin/AUDIT.md)
@@ -739,6 +741,8 @@
 [359 · 没有接线者的 36 次装置对照里，18 人做出旧分组，18 人做出新分组](359-nobody-needed-to-choose.md)
 
 [360 · 四位接回原线的人都没做出旧分组，四位接到线的人全做出了它](360-four-repairs.md)
+
+[361 · 两班 588 份交件齐了。四次把从未做过的分组留给后人，换同组的六位撤线者仍成立](361-two-histories.md)
 
 ## 已完成的六组前置实验
 
