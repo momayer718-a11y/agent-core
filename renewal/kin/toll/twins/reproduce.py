@@ -4,7 +4,7 @@ import json
 import sys
 from . import (world as w, verify, history, pages, work, bench, wires, comparison,
                independent, prediction, symmetry, cycles, stress, figure, sensitivity, successors, rewired, replicas, contrasts, forecasts,
-               rotate, preimages, first_answer, transfer, opportunities, same_answer, sequence)
+               rotate, preimages, first_answer, transfer, opportunities, same_answer, sequence, sides)
 from .surface import dump, require
 
 
@@ -73,7 +73,7 @@ def expected_first(h):
 def expected_next(h,k):
     return {**successors.files(h,k),**forecasts.files(h,k),**replicas.files(h,k),**sensitivity.files(h,k),
             **rotate.files(h,k),**preimages.files(h,k),**first_answer.files(h,k),
-            **transfer.files(h,k)}
+            **transfer.files(h,k),**sides.files(h,k)}
 
 
 def check_recording(hashes,g):
