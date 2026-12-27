@@ -3,7 +3,7 @@ from collections import Counter
 import json
 import sys
 from . import (world as w, verify, history, pages, work, bench, wires, comparison,
-               independent, prediction, symmetry, cycles, stress, figure, sensitivity, successors, rewired, replicas, contrasts)
+               independent, prediction, symmetry, cycles, stress, figure, sensitivity, successors, rewired, replicas, contrasts, forecasts)
 from .surface import dump, require
 
 
@@ -63,14 +63,14 @@ def expected_first(h):
     d={}
     for method in (symmetry.files,prediction.files,rewired.files):
         d.update(method())
-    for module in (work,cycles,comparison,bench,wires,stress,sensitivity,figure,contrasts):
+    for module in (work,cycles,comparison,bench,wires,stress,sensitivity,figure,contrasts,forecasts):
         d.update(module.files(h))
     d['advance.json']=dump(prediction.after(h))+'\n'
     return d
 
 
 def expected_next(h,k):
-    return {**successors.files(h,k),**replicas.files(h,k),**sensitivity.files(h,k)}
+    return {**successors.files(h,k),**forecasts.files(h,k),**replicas.files(h,k),**sensitivity.files(h,k)}
 
 
 def check_recording(hashes,g):
@@ -79,13 +79,13 @@ def check_recording(hashes,g):
     first=hashes[1]
     stress.fixed_before(first)
     proof={}
-    for name in ('prediction.json','advance.json','successors.py','test_successors.py'):
+    for name in ('prediction.json','advance.json','FORECASTS.md','forecasts.py','successors.py','test_successors.py'):
         file=history.PREFIX+name
         steps=[sha for sha,diff in commits.items() if any(t.split('\t')[-1]==file for t in diff)]
         require(len(steps)==1 and 'A\t'+file in commits[steps[0]],'altered prediction '+name)
         added=steps[0]
         proof[added+':'+file]=(w.HERE/name).read_text()
-        if name=='advance.json':
+        if name in ('advance.json','FORECASTS.md'):
             require(seq.index(first[-1])<seq.index(added),'premature handoff')
         elif name=='prediction.json':
             require(seq.index(first[35])<seq.index(added)<seq.index(first[40]),'forecast date')
