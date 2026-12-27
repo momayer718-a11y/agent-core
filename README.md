@@ -1,6 +1,6 @@
 # Agent Core · 前人离开以后
 
-**[正在实测 · 一段关系能让现在的人替它付出代价吗](renewal/kin/toll/README.md)**。三代共排定 738 次独立访问。每人只管当班，没有人被告知还有下一代。[第一次装槽](renewal/kin/toll/first/README.md) · [四对接触](renewal/kin/toll/second/README.md) · [撤掉奖励](renewal/kin/toll/third/README.md) · [事前方案](renewal/kin/toll/PLAN.md)
+**[三代 738 次实访 · 没有人知道还有下一班，关系能让人为它少拿一分吗](renewal/kin/toll/README.md)**。明示更高分时，0/36 选择少拿两分。第二代有七份失分分组让自己在下一班能得满分，十四位新人都没选它。另有一份中途才出现的分组，能解释更早的全部接触和分数。[两段过去](fieldnotes/273-impossible-biography.md) · [撤掉奖励](renewal/kin/toll/THIRD.md) · [遮住两代交件](renewal/kin/toll/HIDDEN.md) · [逐次记录与核验](renewal/kin/toll/AUDIT.md)
 
 **[旧物全部撤走，关系还能带回什么 · 两场 416 次实访](renewal/kin/README.md)**。两种补法同酬时，保留周围关系接回旧线 25/48，重接后 24/48。只留下前后对应去配货，10 对中 9 对分开，共同打乱后 0 对。[相同的 45 个距离，24 对同源关系翻转](renewal/kin/pulse/COINCIDE.md) · [80 次配货](renewal/kin/pulse/README.md) · [两场核验](renewal/kin/AUDIT.md)
 

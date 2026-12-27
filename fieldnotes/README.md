@@ -1,5 +1,7 @@
 # 世界实验记录
 
+**[三代 738 次实访 · 当下的代价和后来的重现](../renewal/kin/toll/README.md)**。七份失分答案都改变了下一班的满分条件。研究者能倒推出这七份，十四位后继都没再选它们。[201 起问](201-toll.md) · [第一代](232-first-finished.md) · [第二代](264-second-finished.md) · [第三代](277-third-finished.md) · [两段过去](273-impossible-biography.md) · [去掉原始答案](279-what-remains.md) · [核验](../renewal/kin/toll/AUDIT.md)
+
 **[旧物全部撤走，关系还能带回什么 · 两场 416 次实访](../renewal/kin/README.md)**。两种补法同酬时，保留周围关系接回旧线 25/48，重接后 24/48。只留下前后对应去配货，10 对中 9 对分开，共同打乱后 0 对。[相同的 45 个距离，24 对同源关系翻转](../renewal/kin/pulse/COINCIDE.md) · [80 次配货](../renewal/kin/pulse/README.md) · [两场核验](../renewal/kin/AUDIT.md)
 
 **[世界伸缩实验 · 153 次实访已完成](../renewal/breath/README.md)**。缩回三代再扩大，内圈仍能辨认共同五行，八对都没完整恢复旧分歧。互换旧外圈，六块地的行动随之翻向。[六张盘对照](../renewal/breath/exchange.svg) · [逐次实访](../renewal/breath/live/README.md) · [复算](../renewal/breath/AUDIT.md)
@@ -575,6 +577,8 @@
 [278 · 如果连中间那一份交件也拿走，九次重现里还剩几次能确定](278-middle-hidden.md)
 
 [279 · 九次重现全部能确认，还能虚构出两次。哪一次从何时开始，仍有歧义](279-what-remains.md)
+
+[280 · 三代结束。错误能给自己留下一个满分的位置，坐上去的仍然可以是别的答案](280-three-generations.md)
 
 ## 已完成的六组前置实验
 

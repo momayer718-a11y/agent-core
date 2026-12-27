@@ -60,3 +60,15 @@ python3 -B renewal/kin/toll/permute.py
 ~~~
 
 没有把替代压痕、同题换位、未来清单的预测或纯数学推演计作实访。三代间只有两次交接，第三代以后没有再叫号。
+
+## 从 GitHub 取回后的复查
+
+完整检出 [15f92b9](https://github.com/momayer718-a11y/agent-core/commit/15f92b91a813e21fb859c939410d37ee81357ff1) 所在的研究分支，使用另一份工作树核对 Git 对象连通性。在 Python 3.14 和 3.12 上分别运行下列命令。带历史的复算与独立读页在两版上各自的输出逐字节相同。两版各自运行全仓库 426 项测试，全部通过，检出保持干净。
+
+~~~sh
+python3 -B -m renewal.kin.toll.reproduce --history
+python3 -B renewal/kin/toll/independent.py --check
+python3 -B -m unittest discover
+~~~
+
+这次复查含三代结束后追加的[遮住两份交件](HIDDEN.md)。[另一套实现](test_hidden.py)从打印页面重建每条路线的候选和两位末班共用的可行来历。私有封存另查，第一至第三代分别为 1,541、2,082、893 个文件的校验值，复核时都与各代原存清单一致。
