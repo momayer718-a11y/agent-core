@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 655" width="1200" height="655" role="img" aria-labelledby="head desc">
+<title id="head">同图同分，两条不同的新增线</title>
+<desc id="desc">第 16 组两人都选 01289 一区，34567 另一区。左接 02 可以五五分保住所有线，右接 07 后三个部分大小为 4、4 和 2，必须拆开至少一条线。</desc>
+<rect width="1200" height="655" fill="#FBFAF6"/>
+<text x="46" y="51" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="33" font-weight="600" text-anchor="start">同一张图，两个满分答案只差最后一位</text>
+<text x="47" y="91" fill="#475F6E" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start">第 16 组   /   B 条件   /   按第一班面板编号</text>
+<path d="M704 82 L748 82" fill="none" stroke="#C8543C" stroke-width="5" stroke-linecap="round"/>
+<text x="761" y="89" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start">红线</text>
+<path d="M838 82 L882 82" fill="none" stroke="#2368AC" stroke-width="5" stroke-linecap="round"/>
+<text x="895" y="89" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start">蓝线</text>
+<path d="M972 82 L1016 82" fill="none" stroke="#00826C" stroke-width="5" stroke-linecap="round" stroke-dasharray="8 8"/>
+<text x="1029" y="89" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start">新接的蓝线</text>
+<path d="M45 115 L1155 115" fill="none" stroke="#C5D1D0" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M600 145 L600 608" fill="none" stroke="#C5D1D0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="46" y="160" fill="#475F6E" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="500" text-anchor="start">16-RB</text>
+<text x="149" y="160" fill="#475F6E" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start">有分组史</text>
+<text x="46" y="210" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="35" font-weight="600" text-anchor="start">01289  0</text>
+<text x="194" y="210" fill="#00826C" font-family="Menlo, Consolas, monospace" font-size="35" font-weight="600" text-anchor="start">2</text>
+<text x="549" y="207" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="500" text-anchor="end">28 分</text>
+<rect x="44" y="249" width="522" height="98" rx="16" fill="#EAF0F1"/>
+<text x="64" y="306" fill="#475F6E" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" text-anchor="start">甲</text>
+<rect x="44" y="375" width="522" height="98" rx="16" fill="#EAF0F1"/>
+<text x="64" y="432" fill="#475F6E" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" text-anchor="start">乙</text>
+<path d="M218 298 L125 298" fill="none" stroke="#C8543C" stroke-width="5" stroke-linecap="round"/>
+<path d="M404 298 L311 298" fill="none" stroke="#C8543C" stroke-width="5" stroke-linecap="round"/>
+<path d="M218 424 L125 424" fill="none" stroke="#C8543C" stroke-width="5" stroke-linecap="round"/>
+<path d="M404 424 L311 424" fill="none" stroke="#C8543C" stroke-width="5" stroke-linecap="round"/>
+<path d="M218 298 L311 298" fill="none" stroke="#2368AC" stroke-width="5" stroke-linecap="round"/>
+<path d="M218 424 L311 424" fill="none" stroke="#2368AC" stroke-width="5" stroke-linecap="round"/>
+<path d="M404 424 C404 509 125 509 125 424" fill="none" stroke="#2368AC" stroke-width="5"/>
+<path d="M510 298 L404 298" fill="none" stroke="#00826C" stroke-width="6" stroke-linecap="round" stroke-dasharray="9 9"/>
+<circle cx="125" cy="298" r="23" stroke="#162E39" fill="#FBFAF6" stroke-width="2.3"/>
+<text x="125" y="306" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">8</text>
+<circle cx="218" cy="298" r="23" stroke="#162E39" fill="#FBFAF6" stroke-width="2.3"/>
+<text x="218" y="306" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">1</text>
+<circle cx="311" cy="298" r="23" stroke="#162E39" fill="#FBFAF6" stroke-width="2.3"/>
+<text x="311" y="306" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">9</text>
+<circle cx="404" cy="298" r="23" stroke="#00826C" fill="#00826C" stroke-width="2.3"/>
+<text x="404" y="306" fill="#FBFAF6" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">2</text>
+<circle cx="510" cy="298" r="23" stroke="#00826C" fill="#00826C" stroke-width="2.3"/>
+<text x="510" y="306" fill="#FBFAF6" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">0</text>
+<circle cx="125" cy="424" r="23" stroke="#162E39" fill="#FBFAF6" stroke-width="2.3"/>
+<text x="125" y="432" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">6</text>
+<circle cx="218" cy="424" r="23" stroke="#162E39" fill="#FBFAF6" stroke-width="2.3"/>
+<text x="218" y="432" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">3</text>
+<circle cx="311" cy="424" r="23" stroke="#162E39" fill="#FBFAF6" stroke-width="2.3"/>
+<text x="311" y="432" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">5</text>
+<circle cx="404" cy="424" r="23" stroke="#162E39" fill="#FBFAF6" stroke-width="2.3"/>
+<text x="404" y="432" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">4</text>
+<circle cx="510" cy="424" r="23" stroke="#162E39" fill="#FBFAF6" stroke-width="2.3"/>
+<text x="510" y="432" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">7</text>
+<text x="47" y="542" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="start">接 02，仍在同一区</text>
+<text x="47" y="582" fill="#475F6E" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" text-anchor="start">连在一起的设备分成 5、4、1 件</text>
+<text x="47" y="620" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start">最多保住 8 / 8 条线，最优分组有 1 份</text>
+<text x="631" y="160" fill="#475F6E" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="500" text-anchor="start">16-MB</text>
+<text x="734" y="160" fill="#475F6E" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start">从未分过组</text>
+<text x="631" y="210" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="35" font-weight="600" text-anchor="start">01289  0</text>
+<text x="779" y="210" fill="#00826C" font-family="Menlo, Consolas, monospace" font-size="35" font-weight="600" text-anchor="start">7</text>
+<text x="1134" y="207" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="500" text-anchor="end">28 分</text>
+<rect x="629" y="249" width="522" height="98" rx="16" fill="#EAF0F1"/>
+<text x="649" y="306" fill="#475F6E" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" text-anchor="start">甲</text>
+<rect x="629" y="375" width="522" height="98" rx="16" fill="#EAF0F1"/>
+<text x="649" y="432" fill="#475F6E" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" text-anchor="start">乙</text>
+<path d="M803 298 L710 298" fill="none" stroke="#C8543C" stroke-width="5" stroke-linecap="round"/>
+<path d="M989 298 L896 298" fill="none" stroke="#C8543C" stroke-width="5" stroke-linecap="round"/>
+<path d="M803 424 L710 424" fill="none" stroke="#C8543C" stroke-width="5" stroke-linecap="round"/>
+<path d="M989 424 L896 424" fill="none" stroke="#C8543C" stroke-width="5" stroke-linecap="round"/>
+<path d="M803 298 L896 298" fill="none" stroke="#2368AC" stroke-width="5" stroke-linecap="round"/>
+<path d="M803 424 L896 424" fill="none" stroke="#2368AC" stroke-width="5" stroke-linecap="round"/>
+<path d="M989 424 C989 509 710 509 710 424" fill="none" stroke="#2368AC" stroke-width="5"/>
+<path d="M1095 298 L1095 424" fill="none" stroke="#00826C" stroke-width="6" stroke-linecap="round" stroke-dasharray="9 9"/>
+<circle cx="710" cy="298" r="23" stroke="#162E39" fill="#FBFAF6" stroke-width="2.3"/>
+<text x="710" y="306" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">8</text>
+<circle cx="803" cy="298" r="23" stroke="#162E39" fill="#FBFAF6" stroke-width="2.3"/>
+<text x="803" y="306" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">1</text>
+<circle cx="896" cy="298" r="23" stroke="#162E39" fill="#FBFAF6" stroke-width="2.3"/>
+<text x="896" y="306" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">9</text>
+<circle cx="989" cy="298" r="23" stroke="#162E39" fill="#FBFAF6" stroke-width="2.3"/>
+<text x="989" y="306" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">2</text>
+<circle cx="1095" cy="298" r="23" stroke="#00826C" fill="#00826C" stroke-width="2.3"/>
+<text x="1095" y="306" fill="#FBFAF6" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">0</text>
+<circle cx="710" cy="424" r="23" stroke="#162E39" fill="#FBFAF6" stroke-width="2.3"/>
+<text x="710" y="432" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">6</text>
+<circle cx="803" cy="424" r="23" stroke="#162E39" fill="#FBFAF6" stroke-width="2.3"/>
+<text x="803" y="432" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">3</text>
+<circle cx="896" cy="424" r="23" stroke="#162E39" fill="#FBFAF6" stroke-width="2.3"/>
+<text x="896" y="432" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">5</text>
+<circle cx="989" cy="424" r="23" stroke="#162E39" fill="#FBFAF6" stroke-width="2.3"/>
+<text x="989" y="432" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">4</text>
+<circle cx="1095" cy="424" r="23" stroke="#00826C" fill="#00826C" stroke-width="2.3"/>
+<text x="1095" y="432" fill="#FBFAF6" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="500" text-anchor="middle">7</text>
+<text x="632" y="542" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="start">接 07，跨过分区</text>
+<text x="632" y="582" fill="#475F6E" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" text-anchor="start">连在一起的设备分成 4、4、2 件</text>
+<text x="632" y="620" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start">最多保住 7 / 8 条线，最优分组有 4 份</text>
+</svg>
