@@ -3,7 +3,7 @@ from collections import Counter
 import json
 import sys
 from . import (world as w, verify, history, pages, work, bench, wires, comparison,
-               independent, prediction, symmetry, cycles, stress, figure, sensitivity, successors)
+               independent, prediction, symmetry, cycles, stress, figure, sensitivity, successors, rewired)
 from .surface import dump, require
 
 
@@ -61,7 +61,7 @@ def chronology(g,numbers):
 
 def expected_first(h):
     d={}
-    for method in (symmetry.files,prediction.files):
+    for method in (symmetry.files,prediction.files,rewired.files):
         d.update(method())
     for module in (work,cycles,comparison,bench,wires,stress,sensitivity,figure):
         d.update(module.files(h))
