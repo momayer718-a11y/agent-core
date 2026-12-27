@@ -56,6 +56,13 @@ def audit_numbers(g,h,r,p):
 def chronology(g,numbers):
     data=read(f'chronology{g}.json')
     require(data['verified_readbacks']==2 and data['strictly_separated_boundaries']==g-1,'time boundary')
+    if g==2:
+        require(data['strict_duration_check'] is False and data['seals_in_interval']==588
+                and data['consistent_durations']==587 and data['duration_exceptions']==[
+                    dict(stage=2,sequence=166,case='02-RBV',elapsed_seconds=8347,
+                         reported_ms=260840,difference_ms=8086160,seal_before_end_seconds=2)],
+                'unaccounted timing exception')
+        require(pages.replay(2)['02-RBV']['info']['seq']==166,'timing case')
     for key,k in [('distinct_visitors','visits'),('distinct_turns','turns'),('distinct_commands','commands')]:
         require(data[key]==sum(numbers[i][k] for i in range(1,g+1)),key)
 
@@ -120,6 +127,10 @@ def public(g=2,with_history=False):
                 all_swaps=replay['work']['all_swaps'],successor_predictions=252,
                 balanced_profiles=read('sensitivity.json')['FBO']['metrics']['combined']['balanced']['total'])
     if g==2:
+        times=read('chronology2.json')
+        result.update(strict_duration_check=times['strict_duration_check'],
+                      duration_exceptions=times['duration_exceptions'],
+                      seals_in_interval=times['seals_in_interval'])
         result.update(strict=replay['next']['strict'],calibrations=replay['next']['calibration'],
                       conditional_predictions=replay['next']['predicted'])
     if with_history:
