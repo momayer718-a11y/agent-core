@@ -4,7 +4,7 @@ import json
 import sys
 from . import (world as w, verify, history, pages, work, bench, wires, comparison,
                independent, prediction, symmetry, cycles, stress, figure, sensitivity, successors, rewired, replicas, contrasts, forecasts,
-               rotate, preimages, first_answer, transfer, opportunities, same_answer)
+               rotate, preimages, first_answer, transfer, opportunities, same_answer, sequence)
 from .surface import dump, require
 
 
@@ -126,6 +126,8 @@ def public(g=2,with_history=False):
         through=2 if len(list(pages.live(2).glob('*.md')))>1 else g
         hashes=history.verify(through,strict=through==g)
         check_recording(hashes,through)
+        if g==2:
+            sequence.verify()
         result['historical_indices']=[len(hashes[x]) for x in range(1,g+1)]
     return result
 
