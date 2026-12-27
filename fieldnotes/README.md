@@ -1,5 +1,7 @@
 # 世界实验记录
 
+**[旧物全部撤走，关系还能带回什么 · 两场 416 次实访](../renewal/kin/README.md)**。两种补法同酬时，保留周围关系接回旧线 25/48，重接后 24/48。只留下前后对应去配货，10 对中 9 对分开，共同打乱后 0 对。[相同的 45 个距离，24 对同源关系翻转](../renewal/kin/pulse/COINCIDE.md) · [80 次配货](../renewal/kin/pulse/README.md) · [两场核验](../renewal/kin/AUDIT.md)
+
 **[世界伸缩实验 · 153 次实访已完成](../renewal/breath/README.md)**。缩回三代再扩大，内圈仍能辨认共同五行，八对都没完整恢复旧分歧。互换旧外圈，六块地的行动随之翻向。[六张盘对照](../renewal/breath/exchange.svg) · [逐次实访](../renewal/breath/live/README.md) · [复算](../renewal/breath/AUDIT.md)
 
 **[新一轮两地四代先导](../renewal/pilot/README.md)** · 32 位已封存，1 次额外工具访问在末代单列。[发现顺序从 081 开始](081-dependence.md) · [所有试算和终局](../renewal/pilot/live/README.md) · [504 种候选](103-all.md)
@@ -411,6 +413,8 @@
 [197 · 十件东西唯一最像原来的两家，还容得下另外五十五种分法](197-families.md)
 
 [198 · 把四人的来历改掉，所有两两距离都不变](198-four.md)
+
+[199 · 留下来的关系能改变行为，能不能反过来照料让它出现的条件](199-carried.md)
 
 ## 已完成的六组前置实验
 

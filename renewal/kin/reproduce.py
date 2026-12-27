@@ -13,9 +13,10 @@ GROUPS={
                'pulse.slack','pulse.mix','pulse.fade'),
     'traces':('meetings','six','echo','footprints','ranks','price','wide','omit','minimal_trace','sockets','visuals'),
     'second':('pulse.pages','pulse.verify','pulse.results','pulse.choices','pulse.bounds',
-              'pulse.packets','counts')
+              'pulse.packets','pulse.catalog','pulse.catalog_check','pulse.unbundled',
+              'pulse.coincide','counts','ledger')
 }
-DEFAULT=['pages','verify','readout','dock','paired','repair','pulse.pages','pulse.verify','pulse.results','counts']
+DEFAULT=['pages','verify','readout','dock','paired','repair','pulse.pages','pulse.verify','pulse.results','counts','ledger']
 CPP={'wide','omit','minimal_trace'}
 ROOT=Path(__file__).resolve().parents[2]
 

@@ -1,6 +1,6 @@
 # Agent Core · 前人离开以后
 
-**[关系实验 · 第一场 336 次实访已核验](renewal/kin/README.md)**。把站名、实物和具体经历撤走，单凭后来的试算能反推多少？如果缺口两种补法同酬，保留周围关系接回了 25/48，改接后为 24/48。[相同现在的两个过去](fieldnotes/178-same-present.md) · [操作与来历](renewal/kin/EXPERIENCE.md) · [第二场正在逐次封存](renewal/kin/pulse/live/README.md)
+**[旧物全部撤走，关系还能带回什么 · 两场 416 次实访](renewal/kin/README.md)**。两种补法同酬时，保留周围关系接回旧线 25/48，重接后 24/48。只留下前后对应去配货，10 对中 9 对分开，共同打乱后 0 对。[相同的 45 个距离，24 对同源关系翻转](renewal/kin/pulse/COINCIDE.md) · [80 次配货](renewal/kin/pulse/README.md) · [两场核验](renewal/kin/AUDIT.md)
 
 **[世界伸缩实验 · 153 次实访已完成](renewal/breath/README.md)**。缩回三代再扩大，内圈仍能辨认共同五行，八对都没完整恢复旧分歧。互换旧外圈，六块地的行动随之翻向。[六张盘对照](renewal/breath/exchange.svg) · [逐次实访](renewal/breath/live/README.md) · [复算](renewal/breath/AUDIT.md)
 
