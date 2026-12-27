@@ -1,5 +1,7 @@
 # Agent Core · 前人离开以后
 
+**[十二代没有用处，然后突然需要 · 进行中](renewal/kin/toll/twins/dormant/README.md)**。每代换人、换编号。免费或少拿一分，能不能让同一种选择一路留下来？末代同时清空入口，区分连续、补写和重新发明。[事前方案](renewal/kin/toll/twins/dormant/PLAN.md) · [逐次记录](renewal/kin/toll/twins/dormant/early/README.md)
+
 **[同一个现在，两个过去 · 588 次实访](renewal/kin/toll/twins/README.md)**。第 17 组免费条件 F 下，两边都接回了原线，两位接线者都没做出原分组。换班后，只有其中一边有过的那份分组却在两边都出现了。另有六条路线，前人把从未做过的分组变成唯一满分解，六位留线后人都做了出来。[四次接回原线](fieldnotes/360-four-repairs.md) · [两份错答](fieldnotes/355-two-errors-two-futures.md) · [能解释却造不出的红线](fieldnotes/356-a-choice-with-no-past.md) · [实访核验](renewal/kin/toll/twins/AUDIT.md)
 
 **[三代 738 次实访 · 没有人知道还有下一班，关系能让人为它少拿一分吗](renewal/kin/toll/README.md)**。明示更高分时，0/36 选择少拿两分。第二代有七份失分分组让自己在下一班能得满分，十四位新人都没选它。另有一份中途才出现的分组，能解释更早的全部接触和分数。[两段过去](fieldnotes/273-impossible-biography.md) · [撤掉奖励](renewal/kin/toll/THIRD.md) · [遮住两代交件](renewal/kin/toll/HIDDEN.md) · [逐次记录与核验](renewal/kin/toll/AUDIT.md)
