@@ -4,7 +4,7 @@ import json
 import sys
 from . import (world as w, verify, history, pages, work, bench, wires, comparison,
                independent, prediction, symmetry, cycles, stress, figure, sensitivity, successors, rewired, replicas, contrasts, forecasts,
-               rotate, preimages, first_answer, transfer)
+               rotate, preimages, first_answer, transfer, opportunities)
 from .surface import dump, require
 
 
@@ -109,6 +109,7 @@ def public(g=2,with_history=False):
         numbers[i]=audit_numbers(i,h,read(f'receipts{i}.json'),read(f'publication{i}.json'))
         chronology(i,numbers)
     outputs=expected_first(data[1])
+    outputs.update(opportunities.files())
     if g>=2:
         outputs.update(expected_next(data[1],data[2]))
     symmetry.check_files(outputs,False)
