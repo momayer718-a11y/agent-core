@@ -4,7 +4,7 @@ import json
 import sys
 from . import (world as w, verify, history, pages, work, bench, wires, comparison,
                independent, prediction, symmetry, cycles, stress, figure, sensitivity, successors, rewired, replicas, contrasts, forecasts,
-               rotate, preimages, first_answer, transfer, opportunities)
+               rotate, preimages, first_answer, transfer, opportunities, same_answer)
 from .surface import dump, require
 
 
@@ -112,6 +112,7 @@ def public(g=2,with_history=False):
     outputs.update(opportunities.files())
     if g>=2:
         outputs.update(expected_next(data[1],data[2]))
+        outputs.update(same_answer.files(data[1],data[2]))
     symmetry.check_files(outputs,False)
     replay=independent.run(g,True)
     result=dict(through=g,paired_actions=133056,derived_files=len(outputs),counts=numbers,

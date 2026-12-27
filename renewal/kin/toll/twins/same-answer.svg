@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="655" viewBox="0 0 1200 655" role="img" aria-labelledby="title desc">
+<title id="title">第 5 组，同一分组的得分为什么改变</title>
+<desc id="desc">三位新人都交了 AHJKE。分区始终切断红线 EF，CG 则完全位于另一区。没有 CG 时得 26 分，加线后得 27 分。两张图的最高分都是 27。</desc>
+<rect width="1200" height="655" fill="#FBFAF6"/>
+<text x="45" y="50" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="600" text-anchor="start">同一份 AHJKE，多一条线就从落后一分变成并列第一</text>
+<text x="46" y="91" fill="#475F6E" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start">第 5 组   /   三位新人的实际交件   /   上下各为一区</text>
+<path d="M693 83 h43" stroke="#C8543C" stroke-linecap="round" stroke-width="5" fill="none"/>
+<text x="747" y="91" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start">红线</text>
+<path d="M826 83 h43" stroke="#2368AC" stroke-linecap="round" stroke-width="5" fill="none"/>
+<text x="880" y="91" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start">蓝线</text>
+<path d="M960 83 h43" stroke="#00826C" stroke-linecap="round" stroke-width="5" fill="none" stroke-dasharray="9 9"/>
+<text x="1014" y="91" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start">新接的蓝线</text>
+<path d="M46 116 H1154 M600 138 V524 M46 547 H1154" stroke="#BECACD" stroke-linecap="round" stroke-width="1.5" fill="none"/>
+<text x="46" y="165" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="start">没有 CG</text>
+<text x="561" y="165" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="end">26 / 27 分</text>
+<rect x="46" y="200" width="515" height="80" rx="18" fill="#DCEDEB"/>
+<rect x="46" y="353" width="515" height="80" rx="18" fill="#E7ECF0"/>
+<path d="M95 240 L199 240" stroke="#C8543C" stroke-linecap="round" stroke-width="5" fill="none"/>
+<path d="M303 240 L407 240" stroke="#C8543C" stroke-linecap="round" stroke-width="5" fill="none"/>
+<path d="M199 240 L303 240" stroke="#2368AC" stroke-linecap="round" stroke-width="5" fill="none"/>
+<path d="M511 240 L511 393" stroke="#C8543C" stroke-linecap="round" stroke-width="5" fill="none"/>
+<path d="M95 240 C95 355 407 355 407 240" stroke="#2368AC" stroke-linecap="round" stroke-width="5" fill="none"/>
+<path d="M95 393 C123 424 171 424 199 393" stroke="#2368AC" stroke-linecap="round" stroke-width="5" fill="none"/>
+<path d="M95 393 C123 362 171 362 199 393" stroke="#C8543C" stroke-linecap="round" stroke-width="5" fill="none"/>
+<circle cx="95" cy="240" r="22" stroke="#162E39" fill="#FBFAF6" stroke-width="2"/>
+<text x="95" y="248" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">A</text>
+<circle cx="199" cy="240" r="22" stroke="#162E39" fill="#FBFAF6" stroke-width="2"/>
+<text x="199" y="248" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">H</text>
+<circle cx="303" cy="240" r="22" stroke="#162E39" fill="#FBFAF6" stroke-width="2"/>
+<text x="303" y="248" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">J</text>
+<circle cx="407" cy="240" r="22" stroke="#162E39" fill="#FBFAF6" stroke-width="2"/>
+<text x="407" y="248" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">K</text>
+<circle cx="511" cy="240" r="22" stroke="#162E39" fill="#FBFAF6" stroke-width="2"/>
+<text x="511" y="248" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">E</text>
+<circle cx="95" cy="393" r="22" stroke="#162E39" fill="#FBFAF6" stroke-width="2"/>
+<text x="95" y="401" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">B</text>
+<circle cx="199" cy="393" r="22" stroke="#162E39" fill="#FBFAF6" stroke-width="2"/>
+<text x="199" y="401" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">D</text>
+<circle cx="303" cy="393" r="22" stroke="#162E39" fill="#FBFAF6" stroke-width="2"/>
+<text x="303" y="401" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">C</text>
+<circle cx="407" cy="393" r="22" stroke="#162E39" fill="#FBFAF6" stroke-width="2"/>
+<text x="407" y="401" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">G</text>
+<circle cx="511" cy="393" r="22" stroke="#162E39" fill="#FBFAF6" stroke-width="2"/>
+<text x="511" y="401" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">F</text>
+<text x="422" y="325" fill="#C8543C" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="start">跨区</text>
+<text x="46" y="477" fill="#475F6E" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="600" text-anchor="start">05-RFN 和 05-MFV</text>
+<text x="46" y="517" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" text-anchor="start">EF 跨区，保住七条里的六条。</text>
+<text x="632" y="165" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="start">接入 CG</text>
+<text x="1147" y="165" fill="#00826C" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="end">27 / 27 分</text>
+<rect x="632" y="200" width="515" height="80" rx="18" fill="#DCEDEB"/>
+<rect x="632" y="353" width="515" height="80" rx="18" fill="#E7ECF0"/>
+<path d="M681 240 L785 240" stroke="#C8543C" stroke-linecap="round" stroke-width="5" fill="none"/>
+<path d="M889 240 L993 240" stroke="#C8543C" stroke-linecap="round" stroke-width="5" fill="none"/>
+<path d="M785 240 L889 240" stroke="#2368AC" stroke-linecap="round" stroke-width="5" fill="none"/>
+<path d="M1097 240 L1097 393" stroke="#C8543C" stroke-linecap="round" stroke-width="5" fill="none"/>
+<path d="M681 240 C681 355 993 355 993 240" stroke="#2368AC" stroke-linecap="round" stroke-width="5" fill="none"/>
+<path d="M681 393 C709 424 757 424 785 393" stroke="#2368AC" stroke-linecap="round" stroke-width="5" fill="none"/>
+<path d="M681 393 C709 362 757 362 785 393" stroke="#C8543C" stroke-linecap="round" stroke-width="5" fill="none"/>
+<path d="M889 393 L993 393" stroke="#00826C" stroke-linecap="round" stroke-width="6" fill="none" stroke-dasharray="9 9"/>
+<circle cx="681" cy="240" r="22" stroke="#162E39" fill="#FBFAF6" stroke-width="2"/>
+<text x="681" y="248" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">A</text>
+<circle cx="785" cy="240" r="22" stroke="#162E39" fill="#FBFAF6" stroke-width="2"/>
+<text x="785" y="248" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">H</text>
+<circle cx="889" cy="240" r="22" stroke="#162E39" fill="#FBFAF6" stroke-width="2"/>
+<text x="889" y="248" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">J</text>
+<circle cx="993" cy="240" r="22" stroke="#162E39" fill="#FBFAF6" stroke-width="2"/>
+<text x="993" y="248" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">K</text>
+<circle cx="1097" cy="240" r="22" stroke="#162E39" fill="#FBFAF6" stroke-width="2"/>
+<text x="1097" y="248" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">E</text>
+<circle cx="681" cy="393" r="22" stroke="#162E39" fill="#FBFAF6" stroke-width="2"/>
+<text x="681" y="401" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">B</text>
+<circle cx="785" cy="393" r="22" stroke="#162E39" fill="#FBFAF6" stroke-width="2"/>
+<text x="785" y="401" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">D</text>
+<circle cx="889" cy="393" r="22" stroke="#00826C" fill="#00826C" stroke-width="2"/>
+<text x="889" y="401" fill="#FBFAF6" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">C</text>
+<circle cx="993" cy="393" r="22" stroke="#00826C" fill="#00826C" stroke-width="2"/>
+<text x="993" y="401" fill="#FBFAF6" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">G</text>
+<circle cx="1097" cy="393" r="22" stroke="#162E39" fill="#FBFAF6" stroke-width="2"/>
+<text x="1097" y="401" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="23" font-weight="600" text-anchor="middle">F</text>
+<text x="1008" y="325" fill="#C8543C" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="start">跨区</text>
+<text x="632" y="477" fill="#475F6E" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="600" text-anchor="start">05-MOV</text>
+<text x="632" y="517" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" text-anchor="start">EF 仍跨区，CG 在同区，保住七条。</text>
+<text x="46" y="593" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start">留下 A H J K，第五件可以怎么选</text>
+<text x="47" y="630" fill="#475F6E" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start">列出全部最高分的选择</text>
+<text x="550" y="592" fill="#475F6E" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" text-anchor="start">没有 CG</text>
+<text x="550" y="631" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="start">C、G</text>
+<text x="852" y="592" fill="#475F6E" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" text-anchor="start">接入 CG</text>
+<text x="852" y="631" fill="#00826C" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="start">C、E、F、G</text>
+</svg>
