@@ -2,7 +2,7 @@
 from collections import Counter
 import json
 import sys
-from . import (world as w, pages, verify, history, first, second, third, minimum, independent, matched, labels, renaming, exchange, four,
+from . import (world as w, pages, verify, history, first, second, third, minimum, independent, matched, labels, renaming, exchange, four, returning,
                authorship, plates, theory, inverse, letters, relay)
 from .surface import dump,require
 
@@ -70,6 +70,8 @@ def public(g=3,with_history=False):
         theory.save(labels.files(h[1],h[2],h[3]),False)
         theory.save(third.files(h[1],h[2],h[3]),False)
         theory.save(authorship.files(h[1],h[2],h[3]),False)
+    for generation in range(1,g+1):
+        theory.save(returning.files(*(h[i] for i in range(1,generation+1))),False)
     standalone=independent.load(g)
     independent.verify(standalone)
     if with_history:
