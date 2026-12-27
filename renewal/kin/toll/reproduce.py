@@ -3,7 +3,7 @@ from collections import Counter
 import json
 import sys
 from . import (world as w, pages, verify, history, first, second, third, minimum, independent, matched, labels, renaming, exchange, four, returning, prefix,
-               collision, reassign, authorship, plates, theory, inverse, letters, relay)
+               habits, collision, reassign, authorship, plates, theory, inverse, letters, relay)
 from .surface import dump,require
 
 
@@ -56,7 +56,7 @@ def public(g=3,with_history=False):
         reports[j]=audit_numbers(j,h[j],read(f'receipts{j}.json'),read(f'publication{j}.json'))
     material=theory.gather()
     theory.save({'THEORY.md':theory.note(material),'theory.json':dump(material)+'\n'},False)
-    for module in (inverse,letters,relay,renaming):
+    for module in (inverse,letters,relay,renaming,habits):
         theory.save(module.files(),False)
     for module in (first,minimum,plates,matched):
         theory.save(module.files(h[1]),False)
