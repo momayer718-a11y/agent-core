@@ -2,7 +2,7 @@
 from collections import Counter
 import json
 import sys
-from . import (world as w, pages, verify, history, first, second, third, minimum, independent, matched, labels, renaming, exchange, four, returning, prefix,
+from . import (world as w, pages, verify, history, first, second, third, minimum, independent, replication, matched, labels, renaming, exchange, four, returning, prefix,
                chain, digits, yesterday, habits, collision, reassign, authorship, plates, theory, inverse, letters, relay)
 from .surface import dump,require
 
@@ -82,6 +82,8 @@ def public(g=3,with_history=False):
         theory.save(returning.files(*(h[i] for i in range(1,generation+1))),False)
     standalone=independent.load(g)
     independent.verify(standalone)
+    if g>=2:
+        replication.main(standalone)
     if with_history:
         hashes=history.verify(g)
         require(all(len(hashes[i])==w.SIZE[i] for i in h),'commit count')
