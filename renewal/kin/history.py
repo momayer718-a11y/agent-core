@@ -12,6 +12,7 @@ PRIOR='aa7116f0e0d59784cc570c54058996377f705dd9'
 PLAN='648612098eb2ce84be094561988f14a27ac4eda3'
 LATER='b175aba3a45188b8f5c5aefc29eff5ad1d03a736'
 FROZEN='f00ad32c8d086d8a3bdaafc88c9127a7207f98ab'
+PULSE_INDEX='e81072b62bf3307239dc3ce281dc20e231d98c31'
 
 
 def git(*args):
@@ -26,14 +27,25 @@ def verify(pulse=False,strict=True):
     path=prefix+'live/'
     head=git('rev-parse','HEAD').strip()
     h=edition.replay(strict=strict)
-    hashes=git('log','--no-renames','--reverse','--format=%H',plan+'..'+head,'--',path).splitlines()
+    # The second study registered its plan before publishing the empty index.
+    # Require the entire history, including the exact zero-visit commit on both paths.
+    initial=PULSE_INDEX if pulse else PLAN
+    index=path+'README.md'
+    git('merge-base','--is-ancestor',plan,initial)
+    git('merge-base','--is-ancestor',initial,froze)
+    git('merge-base','--is-ancestor',froze,head)
+    timeline=git('log','--no-renames','--reverse','--format=%H',PRIOR+'..'+head,'--',path).splitlines()
+    require(timeline[:1]==[initial],'wrong initial commit')
+    require(git('ls-tree','-r','--name-only',initial,'--',path).splitlines()==[index] and
+            git('show',initial+':'+index)==edition.index({}),'wrong zero-visit index')
+    hashes=timeline[1:]
     require(len(hashes)==len(h),'wrong commit count')
     sub={}
     for sha,t in zip(hashes,sorted(h.values(),key=lambda r:r['info']['seq']),strict=True):
         k=t['case']['id']
         sub[k]=t
         files=git('diff-tree','--no-commit-id','--name-status','--no-renames','-r',sha).splitlines()
-        file,index=path+k+'.md',path+'README.md'
+        file=path+k+'.md'
         require(sorted(files)==sorted(['A\t'+file,'M\t'+index]),'unrelated change in visit')
         require(git('show',sha+':'+file)==edition.page(t) and
                 git('show',sha+':'+index)==edition.index(sub),'historic entry changed')
