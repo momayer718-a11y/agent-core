@@ -3,7 +3,7 @@ from collections import Counter
 import json
 import sys
 from . import (world as w, pages, verify, history, first, second, third, minimum, independent, replication, matched, labels, renaming, exchange, four, returning, prefix,
-               biography, chain, digits, yesterday, habits, collision, reassign, authorship, plates, theory, inverse, letters, relay)
+               biography, hidden, chain, digits, yesterday, habits, collision, reassign, authorship, plates, theory, inverse, letters, relay)
 from .surface import dump,require
 
 
@@ -71,6 +71,7 @@ def public(g=3,with_history=False):
     if g>=3:
         theory.save(yesterday.files(h[2],h[3]),False)
         theory.save(biography.files(h[1],h[2],h[3]),False)
+        theory.save(hidden.files(h[1],h[2],h[3]),False)
         theory.save(chain.files(h[1],h[2],h[3]),False)
         theory.save(digits.files(h[1],h[2],h[3]),False)
         theory.save(reassign.files(h[1],h[2],h[3]),False)
