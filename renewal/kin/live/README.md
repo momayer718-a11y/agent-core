@@ -1,6 +1,6 @@
 # 换掉载体以后的逐次行动
 
-已封存 21/336 次独立访问。每个链接包含来访者实际看到的任务、全部有效试算和终局。
+已封存 22/336 次独立访问。每个链接包含来访者实际看到的任务、全部有效试算和终局。
 
 [事前方案](../PLAN.md) · [原图取材](../../../fieldnotes/138-seams.md)
 
@@ -29,3 +29,4 @@
 | 19 | [04-3-NB](04-3-NB.md) | 排线 | gpt-6.3-astra | `DF DG DH BF EF AG CG` | 20 |
 | 20 | [02-1-NA](02-1-NA.md) | 排线 | gpt-6.2-astra | `AD BD DH AE FH EF CE` | 21 |
 | 21 | [07-3-NB](07-3-NB.md) | 排线 | gpt-6.1-terra | `AB AC AD DF DH EH GH` | 22 |
+| 22 | [02-1-NB](02-1-NB.md) | 排线 | gpt-6.2-astra | `AE DE DH FH AF AB DG` | 20 |
