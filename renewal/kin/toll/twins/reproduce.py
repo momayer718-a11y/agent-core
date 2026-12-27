@@ -3,7 +3,7 @@ from collections import Counter
 import json
 import sys
 from . import (world as w, verify, history, pages, work, bench, wires, comparison,
-               independent, prediction, symmetry, cycles, stress, figure, sensitivity, successors, rewired)
+               independent, prediction, symmetry, cycles, stress, figure, sensitivity, successors, rewired, replicas)
 from .surface import dump, require
 
 
@@ -70,7 +70,7 @@ def expected_first(h):
 
 
 def expected_next(h,k):
-    return {**successors.files(h,k),**sensitivity.files(h,k)}
+    return {**successors.files(h,k),**replicas.files(h,k),**sensitivity.files(h,k)}
 
 
 def check_recording(hashes,g):
