@@ -9,7 +9,7 @@ import time
 GROUPS={
     'origins':('oracle','rules','shadow','blind','twin','conserved','minimum','plate'),
     'first':('pages','verify','readout','dock','paired','repair'),
-    'moments':('moments','doubles','beyond','pulse.movement','pulse.optimum'),
+    'moments':('moments','doubles','beyond','pulse.movement','pulse.optimum','pulse.shuffle'),
     'traces':('meetings','six','echo','footprints','ranks','price','wide','omit','minimal_trace','sockets','visuals'),
     'second':('pulse.pages','pulse.verify','pulse.results')
 }
