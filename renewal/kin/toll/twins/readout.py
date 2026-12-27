@@ -40,6 +40,12 @@ def label(r,z):
     return 'other'
 
 
+def render(b,g,z):
+    names=w.row(b)['names' if g==1 else 'later']
+    word=o.rename(names,z)
+    return word if min(names) in word else ''.join(c for c in sorted(names) if c not in word)
+
+
 def action(rec,ans):
     c=rec['case']
     b,g=c['seed'],c['gen']
@@ -50,7 +56,7 @@ def action(rec,ans):
     held=keep(a,z)
     n=sum(len(q) for q in a.values())
     best=winners(a)
-    lex=min(best,key=lambda zz:o.cut(r['names' if g==1 else 'later'],zz))
+    lex=min(best,key=lambda zz:render(b,g,zz))
     first=w.decode(b,g,v['letters'][:5])
     top=20+v['points']*keep(a,lex)+max(0,v['wire'])
     require(ans['score']==(20+v['points']*held+(v['wire'] if e else 0) if z else 0),'score drift')
@@ -92,7 +98,7 @@ def describe(k,record):
     require(a==w.damage(b,side,kind),'graph mismatch')
     after=w.consequence(record)
     slots=surface.free(v)
-    # Display order. Only the first two digits of the first label are used by the baseline.
+    # Sort pairs on the panel before decoding. Quoting the earliest two is a baseline.
     choices=[w.decode(b,1,''.join(pair)) for pair in combinations(slots,2)]
     same=[candidate for candidate in choices if z and o.same(z,candidate)]
     red=[candidate for candidate in choices if candidate in a['red']]
