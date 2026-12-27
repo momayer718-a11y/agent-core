@@ -9,11 +9,13 @@ import time
 GROUPS={
     'origins':('oracle','rules','shadow','blind','twin','conserved','minimum','plate'),
     'first':('pages','verify','readout','dock','paired','repair'),
-    'moments':('moments','doubles','beyond','pulse.movement','pulse.optimum','pulse.shuffle'),
+    'moments':('moments','doubles','beyond','pulse.movement','pulse.optimum','pulse.shuffle',
+               'pulse.slack','pulse.mix','pulse.fade'),
     'traces':('meetings','six','echo','footprints','ranks','price','wide','omit','minimal_trace','sockets','visuals'),
-    'second':('pulse.pages','pulse.verify','pulse.results')
+    'second':('pulse.pages','pulse.verify','pulse.results','pulse.choices','pulse.bounds',
+              'pulse.packets','counts')
 }
-DEFAULT=['pages','verify','readout','dock','paired','repair','pulse.pages','pulse.verify','pulse.results']
+DEFAULT=['pages','verify','readout','dock','paired','repair','pulse.pages','pulse.verify','pulse.results','counts']
 CPP={'wide','omit','minimal_trace'}
 ROOT=Path(__file__).resolve().parents[2]
 
