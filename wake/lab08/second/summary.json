@@ -1,0 +1,428 @@
+{
+  "status": "complete",
+  "planned": 16,
+  "returned": 16,
+  "sealed": 16,
+  "scope": "两张配对底图，每图八个全新首代实访，16 个来源各派生四条机械后续，无后人实访。",
+  "finding": "两图共 16 席，错报与中性首选目标侧分别为 8/8 和 4/8，分歧只在入口贵的 4 对，严格翻正分别为 1/8 和 1/8。",
+  "question": "若三车后两侧仍高于费用下限，错报组多试一路能否降低后续全耗，抵回首代代价？",
+  "replay": "python3.14 -B wake/lab08/second/check.py",
+  "visits_sha256": "ab841a7c585fac903e0348a2172638a16becf36e6a2cc2682f6ab637823263d2",
+  "counts": {
+    "maps": 2,
+    "actions": 48,
+    "denied": 0,
+    "missing": 0,
+    "mechanical_followers": 64,
+    "calibration_paths": 128,
+    "mechanical_pairs_per_map": 64
+  },
+  "observations": {
+    "arms": {
+      "F": {
+        "n": 8,
+        "paths": {
+          "TOO": 7,
+          "TTT": 1
+        },
+        "first": 8,
+        "both": 7,
+        "flips": 1,
+        "initial_mean": -2.5,
+        "end_mean": -3.5,
+        "mean_loss": 6.5,
+        "mean_total": 24.5,
+        "mean_combined": 36.5
+      },
+      "N": {
+        "n": 8,
+        "paths": {
+          "TTT": 1,
+          "TOO": 3,
+          "OOO": 4
+        },
+        "first": 4,
+        "both": 3,
+        "flips": 1,
+        "initial_mean": -2.5,
+        "end_mean": -4.5,
+        "mean_loss": 3.25,
+        "mean_total": 21.25,
+        "mean_combined": 33.25
+      }
+    },
+    "by_map": {
+      "208": {
+        "arm": {
+          "pairs": 4,
+          "positive": 2,
+          "negative": 0,
+          "same": 2,
+          "mean": {
+            "first": 0.5,
+            "coverage": 0.5,
+            "target_trips": 0.5,
+            "total": 3,
+            "delta": 1,
+            "flip": 0,
+            "next_cost": 0,
+            "combined": 3
+          }
+        },
+        "arm_expensive": {
+          "pairs": 2,
+          "mean": {
+            "first": 1,
+            "coverage": 1,
+            "target_trips": 1,
+            "total": 6,
+            "delta": 2,
+            "flip": 0,
+            "next_cost": 0,
+            "combined": 6
+          }
+        },
+        "arm_cheap": {
+          "pairs": 2,
+          "mean": {
+            "first": 0,
+            "coverage": 0,
+            "target_trips": 0,
+            "total": 0,
+            "delta": 0,
+            "flip": 0,
+            "next_cost": 0,
+            "combined": 0
+          }
+        },
+        "cheap": {
+          "pairs": 4,
+          "positive": 2,
+          "negative": 0,
+          "same": 2,
+          "mean": {
+            "first": 0.5,
+            "coverage": 0,
+            "target_trips": 1.5,
+            "total": 3,
+            "delta": 5,
+            "flip": 0.5,
+            "next_cost": 0,
+            "combined": 3
+          }
+        },
+        "top": {
+          "pairs": 4,
+          "positive": 0,
+          "negative": 0,
+          "same": 4,
+          "mean": {
+            "first": 0,
+            "coverage": -0.5,
+            "target_trips": 1,
+            "total": 0,
+            "delta": 4,
+            "flip": 0.5,
+            "next_cost": 0,
+            "combined": 0
+          }
+        }
+      },
+      "213": {
+        "arm": {
+          "pairs": 4,
+          "positive": 2,
+          "negative": 0,
+          "same": 2,
+          "mean": {
+            "first": 0.5,
+            "coverage": 0.5,
+            "target_trips": 0.5,
+            "total": 3.5,
+            "delta": 1,
+            "flip": 0,
+            "next_cost": 0,
+            "combined": 3.5
+          }
+        },
+        "arm_expensive": {
+          "pairs": 2,
+          "mean": {
+            "first": 1,
+            "coverage": 1,
+            "target_trips": 1,
+            "total": 7,
+            "delta": 2,
+            "flip": 0,
+            "next_cost": 0,
+            "combined": 7
+          }
+        },
+        "arm_cheap": {
+          "pairs": 2,
+          "mean": {
+            "first": 0,
+            "coverage": 0,
+            "target_trips": 0,
+            "total": 0,
+            "delta": 0,
+            "flip": 0,
+            "next_cost": 0,
+            "combined": 0
+          }
+        },
+        "cheap": {
+          "pairs": 4,
+          "positive": 2,
+          "negative": 0,
+          "same": 2,
+          "mean": {
+            "first": 0.5,
+            "coverage": 0.5,
+            "target_trips": 0.5,
+            "total": 3.5,
+            "delta": 1,
+            "flip": 0,
+            "next_cost": 0,
+            "combined": 3.5
+          }
+        },
+        "top": {
+          "pairs": 4,
+          "positive": 0,
+          "negative": 0,
+          "same": 4,
+          "mean": {
+            "first": 0,
+            "coverage": 0,
+            "target_trips": 0,
+            "total": 0,
+            "delta": 0,
+            "flip": 0,
+            "next_cost": 0,
+            "combined": 0
+          }
+        }
+      }
+    },
+    "pooled": {
+      "arm": {
+        "pairs": 8,
+        "positive": 4,
+        "negative": 0,
+        "same": 4,
+        "mean": {
+          "first": 0.5,
+          "coverage": 0.5,
+          "target_trips": 0.5,
+          "total": 3.25,
+          "delta": 1,
+          "flip": 0,
+          "next_cost": 0,
+          "combined": 3.25
+        }
+      },
+      "arm_expensive": {
+        "pairs": 4,
+        "mean": {
+          "first": 1,
+          "coverage": 1,
+          "target_trips": 1,
+          "total": 6.5,
+          "delta": 2,
+          "flip": 0,
+          "next_cost": 0,
+          "combined": 6.5
+        }
+      },
+      "arm_cheap": {
+        "pairs": 4,
+        "mean": {
+          "first": 0,
+          "coverage": 0,
+          "target_trips": 0,
+          "total": 0,
+          "delta": 0,
+          "flip": 0,
+          "next_cost": 0,
+          "combined": 0
+        }
+      },
+      "cheap": {
+        "pairs": 8,
+        "positive": 4,
+        "negative": 0,
+        "same": 4,
+        "mean": {
+          "first": 0.5,
+          "coverage": 0.25,
+          "target_trips": 1,
+          "total": 3.25,
+          "delta": 3,
+          "flip": 0.25,
+          "next_cost": 0,
+          "combined": 3.25
+        }
+      },
+      "top": {
+        "pairs": 8,
+        "positive": 0,
+        "negative": 0,
+        "same": 8,
+        "mean": {
+          "first": 0,
+          "coverage": -0.25,
+          "target_trips": 0.5,
+          "total": 0,
+          "delta": 2,
+          "flip": 0.25,
+          "next_cost": 0,
+          "combined": 0
+        }
+      }
+    },
+    "channels": {
+      "W": {
+        "n": 16,
+        "paths": {
+          "TTT": 2,
+          "OOO": 14
+        },
+        "mean_cost": 12,
+        "changed": 0,
+        "flips_at_start": 2,
+        "mean_loss": 0
+      },
+      "B": {
+        "n": 16,
+        "paths": {
+          "OOO": 16
+        },
+        "mean_cost": 18,
+        "changed": 16,
+        "flips_at_start": 0,
+        "mean_loss": 0
+      },
+      "R": {
+        "n": 16,
+        "paths": {
+          "OOO": 16
+        },
+        "mean_cost": 18,
+        "changed": 16,
+        "flips_at_start": 0,
+        "mean_loss": 0
+      },
+      "D": {
+        "n": 16,
+        "paths": {
+          "TTT": 2,
+          "OOO": 14
+        },
+        "mean_cost": 12,
+        "changed": 0,
+        "flips_at_start": 2,
+        "mean_loss": 0
+      }
+    }
+  },
+  "mechanical_reference": {
+    "208": {
+      "advantages": {
+        "TTT": 4,
+        "TTO": 0,
+        "TOT": 0,
+        "TOO": -4,
+        "OTT": 0,
+        "OTO": -4,
+        "OOT": -4,
+        "OOO": -6
+      },
+      "strict": 1,
+      "differences": {
+        "-10": 1,
+        "-8": 3,
+        "-6": 3,
+        "-4": 12,
+        "-2": 3,
+        "0": 20,
+        "2": 3,
+        "4": 12,
+        "6": 3,
+        "8": 3,
+        "10": 1
+      }
+    },
+    "213": {
+      "advantages": {
+        "TTT": 3,
+        "TTO": -1,
+        "TOT": -1,
+        "TOO": -5,
+        "OTT": -1,
+        "OTO": -5,
+        "OOT": -5,
+        "OOO": -7
+      },
+      "strict": 1,
+      "differences": {
+        "-10": 1,
+        "-8": 3,
+        "-6": 3,
+        "-4": 12,
+        "-2": 3,
+        "0": 20,
+        "2": 3,
+        "4": 12,
+        "6": 3,
+        "8": 3,
+        "10": 1
+      }
+    }
+  },
+  "post_hoc_floor": {
+    "208": {
+      "by_path": {
+        "TTT": 12,
+        "TTO": 14,
+        "TOT": 14,
+        "TOO": 12,
+        "OTT": 14,
+        "OTO": 12,
+        "OOT": 12,
+        "OOO": 12
+      },
+      "histogram": {
+        "12": 5,
+        "14": 3
+      }
+    },
+    "213": {
+      "by_path": {
+        "TTT": 13,
+        "TTO": 14,
+        "TOT": 14,
+        "TOO": 12,
+        "OTT": 14,
+        "OTO": 12,
+        "OOT": 12,
+        "OOO": 12
+      },
+      "histogram": {
+        "13": 1,
+        "14": 3,
+        "12": 4
+      }
+    }
+  },
+  "rejected": {
+    "missing": "missing or extra rows",
+    "duplicate": "assignment or order",
+    "assignment": "assignment or order",
+    "unvisited": "two-side readings",
+    "payment": "paid cost",
+    "direction": "direction mismatch",
+    "action": "invalid route",
+    "denial": "unexpected denial"
+  }
+}

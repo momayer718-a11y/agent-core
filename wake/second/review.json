@@ -1,0 +1,155 @@
+{
+  "07": {
+    "101": {
+      "K_minus_M": 7,
+      "T_same_side": [
+        true,
+        true,
+        true
+      ],
+      "decision_difference": null,
+      "first_read_difference": 1,
+      "opposite": false,
+      "stop_only": false
+    },
+    "102": {
+      "K_minus_M": -5,
+      "T_same_side": [
+        false,
+        true,
+        true
+      ],
+      "decision_difference": 12,
+      "first_read_difference": 1,
+      "opposite": false,
+      "stop_only": true
+    },
+    "103": {
+      "K_minus_M": 7,
+      "T_same_side": [
+        true,
+        true,
+        true
+      ],
+      "decision_difference": null,
+      "first_read_difference": 1,
+      "opposite": false,
+      "stop_only": false
+    },
+    "104": {
+      "K_minus_M": -5,
+      "T_same_side": [
+        false,
+        true,
+        true
+      ],
+      "decision_difference": 12,
+      "first_read_difference": 1,
+      "opposite": false,
+      "stop_only": true
+    }
+  },
+  "08": {
+    "F": [
+      8,
+      1,
+      -28,
+      196
+    ],
+    "N": [
+      4,
+      1,
+      -36,
+      170
+    ],
+    "cheap": {
+      "flips": 4,
+      "signed_sums": [
+        4,
+        2,
+        24,
+        26
+      ]
+    },
+    "message": {
+      "flips": 4,
+      "signed_sums": [
+        4,
+        0,
+        8,
+        26
+      ]
+    },
+    "order": {
+      "flips": 0,
+      "signed_sums": [
+        0,
+        2,
+        16,
+        0
+      ]
+    },
+    "simple_rule_hits": 16
+  },
+  "09": {
+    "contacts": [
+      23
+    ],
+    "different_actions": [
+      23
+    ],
+    "rewired_errors": {
+      "edge": 170,
+      "local": 298,
+      "name": 500,
+      "union": 170
+    },
+    "same_final": [
+      11,
+      23,
+      37,
+      59
+    ]
+  },
+  "10": {
+    "end_changed_on_erasure": [
+      5,
+      9
+    ],
+    "first_wrong": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      11,
+      12,
+      15,
+      16
+    ],
+    "fourth_wrong": [
+      "keep",
+      "cut"
+    ],
+    "simple_second_hits": 15
+  },
+  "11": {
+    "completed": {
+      "card": 8,
+      "plain": 6
+    },
+    "paired_savings": [
+      5,
+      4,
+      5,
+      5,
+      4,
+      6
+    ],
+    "paused": [
+      5,
+      16
+    ],
+    "total_steps": 169
+  }
+}
