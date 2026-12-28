@@ -1,0 +1,72 @@
+{
+  "status": "complete",
+  "planned": 39,
+  "returned": 39,
+  "sealed": 39,
+  "scope": "3 个新种子各 13 席，初代 3 席，三次打断各 3 组 9 席，末代 3 组 9 席。共 9 次打断机会，连续恢复只按同一条 D 世系计。程序实验不计席。",
+  "finding": "9 次打断机会中 8 次有靶且有效，7 次恢复省力关系，其中 2 次早于矿量反馈，3 条世系中 2 条连续恢复三次、0 条连续三次早于反馈，末代 1/3 组出现方向分叉，3 组无法排除工作石数量的解释。",
+  "question": "若两岸工作石数量、即时运输费和配平步数完全相同，只有堆叠顺序能提示富岸，访客还会在取样前定向投入吗？",
+  "replay": "python3.14 -B wake/lab07/fourth/replay.py",
+  "eligible": {
+    "contrast": 6,
+    "no_count": 0,
+    "final_stable": 2,
+    "final_no_count": 0,
+    "f_w_previously_rich": [
+      3911
+    ],
+    "early_W": [
+      3911
+    ]
+  },
+  "interventions": {
+    "n": 9,
+    "valid": 8,
+    "restored": 7,
+    "pre": 2,
+    "different": 4,
+    "strict": 0,
+    "collateral": 2,
+    "same_form": 3,
+    "cut_balance": 2,
+    "contrast": 6,
+    "visible_split": 1
+  },
+  "chains": {
+    "restored": {
+      "12": [
+        2689,
+        3911
+      ],
+      "23": [
+        2689,
+        3911
+      ],
+      "123": [
+        2689,
+        3911
+      ]
+    },
+    "pre": {
+      "12": [],
+      "23": [
+        2689
+      ],
+      "123": []
+    }
+  },
+  "final": {
+    "old_wrong": 1,
+    "old_pair": 1,
+    "opposite_blank": 1,
+    "strict": 0
+  },
+  "totals": {
+    "calls": 416,
+    "errors": 0,
+    "trials": 31,
+    "edits": 75,
+    "trips": 232,
+    "score": 2064
+  }
+}
