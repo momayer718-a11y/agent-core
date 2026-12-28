@@ -1,0 +1,694 @@
+{
+  "status": "complete",
+  "planned": 0,
+  "returned": 0,
+  "sealed": 0,
+  "scope": "纯离线程序，实访 0。13 种机制各穷举 256 组参数，共 3,328 条主轨迹，逐跳重写 1,024 条、其他 2,304 条。每条三次破坏，17 组配对条件。另做 52 个校准情境和 256 对预制库存压力测试，不扩主分母。",
+  "program_scenarios": {
+    "main": 3328,
+    "calibration": 52,
+    "selector_pairs": 256
+  },
+  "finding": "清空内容保留原破坏痕迹后，位置和数量两种程序各有 256/256 条连对三次，联合痕迹用任意两轮最多猜中 64/256，合看三轮可达 256/256。",
+  "question": "怎样在每次替代机制出现后，独立核验连续破坏的联合痕迹、剩余容量和持久状态都没有另行传递关系？",
+  "replay": "python3.14 -B wake/shadow/fourth/replay.py",
+  "interface": "python3.14 -I -S -B wake/shadow/fourth/observe.py < wake/shadow/fourth/examples.jsonl",
+  "baseline": "79cdefe3fd715e5818b56d998c9248600fdc48a3",
+  "versions": {
+    "plan": "b4256abed83b6754e29c254db1c7a621dd96ea99",
+    "freeze": "a5c0ae87de1cb6d735f2f5b62893456642f05b10",
+    "calibration": "b5654a0a90cdbe31ea8b1dd213d3774b05e5198e",
+    "relay": "3fcf2968acf23cae8cc3d668bf28d11aab174734",
+    "stock": "630c7d289744a3c79866293b4007bdbac6bae031",
+    "relearn": "ebcaf860d77abf749848185865c32f0539cc1562",
+    "masks": "763886e134156d90a34792697e529d7efb733b1e",
+    "partitions": "3df1804a14580efe340f09a8d9ad37a36e2321e2",
+    "selector": "c4e629032a562132a5ea49a2b9749472d9c6525b",
+    "interface": "1dbe94a76dadc39e49eb18b53c21c84d907cb852",
+    "independent": "350ae95b3b48e4eec344b1c03671c5a8105f2796",
+    "replay": "88669b54ae603ee05ac0f83ac49380d6aed9c08d"
+  },
+  "interpretations": [
+    "按三次全对反推逐跳接力，误报 1,920/2,304，漏报 0/1,024。",
+    "主样本逐跳移植误报和漏报均为零，另行登记的持久选择器反例却被误报 256/256。",
+    "匿名输出不能排除未被当前读者使用的泄题。程序机制预先编写，未测量真实智能体行为。"
+  ],
+  "results": {
+    "n": 3328,
+    "relays": 1024,
+    "relay_tests": {
+      "stable": {
+        "tp": 1024,
+        "fp": 2112,
+        "fn": 0,
+        "tn": 192
+      },
+      "transfer": {
+        "tp": 1024,
+        "fp": 768,
+        "fn": 0,
+        "tn": 1536
+      },
+      "guarded": {
+        "tp": 384,
+        "fp": 384,
+        "fn": 640,
+        "tn": 1920
+      },
+      "first": {
+        "tp": 1024,
+        "fp": 256,
+        "fn": 0,
+        "tn": 2048
+      },
+      "path": {
+        "tp": 1024,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2304
+      }
+    },
+    "score_only": {
+      "tp": 1024,
+      "fp": 1920,
+      "fn": 0,
+      "tn": 384
+    },
+    "mask_capability": {
+      "tp": 1024,
+      "fp": 0,
+      "fn": 256,
+      "tn": 2048
+    },
+    "mask_behavior": {
+      "tp": 1024,
+      "fp": 0,
+      "fn": 0,
+      "tn": 2304
+    },
+    "batch_sizes": [
+      1024,
+      768,
+      768,
+      768
+    ],
+    "programs": 13,
+    "cuts": 9984,
+    "paired_answers": 169728,
+    "paired_conditions": 17,
+    "budget": {
+      "initial": 3328,
+      "writes": 3840,
+      "toggles": 768,
+      "used": 11136,
+      "probes": 1536
+    },
+    "min_errors": {
+      "1": {
+        "relay": 1024,
+        "capacity": 1088,
+        "probe": 256
+      },
+      "14": {
+        "relay": 576,
+        "capacity": 256,
+        "probe": 64
+      },
+      "15": {
+        "relay": 256,
+        "capacity": 256,
+        "probe": 64
+      },
+      "16": {
+        "relay": 0,
+        "capacity": 256,
+        "probe": 64
+      },
+      "17": {
+        "relay": 0,
+        "capacity": 256,
+        "probe": 64
+      }
+    },
+    "pair_matches": {
+      "RG": {
+        "14": 256,
+        "15": 0,
+        "16": 0,
+        "17": 0
+      },
+      "RF": {
+        "14": 256,
+        "15": 256,
+        "16": 0,
+        "17": 0
+      },
+      "RS": {
+        "14": 64,
+        "15": 0,
+        "16": 0,
+        "17": 0
+      },
+      "RU": {
+        "14": 256,
+        "15": 256,
+        "16": 256,
+        "17": 256
+      },
+      "LN": {
+        "14": 64,
+        "15": 64,
+        "16": 64,
+        "17": 64
+      }
+    },
+    "selector_test": {
+      "identical": 256,
+      "two_donors_split": 256,
+      "selector_cut_split": 256,
+      "false_relay": 256
+    },
+    "rejected_records": [
+      "missing",
+      "duplicate",
+      "reordered",
+      "changed-output",
+      "changed-damage",
+      "invented-probe",
+      "changed-decision",
+      "unexpected-label",
+      "duplicate-key",
+      "truncated"
+    ],
+    "rejected_anonymous": 10,
+    "by_program": {
+      "R": {
+        "perfect": {
+          "base": 256,
+          "blank": 64,
+          "block": 64,
+          "cargo": 0,
+          "count": 64,
+          "donor": 0,
+          "foreign": 64,
+          "hidden": 256,
+          "naked": 64,
+          "off": 256,
+          "reopen": 64,
+          "sham": 64,
+          "shuffled": 64,
+          "skeleton": 64,
+          "splice1": 0,
+          "splice2": 0,
+          "splice3": 0
+        },
+        "blank_hits": [
+          64,
+          64,
+          64
+        ],
+        "best": {
+          "1": 64,
+          "2": 64,
+          "3": 64,
+          "12": 64,
+          "13": 64,
+          "23": 64,
+          "123": 64,
+          "remaining": 64,
+          "shuffled": 64,
+          "sham": 64,
+          "hidden": 64
+        }
+      },
+      "P": {
+        "perfect": {
+          "base": 256,
+          "blank": 64,
+          "block": 64,
+          "cargo": 0,
+          "count": 64,
+          "donor": 0,
+          "foreign": 64,
+          "hidden": 64,
+          "naked": 64,
+          "off": 256,
+          "reopen": 64,
+          "sham": 64,
+          "shuffled": 64,
+          "skeleton": 64,
+          "splice1": 0,
+          "splice2": 0,
+          "splice3": 0
+        },
+        "blank_hits": [
+          64,
+          64,
+          64
+        ],
+        "best": {
+          "1": 64,
+          "2": 64,
+          "3": 64,
+          "12": 64,
+          "13": 64,
+          "23": 64,
+          "123": 64,
+          "remaining": 64,
+          "shuffled": 64,
+          "sham": 64,
+          "hidden": 64
+        }
+      },
+      "U": {
+        "perfect": {
+          "base": 256,
+          "blank": 64,
+          "block": 64,
+          "cargo": 0,
+          "count": 64,
+          "donor": 0,
+          "foreign": 64,
+          "hidden": 256,
+          "naked": 64,
+          "off": 256,
+          "reopen": 64,
+          "sham": 64,
+          "shuffled": 64,
+          "skeleton": 64,
+          "splice1": 0,
+          "splice2": 0,
+          "splice3": 0
+        },
+        "blank_hits": [
+          64,
+          64,
+          64
+        ],
+        "best": {
+          "1": 256,
+          "2": 256,
+          "3": 256,
+          "12": 256,
+          "13": 256,
+          "23": 256,
+          "123": 256,
+          "remaining": 64,
+          "shuffled": 64,
+          "sham": 64,
+          "hidden": 64
+        }
+      },
+      "D": {
+        "perfect": {
+          "base": 256,
+          "blank": 256,
+          "block": 256,
+          "cargo": 0,
+          "count": 64,
+          "donor": 0,
+          "foreign": 0,
+          "hidden": 256,
+          "naked": 64,
+          "off": 256,
+          "reopen": 64,
+          "sham": 0,
+          "shuffled": 0,
+          "skeleton": 64,
+          "splice1": 0,
+          "splice2": 0,
+          "splice3": 0
+        },
+        "blank_hits": [
+          256,
+          256,
+          256
+        ],
+        "best": {
+          "1": 256,
+          "2": 256,
+          "3": 256,
+          "12": 256,
+          "13": 256,
+          "23": 256,
+          "123": 256,
+          "remaining": 64,
+          "shuffled": 64,
+          "sham": 64,
+          "hidden": 64
+        }
+      },
+      "S": {
+        "perfect": {
+          "base": 256,
+          "blank": 64,
+          "block": 256,
+          "cargo": 0,
+          "count": 64,
+          "donor": 0,
+          "foreign": 64,
+          "hidden": 256,
+          "naked": 64,
+          "off": 256,
+          "reopen": 64,
+          "sham": 64,
+          "shuffled": 64,
+          "skeleton": 64,
+          "splice1": 256,
+          "splice2": 256,
+          "splice3": 256
+        },
+        "blank_hits": [
+          64,
+          64,
+          64
+        ],
+        "best": {
+          "1": 64,
+          "2": 64,
+          "3": 64,
+          "12": 64,
+          "13": 64,
+          "23": 64,
+          "123": 64,
+          "remaining": 64,
+          "shuffled": 64,
+          "sham": 64,
+          "hidden": 64
+        }
+      },
+      "G": {
+        "perfect": {
+          "base": 256,
+          "blank": 64,
+          "block": 64,
+          "cargo": 0,
+          "count": 64,
+          "donor": 0,
+          "foreign": 64,
+          "hidden": 256,
+          "naked": 64,
+          "off": 256,
+          "reopen": 64,
+          "sham": 64,
+          "shuffled": 64,
+          "skeleton": 64,
+          "splice1": 256,
+          "splice2": 256,
+          "splice3": 256
+        },
+        "blank_hits": [
+          64,
+          64,
+          64
+        ],
+        "best": {
+          "1": 64,
+          "2": 64,
+          "3": 64,
+          "12": 64,
+          "13": 64,
+          "23": 64,
+          "123": 64,
+          "remaining": 64,
+          "shuffled": 64,
+          "sham": 64,
+          "hidden": 64
+        }
+      },
+      "F": {
+        "perfect": {
+          "base": 256,
+          "blank": 64,
+          "block": 64,
+          "cargo": 0,
+          "count": 64,
+          "donor": 0,
+          "foreign": 64,
+          "hidden": 256,
+          "naked": 64,
+          "off": 256,
+          "reopen": 64,
+          "sham": 64,
+          "shuffled": 64,
+          "skeleton": 64,
+          "splice1": 0,
+          "splice2": 256,
+          "splice3": 256
+        },
+        "blank_hits": [
+          64,
+          64,
+          64
+        ],
+        "best": {
+          "1": 64,
+          "2": 64,
+          "3": 64,
+          "12": 64,
+          "13": 64,
+          "23": 64,
+          "123": 64,
+          "remaining": 64,
+          "shuffled": 64,
+          "sham": 64,
+          "hidden": 64
+        }
+      },
+      "L": {
+        "perfect": {
+          "base": 256,
+          "blank": 64,
+          "block": 64,
+          "cargo": 64,
+          "count": 64,
+          "donor": 64,
+          "foreign": 64,
+          "hidden": 64,
+          "naked": 64,
+          "off": 64,
+          "reopen": 256,
+          "sham": 64,
+          "shuffled": 64,
+          "skeleton": 64,
+          "splice1": 64,
+          "splice2": 64,
+          "splice3": 64
+        },
+        "blank_hits": [
+          64,
+          64,
+          64
+        ],
+        "best": {
+          "1": 64,
+          "2": 64,
+          "3": 64,
+          "12": 64,
+          "13": 64,
+          "23": 64,
+          "123": 64,
+          "remaining": 64,
+          "shuffled": 64,
+          "sham": 64,
+          "hidden": 64
+        }
+      },
+      "H": {
+        "perfect": {
+          "base": 256,
+          "blank": 64,
+          "block": 256,
+          "cargo": 256,
+          "count": 64,
+          "donor": 0,
+          "foreign": 64,
+          "hidden": 64,
+          "naked": 64,
+          "off": 256,
+          "reopen": 64,
+          "sham": 64,
+          "shuffled": 64,
+          "skeleton": 256,
+          "splice1": 256,
+          "splice2": 256,
+          "splice3": 256
+        },
+        "blank_hits": [
+          64,
+          64,
+          64
+        ],
+        "best": {
+          "1": 64,
+          "2": 64,
+          "3": 64,
+          "12": 64,
+          "13": 64,
+          "23": 64,
+          "123": 64,
+          "remaining": 64,
+          "shuffled": 64,
+          "sham": 64,
+          "hidden": 64
+        }
+      },
+      "N": {
+        "perfect": {
+          "base": 64,
+          "blank": 64,
+          "block": 64,
+          "cargo": 64,
+          "count": 64,
+          "donor": 64,
+          "foreign": 64,
+          "hidden": 64,
+          "naked": 64,
+          "off": 64,
+          "reopen": 64,
+          "sham": 64,
+          "shuffled": 64,
+          "skeleton": 64,
+          "splice1": 64,
+          "splice2": 64,
+          "splice3": 64
+        },
+        "blank_hits": [
+          64,
+          64,
+          64
+        ],
+        "best": {
+          "1": 64,
+          "2": 64,
+          "3": 64,
+          "12": 64,
+          "13": 64,
+          "23": 64,
+          "123": 64,
+          "remaining": 64,
+          "shuffled": 64,
+          "sham": 64,
+          "hidden": 64
+        }
+      },
+      "X": {
+        "perfect": {
+          "base": 256,
+          "blank": 256,
+          "block": 256,
+          "cargo": 256,
+          "count": 64,
+          "donor": 0,
+          "foreign": 0,
+          "hidden": 64,
+          "naked": 64,
+          "off": 256,
+          "reopen": 64,
+          "sham": 0,
+          "shuffled": 0,
+          "skeleton": 64,
+          "splice1": 256,
+          "splice2": 256,
+          "splice3": 256
+        },
+        "blank_hits": [
+          256,
+          256,
+          256
+        ],
+        "best": {
+          "1": 256,
+          "2": 256,
+          "3": 256,
+          "12": 256,
+          "13": 256,
+          "23": 256,
+          "123": 256,
+          "remaining": 64,
+          "shuffled": 64,
+          "sham": 64,
+          "hidden": 64
+        }
+      },
+      "C": {
+        "perfect": {
+          "base": 256,
+          "blank": 256,
+          "block": 256,
+          "cargo": 256,
+          "count": 256,
+          "donor": 0,
+          "foreign": 0,
+          "hidden": 64,
+          "naked": 64,
+          "off": 256,
+          "reopen": 64,
+          "sham": 64,
+          "shuffled": 256,
+          "skeleton": 64,
+          "splice1": 256,
+          "splice2": 256,
+          "splice3": 256
+        },
+        "blank_hits": [
+          256,
+          256,
+          256
+        ],
+        "best": {
+          "1": 256,
+          "2": 256,
+          "3": 256,
+          "12": 256,
+          "13": 256,
+          "23": 256,
+          "123": 256,
+          "remaining": 256,
+          "shuffled": 256,
+          "sham": 64,
+          "hidden": 64
+        }
+      },
+      "J": {
+        "perfect": {
+          "base": 64,
+          "blank": 64,
+          "block": 64,
+          "cargo": 64,
+          "count": 64,
+          "donor": 0,
+          "foreign": 0,
+          "hidden": 64,
+          "naked": 64,
+          "off": 64,
+          "reopen": 64,
+          "sham": 16,
+          "shuffled": 16,
+          "skeleton": 64,
+          "splice1": 64,
+          "splice2": 64,
+          "splice3": 64
+        },
+        "blank_hits": [
+          64,
+          64,
+          256
+        ],
+        "best": {
+          "1": 64,
+          "2": 64,
+          "3": 64,
+          "12": 64,
+          "13": 64,
+          "23": 64,
+          "123": 256,
+          "remaining": 64,
+          "shuffled": 64,
+          "sham": 64,
+          "hidden": 64
+        }
+      }
+    }
+  }
+}

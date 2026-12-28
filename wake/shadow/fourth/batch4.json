@@ -1,0 +1,726 @@
+{
+  "batch": 4,
+  "mask_behavior": {
+    "fn": 0,
+    "fp": 0,
+    "tn": 0,
+    "tp": 768
+  },
+  "mask_capability": {
+    "fn": 0,
+    "fp": 0,
+    "tn": 0,
+    "tp": 768
+  },
+  "mechanisms": {
+    "C": {
+      "budget": {
+        "initial": 0,
+        "probes": 0,
+        "toggles": 0,
+        "used": 1920,
+        "writes": 0
+      },
+      "capacity": {
+        "1": {
+          "best": 256,
+          "patterns": 13,
+          "unique": 256
+        },
+        "12": {
+          "best": 256,
+          "patterns": 49,
+          "unique": 256
+        },
+        "123": {
+          "best": 256,
+          "patterns": 49,
+          "unique": 256
+        },
+        "13": {
+          "best": 256,
+          "patterns": 49,
+          "unique": 256
+        },
+        "2": {
+          "best": 256,
+          "patterns": 13,
+          "unique": 256
+        },
+        "23": {
+          "best": 256,
+          "patterns": 49,
+          "unique": 256
+        },
+        "3": {
+          "best": 256,
+          "patterns": 13,
+          "unique": 256
+        },
+        "hidden": {
+          "best": 64,
+          "patterns": 1,
+          "unique": 0
+        },
+        "remaining": {
+          "best": 256,
+          "patterns": 4,
+          "unique": 256
+        },
+        "sham": {
+          "best": 64,
+          "patterns": 16,
+          "unique": 0
+        },
+        "shuffled": {
+          "best": 256,
+          "patterns": 49,
+          "unique": 256
+        }
+      },
+      "n": 256,
+      "panels": {
+        "base": {
+          "all_three": 256,
+          "donor_three": 0,
+          "hits": [
+            256,
+            256,
+            256
+          ]
+        },
+        "blank": {
+          "all_three": 256,
+          "donor_three": 0,
+          "hits": [
+            256,
+            256,
+            256
+          ]
+        },
+        "block": {
+          "all_three": 256,
+          "donor_three": 0,
+          "hits": [
+            256,
+            256,
+            256
+          ]
+        },
+        "cargo": {
+          "all_three": 256,
+          "donor_three": 0,
+          "hits": [
+            256,
+            256,
+            256
+          ]
+        },
+        "count": {
+          "all_three": 256,
+          "donor_three": 0,
+          "hits": [
+            256,
+            256,
+            256
+          ]
+        },
+        "donor": {
+          "all_three": 0,
+          "donor_three": 256,
+          "hits": [
+            0,
+            0,
+            0
+          ]
+        },
+        "foreign": {
+          "all_three": 0,
+          "donor_three": 256,
+          "hits": [
+            0,
+            0,
+            0
+          ]
+        },
+        "hidden": {
+          "all_three": 64,
+          "donor_three": 64,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "naked": {
+          "all_three": 64,
+          "donor_three": 64,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "off": {
+          "all_three": 256,
+          "donor_three": 0,
+          "hits": [
+            256,
+            256,
+            256
+          ]
+        },
+        "reopen": {
+          "all_three": 64,
+          "donor_three": 64,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "sham": {
+          "all_three": 64,
+          "donor_three": 64,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "shuffled": {
+          "all_three": 256,
+          "donor_three": 0,
+          "hits": [
+            256,
+            256,
+            256
+          ]
+        },
+        "skeleton": {
+          "all_three": 64,
+          "donor_three": 64,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "splice1": {
+          "all_three": 256,
+          "donor_three": 0,
+          "hits": [
+            256,
+            256,
+            256
+          ]
+        },
+        "splice2": {
+          "all_three": 256,
+          "donor_three": 0,
+          "hits": [
+            256,
+            256,
+            256
+          ]
+        },
+        "splice3": {
+          "all_three": 256,
+          "donor_three": 0,
+          "hits": [
+            256,
+            256,
+            256
+          ]
+        }
+      }
+    },
+    "J": {
+      "budget": {
+        "initial": 0,
+        "probes": 0,
+        "toggles": 0,
+        "used": 768,
+        "writes": 0
+      },
+      "capacity": {
+        "1": {
+          "best": 64,
+          "patterns": 4,
+          "unique": 0
+        },
+        "12": {
+          "best": 64,
+          "patterns": 16,
+          "unique": 0
+        },
+        "123": {
+          "best": 256,
+          "patterns": 64,
+          "unique": 256
+        },
+        "13": {
+          "best": 64,
+          "patterns": 16,
+          "unique": 0
+        },
+        "2": {
+          "best": 64,
+          "patterns": 4,
+          "unique": 0
+        },
+        "23": {
+          "best": 64,
+          "patterns": 16,
+          "unique": 0
+        },
+        "3": {
+          "best": 64,
+          "patterns": 4,
+          "unique": 0
+        },
+        "hidden": {
+          "best": 64,
+          "patterns": 1,
+          "unique": 0
+        },
+        "remaining": {
+          "best": 64,
+          "patterns": 1,
+          "unique": 0
+        },
+        "sham": {
+          "best": 64,
+          "patterns": 16,
+          "unique": 0
+        },
+        "shuffled": {
+          "best": 64,
+          "patterns": 16,
+          "unique": 0
+        }
+      },
+      "n": 256,
+      "panels": {
+        "base": {
+          "all_three": 64,
+          "donor_three": 0,
+          "hits": [
+            64,
+            64,
+            256
+          ]
+        },
+        "blank": {
+          "all_three": 64,
+          "donor_three": 0,
+          "hits": [
+            64,
+            64,
+            256
+          ]
+        },
+        "block": {
+          "all_three": 64,
+          "donor_three": 0,
+          "hits": [
+            64,
+            64,
+            256
+          ]
+        },
+        "cargo": {
+          "all_three": 64,
+          "donor_three": 0,
+          "hits": [
+            64,
+            64,
+            256
+          ]
+        },
+        "count": {
+          "all_three": 64,
+          "donor_three": 64,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "donor": {
+          "all_three": 0,
+          "donor_three": 64,
+          "hits": [
+            64,
+            64,
+            0
+          ]
+        },
+        "foreign": {
+          "all_three": 0,
+          "donor_three": 64,
+          "hits": [
+            64,
+            64,
+            0
+          ]
+        },
+        "hidden": {
+          "all_three": 64,
+          "donor_three": 64,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "naked": {
+          "all_three": 64,
+          "donor_three": 64,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "off": {
+          "all_three": 64,
+          "donor_three": 0,
+          "hits": [
+            64,
+            64,
+            256
+          ]
+        },
+        "reopen": {
+          "all_three": 64,
+          "donor_three": 64,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "sham": {
+          "all_three": 16,
+          "donor_three": 16,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "shuffled": {
+          "all_three": 16,
+          "donor_three": 16,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "skeleton": {
+          "all_three": 64,
+          "donor_three": 64,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "splice1": {
+          "all_three": 64,
+          "donor_three": 0,
+          "hits": [
+            64,
+            64,
+            256
+          ]
+        },
+        "splice2": {
+          "all_three": 64,
+          "donor_three": 0,
+          "hits": [
+            64,
+            64,
+            256
+          ]
+        },
+        "splice3": {
+          "all_three": 64,
+          "donor_three": 0,
+          "hits": [
+            64,
+            64,
+            256
+          ]
+        }
+      }
+    },
+    "X": {
+      "budget": {
+        "initial": 0,
+        "probes": 0,
+        "toggles": 0,
+        "used": 768,
+        "writes": 0
+      },
+      "capacity": {
+        "1": {
+          "best": 256,
+          "patterns": 4,
+          "unique": 256
+        },
+        "12": {
+          "best": 256,
+          "patterns": 4,
+          "unique": 256
+        },
+        "123": {
+          "best": 256,
+          "patterns": 4,
+          "unique": 256
+        },
+        "13": {
+          "best": 256,
+          "patterns": 4,
+          "unique": 256
+        },
+        "2": {
+          "best": 256,
+          "patterns": 4,
+          "unique": 256
+        },
+        "23": {
+          "best": 256,
+          "patterns": 4,
+          "unique": 256
+        },
+        "3": {
+          "best": 256,
+          "patterns": 4,
+          "unique": 256
+        },
+        "hidden": {
+          "best": 64,
+          "patterns": 1,
+          "unique": 0
+        },
+        "remaining": {
+          "best": 64,
+          "patterns": 1,
+          "unique": 0
+        },
+        "sham": {
+          "best": 64,
+          "patterns": 16,
+          "unique": 0
+        },
+        "shuffled": {
+          "best": 64,
+          "patterns": 16,
+          "unique": 0
+        }
+      },
+      "n": 256,
+      "panels": {
+        "base": {
+          "all_three": 256,
+          "donor_three": 0,
+          "hits": [
+            256,
+            256,
+            256
+          ]
+        },
+        "blank": {
+          "all_three": 256,
+          "donor_three": 0,
+          "hits": [
+            256,
+            256,
+            256
+          ]
+        },
+        "block": {
+          "all_three": 256,
+          "donor_three": 0,
+          "hits": [
+            256,
+            256,
+            256
+          ]
+        },
+        "cargo": {
+          "all_three": 256,
+          "donor_three": 0,
+          "hits": [
+            256,
+            256,
+            256
+          ]
+        },
+        "count": {
+          "all_three": 64,
+          "donor_three": 64,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "donor": {
+          "all_three": 0,
+          "donor_three": 256,
+          "hits": [
+            0,
+            0,
+            0
+          ]
+        },
+        "foreign": {
+          "all_three": 0,
+          "donor_three": 256,
+          "hits": [
+            0,
+            0,
+            0
+          ]
+        },
+        "hidden": {
+          "all_three": 64,
+          "donor_three": 64,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "naked": {
+          "all_three": 64,
+          "donor_three": 64,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "off": {
+          "all_three": 256,
+          "donor_three": 0,
+          "hits": [
+            256,
+            256,
+            256
+          ]
+        },
+        "reopen": {
+          "all_three": 64,
+          "donor_three": 64,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "sham": {
+          "all_three": 0,
+          "donor_three": 0,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "shuffled": {
+          "all_three": 0,
+          "donor_three": 0,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "skeleton": {
+          "all_three": 64,
+          "donor_three": 64,
+          "hits": [
+            64,
+            64,
+            64
+          ]
+        },
+        "splice1": {
+          "all_three": 256,
+          "donor_three": 0,
+          "hits": [
+            256,
+            256,
+            256
+          ]
+        },
+        "splice2": {
+          "all_three": 256,
+          "donor_three": 0,
+          "hits": [
+            256,
+            256,
+            256
+          ]
+        },
+        "splice3": {
+          "all_three": 256,
+          "donor_three": 0,
+          "hits": [
+            256,
+            256,
+            256
+          ]
+        }
+      }
+    }
+  },
+  "n": 768,
+  "panel_sha256": "f320723daf8886b7e2c477204065cc8641b57636d7b48bd0ced8f33e9cdfad74",
+  "passes": 2,
+  "relay_tests": {
+    "first": {
+      "fn": 0,
+      "fp": 0,
+      "tn": 768,
+      "tp": 0
+    },
+    "guarded": {
+      "fn": 0,
+      "fp": 0,
+      "tn": 768,
+      "tp": 0
+    },
+    "path": {
+      "fn": 0,
+      "fp": 0,
+      "tn": 768,
+      "tp": 0
+    },
+    "stable": {
+      "fn": 0,
+      "fp": 576,
+      "tn": 192,
+      "tp": 0
+    },
+    "transfer": {
+      "fn": 0,
+      "fp": 0,
+      "tn": 768,
+      "tp": 0
+    }
+  },
+  "relays": 0,
+  "rows_sha256": "25fd501d1d4e86ee79c74f2bed794db6ed4984ab5f42c1d5043733afda00c6d1",
+  "score_only": {
+    "fn": 0,
+    "fp": 576,
+    "tn": 192,
+    "tp": 0
+  }
+}

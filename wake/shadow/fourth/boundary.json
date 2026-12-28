@@ -1,0 +1,7435 @@
+{
+  "n": 256,
+  "counts": {
+    "identical": 256,
+    "two_donors_split": 256,
+    "selector_cut_split": 256,
+    "false_relay": 256
+  },
+  "rows": [
+    {
+      "params": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseline_sha256": "41acc23976db924293ec4b9ab8c753db3bc50aef907a4173dfe10161db6ea385",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "baseline_sha256": "5ddf424c7e9b48cdd8579cf9ce49e422a97bb76109541d8f47a2018f342128b2",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "baseline_sha256": "56ae592a84303da8a7330b7efd8713524041e98b14ef34897e800e281027f177",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "baseline_sha256": "83e323a8cc3189e0a7d0af23e6b4f52137502e30523396c1d3e6dcc5d6c98a8d",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "baseline_sha256": "41acc23976db924293ec4b9ab8c753db3bc50aef907a4173dfe10161db6ea385",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "baseline_sha256": "5ddf424c7e9b48cdd8579cf9ce49e422a97bb76109541d8f47a2018f342128b2",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "baseline_sha256": "56ae592a84303da8a7330b7efd8713524041e98b14ef34897e800e281027f177",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "baseline_sha256": "83e323a8cc3189e0a7d0af23e6b4f52137502e30523396c1d3e6dcc5d6c98a8d",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "baseline_sha256": "41acc23976db924293ec4b9ab8c753db3bc50aef907a4173dfe10161db6ea385",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "baseline_sha256": "5ddf424c7e9b48cdd8579cf9ce49e422a97bb76109541d8f47a2018f342128b2",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "baseline_sha256": "56ae592a84303da8a7330b7efd8713524041e98b14ef34897e800e281027f177",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "baseline_sha256": "83e323a8cc3189e0a7d0af23e6b4f52137502e30523396c1d3e6dcc5d6c98a8d",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        0,
+        3,
+        0
+      ],
+      "baseline_sha256": "41acc23976db924293ec4b9ab8c753db3bc50aef907a4173dfe10161db6ea385",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        0,
+        3,
+        1
+      ],
+      "baseline_sha256": "5ddf424c7e9b48cdd8579cf9ce49e422a97bb76109541d8f47a2018f342128b2",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        0,
+        3,
+        2
+      ],
+      "baseline_sha256": "56ae592a84303da8a7330b7efd8713524041e98b14ef34897e800e281027f177",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "baseline_sha256": "83e323a8cc3189e0a7d0af23e6b4f52137502e30523396c1d3e6dcc5d6c98a8d",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "baseline_sha256": "41acc23976db924293ec4b9ab8c753db3bc50aef907a4173dfe10161db6ea385",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "baseline_sha256": "5ddf424c7e9b48cdd8579cf9ce49e422a97bb76109541d8f47a2018f342128b2",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "baseline_sha256": "56ae592a84303da8a7330b7efd8713524041e98b14ef34897e800e281027f177",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        1,
+        0,
+        3
+      ],
+      "baseline_sha256": "83e323a8cc3189e0a7d0af23e6b4f52137502e30523396c1d3e6dcc5d6c98a8d",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "baseline_sha256": "41acc23976db924293ec4b9ab8c753db3bc50aef907a4173dfe10161db6ea385",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "baseline_sha256": "5ddf424c7e9b48cdd8579cf9ce49e422a97bb76109541d8f47a2018f342128b2",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "baseline_sha256": "56ae592a84303da8a7330b7efd8713524041e98b14ef34897e800e281027f177",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "baseline_sha256": "83e323a8cc3189e0a7d0af23e6b4f52137502e30523396c1d3e6dcc5d6c98a8d",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "baseline_sha256": "41acc23976db924293ec4b9ab8c753db3bc50aef907a4173dfe10161db6ea385",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "baseline_sha256": "5ddf424c7e9b48cdd8579cf9ce49e422a97bb76109541d8f47a2018f342128b2",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "baseline_sha256": "56ae592a84303da8a7330b7efd8713524041e98b14ef34897e800e281027f177",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "baseline_sha256": "83e323a8cc3189e0a7d0af23e6b4f52137502e30523396c1d3e6dcc5d6c98a8d",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "baseline_sha256": "41acc23976db924293ec4b9ab8c753db3bc50aef907a4173dfe10161db6ea385",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        1,
+        3,
+        1
+      ],
+      "baseline_sha256": "5ddf424c7e9b48cdd8579cf9ce49e422a97bb76109541d8f47a2018f342128b2",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "baseline_sha256": "56ae592a84303da8a7330b7efd8713524041e98b14ef34897e800e281027f177",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "baseline_sha256": "83e323a8cc3189e0a7d0af23e6b4f52137502e30523396c1d3e6dcc5d6c98a8d",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "baseline_sha256": "41acc23976db924293ec4b9ab8c753db3bc50aef907a4173dfe10161db6ea385",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "baseline_sha256": "5ddf424c7e9b48cdd8579cf9ce49e422a97bb76109541d8f47a2018f342128b2",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "baseline_sha256": "56ae592a84303da8a7330b7efd8713524041e98b14ef34897e800e281027f177",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        2,
+        0,
+        3
+      ],
+      "baseline_sha256": "83e323a8cc3189e0a7d0af23e6b4f52137502e30523396c1d3e6dcc5d6c98a8d",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "baseline_sha256": "41acc23976db924293ec4b9ab8c753db3bc50aef907a4173dfe10161db6ea385",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "baseline_sha256": "5ddf424c7e9b48cdd8579cf9ce49e422a97bb76109541d8f47a2018f342128b2",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        2,
+        1,
+        2
+      ],
+      "baseline_sha256": "56ae592a84303da8a7330b7efd8713524041e98b14ef34897e800e281027f177",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "baseline_sha256": "83e323a8cc3189e0a7d0af23e6b4f52137502e30523396c1d3e6dcc5d6c98a8d",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "baseline_sha256": "41acc23976db924293ec4b9ab8c753db3bc50aef907a4173dfe10161db6ea385",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "baseline_sha256": "5ddf424c7e9b48cdd8579cf9ce49e422a97bb76109541d8f47a2018f342128b2",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "baseline_sha256": "56ae592a84303da8a7330b7efd8713524041e98b14ef34897e800e281027f177",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "baseline_sha256": "83e323a8cc3189e0a7d0af23e6b4f52137502e30523396c1d3e6dcc5d6c98a8d",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        2,
+        3,
+        0
+      ],
+      "baseline_sha256": "41acc23976db924293ec4b9ab8c753db3bc50aef907a4173dfe10161db6ea385",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "baseline_sha256": "5ddf424c7e9b48cdd8579cf9ce49e422a97bb76109541d8f47a2018f342128b2",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "baseline_sha256": "56ae592a84303da8a7330b7efd8713524041e98b14ef34897e800e281027f177",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "baseline_sha256": "83e323a8cc3189e0a7d0af23e6b4f52137502e30523396c1d3e6dcc5d6c98a8d",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "baseline_sha256": "41acc23976db924293ec4b9ab8c753db3bc50aef907a4173dfe10161db6ea385",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        3,
+        0,
+        1
+      ],
+      "baseline_sha256": "5ddf424c7e9b48cdd8579cf9ce49e422a97bb76109541d8f47a2018f342128b2",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        3,
+        0,
+        2
+      ],
+      "baseline_sha256": "56ae592a84303da8a7330b7efd8713524041e98b14ef34897e800e281027f177",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        3,
+        0,
+        3
+      ],
+      "baseline_sha256": "83e323a8cc3189e0a7d0af23e6b4f52137502e30523396c1d3e6dcc5d6c98a8d",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        3,
+        1,
+        0
+      ],
+      "baseline_sha256": "41acc23976db924293ec4b9ab8c753db3bc50aef907a4173dfe10161db6ea385",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        3,
+        1,
+        1
+      ],
+      "baseline_sha256": "5ddf424c7e9b48cdd8579cf9ce49e422a97bb76109541d8f47a2018f342128b2",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "baseline_sha256": "56ae592a84303da8a7330b7efd8713524041e98b14ef34897e800e281027f177",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        3,
+        1,
+        3
+      ],
+      "baseline_sha256": "83e323a8cc3189e0a7d0af23e6b4f52137502e30523396c1d3e6dcc5d6c98a8d",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        3,
+        2,
+        0
+      ],
+      "baseline_sha256": "41acc23976db924293ec4b9ab8c753db3bc50aef907a4173dfe10161db6ea385",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "baseline_sha256": "5ddf424c7e9b48cdd8579cf9ce49e422a97bb76109541d8f47a2018f342128b2",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        3,
+        2,
+        2
+      ],
+      "baseline_sha256": "56ae592a84303da8a7330b7efd8713524041e98b14ef34897e800e281027f177",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        3,
+        2,
+        3
+      ],
+      "baseline_sha256": "83e323a8cc3189e0a7d0af23e6b4f52137502e30523396c1d3e6dcc5d6c98a8d",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        3,
+        3,
+        0
+      ],
+      "baseline_sha256": "41acc23976db924293ec4b9ab8c753db3bc50aef907a4173dfe10161db6ea385",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        3,
+        3,
+        1
+      ],
+      "baseline_sha256": "5ddf424c7e9b48cdd8579cf9ce49e422a97bb76109541d8f47a2018f342128b2",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        3,
+        3,
+        2
+      ],
+      "baseline_sha256": "56ae592a84303da8a7330b7efd8713524041e98b14ef34897e800e281027f177",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "baseline_sha256": "83e323a8cc3189e0a7d0af23e6b4f52137502e30523396c1d3e6dcc5d6c98a8d",
+      "double_R": [
+        2,
+        0,
+        1
+      ],
+      "double_Q": [
+        2,
+        3,
+        0
+      ],
+      "sever_R": [
+        2,
+        3,
+        0
+      ],
+      "sever_Q": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "params": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "baseline_sha256": "f3aaea98a10352faeb7629eabee69aac47876cea262ad69d8ee914d13c96d9e6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "baseline_sha256": "843b10ab1cf1e43d047a43816314815430df50a307cbfef6dff55cf4573ebd3c",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        0,
+        0,
+        2
+      ],
+      "baseline_sha256": "731ff66adbec7069e2d6a4bc07b730161bc1ade8fca1989095e5d3ceda6ae5b6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        0,
+        0,
+        3
+      ],
+      "baseline_sha256": "c59a84010a8c5570cc169fd080382e66c2ce7799b944148430579bfa96e0d8f5",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "baseline_sha256": "f3aaea98a10352faeb7629eabee69aac47876cea262ad69d8ee914d13c96d9e6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "baseline_sha256": "843b10ab1cf1e43d047a43816314815430df50a307cbfef6dff55cf4573ebd3c",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "baseline_sha256": "731ff66adbec7069e2d6a4bc07b730161bc1ade8fca1989095e5d3ceda6ae5b6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        0,
+        1,
+        3
+      ],
+      "baseline_sha256": "c59a84010a8c5570cc169fd080382e66c2ce7799b944148430579bfa96e0d8f5",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "baseline_sha256": "f3aaea98a10352faeb7629eabee69aac47876cea262ad69d8ee914d13c96d9e6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "baseline_sha256": "843b10ab1cf1e43d047a43816314815430df50a307cbfef6dff55cf4573ebd3c",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        0,
+        2,
+        2
+      ],
+      "baseline_sha256": "731ff66adbec7069e2d6a4bc07b730161bc1ade8fca1989095e5d3ceda6ae5b6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "baseline_sha256": "c59a84010a8c5570cc169fd080382e66c2ce7799b944148430579bfa96e0d8f5",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "baseline_sha256": "f3aaea98a10352faeb7629eabee69aac47876cea262ad69d8ee914d13c96d9e6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        0,
+        3,
+        1
+      ],
+      "baseline_sha256": "843b10ab1cf1e43d047a43816314815430df50a307cbfef6dff55cf4573ebd3c",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "baseline_sha256": "731ff66adbec7069e2d6a4bc07b730161bc1ade8fca1989095e5d3ceda6ae5b6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        0,
+        3,
+        3
+      ],
+      "baseline_sha256": "c59a84010a8c5570cc169fd080382e66c2ce7799b944148430579bfa96e0d8f5",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "baseline_sha256": "f3aaea98a10352faeb7629eabee69aac47876cea262ad69d8ee914d13c96d9e6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "baseline_sha256": "843b10ab1cf1e43d047a43816314815430df50a307cbfef6dff55cf4573ebd3c",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "baseline_sha256": "731ff66adbec7069e2d6a4bc07b730161bc1ade8fca1989095e5d3ceda6ae5b6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        1,
+        0,
+        3
+      ],
+      "baseline_sha256": "c59a84010a8c5570cc169fd080382e66c2ce7799b944148430579bfa96e0d8f5",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "baseline_sha256": "f3aaea98a10352faeb7629eabee69aac47876cea262ad69d8ee914d13c96d9e6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseline_sha256": "843b10ab1cf1e43d047a43816314815430df50a307cbfef6dff55cf4573ebd3c",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "baseline_sha256": "731ff66adbec7069e2d6a4bc07b730161bc1ade8fca1989095e5d3ceda6ae5b6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "baseline_sha256": "c59a84010a8c5570cc169fd080382e66c2ce7799b944148430579bfa96e0d8f5",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "baseline_sha256": "f3aaea98a10352faeb7629eabee69aac47876cea262ad69d8ee914d13c96d9e6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "baseline_sha256": "843b10ab1cf1e43d047a43816314815430df50a307cbfef6dff55cf4573ebd3c",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "baseline_sha256": "731ff66adbec7069e2d6a4bc07b730161bc1ade8fca1989095e5d3ceda6ae5b6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "baseline_sha256": "c59a84010a8c5570cc169fd080382e66c2ce7799b944148430579bfa96e0d8f5",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        1,
+        3,
+        0
+      ],
+      "baseline_sha256": "f3aaea98a10352faeb7629eabee69aac47876cea262ad69d8ee914d13c96d9e6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        1,
+        3,
+        1
+      ],
+      "baseline_sha256": "843b10ab1cf1e43d047a43816314815430df50a307cbfef6dff55cf4573ebd3c",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        1,
+        3,
+        2
+      ],
+      "baseline_sha256": "731ff66adbec7069e2d6a4bc07b730161bc1ade8fca1989095e5d3ceda6ae5b6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "baseline_sha256": "c59a84010a8c5570cc169fd080382e66c2ce7799b944148430579bfa96e0d8f5",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "baseline_sha256": "f3aaea98a10352faeb7629eabee69aac47876cea262ad69d8ee914d13c96d9e6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "baseline_sha256": "843b10ab1cf1e43d047a43816314815430df50a307cbfef6dff55cf4573ebd3c",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "baseline_sha256": "731ff66adbec7069e2d6a4bc07b730161bc1ade8fca1989095e5d3ceda6ae5b6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "baseline_sha256": "c59a84010a8c5570cc169fd080382e66c2ce7799b944148430579bfa96e0d8f5",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "baseline_sha256": "f3aaea98a10352faeb7629eabee69aac47876cea262ad69d8ee914d13c96d9e6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "baseline_sha256": "843b10ab1cf1e43d047a43816314815430df50a307cbfef6dff55cf4573ebd3c",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "baseline_sha256": "731ff66adbec7069e2d6a4bc07b730161bc1ade8fca1989095e5d3ceda6ae5b6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        2,
+        1,
+        3
+      ],
+      "baseline_sha256": "c59a84010a8c5570cc169fd080382e66c2ce7799b944148430579bfa96e0d8f5",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        2,
+        2,
+        0
+      ],
+      "baseline_sha256": "f3aaea98a10352faeb7629eabee69aac47876cea262ad69d8ee914d13c96d9e6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "baseline_sha256": "843b10ab1cf1e43d047a43816314815430df50a307cbfef6dff55cf4573ebd3c",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "baseline_sha256": "731ff66adbec7069e2d6a4bc07b730161bc1ade8fca1989095e5d3ceda6ae5b6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "baseline_sha256": "c59a84010a8c5570cc169fd080382e66c2ce7799b944148430579bfa96e0d8f5",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "baseline_sha256": "f3aaea98a10352faeb7629eabee69aac47876cea262ad69d8ee914d13c96d9e6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        2,
+        3,
+        1
+      ],
+      "baseline_sha256": "843b10ab1cf1e43d047a43816314815430df50a307cbfef6dff55cf4573ebd3c",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "baseline_sha256": "731ff66adbec7069e2d6a4bc07b730161bc1ade8fca1989095e5d3ceda6ae5b6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "baseline_sha256": "c59a84010a8c5570cc169fd080382e66c2ce7799b944148430579bfa96e0d8f5",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        3,
+        0,
+        0
+      ],
+      "baseline_sha256": "f3aaea98a10352faeb7629eabee69aac47876cea262ad69d8ee914d13c96d9e6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        3,
+        0,
+        1
+      ],
+      "baseline_sha256": "843b10ab1cf1e43d047a43816314815430df50a307cbfef6dff55cf4573ebd3c",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "baseline_sha256": "731ff66adbec7069e2d6a4bc07b730161bc1ade8fca1989095e5d3ceda6ae5b6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        3,
+        0,
+        3
+      ],
+      "baseline_sha256": "c59a84010a8c5570cc169fd080382e66c2ce7799b944148430579bfa96e0d8f5",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        3,
+        1,
+        0
+      ],
+      "baseline_sha256": "f3aaea98a10352faeb7629eabee69aac47876cea262ad69d8ee914d13c96d9e6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "baseline_sha256": "843b10ab1cf1e43d047a43816314815430df50a307cbfef6dff55cf4573ebd3c",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        3,
+        1,
+        2
+      ],
+      "baseline_sha256": "731ff66adbec7069e2d6a4bc07b730161bc1ade8fca1989095e5d3ceda6ae5b6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        3,
+        1,
+        3
+      ],
+      "baseline_sha256": "c59a84010a8c5570cc169fd080382e66c2ce7799b944148430579bfa96e0d8f5",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "baseline_sha256": "f3aaea98a10352faeb7629eabee69aac47876cea262ad69d8ee914d13c96d9e6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        3,
+        2,
+        1
+      ],
+      "baseline_sha256": "843b10ab1cf1e43d047a43816314815430df50a307cbfef6dff55cf4573ebd3c",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        3,
+        2,
+        2
+      ],
+      "baseline_sha256": "731ff66adbec7069e2d6a4bc07b730161bc1ade8fca1989095e5d3ceda6ae5b6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        3,
+        2,
+        3
+      ],
+      "baseline_sha256": "c59a84010a8c5570cc169fd080382e66c2ce7799b944148430579bfa96e0d8f5",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        3,
+        3,
+        0
+      ],
+      "baseline_sha256": "f3aaea98a10352faeb7629eabee69aac47876cea262ad69d8ee914d13c96d9e6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "baseline_sha256": "843b10ab1cf1e43d047a43816314815430df50a307cbfef6dff55cf4573ebd3c",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        3,
+        3,
+        2
+      ],
+      "baseline_sha256": "731ff66adbec7069e2d6a4bc07b730161bc1ade8fca1989095e5d3ceda6ae5b6",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "baseline_sha256": "c59a84010a8c5570cc169fd080382e66c2ce7799b944148430579bfa96e0d8f5",
+      "double_R": [
+        3,
+        1,
+        2
+      ],
+      "double_Q": [
+        3,
+        0,
+        1
+      ],
+      "sever_R": [
+        3,
+        0,
+        1
+      ],
+      "sever_Q": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "params": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "baseline_sha256": "7ff72c9b42eafa41a506e77101a32281e263c154a821d23bd3e12aeaa4939305",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "baseline_sha256": "dfeb84929e010febfaf00fb09dbecf25c248ddb855d7a943988b7ec548b00237",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "baseline_sha256": "0388d340e69ad22679f22fbe25dab5cc4f3d61d220015adfc05607bbf106b3bd",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        0,
+        0,
+        3
+      ],
+      "baseline_sha256": "e27b8852e672e0ce7a7a75e682fb77ee0601b4296644a442e9445da78fdf3723",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "baseline_sha256": "7ff72c9b42eafa41a506e77101a32281e263c154a821d23bd3e12aeaa4939305",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "baseline_sha256": "dfeb84929e010febfaf00fb09dbecf25c248ddb855d7a943988b7ec548b00237",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "baseline_sha256": "0388d340e69ad22679f22fbe25dab5cc4f3d61d220015adfc05607bbf106b3bd",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "baseline_sha256": "e27b8852e672e0ce7a7a75e682fb77ee0601b4296644a442e9445da78fdf3723",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "baseline_sha256": "7ff72c9b42eafa41a506e77101a32281e263c154a821d23bd3e12aeaa4939305",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "baseline_sha256": "dfeb84929e010febfaf00fb09dbecf25c248ddb855d7a943988b7ec548b00237",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "baseline_sha256": "0388d340e69ad22679f22fbe25dab5cc4f3d61d220015adfc05607bbf106b3bd",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        0,
+        2,
+        3
+      ],
+      "baseline_sha256": "e27b8852e672e0ce7a7a75e682fb77ee0601b4296644a442e9445da78fdf3723",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        0,
+        3,
+        0
+      ],
+      "baseline_sha256": "7ff72c9b42eafa41a506e77101a32281e263c154a821d23bd3e12aeaa4939305",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "baseline_sha256": "dfeb84929e010febfaf00fb09dbecf25c248ddb855d7a943988b7ec548b00237",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        0,
+        3,
+        2
+      ],
+      "baseline_sha256": "0388d340e69ad22679f22fbe25dab5cc4f3d61d220015adfc05607bbf106b3bd",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        0,
+        3,
+        3
+      ],
+      "baseline_sha256": "e27b8852e672e0ce7a7a75e682fb77ee0601b4296644a442e9445da78fdf3723",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "baseline_sha256": "7ff72c9b42eafa41a506e77101a32281e263c154a821d23bd3e12aeaa4939305",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "baseline_sha256": "dfeb84929e010febfaf00fb09dbecf25c248ddb855d7a943988b7ec548b00237",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        1,
+        0,
+        2
+      ],
+      "baseline_sha256": "0388d340e69ad22679f22fbe25dab5cc4f3d61d220015adfc05607bbf106b3bd",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "baseline_sha256": "e27b8852e672e0ce7a7a75e682fb77ee0601b4296644a442e9445da78fdf3723",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "baseline_sha256": "7ff72c9b42eafa41a506e77101a32281e263c154a821d23bd3e12aeaa4939305",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "baseline_sha256": "dfeb84929e010febfaf00fb09dbecf25c248ddb855d7a943988b7ec548b00237",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "baseline_sha256": "0388d340e69ad22679f22fbe25dab5cc4f3d61d220015adfc05607bbf106b3bd",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        1,
+        1,
+        3
+      ],
+      "baseline_sha256": "e27b8852e672e0ce7a7a75e682fb77ee0601b4296644a442e9445da78fdf3723",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        1,
+        2,
+        0
+      ],
+      "baseline_sha256": "7ff72c9b42eafa41a506e77101a32281e263c154a821d23bd3e12aeaa4939305",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "baseline_sha256": "dfeb84929e010febfaf00fb09dbecf25c248ddb855d7a943988b7ec548b00237",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "baseline_sha256": "0388d340e69ad22679f22fbe25dab5cc4f3d61d220015adfc05607bbf106b3bd",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        1,
+        2,
+        3
+      ],
+      "baseline_sha256": "e27b8852e672e0ce7a7a75e682fb77ee0601b4296644a442e9445da78fdf3723",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "baseline_sha256": "7ff72c9b42eafa41a506e77101a32281e263c154a821d23bd3e12aeaa4939305",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        1,
+        3,
+        1
+      ],
+      "baseline_sha256": "dfeb84929e010febfaf00fb09dbecf25c248ddb855d7a943988b7ec548b00237",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        1,
+        3,
+        2
+      ],
+      "baseline_sha256": "0388d340e69ad22679f22fbe25dab5cc4f3d61d220015adfc05607bbf106b3bd",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        1,
+        3,
+        3
+      ],
+      "baseline_sha256": "e27b8852e672e0ce7a7a75e682fb77ee0601b4296644a442e9445da78fdf3723",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "baseline_sha256": "7ff72c9b42eafa41a506e77101a32281e263c154a821d23bd3e12aeaa4939305",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        2,
+        0,
+        1
+      ],
+      "baseline_sha256": "dfeb84929e010febfaf00fb09dbecf25c248ddb855d7a943988b7ec548b00237",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "baseline_sha256": "0388d340e69ad22679f22fbe25dab5cc4f3d61d220015adfc05607bbf106b3bd",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        2,
+        0,
+        3
+      ],
+      "baseline_sha256": "e27b8852e672e0ce7a7a75e682fb77ee0601b4296644a442e9445da78fdf3723",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        2,
+        1,
+        0
+      ],
+      "baseline_sha256": "7ff72c9b42eafa41a506e77101a32281e263c154a821d23bd3e12aeaa4939305",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "baseline_sha256": "dfeb84929e010febfaf00fb09dbecf25c248ddb855d7a943988b7ec548b00237",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "baseline_sha256": "0388d340e69ad22679f22fbe25dab5cc4f3d61d220015adfc05607bbf106b3bd",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        2,
+        1,
+        3
+      ],
+      "baseline_sha256": "e27b8852e672e0ce7a7a75e682fb77ee0601b4296644a442e9445da78fdf3723",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "baseline_sha256": "7ff72c9b42eafa41a506e77101a32281e263c154a821d23bd3e12aeaa4939305",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "baseline_sha256": "dfeb84929e010febfaf00fb09dbecf25c248ddb855d7a943988b7ec548b00237",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "baseline_sha256": "0388d340e69ad22679f22fbe25dab5cc4f3d61d220015adfc05607bbf106b3bd",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "baseline_sha256": "e27b8852e672e0ce7a7a75e682fb77ee0601b4296644a442e9445da78fdf3723",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        2,
+        3,
+        0
+      ],
+      "baseline_sha256": "7ff72c9b42eafa41a506e77101a32281e263c154a821d23bd3e12aeaa4939305",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        2,
+        3,
+        1
+      ],
+      "baseline_sha256": "dfeb84929e010febfaf00fb09dbecf25c248ddb855d7a943988b7ec548b00237",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        2,
+        3,
+        2
+      ],
+      "baseline_sha256": "0388d340e69ad22679f22fbe25dab5cc4f3d61d220015adfc05607bbf106b3bd",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "baseline_sha256": "e27b8852e672e0ce7a7a75e682fb77ee0601b4296644a442e9445da78fdf3723",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        3,
+        0,
+        0
+      ],
+      "baseline_sha256": "7ff72c9b42eafa41a506e77101a32281e263c154a821d23bd3e12aeaa4939305",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "baseline_sha256": "dfeb84929e010febfaf00fb09dbecf25c248ddb855d7a943988b7ec548b00237",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        3,
+        0,
+        2
+      ],
+      "baseline_sha256": "0388d340e69ad22679f22fbe25dab5cc4f3d61d220015adfc05607bbf106b3bd",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        3,
+        0,
+        3
+      ],
+      "baseline_sha256": "e27b8852e672e0ce7a7a75e682fb77ee0601b4296644a442e9445da78fdf3723",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "baseline_sha256": "7ff72c9b42eafa41a506e77101a32281e263c154a821d23bd3e12aeaa4939305",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "baseline_sha256": "dfeb84929e010febfaf00fb09dbecf25c248ddb855d7a943988b7ec548b00237",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        3,
+        1,
+        2
+      ],
+      "baseline_sha256": "0388d340e69ad22679f22fbe25dab5cc4f3d61d220015adfc05607bbf106b3bd",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        3,
+        1,
+        3
+      ],
+      "baseline_sha256": "e27b8852e672e0ce7a7a75e682fb77ee0601b4296644a442e9445da78fdf3723",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        3,
+        2,
+        0
+      ],
+      "baseline_sha256": "7ff72c9b42eafa41a506e77101a32281e263c154a821d23bd3e12aeaa4939305",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        3,
+        2,
+        1
+      ],
+      "baseline_sha256": "dfeb84929e010febfaf00fb09dbecf25c248ddb855d7a943988b7ec548b00237",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        3,
+        2,
+        2
+      ],
+      "baseline_sha256": "0388d340e69ad22679f22fbe25dab5cc4f3d61d220015adfc05607bbf106b3bd",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        3,
+        2,
+        3
+      ],
+      "baseline_sha256": "e27b8852e672e0ce7a7a75e682fb77ee0601b4296644a442e9445da78fdf3723",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        3,
+        3,
+        0
+      ],
+      "baseline_sha256": "7ff72c9b42eafa41a506e77101a32281e263c154a821d23bd3e12aeaa4939305",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        3,
+        3,
+        1
+      ],
+      "baseline_sha256": "dfeb84929e010febfaf00fb09dbecf25c248ddb855d7a943988b7ec548b00237",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "baseline_sha256": "0388d340e69ad22679f22fbe25dab5cc4f3d61d220015adfc05607bbf106b3bd",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "baseline_sha256": "e27b8852e672e0ce7a7a75e682fb77ee0601b4296644a442e9445da78fdf3723",
+      "double_R": [
+        0,
+        2,
+        3
+      ],
+      "double_Q": [
+        0,
+        1,
+        2
+      ],
+      "sever_R": [
+        0,
+        1,
+        2
+      ],
+      "sever_Q": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "params": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "baseline_sha256": "6e25d142336ec0dc0e8118de14226c97468103926d670d61e0c25ba0b049a030",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        0,
+        0,
+        1
+      ],
+      "baseline_sha256": "5ed725feea272fe592793c4f3c16e08d13001dd4bba80e689251f827e64ae460",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        0,
+        0,
+        2
+      ],
+      "baseline_sha256": "9a5ede64e5557cac63415593b9fc77ba666af26d93f58a27c677f2df14df9fbf",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        0,
+        0,
+        3
+      ],
+      "baseline_sha256": "f4ccfdd3f22d2f0eddd0897ef1a1d949856666a4e0bfd82a8cc3d7bf4141d4de",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "baseline_sha256": "6e25d142336ec0dc0e8118de14226c97468103926d670d61e0c25ba0b049a030",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "baseline_sha256": "5ed725feea272fe592793c4f3c16e08d13001dd4bba80e689251f827e64ae460",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "baseline_sha256": "9a5ede64e5557cac63415593b9fc77ba666af26d93f58a27c677f2df14df9fbf",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        0,
+        1,
+        3
+      ],
+      "baseline_sha256": "f4ccfdd3f22d2f0eddd0897ef1a1d949856666a4e0bfd82a8cc3d7bf4141d4de",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        0,
+        2,
+        0
+      ],
+      "baseline_sha256": "6e25d142336ec0dc0e8118de14226c97468103926d670d61e0c25ba0b049a030",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "baseline_sha256": "5ed725feea272fe592793c4f3c16e08d13001dd4bba80e689251f827e64ae460",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        0,
+        2,
+        2
+      ],
+      "baseline_sha256": "9a5ede64e5557cac63415593b9fc77ba666af26d93f58a27c677f2df14df9fbf",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        0,
+        2,
+        3
+      ],
+      "baseline_sha256": "f4ccfdd3f22d2f0eddd0897ef1a1d949856666a4e0bfd82a8cc3d7bf4141d4de",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "baseline_sha256": "6e25d142336ec0dc0e8118de14226c97468103926d670d61e0c25ba0b049a030",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        0,
+        3,
+        1
+      ],
+      "baseline_sha256": "5ed725feea272fe592793c4f3c16e08d13001dd4bba80e689251f827e64ae460",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        0,
+        3,
+        2
+      ],
+      "baseline_sha256": "9a5ede64e5557cac63415593b9fc77ba666af26d93f58a27c677f2df14df9fbf",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        0,
+        3,
+        3
+      ],
+      "baseline_sha256": "f4ccfdd3f22d2f0eddd0897ef1a1d949856666a4e0bfd82a8cc3d7bf4141d4de",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        1,
+        0,
+        0
+      ],
+      "baseline_sha256": "6e25d142336ec0dc0e8118de14226c97468103926d670d61e0c25ba0b049a030",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        1,
+        0,
+        1
+      ],
+      "baseline_sha256": "5ed725feea272fe592793c4f3c16e08d13001dd4bba80e689251f827e64ae460",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "baseline_sha256": "9a5ede64e5557cac63415593b9fc77ba666af26d93f58a27c677f2df14df9fbf",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        1,
+        0,
+        3
+      ],
+      "baseline_sha256": "f4ccfdd3f22d2f0eddd0897ef1a1d949856666a4e0bfd82a8cc3d7bf4141d4de",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        1,
+        1,
+        0
+      ],
+      "baseline_sha256": "6e25d142336ec0dc0e8118de14226c97468103926d670d61e0c25ba0b049a030",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "baseline_sha256": "5ed725feea272fe592793c4f3c16e08d13001dd4bba80e689251f827e64ae460",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        1,
+        1,
+        2
+      ],
+      "baseline_sha256": "9a5ede64e5557cac63415593b9fc77ba666af26d93f58a27c677f2df14df9fbf",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "baseline_sha256": "f4ccfdd3f22d2f0eddd0897ef1a1d949856666a4e0bfd82a8cc3d7bf4141d4de",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "baseline_sha256": "6e25d142336ec0dc0e8118de14226c97468103926d670d61e0c25ba0b049a030",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        1,
+        2,
+        1
+      ],
+      "baseline_sha256": "5ed725feea272fe592793c4f3c16e08d13001dd4bba80e689251f827e64ae460",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        1,
+        2,
+        2
+      ],
+      "baseline_sha256": "9a5ede64e5557cac63415593b9fc77ba666af26d93f58a27c677f2df14df9fbf",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        1,
+        2,
+        3
+      ],
+      "baseline_sha256": "f4ccfdd3f22d2f0eddd0897ef1a1d949856666a4e0bfd82a8cc3d7bf4141d4de",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        1,
+        3,
+        0
+      ],
+      "baseline_sha256": "6e25d142336ec0dc0e8118de14226c97468103926d670d61e0c25ba0b049a030",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        1,
+        3,
+        1
+      ],
+      "baseline_sha256": "5ed725feea272fe592793c4f3c16e08d13001dd4bba80e689251f827e64ae460",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        1,
+        3,
+        2
+      ],
+      "baseline_sha256": "9a5ede64e5557cac63415593b9fc77ba666af26d93f58a27c677f2df14df9fbf",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        1,
+        3,
+        3
+      ],
+      "baseline_sha256": "f4ccfdd3f22d2f0eddd0897ef1a1d949856666a4e0bfd82a8cc3d7bf4141d4de",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        2,
+        0,
+        0
+      ],
+      "baseline_sha256": "6e25d142336ec0dc0e8118de14226c97468103926d670d61e0c25ba0b049a030",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "baseline_sha256": "5ed725feea272fe592793c4f3c16e08d13001dd4bba80e689251f827e64ae460",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        2,
+        0,
+        2
+      ],
+      "baseline_sha256": "9a5ede64e5557cac63415593b9fc77ba666af26d93f58a27c677f2df14df9fbf",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        2,
+        0,
+        3
+      ],
+      "baseline_sha256": "f4ccfdd3f22d2f0eddd0897ef1a1d949856666a4e0bfd82a8cc3d7bf4141d4de",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "baseline_sha256": "6e25d142336ec0dc0e8118de14226c97468103926d670d61e0c25ba0b049a030",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "baseline_sha256": "5ed725feea272fe592793c4f3c16e08d13001dd4bba80e689251f827e64ae460",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        2,
+        1,
+        2
+      ],
+      "baseline_sha256": "9a5ede64e5557cac63415593b9fc77ba666af26d93f58a27c677f2df14df9fbf",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        2,
+        1,
+        3
+      ],
+      "baseline_sha256": "f4ccfdd3f22d2f0eddd0897ef1a1d949856666a4e0bfd82a8cc3d7bf4141d4de",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        2,
+        2,
+        0
+      ],
+      "baseline_sha256": "6e25d142336ec0dc0e8118de14226c97468103926d670d61e0c25ba0b049a030",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        2,
+        2,
+        1
+      ],
+      "baseline_sha256": "5ed725feea272fe592793c4f3c16e08d13001dd4bba80e689251f827e64ae460",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        2,
+        2,
+        2
+      ],
+      "baseline_sha256": "9a5ede64e5557cac63415593b9fc77ba666af26d93f58a27c677f2df14df9fbf",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "baseline_sha256": "f4ccfdd3f22d2f0eddd0897ef1a1d949856666a4e0bfd82a8cc3d7bf4141d4de",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        2,
+        3,
+        0
+      ],
+      "baseline_sha256": "6e25d142336ec0dc0e8118de14226c97468103926d670d61e0c25ba0b049a030",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        2,
+        3,
+        1
+      ],
+      "baseline_sha256": "5ed725feea272fe592793c4f3c16e08d13001dd4bba80e689251f827e64ae460",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        2,
+        3,
+        2
+      ],
+      "baseline_sha256": "9a5ede64e5557cac63415593b9fc77ba666af26d93f58a27c677f2df14df9fbf",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        2,
+        3,
+        3
+      ],
+      "baseline_sha256": "f4ccfdd3f22d2f0eddd0897ef1a1d949856666a4e0bfd82a8cc3d7bf4141d4de",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        3,
+        0,
+        0
+      ],
+      "baseline_sha256": "6e25d142336ec0dc0e8118de14226c97468103926d670d61e0c25ba0b049a030",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        3,
+        0,
+        1
+      ],
+      "baseline_sha256": "5ed725feea272fe592793c4f3c16e08d13001dd4bba80e689251f827e64ae460",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        3,
+        0,
+        2
+      ],
+      "baseline_sha256": "9a5ede64e5557cac63415593b9fc77ba666af26d93f58a27c677f2df14df9fbf",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        3,
+        0,
+        3
+      ],
+      "baseline_sha256": "f4ccfdd3f22d2f0eddd0897ef1a1d949856666a4e0bfd82a8cc3d7bf4141d4de",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        3,
+        1,
+        0
+      ],
+      "baseline_sha256": "6e25d142336ec0dc0e8118de14226c97468103926d670d61e0c25ba0b049a030",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "baseline_sha256": "5ed725feea272fe592793c4f3c16e08d13001dd4bba80e689251f827e64ae460",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        3,
+        1,
+        2
+      ],
+      "baseline_sha256": "9a5ede64e5557cac63415593b9fc77ba666af26d93f58a27c677f2df14df9fbf",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        3,
+        1,
+        3
+      ],
+      "baseline_sha256": "f4ccfdd3f22d2f0eddd0897ef1a1d949856666a4e0bfd82a8cc3d7bf4141d4de",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        3,
+        2,
+        0
+      ],
+      "baseline_sha256": "6e25d142336ec0dc0e8118de14226c97468103926d670d61e0c25ba0b049a030",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        3,
+        2,
+        1
+      ],
+      "baseline_sha256": "5ed725feea272fe592793c4f3c16e08d13001dd4bba80e689251f827e64ae460",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "baseline_sha256": "9a5ede64e5557cac63415593b9fc77ba666af26d93f58a27c677f2df14df9fbf",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        3,
+        2,
+        3
+      ],
+      "baseline_sha256": "f4ccfdd3f22d2f0eddd0897ef1a1d949856666a4e0bfd82a8cc3d7bf4141d4de",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        3,
+        3,
+        0
+      ],
+      "baseline_sha256": "6e25d142336ec0dc0e8118de14226c97468103926d670d61e0c25ba0b049a030",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "baseline_sha256": "5ed725feea272fe592793c4f3c16e08d13001dd4bba80e689251f827e64ae460",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        3,
+        3,
+        2
+      ],
+      "baseline_sha256": "9a5ede64e5557cac63415593b9fc77ba666af26d93f58a27c677f2df14df9fbf",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "params": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "baseline_sha256": "f4ccfdd3f22d2f0eddd0897ef1a1d949856666a4e0bfd82a8cc3d7bf4141d4de",
+      "double_R": [
+        1,
+        3,
+        0
+      ],
+      "double_Q": [
+        1,
+        2,
+        3
+      ],
+      "sever_R": [
+        1,
+        2,
+        3
+      ],
+      "sever_Q": [
+        1,
+        1,
+        2
+      ]
+    }
+  ]
+}

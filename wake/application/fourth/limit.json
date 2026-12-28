@@ -1,0 +1,327 @@
+{
+  "1": {
+    "best_forced": 2,
+    "by_mask": {
+      "0": {
+        "best": 1,
+        "forced_hits": {
+          "C": 1,
+          "R": 0
+        },
+        "need": {
+          "A": ""
+        },
+        "safe": [
+          "?",
+          "C"
+        ]
+      },
+      "1": {
+        "best": 1,
+        "forced_hits": {
+          "C": 0,
+          "R": 1
+        },
+        "need": {
+          "A": "A"
+        },
+        "safe": [
+          "?",
+          "R"
+        ]
+      }
+    },
+    "guaranteed": 2,
+    "histories": 2
+  },
+  "2": {
+    "best_forced": 6,
+    "by_mask": {
+      "00": {
+        "best": 2,
+        "forced_hits": {
+          "CC": 2,
+          "CR": 0,
+          "RC": 0,
+          "RR": 0
+        },
+        "need": {
+          "AB": "",
+          "BA": ""
+        },
+        "safe": [
+          "??",
+          "?C",
+          "C?",
+          "CC"
+        ]
+      },
+      "01": {
+        "best": 1,
+        "forced_hits": {
+          "CC": 0,
+          "CR": 1,
+          "RC": 1,
+          "RR": 0
+        },
+        "need": {
+          "AB": "B",
+          "BA": "A"
+        },
+        "safe": [
+          "??"
+        ]
+      },
+      "10": {
+        "best": 1,
+        "forced_hits": {
+          "CC": 0,
+          "CR": 1,
+          "RC": 1,
+          "RR": 0
+        },
+        "need": {
+          "AB": "A",
+          "BA": "B"
+        },
+        "safe": [
+          "??"
+        ]
+      },
+      "11": {
+        "best": 2,
+        "forced_hits": {
+          "CC": 0,
+          "CR": 0,
+          "RC": 0,
+          "RR": 2
+        },
+        "need": {
+          "AB": "AB",
+          "BA": "AB"
+        },
+        "safe": [
+          "??",
+          "?R",
+          "R?",
+          "RR"
+        ]
+      }
+    },
+    "guaranteed": 4,
+    "histories": 8
+  },
+  "3": {
+    "best_forced": 24,
+    "by_mask": {
+      "000": {
+        "best": 6,
+        "forced_hits": {
+          "CCC": 6,
+          "CCR": 0,
+          "CRC": 0,
+          "CRR": 0,
+          "RCC": 0,
+          "RCR": 0,
+          "RRC": 0,
+          "RRR": 0
+        },
+        "need": {
+          "ABC": "",
+          "ACB": "",
+          "BAC": "",
+          "BCA": "",
+          "CAB": "",
+          "CBA": ""
+        },
+        "safe": [
+          "???",
+          "??C",
+          "?C?",
+          "?CC",
+          "C??",
+          "C?C",
+          "CC?",
+          "CCC"
+        ]
+      },
+      "001": {
+        "best": 2,
+        "forced_hits": {
+          "CCC": 0,
+          "CCR": 2,
+          "CRC": 2,
+          "CRR": 0,
+          "RCC": 2,
+          "RCR": 0,
+          "RRC": 0,
+          "RRR": 0
+        },
+        "need": {
+          "ABC": "C",
+          "ACB": "B",
+          "BAC": "C",
+          "BCA": "A",
+          "CAB": "B",
+          "CBA": "A"
+        },
+        "safe": [
+          "???"
+        ]
+      },
+      "010": {
+        "best": 2,
+        "forced_hits": {
+          "CCC": 0,
+          "CCR": 2,
+          "CRC": 2,
+          "CRR": 0,
+          "RCC": 2,
+          "RCR": 0,
+          "RRC": 0,
+          "RRR": 0
+        },
+        "need": {
+          "ABC": "B",
+          "ACB": "C",
+          "BAC": "A",
+          "BCA": "C",
+          "CAB": "A",
+          "CBA": "B"
+        },
+        "safe": [
+          "???"
+        ]
+      },
+      "011": {
+        "best": 2,
+        "forced_hits": {
+          "CCC": 0,
+          "CCR": 0,
+          "CRC": 0,
+          "CRR": 2,
+          "RCC": 0,
+          "RCR": 2,
+          "RRC": 2,
+          "RRR": 0
+        },
+        "need": {
+          "ABC": "BC",
+          "ACB": "BC",
+          "BAC": "AC",
+          "BCA": "AC",
+          "CAB": "AB",
+          "CBA": "AB"
+        },
+        "safe": [
+          "???"
+        ]
+      },
+      "100": {
+        "best": 2,
+        "forced_hits": {
+          "CCC": 0,
+          "CCR": 2,
+          "CRC": 2,
+          "CRR": 0,
+          "RCC": 2,
+          "RCR": 0,
+          "RRC": 0,
+          "RRR": 0
+        },
+        "need": {
+          "ABC": "A",
+          "ACB": "A",
+          "BAC": "B",
+          "BCA": "B",
+          "CAB": "C",
+          "CBA": "C"
+        },
+        "safe": [
+          "???"
+        ]
+      },
+      "101": {
+        "best": 2,
+        "forced_hits": {
+          "CCC": 0,
+          "CCR": 0,
+          "CRC": 0,
+          "CRR": 2,
+          "RCC": 0,
+          "RCR": 2,
+          "RRC": 2,
+          "RRR": 0
+        },
+        "need": {
+          "ABC": "AC",
+          "ACB": "AB",
+          "BAC": "BC",
+          "BCA": "AB",
+          "CAB": "BC",
+          "CBA": "AC"
+        },
+        "safe": [
+          "???"
+        ]
+      },
+      "110": {
+        "best": 2,
+        "forced_hits": {
+          "CCC": 0,
+          "CCR": 0,
+          "CRC": 0,
+          "CRR": 2,
+          "RCC": 0,
+          "RCR": 2,
+          "RRC": 2,
+          "RRR": 0
+        },
+        "need": {
+          "ABC": "AB",
+          "ACB": "AC",
+          "BAC": "AB",
+          "BCA": "BC",
+          "CAB": "AC",
+          "CBA": "BC"
+        },
+        "safe": [
+          "???"
+        ]
+      },
+      "111": {
+        "best": 6,
+        "forced_hits": {
+          "CCC": 0,
+          "CCR": 0,
+          "CRC": 0,
+          "CRR": 0,
+          "RCC": 0,
+          "RCR": 0,
+          "RRC": 0,
+          "RRR": 6
+        },
+        "need": {
+          "ABC": "ABC",
+          "ACB": "ABC",
+          "BAC": "ABC",
+          "BCA": "ABC",
+          "CAB": "ABC",
+          "CBA": "ABC"
+        },
+        "safe": [
+          "???",
+          "??R",
+          "?R?",
+          "?RR",
+          "R??",
+          "R?R",
+          "RR?",
+          "RRR"
+        ]
+      }
+    },
+    "guaranteed": 12,
+    "histories": 48
+  }
+}

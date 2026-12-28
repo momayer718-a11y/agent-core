@@ -1,0 +1,52 @@
+{
+  "deliveries": {
+    "blind": "BCABC",
+    "drop": "BC",
+    "key": "BCA",
+    "late": "BCAA",
+    "tx": "BCA"
+  },
+  "full_budget": 10,
+  "hidden": [
+    [
+      [
+        "initial",
+        "B"
+      ],
+      [
+        "initial",
+        "C"
+      ]
+    ],
+    [
+      [
+        "initial",
+        "A"
+      ],
+      [
+        "initial",
+        "C"
+      ]
+    ]
+  ],
+  "histories": 48,
+  "views_checked": 192,
+  "visible": [
+    [
+      [
+        "A",
+        "pending"
+      ],
+      [
+        "B",
+        "pending"
+      ],
+      [
+        "C",
+        "pending"
+      ]
+    ],
+    "100",
+    {}
+  ]
+}
