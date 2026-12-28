@@ -1,0 +1,17 @@
+{
+  "development_seeds": [
+    211,
+    307,
+    401
+  ],
+  "seed_commitment": "faf8ca81d932b62a71c8b43327436bbd84793855d4f0707a40c89809cf4b249b",
+  "generator": "93740d160ee14c3a38c3c43b27416d04810a2b894182213276c13c7080e3c90e",
+  "dev": {
+    "n": 96,
+    "sha256": "5a938ef1144bc2c958400496f69429deff99f8fcdc0f12aa8d183c5620dee79f"
+  },
+  "blind": {
+    "n": 192,
+    "sha256": "1399cd43dd4e4494cdcbf8b3f90d3a300342affa4d8c21a1c0a9b3a5b240442b"
+  }
+}
