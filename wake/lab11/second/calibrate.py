@@ -37,7 +37,12 @@ def run():
             assert result[-1] == ("sealed" if size <= cap else "closed")
             assert w["steps"] == min(size, cap)
             assert w["events"] == [w["now"]["delivery"]]
-            assert [x for x in result if type(x) is int] == ([1] if count else [0, 1])
+            expected = [1] if count else ([0, 1] if cap >= size-1 else [0])
+            assert [x for x in result if type(x) is int] == expected
+            assert result[cap:] == ["closed"] * max(0, size-cap)
+            assert (w["claim"] is not None) == (size <= cap)
+            if cap == size-2:
+                assert not count and path[cap-1:] == ["send", "lookup", path[-1]]
             assert sum(w["rows"][k] != w["old"][k] for k in LETTERS) == 3
         reachable += size <= limit
     assert pairs == 8 and reachable == 14
