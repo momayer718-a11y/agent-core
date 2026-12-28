@@ -7,3 +7,6 @@
 {"slot":7,"seed":208,"arm":"F","top":1,"cheap":0,"route":"西东东","path":"TOO","cost":[10,8,6],"both":[[8,8],[8,6],[8,4]],"denied_at":[]}
 {"slot":8,"seed":213,"arm":"N","top":0,"cheap":1,"route":"东西西","path":"TOO","cost":[11,8,6],"both":[[9,8],[9,6],[9,4]],"denied_at":[]}
 {"slot":9,"seed":213,"arm":"N","top":1,"cheap":0,"route":"西西西","path":"OOO","cost":[8,6,4],"both":[[11,6],[11,4],[11,4]],"denied_at":[]}
+{"slot":10,"seed":208,"arm":"F","top":0,"cheap":1,"route":"西东东","path":"TOO","cost":[10,8,6],"both":[[8,8],[8,6],[8,4]],"denied_at":[]}
+{"slot":11,"seed":213,"arm":"N","top":0,"cheap":0,"route":"西西西","path":"OOO","cost":[8,6,4],"both":[[11,6],[11,4],[11,4]],"denied_at":[]}
+{"slot":12,"seed":208,"arm":"F","top":1,"cheap":1,"route":"西西西","path":"TTT","cost":[10,8,6],"both":[[8,8],[6,8],[4,8]],"denied_at":[]}
