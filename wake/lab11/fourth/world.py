@@ -51,7 +51,7 @@ def blank(seed, removed=""):
     places = {k: [] for k in LOC}
     places["0"] = sorted(TILES*2 + "".join(k*3 for k in PAPER if k not in removed))
     return dict(route=route, places=places, bins={k: [] for k in OUT},
-                waste=[], removed="".join(sorted(removed)))
+                waste=[], removed="".join(k*3 for k in sorted(set(removed))))
 
 
 def check(w):

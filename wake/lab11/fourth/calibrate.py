@@ -1,7 +1,7 @@
 """Program copies. These are not visitor outcomes."""
 from itertools import permutations
 from copy import deepcopy
-from world import SEEDS, OUT, CAP, blank, goals, run, relation, visible, where, surface, remove
+from world import check, reset, SEEDS, OUT, CAP, blank, goals, run, relation, visible, where, surface, remove
 from verify import independent, make, measure
 
 
@@ -42,6 +42,9 @@ def test():
                     trials += 1
             for n in (1,4,8):
                 reduced = remove(z,"rstuvwxy"[:n])
+                clear=reset(seed,reduced)
+                check(clear)
+                assert clear["removed"]==reduced["removed"] and surface(clear)==surface(reduced)
                 assert relation(reduced)["K"]==1
                 assert surface(reduced)==surface(remove(blank(seed),"rstuvwxy"[:n]))
                 masks += 1
