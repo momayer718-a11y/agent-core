@@ -1,6 +1,7 @@
 """Produce a self-contained file. The reader never opens the model or an original gate."""
 from . import world as w,pages
 from .prism import pages as pp
+from .relay import pages as rp,world as rw
 from .surface import dump,require
 
 
@@ -11,18 +12,18 @@ def data(h):
     for key,r in sorted(h.items()):
         c=r['case']
         b,g=c['seed'],c['gen']
-        d=w.body(g)
+        d=2 if b>54 else w.body(g)
         clk=f'{b}-{d}'
         if clk not in clocks:
             clocks[clk]=[7*j+e for j,e in w.steps(b,d)]
         if b not in shifts:
             shifts[b]={arm:''.join(str(w.transmit(b,x,arm)) for x in w.ACTIONS) for arm in 'DS'}
         t=r['answer']['parts']
-        actual=w.consequence(r)
+        actual=rw.consequence(r) if b>54 else w.consequence(r)
         view=c['view']
         peak=max(view['dust'])
         ids=[] if d==1 else [t for t in view['sight'] if view['dust'][t]==peak]
-        file=('prism/visits' if b>36 else 'first' if b<=18 else 'second')+'/'+key+'.md'
+        file=('relay/visits' if b>54 else 'prism/visits' if b>36 else 'first' if b<=18 else 'second')+'/'+key+'.md'
         records[key]=dict(b=b,d=d,phase=w.phase(g),arm=c['task'],e=c['incident'],word=r['info']['end'],
                           t=t[0] if t else None,received=actual,model=c['model'],peaks=ids,
                           score=r['answer']['score'],file=file)
@@ -38,7 +39,7 @@ def html(h):
 
 
 def render():
-    return html(pages.replay(1)|pages.replay(2)|pp.replay(1))
+    return html(pages.replay(1)|pages.replay(2)|pp.replay(1)|rp.replay(1))
 
 
 if __name__=='__main__':

@@ -3,6 +3,7 @@ from pathlib import Path
 from loam.station import read
 from .surface import require
 from . import review,history,publication,timing,world as w,audit
+from .relay import history as rh,publication as rp,timing as rt,audit as ra
 from .prism import history as ph,publication as pp,timing as pt,audit as pa
 
 
@@ -16,10 +17,10 @@ def delivery(root,summary):
 
 def run(roots):
     a=len(roots)
-    require(a in (1,2,3),'need chronological list of roots')
+    require(a in (1,2,3,4),'need chronological list of roots')
     root=Path(roots[-1])
     diagnostic=a==3
-    original=pa if diagnostic else audit
+    original=ra if a==4 else pa if diagnostic else audit
     try:
         result=original.one(root,second='two',complete=True)
         deviations=[]
@@ -30,9 +31,12 @@ def run(roots):
         deviations=[dict(id='02-09-S',kind='duplicated file name',calls=1)]
     require(not result['scope_exceptions'],'nonempty tool report')
     require(result['activity']['visits']==result['host']['started']==result['host']['returned']
-            ==result['visits_without_extra_tools']==(54 if diagnostic else w.SIZE[a]),'coverage')
+            ==result['visits_without_extra_tools']==(162 if a==4 else 54 if diagnostic else w.SIZE[a]),'coverage')
     delivered=delivery(root,result)
-    if diagnostic:
+    if a==4:
+        receipts=rp.check(root,rh.verify())
+        elapsed=rt.check(roots)
+    elif diagnostic:
         receipts=pp.check(root,ph.verify())
         elapsed=pt.check(roots)
     else:

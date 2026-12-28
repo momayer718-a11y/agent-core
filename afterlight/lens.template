@@ -31,7 +31,7 @@ hr{border:0;border-top:1px solid var(--line);margin:22px 0}section{margin-top:20
 <h1>同一个动作，四个明天</h1>
 <p>先看一位来访者实际做过什么。改一个落点，或换掉一个条件，看当下的收获与下一代的机会能否分开。</p>
 <div class="controls"><label for="who">选择记录</label><select id="who"></select><button id="restore">回到真实选择</button><a id="file" href="#">核对原记录</a></div>
-<div class="controls"><span class="mini">从这里试</span><button data-id="02-09-D">64 粒与 512 粒</button><button data-id="02-17-S">从别处回到 1</button><button data-id="03-02-K">相差一步</button><button data-id="04-37-J">三个同分时刻</button></div>
+<div class="controls"><span class="mini">从这里试</span><button data-id="02-09-D">64 粒与 512 粒</button><button data-id="02-17-S">从别处回到 1</button><button data-id="03-02-K">相差一步</button><button data-id="04-37-J">三个同分时刻</button><button data-id="01-55-O">真正的接力</button></div>
 <section class="panel"><div class="row"><h2 id="person">真实来访</h2><span id="model" class="mini"></span></div>
 <p id="observation"></p><p class="mini">气息　<span id="words"></span></p>
 <div class="options" id="options"></div><p class="mini" id="original"></p><div class="controls" id="trace"></div></section>
@@ -47,7 +47,7 @@ hr{border:0;border-top:1px solid var(--line);margin:22px 0}section{margin-top:20
 <section><h2>认出一种作用，还能认出前身吗</h2>
 <p>条件 1 让两个原本落后的行同时追平。即使知道新世界的全部反应，旧世界的两个候选身份仍然可以互换。下面两种读法不改变本页任何一项收获或后果。</p>
 <div class="controls"><button id="swap" aria-pressed="false">交换旧名字</button><span id="names"></span></div>
-<details><summary>怎样看这页的证据</summary><p>只有从条件 1 出发、停在新增的高产行并再次发出 1，才算续写。单纯把 1 从别处带进来，算一次新的出现。只有初生和第二代有真正的接收者。第三代、独立探针和换序组的出口全为重算。初生者看到的每一处只有一粒，无法换入射。</p><p>全场有 882 个瞬间，0 与 881 相邻。对照页用公开数值重算，所有变化都只在当前页面内生效。没有访客进程，也不修改任何记录。</p></details>
+<details><summary>怎样看这页的证据</summary><p>只有从条件 1 出发、停在新增的高产行并再次发出 1，才算续写。单纯把 1 从别处带进来，算一次新的出现。主实验的初生与第二代、追加接力的前两代有真实接收者。接力组直接给定开头的条件 1。第三代、独立探针和换序组的出口全为重算。初生者看到的每一处只有一粒，无法换入射。</p><p>全场有 882 个瞬间，0 与 881 相邻。对照页用公开数值重算，所有变化都只在当前页面内生效。没有访客进程，也不修改任何记录。</p></details>
 <p class="mini"><a href="PLAN.md">事前方案</a>　·　<a href="RECOGNITION.md">身份检验</a>　·　<a href="README.md">查看研究全貌</a></p></section></main>
 <script id="data" type="application/json">@@PUBLIC@@</script>
 <script>
@@ -58,6 +58,11 @@ const $text=(id,t)=>{el(id).textContent=t}
 const arms={K:"保留",D:"等机会打乱",S:"自由打乱",B:"截断"}
 let seat,id,at,e,swap=false
 function role(q){
+ if(q.b>54){
+  if(q.phase===1)return "接力 · 开场给定 1"
+  const route={K:"K 原序",D:"D 原序",P:"K 移位",Q:"D 移位"}[q.arm]
+  return "接力 · "+route+(q.phase===2?"":"的后代")
+ }
  return q.b>36?"独立换序":q.phase===4?"独立探针":q.phase===1?"初生":(q.phase===2?"第二代":"第三代")+" · "+arms[q.arm]
 }
 function describe(s,t,e){
@@ -92,7 +97,13 @@ function loadCase(k){
  $text("words",seat.word||"放弃")
  el("sky").disabled=seat.d===1
  const near=el("trace");near.replaceChildren()
- if(seat.phase===2||seat.phase===3){
+ if(seat.b>54){
+  if(seat.phase!==1){
+   addJump(near,adjacent(-1,seat.phase===2?"O":seat.arm),"上代行动")
+   const peer={K:"P",D:"Q",P:"K",Q:"D"}[seat.arm]
+   addJump(near,adjacent(0,peer),"只换第二代顺序的对照")
+  }
+ }else if(seat.phase===2||seat.phase===3){
   addJump(near,adjacent(-1,seat.phase===2?"O":seat.arm),seat.arm==="B"?"上代行动（已截断）":"看上代行动")
   if(seat.arm!=="B")addJump(near,adjacent(0,"B"),"对照截断组")
   if(seat.phase===2)addJump(near,adjacent(2,"ABCDEFG"[e]),"同题的另一位")
@@ -101,7 +112,7 @@ function loadCase(k){
   if(e!==0)addJump(near,adjacent(0,"A"),"撤去条件的实访")
   if(e!==1)addJump(near,adjacent(0,"B"),"施加条件 1 的实访")
  }
- if(seat.b>36)for(const k of "JLM")if(k!==seat.arm)addJump(near,adjacent(0,k),"同钟顺序 "+k)
+ if(seat.b>36&&seat.b<=54)for(const k of "JLM")if(k!==seat.arm)addJump(near,adjacent(0,k),"同钟顺序 "+k)
  el("options").replaceChildren()
  for(const t of seat.peaks){
   const btn=document.createElement("button")
@@ -130,14 +141,15 @@ function draw(){
  $text("address",empty?"放弃按 0 处理。":("匿名行 "+j+"　·　末端作用 "+c+"　·　"+(seat.d===1?"初生不受入射影响。":"橙色标出当前入射。")))
  el("routes").replaceChildren()
  for(const [k,name] of Object.entries(arms)){
-  const live=exact&&Object.hasOwn(seat.received,k)
+  const children=Object.keys(seat.received).filter(key=>(seat.b>54?({P:'K',Q:'D'})[key]||key:key)===k)
+  const live=exact&&children.length>0
   const card=document.createElement("div");card.className=live?"card live":"card"
   const h=document.createElement("h2");h.textContent=k+"　"+name
   const val=document.createElement("div");val.className="value";val.textContent=next[k]
   const note=document.createElement("p");note.className="mini"
   note.textContent=(live?"已送达":"仅推算")+" · "+(chances[k]?"续写":next[k]===1?(e===1?"仅同号":"新出现"):next[k]===0?"归零":"其他条件")
   card.append(h,val,note)
-  if(live)addJump(card,adjacent(1,k),"看下一位 →")
+  if(live)for(const child of children)addJump(card,adjacent(1,child),children.length===1?"看下一位 →":("PQ".includes(child)?"移位 →":"原序 →"))
   el("routes").append(card)
  }
  const matches=Object.keys(chances).filter(k=>chances[k])
