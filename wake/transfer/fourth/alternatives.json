@@ -1,0 +1,376 @@
+{
+  "planned": 0,
+  "returned": 0,
+  "sealed": 0,
+  "boards": [
+    {
+      "seed": 1731,
+      "stage": 1,
+      "original_R": 1,
+      "color_swaps": 5,
+      "preserve_contacts_break_row": [],
+      "dry_swaps": 3,
+      "dry_result": {
+        "0": 3
+      },
+      "minimum": [
+        0,
+        "a3",
+        "d1"
+      ]
+    },
+    {
+      "seed": 1731,
+      "stage": 2,
+      "original_R": 2,
+      "color_swaps": 17,
+      "preserve_contacts_break_row": [
+        [
+          "b2",
+          "c1"
+        ]
+      ],
+      "dry_swaps": 18,
+      "dry_result": {
+        "0": 2,
+        "1": 10,
+        "2": 6
+      },
+      "minimum": [
+        0,
+        "a3",
+        "e2"
+      ]
+    },
+    {
+      "seed": 1731,
+      "stage": 3,
+      "original_R": 2,
+      "color_swaps": 28,
+      "preserve_contacts_break_row": [
+        [
+          "b2",
+          "c1"
+        ]
+      ],
+      "dry_swaps": 6,
+      "dry_result": {
+        "0": 1,
+        "1": 4,
+        "2": 1
+      },
+      "minimum": [
+        0,
+        "a3",
+        "e2"
+      ]
+    },
+    {
+      "seed": 4207,
+      "stage": 1,
+      "original_R": 1,
+      "color_swaps": 5,
+      "preserve_contacts_break_row": [],
+      "dry_swaps": 3,
+      "dry_result": {
+        "0": 3
+      },
+      "minimum": [
+        0,
+        "a3",
+        "d1"
+      ]
+    },
+    {
+      "seed": 4207,
+      "stage": 2,
+      "original_R": 1,
+      "color_swaps": 18,
+      "preserve_contacts_break_row": [
+        [
+          "a2",
+          "b2"
+        ],
+        [
+          "a2",
+          "c1"
+        ],
+        [
+          "a3",
+          "b2"
+        ],
+        [
+          "a3",
+          "c1"
+        ],
+        [
+          "b2",
+          "c1"
+        ]
+      ],
+      "dry_swaps": 6,
+      "dry_result": {
+        "0": 4,
+        "1": 2
+      },
+      "minimum": [
+        0,
+        "b4",
+        "d2"
+      ]
+    },
+    {
+      "seed": 4207,
+      "stage": 3,
+      "original_R": 1,
+      "color_swaps": 18,
+      "preserve_contacts_break_row": [
+        [
+          "a2",
+          "b2"
+        ],
+        [
+          "a2",
+          "c1"
+        ],
+        [
+          "a3",
+          "b2"
+        ],
+        [
+          "a3",
+          "c1"
+        ],
+        [
+          "b2",
+          "c1"
+        ]
+      ],
+      "dry_swaps": 6,
+      "dry_result": {
+        "0": 4,
+        "1": 2
+      },
+      "minimum": [
+        0,
+        "b4",
+        "d2"
+      ]
+    },
+    {
+      "seed": 8059,
+      "stage": 1,
+      "original_R": 1,
+      "color_swaps": 5,
+      "preserve_contacts_break_row": [],
+      "dry_swaps": 3,
+      "dry_result": {
+        "0": 3
+      },
+      "minimum": [
+        0,
+        "a3",
+        "d1"
+      ]
+    },
+    {
+      "seed": 8059,
+      "stage": 2,
+      "original_R": 1,
+      "color_swaps": 18,
+      "preserve_contacts_break_row": [
+        [
+          "a2",
+          "b2"
+        ],
+        [
+          "a2",
+          "c1"
+        ],
+        [
+          "a3",
+          "b2"
+        ],
+        [
+          "a3",
+          "c1"
+        ],
+        [
+          "b2",
+          "c1"
+        ]
+      ],
+      "dry_swaps": 4,
+      "dry_result": {
+        "0": 3,
+        "1": 1
+      },
+      "minimum": [
+        0,
+        "b4",
+        "d2"
+      ]
+    },
+    {
+      "seed": 8059,
+      "stage": 3,
+      "original_R": 3,
+      "color_swaps": 44,
+      "preserve_contacts_break_row": [
+        [
+          "a2",
+          "b2"
+        ],
+        [
+          "a2",
+          "b3"
+        ],
+        [
+          "a2",
+          "c1"
+        ],
+        [
+          "a2",
+          "c2"
+        ],
+        [
+          "a2",
+          "d1"
+        ],
+        [
+          "a2",
+          "e1"
+        ],
+        [
+          "a3",
+          "b2"
+        ],
+        [
+          "a3",
+          "b3"
+        ],
+        [
+          "a3",
+          "c1"
+        ],
+        [
+          "a3",
+          "c2"
+        ],
+        [
+          "a3",
+          "d1"
+        ],
+        [
+          "a3",
+          "e1"
+        ],
+        [
+          "b2",
+          "c1"
+        ],
+        [
+          "b2",
+          "c2"
+        ],
+        [
+          "b2",
+          "d1"
+        ],
+        [
+          "b2",
+          "e1"
+        ],
+        [
+          "b3",
+          "c1"
+        ],
+        [
+          "b3",
+          "c2"
+        ],
+        [
+          "b3",
+          "d1"
+        ],
+        [
+          "b3",
+          "e1"
+        ],
+        [
+          "c1",
+          "d1"
+        ],
+        [
+          "c2",
+          "d1"
+        ]
+      ],
+      "dry_swaps": 5,
+      "dry_result": {
+        "1": 5
+      },
+      "minimum": [
+        1,
+        "b5",
+        "d3"
+      ]
+    }
+  ],
+  "matched_slots": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    35,
+    36,
+    37,
+    39
+  ],
+  "compatible_old": {
+    "1731": {
+      "consistent_orders": [
+        "星竹羽",
+        "羽竹星"
+      ],
+      "same_two": 1
+    },
+    "4207": {
+      "consistent_orders": [
+        "星浪竹",
+        "星浪羽",
+        "竹浪星",
+        "竹浪羽",
+        "羽浪星",
+        "羽浪竹"
+      ],
+      "same_two": 2
+    },
+    "8059": {
+      "consistent_orders": [
+        "羽竹星"
+      ],
+      "same_two": 1
+    }
+  },
+  "misleading": [
+    {
+      "slot": 30,
+      "row": {
+        "竹": "绯",
+        "浪": "青",
+        "星": "金",
+        "羽": "紫"
+      },
+      "key": "紫金青",
+      "predicted": "紫青金"
+    }
+  ]
+}
