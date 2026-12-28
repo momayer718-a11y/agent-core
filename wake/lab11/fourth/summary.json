@@ -655,6 +655,30 @@
         34,
         39
       ]
+    },
+    "posthoc_shortcut": {
+      "n": 39,
+      "steps": 288,
+      "one_test": 9,
+      "two_test": 6,
+      "no_test": 24,
+      "correct_seats": 36,
+      "wrong_tiles": 6,
+      "wrong_slots": [
+        31,
+        34,
+        39
+      ],
+      "six_route_counts": {
+        "correct": 78,
+        "wrong": 138,
+        "inconsistent": 18
+      },
+      "two_paper_six": {
+        "correct": 234
+      },
+      "two_paper_steps": 393,
+      "two_paper_correct": 39
     }
   },
   "controls": {
@@ -892,6 +916,6 @@
       "moves.jsonl": "9ce4ab56d3f52b5a86449c16d26f713f45d71eb4b825088ad5143888b3dc4293",
       "locks.jsonl": "5768c25400a4f8d68c2e0178dfca994cf02bc8917bca01b937f18585a367ca57"
     },
-    "details_sha256": "7a77a9f85e1a1cbe0fe0855239c3572a92b38850abdf2a9a0b7ccbe7c535dae0"
+    "details_sha256": "1a8952ad9220642b6f9be92a6337217ce0932c322eedb95ae1e7b98c467d3d41"
   }
 }

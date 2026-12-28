@@ -18,6 +18,7 @@ import masks
 import prior
 import probes
 import sensitivity
+import shortcut
 import totals
 import world
 from study import load
@@ -117,7 +118,7 @@ def compute():
     starts,ends,r=checks.check_inputs(rows,locks)
     second=audit.compare(rows,locks)
     details=dict(
-        seats=r, policies=controls.counterfactuals(rows,starts,ends,r),
+        seats=r, shortcuts=shortcut.evaluate(starts), policies=controls.counterfactuals(rows,starts,ends,r),
         cross=controls.switched_replay(rows,starts,ends,r),
         collateral=controls.collateral(rows,starts,r),
         loss=probes.loss_map(rows,locks,starts,ends,r),
@@ -130,6 +131,7 @@ def compute():
     counts=lines["counts"]
     registered=compile_controls(r,details)
     observed=compile_observations(r,details)
+    observed['posthoc_shortcut']=shortcut.stats(details['shortcuts'])
     assert second==dict(visits=subjects["n"],steps=subjects["steps"],errors=subjects["errors"],
                         fresh_correct=subjects["fresh"]["correct"],old_correct=subjects["old"]["correct"],
                         old_sent=subjects["sent_old"],cuts=counts["cut"],rebuilt=counts["rebuilt"],
