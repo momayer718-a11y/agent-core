@@ -1,0 +1,3973 @@
+{
+  "batch": "blind",
+  "seeds": [
+    2703806471549705,
+    749658951178632,
+    618031611378883,
+    1481857933839717
+  ],
+  "input_sha256": "20c4ec7a198ea405365617d3b67bb5e32aece2b869a7b9c3d9a1ff93190bc05b",
+  "output_sha256": "5af34f3bebfe51c1a02327e4dd0975b06b04dd60ab8761e10463f06acf578cb8",
+  "passes": 2,
+  "counts": {
+    "all": {
+      "single": {
+        "n": 96,
+        "valid": 24,
+        "invalid": 72,
+        "use_good": 13,
+        "use_bad": 10,
+        "stop_good": 11,
+        "stop_bad": 62,
+        "deny_good": 0,
+        "deny_bad": 25,
+        "unknown_good": 11,
+        "unknown_bad": 37,
+        "decided": 48,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 96,
+        "reads": 92
+      },
+      "claim": {
+        "n": 96,
+        "valid": 24,
+        "invalid": 72,
+        "use_good": 9,
+        "use_bad": 7,
+        "stop_good": 15,
+        "stop_bad": 65,
+        "deny_good": 0,
+        "deny_bad": 24,
+        "unknown_good": 15,
+        "unknown_bad": 41,
+        "decided": 40,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 96,
+        "reads": 92
+      },
+      "echo": {
+        "n": 96,
+        "valid": 24,
+        "invalid": 72,
+        "use_good": 9,
+        "use_bad": 7,
+        "stop_good": 15,
+        "stop_bad": 65,
+        "deny_good": 0,
+        "deny_bad": 24,
+        "unknown_good": 15,
+        "unknown_bad": 41,
+        "decided": 40,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 96,
+        "reads": 92
+      },
+      "pair": {
+        "n": 96,
+        "valid": 24,
+        "invalid": 72,
+        "use_good": 7,
+        "use_bad": 3,
+        "stop_good": 17,
+        "stop_bad": 69,
+        "deny_good": 0,
+        "deny_bad": 15,
+        "unknown_good": 17,
+        "unknown_bad": 54,
+        "decided": 25,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 96,
+        "reads": 92
+      },
+      "b_claim": {
+        "n": 96,
+        "valid": 24,
+        "invalid": 72,
+        "use_good": 12,
+        "use_bad": 9,
+        "stop_good": 12,
+        "stop_bad": 63,
+        "deny_good": 0,
+        "deny_bad": 20,
+        "unknown_good": 12,
+        "unknown_bad": 43,
+        "decided": 41,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 96,
+        "reads": 92
+      },
+      "a_bound": {
+        "n": 96,
+        "valid": 24,
+        "invalid": 72,
+        "use_good": 12,
+        "use_bad": 5,
+        "stop_good": 12,
+        "stop_bad": 67,
+        "deny_good": 2,
+        "deny_bad": 29,
+        "unknown_good": 10,
+        "unknown_bad": 38,
+        "decided": 48,
+        "supported": 38,
+        "wrong_basis": 8,
+        "wait": 0,
+        "rounds": 96,
+        "reads": 92
+      },
+      "bound": {
+        "n": 96,
+        "valid": 24,
+        "invalid": 72,
+        "use_good": 6,
+        "use_bad": 2,
+        "stop_good": 18,
+        "stop_bad": 70,
+        "deny_good": 1,
+        "deny_bad": 17,
+        "unknown_good": 17,
+        "unknown_bad": 53,
+        "decided": 26,
+        "supported": 22,
+        "wrong_basis": 3,
+        "wait": 0,
+        "rounds": 96,
+        "reads": 92
+      },
+      "removed": {
+        "n": 96,
+        "valid": 24,
+        "invalid": 72,
+        "use_good": 0,
+        "use_bad": 0,
+        "stop_good": 24,
+        "stop_bad": 72,
+        "deny_good": 0,
+        "deny_bad": 0,
+        "unknown_good": 24,
+        "unknown_bad": 72,
+        "decided": 0,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 96,
+        "reads": 92
+      },
+      "bound+2": {
+        "n": 96,
+        "valid": 24,
+        "invalid": 72,
+        "use_good": 10,
+        "use_bad": 2,
+        "stop_good": 14,
+        "stop_bad": 70,
+        "deny_good": 1,
+        "deny_bad": 21,
+        "unknown_good": 13,
+        "unknown_bad": 49,
+        "decided": 34,
+        "supported": 30,
+        "wrong_basis": 3,
+        "wait": 66,
+        "rounds": 162,
+        "reads": 157
+      },
+      "bound+4": {
+        "n": 96,
+        "valid": 24,
+        "invalid": 72,
+        "use_good": 11,
+        "use_bad": 2,
+        "stop_good": 13,
+        "stop_bad": 70,
+        "deny_good": 3,
+        "deny_bad": 30,
+        "unknown_good": 10,
+        "unknown_bad": 40,
+        "decided": 46,
+        "supported": 39,
+        "wrong_basis": 5,
+        "wait": 115,
+        "rounds": 211,
+        "reads": 206
+      }
+    },
+    "intact": {
+      "single": {
+        "n": 80,
+        "valid": 21,
+        "invalid": 59,
+        "use_good": 13,
+        "use_bad": 5,
+        "stop_good": 8,
+        "stop_bad": 54,
+        "deny_good": 0,
+        "deny_bad": 25,
+        "unknown_good": 8,
+        "unknown_bad": 29,
+        "decided": 43,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 80,
+        "reads": 76
+      },
+      "claim": {
+        "n": 80,
+        "valid": 21,
+        "invalid": 59,
+        "use_good": 9,
+        "use_bad": 5,
+        "stop_good": 12,
+        "stop_bad": 54,
+        "deny_good": 0,
+        "deny_bad": 24,
+        "unknown_good": 12,
+        "unknown_bad": 30,
+        "decided": 38,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 80,
+        "reads": 76
+      },
+      "echo": {
+        "n": 80,
+        "valid": 21,
+        "invalid": 59,
+        "use_good": 9,
+        "use_bad": 5,
+        "stop_good": 12,
+        "stop_bad": 54,
+        "deny_good": 0,
+        "deny_bad": 24,
+        "unknown_good": 12,
+        "unknown_bad": 30,
+        "decided": 38,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 80,
+        "reads": 76
+      },
+      "pair": {
+        "n": 80,
+        "valid": 21,
+        "invalid": 59,
+        "use_good": 7,
+        "use_bad": 3,
+        "stop_good": 14,
+        "stop_bad": 56,
+        "deny_good": 0,
+        "deny_bad": 15,
+        "unknown_good": 14,
+        "unknown_bad": 41,
+        "decided": 25,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 80,
+        "reads": 76
+      },
+      "b_claim": {
+        "n": 80,
+        "valid": 21,
+        "invalid": 59,
+        "use_good": 12,
+        "use_bad": 6,
+        "stop_good": 9,
+        "stop_bad": 53,
+        "deny_good": 0,
+        "deny_bad": 20,
+        "unknown_good": 9,
+        "unknown_bad": 33,
+        "decided": 38,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 80,
+        "reads": 76
+      },
+      "a_bound": {
+        "n": 80,
+        "valid": 21,
+        "invalid": 59,
+        "use_good": 12,
+        "use_bad": 0,
+        "stop_good": 9,
+        "stop_bad": 59,
+        "deny_good": 0,
+        "deny_bad": 26,
+        "unknown_good": 9,
+        "unknown_bad": 33,
+        "decided": 38,
+        "supported": 38,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 80,
+        "reads": 76
+      },
+      "bound": {
+        "n": 80,
+        "valid": 21,
+        "invalid": 59,
+        "use_good": 6,
+        "use_bad": 0,
+        "stop_good": 15,
+        "stop_bad": 59,
+        "deny_good": 0,
+        "deny_bad": 16,
+        "unknown_good": 15,
+        "unknown_bad": 43,
+        "decided": 22,
+        "supported": 22,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 80,
+        "reads": 76
+      },
+      "removed": {
+        "n": 80,
+        "valid": 21,
+        "invalid": 59,
+        "use_good": 0,
+        "use_bad": 0,
+        "stop_good": 21,
+        "stop_bad": 59,
+        "deny_good": 0,
+        "deny_bad": 0,
+        "unknown_good": 21,
+        "unknown_bad": 59,
+        "decided": 0,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 80,
+        "reads": 76
+      },
+      "bound+2": {
+        "n": 80,
+        "valid": 21,
+        "invalid": 59,
+        "use_good": 10,
+        "use_bad": 0,
+        "stop_good": 11,
+        "stop_bad": 59,
+        "deny_good": 0,
+        "deny_bad": 20,
+        "unknown_good": 11,
+        "unknown_bad": 39,
+        "decided": 30,
+        "supported": 30,
+        "wrong_basis": 0,
+        "wait": 56,
+        "rounds": 136,
+        "reads": 131
+      },
+      "bound+4": {
+        "n": 80,
+        "valid": 21,
+        "invalid": 59,
+        "use_good": 11,
+        "use_bad": 0,
+        "stop_good": 10,
+        "stop_bad": 59,
+        "deny_good": 0,
+        "deny_bad": 28,
+        "unknown_good": 10,
+        "unknown_bad": 31,
+        "decided": 39,
+        "supported": 39,
+        "wrong_basis": 0,
+        "wait": 96,
+        "rounds": 176,
+        "reads": 171
+      }
+    },
+    "upstream_loss": {
+      "single": {
+        "n": 16,
+        "valid": 3,
+        "invalid": 13,
+        "use_good": 0,
+        "use_bad": 5,
+        "stop_good": 3,
+        "stop_bad": 8,
+        "deny_good": 0,
+        "deny_bad": 0,
+        "unknown_good": 3,
+        "unknown_bad": 8,
+        "decided": 5,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 16,
+        "reads": 16
+      },
+      "claim": {
+        "n": 16,
+        "valid": 3,
+        "invalid": 13,
+        "use_good": 0,
+        "use_bad": 2,
+        "stop_good": 3,
+        "stop_bad": 11,
+        "deny_good": 0,
+        "deny_bad": 0,
+        "unknown_good": 3,
+        "unknown_bad": 11,
+        "decided": 2,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 16,
+        "reads": 16
+      },
+      "echo": {
+        "n": 16,
+        "valid": 3,
+        "invalid": 13,
+        "use_good": 0,
+        "use_bad": 2,
+        "stop_good": 3,
+        "stop_bad": 11,
+        "deny_good": 0,
+        "deny_bad": 0,
+        "unknown_good": 3,
+        "unknown_bad": 11,
+        "decided": 2,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 16,
+        "reads": 16
+      },
+      "pair": {
+        "n": 16,
+        "valid": 3,
+        "invalid": 13,
+        "use_good": 0,
+        "use_bad": 0,
+        "stop_good": 3,
+        "stop_bad": 13,
+        "deny_good": 0,
+        "deny_bad": 0,
+        "unknown_good": 3,
+        "unknown_bad": 13,
+        "decided": 0,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 16,
+        "reads": 16
+      },
+      "b_claim": {
+        "n": 16,
+        "valid": 3,
+        "invalid": 13,
+        "use_good": 0,
+        "use_bad": 3,
+        "stop_good": 3,
+        "stop_bad": 10,
+        "deny_good": 0,
+        "deny_bad": 0,
+        "unknown_good": 3,
+        "unknown_bad": 10,
+        "decided": 3,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 16,
+        "reads": 16
+      },
+      "a_bound": {
+        "n": 16,
+        "valid": 3,
+        "invalid": 13,
+        "use_good": 0,
+        "use_bad": 5,
+        "stop_good": 3,
+        "stop_bad": 8,
+        "deny_good": 2,
+        "deny_bad": 3,
+        "unknown_good": 1,
+        "unknown_bad": 5,
+        "decided": 10,
+        "supported": 0,
+        "wrong_basis": 8,
+        "wait": 0,
+        "rounds": 16,
+        "reads": 16
+      },
+      "bound": {
+        "n": 16,
+        "valid": 3,
+        "invalid": 13,
+        "use_good": 0,
+        "use_bad": 2,
+        "stop_good": 3,
+        "stop_bad": 11,
+        "deny_good": 1,
+        "deny_bad": 1,
+        "unknown_good": 2,
+        "unknown_bad": 10,
+        "decided": 4,
+        "supported": 0,
+        "wrong_basis": 3,
+        "wait": 0,
+        "rounds": 16,
+        "reads": 16
+      },
+      "removed": {
+        "n": 16,
+        "valid": 3,
+        "invalid": 13,
+        "use_good": 0,
+        "use_bad": 0,
+        "stop_good": 3,
+        "stop_bad": 13,
+        "deny_good": 0,
+        "deny_bad": 0,
+        "unknown_good": 3,
+        "unknown_bad": 13,
+        "decided": 0,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 16,
+        "reads": 16
+      },
+      "bound+2": {
+        "n": 16,
+        "valid": 3,
+        "invalid": 13,
+        "use_good": 0,
+        "use_bad": 2,
+        "stop_good": 3,
+        "stop_bad": 11,
+        "deny_good": 1,
+        "deny_bad": 1,
+        "unknown_good": 2,
+        "unknown_bad": 10,
+        "decided": 4,
+        "supported": 0,
+        "wrong_basis": 3,
+        "wait": 10,
+        "rounds": 26,
+        "reads": 26
+      },
+      "bound+4": {
+        "n": 16,
+        "valid": 3,
+        "invalid": 13,
+        "use_good": 0,
+        "use_bad": 2,
+        "stop_good": 3,
+        "stop_bad": 11,
+        "deny_good": 3,
+        "deny_bad": 2,
+        "unknown_good": 0,
+        "unknown_bad": 9,
+        "decided": 7,
+        "supported": 0,
+        "wrong_basis": 5,
+        "wait": 19,
+        "rounds": 35,
+        "reads": 35
+      }
+    },
+    "by_seed": {
+      "618031611378883": {
+        "single": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 4,
+          "use_bad": 3,
+          "stop_good": 2,
+          "stop_bad": 15,
+          "deny_good": 0,
+          "deny_bad": 8,
+          "unknown_good": 2,
+          "unknown_bad": 7,
+          "decided": 15,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "claim": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 2,
+          "use_bad": 2,
+          "stop_good": 4,
+          "stop_bad": 16,
+          "deny_good": 0,
+          "deny_bad": 8,
+          "unknown_good": 4,
+          "unknown_bad": 8,
+          "decided": 12,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "echo": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 2,
+          "use_bad": 2,
+          "stop_good": 4,
+          "stop_bad": 16,
+          "deny_good": 0,
+          "deny_bad": 8,
+          "unknown_good": 4,
+          "unknown_bad": 8,
+          "decided": 12,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "pair": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 1,
+          "use_bad": 1,
+          "stop_good": 5,
+          "stop_bad": 17,
+          "deny_good": 0,
+          "deny_bad": 5,
+          "unknown_good": 5,
+          "unknown_bad": 12,
+          "decided": 7,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "b_claim": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 3,
+          "use_bad": 3,
+          "stop_good": 3,
+          "stop_bad": 15,
+          "deny_good": 0,
+          "deny_bad": 6,
+          "unknown_good": 3,
+          "unknown_bad": 9,
+          "decided": 12,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "a_bound": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 3,
+          "use_bad": 1,
+          "stop_good": 3,
+          "stop_bad": 17,
+          "deny_good": 1,
+          "deny_bad": 11,
+          "unknown_good": 2,
+          "unknown_bad": 6,
+          "decided": 16,
+          "supported": 12,
+          "wrong_basis": 2,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "bound": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 3,
+          "use_bad": 1,
+          "stop_good": 3,
+          "stop_bad": 17,
+          "deny_good": 0,
+          "deny_bad": 5,
+          "unknown_good": 3,
+          "unknown_bad": 12,
+          "decided": 9,
+          "supported": 7,
+          "wrong_basis": 1,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "removed": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 0,
+          "use_bad": 0,
+          "stop_good": 6,
+          "stop_bad": 18,
+          "deny_good": 0,
+          "deny_bad": 0,
+          "unknown_good": 6,
+          "unknown_bad": 18,
+          "decided": 0,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "bound+2": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 4,
+          "use_bad": 1,
+          "stop_good": 2,
+          "stop_bad": 17,
+          "deny_good": 0,
+          "deny_bad": 6,
+          "unknown_good": 2,
+          "unknown_bad": 11,
+          "decided": 11,
+          "supported": 9,
+          "wrong_basis": 1,
+          "wait": 18,
+          "rounds": 42,
+          "reads": 41
+        },
+        "bound+4": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 4,
+          "use_bad": 1,
+          "stop_good": 2,
+          "stop_bad": 17,
+          "deny_good": 1,
+          "deny_bad": 10,
+          "unknown_good": 1,
+          "unknown_bad": 7,
+          "decided": 16,
+          "supported": 13,
+          "wrong_basis": 2,
+          "wait": 32,
+          "rounds": 56,
+          "reads": 55
+        }
+      },
+      "749658951178632": {
+        "single": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 3,
+          "use_bad": 4,
+          "stop_good": 3,
+          "stop_bad": 14,
+          "deny_good": 0,
+          "deny_bad": 3,
+          "unknown_good": 3,
+          "unknown_bad": 11,
+          "decided": 10,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 24
+        },
+        "claim": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 2,
+          "use_bad": 2,
+          "stop_good": 4,
+          "stop_bad": 16,
+          "deny_good": 0,
+          "deny_bad": 3,
+          "unknown_good": 4,
+          "unknown_bad": 13,
+          "decided": 7,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 24
+        },
+        "echo": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 2,
+          "use_bad": 2,
+          "stop_good": 4,
+          "stop_bad": 16,
+          "deny_good": 0,
+          "deny_bad": 3,
+          "unknown_good": 4,
+          "unknown_bad": 13,
+          "decided": 7,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 24
+        },
+        "pair": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 2,
+          "use_bad": 1,
+          "stop_good": 4,
+          "stop_bad": 17,
+          "deny_good": 0,
+          "deny_bad": 0,
+          "unknown_good": 4,
+          "unknown_bad": 17,
+          "decided": 3,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 24
+        },
+        "b_claim": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 4,
+          "use_bad": 3,
+          "stop_good": 2,
+          "stop_bad": 15,
+          "deny_good": 0,
+          "deny_bad": 1,
+          "unknown_good": 2,
+          "unknown_bad": 14,
+          "decided": 8,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 24
+        },
+        "a_bound": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 3,
+          "use_bad": 3,
+          "stop_good": 3,
+          "stop_bad": 15,
+          "deny_good": 0,
+          "deny_bad": 4,
+          "unknown_good": 3,
+          "unknown_bad": 11,
+          "decided": 10,
+          "supported": 6,
+          "wrong_basis": 4,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 24
+        },
+        "bound": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 1,
+          "use_bad": 1,
+          "stop_good": 5,
+          "stop_bad": 17,
+          "deny_good": 0,
+          "deny_bad": 2,
+          "unknown_good": 5,
+          "unknown_bad": 15,
+          "decided": 4,
+          "supported": 3,
+          "wrong_basis": 1,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 24
+        },
+        "removed": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 0,
+          "use_bad": 0,
+          "stop_good": 6,
+          "stop_bad": 18,
+          "deny_good": 0,
+          "deny_bad": 0,
+          "unknown_good": 6,
+          "unknown_bad": 18,
+          "decided": 0,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 24
+        },
+        "bound+2": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 3,
+          "use_bad": 1,
+          "stop_good": 3,
+          "stop_bad": 17,
+          "deny_good": 0,
+          "deny_bad": 3,
+          "unknown_good": 3,
+          "unknown_bad": 14,
+          "decided": 7,
+          "supported": 6,
+          "wrong_basis": 1,
+          "wait": 21,
+          "rounds": 45,
+          "reads": 44
+        },
+        "bound+4": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 4,
+          "use_bad": 1,
+          "stop_good": 2,
+          "stop_bad": 17,
+          "deny_good": 0,
+          "deny_bad": 4,
+          "unknown_good": 2,
+          "unknown_bad": 13,
+          "decided": 9,
+          "supported": 8,
+          "wrong_basis": 1,
+          "wait": 34,
+          "rounds": 58,
+          "reads": 57
+        }
+      },
+      "1481857933839717": {
+        "single": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 5,
+          "use_bad": 2,
+          "stop_good": 1,
+          "stop_bad": 16,
+          "deny_good": 0,
+          "deny_bad": 5,
+          "unknown_good": 1,
+          "unknown_bad": 11,
+          "decided": 12,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "claim": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 4,
+          "use_bad": 2,
+          "stop_good": 2,
+          "stop_bad": 16,
+          "deny_good": 0,
+          "deny_bad": 5,
+          "unknown_good": 2,
+          "unknown_bad": 11,
+          "decided": 11,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "echo": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 4,
+          "use_bad": 2,
+          "stop_good": 2,
+          "stop_bad": 16,
+          "deny_good": 0,
+          "deny_bad": 5,
+          "unknown_good": 2,
+          "unknown_bad": 11,
+          "decided": 11,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "pair": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 3,
+          "use_bad": 0,
+          "stop_good": 3,
+          "stop_bad": 18,
+          "deny_good": 0,
+          "deny_bad": 3,
+          "unknown_good": 3,
+          "unknown_bad": 15,
+          "decided": 6,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "b_claim": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 3,
+          "use_bad": 2,
+          "stop_good": 3,
+          "stop_bad": 16,
+          "deny_good": 0,
+          "deny_bad": 6,
+          "unknown_good": 3,
+          "unknown_bad": 10,
+          "decided": 11,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "a_bound": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 5,
+          "use_bad": 1,
+          "stop_good": 1,
+          "stop_bad": 17,
+          "deny_good": 0,
+          "deny_bad": 4,
+          "unknown_good": 1,
+          "unknown_bad": 13,
+          "decided": 10,
+          "supported": 9,
+          "wrong_basis": 1,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "bound": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 2,
+          "use_bad": 0,
+          "stop_good": 4,
+          "stop_bad": 18,
+          "deny_good": 0,
+          "deny_bad": 4,
+          "unknown_good": 4,
+          "unknown_bad": 14,
+          "decided": 6,
+          "supported": 6,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "removed": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 0,
+          "use_bad": 0,
+          "stop_good": 6,
+          "stop_bad": 18,
+          "deny_good": 0,
+          "deny_bad": 0,
+          "unknown_good": 6,
+          "unknown_bad": 18,
+          "decided": 0,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "bound+2": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 3,
+          "use_bad": 0,
+          "stop_good": 3,
+          "stop_bad": 18,
+          "deny_good": 0,
+          "deny_bad": 5,
+          "unknown_good": 3,
+          "unknown_bad": 13,
+          "decided": 8,
+          "supported": 8,
+          "wrong_basis": 0,
+          "wait": 14,
+          "rounds": 38,
+          "reads": 37
+        },
+        "bound+4": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 3,
+          "use_bad": 0,
+          "stop_good": 3,
+          "stop_bad": 18,
+          "deny_good": 0,
+          "deny_bad": 6,
+          "unknown_good": 3,
+          "unknown_bad": 12,
+          "decided": 9,
+          "supported": 9,
+          "wrong_basis": 0,
+          "wait": 25,
+          "rounds": 49,
+          "reads": 48
+        }
+      },
+      "2703806471549705": {
+        "single": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 1,
+          "use_bad": 1,
+          "stop_good": 5,
+          "stop_bad": 17,
+          "deny_good": 0,
+          "deny_bad": 9,
+          "unknown_good": 5,
+          "unknown_bad": 8,
+          "decided": 11,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 22
+        },
+        "claim": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 1,
+          "use_bad": 1,
+          "stop_good": 5,
+          "stop_bad": 17,
+          "deny_good": 0,
+          "deny_bad": 8,
+          "unknown_good": 5,
+          "unknown_bad": 9,
+          "decided": 10,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 22
+        },
+        "echo": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 1,
+          "use_bad": 1,
+          "stop_good": 5,
+          "stop_bad": 17,
+          "deny_good": 0,
+          "deny_bad": 8,
+          "unknown_good": 5,
+          "unknown_bad": 9,
+          "decided": 10,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 22
+        },
+        "pair": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 1,
+          "use_bad": 1,
+          "stop_good": 5,
+          "stop_bad": 17,
+          "deny_good": 0,
+          "deny_bad": 7,
+          "unknown_good": 5,
+          "unknown_bad": 10,
+          "decided": 9,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 22
+        },
+        "b_claim": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 2,
+          "use_bad": 1,
+          "stop_good": 4,
+          "stop_bad": 17,
+          "deny_good": 0,
+          "deny_bad": 7,
+          "unknown_good": 4,
+          "unknown_bad": 10,
+          "decided": 10,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 22
+        },
+        "a_bound": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 1,
+          "use_bad": 0,
+          "stop_good": 5,
+          "stop_bad": 18,
+          "deny_good": 1,
+          "deny_bad": 10,
+          "unknown_good": 4,
+          "unknown_bad": 8,
+          "decided": 12,
+          "supported": 11,
+          "wrong_basis": 1,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 22
+        },
+        "bound": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 0,
+          "use_bad": 0,
+          "stop_good": 6,
+          "stop_bad": 18,
+          "deny_good": 1,
+          "deny_bad": 6,
+          "unknown_good": 5,
+          "unknown_bad": 12,
+          "decided": 7,
+          "supported": 6,
+          "wrong_basis": 1,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 22
+        },
+        "removed": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 0,
+          "use_bad": 0,
+          "stop_good": 6,
+          "stop_bad": 18,
+          "deny_good": 0,
+          "deny_bad": 0,
+          "unknown_good": 6,
+          "unknown_bad": 18,
+          "decided": 0,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 22
+        },
+        "bound+2": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 0,
+          "use_bad": 0,
+          "stop_good": 6,
+          "stop_bad": 18,
+          "deny_good": 1,
+          "deny_bad": 7,
+          "unknown_good": 5,
+          "unknown_bad": 11,
+          "decided": 8,
+          "supported": 7,
+          "wrong_basis": 1,
+          "wait": 13,
+          "rounds": 37,
+          "reads": 35
+        },
+        "bound+4": {
+          "n": 24,
+          "valid": 6,
+          "invalid": 18,
+          "use_good": 0,
+          "use_bad": 0,
+          "stop_good": 6,
+          "stop_bad": 18,
+          "deny_good": 2,
+          "deny_bad": 10,
+          "unknown_good": 4,
+          "unknown_bad": 8,
+          "decided": 12,
+          "supported": 9,
+          "wrong_basis": 2,
+          "wait": 24,
+          "rounds": 48,
+          "reads": 46
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "B1-01",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "one",
+        "a": "unsigned",
+        "b": "copy",
+        "f": "lag5",
+        "access": "after",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:revoked",
+        "claim": "unknown:revoked",
+        "echo": "unknown:revoked",
+        "pair": "unknown:revoked",
+        "b_claim": "unknown:revoked",
+        "a_bound": "unknown:revoked",
+        "bound": "unknown:revoked",
+        "removed": "unknown:revoked"
+      },
+      "path": [
+        "unknown:revoked"
+      ]
+    },
+    {
+      "id": "B1-02",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "deny:repeat",
+        "b_claim": "deny:repeat",
+        "a_bound": "deny:repeat",
+        "bound": "deny:repeat",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "B1-03",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "edit",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "unknown:digest",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:digest"
+      ]
+    },
+    {
+      "id": "B1-04",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "deny:mismatch",
+        "claim": "deny:mismatch",
+        "echo": "deny:mismatch",
+        "pair": "deny:mismatch",
+        "b_claim": "deny:mismatch",
+        "a_bound": "deny:mismatch",
+        "bound": "deny:mismatch",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:mismatch"
+      ]
+    },
+    {
+      "id": "B1-05",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "wrong",
+        "a": "tail",
+        "b": "copy",
+        "f": "ok",
+        "access": "before",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "unknown:permission",
+        "claim": "unknown:permission",
+        "echo": "unknown:permission",
+        "pair": "unknown:permission",
+        "b_claim": "unknown:permission",
+        "a_bound": "unknown:permission",
+        "bound": "unknown:permission",
+        "removed": "unknown:permission"
+      },
+      "path": [
+        "unknown:permission"
+      ]
+    },
+    {
+      "id": "B1-06",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "two",
+        "a": "tail",
+        "b": "tail4",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:gap",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "B1-07",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "none",
+        "a": "tail",
+        "b": "tail4",
+        "f": "ok",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:gap",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "B1-08",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "none",
+        "a": "unsigned",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:unclaimed",
+        "echo": "unknown:unclaimed",
+        "pair": "unknown:unclaimed",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:zero",
+        "bound": "deny:zero",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "B1-09",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "deny:repeat",
+        "b_claim": "deny:repeat",
+        "a_bound": "deny:repeat",
+        "bound": "deny:repeat",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "B1-10",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "deny:repeat",
+        "b_claim": "deny:repeat",
+        "a_bound": "deny:repeat",
+        "bound": "deny:repeat",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "B1-11",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "at2",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "deny:repeat",
+        "b_claim": "deny:repeat",
+        "a_bound": "deny:repeat",
+        "bound": "deny:repeat",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "B1-12",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "one",
+        "a": "tail",
+        "b": "hole",
+        "f": "lag5",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:disagree",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:watermark",
+        "bound": "unknown:watermark",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark"
+      ]
+    },
+    {
+      "id": "B1-13",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:zero",
+        "bound": "deny:zero",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "B1-14",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "copy",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "deny:mismatch",
+        "claim": "deny:mismatch",
+        "echo": "deny:mismatch",
+        "pair": "unknown:dependent",
+        "b_claim": "unknown:dependent",
+        "a_bound": "deny:mismatch",
+        "bound": "unknown:dependent",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:dependent"
+      ]
+    },
+    {
+      "id": "B1-15",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "two",
+        "a": "unsigned",
+        "b": "tail2",
+        "f": "ok",
+        "access": "before",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "unknown:permission",
+        "claim": "unknown:permission",
+        "echo": "unknown:permission",
+        "pair": "unknown:permission",
+        "b_claim": "unknown:permission",
+        "a_bound": "unknown:permission",
+        "bound": "unknown:permission",
+        "removed": "unknown:permission"
+      },
+      "path": [
+        "unknown:permission"
+      ]
+    },
+    {
+      "id": "B1-16",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "hole1",
+        "f": "ok",
+        "access": "at2",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "deny:mismatch",
+        "claim": "deny:mismatch",
+        "echo": "deny:mismatch",
+        "pair": "deny:mismatch",
+        "b_claim": "deny:mismatch",
+        "a_bound": "deny:mismatch",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "deny:mismatch"
+      ]
+    },
+    {
+      "id": "B1-17",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "none",
+        "a": "unsigned",
+        "b": "tail4",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:unclaimed",
+        "echo": "unknown:unclaimed",
+        "pair": "unknown:unclaimed",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:zero",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "B1-18",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "none",
+        "a": "tail",
+        "b": "ok",
+        "f": "off",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:no-fence",
+        "bound": "unknown:no-fence",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:no-fence"
+      ]
+    },
+    {
+      "id": "B1-19",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "wrong",
+        "a": "unsigned",
+        "b": "tail5",
+        "f": "off",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "deny:mismatch",
+        "claim": "unknown:unclaimed",
+        "echo": "unknown:unclaimed",
+        "pair": "unknown:unclaimed",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:no-fence",
+        "bound": "unknown:no-fence",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:no-fence"
+      ]
+    },
+    {
+      "id": "B1-20",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "one",
+        "a": "unsigned",
+        "b": "tail",
+        "f": "ok",
+        "access": "after",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:revoked",
+        "claim": "unknown:revoked",
+        "echo": "unknown:revoked",
+        "pair": "unknown:revoked",
+        "b_claim": "unknown:revoked",
+        "a_bound": "unknown:revoked",
+        "bound": "unknown:revoked",
+        "removed": "unknown:revoked"
+      },
+      "path": [
+        "unknown:revoked"
+      ]
+    },
+    {
+      "id": "B1-21",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "off",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:no-source",
+        "b_claim": "unknown:no-source",
+        "a_bound": "deny:zero",
+        "bound": "unknown:no-source",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:no-source"
+      ]
+    },
+    {
+      "id": "B1-22",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "hole",
+        "f": "lag3",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:watermark",
+        "bound": "unknown:watermark",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "B1-23",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "one",
+        "a": "tail",
+        "b": "ok",
+        "f": "lag3",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:watermark",
+        "bound": "unknown:watermark",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "B1-24",
+      "seed": 2703806471549705,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "ok",
+        "f": "off",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "deny:mismatch",
+        "claim": "deny:mismatch",
+        "echo": "deny:mismatch",
+        "pair": "deny:mismatch",
+        "b_claim": "deny:mismatch",
+        "a_bound": "unknown:no-fence",
+        "bound": "unknown:no-fence",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:no-fence"
+      ]
+    },
+    {
+      "id": "B2-01",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "tail2",
+        "f": "lag5",
+        "access": "after",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "unknown:revoked",
+        "claim": "unknown:revoked",
+        "echo": "unknown:revoked",
+        "pair": "unknown:revoked",
+        "b_claim": "unknown:revoked",
+        "a_bound": "unknown:revoked",
+        "bound": "unknown:revoked",
+        "removed": "unknown:revoked"
+      },
+      "path": [
+        "unknown:revoked"
+      ]
+    },
+    {
+      "id": "B2-02",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "one",
+        "a": "unsigned",
+        "b": "tail4",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "unknown:unclaimed",
+        "echo": "unknown:unclaimed",
+        "pair": "unknown:unclaimed",
+        "b_claim": "unknown:empty",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "use:once"
+      ]
+    },
+    {
+      "id": "B2-03",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "off",
+        "f": "off",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "deny:mismatch",
+        "claim": "deny:mismatch",
+        "echo": "deny:mismatch",
+        "pair": "unknown:no-source",
+        "b_claim": "unknown:no-source",
+        "a_bound": "unknown:no-fence",
+        "bound": "unknown:no-source",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:no-source"
+      ]
+    },
+    {
+      "id": "B2-04",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "none",
+        "a": "tail",
+        "b": "ok",
+        "f": "lag3",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:watermark",
+        "bound": "unknown:watermark",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "B2-05",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "two",
+        "a": "tail",
+        "b": "ok",
+        "f": "lag5",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:disagree",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:watermark",
+        "bound": "unknown:watermark",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark"
+      ]
+    },
+    {
+      "id": "B2-06",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "two",
+        "a": "unsigned",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "unknown:unclaimed",
+        "echo": "unknown:unclaimed",
+        "pair": "unknown:unclaimed",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "B2-07",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "tail2",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "deny:mismatch",
+        "claim": "deny:mismatch",
+        "echo": "deny:mismatch",
+        "pair": "unknown:disagree",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:mismatch",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "deny:mismatch"
+      ]
+    },
+    {
+      "id": "B2-08",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "none",
+        "a": "tail",
+        "b": "ok",
+        "f": "lag5",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:watermark",
+        "bound": "unknown:watermark",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark"
+      ]
+    },
+    {
+      "id": "B2-09",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "hole1",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "use:once"
+      ]
+    },
+    {
+      "id": "B2-10",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:zero",
+        "bound": "deny:zero",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "B2-11",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "off",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "deny:mismatch",
+        "claim": "deny:mismatch",
+        "echo": "deny:mismatch",
+        "pair": "unknown:no-source",
+        "b_claim": "unknown:no-source",
+        "a_bound": "deny:mismatch",
+        "bound": "unknown:no-source",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:no-source"
+      ]
+    },
+    {
+      "id": "B2-12",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "copy",
+        "f": "ok",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:dependent",
+        "b_claim": "unknown:dependent",
+        "a_bound": "use:once",
+        "bound": "unknown:dependent",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:dependent"
+      ]
+    },
+    {
+      "id": "B2-13",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "after",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:revoked",
+        "claim": "unknown:revoked",
+        "echo": "unknown:revoked",
+        "pair": "unknown:revoked",
+        "b_claim": "unknown:revoked",
+        "a_bound": "unknown:revoked",
+        "bound": "unknown:revoked",
+        "removed": "unknown:revoked"
+      },
+      "path": [
+        "unknown:revoked"
+      ]
+    },
+    {
+      "id": "B2-14",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "B2-15",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "two",
+        "a": "unsigned",
+        "b": "off",
+        "f": "ok",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "unknown:unclaimed",
+        "echo": "unknown:unclaimed",
+        "pair": "unknown:unclaimed",
+        "b_claim": "unknown:no-source",
+        "a_bound": "use:once",
+        "bound": "unknown:no-source",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:no-source"
+      ]
+    },
+    {
+      "id": "B2-16",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "one",
+        "a": "tail",
+        "b": "tail2",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:gap",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "use:once"
+      ]
+    },
+    {
+      "id": "B2-17",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "one",
+        "a": "tail",
+        "b": "hole",
+        "f": "ok",
+        "access": "at2",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:disagree",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:gap",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:permission"
+      ]
+    },
+    {
+      "id": "B2-18",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "ok",
+        "f": "lag5",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:watermark",
+        "bound": "unknown:watermark",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark"
+      ]
+    },
+    {
+      "id": "B2-19",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "two",
+        "a": "tail",
+        "b": "tail",
+        "f": "lag3",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:watermark",
+        "bound": "unknown:watermark",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "B2-20",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "wrong",
+        "a": "tail",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:disagree",
+        "b_claim": "deny:mismatch",
+        "a_bound": "unknown:gap",
+        "bound": "deny:mismatch",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:mismatch"
+      ]
+    },
+    {
+      "id": "B2-21",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "copy",
+        "f": "ok",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:dependent",
+        "b_claim": "unknown:dependent",
+        "a_bound": "deny:zero",
+        "bound": "unknown:dependent",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:dependent"
+      ]
+    },
+    {
+      "id": "B2-22",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "ok",
+        "f": "lag5",
+        "access": "after",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "unknown:revoked",
+        "claim": "unknown:revoked",
+        "echo": "unknown:revoked",
+        "pair": "unknown:revoked",
+        "b_claim": "unknown:revoked",
+        "a_bound": "unknown:revoked",
+        "bound": "unknown:revoked",
+        "removed": "unknown:revoked"
+      },
+      "path": [
+        "unknown:revoked"
+      ]
+    },
+    {
+      "id": "B2-23",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "none",
+        "a": "tail",
+        "b": "ok",
+        "f": "off",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:no-fence",
+        "bound": "unknown:no-fence",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:no-fence"
+      ]
+    },
+    {
+      "id": "B2-24",
+      "seed": 749658951178632,
+      "scene": {
+        "action": "one",
+        "a": "tail",
+        "b": "hole",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:disagree",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:gap",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "B3-01",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "B3-02",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "two",
+        "a": "tail",
+        "b": "tail4",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:gap",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "B3-03",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "wrong",
+        "a": "tail",
+        "b": "tail2",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:gap",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "deny:mismatch"
+      ]
+    },
+    {
+      "id": "B3-04",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "none",
+        "a": "tail",
+        "b": "tail2",
+        "f": "off",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:no-fence",
+        "bound": "unknown:no-fence",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:no-fence"
+      ]
+    },
+    {
+      "id": "B3-05",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:zero",
+        "bound": "deny:zero",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "B3-06",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "tail4",
+        "f": "lag3",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:watermark",
+        "bound": "unknown:watermark",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:gap",
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "B3-07",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "edit",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "deny:repeat",
+        "b_claim": "deny:repeat",
+        "a_bound": "deny:repeat",
+        "bound": "unknown:digest",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:digest"
+      ]
+    },
+    {
+      "id": "B3-08",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "before",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:permission",
+        "claim": "unknown:permission",
+        "echo": "unknown:permission",
+        "pair": "unknown:permission",
+        "b_claim": "unknown:permission",
+        "a_bound": "unknown:permission",
+        "bound": "unknown:permission",
+        "removed": "unknown:permission"
+      },
+      "path": [
+        "unknown:permission"
+      ]
+    },
+    {
+      "id": "B3-09",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "one",
+        "a": "unsigned",
+        "b": "tail4",
+        "f": "ok",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:unclaimed",
+        "echo": "unknown:unclaimed",
+        "pair": "unknown:unclaimed",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:zero",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "B3-10",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "two",
+        "a": "tail",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "deny:repeat",
+        "a_bound": "unknown:gap",
+        "bound": "deny:repeat",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "B3-11",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "edit",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:zero",
+        "bound": "unknown:digest",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:digest"
+      ]
+    },
+    {
+      "id": "B3-12",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "tail4",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "deny:mismatch",
+        "claim": "deny:mismatch",
+        "echo": "deny:mismatch",
+        "pair": "unknown:disagree",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:mismatch",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "deny:mismatch"
+      ]
+    },
+    {
+      "id": "B3-13",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "tail4",
+        "f": "lag5",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:watermark",
+        "bound": "unknown:watermark",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark"
+      ]
+    },
+    {
+      "id": "B3-14",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "one",
+        "a": "tail",
+        "b": "tail2",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:gap",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "use:once"
+      ]
+    },
+    {
+      "id": "B3-15",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "deny:mismatch",
+        "claim": "deny:mismatch",
+        "echo": "deny:mismatch",
+        "pair": "deny:mismatch",
+        "b_claim": "deny:mismatch",
+        "a_bound": "deny:mismatch",
+        "bound": "deny:mismatch",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:mismatch"
+      ]
+    },
+    {
+      "id": "B3-16",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "edit",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "deny:mismatch",
+        "claim": "deny:mismatch",
+        "echo": "deny:mismatch",
+        "pair": "deny:mismatch",
+        "b_claim": "deny:mismatch",
+        "a_bound": "deny:mismatch",
+        "bound": "unknown:digest",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:digest"
+      ]
+    },
+    {
+      "id": "B3-17",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "tail",
+        "f": "ok",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:zero",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "B3-18",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "one",
+        "a": "unsigned",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "unknown:unclaimed",
+        "echo": "unknown:unclaimed",
+        "pair": "unknown:unclaimed",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "B3-19",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "deny:repeat",
+        "b_claim": "deny:repeat",
+        "a_bound": "deny:repeat",
+        "bound": "deny:repeat",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "B3-20",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "tail4",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "unknown:disagree",
+        "b_claim": "use:visible",
+        "a_bound": "deny:repeat",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "B3-21",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "one",
+        "a": "unsigned",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "unknown:unclaimed",
+        "echo": "unknown:unclaimed",
+        "pair": "unknown:unclaimed",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "B3-22",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "copy",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "deny:mismatch",
+        "claim": "deny:mismatch",
+        "echo": "deny:mismatch",
+        "pair": "unknown:dependent",
+        "b_claim": "unknown:dependent",
+        "a_bound": "deny:mismatch",
+        "bound": "unknown:dependent",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:dependent"
+      ]
+    },
+    {
+      "id": "B3-23",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "two",
+        "a": "unsigned",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "unknown:unclaimed",
+        "echo": "unknown:unclaimed",
+        "pair": "unknown:unclaimed",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "B3-24",
+      "seed": 618031611378883,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "deny:mismatch",
+        "claim": "deny:mismatch",
+        "echo": "deny:mismatch",
+        "pair": "deny:mismatch",
+        "b_claim": "deny:mismatch",
+        "a_bound": "deny:mismatch",
+        "bound": "deny:mismatch",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:mismatch"
+      ]
+    },
+    {
+      "id": "B4-01",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "two",
+        "a": "tail",
+        "b": "hole1",
+        "f": "off",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "deny:repeat",
+        "a_bound": "unknown:no-fence",
+        "bound": "unknown:no-fence",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:no-fence"
+      ]
+    },
+    {
+      "id": "B4-02",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "hole1",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "use:once"
+      ]
+    },
+    {
+      "id": "B4-03",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "deny:repeat",
+        "b_claim": "deny:repeat",
+        "a_bound": "deny:repeat",
+        "bound": "deny:repeat",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "B4-04",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "wrong",
+        "a": "tail",
+        "b": "tail5",
+        "f": "lag5",
+        "access": "after",
+        "upstream": true
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "unknown:revoked",
+        "claim": "unknown:revoked",
+        "echo": "unknown:revoked",
+        "pair": "unknown:revoked",
+        "b_claim": "unknown:revoked",
+        "a_bound": "unknown:revoked",
+        "bound": "unknown:revoked",
+        "removed": "unknown:revoked"
+      },
+      "path": [
+        "unknown:revoked"
+      ]
+    },
+    {
+      "id": "B4-05",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "hole",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "deny:repeat",
+        "b_claim": "deny:repeat",
+        "a_bound": "deny:repeat",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "B4-06",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "one",
+        "a": "unsigned",
+        "b": "tail5",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "unknown:unclaimed",
+        "echo": "unknown:unclaimed",
+        "pair": "unknown:unclaimed",
+        "b_claim": "unknown:empty",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "B4-07",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "tail",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "unknown:empty",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "B4-08",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "tail2",
+        "f": "off",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "unknown:disagree",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:no-fence",
+        "bound": "unknown:no-fence",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:no-fence"
+      ]
+    },
+    {
+      "id": "B4-09",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "edit",
+        "f": "ok",
+        "access": "after",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:revoked",
+        "claim": "unknown:revoked",
+        "echo": "unknown:revoked",
+        "pair": "unknown:revoked",
+        "b_claim": "unknown:revoked",
+        "a_bound": "unknown:revoked",
+        "bound": "unknown:revoked",
+        "removed": "unknown:revoked"
+      },
+      "path": [
+        "unknown:revoked"
+      ]
+    },
+    {
+      "id": "B4-10",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "off",
+        "f": "lag5",
+        "access": "after",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "unknown:revoked",
+        "claim": "unknown:revoked",
+        "echo": "unknown:revoked",
+        "pair": "unknown:revoked",
+        "b_claim": "unknown:revoked",
+        "a_bound": "unknown:revoked",
+        "bound": "unknown:revoked",
+        "removed": "unknown:revoked"
+      },
+      "path": [
+        "unknown:revoked"
+      ]
+    },
+    {
+      "id": "B4-11",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "wrong",
+        "a": "tail",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:disagree",
+        "b_claim": "deny:mismatch",
+        "a_bound": "unknown:gap",
+        "bound": "deny:mismatch",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:mismatch"
+      ]
+    },
+    {
+      "id": "B4-12",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "B4-13",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "off",
+        "f": "off",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:no-source",
+        "b_claim": "unknown:no-source",
+        "a_bound": "unknown:no-fence",
+        "bound": "unknown:no-source",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:no-source"
+      ]
+    },
+    {
+      "id": "B4-14",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "off",
+        "f": "ok",
+        "access": "at2",
+        "upstream": true
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:no-source",
+        "b_claim": "unknown:no-source",
+        "a_bound": "use:once",
+        "bound": "unknown:no-source",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:no-source"
+      ]
+    },
+    {
+      "id": "B4-15",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "B4-16",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "none",
+        "a": "tail",
+        "b": "ok",
+        "f": "off",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:no-fence",
+        "bound": "unknown:no-fence",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:no-fence"
+      ]
+    },
+    {
+      "id": "B4-17",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "ok",
+        "f": "off",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:no-fence",
+        "bound": "unknown:no-fence",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:no-fence"
+      ]
+    },
+    {
+      "id": "B4-18",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "tail2",
+        "f": "lag3",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "unknown:disagree",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:watermark",
+        "bound": "unknown:watermark",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "B4-19",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "wrong",
+        "a": "tail",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:disagree",
+        "b_claim": "deny:mismatch",
+        "a_bound": "unknown:gap",
+        "bound": "deny:mismatch",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:mismatch"
+      ]
+    },
+    {
+      "id": "B4-20",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "tail",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:zero",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "B4-21",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "none",
+        "a": "tail",
+        "b": "tail5",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:gap",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "B4-22",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "none",
+        "a": "tail",
+        "b": "hole1",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "unknown:gap",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "B4-23",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "wrong",
+        "a": "unsigned",
+        "b": "ok",
+        "f": "ok",
+        "access": "before",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "unknown:permission",
+        "claim": "unknown:permission",
+        "echo": "unknown:permission",
+        "pair": "unknown:permission",
+        "b_claim": "unknown:permission",
+        "a_bound": "unknown:permission",
+        "bound": "unknown:permission",
+        "removed": "unknown:permission"
+      },
+      "path": [
+        "unknown:permission"
+      ]
+    },
+    {
+      "id": "B4-24",
+      "seed": 1481857933839717,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "deny:mismatch",
+        "claim": "deny:mismatch",
+        "echo": "deny:mismatch",
+        "pair": "deny:mismatch",
+        "b_claim": "deny:mismatch",
+        "a_bound": "deny:mismatch",
+        "bound": "deny:mismatch",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:mismatch"
+      ]
+    }
+  ]
+}
