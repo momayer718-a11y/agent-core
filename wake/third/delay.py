@@ -84,6 +84,20 @@ def calculate():
             pairs = schedules(ground, inputs, n)
             assert pairs['upper'] == each and pairs['feedback'] == combined
             assert combined == sorted(combined, reverse=True) and combined[-1] == pairs['fixed']
+            # Additional comparison after the first result. Same-policy path deadline,
+            # as distinct from the latest time the full optimal reward is attainable.
+            if seed == 307:
+                held = {(r['repeat'], r['arm']): r for f in (d/'holdout').glob('batch*.jsonl')
+                        for r in map(json.loads, f.read_text(encoding='utf-8').splitlines())
+                        if r['budget'] == n}
+                pairs['observed'] = []
+                for rep in (1, 2):
+                    a, b = [held[rep, arm] for arm in 'TC']
+                    k = next(j for j, (u, v) in enumerate(zip(a['path']+[0], b['path']+[0])) if u != v)
+                    t = next(j for j in range(k+1) if a['readings'][j] != b['readings'][j])
+                    pairs['observed'].append(dict(repeat=rep, first_read=t, split=k+1,
+                                                  score=a['harvest']+b['harvest'], max_lag=k-t))
+                pairs['max_lag_for_optimum'] = max(j for j, v in enumerate(combined) if v == sum(each))
             out[f'{seed}/{n}'] = pairs
     return out
 
