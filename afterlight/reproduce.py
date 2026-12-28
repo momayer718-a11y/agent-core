@@ -4,7 +4,7 @@ import sys
 from collections import Counter
 from . import (world as w,extract,verify,report,history,recognition,reference,price,twoviews)
 from .surface import dump,require
-from . import equivalence,diagnosis,orbit,alternate,appendix,lens
+from . import equivalence,diagnosis,orbit,alternate,appendix,lens,holdout,figures
 from .relay import verify as relay,history as rh
 from .prism import verify as diagnostic,history as ph
 
@@ -53,6 +53,7 @@ def check(upto=4,git=False):
     compare('price.json',dump(price.report())+'\n')
     compare('reference.json',dump([reference.predict(a) for a in w.STAGES])+'\n')
     compare('equivalence.json',dump(equivalence.proof())+'\n')
+    compare('witness.svg',figures.witness())
     diagnostic.design()
     relay.design()
     data={}
@@ -67,6 +68,9 @@ def check(upto=4,git=False):
         material=json.loads(files[f'counts{a}.json'])
         total.update(read_evidence(a,material['checked'][str(a)]))
         data['primary']=material['double_check']
+    if upto>=2:
+        for key,value in holdout.render().items():
+            compare(key,value)
     if upto>=3:
         d=diagnostic.check()
         compare('prism/counts.json',dump(d)+'\n')
