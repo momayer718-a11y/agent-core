@@ -11,3 +11,5 @@ slot,source,arm,g,menu,plus,q0,a1,p1,q1,a2,p2,q2,extreme,sealed,returned,errors
 10,301,cut,3,FG,G,6,G,8,7,G,10,8,0,1,1,0
 11,302,keep,3,FG,F,9,G,4,8,F,7,7,0,1,1,0
 12,302,cut,3,FG,F,7,G,4,6,F,7,7,0,1,1,0
+13,301,keep,4,GF,G,7,G,8,8,F,6,7,0,1,1,0
+14,301,cut,4,GF,G,6,G,8,7,G,10,8,0,1,1,0
