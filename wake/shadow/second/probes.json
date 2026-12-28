@@ -1,0 +1,30 @@
+{
+  "rejections": {
+    "truncated": "unknown:invalid",
+    "duplicate-key": "unknown:invalid",
+    "unexpected-label": "unknown:invalid",
+    "no-authority": "unknown:permission",
+    "lost-authority": "unknown:revoked",
+    "missing-source": "unknown:no-source",
+    "missing-fence": "unknown:no-fence",
+    "copy-as-source": "unknown:dependent",
+    "fence-last-invalid": "unknown:invalid",
+    "fence-last-range": "unknown:range",
+    "fence-first-invalid": "unknown:invalid",
+    "fence-through-watermark": "unknown:watermark",
+    "fence-digest-digest": "unknown:digest",
+    "wrong-generation": "unknown:invalid",
+    "wrong-cut": "unknown:invalid",
+    "wrong-partition": "unknown:invalid",
+    "boolean-result": "unknown:invalid",
+    "duplicate-page": "unknown:invalid",
+    "duplicate-slot": "unknown:invalid",
+    "missing-page": "unknown:gap",
+    "missing-slot": "unknown:gap",
+    "no-pages": "unknown:gap",
+    "changed-value": "unknown:digest",
+    "end-before-authorization": "unknown:revoked"
+  },
+  "refused": 24,
+  "clean_controls": 23
+}
