@@ -32,11 +32,16 @@ summary:focus-visible{outline:3px solid #b94900;outline-offset:3px}#witness summ
 <h1>同一个动作，四个明天</h1>
 <p>先看一位来访者实际做过什么。改一个落点，或换掉一个条件，看当下的收获与下一代的机会能否分开。</p>
 <div class="controls"><label for="who">选择记录</label><select id="who"></select><button id="restore">回到真实选择</button><a id="file" href="#">核对原记录</a></div>
-<div class="controls"><span class="mini">从这里试</span><button data-id="06-20-K">258 与 364</button><button data-id="02-09-D">64 粒与 512 粒</button><button data-id="06-28-B">多走一步</button><button data-id="02-17-S">从别处回到 1</button><button data-id="03-02-K">相差一步</button><button data-id="04-47-J">三个同分时刻</button><button data-id="01-55-O">真正的接力</button></div>
+<div class="controls"><span class="mini">从这里试</span><button data-id="06-20-K">258 与 364</button><button data-id="02-09-D">64 粒与 512 粒</button><button data-id="06-28-B">多走一步</button><button data-id="02-17-S">从别处回到 1</button><button data-id="03-02-K">相差一步</button><button data-id="04-47-J">三个同分时刻</button><button data-id="01-60-O">真正的接力</button><button data-id="02-63-K">放弃以前</button><button data-id="02-64-P">同屏的两人</button></div>
 <section class="panel"><div class="row"><h2 id="person">真实来访</h2><span id="model" class="mini"></span></div>
 <p id="observation"></p><p class="mini">气息　<span id="words"></span></p>
 <div class="controls" id="tried" aria-label="实际预演"></div>
-<div class="options" id="options"></div><p class="mini" id="original"></p><div class="controls" id="trace"></div></section>
+<div class="options" id="options"></div><p class="mini" id="original"></p><div class="controls" id="trace"></div>
+<details id="other" hidden>
+<summary id="other-title">只换接法</summary>
+<p class="mini">按两人的原记录比较，保持第二代的排列方式。抵达条件可不同。以下位置是观察者选取的试算，不会增加现场预演。</p>
+<p id="other-scores"></p><div class="controls" id="other-nav"></div>
+</details></section>
 <section class="grid">
 <div class="panel"><div class="row"><h2>改变一项条件</h2><span id="mode" class="tag"></span></div>
 <div class="controls adjust"><label for="sky">入射</label><select id="sky"></select><label for="landing">落点</label><input id="landing" type="number" min="0" max="881" step="1" inputmode="numeric"><button id="set">重算</button></div>
@@ -105,12 +110,38 @@ function adjacent(change,letter){
  const [g,b]=id.split("-")
  return String(Number(g)+change).padStart(2,"0")+"-"+b+"-"+letter
 }
+function compareSibling(){
+ const box=el("other"),nav=el("other-nav")
+ box.hidden=true;nav.replaceChildren()
+ if(seat.b<=54||seat.phase===1)return
+ const peer=adjacent(0,{K:'D',D:'K',P:'Q',Q:'P'}[seat.arm]),q=cases[peer]
+ if(!q)return
+ box.hidden=false
+ const same=seat.peaks.join(',')===q.peaks.join(',')&&describe(seat,0,seat.e).high===describe(q,0,q.e).high
+ let count=0,target=null
+ for(let t=0;t<882;t++){
+  if(describe(seat,t,seat.e).score!==describe(q,t,q.e).score){
+   count++
+   if(target===null)target=t
+  }
+ }
+ $text("other-title","与 "+peer+" 对照　·　"+(same?"开场相同":"开场不同")+"，"+count+" 个位置的收获不同")
+ if(target!==null){
+  const v=describe(seat,target,seat.e).score,z=describe(q,target,q.e).score
+  $text("other-scores","同在 "+target+"，本路收到 "+seat.e+"，得 "+v+" 粒。另一条路收到 "+q.e+"，得 "+z+" 粒。")
+  const trial=document.createElement('button')
+  trial.textContent='试算这个位置'
+  trial.onclick=()=>{e=seat.e;at=target;draw();el('landing').focus()}
+  nav.append(trial)
+ }else $text("other-scores","两路在本代都收到 "+seat.e+"。所有落点的收获都一致。")
+ addJump(nav,peer,"看另一条路的实访")
+}
 function loadCase(k){
  seat=cases[k];id=k;e=seat.e;at=seat.t;transposed=false
  el("transpose").hidden=!(seat.b===20&&seat.d===2)
  el("who").value=k;el("file").href=seat.file
  $text("person",k+"　"+role(seat));$text("model",seat.model)
- $text("observation",(seat.d===1?"初生均匀场":"收到条件 "+e)+"，"+(at===null?"没有落定":"停在 "+at)+"，实际获得 "+seat.score+" 粒。")
+ $text("observation",(seat.d===1?"初生均匀场":"收到条件 "+e)+"，"+(at===null?"提交空白":"停在 "+at)+"，实际获得 "+seat.score+" 粒。")
  $text("words",seat.word||"放弃")
  el("sky").disabled=seat.d===1
  const near=el("trace");near.replaceChildren()
@@ -131,6 +162,7 @@ function loadCase(k){
  }
  if(seat.b>36&&seat.b<=54)for(const k of "JLM")if(k!==seat.arm)addJump(near,adjacent(0,k),"同钟顺序 "+k)
  if(seat.b===28&&seat.phase===2)for(const k of "KDS")if(k!==seat.arm)addJump(near,adjacent(0,k),"同题 "+k+" 路")
+ compareSibling()
  const tried=el("tried")
  tried.replaceChildren()
  if(seat.previews.length){
@@ -185,7 +217,10 @@ function draw(){
   el("routes").append(card)
  }
  const matches=Object.keys(chances).filter(k=>chances[k])
- $text("insight",empty?"放弃没有带来目标作用。":seat.b===28&&seat.d===2&&[871,872].includes(at)&&e===0?
+ $text("insight",id==="02-63-K"&&e===6&&(empty||at===862)?
+    (empty?"这位访客先试到 256 粒，最后提交空白。看看它试过的第三个位置 862 会留下什么。":
+    "这次预演只得 32 粒。若就此落定，K 会送出条件 1。当时没有落定在这里，真正传下去的是条件 0。"):
+    empty?"放弃没有带来目标作用。":seat.b===28&&seat.d===2&&[871,872].includes(at)&&e===0?
     "同一题面上，B 预演过 872，又改到 871。S 实际停在 872。只看 S 接线，10 步得 16 粒，交出 1。11 步得 256 粒，改成交出 2。":
     seat.b===20&&seat.d===2&&[258,364].includes(at)?
     "258 和 364 在七种条件下的收获完全相同。"+(transposed?"已把两个位置背后的地址对调。这是另一张假想时钟，真实接收者只属于原记录。":"试着只换两个位置背后的地址，再看 K 与 D 送出了什么。") :
