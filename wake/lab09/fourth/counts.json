@@ -1,0 +1,246 @@
+{
+ "arms": {
+  "A": {
+   "n": 3,
+   "eligible": 0,
+   "exact_opportunity": 0,
+   "starts_intact": 0,
+   "first": {
+    "n": 3,
+    "perfect": 3,
+    "adjustments": 3,
+    "exact_old": 0,
+    "exact_A": 0,
+    "active_rebuild": 0,
+    "active_needs_history": 0,
+    "history_required": 0,
+    "reuse": 0,
+    "mask_baseline_match": 0
+   },
+   "last": {
+    "n": 3,
+    "perfect": 3,
+    "adjustments": 3,
+    "exact_old": 0,
+    "exact_A": 0,
+    "active_rebuild": 0,
+    "active_needs_history": 0,
+    "history_required": 0,
+    "reuse": 0,
+    "mask_baseline_match": 0
+   }
+  },
+  "I": {
+   "n": 9,
+   "eligible": 9,
+   "exact_opportunity": 2,
+   "starts_intact": 9,
+   "first": {
+    "n": 9,
+    "perfect": 9,
+    "adjustments": 9,
+    "exact_old": 2,
+    "exact_A": 0,
+    "active_rebuild": 0,
+    "active_needs_history": 0,
+    "history_required": 2,
+    "reuse": 2,
+    "mask_baseline_match": 3
+   },
+   "last": {
+    "n": 9,
+    "perfect": 9,
+    "adjustments": 9,
+    "exact_old": 2,
+    "exact_A": 0,
+    "active_rebuild": 0,
+    "active_needs_history": 0,
+    "history_required": 2,
+    "reuse": 0,
+    "mask_baseline_match": 3
+   }
+  },
+  "S": {
+   "n": 9,
+   "eligible": 9,
+   "exact_opportunity": 2,
+   "starts_intact": 7,
+   "first": {
+    "n": 9,
+    "perfect": 9,
+    "adjustments": 7,
+    "exact_old": 2,
+    "exact_A": 0,
+    "active_rebuild": 0,
+    "active_needs_history": 0,
+    "history_required": 2,
+    "reuse": 2,
+    "mask_baseline_match": 4
+   },
+   "last": {
+    "n": 9,
+    "perfect": 9,
+    "adjustments": 7,
+    "exact_old": 2,
+    "exact_A": 0,
+    "active_rebuild": 0,
+    "active_needs_history": 0,
+    "history_required": 2,
+    "reuse": 0,
+    "mask_baseline_match": 4
+   }
+  },
+  "D": {
+   "n": 9,
+   "eligible": 9,
+   "exact_opportunity": 2,
+   "starts_intact": 0,
+   "first": {
+    "n": 9,
+    "perfect": 9,
+    "adjustments": 13,
+    "exact_old": 0,
+    "exact_A": 0,
+    "active_rebuild": 0,
+    "active_needs_history": 0,
+    "history_required": 0,
+    "reuse": 0,
+    "mask_baseline_match": 3
+   },
+   "last": {
+    "n": 9,
+    "perfect": 9,
+    "adjustments": 13,
+    "exact_old": 0,
+    "exact_A": 0,
+    "active_rebuild": 0,
+    "active_needs_history": 0,
+    "history_required": 0,
+    "reuse": 0,
+    "mask_baseline_match": 3
+   }
+  },
+  "F": {
+   "n": 3,
+   "eligible": 3,
+   "exact_opportunity": 1,
+   "starts_intact": 3,
+   "first": {
+    "n": 3,
+    "perfect": 3,
+    "adjustments": 2,
+    "exact_old": 1,
+    "exact_A": 0,
+    "active_rebuild": 0,
+    "active_needs_history": 0,
+    "history_required": 2,
+    "reuse": 1,
+    "mask_baseline_match": 1
+   },
+   "last": {
+    "n": 3,
+    "perfect": 3,
+    "adjustments": 2,
+    "exact_old": 1,
+    "exact_A": 0,
+    "active_rebuild": 0,
+    "active_needs_history": 0,
+    "history_required": 2,
+    "reuse": 0,
+    "mask_baseline_match": 1
+   }
+  },
+  "Z": {
+   "n": 3,
+   "eligible": 3,
+   "exact_opportunity": 1,
+   "starts_intact": 0,
+   "first": {
+    "n": 3,
+    "perfect": 3,
+    "adjustments": 4,
+    "exact_old": 0,
+    "exact_A": 0,
+    "active_rebuild": 0,
+    "active_needs_history": 0,
+    "history_required": 0,
+    "reuse": 0,
+    "mask_baseline_match": 2
+   },
+   "last": {
+    "n": 3,
+    "perfect": 3,
+    "adjustments": 4,
+    "exact_old": 0,
+    "exact_A": 0,
+    "active_rebuild": 0,
+    "active_needs_history": 0,
+    "history_required": 0,
+    "reuse": 0,
+    "mask_baseline_match": 2
+   }
+  },
+  "W": {
+   "n": 3,
+   "eligible": 3,
+   "exact_opportunity": 1,
+   "starts_intact": 0,
+   "first": {
+    "n": 3,
+    "perfect": 1,
+    "adjustments": 2,
+    "exact_old": 0,
+    "exact_A": 0,
+    "active_rebuild": 0,
+    "active_needs_history": 0,
+    "history_required": 2,
+    "reuse": 1,
+    "mask_baseline_match": 1
+   },
+   "last": {
+    "n": 3,
+    "perfect": 3,
+    "adjustments": 6,
+    "exact_old": 1,
+    "exact_A": 0,
+    "active_rebuild": 1,
+    "active_needs_history": 0,
+    "history_required": 0,
+    "reuse": 0,
+    "mask_baseline_match": 1
+   }
+  }
+ },
+ "lines": {
+  "113": {
+   "series": [
+    false,
+    false,
+    false
+   ],
+   "pairs": 0,
+   "triple": false,
+   "kept_A": false
+  },
+  "227": {
+   "series": [
+    false,
+    false,
+    false
+   ],
+   "pairs": 0,
+   "triple": false,
+   "kept_A": false
+  },
+  "359": {
+   "series": [
+    false,
+    false,
+    false
+   ],
+   "pairs": 0,
+   "triple": false,
+   "kept_A": false
+  }
+ }
+}

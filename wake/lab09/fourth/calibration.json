@@ -1,0 +1,470 @@
+{
+ "mask_count": 130,
+ "seeds": {
+  "113": {
+   "unseen": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    15,
+    16,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    30,
+    31,
+    33,
+    35,
+    38,
+    40,
+    41,
+    42,
+    44,
+    46,
+    48,
+    49,
+    50,
+    51,
+    57,
+    58,
+    60,
+    61,
+    63
+   ],
+   "target": "f0f0f0f000000000",
+   "batches": [
+    {
+     "rows": [
+      14,
+      13,
+      20,
+      34,
+      39,
+      55
+     ],
+     "goal": "000011",
+     "raw_max": 5,
+     "full_functions": [
+      "f0f0f0f000000000",
+      "f0f0f0f00f0f0f0f",
+      "aaaaaaaa00000000",
+      "00aa00aa00aa00aa",
+      "8888888888888888"
+     ],
+     "qualifying": 5,
+     "min_alternatives": 5,
+     "worst_best_cost": 2
+    },
+    {
+     "rows": [
+      12,
+      36,
+      14,
+      56,
+      17,
+      47
+     ],
+     "goal": "010001",
+     "raw_max": 5,
+     "full_functions": [
+      "0000ffff00000000",
+      "f0f0f0f000000000",
+      "aa55aa55aa55aa55"
+     ],
+     "qualifying": 3,
+     "min_alternatives": 3,
+     "worst_best_cost": 2
+    },
+    {
+     "rows": [
+      43,
+      52,
+      53,
+      18,
+      29,
+      37
+     ],
+     "goal": "011001",
+     "raw_max": 5,
+     "full_functions": [
+      "00ff00ff00000000",
+      "f0f0f0f000000000",
+      "3333333300000000",
+      "00f000f000f000f0",
+      "0033003300330033"
+     ],
+     "qualifying": 5,
+     "min_alternatives": 5,
+     "worst_best_cost": 2
+    },
+    {
+     "rows": [
+      0,
+      12,
+      54,
+      32,
+      45,
+      17
+     ],
+     "goal": "001010",
+     "raw_max": 5,
+     "full_functions": [
+      "f0f0f0f000000000",
+      "5555aaaa5555aaaa"
+     ],
+     "qualifying": 2,
+     "min_alternatives": 2,
+     "worst_best_cost": 2
+    },
+    {
+     "rows": [
+      19,
+      59,
+      37,
+      12,
+      62,
+      54
+     ],
+     "goal": "001011",
+     "raw_max": 5,
+     "full_functions": [
+      "f0f0f0f000000000",
+      "5555aaaa5555aaaa",
+      "6666666666666666"
+     ],
+     "qualifying": 3,
+     "min_alternatives": 3,
+     "worst_best_cost": 2
+    }
+   ],
+   "common": [
+    "f0f0f0f000000000"
+   ]
+  },
+  "227": {
+   "unseen": [
+    1,
+    2,
+    3,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    16,
+    18,
+    19,
+    20,
+    24,
+    25,
+    27,
+    29,
+    30,
+    31,
+    32,
+    34,
+    35,
+    36,
+    38,
+    39,
+    40,
+    41,
+    44,
+    45,
+    49,
+    50,
+    53,
+    54,
+    55,
+    56,
+    61,
+    63
+   ],
+   "target": "5555aaaa5555aaaa",
+   "batches": [
+    {
+     "rows": [
+      51,
+      58,
+      52,
+      43,
+      23,
+      5
+     ],
+     "goal": "011101",
+     "raw_max": 4,
+     "full_functions": [
+      "5555ffff5555ffff",
+      "5555aaaa5555aaaa",
+      "cc33cc33cc33cc33",
+      "ff33ff33ff33ff33"
+     ],
+     "qualifying": 4,
+     "min_alternatives": 4,
+     "worst_best_cost": 1
+    },
+    {
+     "rows": [
+      57,
+      52,
+      15,
+      47,
+      26,
+      59
+     ],
+     "goal": "011110",
+     "raw_max": 5,
+     "full_functions": [
+      "f0f0f0f0ffffffff",
+      "5555ffff5555ffff",
+      "5555aaaa5555aaaa",
+      "f5f5f5f5f5f5f5f5"
+     ],
+     "qualifying": 4,
+     "min_alternatives": 4,
+     "worst_best_cost": 2
+    },
+    {
+     "rows": [
+      4,
+      48,
+      6,
+      17,
+      11,
+      42
+     ],
+     "goal": "010010",
+     "raw_max": 4,
+     "full_functions": [
+      "00ff00ffff00ff00",
+      "5555aaaa5555aaaa"
+     ],
+     "qualifying": 2,
+     "min_alternatives": 2,
+     "worst_best_cost": 3
+    },
+    {
+     "rows": [
+      4,
+      60,
+      28,
+      33,
+      21,
+      62
+     ],
+     "goal": "011101",
+     "raw_max": 5,
+     "full_functions": [
+      "ffffffffff00ff00",
+      "5555aaaa5555aaaa",
+      "f00ff00ff00ff00f",
+      "ff0fff0fff0fff0f"
+     ],
+     "qualifying": 4,
+     "min_alternatives": 4,
+     "worst_best_cost": 1
+    },
+    {
+     "rows": [
+      22,
+      0,
+      46,
+      57,
+      52,
+      37
+     ],
+     "goal": "100011",
+     "raw_max": 5,
+     "full_functions": [
+      "5555aaaa5555aaaa",
+      "00f000f000f000f0"
+     ],
+     "qualifying": 2,
+     "min_alternatives": 2,
+     "worst_best_cost": 2
+    }
+   ],
+   "common": [
+    "5555aaaa5555aaaa"
+   ]
+  },
+  "359": {
+   "unseen": [
+    2,
+    3,
+    4,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    21,
+    22,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    41,
+    45,
+    46,
+    47,
+    49,
+    50,
+    51,
+    52,
+    53,
+    58,
+    59,
+    60,
+    61,
+    63
+   ],
+   "target": "ffccffccffccffcc",
+   "batches": [
+    {
+     "rows": [
+      54,
+      23,
+      43,
+      5,
+      24,
+      0
+     ],
+     "goal": "111010",
+     "raw_max": 5,
+     "full_functions": [
+      "ffffffffffff0000",
+      "ffffff00ffffff00",
+      "ffffccccffffcccc",
+      "ffccffccffccffcc"
+     ],
+     "qualifying": 4,
+     "min_alternatives": 4,
+     "worst_best_cost": 2
+    },
+    {
+     "rows": [
+      7,
+      56,
+      20,
+      42,
+      0,
+      43
+     ],
+     "goal": "110101",
+     "raw_max": 5,
+     "full_functions": [
+      "ffffffffcccccccc",
+      "ffffffffaaaaaaaa",
+      "ffccffccffccffcc",
+      "ffaaffaaffaaffaa"
+     ],
+     "qualifying": 4,
+     "min_alternatives": 4,
+     "worst_best_cost": 2
+    },
+    {
+     "rows": [
+      55,
+      18,
+      39,
+      40,
+      20,
+      1
+     ],
+     "goal": "111100",
+     "raw_max": 5,
+     "full_functions": [
+      "ffffffffcccccccc",
+      "ffccffccffccffcc",
+      "33cc33cc33cc33cc",
+      "a5a5a5a5a5a5a5a5"
+     ],
+     "qualifying": 4,
+     "min_alternatives": 4,
+     "worst_best_cost": 2
+    },
+    {
+     "rows": [
+      48,
+      62,
+      32,
+      0,
+      57,
+      6
+     ],
+     "goal": "010011",
+     "raw_max": 5,
+     "full_functions": [
+      "fff0fff0fff0fff0",
+      "ffccffccffccffcc",
+      "fafafafafafafafa",
+      "5a5a5a5a5a5a5a5a",
+      "eeeeeeeeeeeeeeee",
+      "6666666666666666"
+     ],
+     "qualifying": 6,
+     "min_alternatives": 6,
+     "worst_best_cost": 2
+    },
+    {
+     "rows": [
+      20,
+      6,
+      48,
+      44,
+      57,
+      5
+     ],
+     "goal": "010110",
+     "raw_max": 5,
+     "full_functions": [
+      "aaaa5555aaaa5555",
+      "ffccffccffccffcc",
+      "33cc33cc33cc33cc"
+     ],
+     "qualifying": 3,
+     "min_alternatives": 3,
+     "worst_best_cost": 2
+    }
+   ],
+   "common": [
+    "ffccffccffccffcc"
+   ]
+  }
+ },
+ "mask_tests": 1950,
+ "tree_worst": 3,
+ "failures": [],
+ "checked_trees": 252
+}

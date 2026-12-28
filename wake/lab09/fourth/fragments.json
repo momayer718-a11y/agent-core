@@ -1,0 +1,314 @@
+{
+ "113": {
+  "steps": [
+   {
+    "slot": 4,
+    "old": {
+     "a": 5,
+     "f": 4
+    },
+    "old_unchanged": {
+     "a": 3
+    },
+    "signs": [
+     [
+      "a",
+      1,
+      33,
+      0,
+      1
+     ],
+     [
+      "a",
+      3,
+      35,
+      0,
+      1
+     ],
+     [
+      "a",
+      9,
+      41,
+      0,
+      1
+     ]
+    ],
+    "circuit_residue": {},
+    "bare_contact": {
+     "a": {
+      "a": 5
+     },
+     "f": {
+      "f": 4
+     }
+    },
+    "after_three": [
+     "a"
+    ],
+    "new_vs_installed": [
+     "a"
+    ],
+    "two_round": null
+   },
+   {
+    "slot": 14,
+    "old": {
+     "a": 6,
+     "b": 5
+    },
+    "old_unchanged": {},
+    "signs": [],
+    "circuit_residue": {},
+    "bare_contact": {
+     "a": {
+      "a": 6
+     }
+    },
+    "after_three": [],
+    "new_vs_installed": [],
+    "two_round": {}
+   },
+   {
+    "slot": 22,
+    "old": {
+     "c": 4,
+     "e": 7
+    },
+    "old_unchanged": {},
+    "signs": [],
+    "circuit_residue": {},
+    "bare_contact": {},
+    "after_three": [],
+    "new_vs_installed": [],
+    "two_round": {}
+   }
+  ],
+  "all_rounds": {}
+ },
+ "227": {
+  "steps": [
+   {
+    "slot": 7,
+    "old": {
+     "c": 3,
+     "e": 5
+    },
+    "old_unchanged": {},
+    "signs": [],
+    "circuit_residue": {},
+    "bare_contact": {
+     "c": {
+      "c": 3
+     }
+    },
+    "after_three": [],
+    "new_vs_installed": [],
+    "two_round": null
+   },
+   {
+    "slot": 18,
+    "old": {
+     "b": 11,
+     "f": 11
+    },
+    "old_unchanged": {},
+    "signs": [],
+    "circuit_residue": {},
+    "bare_contact": {
+     "b": {
+      "b": 6
+     },
+     "f": {
+      "f": 7
+     }
+    },
+    "after_three": [],
+    "new_vs_installed": [],
+    "two_round": {}
+   },
+   {
+    "slot": 26,
+    "old": {
+     "a": 11,
+     "c": 8
+    },
+    "old_unchanged": {
+     "a": 4,
+     "c": 4
+    },
+    "signs": [
+     [
+      "a",
+      2,
+      34,
+      0,
+      1
+     ],
+     [
+      "a",
+      3,
+      35,
+      0,
+      1
+     ],
+     [
+      "a",
+      7,
+      39,
+      0,
+      1
+     ],
+     [
+      "a",
+      18,
+      50,
+      0,
+      1
+     ],
+     [
+      "c",
+      1,
+      9,
+      0,
+      1
+     ],
+     [
+      "c",
+      2,
+      10,
+      0,
+      1
+     ],
+     [
+      "c",
+      16,
+      24,
+      0,
+      1
+     ],
+     [
+      "c",
+      19,
+      27,
+      0,
+      1
+     ]
+    ],
+    "circuit_residue": {},
+    "bare_contact": {
+     "a": {
+      "a": 4
+     },
+     "c": {
+      "c": 4
+     }
+    },
+    "after_three": [
+     "a",
+     "c"
+    ],
+    "new_vs_installed": [
+     "a",
+     "c"
+    ],
+    "two_round": {}
+   }
+  ],
+  "all_rounds": {}
+ },
+ "359": {
+  "steps": [
+   {
+    "slot": 11,
+    "old": {
+     "b": 6,
+     "c": 6
+    },
+    "old_unchanged": {},
+    "signs": [],
+    "circuit_residue": {},
+    "bare_contact": {
+     "b": {
+      "b": 6
+     },
+     "c": {
+      "c": 6
+     }
+    },
+    "after_three": [],
+    "new_vs_installed": [],
+    "two_round": null
+   },
+   {
+    "slot": 19,
+    "old": {
+     "a": 7,
+     "e": 8
+    },
+    "old_unchanged": {
+     "e": 1
+    },
+    "signs": [
+     [
+      "e",
+      17,
+      19,
+      0,
+      1
+     ]
+    ],
+    "circuit_residue": {},
+    "bare_contact": {
+     "a": {
+      "a": 7
+     },
+     "e": {
+      "e": 8
+     }
+    },
+    "after_three": [],
+    "new_vs_installed": [],
+    "two_round": {}
+   },
+   {
+    "slot": 28,
+    "old": {
+     "c": 14,
+     "e": 13
+    },
+    "old_unchanged": {
+     "c": 2
+    },
+    "signs": [
+     [
+      "c",
+      17,
+      25,
+      0,
+      1
+     ],
+     [
+      "c",
+      33,
+      41,
+      0,
+      1
+     ]
+    ],
+    "circuit_residue": {},
+    "bare_contact": {
+     "c": {
+      "c": 7
+     },
+     "e": {
+      "e": 4
+     }
+    },
+    "after_three": [],
+    "new_vs_installed": [],
+    "two_round": {}
+   }
+  ],
+  "all_rounds": {}
+ }
+}
