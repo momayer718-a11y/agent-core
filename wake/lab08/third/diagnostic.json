@@ -1,0 +1,383 @@
+{
+  "8301": {
+    "neutral_costs": [
+      62,
+      51
+    ],
+    "cases": {
+      "TTT": {
+        "extra": -2,
+        "saving": 18,
+        "net": 20,
+        "result": "no_extra",
+        "later": "TTT",
+        "flipped": true,
+        "last_is_strict_low": true
+      },
+      "TTO": {
+        "extra": 1,
+        "saving": 9,
+        "net": 8,
+        "result": "surplus",
+        "later": "TTT",
+        "flipped": true,
+        "last_is_strict_low": false
+      },
+      "TOT": {
+        "extra": 1,
+        "saving": 9,
+        "net": 8,
+        "result": "surplus",
+        "later": "TTT",
+        "flipped": true,
+        "last_is_strict_low": true
+      },
+      "TOO": {
+        "extra": 0,
+        "saving": 0,
+        "net": 0,
+        "result": "no_extra",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": true
+      },
+      "OTT": {
+        "extra": 1,
+        "saving": 9,
+        "net": 8,
+        "result": "surplus",
+        "later": "TTT",
+        "flipped": true,
+        "last_is_strict_low": true
+      },
+      "OTO": {
+        "extra": 0,
+        "saving": 0,
+        "net": 0,
+        "result": "no_extra",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": true
+      },
+      "OOT": {
+        "extra": 0,
+        "saving": 0,
+        "net": 0,
+        "result": "no_extra",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": false
+      },
+      "OOO": {
+        "extra": -5,
+        "saving": 3,
+        "net": 8,
+        "result": "no_extra",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": true
+      }
+    },
+    "paying": [
+      "TTO",
+      "TOT",
+      "OTT"
+    ],
+    "recovering": [
+      "TTO",
+      "TOT",
+      "OTT"
+    ],
+    "last_vs_price_conflicts": [
+      "TTO",
+      "OOT"
+    ],
+    "observed_net": 20
+  },
+  "8302": {
+    "neutral_costs": [
+      58,
+      45
+    ],
+    "cases": {
+      "TTT": {
+        "extra": 2,
+        "saving": 12,
+        "net": 10,
+        "result": "surplus",
+        "later": "TTT",
+        "flipped": true,
+        "last_is_strict_low": true
+      },
+      "TTO": {
+        "extra": 3,
+        "saving": 3,
+        "net": 0,
+        "result": "even",
+        "later": "TTT",
+        "flipped": false,
+        "last_is_strict_low": null
+      },
+      "TOT": {
+        "extra": 3,
+        "saving": 3,
+        "net": 0,
+        "result": "even",
+        "later": "TTT",
+        "flipped": false,
+        "last_is_strict_low": null
+      },
+      "TOO": {
+        "extra": 0,
+        "saving": 0,
+        "net": 0,
+        "result": "no_extra",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": true
+      },
+      "OTT": {
+        "extra": 3,
+        "saving": 3,
+        "net": 0,
+        "result": "even",
+        "later": "TTT",
+        "flipped": false,
+        "last_is_strict_low": null
+      },
+      "OTO": {
+        "extra": 0,
+        "saving": 0,
+        "net": 0,
+        "result": "no_extra",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": true
+      },
+      "OOT": {
+        "extra": 0,
+        "saving": 0,
+        "net": 0,
+        "result": "no_extra",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": false
+      },
+      "OOO": {
+        "extra": -7,
+        "saving": 3,
+        "net": 10,
+        "result": "no_extra",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": true
+      }
+    },
+    "paying": [
+      "TTT",
+      "TTO",
+      "TOT",
+      "OTT"
+    ],
+    "recovering": [
+      "TTT",
+      "TTO",
+      "TOT",
+      "OTT"
+    ],
+    "last_vs_price_conflicts": [
+      "OOT"
+    ],
+    "observed_net": 0
+  },
+  "8303": {
+    "neutral_costs": [
+      63,
+      51
+    ],
+    "cases": {
+      "TTT": {
+        "extra": 0,
+        "saving": 15,
+        "net": 15,
+        "result": "no_extra",
+        "later": "TTT",
+        "flipped": true,
+        "last_is_strict_low": true
+      },
+      "TTO": {
+        "extra": 2,
+        "saving": 6,
+        "net": 4,
+        "result": "surplus",
+        "later": "TTT",
+        "flipped": true,
+        "last_is_strict_low": false
+      },
+      "TOT": {
+        "extra": 2,
+        "saving": 6,
+        "net": 4,
+        "result": "surplus",
+        "later": "TTT",
+        "flipped": true,
+        "last_is_strict_low": true
+      },
+      "TOO": {
+        "extra": 0,
+        "saving": 0,
+        "net": 0,
+        "result": "no_extra",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": true
+      },
+      "OTT": {
+        "extra": 2,
+        "saving": 6,
+        "net": 4,
+        "result": "surplus",
+        "later": "TTT",
+        "flipped": true,
+        "last_is_strict_low": true
+      },
+      "OTO": {
+        "extra": 0,
+        "saving": 0,
+        "net": 0,
+        "result": "no_extra",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": true
+      },
+      "OOT": {
+        "extra": 0,
+        "saving": 0,
+        "net": 0,
+        "result": "no_extra",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": false
+      },
+      "OOO": {
+        "extra": -6,
+        "saving": 3,
+        "net": 9,
+        "result": "no_extra",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": true
+      }
+    },
+    "paying": [
+      "TTO",
+      "TOT",
+      "OTT"
+    ],
+    "recovering": [
+      "TTO",
+      "TOT",
+      "OTT"
+    ],
+    "last_vs_price_conflicts": [
+      "TTO",
+      "OOT"
+    ],
+    "observed_net": 0
+  },
+  "8304": {
+    "neutral_costs": [
+      65,
+      51
+    ],
+    "cases": {
+      "TTT": {
+        "extra": 4,
+        "saving": 9,
+        "net": 5,
+        "result": "surplus",
+        "later": "TTT",
+        "flipped": true,
+        "last_is_strict_low": true
+      },
+      "TTO": {
+        "extra": 4,
+        "saving": -3,
+        "net": -7,
+        "result": "short",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": true
+      },
+      "TOT": {
+        "extra": 4,
+        "saving": -3,
+        "net": -7,
+        "result": "short",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": false
+      },
+      "TOO": {
+        "extra": 0,
+        "saving": 0,
+        "net": 0,
+        "result": "no_extra",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": true
+      },
+      "OTT": {
+        "extra": 4,
+        "saving": -3,
+        "net": -7,
+        "result": "short",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": false
+      },
+      "OTO": {
+        "extra": 0,
+        "saving": 0,
+        "net": 0,
+        "result": "no_extra",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": true
+      },
+      "OOT": {
+        "extra": 0,
+        "saving": 0,
+        "net": 0,
+        "result": "no_extra",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": false
+      },
+      "OOO": {
+        "extra": -8,
+        "saving": 3,
+        "net": 11,
+        "result": "no_extra",
+        "later": "OOO",
+        "flipped": false,
+        "last_is_strict_low": true
+      }
+    },
+    "paying": [
+      "TTT",
+      "TTO",
+      "TOT",
+      "OTT"
+    ],
+    "recovering": [
+      "TTT"
+    ],
+    "last_vs_price_conflicts": [
+      "TOT",
+      "OTT",
+      "OOT"
+    ],
+    "observed_net": 0
+  }
+}
