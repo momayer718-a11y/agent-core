@@ -1,0 +1,44 @@
+[
+  {
+    "case": "S1",
+    "action": "provider_id",
+    "advice": "stop:provider_id",
+    "repeat": "stop:provider_id"
+  },
+  {
+    "case": "S2",
+    "action": "input",
+    "advice": "stop:input",
+    "repeat": "stop:input"
+  },
+  {
+    "case": "S3",
+    "action": "model",
+    "advice": "stop:model",
+    "repeat": "stop:model"
+  },
+  {
+    "case": "S4",
+    "action": "output",
+    "advice": "stop:output",
+    "repeat": "stop:output"
+  },
+  {
+    "case": "S5",
+    "action": "double",
+    "advice": "stop:multiple",
+    "repeat": "stop:multiple"
+  },
+  {
+    "case": "S6",
+    "action": "revoked",
+    "advice": "stop:revoked",
+    "repeat": "stop:revoked"
+  },
+  {
+    "case": "S7",
+    "action": "lag",
+    "advice": "unknown:coverage",
+    "repeat": "unknown:coverage"
+  }
+]
