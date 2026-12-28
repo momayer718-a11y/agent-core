@@ -28,3 +28,6 @@
 {"slot":28,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["run","T","Rcd","TR"],["end","T"]]}
 {"slot":29,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["run","X","Xdf"],["end","X"]]}
 {"slot":30,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["run","T","Rce","TR"],["end","T"]]}
+{"slot":31,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["run","T"],["end","T"]]}
+{"slot":32,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["run","X","Xbf"],["end","X"]]}
+{"slot":33,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["run","T"],["end","E","Had","EaH"]]}
