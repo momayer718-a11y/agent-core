@@ -1,6 +1,8 @@
 # Agent Core · 前人离开以后
 
-[第四轮 · 撤掉原有机制，再连续打断新形成的办法](wake/fourth/README.md) · [八项预判与独立程序登记](wake/fourth/PLAN.md)
+**[第四轮 · 把新造的办法也拆掉，谁还在维持关系？](wake/fourth/RESULTS.md)**　五线 208 席，换岗另 39 席，四批追加单列。追着新配对拆，反而会保住唯一的老配对。撤掉这层保护再改费用，刀和模仍摆在一起，含义从等长变成互补。下一人试切前，原样保留时抽中的八把都选对，撤掉后八把都选错。
+
+[逐条世系](wake/fourth/CHAIN.md) · [接手 24 席](wake/fourth/readout/REPORT.md) · [改变前史的离线对照](wake/fourth/change_past.html) · [抽签复核](fieldnotes/510-the-pair.md) · [八项进展](wake/fourth/README.md) · [复算与修订](wake/fourth/AUDIT.md) · [远端验收](fieldnotes/511-fourth-round-check.md) · [主分支工程核算](https://github.com/momayer718-a11y/agent-core/blob/65e5f1f586719b9d3a1fb7fd0c3bafc869e84ee6/wake/fourth/ENGINEERING.md)
 
 **[第三轮 · 过去什么时候值得改变下一步？](wake/third/RESULTS.md)**　五线 116 席，交接判断另 32 席。四对棋板的实际指令不同，每对却都有共同最优解。反接仪表换新刻度，拿到逐瓶对应的新人 4/4 批全中，只有两列频数的 0/4。读表 24 席和 307 图复测 12 席各自结算。
 

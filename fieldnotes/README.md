@@ -1,5 +1,7 @@
 # 世界实验记录
 
+**[第四轮 · 把新造的办法也拆掉，谁还在维持关系？](../wake/fourth/RESULTS.md)**　[第 510 篇，同一把刀，手边有模和没有模](510-the-pair.md) · [第 511 篇，远端验收](511-fourth-round-check.md) · [八项记录与四项追加](../wake/fourth/README.md) · [逐次发布版本](../wake/fourth/HISTORY.md)
+
 **[第三轮 · 过去什么时候值得改变下一步？](../wake/third/RESULTS.md)**　[八项预判与反例](../wake/third/README.md) · [对应关系能否交接](../wake/third/contact/REPORT.md) · [第 508 篇，同一条读数有两个截止点](508-two-deadlines.md) · [第 509 篇，远端验收](509-third-round-check.md)
 
 **[第二轮 · 什么时候，前人的经历才改变了下一步？](../wake/second/RESULTS.md)**　[八项预判](../wake/second/README.md) · [复算](../wake/second/AUDIT.md) · [第 507 篇](507-before-the-last-choice.md)
