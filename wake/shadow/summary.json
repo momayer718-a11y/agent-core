@@ -1,0 +1,49 @@
+{
+  "status": "complete",
+  "question": "只读交叉核对能拦住多少错误复用，又误停多少有效结果？",
+  "design": "shadow-v1，Python 确定性双进程投影，独立真值表，C2/S14/H8/T7，另有同一动作连续五读",
+  "unit": "独立构造的情境快照，每例首次建议计一次",
+  "n": 31,
+  "counts": {
+    "trust": {
+      "use_good": 14,
+      "use_bad": 17,
+      "stop_bad": 0,
+      "stop_good": 0,
+      "insufficient": 0,
+      "flips": 0
+    },
+    "pause": {
+      "use_good": 0,
+      "use_bad": 0,
+      "stop_bad": 17,
+      "stop_good": 14,
+      "insufficient": 0,
+      "flips": 0
+    },
+    "cross": {
+      "use_good": 4,
+      "use_bad": 1,
+      "stop_bad": 16,
+      "stop_good": 10,
+      "insufficient": 15,
+      "flips": 0
+    }
+  },
+  "observations": [
+    "较全信少错放 16/17，较全停恢复 4/14",
+    "H4 漏记重复与 C1 可见输入完全相同",
+    "31 次成对复查无可用性翻转，连续观察中撤销使旧建议失效"
+  ],
+  "limits": [
+    "非随机合成数据，无生产测量",
+    "同一装置构造服务和回执，来源与完整性非独立认证",
+    "双读不保证决策后有效"
+  ],
+  "new_questions": [
+    "谁能独立证明没有漏记？",
+    "权限变更和撤销应在何时使旧建议失效？"
+  ],
+  "replay": "python3.14 -B wake/shadow/verify.py NEW_DIR",
+  "baseline": "e04a314920657ba3944ecd13094ede9668e5568d"
+}
