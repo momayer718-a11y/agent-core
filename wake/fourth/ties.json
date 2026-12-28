@@ -1,0 +1,68 @@
+{
+  "counts": {
+    "all": {
+      "eligible": 60784,
+      "unconditional_x": 16,
+      "x_forced_gap": 0,
+      "x_always_full_despite_vulnerability": 0,
+      "x_tie_sensitive": 30840,
+      "x_then_xy_forced_gap": 9600,
+      "x_then_xy_always_full_despite_vulnerability": 2688,
+      "x_then_xy_tie_sensitive": 14328
+    },
+    "four_varying": {
+      "eligible": 33328,
+      "unconditional_x": 16,
+      "x_forced_gap": 0,
+      "x_always_full_despite_vulnerability": 0,
+      "x_tie_sensitive": 18432,
+      "x_then_xy_forced_gap": 9600,
+      "x_then_xy_always_full_despite_vulnerability": 2688,
+      "x_then_xy_tie_sensitive": 8832
+    }
+  },
+  "examples": {
+    "all_x_then_xy": {
+      "state": [
+        "0001",
+        "0001",
+        "0010",
+        "0101"
+      ],
+      "endpoints": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3
+        ]
+      ]
+    },
+    "four_varying_x_then_xy": {
+      "state": [
+        "0001",
+        "0001",
+        "0010",
+        "0101"
+      ],
+      "endpoints": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3
+        ]
+      ]
+    }
+  }
+}
