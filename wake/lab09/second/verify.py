@@ -2,7 +2,6 @@
 from collections import Counter
 import hashlib
 import json
-from pathlib import Path
 import random
 from contrast import diagnostic
 from freeze import freeze
@@ -128,6 +127,30 @@ def verify():
     return visit, scores, contrast, rejected
 
 
+
+def summary(visit, scores, contrast, rejected):
+    g = scores['groups']
+    main = g['main']
+    def errors(group):
+        return {k: v['errors'] for k, v in group.items() if isinstance(v, dict) and k != 'random'}
+    return dict(
+        status='complete', planned=16, returned=16, sealed=visit['rows'],
+        scope='实访 4 个起点 × 2 种通路 × 2 席，8 场。另有程序训练 16 份输入，留出 64 份输入 × 3 接线 × 16 干预 × 2 路。改名及事后复核不增加分母。',
+        finding=(f"原名改接单项 {main['n']} 个判断中，整名查表错 {main['name']['errors']}，"
+                 f"传播和按接线查集合各错 {main['edge']['errors']}，仅共享第二格时后访读到变化 "
+                 f"{visit['totals']['shared']['contact']}/4 场，切断时 {visit['totals']['cut']['contact']}/4 场。"),
+        question='若只改变回传边并记录每一拍首次出现差异的位置，能否区分通路存在、实际使用和闭环？',
+        replay='python3.14 -B wake/lab09/second/verify.py',
+        visits=dict(actions=32, errors=0, missing=0, replacements=0, local_attestation=True,
+                    optimal=visit['optimal'], **visit['totals']),
+        program=dict(train_inputs=16, test_inputs=64, total=g['all']['n'],
+                     total_errors=errors(g['all']), main=main['n'], main_errors=errors(main),
+                     random_best=main['random']['best'], random_mean=main['random']['mean'],
+                     rewired_pairs=g['rewired_pairs']['n'], pair_errors=errors(g['rewired_pairs']),
+                     posthoc=contrast['main']),
+        rejected=rejected, report='REPORT.md')
+
+
 if __name__ == '__main__':
-    verify()
+    match(summary(*verify()), load('summary.json'), 'summary')
     print('PASS')
