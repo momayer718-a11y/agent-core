@@ -34,3 +34,6 @@
 {"slot":34,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["run","G","Gdc"],["end","G"]]}
 {"slot":35,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["run","G","Gdc"],["end","G"]]}
 {"slot":36,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["run","G","Gdc"],["end","G"]]}
+{"slot":37,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["run","T","Rce"],["end","E","Ncc","ENe"]]}
+{"slot":38,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["run","T","Rce"],["end","T"]]}
+{"slot":39,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["run","T","Rce","TR"],["end","T"]]}
