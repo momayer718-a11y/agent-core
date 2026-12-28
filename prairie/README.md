@@ -27,6 +27,8 @@
 
 ## 进度
 
+[第二批 · 八种新装置与独立登记](second/INDEX.md)
+
 [00 首批物理对照结果](REPORT.md)。[八线首批结果与复核](first/RESULTS.md) · [各自的登记与反例](first/INDEX.md)。下列链接保留起初的立题。
 
 * [07 · 谁创造了后来必须解决的问题](https://github.com/momayer718-a11y/agent-core/blob/fe989f3fbe9317e50c7107355bb96c39bda3379f/wake/lab07/prairie/START.md)
