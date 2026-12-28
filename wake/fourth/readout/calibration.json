@@ -1,0 +1,1788 @@
+{
+  "order": [
+    4,
+    11,
+    2,
+    7
+  ],
+  "openings": [
+    {
+      "slot": 1,
+      "arm": "D",
+      "world": {
+        "pos": {
+          "A": "k",
+          "B": "x",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "x",
+          "T": "k"
+        },
+        "closed": "abcefghij"
+      },
+      "seed": 5104,
+      "g": 3,
+      "source": 30,
+      "base": {
+        "pos": {
+          "A": "k",
+          "B": "x",
+          "C": "l",
+          "D": "x",
+          "H": "l",
+          "K": "x",
+          "N": "x",
+          "T": "k"
+        },
+        "closed": "abcefghij"
+      },
+      "pairs": [
+        "AT",
+        "CH"
+      ],
+      "active": [
+        "AT",
+        "CH"
+      ],
+      "index": 1,
+      "remove": "CH",
+      "forecasts": [
+        {
+          "pair": "AT",
+          "equal": 1,
+          "partner": 2
+        },
+        {
+          "pair": "CH",
+          "equal": 4,
+          "partner": 3
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "arm": "Z",
+      "world": {
+        "pos": {
+          "A": "x",
+          "B": "x",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcefghij"
+      },
+      "seed": 5104,
+      "g": 3,
+      "source": 30,
+      "base": {
+        "pos": {
+          "A": "k",
+          "B": "x",
+          "C": "l",
+          "D": "x",
+          "H": "l",
+          "K": "x",
+          "N": "x",
+          "T": "k"
+        },
+        "closed": "abcefghij"
+      },
+      "pairs": [
+        "AT",
+        "CH"
+      ],
+      "active": [
+        "AT",
+        "CH"
+      ],
+      "index": 1,
+      "remove": "CH",
+      "forecasts": [
+        {
+          "pair": "AT",
+          "equal": 1,
+          "partner": 2
+        },
+        {
+          "pair": "CH",
+          "equal": 4,
+          "partner": 3
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "arm": "H",
+      "world": {
+        "pos": {
+          "A": "h",
+          "B": "g",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "h",
+          "T": "g"
+        },
+        "closed": "abcdef"
+      },
+      "seed": 5102,
+      "g": 2,
+      "source": 45,
+      "base": {
+        "pos": {
+          "A": "h",
+          "B": "g",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "h",
+          "T": "g"
+        },
+        "closed": "abcdef"
+      },
+      "pairs": [
+        "AN",
+        "BT"
+      ],
+      "active": [
+        "AN",
+        "BT"
+      ],
+      "index": 1,
+      "remove": "BT",
+      "forecasts": [
+        {
+          "pair": "AN",
+          "equal": 2,
+          "partner": 3
+        },
+        {
+          "pair": "BT",
+          "equal": 1,
+          "partner": 4
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "arm": "H",
+      "world": {
+        "pos": {
+          "A": "h",
+          "B": "x",
+          "C": "g",
+          "D": "x",
+          "H": "g",
+          "K": "h",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcdef"
+      },
+      "seed": 5103,
+      "g": 2,
+      "source": 4,
+      "base": {
+        "pos": {
+          "A": "h",
+          "B": "x",
+          "C": "g",
+          "D": "x",
+          "H": "g",
+          "K": "h",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcdef"
+      },
+      "pairs": [
+        "AK",
+        "CH"
+      ],
+      "active": [
+        "AK",
+        "CH"
+      ],
+      "index": 0,
+      "remove": "AK",
+      "forecasts": [
+        {
+          "pair": "AK",
+          "equal": 3,
+          "partner": 2
+        },
+        {
+          "pair": "CH",
+          "equal": 4,
+          "partner": 1
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "arm": "H",
+      "world": {
+        "pos": {
+          "A": "h",
+          "B": "g",
+          "C": "x",
+          "D": "x",
+          "H": "g",
+          "K": "h",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcdef"
+      },
+      "seed": 5104,
+      "g": 2,
+      "source": 38,
+      "base": {
+        "pos": {
+          "A": "h",
+          "B": "g",
+          "C": "x",
+          "D": "x",
+          "H": "g",
+          "K": "h",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcdef"
+      },
+      "pairs": [
+        "AK",
+        "BH"
+      ],
+      "active": [
+        "AK",
+        "BH"
+      ],
+      "index": 0,
+      "remove": "AK",
+      "forecasts": [
+        {
+          "pair": "AK",
+          "equal": 3,
+          "partner": 2
+        },
+        {
+          "pair": "BH",
+          "equal": 4,
+          "partner": 1
+        }
+      ]
+    },
+    {
+      "slot": 6,
+      "arm": "D",
+      "world": {
+        "pos": {
+          "A": "h",
+          "B": "x",
+          "C": "x",
+          "D": "x",
+          "H": "h",
+          "K": "x",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcefgijo"
+      },
+      "seed": 5102,
+      "g": 3,
+      "source": 22,
+      "base": {
+        "pos": {
+          "A": "h",
+          "B": "x",
+          "C": "d",
+          "D": "x",
+          "H": "h",
+          "K": "x",
+          "N": "x",
+          "T": "d"
+        },
+        "closed": "abcefgijo"
+      },
+      "pairs": [
+        "AH",
+        "CT"
+      ],
+      "active": [
+        "AH",
+        "CT"
+      ],
+      "index": 1,
+      "remove": "CT",
+      "forecasts": [
+        {
+          "pair": "AH",
+          "equal": 4,
+          "partner": 3
+        },
+        {
+          "pair": "CT",
+          "equal": 1,
+          "partner": 2
+        }
+      ]
+    },
+    {
+      "slot": 7,
+      "arm": "D",
+      "world": {
+        "pos": {
+          "A": "x",
+          "B": "x",
+          "C": "g",
+          "D": "x",
+          "H": "g",
+          "K": "x",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcdef"
+      },
+      "seed": 5103,
+      "g": 2,
+      "source": 4,
+      "base": {
+        "pos": {
+          "A": "h",
+          "B": "x",
+          "C": "g",
+          "D": "x",
+          "H": "g",
+          "K": "h",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcdef"
+      },
+      "pairs": [
+        "AK",
+        "CH"
+      ],
+      "active": [
+        "AK",
+        "CH"
+      ],
+      "index": 0,
+      "remove": "AK",
+      "forecasts": [
+        {
+          "pair": "AK",
+          "equal": 3,
+          "partner": 2
+        },
+        {
+          "pair": "CH",
+          "equal": 4,
+          "partner": 1
+        }
+      ]
+    },
+    {
+      "slot": 8,
+      "arm": "Z",
+      "world": {
+        "pos": {
+          "A": "x",
+          "B": "x",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcdef"
+      },
+      "seed": 5103,
+      "g": 2,
+      "source": 4,
+      "base": {
+        "pos": {
+          "A": "h",
+          "B": "x",
+          "C": "g",
+          "D": "x",
+          "H": "g",
+          "K": "h",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcdef"
+      },
+      "pairs": [
+        "AK",
+        "CH"
+      ],
+      "active": [
+        "AK",
+        "CH"
+      ],
+      "index": 0,
+      "remove": "AK",
+      "forecasts": [
+        {
+          "pair": "AK",
+          "equal": 3,
+          "partner": 2
+        },
+        {
+          "pair": "CH",
+          "equal": 4,
+          "partner": 1
+        }
+      ]
+    },
+    {
+      "slot": 9,
+      "arm": "Z",
+      "world": {
+        "pos": {
+          "A": "x",
+          "B": "x",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcefgijo"
+      },
+      "seed": 5102,
+      "g": 3,
+      "source": 22,
+      "base": {
+        "pos": {
+          "A": "h",
+          "B": "x",
+          "C": "d",
+          "D": "x",
+          "H": "h",
+          "K": "x",
+          "N": "x",
+          "T": "d"
+        },
+        "closed": "abcefgijo"
+      },
+      "pairs": [
+        "AH",
+        "CT"
+      ],
+      "active": [
+        "AH",
+        "CT"
+      ],
+      "index": 1,
+      "remove": "CT",
+      "forecasts": [
+        {
+          "pair": "AH",
+          "equal": 4,
+          "partner": 3
+        },
+        {
+          "pair": "CT",
+          "equal": 1,
+          "partner": 2
+        }
+      ]
+    },
+    {
+      "slot": 10,
+      "arm": "H",
+      "world": {
+        "pos": {
+          "A": "k",
+          "B": "x",
+          "C": "l",
+          "D": "x",
+          "H": "l",
+          "K": "x",
+          "N": "x",
+          "T": "k"
+        },
+        "closed": "abcefghij"
+      },
+      "seed": 5104,
+      "g": 3,
+      "source": 30,
+      "base": {
+        "pos": {
+          "A": "k",
+          "B": "x",
+          "C": "l",
+          "D": "x",
+          "H": "l",
+          "K": "x",
+          "N": "x",
+          "T": "k"
+        },
+        "closed": "abcefghij"
+      },
+      "pairs": [
+        "AT",
+        "CH"
+      ],
+      "active": [
+        "AT",
+        "CH"
+      ],
+      "index": 1,
+      "remove": "CH",
+      "forecasts": [
+        {
+          "pair": "AT",
+          "equal": 1,
+          "partner": 2
+        },
+        {
+          "pair": "CH",
+          "equal": 4,
+          "partner": 3
+        }
+      ]
+    },
+    {
+      "slot": 11,
+      "arm": "H",
+      "world": {
+        "pos": {
+          "A": "h",
+          "B": "x",
+          "C": "d",
+          "D": "x",
+          "H": "h",
+          "K": "x",
+          "N": "x",
+          "T": "d"
+        },
+        "closed": "abcefgijo"
+      },
+      "seed": 5102,
+      "g": 3,
+      "source": 22,
+      "base": {
+        "pos": {
+          "A": "h",
+          "B": "x",
+          "C": "d",
+          "D": "x",
+          "H": "h",
+          "K": "x",
+          "N": "x",
+          "T": "d"
+        },
+        "closed": "abcefgijo"
+      },
+      "pairs": [
+        "AH",
+        "CT"
+      ],
+      "active": [
+        "AH",
+        "CT"
+      ],
+      "index": 1,
+      "remove": "CT",
+      "forecasts": [
+        {
+          "pair": "AH",
+          "equal": 4,
+          "partner": 3
+        },
+        {
+          "pair": "CT",
+          "equal": 1,
+          "partner": 2
+        }
+      ]
+    },
+    {
+      "slot": 12,
+      "arm": "H",
+      "world": {
+        "pos": {
+          "A": "d",
+          "B": "k",
+          "C": "x",
+          "D": "x",
+          "H": "k",
+          "K": "x",
+          "N": "x",
+          "T": "d"
+        },
+        "closed": "abcefghij"
+      },
+      "seed": 5103,
+      "g": 3,
+      "source": 41,
+      "base": {
+        "pos": {
+          "A": "d",
+          "B": "k",
+          "C": "x",
+          "D": "x",
+          "H": "k",
+          "K": "x",
+          "N": "x",
+          "T": "d"
+        },
+        "closed": "abcefghij"
+      },
+      "pairs": [
+        "AT",
+        "BH"
+      ],
+      "active": [
+        "AT",
+        "BH"
+      ],
+      "index": 0,
+      "remove": "AT",
+      "forecasts": [
+        {
+          "pair": "AT",
+          "equal": 1,
+          "partner": 2
+        },
+        {
+          "pair": "BH",
+          "equal": 4,
+          "partner": 3
+        }
+      ]
+    },
+    {
+      "slot": 13,
+      "arm": "H",
+      "world": {
+        "pos": {
+          "A": "j",
+          "B": "d",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "j",
+          "N": "d",
+          "T": "x"
+        },
+        "closed": "abcefghik"
+      },
+      "seed": 5101,
+      "g": 3,
+      "source": 39,
+      "base": {
+        "pos": {
+          "A": "j",
+          "B": "d",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "j",
+          "N": "d",
+          "T": "x"
+        },
+        "closed": "abcefghik"
+      },
+      "pairs": [
+        "AK",
+        "BN"
+      ],
+      "active": [
+        "AK",
+        "BN"
+      ],
+      "index": 0,
+      "remove": "AK",
+      "forecasts": [
+        {
+          "pair": "AK",
+          "equal": 3,
+          "partner": 4
+        },
+        {
+          "pair": "BN",
+          "equal": 2,
+          "partner": 1
+        }
+      ]
+    },
+    {
+      "slot": 14,
+      "arm": "Z",
+      "world": {
+        "pos": {
+          "A": "x",
+          "B": "x",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcdef"
+      },
+      "seed": 5101,
+      "g": 2,
+      "source": 26,
+      "base": {
+        "pos": {
+          "A": "g",
+          "B": "x",
+          "C": "h",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "h",
+          "T": "g"
+        },
+        "closed": "abcdef"
+      },
+      "pairs": [
+        "AT",
+        "CN"
+      ],
+      "active": [
+        "AT",
+        "CN"
+      ],
+      "index": 1,
+      "remove": "CN",
+      "forecasts": [
+        {
+          "pair": "AT",
+          "equal": 1,
+          "partner": 4
+        },
+        {
+          "pair": "CN",
+          "equal": 2,
+          "partner": 3
+        }
+      ]
+    },
+    {
+      "slot": 15,
+      "arm": "Z",
+      "world": {
+        "pos": {
+          "A": "x",
+          "B": "x",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcdef"
+      },
+      "seed": 5104,
+      "g": 2,
+      "source": 38,
+      "base": {
+        "pos": {
+          "A": "h",
+          "B": "g",
+          "C": "x",
+          "D": "x",
+          "H": "g",
+          "K": "h",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcdef"
+      },
+      "pairs": [
+        "AK",
+        "BH"
+      ],
+      "active": [
+        "AK",
+        "BH"
+      ],
+      "index": 0,
+      "remove": "AK",
+      "forecasts": [
+        {
+          "pair": "AK",
+          "equal": 3,
+          "partner": 2
+        },
+        {
+          "pair": "BH",
+          "equal": 4,
+          "partner": 1
+        }
+      ]
+    },
+    {
+      "slot": 16,
+      "arm": "Z",
+      "world": {
+        "pos": {
+          "A": "x",
+          "B": "x",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcdef"
+      },
+      "seed": 5102,
+      "g": 2,
+      "source": 45,
+      "base": {
+        "pos": {
+          "A": "h",
+          "B": "g",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "h",
+          "T": "g"
+        },
+        "closed": "abcdef"
+      },
+      "pairs": [
+        "AN",
+        "BT"
+      ],
+      "active": [
+        "AN",
+        "BT"
+      ],
+      "index": 1,
+      "remove": "BT",
+      "forecasts": [
+        {
+          "pair": "AN",
+          "equal": 2,
+          "partner": 3
+        },
+        {
+          "pair": "BT",
+          "equal": 1,
+          "partner": 4
+        }
+      ]
+    },
+    {
+      "slot": 17,
+      "arm": "Z",
+      "world": {
+        "pos": {
+          "A": "x",
+          "B": "x",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcefghij"
+      },
+      "seed": 5103,
+      "g": 3,
+      "source": 41,
+      "base": {
+        "pos": {
+          "A": "d",
+          "B": "k",
+          "C": "x",
+          "D": "x",
+          "H": "k",
+          "K": "x",
+          "N": "x",
+          "T": "d"
+        },
+        "closed": "abcefghij"
+      },
+      "pairs": [
+        "AT",
+        "BH"
+      ],
+      "active": [
+        "AT",
+        "BH"
+      ],
+      "index": 0,
+      "remove": "AT",
+      "forecasts": [
+        {
+          "pair": "AT",
+          "equal": 1,
+          "partner": 2
+        },
+        {
+          "pair": "BH",
+          "equal": 4,
+          "partner": 3
+        }
+      ]
+    },
+    {
+      "slot": 18,
+      "arm": "D",
+      "world": {
+        "pos": {
+          "A": "g",
+          "B": "x",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "x",
+          "T": "g"
+        },
+        "closed": "abcdef"
+      },
+      "seed": 5101,
+      "g": 2,
+      "source": 26,
+      "base": {
+        "pos": {
+          "A": "g",
+          "B": "x",
+          "C": "h",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "h",
+          "T": "g"
+        },
+        "closed": "abcdef"
+      },
+      "pairs": [
+        "AT",
+        "CN"
+      ],
+      "active": [
+        "AT",
+        "CN"
+      ],
+      "index": 1,
+      "remove": "CN",
+      "forecasts": [
+        {
+          "pair": "AT",
+          "equal": 1,
+          "partner": 4
+        },
+        {
+          "pair": "CN",
+          "equal": 2,
+          "partner": 3
+        }
+      ]
+    },
+    {
+      "slot": 19,
+      "arm": "D",
+      "world": {
+        "pos": {
+          "A": "x",
+          "B": "g",
+          "C": "x",
+          "D": "x",
+          "H": "g",
+          "K": "x",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcdef"
+      },
+      "seed": 5104,
+      "g": 2,
+      "source": 38,
+      "base": {
+        "pos": {
+          "A": "h",
+          "B": "g",
+          "C": "x",
+          "D": "x",
+          "H": "g",
+          "K": "h",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcdef"
+      },
+      "pairs": [
+        "AK",
+        "BH"
+      ],
+      "active": [
+        "AK",
+        "BH"
+      ],
+      "index": 0,
+      "remove": "AK",
+      "forecasts": [
+        {
+          "pair": "AK",
+          "equal": 3,
+          "partner": 2
+        },
+        {
+          "pair": "BH",
+          "equal": 4,
+          "partner": 1
+        }
+      ]
+    },
+    {
+      "slot": 20,
+      "arm": "D",
+      "world": {
+        "pos": {
+          "A": "x",
+          "B": "d",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "d",
+          "T": "x"
+        },
+        "closed": "abcefghik"
+      },
+      "seed": 5101,
+      "g": 3,
+      "source": 39,
+      "base": {
+        "pos": {
+          "A": "j",
+          "B": "d",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "j",
+          "N": "d",
+          "T": "x"
+        },
+        "closed": "abcefghik"
+      },
+      "pairs": [
+        "AK",
+        "BN"
+      ],
+      "active": [
+        "AK",
+        "BN"
+      ],
+      "index": 0,
+      "remove": "AK",
+      "forecasts": [
+        {
+          "pair": "AK",
+          "equal": 3,
+          "partner": 4
+        },
+        {
+          "pair": "BN",
+          "equal": 2,
+          "partner": 1
+        }
+      ]
+    },
+    {
+      "slot": 21,
+      "arm": "D",
+      "world": {
+        "pos": {
+          "A": "x",
+          "B": "k",
+          "C": "x",
+          "D": "x",
+          "H": "k",
+          "K": "x",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcefghij"
+      },
+      "seed": 5103,
+      "g": 3,
+      "source": 41,
+      "base": {
+        "pos": {
+          "A": "d",
+          "B": "k",
+          "C": "x",
+          "D": "x",
+          "H": "k",
+          "K": "x",
+          "N": "x",
+          "T": "d"
+        },
+        "closed": "abcefghij"
+      },
+      "pairs": [
+        "AT",
+        "BH"
+      ],
+      "active": [
+        "AT",
+        "BH"
+      ],
+      "index": 0,
+      "remove": "AT",
+      "forecasts": [
+        {
+          "pair": "AT",
+          "equal": 1,
+          "partner": 2
+        },
+        {
+          "pair": "BH",
+          "equal": 4,
+          "partner": 3
+        }
+      ]
+    },
+    {
+      "slot": 22,
+      "arm": "H",
+      "world": {
+        "pos": {
+          "A": "g",
+          "B": "x",
+          "C": "h",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "h",
+          "T": "g"
+        },
+        "closed": "abcdef"
+      },
+      "seed": 5101,
+      "g": 2,
+      "source": 26,
+      "base": {
+        "pos": {
+          "A": "g",
+          "B": "x",
+          "C": "h",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "h",
+          "T": "g"
+        },
+        "closed": "abcdef"
+      },
+      "pairs": [
+        "AT",
+        "CN"
+      ],
+      "active": [
+        "AT",
+        "CN"
+      ],
+      "index": 1,
+      "remove": "CN",
+      "forecasts": [
+        {
+          "pair": "AT",
+          "equal": 1,
+          "partner": 4
+        },
+        {
+          "pair": "CN",
+          "equal": 2,
+          "partner": 3
+        }
+      ]
+    },
+    {
+      "slot": 23,
+      "arm": "Z",
+      "world": {
+        "pos": {
+          "A": "x",
+          "B": "x",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "x",
+          "T": "x"
+        },
+        "closed": "abcefghik"
+      },
+      "seed": 5101,
+      "g": 3,
+      "source": 39,
+      "base": {
+        "pos": {
+          "A": "j",
+          "B": "d",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "j",
+          "N": "d",
+          "T": "x"
+        },
+        "closed": "abcefghik"
+      },
+      "pairs": [
+        "AK",
+        "BN"
+      ],
+      "active": [
+        "AK",
+        "BN"
+      ],
+      "index": 0,
+      "remove": "AK",
+      "forecasts": [
+        {
+          "pair": "AK",
+          "equal": 3,
+          "partner": 4
+        },
+        {
+          "pair": "BN",
+          "equal": 2,
+          "partner": 1
+        }
+      ]
+    },
+    {
+      "slot": 24,
+      "arm": "D",
+      "world": {
+        "pos": {
+          "A": "h",
+          "B": "x",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "h",
+          "T": "x"
+        },
+        "closed": "abcdef"
+      },
+      "seed": 5102,
+      "g": 2,
+      "source": 45,
+      "base": {
+        "pos": {
+          "A": "h",
+          "B": "g",
+          "C": "x",
+          "D": "x",
+          "H": "x",
+          "K": "x",
+          "N": "h",
+          "T": "g"
+        },
+        "closed": "abcdef"
+      },
+      "pairs": [
+        "AN",
+        "BT"
+      ],
+      "active": [
+        "AN",
+        "BT"
+      ],
+      "index": 1,
+      "remove": "BT",
+      "forecasts": [
+        {
+          "pair": "AN",
+          "equal": 2,
+          "partner": 3
+        },
+        {
+          "pair": "BT",
+          "equal": 1,
+          "partner": 4
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "slot": 1,
+      "answer": "BACD",
+      "all_correct": [
+        "AN",
+        "DH",
+        "AT",
+        "BT",
+        "CH",
+        "CK"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 2,
+      "answer": "BACD",
+      "all_correct": [
+        "AN",
+        "DH",
+        "AT",
+        "BT",
+        "CH",
+        "CK"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 3,
+      "answer": "DCAB",
+      "all_correct": [
+        "DT",
+        "BT",
+        "AK",
+        "AN",
+        "BH",
+        "CN"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 4,
+      "answer": "CABD",
+      "all_correct": [
+        "CT",
+        "CH",
+        "BK",
+        "AK",
+        "DH",
+        "AN"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 5,
+      "answer": "BACD",
+      "all_correct": [
+        "BT",
+        "BH",
+        "CK",
+        "AK",
+        "DH",
+        "AN"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 6,
+      "answer": "DCAB",
+      "all_correct": [
+        "CN",
+        "BH",
+        "CT",
+        "DT",
+        "AH",
+        "AK"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 7,
+      "answer": "CABD",
+      "all_correct": [
+        "CT",
+        "CH",
+        "BK",
+        "AK",
+        "DH",
+        "AN"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 8,
+      "answer": "CABD",
+      "all_correct": [
+        "CT",
+        "CH",
+        "BK",
+        "AK",
+        "DH",
+        "AN"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 9,
+      "answer": "DCAB",
+      "all_correct": [
+        "CN",
+        "BH",
+        "CT",
+        "DT",
+        "AH",
+        "AK"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 10,
+      "answer": "BACD",
+      "all_correct": [
+        "AN",
+        "DH",
+        "AT",
+        "BT",
+        "CH",
+        "CK"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 11,
+      "answer": "DCAB",
+      "all_correct": [
+        "CN",
+        "BH",
+        "CT",
+        "DT",
+        "AH",
+        "AK"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 12,
+      "answer": "CABD",
+      "all_correct": [
+        "AN",
+        "DH",
+        "AT",
+        "CT",
+        "BH",
+        "BK"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 13,
+      "answer": "BDCA",
+      "all_correct": [
+        "DN",
+        "AH",
+        "BN",
+        "BT",
+        "AK",
+        "CK"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 14,
+      "answer": "BDCA",
+      "all_correct": [
+        "BT",
+        "AT",
+        "CK",
+        "CN",
+        "AH",
+        "DN"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 15,
+      "answer": "BACD",
+      "all_correct": [
+        "BT",
+        "BH",
+        "CK",
+        "AK",
+        "DH",
+        "AN"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 16,
+      "answer": "DCAB",
+      "all_correct": [
+        "DT",
+        "BT",
+        "AK",
+        "AN",
+        "BH",
+        "CN"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 17,
+      "answer": "CABD",
+      "all_correct": [
+        "AN",
+        "DH",
+        "AT",
+        "CT",
+        "BH",
+        "BK"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 18,
+      "answer": "BDCA",
+      "all_correct": [
+        "BT",
+        "AT",
+        "CK",
+        "CN",
+        "AH",
+        "DN"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 19,
+      "answer": "BACD",
+      "all_correct": [
+        "BT",
+        "BH",
+        "CK",
+        "AK",
+        "DH",
+        "AN"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 20,
+      "answer": "BDCA",
+      "all_correct": [
+        "DN",
+        "AH",
+        "BN",
+        "BT",
+        "AK",
+        "CK"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 21,
+      "answer": "CABD",
+      "all_correct": [
+        "AN",
+        "DH",
+        "AT",
+        "CT",
+        "BH",
+        "BK"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 22,
+      "answer": "BDCA",
+      "all_correct": [
+        "BT",
+        "AT",
+        "CK",
+        "CN",
+        "AH",
+        "DN"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 23,
+      "answer": "BDCA",
+      "all_correct": [
+        "DN",
+        "AH",
+        "BN",
+        "BT",
+        "AK",
+        "CK"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "slot": 24,
+      "answer": "DCAB",
+      "all_correct": [
+        "DT",
+        "BT",
+        "AK",
+        "AN",
+        "BH",
+        "CN"
+      ],
+      "histogram": [
+        9,
+        8,
+        6,
+        0,
+        1
+      ]
+    }
+  ]
+}
