@@ -42,3 +42,15 @@
 |28–30|X、他、他|3|2|3|18|0|
 |31–33|他、C、C|3|3|3|15|0|
 |34–36|空、他、他|3|3|3|17|0|
+
+## 结案
+
+[报告](REPORT.md) · [事后问题](AFTER.md) · [反事实结果](alternatives.json) · [损坏测试](damage.py)
+
+按顺序运行三条命令，第一条要求 36 席齐备。前十二席的原始来源嵌在 source 下，分母只计本次新开的 36 席。
+
+```sh
+python3.14 -B wake/fourth/rows/replay.py
+python3.14 -B wake/fourth/rows/alternatives.py
+python3.14 -B wake/fourth/rows/damage.py
+```
