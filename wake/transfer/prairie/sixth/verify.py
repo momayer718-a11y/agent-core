@@ -11,6 +11,8 @@ import areas
 import audit
 import bounds
 import motion
+import figure
+import xml.etree.ElementTree as ET
 from integral import integrate, branch
 
 BASE = Path(__file__).resolve().parent
@@ -145,6 +147,15 @@ def gate():
         print(name, 'errors', fails, 'SF by cycle (0 missed)', delays)
 
 
+def reorder():
+    # Post-hoc observation, separate from the frozen gate scores.
+    for word, milligap in [(B, -12), (B[:3]+(-63, -76, -62), 47)]:
+        tops = {False: [], True: []}
+        for kind, fs in grid(80):
+            tops[kind == 'SF'].append(max(r[2] for r in calculate(word, fs)))
+        assert round(1000*(min(tops[True])-max(tops[False]))) == milligap
+
+
 def samples():
     for tag, fs in grid(40):
         rows = calculate((64, -64), fs)
@@ -177,10 +188,13 @@ def main():
     assert compare('bounds', bounds.evidence(),
                    'proof case test deg_x deg_y leaves depth least_scaled') == 109
     edges()
+    reorder()
     print('distinct unsigned traces', lobes.cache_info().currsize)
     tests, leaves = audit.audit()
     assert tests == 145
     print('independent interpolation', tests, 'claims', leaves, 'positive boxes')
+    svg = (BASE/'paths.svg').read_text()
+    assert svg == figure.render() and ET.fromstring(svg).tag.endswith('}svg')
     print('OK')
 
 
