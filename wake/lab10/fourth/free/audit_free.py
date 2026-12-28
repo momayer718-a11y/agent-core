@@ -81,3 +81,37 @@ def verify_partial():
     by_station(starts)
     count=verify_seats(starts,rows,results)
     return count, [minimum(o) for o in starts]
+
+
+def assess():
+    count,mins=verify_partial()
+    check(count==48,'unfinished')
+    groups={}
+    openings=read('openings.jsonl')
+    rows=read('moves.jsonl')
+    full=Counter()
+    for o,row in zip(openings,rows,strict=True):
+        s,g,a=o['seed'],o['g'],o['arm']
+        calls=row['calls']
+        check(calls[0]==['open'] and row['returned'] and row['sealed'],'return')
+        old,new=o['old'],o['newer']
+        rush=next(c[1:] for c in calls if c[0]=='rush')
+        old_pos=ORDER[g][0].index(SIZES[old[1]])
+        new_pos=ORDER[g][0].index(SIZES[new[1]])
+        groups.setdefault((s,g),{})[a]=(rush[old_pos]==old[0],
+             rush[new_pos]==new[0],rush[old_pos]==new[0])
+        truth=dict(zip('ABCD',Random(s).sample([2,4,7,11],4)))
+        pos=o['world']['pos'].copy()
+        for cmd in calls:
+            if cmd[0]=='put':
+                pos.update(zip(cmd[1::2],cmd[2::2]))
+        full[a]+=int(len(geometry(g,pos,truth,False)[0])==4)
+    joint=sum(d['K'][0] and d['R'][1] for d in groups.values())
+    x=sum(d['X'][2] for d in groups.values())
+    z=sum(d['Z'][2] for d in groups.values())
+    return (joint,x,z,full['R']-full['L'],full['Z']-full['B']),mins
+
+
+if __name__=='__main__':
+    result,mins=assess()
+    print('K+R, X, Z, R-L, Z-B',result,'cost floors',dict(Counter(mins)))
