@@ -19,3 +19,6 @@
 {"slot":19,"first":"O","both_tried":false,"total":45,"end":[20,13],"frozen":{"path":"OOO","cost":[16,16,16],"total":48,"states":[[20,16],[20,16],[20,16],[20,16]]},"saved_vs_frozen":3,"loss":0}
 {"slot":20,"first":"O","both_tried":false,"total":51,"end":[21,15],"frozen":{"path":"OOO","cost":[18,18,18],"total":54,"states":[[21,18],[21,18],[21,18],[21,18]]},"saved_vs_frozen":3,"loss":0}
 {"slot":21,"first":"O","both_tried":false,"total":51,"end":[20,15],"frozen":{"path":"OOO","cost":[18,18,18],"total":54,"states":[[20,18],[20,18],[20,18],[20,18]]},"saved_vs_frozen":3,"loss":0}
+{"slot":22,"first":"O","both_tried":false,"total":51,"end":[21,15],"frozen":{"path":"OOO","cost":[18,18,18],"total":54,"states":[[21,18],[21,18],[21,18],[21,18]]},"saved_vs_frozen":3,"loss":0}
+{"slot":23,"first":"O","both_tried":false,"total":51,"end":[23,15],"frozen":{"path":"OOO","cost":[18,18,18],"total":54,"states":[[23,18],[23,18],[23,18],[23,18]]},"saved_vs_frozen":3,"loss":0}
+{"slot":24,"first":"O","both_tried":false,"total":45,"end":[20,13],"frozen":{"path":"OOO","cost":[16,16,16],"total":48,"states":[[20,16],[20,16],[20,16],[20,16]]},"saved_vs_frozen":3,"loss":0}

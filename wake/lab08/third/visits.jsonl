@@ -19,3 +19,6 @@
 {"slot":19,"seed":8302,"arm":"C","generation":2,"source":1,"route":"西西西","path":"OOO","start":[20,16],"cost":[16,15,14],"both":[[20,15],[20,14],[20,13]],"commands":4,"denied":[]}
 {"slot":20,"seed":8303,"arm":"F","generation":2,"source":9,"route":"东东东","path":"OOO","start":[21,18],"cost":[18,17,16],"both":[[21,17],[21,16],[21,15]],"commands":4,"denied":[]}
 {"slot":21,"seed":8301,"arm":"N","generation":2,"source":8,"route":"西西西","path":"OOO","start":[20,18],"cost":[18,17,16],"both":[[20,17],[20,16],[20,15]],"commands":4,"denied":[]}
+{"slot":22,"seed":8303,"arm":"C","generation":2,"source":6,"route":"东东东","path":"OOO","start":[21,18],"cost":[18,17,16],"both":[[21,17],[21,16],[21,15]],"commands":4,"denied":[]}
+{"slot":23,"seed":8304,"arm":"F","generation":2,"source":11,"route":"东东东","path":"OOO","start":[23,18],"cost":[18,17,16],"both":[[23,17],[23,16],[23,15]],"commands":4,"denied":[]}
+{"slot":24,"seed":8302,"arm":"N","generation":2,"source":12,"route":"西西西","path":"OOO","start":[20,16],"cost":[16,15,14],"both":[[20,15],[20,14],[20,13]],"commands":4,"denied":[]}
