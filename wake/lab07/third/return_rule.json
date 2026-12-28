@@ -1,0 +1,2170 @@
+{
+  "counts": {
+    "O": {
+      "n": 4,
+      "reserve": 0,
+      "first_drop": 4,
+      "erased": 0,
+      "reserve_changes_on_clear": 0
+    },
+    "middle": {
+      "n": 12,
+      "reserve": 11,
+      "first_drop": 0,
+      "erased": 10,
+      "reserve_changes_on_clear": 2
+    },
+    "third": {
+      "n": 8,
+      "reserve": 8,
+      "first_drop": 0,
+      "erased": 7,
+      "reserve_changes_on_clear": 1
+    }
+  },
+  "records": [
+    {
+      "slot": 1,
+      "stage": "O",
+      "reserve": {
+        "path": [
+          1,
+          1
+        ],
+        "harvest": 22,
+        "decision": 3,
+        "kind": "stop"
+      },
+      "first_drop": {
+        "path": [
+          1,
+          1,
+          1
+        ],
+        "harvest": 26,
+        "decision": null,
+        "kind": "same"
+      },
+      "erased": {
+        "path": [
+          1,
+          1
+        ],
+        "harvest": 22,
+        "decision": 3,
+        "kind": "stop"
+      }
+    },
+    {
+      "slot": 2,
+      "stage": "O",
+      "reserve": {
+        "path": [
+          -1,
+          -1
+        ],
+        "harvest": 20,
+        "decision": 3,
+        "kind": "stop"
+      },
+      "first_drop": {
+        "path": [
+          -1,
+          -1,
+          -1
+        ],
+        "harvest": 21,
+        "decision": null,
+        "kind": "same"
+      },
+      "erased": {
+        "path": [
+          -1,
+          -1
+        ],
+        "harvest": 20,
+        "decision": 3,
+        "kind": "stop"
+      }
+    },
+    {
+      "slot": 3,
+      "stage": "O",
+      "reserve": {
+        "path": [
+          -1,
+          -1
+        ],
+        "harvest": 22,
+        "decision": 3,
+        "kind": "stop"
+      },
+      "first_drop": {
+        "path": [
+          -1,
+          -1,
+          -1
+        ],
+        "harvest": 26,
+        "decision": null,
+        "kind": "same"
+      },
+      "erased": {
+        "path": [
+          -1,
+          -1
+        ],
+        "harvest": 22,
+        "decision": 3,
+        "kind": "stop"
+      }
+    },
+    {
+      "slot": 4,
+      "stage": "O",
+      "reserve": {
+        "path": [
+          1,
+          1
+        ],
+        "harvest": 18,
+        "decision": 3,
+        "kind": "stop"
+      },
+      "first_drop": {
+        "path": [
+          1,
+          1,
+          1
+        ],
+        "harvest": 21,
+        "decision": null,
+        "kind": "same"
+      },
+      "erased": {
+        "path": [
+          1,
+          1
+        ],
+        "harvest": 18,
+        "decision": 3,
+        "kind": "stop"
+      }
+    },
+    {
+      "slot": 5,
+      "stage": "middle",
+      "reserve": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "harvest": 37,
+        "decision": 7,
+        "kind": "opposite"
+      },
+      "first_drop": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 37,
+        "decision": 5,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": 8,
+        "kind": "opposite"
+      }
+    },
+    {
+      "slot": 6,
+      "stage": "middle",
+      "reserve": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": 7,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": null,
+        "kind": "same"
+      }
+    },
+    {
+      "slot": 7,
+      "stage": "middle",
+      "reserve": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": 7,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": null,
+        "kind": "same"
+      }
+    },
+    {
+      "slot": 8,
+      "stage": "middle",
+      "reserve": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 32,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 32,
+        "decision": 8,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 32,
+        "decision": null,
+        "kind": "same"
+      }
+    },
+    {
+      "slot": 9,
+      "stage": "middle",
+      "reserve": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 32,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 32,
+        "decision": 8,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 32,
+        "decision": null,
+        "kind": "same"
+      }
+    },
+    {
+      "slot": 10,
+      "stage": "middle",
+      "reserve": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 32,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 32,
+        "decision": 5,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 32,
+        "decision": null,
+        "kind": "same"
+      }
+    },
+    {
+      "slot": 11,
+      "stage": "middle",
+      "reserve": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 31,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 31,
+        "decision": 7,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 31,
+        "decision": null,
+        "kind": "same"
+      }
+    },
+    {
+      "slot": 12,
+      "stage": "middle",
+      "reserve": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "harvest": 37,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 37,
+        "decision": 5,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 31,
+        "decision": 7,
+        "kind": "opposite"
+      }
+    },
+    {
+      "slot": 13,
+      "stage": "middle",
+      "reserve": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 31,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 31,
+        "decision": 7,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 31,
+        "decision": null,
+        "kind": "same"
+      }
+    },
+    {
+      "slot": 14,
+      "stage": "middle",
+      "reserve": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": 8,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": null,
+        "kind": "same"
+      }
+    },
+    {
+      "slot": 15,
+      "stage": "middle",
+      "reserve": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 32,
+        "decision": 5,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": null,
+        "kind": "same"
+      }
+    },
+    {
+      "slot": 16,
+      "stage": "middle",
+      "reserve": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": 8,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": null,
+        "kind": "same"
+      }
+    },
+    {
+      "slot": 17,
+      "stage": "third",
+      "reserve": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 49,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 49,
+        "decision": 8,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": 8,
+        "kind": "opposite"
+      }
+    },
+    {
+      "slot": 18,
+      "stage": "third",
+      "reserve": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 53,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 53,
+        "decision": 7,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": null,
+        "kind": "same"
+      }
+    },
+    {
+      "slot": 19,
+      "stage": "third",
+      "reserve": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 52,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 52,
+        "decision": 8,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 32,
+        "decision": null,
+        "kind": "same"
+      }
+    },
+    {
+      "slot": 20,
+      "stage": "third",
+      "reserve": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 52,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 52,
+        "decision": 8,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 32,
+        "decision": null,
+        "kind": "same"
+      }
+    },
+    {
+      "slot": 21,
+      "stage": "third",
+      "reserve": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 51,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 51,
+        "decision": 7,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 31,
+        "decision": null,
+        "kind": "same"
+      }
+    },
+    {
+      "slot": 22,
+      "stage": "third",
+      "reserve": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 51,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 51,
+        "decision": 7,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 31,
+        "decision": null,
+        "kind": "same"
+      }
+    },
+    {
+      "slot": 23,
+      "stage": "third",
+      "reserve": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 53,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 53,
+        "decision": 8,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": null,
+        "kind": "same"
+      }
+    },
+    {
+      "slot": 24,
+      "stage": "third",
+      "reserve": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 53,
+        "decision": null,
+        "kind": "same"
+      },
+      "first_drop": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 53,
+        "decision": 8,
+        "kind": "opposite"
+      },
+      "erased": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33,
+        "decision": null,
+        "kind": "same"
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "seed": 307,
+      "budget": 8,
+      "T": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 49
+      },
+      "C": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 53
+      },
+      "cleared": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 33
+      },
+      "decision": 7,
+      "kind": "opposite"
+    },
+    {
+      "seed": 307,
+      "budget": 9,
+      "T": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 49
+      },
+      "C": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 53
+      },
+      "cleared": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33
+      },
+      "decision": 9,
+      "kind": "stop"
+    },
+    {
+      "seed": 307,
+      "budget": 10,
+      "T": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 49
+      },
+      "C": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 53
+      },
+      "cleared": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33
+      },
+      "decision": 8,
+      "kind": "opposite"
+    },
+    {
+      "seed": 307,
+      "budget": 11,
+      "T": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 49
+      },
+      "C": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "harvest": 53
+      },
+      "cleared": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "harvest": 33
+      },
+      "decision": 11,
+      "kind": "stop"
+    },
+    {
+      "seed": 307,
+      "budget": 12,
+      "T": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "harvest": 49
+      },
+      "C": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "harvest": 53
+      },
+      "cleared": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "harvest": 33
+      },
+      "decision": 9,
+      "kind": "opposite"
+    },
+    {
+      "seed": 419,
+      "budget": 8,
+      "T": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 52
+      },
+      "C": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 52
+      },
+      "cleared": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 32
+      },
+      "decision": null,
+      "kind": "same"
+    },
+    {
+      "seed": 419,
+      "budget": 9,
+      "T": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 52
+      },
+      "C": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 52
+      },
+      "cleared": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 32
+      },
+      "decision": null,
+      "kind": "same"
+    },
+    {
+      "seed": 419,
+      "budget": 10,
+      "T": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 52
+      },
+      "C": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 52
+      },
+      "cleared": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 32
+      },
+      "decision": null,
+      "kind": "same"
+    },
+    {
+      "seed": 419,
+      "budget": 11,
+      "T": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 52
+      },
+      "C": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 52
+      },
+      "cleared": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 32
+      },
+      "decision": null,
+      "kind": "same"
+    },
+    {
+      "seed": 419,
+      "budget": 12,
+      "T": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "harvest": 52
+      },
+      "C": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "harvest": 52
+      },
+      "cleared": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "harvest": 32
+      },
+      "decision": null,
+      "kind": "same"
+    },
+    {
+      "seed": 523,
+      "budget": 8,
+      "T": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 51
+      },
+      "C": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 51
+      },
+      "cleared": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "harvest": 31
+      },
+      "decision": null,
+      "kind": "same"
+    },
+    {
+      "seed": 523,
+      "budget": 9,
+      "T": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 51
+      },
+      "C": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 51
+      },
+      "cleared": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 31
+      },
+      "decision": null,
+      "kind": "same"
+    },
+    {
+      "seed": 523,
+      "budget": 10,
+      "T": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 51
+      },
+      "C": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 51
+      },
+      "cleared": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "harvest": 31
+      },
+      "decision": null,
+      "kind": "same"
+    },
+    {
+      "seed": 523,
+      "budget": 11,
+      "T": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "harvest": 51
+      },
+      "C": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "harvest": 51
+      },
+      "cleared": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "harvest": 31
+      },
+      "decision": null,
+      "kind": "same"
+    },
+    {
+      "seed": 523,
+      "budget": 12,
+      "T": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "harvest": 51
+      },
+      "C": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "harvest": 51
+      },
+      "cleared": {
+        "path": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "harvest": 31
+      },
+      "decision": null,
+      "kind": "same"
+    },
+    {
+      "seed": 631,
+      "budget": 8,
+      "T": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 53
+      },
+      "C": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 53
+      },
+      "cleared": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 33
+      },
+      "decision": null,
+      "kind": "same"
+    },
+    {
+      "seed": 631,
+      "budget": 9,
+      "T": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 53
+      },
+      "C": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 53
+      },
+      "cleared": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "harvest": 33
+      },
+      "decision": null,
+      "kind": "same"
+    },
+    {
+      "seed": 631,
+      "budget": 10,
+      "T": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 53
+      },
+      "C": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 53
+      },
+      "cleared": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33
+      },
+      "decision": null,
+      "kind": "same"
+    },
+    {
+      "seed": 631,
+      "budget": 11,
+      "T": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 53
+      },
+      "C": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 53
+      },
+      "cleared": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "harvest": 33
+      },
+      "decision": null,
+      "kind": "same"
+    },
+    {
+      "seed": 631,
+      "budget": 12,
+      "T": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "harvest": 53
+      },
+      "C": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "harvest": 53
+      },
+      "cleared": {
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "harvest": 33
+      },
+      "decision": null,
+      "kind": "same"
+    }
+  ]
+}
