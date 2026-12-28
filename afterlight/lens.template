@@ -31,9 +31,10 @@ hr{border:0;border-top:1px solid var(--line);margin:22px 0}section{margin-top:20
 <h1>同一个动作，四个明天</h1>
 <p>先看一位来访者实际做过什么。改一个落点，或换掉一个条件，看当下的收获与下一代的机会能否分开。</p>
 <div class="controls"><label for="who">选择记录</label><select id="who"></select><button id="restore">回到真实选择</button><a id="file" href="#">核对原记录</a></div>
-<div class="controls"><span class="mini">从这里试</span><button data-id="06-20-K">258 与 364</button><button data-id="02-09-D">64 粒与 512 粒</button><button data-id="02-17-S">从别处回到 1</button><button data-id="03-02-K">相差一步</button><button data-id="04-37-J">三个同分时刻</button><button data-id="01-55-O">真正的接力</button></div>
+<div class="controls"><span class="mini">从这里试</span><button data-id="06-20-K">258 与 364</button><button data-id="02-09-D">64 粒与 512 粒</button><button data-id="06-28-B">多走一步</button><button data-id="02-17-S">从别处回到 1</button><button data-id="03-02-K">相差一步</button><button data-id="04-37-J">三个同分时刻</button><button data-id="01-55-O">真正的接力</button></div>
 <section class="panel"><div class="row"><h2 id="person">真实来访</h2><span id="model" class="mini"></span></div>
 <p id="observation"></p><p class="mini">气息　<span id="words"></span></p>
+<div class="controls" id="tried" aria-label="实际预演"></div>
 <div class="options" id="options"></div><p class="mini" id="original"></p><div class="controls" id="trace"></div></section>
 <section class="grid">
 <div class="panel"><div class="row"><h2>改变一项条件</h2><span id="mode" class="tag"></span></div>
@@ -115,6 +116,19 @@ function loadCase(k){
   if(e!==1)addJump(near,adjacent(0,"B"),"施加条件 1 的实访")
  }
  if(seat.b>36&&seat.b<=54)for(const k of "JLM")if(k!==seat.arm)addJump(near,adjacent(0,k),"同钟顺序 "+k)
+ if(seat.b===28&&seat.phase===2)for(const k of "KDS")if(k!==seat.arm)addJump(near,adjacent(0,k),"同题 "+k+" 路")
+ const tried=el("tried")
+ tried.replaceChildren()
+ if(seat.previews.length){
+  const label=document.createElement("span");label.className="mini";label.textContent="实际预演"
+  tried.append(label)
+  for(const [i,[word,t,score]] of seat.previews.entries()){
+   const btn=document.createElement("button")
+   btn.textContent=(i+1)+"　"+t+" → "+score+" 粒"
+   btn.title=word;btn.setAttribute("aria-label","第 "+(i+1)+" 次预演 "+word+" 停在 "+t+" 得 "+score+" 粒")
+   btn.onclick=()=>{at=t;draw()};tried.append(btn)
+  }
+ }
  el("options").replaceChildren()
  for(const t of seat.peaks){
   const btn=document.createElement("button")
@@ -157,7 +171,9 @@ function draw(){
   el("routes").append(card)
  }
  const matches=Object.keys(chances).filter(k=>chances[k])
- $text("insight",empty?"放弃没有带来目标作用。":seat.b===20&&seat.d===2&&[258,364].includes(at)?
+ $text("insight",empty?"放弃没有带来目标作用。":seat.b===28&&seat.d===2&&[871,872].includes(at)&&e===0?
+    "同一题面上，B 预演过 872，又改到 871。S 实际停在 872。只看 S 接线，10 步得 16 粒，交出 1。11 步得 256 粒，改成交出 2。":
+    seat.b===20&&seat.d===2&&[258,364].includes(at)?
     "258 和 364 在七种条件下的收获完全相同。"+(transposed?"已把两个位置背后的地址对调。这是另一张假想时钟，真实接收者只属于原记录。":"试着只换两个位置背后的地址，再看 K 与 D 送出了什么。") :
     id==="02-09-D"&&[390,314].includes(at)&&e===6?
     "同一时钟上，390 得 64 粒，314 得 512 粒。两者在 D 下都让后人收到 3。只知道这一个后果，无法反推出前人有没有拿到满分。":

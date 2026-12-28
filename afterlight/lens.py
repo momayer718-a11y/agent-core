@@ -26,7 +26,8 @@ def data(h):
         file=('relay/visits' if b>54 else 'prism/visits' if b>36 else 'first' if b<=18 else 'second')+'/'+key+'.md'
         records[key]=dict(b=b,d=d,phase=w.phase(g),arm=c['task'],e=c['incident'],word=r['info']['end'],
                           t=t[0] if t else None,received=actual,model=c['model'],peaks=ids,
-                          score=r['answer']['score'],file=file)
+                          score=r['answer']['score'],file=file,
+                          previews=[[v['expr'],v['parts'][0],v['score']] for v in r['tests']])
     return dict(clocks=clocks,routes=shifts,profiles=w.ROWS,records=records)
 
 
