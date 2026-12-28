@@ -20,6 +20,9 @@ def read_evidence(a,material):
     pub=evidence['publication']
     timed=evidence['cumulative']
     n=material['visits']
+    launch=json.loads((w.HERE/f'allocation{a}.json').read_text())
+    require(launch['models']==material['models'] and launch['fresh']==launch['medium']==n and
+            launch['ordered'] and launch['individual_prompt_text_checked'] is False,'wrong launch summary')
     require(evidence['group']==a and r['complete'] and r['double_read'] and not r['scope_exceptions']
             and 1<=host['peak']<=3 and r['model_counts']==material['models'] and
             r['visits_without_extra_tools']==act['visits']==host['started']==host['returned']==n,
@@ -79,12 +82,14 @@ def check(upto=4,git=False):
         data['relay']=dict(comparison=r['eligible']['twice'],passes=r['prediction'])
     if git:
         n=2 if upto>=2 else 1
-        history_data=history.verify(n)
+        # A reader may ask for the first group while later arrivals are already present.
+        later=any((w.HERE/'second').glob('0*.md'))
+        history_data=history.verify(2 if later else n,strict=n==2 or not later)
         if upto>=3:
             extra=ph.verify()[1]+(rh.verify()[1] if upto==4 else [])
         else:
             extra=[]
-        data['separate_commits']=sum(map(len,history_data.values()))+len(extra)
+        data['separate_commits']=sum(len(history_data[i]) for i in range(1,n+1))+len(extra)
         require(data['separate_commits']==total['closed'],'missing public commit')
     return dict(instrument=design,local_summary_checked=dict(total),**data)
 

@@ -3,7 +3,7 @@ from pathlib import Path
 from loam.station import read
 from .surface import require
 from . import review,history,publication,timing,world as w,audit
-from .relay import history as rh,publication as rp,timing as rt,audit as ra
+from .relay import history as rh,publication as rp,time_review as rt,audit as ra
 from .prism import history as ph,publication as pp,timing as pt,audit as pa
 
 
