@@ -3,7 +3,7 @@ import argparse
 from collections import Counter
 import json
 from . import (world as w, pages, independent, history as hist, verify, baselines, evidence,
-               trajectory as tr, metrics, cold, repeats, splice, draw, sequence, audit_report)
+               trajectory as tr, metrics, cold, repeats, splice, draw, sequence, audit_report, crosscheck)
 from .surface import require,dump
 
 
@@ -110,6 +110,7 @@ def main():
     print('public visits and local receipt totals',dump(totals),flush=True)
     last=evidence.late(h)
     last['AUDIT.md']=audit_report.report(h,last['probes.json'])
+    last['crosscheck.json']=crosscheck.read()
     checked=match(earlier_reports(h))+match(evidence.early(h))+match(last)
     print('exact regenerated reports',checked,flush=True)
     if args.history:

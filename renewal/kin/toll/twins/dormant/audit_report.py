@@ -103,9 +103,9 @@ def report(h,d):
             lines.append(tab([name,mode]+[v[tag] for tag in ('n','top','hit','made','joint','exact_joint')]))
     lines+=['','## 第三方可以从公开材料查到哪里','',
            '在 research/agent-worlds 分支的仓库根目录用 Python 3.12 或 3.14 标准库运行。完整历史需要包含[本轮开始前的提交](https://github.com/momayer718-a11y/agent-core/commit/9f2b4bbdd4b80b1ce3a2497d4db1e5611907449f)。只有文件快照时，去掉第二行的 --history。','',
-           '~~~sh','python3 -B renewal/kin/toll/twins/dormant/independent.py',
+           '~~~sh','python3 -B renewal/kin/toll/twins/dormant/crosscheck.py',
            'python3 -B -m renewal.kin.toll.twins.dormant.reproduce --history --exhaustive',
            'python3 -B -m unittest discover -s renewal/kin/toll/twins/dormant -t .','~~~','',
-           '第一个程序从文字题面和原答卷独立解码，不导入实验模块。第二个程序从上一轮还原本轮起点，穷举 2,247,336 个候选动作，比对两套计分、逐次入口与终局、分析表、图、事前方案与留出预测，以及每次 Git 提交中的答卷和当时的索引。第三个命令只用离线合成回归例。','',
+           '第一个程序仅用独立的文字解码器和标准库。从原题面、有效试算和终局复算每位的得分，另从固定线而非预设分类还原方向、连续、清空和联合命中。第二个程序从上一轮还原本轮起点，穷举 2,247,336 个候选动作，比对两套计分、逐次入口与终局、分析表、图、事前方案与留出预测，以及每次 Git 提交中的答卷和当时的索引。第三个命令只用离线合成回归例。','',
            '公开复算可以检查汇总与公开证据的相容性。应用身份、完整操作权限记录、数据库撤回、文件时间、实际推送与确认事件需要本机原件验证。原始资料和本机路径不随仓库发布。[本机检查程序](integrity.py)与[公开复算程序](reproduce.py)分开。','']
     return '\n'.join(lines)
