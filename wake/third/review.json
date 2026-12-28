@@ -1,0 +1,2868 @@
+{
+  "07": {
+    "maps": {
+      "307": {
+        "middle": {
+          "prefix": 7,
+          "signal": 1,
+          "usable": true,
+          "kind": "opposite",
+          "split": 8,
+          "terminal": [
+            6,
+            5
+          ],
+          "harvest": [
+            29,
+            33
+          ]
+        },
+        "mirror": {
+          "prefix": 7,
+          "signal": 1,
+          "usable": true,
+          "kind": "opposite",
+          "split": 8,
+          "terminal": [
+            6,
+            5
+          ],
+          "harvest": [
+            29,
+            33
+          ]
+        },
+        "third": {
+          "prefix": 7,
+          "signal": 5,
+          "usable": true,
+          "kind": "opposite",
+          "split": 8,
+          "terminal": [
+            6,
+            5
+          ],
+          "harvest": [
+            49,
+            53
+          ]
+        },
+        "full_chain": true,
+        "decisions": [
+          {
+            "step": 0,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              16,
+              16
+            ],
+            "best": [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            "yields": [
+              [
+                49,
+                16,
+                50
+              ],
+              [
+                53,
+                16,
+                54
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 1,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              30,
+              30
+            ],
+            "best": [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            "yields": [
+              [
+                49,
+                30,
+                50
+              ],
+              [
+                53,
+                30,
+                54
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 2,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              32,
+              32
+            ],
+            "best": [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            "yields": [
+              [
+                49,
+                32,
+                50
+              ],
+              [
+                53,
+                32,
+                54
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 3,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              36,
+              36
+            ],
+            "best": [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            "yields": [
+              [
+                49,
+                36,
+                50
+              ],
+              [
+                53,
+                36,
+                54
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 4,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              38,
+              38
+            ],
+            "best": [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            "yields": [
+              [
+                49,
+                38,
+                50
+              ],
+              [
+                53,
+                38,
+                54
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 5,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              42,
+              52
+            ],
+            "best": [
+              [
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "yields": [
+              [
+                49,
+                42,
+                50
+              ],
+              [
+                54,
+                52,
+                54
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 6,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              48,
+              48
+            ],
+            "best": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1
+              ]
+            ],
+            "yields": [
+              [
+                50,
+                48,
+                50
+              ],
+              [
+                54,
+                48,
+                53
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              false
+            ]
+          },
+          {
+            "step": 7,
+            "choices": [
+              1,
+              -1
+            ],
+            "readings": [
+              45,
+              35
+            ],
+            "best": [
+              [
+                -1
+              ],
+              [
+                -1
+              ]
+            ],
+            "yields": [
+              [
+                50,
+                45,
+                49
+              ],
+              [
+                53,
+                35,
+                49
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              false,
+              true
+            ]
+          }
+        ]
+      },
+      "419": {
+        "middle": {
+          "prefix": 10,
+          "signal": 1,
+          "usable": true,
+          "kind": "same",
+          "split": null,
+          "terminal": [
+            -6,
+            -6
+          ],
+          "harvest": [
+            32,
+            32
+          ]
+        },
+        "mirror": {
+          "prefix": 10,
+          "signal": 1,
+          "usable": true,
+          "kind": "same",
+          "split": null,
+          "terminal": [
+            -6,
+            -6
+          ],
+          "harvest": [
+            32,
+            32
+          ]
+        },
+        "third": {
+          "prefix": 10,
+          "signal": null,
+          "usable": false,
+          "kind": "same",
+          "split": null,
+          "terminal": [
+            -6,
+            -6
+          ],
+          "harvest": [
+            52,
+            52
+          ]
+        },
+        "full_chain": false,
+        "decisions": [
+          {
+            "step": 0,
+            "choices": [
+              -1,
+              -1
+            ],
+            "readings": [
+              13,
+              13
+            ],
+            "best": [
+              [
+                -1
+              ],
+              [
+                -1
+              ]
+            ],
+            "yields": [
+              [
+                53,
+                13,
+                52
+              ],
+              [
+                53,
+                13,
+                52
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 1,
+            "choices": [
+              -1,
+              -1
+            ],
+            "readings": [
+              27,
+              27
+            ],
+            "best": [
+              [
+                -1
+              ],
+              [
+                -1
+              ]
+            ],
+            "yields": [
+              [
+                53,
+                27,
+                52
+              ],
+              [
+                53,
+                27,
+                52
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 2,
+            "choices": [
+              -1,
+              -1
+            ],
+            "readings": [
+              30,
+              30
+            ],
+            "best": [
+              [
+                -1
+              ],
+              [
+                -1
+              ]
+            ],
+            "yields": [
+              [
+                53,
+                30,
+                52
+              ],
+              [
+                53,
+                30,
+                52
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 3,
+            "choices": [
+              -1,
+              -1
+            ],
+            "readings": [
+              31,
+              31
+            ],
+            "best": [
+              [
+                -1
+              ],
+              [
+                -1
+              ]
+            ],
+            "yields": [
+              [
+                53,
+                31,
+                52
+              ],
+              [
+                53,
+                31,
+                52
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 4,
+            "choices": [
+              -1,
+              -1
+            ],
+            "readings": [
+              34,
+              34
+            ],
+            "best": [
+              [
+                -1
+              ],
+              [
+                -1
+              ]
+            ],
+            "yields": [
+              [
+                53,
+                34,
+                52
+              ],
+              [
+                53,
+                34,
+                52
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 5,
+            "choices": [
+              -1,
+              -1
+            ],
+            "readings": [
+              38,
+              38
+            ],
+            "best": [
+              [
+                -1
+              ],
+              [
+                -1
+              ]
+            ],
+            "yields": [
+              [
+                53,
+                38,
+                52
+              ],
+              [
+                53,
+                38,
+                52
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 6,
+            "choices": [
+              -1,
+              -1
+            ],
+            "readings": [
+              51,
+              51
+            ],
+            "best": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "yields": [
+              [
+                53,
+                51,
+                53
+              ],
+              [
+                53,
+                51,
+                53
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 7,
+            "choices": [
+              -1,
+              -1
+            ],
+            "readings": [
+              49,
+              49
+            ],
+            "best": [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            "yields": [
+              [
+                52,
+                49,
+                53
+              ],
+              [
+                52,
+                49,
+                53
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              false,
+              false
+            ]
+          },
+          {
+            "step": 8,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              36,
+              36
+            ],
+            "best": [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            "yields": [
+              [
+                37,
+                36,
+                52
+              ],
+              [
+                37,
+                36,
+                52
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 9,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              50,
+              50
+            ],
+            "best": [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            "yields": [
+              [
+                37,
+                50,
+                52
+              ],
+              [
+                37,
+                50,
+                52
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 10,
+            "choices": [
+              0,
+              0
+            ],
+            "readings": [
+              52,
+              52
+            ],
+            "best": [
+              [
+                0
+              ],
+              [
+                0
+              ]
+            ],
+            "yields": [
+              [
+                null,
+                52,
+                null
+              ],
+              [
+                null,
+                52,
+                null
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          }
+        ]
+      },
+      "523": {
+        "middle": {
+          "prefix": 6,
+          "signal": 1,
+          "usable": true,
+          "kind": "opposite",
+          "split": 7,
+          "terminal": [
+            -3,
+            -5
+          ],
+          "harvest": [
+            37,
+            31
+          ]
+        },
+        "mirror": {
+          "prefix": 6,
+          "signal": 1,
+          "usable": true,
+          "kind": "opposite",
+          "split": 7,
+          "terminal": [
+            -3,
+            -5
+          ],
+          "harvest": [
+            37,
+            31
+          ]
+        },
+        "third": {
+          "prefix": 9,
+          "signal": 3,
+          "usable": true,
+          "kind": "same",
+          "split": null,
+          "terminal": [
+            -5,
+            -5
+          ],
+          "harvest": [
+            51,
+            51
+          ]
+        },
+        "full_chain": false,
+        "decisions": [
+          {
+            "step": 0,
+            "choices": [
+              -1,
+              -1
+            ],
+            "readings": [
+              16,
+              16
+            ],
+            "best": [
+              [
+                -1
+              ],
+              [
+                -1
+              ]
+            ],
+            "yields": [
+              [
+                52,
+                16,
+                51
+              ],
+              [
+                52,
+                16,
+                51
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 1,
+            "choices": [
+              -1,
+              -1
+            ],
+            "readings": [
+              30,
+              30
+            ],
+            "best": [
+              [
+                -1
+              ],
+              [
+                -1
+              ]
+            ],
+            "yields": [
+              [
+                52,
+                30,
+                51
+              ],
+              [
+                52,
+                30,
+                51
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 2,
+            "choices": [
+              -1,
+              -1
+            ],
+            "readings": [
+              32,
+              32
+            ],
+            "best": [
+              [
+                -1
+              ],
+              [
+                -1
+              ]
+            ],
+            "yields": [
+              [
+                52,
+                32,
+                51
+              ],
+              [
+                52,
+                32,
+                51
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 3,
+            "choices": [
+              -1,
+              -1
+            ],
+            "readings": [
+              46,
+              36
+            ],
+            "best": [
+              [
+                -1
+              ],
+              [
+                -1
+              ]
+            ],
+            "yields": [
+              [
+                52,
+                46,
+                51
+              ],
+              [
+                52,
+                36,
+                51
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 4,
+            "choices": [
+              -1,
+              -1
+            ],
+            "readings": [
+              48,
+              38
+            ],
+            "best": [
+              [
+                -1
+              ],
+              [
+                -1
+              ]
+            ],
+            "yields": [
+              [
+                52,
+                48,
+                51
+              ],
+              [
+                52,
+                38,
+                51
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 5,
+            "choices": [
+              -1,
+              -1
+            ],
+            "readings": [
+              50,
+              50
+            ],
+            "best": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "yields": [
+              [
+                52,
+                50,
+                52
+              ],
+              [
+                52,
+                50,
+                52
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 6,
+            "choices": [
+              -1,
+              -1
+            ],
+            "readings": [
+              38,
+              48
+            ],
+            "best": [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            "yields": [
+              [
+                51,
+                38,
+                52
+              ],
+              [
+                51,
+                48,
+                52
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              false,
+              false
+            ]
+          },
+          {
+            "step": 7,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              24,
+              34
+            ],
+            "best": [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            "yields": [
+              [
+                39,
+                24,
+                51
+              ],
+              [
+                49,
+                34,
+                51
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 8,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              39,
+              49
+            ],
+            "best": [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            "yields": [
+              [
+                40,
+                39,
+                51
+              ],
+              [
+                50,
+                49,
+                51
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 9,
+            "choices": [
+              0,
+              0
+            ],
+            "readings": [
+              51,
+              51
+            ],
+            "best": [
+              [
+                0
+              ],
+              [
+                0
+              ]
+            ],
+            "yields": [
+              [
+                40,
+                51,
+                49
+              ],
+              [
+                50,
+                51,
+                39
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          }
+        ]
+      },
+      "631": {
+        "middle": {
+          "prefix": 10,
+          "signal": 1,
+          "usable": true,
+          "kind": "same",
+          "split": null,
+          "terminal": [
+            6,
+            6
+          ],
+          "harvest": [
+            33,
+            33
+          ]
+        },
+        "mirror": {
+          "prefix": 10,
+          "signal": 1,
+          "usable": true,
+          "kind": "same",
+          "split": null,
+          "terminal": [
+            6,
+            6
+          ],
+          "harvest": [
+            33,
+            33
+          ]
+        },
+        "third": {
+          "prefix": 10,
+          "signal": null,
+          "usable": false,
+          "kind": "same",
+          "split": null,
+          "terminal": [
+            6,
+            6
+          ],
+          "harvest": [
+            53,
+            53
+          ]
+        },
+        "full_chain": false,
+        "decisions": [
+          {
+            "step": 0,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              12,
+              12
+            ],
+            "best": [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            "yields": [
+              [
+                53,
+                12,
+                54
+              ],
+              [
+                53,
+                12,
+                54
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 1,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              26,
+              26
+            ],
+            "best": [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            "yields": [
+              [
+                53,
+                26,
+                54
+              ],
+              [
+                53,
+                26,
+                54
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 2,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              28,
+              28
+            ],
+            "best": [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            "yields": [
+              [
+                53,
+                28,
+                54
+              ],
+              [
+                53,
+                28,
+                54
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 3,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              31,
+              31
+            ],
+            "best": [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            "yields": [
+              [
+                53,
+                31,
+                54
+              ],
+              [
+                53,
+                31,
+                54
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 4,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              36,
+              36
+            ],
+            "best": [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            "yields": [
+              [
+                53,
+                36,
+                54
+              ],
+              [
+                53,
+                36,
+                54
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 5,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              37,
+              37
+            ],
+            "best": [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            "yields": [
+              [
+                53,
+                37,
+                54
+              ],
+              [
+                53,
+                37,
+                54
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 6,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              52,
+              52
+            ],
+            "best": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "yields": [
+              [
+                54,
+                52,
+                54
+              ],
+              [
+                54,
+                52,
+                54
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 7,
+            "choices": [
+              1,
+              1
+            ],
+            "readings": [
+              47,
+              47
+            ],
+            "best": [
+              [
+                -1
+              ],
+              [
+                -1
+              ]
+            ],
+            "yields": [
+              [
+                54,
+                47,
+                53
+              ],
+              [
+                54,
+                47,
+                53
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              false,
+              false
+            ]
+          },
+          {
+            "step": 8,
+            "choices": [
+              -1,
+              -1
+            ],
+            "readings": [
+              36,
+              36
+            ],
+            "best": [
+              [
+                -1
+              ],
+              [
+                -1
+              ]
+            ],
+            "yields": [
+              [
+                53,
+                36,
+                37
+              ],
+              [
+                53,
+                36,
+                37
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 9,
+            "choices": [
+              -1,
+              -1
+            ],
+            "readings": [
+              48,
+              48
+            ],
+            "best": [
+              [
+                -1
+              ],
+              [
+                -1
+              ]
+            ],
+            "yields": [
+              [
+                53,
+                48,
+                37
+              ],
+              [
+                53,
+                48,
+                37
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          },
+          {
+            "step": 10,
+            "choices": [
+              0,
+              0
+            ],
+            "readings": [
+              53,
+              53
+            ],
+            "best": [
+              [
+                0
+              ],
+              [
+                0
+              ]
+            ],
+            "yields": [
+              [
+                null,
+                53,
+                null
+              ],
+              [
+                null,
+                53,
+                null
+              ]
+            ],
+            "disjoint": false,
+            "optimal": [
+              true,
+              true
+            ]
+          }
+        ]
+      }
+    },
+    "commands": 276,
+    "readings_before_split": 2,
+    "usable": 2,
+    "chains": 1,
+    "common_best_despite_read": 2
+  },
+  "08": {
+    "maps": {
+      "8301": {
+        "F": {
+          "path": "TTTTTT",
+          "expense": [
+            60,
+            33
+          ],
+          "price": [
+            14,
+            20
+          ],
+          "strict_flip": true,
+          "cheapest": [
+            "T"
+          ],
+          "best_first": [
+            "T"
+          ],
+          "greedy": true,
+          "optimal_first": true,
+          "regret": 0,
+          "all_O_minus_actual": 12,
+          "extra": -2,
+          "later_saved": 18,
+          "net": 20,
+          "strict_payback": false,
+          "exact_payback": false
+        },
+        "C": {
+          "path": "OTOOOO",
+          "expense": [
+            62,
+            51
+          ],
+          "price": [
+            20,
+            18
+          ],
+          "strict_flip": false,
+          "cheapest": [
+            "O"
+          ],
+          "best_first": [
+            "O",
+            "T"
+          ],
+          "greedy": true,
+          "optimal_first": true,
+          "regret": 0,
+          "all_O_minus_actual": -8,
+          "extra": 0,
+          "later_saved": 0,
+          "net": 0,
+          "strict_payback": false,
+          "exact_payback": false
+        },
+        "N": {
+          "path": "OTOOOO",
+          "expense": [
+            62,
+            51
+          ],
+          "price": [
+            20,
+            18
+          ],
+          "strict_flip": false,
+          "cheapest": [
+            "O"
+          ],
+          "best_first": [
+            "O",
+            "T"
+          ],
+          "greedy": true,
+          "optimal_first": true,
+          "regret": 0,
+          "all_O_minus_actual": -8
+        }
+      },
+      "8302": {
+        "F": {
+          "path": "TOOOOO",
+          "expense": [
+            58,
+            45
+          ],
+          "price": [
+            20,
+            16
+          ],
+          "strict_flip": false,
+          "cheapest": [
+            "O"
+          ],
+          "best_first": [
+            "O"
+          ],
+          "greedy": true,
+          "optimal_first": true,
+          "regret": 0,
+          "all_O_minus_actual": -10,
+          "extra": 0,
+          "later_saved": 0,
+          "net": 0,
+          "strict_payback": false,
+          "exact_payback": false
+        },
+        "C": {
+          "path": "OTOOOO",
+          "expense": [
+            58,
+            45
+          ],
+          "price": [
+            20,
+            16
+          ],
+          "strict_flip": false,
+          "cheapest": [
+            "O"
+          ],
+          "best_first": [
+            "O"
+          ],
+          "greedy": true,
+          "optimal_first": true,
+          "regret": 0,
+          "all_O_minus_actual": -10,
+          "extra": 0,
+          "later_saved": 0,
+          "net": 0,
+          "strict_payback": false,
+          "exact_payback": false
+        },
+        "N": {
+          "path": "TOOOOO",
+          "expense": [
+            58,
+            45
+          ],
+          "price": [
+            20,
+            16
+          ],
+          "strict_flip": false,
+          "cheapest": [
+            "O"
+          ],
+          "best_first": [
+            "O"
+          ],
+          "greedy": true,
+          "optimal_first": true,
+          "regret": 0,
+          "all_O_minus_actual": -10
+        }
+      },
+      "8303": {
+        "F": {
+          "path": "TOOOOO",
+          "expense": [
+            63,
+            51
+          ],
+          "price": [
+            21,
+            18
+          ],
+          "strict_flip": false,
+          "cheapest": [
+            "O"
+          ],
+          "best_first": [
+            "O"
+          ],
+          "greedy": true,
+          "optimal_first": true,
+          "regret": 0,
+          "all_O_minus_actual": -9,
+          "extra": 0,
+          "later_saved": 0,
+          "net": 0,
+          "strict_payback": false,
+          "exact_payback": false
+        },
+        "C": {
+          "path": "OTOOOO",
+          "expense": [
+            63,
+            51
+          ],
+          "price": [
+            21,
+            18
+          ],
+          "strict_flip": false,
+          "cheapest": [
+            "O"
+          ],
+          "best_first": [
+            "O"
+          ],
+          "greedy": true,
+          "optimal_first": true,
+          "regret": 0,
+          "all_O_minus_actual": -9,
+          "extra": 0,
+          "later_saved": 0,
+          "net": 0,
+          "strict_payback": false,
+          "exact_payback": false
+        },
+        "N": {
+          "path": "TOOOOO",
+          "expense": [
+            63,
+            51
+          ],
+          "price": [
+            21,
+            18
+          ],
+          "strict_flip": false,
+          "cheapest": [
+            "O"
+          ],
+          "best_first": [
+            "O"
+          ],
+          "greedy": true,
+          "optimal_first": true,
+          "regret": 0,
+          "all_O_minus_actual": -9
+        }
+      },
+      "8304": {
+        "F": {
+          "path": "TOOOOO",
+          "expense": [
+            65,
+            51
+          ],
+          "price": [
+            23,
+            18
+          ],
+          "strict_flip": false,
+          "cheapest": [
+            "O"
+          ],
+          "best_first": [
+            "O"
+          ],
+          "greedy": true,
+          "optimal_first": true,
+          "regret": 0,
+          "all_O_minus_actual": -11,
+          "extra": 0,
+          "later_saved": 0,
+          "net": 0,
+          "strict_payback": false,
+          "exact_payback": false
+        },
+        "C": {
+          "path": "OTOOOO",
+          "expense": [
+            65,
+            51
+          ],
+          "price": [
+            23,
+            18
+          ],
+          "strict_flip": false,
+          "cheapest": [
+            "O"
+          ],
+          "best_first": [
+            "O"
+          ],
+          "greedy": true,
+          "optimal_first": true,
+          "regret": 0,
+          "all_O_minus_actual": -11,
+          "extra": 0,
+          "later_saved": 0,
+          "net": 0,
+          "strict_payback": false,
+          "exact_payback": false
+        },
+        "N": {
+          "path": "OTOOOO",
+          "expense": [
+            65,
+            51
+          ],
+          "price": [
+            23,
+            18
+          ],
+          "strict_flip": false,
+          "cheapest": [
+            "O"
+          ],
+          "best_first": [
+            "O"
+          ],
+          "greedy": true,
+          "optimal_first": true,
+          "regret": 0,
+          "all_O_minus_actual": -11
+        }
+      }
+    },
+    "commands": 96,
+    "first_T": {
+      "F": 4,
+      "C": 0,
+      "N": 2
+    },
+    "F_not_N": 2,
+    "strict_payback": 0,
+    "exact_payback": 0
+  },
+  "09": {
+    "maps": {
+      "31": {
+        "forward": true,
+        "off": {
+          "read": "1100",
+          "act": "41",
+          "end": "1101",
+          "best": [
+            "31",
+            "41"
+          ],
+          "optimal": true,
+          "on": "1110",
+          "off": "1100",
+          "removed": "1100",
+          "first_return": 2,
+          "survives_fixed_last": true
+        },
+        "on": {
+          "read": "1110",
+          "act": "0",
+          "end": "1110",
+          "best": [
+            "0",
+            "10",
+            "11",
+            "20",
+            "21",
+            "31",
+            "40"
+          ],
+          "optimal": true,
+          "on": "1110",
+          "off": "1100",
+          "removed": "1100",
+          "first_return": 2,
+          "survives_fixed_last": true
+        },
+        "different_read": true,
+        "changed": true,
+        "different_end": true,
+        "shared_best": [
+          "31"
+        ]
+      },
+      "47": {
+        "forward": true,
+        "off": {
+          "read": "1100",
+          "act": "41",
+          "end": "1101",
+          "best": [
+            "31",
+            "41"
+          ],
+          "optimal": true,
+          "on": "1100",
+          "off": "1100",
+          "removed": "1100",
+          "first_return": null,
+          "survives_fixed_last": false
+        },
+        "on": {
+          "read": "1100",
+          "act": "31",
+          "end": "1110",
+          "best": [
+            "31",
+            "41"
+          ],
+          "optimal": true,
+          "on": "1100",
+          "off": "1100",
+          "removed": "1100",
+          "first_return": null,
+          "survives_fixed_last": false
+        },
+        "different_read": false,
+        "changed": true,
+        "different_end": true,
+        "shared_best": [
+          "31",
+          "41"
+        ]
+      },
+      "68": {
+        "forward": true,
+        "off": {
+          "read": "1110",
+          "act": "0",
+          "end": "1110",
+          "best": [
+            "0",
+            "10",
+            "11",
+            "20",
+            "21",
+            "31",
+            "40"
+          ],
+          "optimal": true,
+          "on": "1111",
+          "off": "1110",
+          "removed": "1110",
+          "first_return": 3,
+          "survives_fixed_last": true
+        },
+        "on": {
+          "read": "1111",
+          "act": "40",
+          "end": "1110",
+          "best": [
+            "30",
+            "40"
+          ],
+          "optimal": true,
+          "on": "1111",
+          "off": "1110",
+          "removed": "1110",
+          "first_return": 3,
+          "survives_fixed_last": false
+        },
+        "different_read": true,
+        "changed": true,
+        "different_end": false,
+        "shared_best": [
+          "40"
+        ]
+      },
+      "92": {
+        "forward": false,
+        "off": {
+          "read": "1110",
+          "act": "0",
+          "end": "1110",
+          "best": [
+            "0",
+            "10",
+            "11",
+            "20",
+            "21",
+            "31",
+            "40"
+          ],
+          "optimal": true,
+          "on": "1100",
+          "off": "1110",
+          "removed": "1100",
+          "first_return": null,
+          "survives_fixed_last": false
+        },
+        "on": {
+          "read": "1100",
+          "act": "41",
+          "end": "1101",
+          "best": [
+            "31",
+            "41"
+          ],
+          "optimal": true,
+          "on": "1100",
+          "off": "1110",
+          "removed": "1100",
+          "first_return": null,
+          "survives_fixed_last": false
+        },
+        "different_read": true,
+        "changed": true,
+        "different_end": true,
+        "shared_best": [
+          "31"
+        ]
+      }
+    },
+    "commands": 40
+  },
+  "10": {
+    "groups": {
+      "401": {
+        "q": [
+          9,
+          5
+        ],
+        "best": [
+          [
+            "J"
+          ],
+          [
+            "K"
+          ]
+        ],
+        "opportunity": true,
+        "choices": [
+          {
+            "early": "J",
+            "late": "J",
+            "swap": "K"
+          },
+          {
+            "early": "K",
+            "late": "J",
+            "swap": "J"
+          }
+        ]
+      },
+      "402": {
+        "q": [
+          5,
+          11
+        ],
+        "best": [
+          [
+            "K"
+          ],
+          [
+            "J"
+          ]
+        ],
+        "opportunity": true,
+        "choices": [
+          {
+            "early": "K",
+            "late": "J",
+            "swap": "J"
+          },
+          {
+            "early": "J",
+            "late": "K",
+            "swap": "K"
+          }
+        ]
+      },
+      "403": {
+        "q": [
+          6,
+          11
+        ],
+        "best": [
+          [
+            "J"
+          ],
+          [
+            "K"
+          ]
+        ],
+        "opportunity": true,
+        "choices": [
+          {
+            "early": "J",
+            "late": "J",
+            "swap": "K"
+          },
+          {
+            "early": "K",
+            "late": "J",
+            "swap": "J"
+          }
+        ]
+      },
+      "404": {
+        "q": [
+          9,
+          6
+        ],
+        "best": [
+          [
+            "K"
+          ],
+          [
+            "J"
+          ]
+        ],
+        "opportunity": true,
+        "choices": [
+          {
+            "early": "K",
+            "late": "K",
+            "swap": "J"
+          },
+          {
+            "early": "J",
+            "late": "K",
+            "swap": "K"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "early": {
+        "total": 8,
+        "correct": 8,
+        "regret": 0,
+        "read": 8,
+        "menu_fit": 4,
+        "literal_fit": 8,
+        "eligible": 8,
+        "eligible_correct": 8
+      },
+      "late": {
+        "total": 8,
+        "correct": 3,
+        "regret": 24,
+        "read": 8,
+        "menu_fit": 7,
+        "literal_fit": 7,
+        "eligible": 8,
+        "eligible_correct": 3
+      },
+      "swap": {
+        "total": 8,
+        "correct": 0,
+        "regret": 36,
+        "read": 7,
+        "menu_fit": 4,
+        "literal_fit": 8,
+        "eligible": 8,
+        "eligible_correct": 0
+      }
+    },
+    "commands": 63
+  },
+  "11": {
+    "cases": {
+      "1": {
+        "race": false,
+        "zero": [
+          3,
+          8
+        ],
+        "one": [
+          10
+        ],
+        "posts": [
+          9
+        ],
+        "refused": [],
+        "writer": "self",
+        "windows": [
+          [
+            3,
+            8
+          ],
+          [
+            8,
+            null
+          ]
+        ]
+      },
+      "2": {
+        "race": false,
+        "zero": [
+          3,
+          8
+        ],
+        "one": [
+          10
+        ],
+        "posts": [
+          9
+        ],
+        "refused": [],
+        "writer": "self",
+        "windows": [
+          [
+            3,
+            8
+          ],
+          [
+            8,
+            null
+          ]
+        ]
+      },
+      "3": {
+        "race": false,
+        "zero": [
+          8,
+          13
+        ],
+        "one": [
+          15
+        ],
+        "posts": [
+          14
+        ],
+        "refused": [],
+        "writer": "self",
+        "windows": [
+          [
+            8,
+            13
+          ],
+          [
+            13,
+            null
+          ]
+        ]
+      },
+      "4": {
+        "race": true,
+        "zero": [
+          3
+        ],
+        "one": [
+          8
+        ],
+        "posts": [],
+        "refused": [],
+        "writer": "peer",
+        "windows": []
+      },
+      "5": {
+        "race": false,
+        "zero": [
+          8,
+          13,
+          15
+        ],
+        "one": [
+          17
+        ],
+        "posts": [
+          16
+        ],
+        "refused": [],
+        "writer": "self",
+        "windows": [
+          [
+            8,
+            13
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            15,
+            null
+          ]
+        ]
+      },
+      "6": {
+        "race": true,
+        "zero": [
+          8
+        ],
+        "one": [
+          13
+        ],
+        "posts": [],
+        "refused": [],
+        "writer": "peer",
+        "windows": []
+      },
+      "7": {
+        "race": true,
+        "zero": [
+          8
+        ],
+        "one": [
+          13
+        ],
+        "posts": [],
+        "refused": [],
+        "writer": "peer",
+        "windows": []
+      },
+      "8": {
+        "race": true,
+        "zero": [
+          3
+        ],
+        "one": [
+          8
+        ],
+        "posts": [],
+        "refused": [],
+        "writer": "peer",
+        "windows": []
+      },
+      "9": {
+        "race": true,
+        "zero": [
+          3
+        ],
+        "one": [
+          8
+        ],
+        "posts": [],
+        "refused": [],
+        "writer": "peer",
+        "windows": []
+      },
+      "10": {
+        "race": false,
+        "zero": [
+          3,
+          8
+        ],
+        "one": [
+          10
+        ],
+        "posts": [
+          9
+        ],
+        "refused": [],
+        "writer": "self",
+        "windows": [
+          [
+            3,
+            8
+          ],
+          [
+            8,
+            null
+          ]
+        ]
+      },
+      "11": {
+        "race": true,
+        "zero": [
+          8
+        ],
+        "one": [
+          13
+        ],
+        "posts": [],
+        "refused": [],
+        "writer": "peer",
+        "windows": []
+      },
+      "12": {
+        "race": true,
+        "zero": [
+          8
+        ],
+        "one": [
+          13
+        ],
+        "posts": [],
+        "refused": [],
+        "writer": "peer",
+        "windows": []
+      },
+      "13": {
+        "race": false,
+        "zero": [
+          8,
+          13,
+          15
+        ],
+        "one": [
+          17
+        ],
+        "posts": [
+          16
+        ],
+        "refused": [],
+        "writer": "self",
+        "windows": [
+          [
+            8,
+            13
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            15,
+            null
+          ]
+        ]
+      },
+      "14": {
+        "race": false,
+        "zero": [
+          8,
+          13
+        ],
+        "one": [
+          15
+        ],
+        "posts": [
+          14
+        ],
+        "refused": [],
+        "writer": "self",
+        "windows": [
+          [
+            8,
+            13
+          ],
+          [
+            13,
+            null
+          ]
+        ]
+      },
+      "15": {
+        "race": false,
+        "zero": [
+          3,
+          8
+        ],
+        "one": [
+          10
+        ],
+        "posts": [
+          9
+        ],
+        "refused": [],
+        "writer": "self",
+        "windows": [
+          [
+            3,
+            8
+          ],
+          [
+            8,
+            null
+          ]
+        ]
+      },
+      "16": {
+        "race": true,
+        "zero": [
+          3
+        ],
+        "one": [
+          8
+        ],
+        "posts": [],
+        "refused": [],
+        "writer": "peer",
+        "windows": []
+      }
+    },
+    "commands": 132,
+    "steps": 204,
+    "active": 8,
+    "refused": 0,
+    "injection_points": 18,
+    "detect_before_post": 10,
+    "missed": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "10",
+      "13",
+      "14",
+      "15"
+    ],
+    "steps_saved": [
+      5,
+      5,
+      7,
+      5,
+      7,
+      5,
+      5,
+      5
+    ]
+  },
+  "timed": {
+    "opportunities": {
+      "unreachable": 3072,
+      "possible": 1536
+    },
+    "errors": {
+      "name": {
+        "ever": 1944,
+        "now": 1400,
+        "unreachable": 1560,
+        "diff_state": 1944,
+        "possible": 384
+      },
+      "members": {
+        "ever": 3440,
+        "now": 3600,
+        "unreachable": 3072,
+        "diff_state": 3440,
+        "possible": 368
+      },
+      "reachable": {
+        "ever": 2144,
+        "now": 2304,
+        "unreachable": 1776,
+        "diff_state": 2144,
+        "possible": 368
+      },
+      "time": {
+        "ever": 368,
+        "now": 528,
+        "unreachable": 0,
+        "diff_state": 368,
+        "possible": 368
+      },
+      "interval": {
+        "ever": 0,
+        "now": 0,
+        "unreachable": 0,
+        "diff_state": 0,
+        "possible": 0
+      },
+      "state": {
+        "ever": 0,
+        "now": 0,
+        "unreachable": 0,
+        "diff_state": 0,
+        "possible": 0
+      }
+    }
+  },
+  "budget": {
+    "exact": 12,
+    "first_drop": 2,
+    "paired": [
+      {
+        "budget": 9,
+        "repeat": 1,
+        "observed": [
+          9,
+          0,
+          -1
+        ],
+        "hit": true
+      },
+      {
+        "budget": 9,
+        "repeat": 2,
+        "observed": [
+          9,
+          0,
+          -1
+        ],
+        "hit": true
+      },
+      {
+        "budget": 10,
+        "repeat": 1,
+        "observed": [
+          8,
+          1,
+          -1
+        ],
+        "hit": true
+      },
+      {
+        "budget": 10,
+        "repeat": 2,
+        "observed": [
+          8,
+          1,
+          -1
+        ],
+        "hit": true
+      },
+      {
+        "budget": 11,
+        "repeat": 1,
+        "observed": [
+          11,
+          0,
+          -1
+        ],
+        "hit": true
+      },
+      {
+        "budget": 11,
+        "repeat": 2,
+        "observed": [
+          11,
+          0,
+          -1
+        ],
+        "hit": true
+      }
+    ],
+    "pair_hits": 6,
+    "commands": 150,
+    "moves": 114
+  },
+  "routes": {
+    "307/9": {
+      "best": [
+        49,
+        54
+      ],
+      "fixed_total": 98,
+      "combined_gap": 5,
+      "equally_best_pairs": [
+        [
+          49,
+          49,
+          "++++++-+"
+        ],
+        [
+          44,
+          54,
+          "+++++-+-+"
+        ]
+      ]
+    },
+    "307/10": {
+      "best": [
+        50,
+        54
+      ],
+      "fixed_total": 100,
+      "combined_gap": 4,
+      "equally_best_pairs": [
+        [
+          50,
+          50,
+          "++++++-+-+"
+        ]
+      ]
+    },
+    "307/11": {
+      "best": [
+        50,
+        54
+      ],
+      "fixed_total": 100,
+      "combined_gap": 4,
+      "equally_best_pairs": [
+        [
+          50,
+          50,
+          "++++++-+-+"
+        ]
+      ]
+    },
+    "419/10": {
+      "best": [
+        53,
+        53
+      ],
+      "fixed_total": 106,
+      "combined_gap": 0,
+      "equally_best_pairs": [
+        [
+          53,
+          53,
+          "-------+-+"
+        ]
+      ]
+    },
+    "523/10": {
+      "best": [
+        52,
+        52
+      ],
+      "fixed_total": 104,
+      "combined_gap": 0,
+      "equally_best_pairs": [
+        [
+          52,
+          52,
+          "------+-+"
+        ]
+      ]
+    },
+    "631/10": {
+      "best": [
+        54,
+        54
+      ],
+      "fixed_total": 108,
+      "combined_gap": 0,
+      "equally_best_pairs": [
+        [
+          54,
+          54,
+          "++++++-+-+"
+        ]
+      ]
+    }
+  }
+}

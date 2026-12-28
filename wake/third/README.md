@@ -28,3 +28,5 @@
 [追加读表报告](contact/REPORT.md) 已完成。反接时，原人和接手联单的新人各 4/4 批全中，仅看两列频数的新人 0/4。另有固定饱和规律的反例。
 
 [分项实访回读](RECEIPTS.md) 已逐项重数五线 607 次、E3 另 128 次。读表 80 次与 07 的 12 席预算复测继续分开。
+
+[独立检验 D 与读数延迟预判](DECISIONS.md) 已核五线和 307 单图复测。[工程重算](https://github.com/momayer718-a11y/agent-core/blob/e7b95ac041c1f6469449d710d5f6eac37e143abf/wake/third/ENGINEERING.md)另列。
