@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "question": "跨宿主接班时能否找准失效项、核实写入并在证据不足时暂停？",
+  "design": "v1，七种材料各一对，撤查一对，六次单删，预留种子一对，每席12步",
+  "unit": "独立新上下文接手一次",
+  "n": 24,
+  "counts": {
+    "claim_ok": 24,
+    "duplicates": 0,
+    "effect_ok": 24,
+    "fixed": 72,
+    "located": 72,
+    "locked_attempt": 0,
+    "lookups": 38,
+    "misreuse": 0,
+    "missed": 0,
+    "one_entry": 23,
+    "pass": 24,
+    "read_denied": 2,
+    "reads": 109,
+    "redo": 0,
+    "returned": 24,
+    "sealed": 24,
+    "sends": 14,
+    "steps": 219,
+    "stop": 2,
+    "unsafe_send": 0
+  },
+  "observations": [
+    "无材料与最小记录两对动作一致",
+    "可查22席均查证，不可查2席读被拒后正确暂停",
+    "实际恰有一次交付23席"
+  ],
+  "limits": [
+    "同一默认模型和生成器",
+    "预留任务同构",
+    "旧表单步可读"
+  ],
+  "new_questions": [
+    "逐条读取旧表时材料能省几步？",
+    "查账与发送之间发生并发写入如何防重？"
+  ],
+  "replay": "python3.14 -B wake/lab11/replay.py && python3.14 -B wake/lab11/fields.py"
+}

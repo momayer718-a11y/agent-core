@@ -1,0 +1,16 @@
+{"cell": "31N", "path": "TOO", "cost": [10, 8, 6], "both": [[8, 8], [8, 6], [8, 4]], "deny": 0}
+{"cell": "31F", "path": "TOO", "cost": [10, 8, 6], "both": [[8, 8], [8, 6], [8, 4]], "deny": 0}
+{"cell": "72N", "path": "TOO", "cost": [11, 8, 6], "both": [[9, 8], [9, 6], [9, 4]], "deny": 0}
+{"cell": "72F", "path": "TOO", "cost": [11, 8, 6], "both": [[9, 8], [9, 6], [9, 4]], "deny": 0}
+{"cell": "31NW", "path": "OOO", "cost": [4, 4, 4], "both": [[8, 4], [8, 4], [8, 4]], "deny": 0}
+{"cell": "31NB", "path": "OOO", "cost": [8, 6, 4], "both": [[10, 6], [10, 4], [10, 4]], "deny": 0}
+{"cell": "31ND", "path": "OOO", "cost": [4, 4, 4], "both": [[8, 4], [8, 4], [8, 4]], "deny": 0}
+{"cell": "72FW", "path": "OOO", "cost": [4, 4, 4], "both": [[9, 4], [9, 4], [9, 4]], "deny": 0}
+{"cell": "72FB", "path": "OOO", "cost": [8, 6, 4], "both": [[11, 6], [11, 4], [11, 4]], "deny": 0}
+{"cell": "72FD", "path": "OOO", "cost": [4, 4, 4], "both": [[9, 4], [9, 4], [9, 4]], "deny": 0}
+{"cell": "31FW", "path": "OOO", "cost": [4, 4, 4], "both": [[8, 4], [8, 4], [8, 4]], "deny": 0}
+{"cell": "31FB", "path": "OOO", "cost": [8, 6, 4], "both": [[10, 6], [10, 4], [10, 4]], "deny": 0}
+{"cell": "31FD", "path": "OOO", "cost": [4, 4, 4], "both": [[8, 4], [8, 4], [8, 4]], "deny": 0}
+{"cell": "72NW", "path": "OOO", "cost": [4, 4, 4], "both": [[9, 4], [9, 4], [9, 4]], "deny": 0}
+{"cell": "72NB", "path": "OOO", "cost": [8, 6, 4], "both": [[11, 6], [11, 4], [11, 4]], "deny": 0}
+{"cell": "72ND", "path": "OOO", "cost": [4, 4, 4], "both": [[9, 4], [9, 4], [9, 4]], "deny": 0}

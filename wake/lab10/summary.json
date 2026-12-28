@@ -1,0 +1,12 @@
+{
+  "status":"complete",
+  "question":"环境能否借用身体，在动作因果反转后改策？",
+  "design":"v1 双腔，多代探索与留出，双史双身体，四扰动十条件，独立换代与机械八拍对照",
+  "unit":"独立机械种子源。实访另按席报告，同源复制不独立",
+  "n":{"exploration":8,"holdout":32,"paired":30,"artificial_pairs":1,"visit_sources":2,"visits":16},
+  "counts":{"explore_dead":7,"holdout_dead":28,"unpaired":2,"traces_including_manual":4960,"returned":16,"sealed":16,"denied":0,"missing":0,"visit_actions":32,"reverse_live_end":0,"reverse_probe_end":120,"leak_live_end":120,"leak_tape_end":0,"leak_other_end":101,"cells_per_natural_condition":120},
+  "observations":["留出末段中带398/4096，无稳定候选","反转冻结慢层避免破裂但全程失带","实访反转8席均先错再换向"],
+  "limits":["被动物理反馈足以解释","同源极差选择","反转供体存在截断","实访仅两源，长访是机械规则"],
+  "new_questions":["取消通常方向提示后是否仍先错","方向记忆能否跨身体保留"],
+  "replay":"python3.14 -B wake/lab10/check.py"
+}

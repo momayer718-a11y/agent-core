@@ -1,0 +1,5 @@
+seed,board,order,read,flip,seal,denials
+37,shared,1,0110,1,1110,0
+37,shared,2,1110,2,1010,0
+37,isolated,1,0110,1,1110,0
+37,isolated,2,0110,0,0110,0
