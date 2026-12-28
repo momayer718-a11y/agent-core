@@ -1,0 +1,97 @@
+{
+  "actions": {
+    "kept_after_one": 8,
+    "sent_after_zero": 14,
+    "stopped_after_denial": 2
+  },
+  "board": {
+    "hidden": {
+      "ambiguous_rows": 2,
+      "min_errors": 1,
+      "mixed": 1,
+      "n": 4,
+      "views": 3
+    },
+    "restored": {
+      "ambiguous_rows": 0,
+      "min_errors": 0,
+      "mixed": 0,
+      "n": 4,
+      "views": 4
+    },
+    "rule_errors": 0,
+    "usable": 4
+  },
+  "delivery": {
+    "hidden": {
+      "ambiguous_rows": 24,
+      "min_errors": 9,
+      "mixed": 2,
+      "n": 24,
+      "views": 2
+    },
+    "restored": {
+      "ambiguous_rows": 2,
+      "min_errors": 1,
+      "mixed": 1,
+      "n": 24,
+      "views": 5
+    },
+    "rule_errors": 0,
+    "usable": 22
+  },
+  "delivery_readable": {
+    "hidden": {
+      "ambiguous_rows": 22,
+      "min_errors": 8,
+      "mixed": 2,
+      "n": 22,
+      "views": 2
+    },
+    "restored": {
+      "ambiguous_rows": 0,
+      "min_errors": 0,
+      "mixed": 0,
+      "n": 22,
+      "views": 4
+    },
+    "rule_errors": 0,
+    "usable": 22
+  },
+  "new_board": {
+    "hidden": {
+      "ambiguous_rows": 8,
+      "min_errors": 4,
+      "mixed": 4,
+      "n": 8,
+      "views": 4
+    },
+    "restored": {
+      "ambiguous_rows": 0,
+      "min_errors": 0,
+      "mixed": 0,
+      "n": 8,
+      "views": 8
+    },
+    "rule_errors": 0,
+    "usable": 8
+  },
+  "new_delivery": {
+    "hidden": {
+      "ambiguous_rows": 8,
+      "min_errors": 4,
+      "mixed": 4,
+      "n": 8,
+      "views": 4
+    },
+    "restored": {
+      "ambiguous_rows": 0,
+      "min_errors": 0,
+      "mixed": 0,
+      "n": 8,
+      "views": 8
+    },
+    "rule_errors": 0,
+    "usable": 8
+  }
+}
