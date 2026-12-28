@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 466" width="920" height="466">
+<title>同样三次接触，顺序不同，传递能力不同</title>
+<rect width="920" height="466" rx="18" fill="#f4f6f8"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#132c41">
+<rect x="12" y="12" rx="12" width="436" height="442" fill="white"/>
+<text x="230" y="47" fill="#132c41" font-size="20" font-weight="700">顺着走，留下两条通路</text>
+<text x="58" y="146" fill="#526576" font-size="16" font-weight="500">0–1</text>
+<text x="58" y="236" fill="#526576" font-size="16" font-weight="500">1–2</text>
+<text x="58" y="326" fill="#526576" font-size="16" font-weight="500">2–3</text>
+<path d="M 302 96 L 302 186" stroke="#087b70" stroke-width="5" fill="none"/>
+<path d="M 392 96 L 392 186" stroke="#c55311" stroke-width="5" fill="none"/>
+<path d="M 122 96 C 122 140 212 140 212 96" stroke="#9caebc" stroke-width="5" fill="none"/>
+<path d="M 122 186 C 122 142 212 142 212 186" stroke="#087b70" stroke-width="5" fill="none"/>
+<path d="M 122 186 L 122 276" stroke="#087b70" stroke-width="5" fill="none"/>
+<path d="M 392 186 L 392 276" stroke="#c55311" stroke-width="5" fill="none"/>
+<path d="M 212 186 C 212 230 302 230 302 186" stroke="#087b70" stroke-width="5" fill="none"/>
+<path d="M 212 276 C 212 232 302 232 302 276" stroke="#c55311" stroke-width="5" fill="none"/>
+<path d="M 122 276 L 122 366" stroke="#087b70" stroke-width="5" fill="none"/>
+<path d="M 212 276 L 212 366" stroke="#c55311" stroke-width="5" fill="none"/>
+<path d="M 302 276 C 302 320 392 320 392 276" stroke="#c55311" stroke-width="5" fill="none"/>
+<path d="M 302 366 C 302 322 392 322 392 366" stroke="#9caebc" stroke-width="5" fill="none"/>
+<circle cx="122" cy="96" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<text x="122" y="83" fill="#728da0" font-size="16" font-weight="700">0</text>
+<circle cx="212" cy="96" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<text x="212" y="83" fill="#728da0" font-size="16" font-weight="700">1</text>
+<circle cx="302" cy="96" r="5" fill="white" stroke="#087b70" stroke-width="3"/>
+<text x="302" y="83" fill="#087b70" font-size="16" font-weight="700">2</text>
+<circle cx="392" cy="96" r="5" fill="white" stroke="#c55311" stroke-width="3"/>
+<text x="392" y="83" fill="#c55311" font-size="16" font-weight="700">3</text>
+<circle cx="122" cy="186" r="5" fill="white" stroke="#087b70" stroke-width="3"/>
+<circle cx="212" cy="186" r="5" fill="white" stroke="#087b70" stroke-width="3"/>
+<circle cx="302" cy="186" r="5" fill="white" stroke="#087b70" stroke-width="3"/>
+<circle cx="392" cy="186" r="5" fill="white" stroke="#c55311" stroke-width="3"/>
+<circle cx="122" cy="276" r="5" fill="white" stroke="#087b70" stroke-width="3"/>
+<circle cx="212" cy="276" r="5" fill="white" stroke="#c55311" stroke-width="3"/>
+<circle cx="302" cy="276" r="5" fill="white" stroke="#c55311" stroke-width="3"/>
+<circle cx="392" cy="276" r="5" fill="white" stroke="#c55311" stroke-width="3"/>
+<circle cx="122" cy="366" r="5" fill="white" stroke="#087b70" stroke-width="3"/>
+<text x="122" y="394" fill="#087b70" font-size="16" font-weight="700">0</text>
+<circle cx="212" cy="366" r="5" fill="white" stroke="#c55311" stroke-width="3"/>
+<text x="212" y="394" fill="#c55311" font-size="16" font-weight="700">1</text>
+<circle cx="302" cy="366" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<text x="302" y="394" fill="#728da0" font-size="16" font-weight="700">2</text>
+<circle cx="392" cy="366" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<text x="392" y="394" fill="#728da0" font-size="16" font-weight="700">3</text>
+<text x="58" y="83" fill="#526576" font-size="15" font-weight="500">入口</text>
+<text x="58" y="394" fill="#526576" font-size="15" font-weight="500">出口</text>
+<text x="230" y="431" fill="#132c41" font-size="17" font-weight="600">2 → 0　　 3 → 1</text>
+<rect x="472" y="12" rx="12" width="436" height="442" fill="white"/>
+<text x="690" y="47" fill="#132c41" font-size="20" font-weight="700">换后两拍，没有通路留下</text>
+<text x="518" y="146" fill="#526576" font-size="16" font-weight="500">0–1</text>
+<text x="518" y="236" fill="#526576" font-size="16" font-weight="500">2–3</text>
+<text x="518" y="326" fill="#526576" font-size="16" font-weight="500">1–2</text>
+<path d="M 762 96 L 762 186" stroke="#9caebc" stroke-width="5" fill="none"/>
+<path d="M 852 96 L 852 186" stroke="#9caebc" stroke-width="5" fill="none"/>
+<path d="M 582 96 C 582 140 672 140 672 96" stroke="#9caebc" stroke-width="5" fill="none"/>
+<path d="M 582 186 C 582 142 672 142 672 186" stroke="#9caebc" stroke-width="5" fill="none"/>
+<path d="M 582 186 L 582 276" stroke="#9caebc" stroke-width="5" fill="none"/>
+<path d="M 672 186 L 672 276" stroke="#9caebc" stroke-width="5" fill="none"/>
+<path d="M 762 186 C 762 230 852 230 852 186" stroke="#9caebc" stroke-width="5" fill="none"/>
+<path d="M 762 276 C 762 232 852 232 852 276" stroke="#9caebc" stroke-width="5" fill="none"/>
+<path d="M 582 276 L 582 366" stroke="#9caebc" stroke-width="5" fill="none"/>
+<path d="M 852 276 L 852 366" stroke="#9caebc" stroke-width="5" fill="none"/>
+<path d="M 672 276 C 672 320 762 320 762 276" stroke="#9caebc" stroke-width="5" fill="none"/>
+<path d="M 672 366 C 672 322 762 322 762 366" stroke="#9caebc" stroke-width="5" fill="none"/>
+<circle cx="582" cy="96" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<text x="582" y="83" fill="#728da0" font-size="16" font-weight="700">0</text>
+<circle cx="672" cy="96" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<text x="672" y="83" fill="#728da0" font-size="16" font-weight="700">1</text>
+<circle cx="762" cy="96" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<text x="762" y="83" fill="#728da0" font-size="16" font-weight="700">2</text>
+<circle cx="852" cy="96" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<text x="852" y="83" fill="#728da0" font-size="16" font-weight="700">3</text>
+<circle cx="582" cy="186" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<circle cx="672" cy="186" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<circle cx="762" cy="186" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<circle cx="852" cy="186" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<circle cx="582" cy="276" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<circle cx="672" cy="276" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<circle cx="762" cy="276" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<circle cx="852" cy="276" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<circle cx="582" cy="366" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<text x="582" y="394" fill="#728da0" font-size="16" font-weight="700">0</text>
+<circle cx="672" cy="366" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<text x="672" y="394" fill="#728da0" font-size="16" font-weight="700">1</text>
+<circle cx="762" cy="366" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<text x="762" y="394" fill="#728da0" font-size="16" font-weight="700">2</text>
+<circle cx="852" cy="366" r="5" fill="white" stroke="#728da0" stroke-width="3"/>
+<text x="852" y="394" fill="#728da0" font-size="16" font-weight="700">3</text>
+<text x="518" y="83" fill="#526576" font-size="15" font-weight="500">入口</text>
+<text x="518" y="394" fill="#526576" font-size="15" font-weight="500">出口</text>
+<text x="690" y="431" fill="#132c41" font-size="17" font-weight="600">入口两两接回，出口也两两接回</text>
+</g></svg>
