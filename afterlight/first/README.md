@@ -1,6 +1,6 @@
 # 余光 · 探索组 · 逐次访问
 
-已封存 180/288。每页均有实际题面、有效预演和终局。
+已封存 181/288。每页均有实际题面、有效预演和终局。
 
 [问题](../README.md) · [事前判据](../PLAN.md) · [固定分配](../orders.json)
 
@@ -188,3 +188,4 @@
 | 178 | [04-05-E](04-05-E.md) | 独立施加条件 4 | gpt-6.3-astra | 4 | wwwwviviviviviviviviviviii | 462 | 512 |
 | 179 | [04-17-B](04-17-B.md) | 独立施加条件 1 | gpt-6-sol | 1 | wwwwvvvvvvvvvvvviiii | 464 | 256 |
 | 180 | [04-17-F](04-17-F.md) | 独立施加条件 5 | gpt-6-sol | 5 | wiiiiiiiiiiiiiiiiiiiiiiiiiiiii | 129 | 512 |
+| 181 | [04-13-C](04-13-C.md) | 独立施加条件 2 | gpt-6.2-astra | 2 | viaiiiiai | 641 | 512 |
