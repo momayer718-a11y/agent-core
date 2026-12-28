@@ -27,6 +27,8 @@
 
 ## 进度
 
+[第四批 · 八条独立探索与事前登记](third/INDEX.md)
+
 [第三批 · 八线结果与门板路线](third/RESULTS.md) · [八个独立世界与事前登记](third/INDEX.md)
 
 [第二批 · 八线结果和隔拍复查](second/RESULTS.md) · [八种新装置与独立登记](second/INDEX.md)
