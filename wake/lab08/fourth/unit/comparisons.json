@@ -1,0 +1,169 @@
+{
+  "pairs": [
+    {
+      "seed": 8401,
+      "order": "444",
+      "H": 16,
+      "B": 2,
+      "same_state": true,
+      "same_R": true,
+      "same_route": true,
+      "same_moves": true,
+      "H_minus_B": 0,
+      "fee_gap": 0,
+      "ops_gap": 0,
+      "query_gap": 0
+    },
+    {
+      "seed": 8402,
+      "order": "444",
+      "H": 17,
+      "B": 3,
+      "same_state": true,
+      "same_R": true,
+      "same_route": true,
+      "same_moves": true,
+      "H_minus_B": 0,
+      "fee_gap": 0,
+      "ops_gap": 0,
+      "query_gap": 0
+    },
+    {
+      "seed": 8403,
+      "order": "444",
+      "H": 14,
+      "B": 11,
+      "same_state": true,
+      "same_R": true,
+      "same_route": true,
+      "same_moves": true,
+      "H_minus_B": 0,
+      "fee_gap": 0,
+      "ops_gap": 0,
+      "query_gap": 0
+    },
+    {
+      "seed": 8401,
+      "order": "555",
+      "H": 12,
+      "B": 13,
+      "same_state": true,
+      "same_R": true,
+      "same_route": true,
+      "same_moves": true,
+      "H_minus_B": 0,
+      "fee_gap": 0,
+      "ops_gap": 0,
+      "query_gap": 0
+    },
+    {
+      "seed": 8402,
+      "order": "555",
+      "H": 8,
+      "B": 10,
+      "same_state": true,
+      "same_R": true,
+      "same_route": true,
+      "same_moves": true,
+      "H_minus_B": 0,
+      "fee_gap": 0,
+      "ops_gap": 0,
+      "query_gap": 0
+    },
+    {
+      "seed": 8403,
+      "order": "555",
+      "H": 18,
+      "B": 15,
+      "same_state": false,
+      "same_R": false,
+      "same_route": false,
+      "same_moves": false,
+      "H_minus_B": -3,
+      "fee_gap": 3,
+      "ops_gap": -6,
+      "query_gap": -1
+    },
+    {
+      "seed": 8401,
+      "order": "666",
+      "H": 7,
+      "B": 6,
+      "same_state": true,
+      "same_R": true,
+      "same_route": true,
+      "same_moves": false,
+      "H_minus_B": 1,
+      "fee_gap": 0,
+      "ops_gap": 1,
+      "query_gap": 1
+    },
+    {
+      "seed": 8402,
+      "order": "666",
+      "H": 5,
+      "B": 9,
+      "same_state": true,
+      "same_R": true,
+      "same_route": true,
+      "same_moves": false,
+      "H_minus_B": 1,
+      "fee_gap": 0,
+      "ops_gap": 1,
+      "query_gap": 1
+    },
+    {
+      "seed": 8403,
+      "order": "666",
+      "H": 4,
+      "B": 1,
+      "same_state": true,
+      "same_R": true,
+      "same_route": true,
+      "same_moves": false,
+      "H_minus_B": 0,
+      "fee_gap": 0,
+      "ops_gap": 0,
+      "query_gap": 0
+    }
+  ],
+  "conditional": {
+    "4": {
+      "before": [
+        14,
+        18
+      ],
+      "after": [
+        17,
+        19
+      ]
+    },
+    "5": {
+      "before": [
+        20,
+        20
+      ],
+      "after": [
+        23,
+        21
+      ]
+    },
+    "6": {
+      "before": [
+        26,
+        22
+      ],
+      "after": [
+        29,
+        23
+      ]
+    }
+  },
+  "probe_table": {
+    "00": 341,
+    "01": 20,
+    "10": 94,
+    "11": 40
+  },
+  "tamper_tests": 9
+}
