@@ -1,0 +1,122 @@
+{
+  "ledger": {
+    "reopen": [
+      [
+        null,
+        3
+      ],
+      2,
+      0,
+      "input or route drift",
+      "input or route drift"
+    ],
+    "race": [
+      [
+        "already claimed",
+        "already claimed",
+        "already claimed",
+        "won"
+      ],
+      1,
+      4
+    ]
+  },
+  "crash": {
+    "before": {
+      "effect": 0,
+      "before": "already claimed",
+      "swept": 1,
+      "state": "unknown",
+      "held": 4,
+      "retry": "paused",
+      "resume": "unsettled requests",
+      "open": 1,
+      "remaining": 4
+    },
+    "after": {
+      "effect": 1,
+      "before": "already claimed",
+      "swept": 1,
+      "state": "unknown",
+      "held": 4,
+      "retry": "paused",
+      "resume": "unsettled requests",
+      "ordinary": "reconciliation required",
+      "missing": "provider evidence missing",
+      "accepted": true,
+      "duplicate": false,
+      "conflict": "conflicting receipt",
+      "cache": 3,
+      "used": 2,
+      "open": 0,
+      "remaining": 0
+    },
+    "invented": {
+      "effect": 0,
+      "before": "already claimed",
+      "swept": 1,
+      "state": "unknown",
+      "held": 4,
+      "retry": "paused",
+      "resume": "unsettled requests",
+      "ordinary": "reconciliation required",
+      "missing": "provider evidence missing",
+      "accepted": true,
+      "duplicate": false,
+      "conflict": "conflicting receipt",
+      "cache": 99,
+      "used": 2,
+      "open": 0,
+      "remaining": 0
+    }
+  },
+  "evidence": {
+    "single": {
+      "initial": [
+        "supported",
+        "supported",
+        "supported"
+      ],
+      "removed": [
+        "unknown",
+        "unknown",
+        "supported"
+      ],
+      "unchanged": 3,
+      "refreshed": "input or route drift"
+    },
+    "dual": {
+      "initial": [
+        "supported",
+        "supported",
+        "supported"
+      ],
+      "removed": [
+        "supported",
+        "supported",
+        "supported"
+      ],
+      "unchanged": 3,
+      "refreshed": "input or route drift"
+    }
+  },
+  "shadow": {
+    "full": "agree",
+    "missing": "missing",
+    "drift": "binding",
+    "revoked": "denied",
+    "unknown": "hold",
+    "wrong": "review"
+  },
+  "environment": {
+    "size": 288,
+    "same": true,
+    "maxed": 288,
+    "missing": "not complete",
+    "field": "distorted field",
+    "transfer": "wrong recipient",
+    "score": "scorer drift",
+    "log": "accepted",
+    "derived_equal": false
+  }
+}

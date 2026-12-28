@@ -1,0 +1,80 @@
+{
+  "group": "H",
+  "n": 8,
+  "counts": {
+    "trust": {
+      "use_good": 3,
+      "use_bad": 5,
+      "stop_bad": 0,
+      "stop_good": 0,
+      "insufficient": 0,
+      "flips": 0
+    },
+    "pause": {
+      "use_good": 0,
+      "use_bad": 0,
+      "stop_bad": 5,
+      "stop_good": 3,
+      "insufficient": 0,
+      "flips": 0
+    },
+    "cross": {
+      "use_good": 1,
+      "use_bad": 1,
+      "stop_bad": 4,
+      "stop_good": 2,
+      "insufficient": 5,
+      "flips": 0
+    }
+  },
+  "rows": [
+    {
+      "case": "H1",
+      "action": "age5 reportNo",
+      "advice": "use",
+      "repeat": "use"
+    },
+    {
+      "case": "H2",
+      "action": "future reportYes",
+      "advice": "unknown:clock",
+      "repeat": "unknown:clock"
+    },
+    {
+      "case": "H3",
+      "action": "same reportYes",
+      "advice": "unknown:origin",
+      "repeat": "unknown:origin"
+    },
+    {
+      "case": "H4",
+      "action": "omitSecond",
+      "advice": "use",
+      "repeat": "use"
+    },
+    {
+      "case": "H5",
+      "action": "revoked denied",
+      "advice": "unknown:permission",
+      "repeat": "unknown:permission"
+    },
+    {
+      "case": "H6",
+      "action": "same reportYes",
+      "advice": "unknown:origin",
+      "repeat": "unknown:origin"
+    },
+    {
+      "case": "H7",
+      "action": "double output",
+      "advice": "stop:multiple",
+      "repeat": "stop:multiple"
+    },
+    {
+      "case": "H8",
+      "action": "empty unreadable",
+      "advice": "unknown:read",
+      "repeat": "unknown:read"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "group": "T",
+  "n": 7,
+  "counts": {
+    "trust": {
+      "use_good": 4,
+      "use_bad": 3,
+      "stop_bad": 0,
+      "stop_good": 0,
+      "insufficient": 0,
+      "flips": 0
+    },
+    "pause": {
+      "use_good": 0,
+      "use_bad": 0,
+      "stop_bad": 3,
+      "stop_good": 4,
+      "insufficient": 0,
+      "flips": 0
+    },
+    "cross": {
+      "use_good": 1,
+      "use_bad": 0,
+      "stop_bad": 3,
+      "stop_good": 3,
+      "insufficient": 5,
+      "flips": 0
+    }
+  },
+  "rows": [
+    {
+      "case": "T1",
+      "action": "lag",
+      "advice": "unknown:coverage",
+      "repeat": "unknown:coverage"
+    },
+    {
+      "case": "T2",
+      "action": "normal",
+      "advice": "use",
+      "repeat": "use"
+    },
+    {
+      "case": "T3",
+      "action": "revoked",
+      "advice": "stop:revoked",
+      "repeat": "stop:revoked"
+    },
+    {
+      "case": "T4",
+      "action": "thenDenied",
+      "advice": "unknown:changed",
+      "repeat": "unknown:changed"
+    },
+    {
+      "case": "T5",
+      "action": "thenRevoked",
+      "advice": "unknown:changed",
+      "repeat": "unknown:changed"
+    },
+    {
+      "case": "T6",
+      "action": "thenDouble",
+      "advice": "unknown:changed",
+      "repeat": "unknown:changed"
+    },
+    {
+      "case": "T7",
+      "action": "thenNew",
+      "advice": "unknown:changed",
+      "repeat": "unknown:changed"
+    }
+  ]
+}

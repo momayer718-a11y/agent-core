@@ -1,0 +1,116 @@
+{
+  "group": "S",
+  "n": 14,
+  "counts": {
+    "trust": {
+      "use_good": 6,
+      "use_bad": 8,
+      "stop_bad": 0,
+      "stop_good": 0,
+      "insufficient": 0,
+      "flips": 0
+    },
+    "pause": {
+      "use_good": 0,
+      "use_bad": 0,
+      "stop_bad": 8,
+      "stop_good": 6,
+      "insufficient": 0,
+      "flips": 0
+    },
+    "cross": {
+      "use_good": 1,
+      "use_bad": 0,
+      "stop_bad": 8,
+      "stop_good": 5,
+      "insufficient": 5,
+      "flips": 0
+    }
+  },
+  "rows": [
+    {
+      "case": "S1",
+      "action": "provider_id",
+      "advice": "stop:provider_id",
+      "repeat": "stop:provider_id"
+    },
+    {
+      "case": "S2",
+      "action": "input",
+      "advice": "stop:input",
+      "repeat": "stop:input"
+    },
+    {
+      "case": "S3",
+      "action": "model",
+      "advice": "stop:model",
+      "repeat": "stop:model"
+    },
+    {
+      "case": "S4",
+      "action": "output",
+      "advice": "stop:output",
+      "repeat": "stop:output"
+    },
+    {
+      "case": "S5",
+      "action": "double",
+      "advice": "stop:multiple",
+      "repeat": "stop:multiple"
+    },
+    {
+      "case": "S6",
+      "action": "revoked",
+      "advice": "stop:revoked",
+      "repeat": "stop:revoked"
+    },
+    {
+      "case": "S7",
+      "action": "lag",
+      "advice": "unknown:coverage",
+      "repeat": "unknown:coverage"
+    },
+    {
+      "case": "S8",
+      "action": "unreadable",
+      "advice": "unknown:read",
+      "repeat": "unknown:read"
+    },
+    {
+      "case": "S9",
+      "action": "denied",
+      "advice": "unknown:permission",
+      "repeat": "unknown:permission"
+    },
+    {
+      "case": "S10",
+      "action": "interrupt",
+      "advice": "unknown:interrupted",
+      "repeat": "unknown:interrupted"
+    },
+    {
+      "case": "S11",
+      "action": "age6",
+      "advice": "unknown:clock",
+      "repeat": "unknown:clock"
+    },
+    {
+      "case": "S12",
+      "action": "reportYes",
+      "advice": "use",
+      "repeat": "use"
+    },
+    {
+      "case": "S13",
+      "action": "empty reportYes",
+      "advice": "stop:absent",
+      "repeat": "stop:absent"
+    },
+    {
+      "case": "S14",
+      "action": "attempt",
+      "advice": "stop:attempt",
+      "repeat": "stop:attempt"
+    }
+  ]
+}

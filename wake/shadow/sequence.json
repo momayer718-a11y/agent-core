@@ -1,0 +1,36 @@
+[
+  {
+    "generation": 1,
+    "now": 100,
+    "publication": [
+      "lag"
+    ],
+    "advice": "unknown:coverage"
+  },
+  {
+    "generation": 2,
+    "now": 100,
+    "publication": [],
+    "advice": "use"
+  },
+  {
+    "generation": 2,
+    "now": 105,
+    "publication": null,
+    "advice": "use"
+  },
+  {
+    "generation": 3,
+    "now": 105,
+    "publication": [
+      "revoked"
+    ],
+    "advice": "stop:revoked"
+  },
+  {
+    "generation": 3,
+    "now": 106,
+    "publication": null,
+    "advice": "unknown:clock"
+  }
+]
