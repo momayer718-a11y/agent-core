@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 544" width="1080" height="544">
+<title>同一张三乘三盘面，禁入一轮或两轮</title>
+<desc>禁入左上格一轮后，移动数为五、四、三、六。连续禁入两轮后，移动数为五、三、一、零。</desc>
+<rect width="1080" height="544" fill="#f6f8fb"/>
+<g font-family="sans-serif">
+<text x="32" y="46" font-size="28" text-anchor="start" font-weight="700" fill="#172d42">同一格多禁一轮，六辆车就锁成了环</text>
+<text x="32" y="82" font-size="18" text-anchor="start" font-weight="400" fill="#172d42">每幅为轮初。红框格本轮禁止进入，原占车可离开。数字为该轮移动数。</text>
+<text x="246" y="130" font-size="19" text-anchor="middle" font-weight="600" fill="#172d42">第 1 轮</text>
+<text x="431" y="130" font-size="19" text-anchor="middle" font-weight="600" fill="#172d42">第 2 轮</text>
+<text x="616" y="130" font-size="19" text-anchor="middle" font-weight="600" fill="#172d42">第 3 轮</text>
+<text x="801" y="130" font-size="19" text-anchor="middle" font-weight="600" fill="#172d42">第 4 轮</text>
+<path d="M30 330 H1050" stroke="#d4deea"/>
+<text x="98" y="217" font-size="21" text-anchor="middle" font-weight="600" fill="#172d42">禁入 1 轮</text>
+<rect x="193" y="158" width="34" height="34" rx="5" fill="#ffe6e0" stroke="#b23822" stroke-width="3"/>
+<path transform="translate(210 175) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="229" y="158" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="265" y="158" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(282 175) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="193" y="194" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="229" y="194" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(246 211) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="265" y="194" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(282 211) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="193" y="230" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(210 247) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="229" y="230" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(246 247) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="265" y="230" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<text x="246" y="300" font-size="19" text-anchor="middle" font-weight="600" fill="#172d42">5 步</text>
+<path d="M324 211 h29 l-7 -6 m7 6 l-7 6" stroke="#8495a8" stroke-width="2" fill="none"/>
+<rect x="378" y="158" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="414" y="158" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(431 175) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="450" y="158" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="378" y="194" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(395 211) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="414" y="194" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="450" y="194" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(467 211) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="378" y="230" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(395 247) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="414" y="230" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(431 247) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="450" y="230" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(467 247) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="431" y="300" font-size="19" text-anchor="middle" font-weight="600" fill="#172d42">4 步</text>
+<path d="M509 211 h29 l-7 -6 m7 6 l-7 6" stroke="#8495a8" stroke-width="2" fill="none"/>
+<rect x="563" y="158" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(580 175) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="599" y="158" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(616 175) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="635" y="158" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(652 175) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="563" y="194" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="599" y="194" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(616 211) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="635" y="194" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(652 211) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="563" y="230" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="599" y="230" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="635" y="230" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(652 247) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="616" y="300" font-size="19" text-anchor="middle" font-weight="600" fill="#172d42">3 步</text>
+<path d="M694 211 h29 l-7 -6 m7 6 l-7 6" stroke="#8495a8" stroke-width="2" fill="none"/>
+<rect x="748" y="158" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="784" y="158" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(801 175) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="820" y="158" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(837 175) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="748" y="194" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(765 211) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="784" y="194" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(801 211) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="820" y="194" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="748" y="230" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(765 247) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="784" y="230" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="820" y="230" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(837 247) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="801" y="300" font-size="19" text-anchor="middle" font-weight="600" fill="#08765f">6 步</text>
+<text x="967" y="217" font-size="22" text-anchor="middle" font-weight="700" fill="#08765f">恢复全速</text>
+<text x="98" y="416" font-size="21" text-anchor="middle" font-weight="600" fill="#172d42">禁入 2 轮</text>
+<rect x="193" y="357" width="34" height="34" rx="5" fill="#ffe6e0" stroke="#b23822" stroke-width="3"/>
+<path transform="translate(210 374) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="229" y="357" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="265" y="357" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(282 374) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="193" y="393" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="229" y="393" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(246 410) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="265" y="393" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(282 410) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="193" y="429" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(210 446) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="229" y="429" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(246 446) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="265" y="429" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<text x="246" y="499" font-size="19" text-anchor="middle" font-weight="600" fill="#172d42">5 步</text>
+<path d="M324 410 h29 l-7 -6 m7 6 l-7 6" stroke="#8495a8" stroke-width="2" fill="none"/>
+<rect x="378" y="357" width="34" height="34" rx="5" fill="#ffe6e0" stroke="#b23822" stroke-width="3"/>
+<rect x="414" y="357" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(431 374) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="450" y="357" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="378" y="393" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(395 410) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="414" y="393" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="450" y="393" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(467 410) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="378" y="429" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(395 446) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="414" y="429" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(431 446) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="450" y="429" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(467 446) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="431" y="499" font-size="19" text-anchor="middle" font-weight="600" fill="#172d42">3 步</text>
+<path d="M509 410 h29 l-7 -6 m7 6 l-7 6" stroke="#8495a8" stroke-width="2" fill="none"/>
+<rect x="563" y="357" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="599" y="357" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(616 374) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="635" y="357" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(652 374) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="563" y="393" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="599" y="393" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(616 410) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="635" y="393" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(652 410) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="563" y="429" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(580 446) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="599" y="429" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="635" y="429" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(652 446) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="616" y="499" font-size="19" text-anchor="middle" font-weight="600" fill="#172d42">1 步</text>
+<path d="M694 410 h29 l-7 -6 m7 6 l-7 6" stroke="#8495a8" stroke-width="2" fill="none"/>
+<rect x="748" y="357" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(765 374) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="784" y="357" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(801 374) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="820" y="357" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="748" y="393" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="784" y="393" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(801 410) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="820" y="393" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(837 410) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="748" y="429" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(765 446) rotate(90)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#703ea6" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="784" y="429" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<rect x="820" y="429" width="34" height="34" rx="5" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<path transform="translate(837 446) rotate(0)" d="M-10 0 H10 M3 -7 L10 0 L3 7" stroke="#1d569d" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="801" y="499" font-size="19" text-anchor="middle" font-weight="600" fill="#b23822">0 步</text>
+<text x="967" y="416" font-size="22" text-anchor="middle" font-weight="700" fill="#b23822">永久全停</text>
+</g></svg>
