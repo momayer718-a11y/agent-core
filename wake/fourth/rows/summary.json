@@ -2,13 +2,14 @@
   "arms": {
     "B": {
       "codes": {
-        "X": 2
+        "X": 2,
+        "他": 1
       },
-      "commands": 11,
-      "corrected": 2,
+      "commands": 16,
+      "corrected": 3,
       "errors": 0,
       "first_before_press": 1,
-      "first_ok": 1,
+      "first_ok": 2,
       "first_ok_before_press": 0,
       "fixed": {
         "lost": 0,
@@ -17,15 +18,15 @@
         "untouched": 0
       },
       "kinds": {
-        "3": 2
+        "3": 3
       },
-      "measured": 2,
+      "measured": 3,
       "near_usable": 0,
-      "passed": 2,
-      "revised": 1,
-      "seats": 2,
+      "passed": 3,
+      "revised": 2,
+      "seats": 3,
       "shown": {
-        "lost": 2,
+        "lost": 3,
         "new": 0,
         "restored": 0,
         "untouched": 0
@@ -96,13 +97,13 @@
     },
     "P": {
       "codes": {
-        "X": 2
+        "X": 4
       },
-      "commands": 10,
-      "corrected": 2,
+      "commands": 21,
+      "corrected": 4,
       "errors": 0,
-      "first_before_press": 0,
-      "first_ok": 2,
+      "first_before_press": 1,
+      "first_ok": 3,
       "first_ok_before_press": 0,
       "fixed": {
         "lost": 0,
@@ -111,13 +112,13 @@
         "untouched": 0
       },
       "kinds": {
-        "3": 2
+        "3": 4
       },
-      "measured": 2,
+      "measured": 4,
       "near_usable": 0,
-      "passed": 2,
-      "revised": 2,
-      "seats": 2,
+      "passed": 4,
+      "revised": 3,
+      "seats": 4,
       "shown": {
         "lost": 0,
         "new": 0,
@@ -198,7 +199,7 @@
         null,
         null,
         null,
-        null,
+        "星浪竹",
         "",
         null
       ],
@@ -208,11 +209,11 @@
         null,
         null,
         null,
-        null,
+        21,
         18,
         null
       ],
-      "vector": "----"
+      "vector": "---他"
     },
     {
       "cleared": "空他",
@@ -262,7 +263,7 @@
       "cleared": "他-",
       "picks": [
         null,
-        null,
+        "竹星羽",
         null,
         "竹星羽",
         "竹浪星",
@@ -272,13 +273,13 @@
       "seed": 4207,
       "slots": [
         null,
-        null,
+        20,
         null,
         4,
         10,
         null
       ],
-      "vector": "---X"
+      "vector": "-X-X"
     },
     {
       "cleared": "空他",
@@ -306,7 +307,7 @@
       "cleared": "他他",
       "picks": [
         "竹羽浪",
-        null,
+        "浪羽竹",
         "竹浪星",
         null,
         "星竹浪",
@@ -316,27 +317,27 @@
       "seed": 8059,
       "slots": [
         6,
-        null,
+        19,
         8,
         null,
         14,
         11
       ],
-      "vector": "C-他-"
+      "vector": "CX他-"
     }
   ],
   "overall": {
     "codes": {
       "C": 3,
-      "X": 4,
-      "他": 7,
+      "X": 6,
+      "他": 8,
       "空": 4
     },
-    "commands": 105,
-    "corrected": 11,
+    "commands": 121,
+    "corrected": 14,
     "errors": 0,
-    "first_before_press": 2,
-    "first_ok": 15,
+    "first_before_press": 3,
+    "first_ok": 17,
     "first_ok_before_press": 1,
     "fixed": {
       "lost": 0,
@@ -347,15 +348,15 @@
     "kinds": {
       "0": 1,
       "2": 4,
-      "3": 13
+      "3": 16
     },
-    "measured": 17,
+    "measured": 20,
     "near_usable": 9,
-    "passed": 18,
-    "revised": 10,
-    "seats": 18,
+    "passed": 21,
+    "revised": 12,
+    "seats": 21,
     "shown": {
-      "lost": 2,
+      "lost": 3,
       "new": 5,
       "restored": 0,
       "untouched": 1
@@ -381,6 +382,12 @@
       "seed": 4207
     },
     {
+      "arm": "P",
+      "both_specific": true,
+      "same": true,
+      "seed": 8059
+    },
+    {
       "arm": "Z",
       "both_specific": false,
       "same": false,
@@ -394,9 +401,9 @@
     }
   ],
   "planned": 36,
-  "recorded": 18,
-  "returned": 18,
+  "recorded": 21,
+  "returned": 21,
   "scope": "三张已有台面的六个配对块。单列追加，不增加原世系机会。",
-  "sealed": 18,
+  "sealed": 21,
   "status": "partial"
 }
