@@ -66,7 +66,9 @@ def loss_map(rows, locks, starts, ends, results):
                          op[3] in list(m.PORTS) and set(op[1])<=set(m.PAPER)]
                 edited=[op for k,op in enumerate(ops) if k not in indices]
                 no_add,bad,_=independent(start,edited)
-                if not bad and no_add["bins"]==end["bins"]:
+                kept = [k+1 for k in range(len(ops)) if k not in indices]
+                original_bad = rows[i-1]["refused"]
+                if [kept[k-1] for k in bad]==original_bad and no_add["bins"]==end["bins"]:
                     without=m.relation(no_add)["K"]
                     assert without==r["without_new"]["K"]
             totals.append(dict(seed=seed,generation=g,arm=r["arm"],slot=i,
