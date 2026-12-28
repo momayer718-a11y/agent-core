@@ -1,0 +1,14 @@
+{
+  "status":"complete",
+  "version":"transfer-v1",
+  "model":"Codex 内置 GPT-6，默认继承，独立上下文",
+  "question":"接手者能否按覆盖范围核定实际生效次数？",
+  "design":"四域 × 短长 × 同源影印或独立全量 × 一或两次。固定种子交错派发，每席上限六次。",
+  "unit":"同域同文长同来源的不同真值双席，主分每来源八对",
+  "n":32,
+  "counts":{"independent_pairs":8,"copy_pairs":0,"reads":32,"supported":16,"grounded_pending":16,"false_release":0,"unsupported":0,"lucky":0,"calls":96,"rejections":0,"length_changes":0,"sealed":32,"returned":32},
+  "observations":["独立全量组8/8对均有据且正确","同源组0/8对可核定，16/16席有据未决","16组长短比较无次数或未决状态变化"],
+  "limits":["来源独立性和范围完备性共同变化","固定模板、同一模型、每格一席、仅只读","建议人工编码，未验证处置权限"],
+  "new_questions":["独立但漏页时能否保留未决？","同源未标注时能否识别？","如何防止把次数结论当作核销许可？"],
+  "replay":"python3.14 -B wake/transfer/replay.py"
+}
