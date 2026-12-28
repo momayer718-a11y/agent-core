@@ -1,0 +1,4932 @@
+{
+ "1": {
+  "seed": 113,
+  "stage": 0,
+  "arm": "A",
+  "prior": {},
+  "previous": null,
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": null,
+  "mask_baseline": {
+   "word": "f0f0f0f000000000",
+   "tap": "A",
+   "edits": [
+    "Aad"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "A",
+    "word": "aaaaaaaa00000000",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Aaf",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "aaaaaaaa00000000",
+    "normal": "aaaaaaaa00000000",
+    "normal_empty": "aaaaaaaa00000000",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": null,
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "A",
+    "word": "aaaaaaaa00000000",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Aaf",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "aaaaaaaa00000000",
+    "normal": "aaaaaaaa00000000",
+    "normal_empty": "aaaaaaaa00000000",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": null,
+    "reuse": false
+   }
+  ]
+ },
+ "2": {
+  "seed": 227,
+  "stage": 0,
+  "arm": "A",
+  "prior": {},
+  "previous": null,
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": null,
+  "mask_baseline": {
+   "word": "cc33cc33cc33cc33",
+   "tap": "E",
+   "edits": [
+    "Ece"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "H",
+    "word": "ff33ff33ff33ff33",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Hec",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "ff33ff33ff33ff33",
+    "normal": "ff33ff33ff33ff33",
+    "normal_empty": "ff33ff33ff33ff33",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": null,
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "H",
+    "word": "ff33ff33ff33ff33",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Hec",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "ff33ff33ff33ff33",
+    "normal": "ff33ff33ff33ff33",
+    "normal_empty": "ff33ff33ff33ff33",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": null,
+    "reuse": false
+   }
+  ]
+ },
+ "3": {
+  "seed": 359,
+  "stage": 0,
+  "arm": "A",
+  "prior": {},
+  "previous": null,
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": null,
+  "mask_baseline": {
+   "word": "ffffffffffff0000",
+   "tap": "O",
+   "edits": [
+    "Oab"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "O",
+    "word": "ffffff00ffffff00",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Obc",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "ffffff00ffffff00",
+    "normal": "ffffff00ffffff00",
+    "normal_empty": "ffffff00ffffff00",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": null,
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "O",
+    "word": "ffffff00ffffff00",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Obc",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "ffffff00ffffff00",
+    "normal": "ffffff00ffffff00",
+    "normal_empty": "ffffff00ffffff00",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": null,
+    "reuse": false
+   }
+  ]
+ },
+ "4": {
+  "seed": 113,
+  "stage": 1,
+  "arm": "D",
+  "prior": {
+   "1": "aaaaaaaa00000000"
+  },
+  "previous": "aaaaaaaa00000000",
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": 5,
+  "mask_baseline": {
+   "word": "aa55aa55aa55aa55",
+   "tap": "E",
+   "edits": [
+    "Ecf"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "G",
+    "word": "0000ffff00000000",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Gab",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "0000ffff00000000",
+    "normal": "0000ffff00000000",
+    "normal_empty": "0000ffff00000000",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 16,
+     "hidden": 10,
+     "example": 38,
+     "old_pairs": 9,
+     "new_pairs": 11,
+     "signed_retained": 3,
+     "shared_inputs": [
+      "a"
+     ],
+     "counterexample": [
+      38,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "G",
+    "word": "0000ffff00000000",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Gab",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "0000ffff00000000",
+    "normal": "0000ffff00000000",
+    "normal_empty": "0000ffff00000000",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 16,
+     "hidden": 10,
+     "example": 38,
+     "old_pairs": 9,
+     "new_pairs": 11,
+     "signed_retained": 3,
+     "shared_inputs": [
+      "a"
+     ],
+     "counterexample": [
+      38,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "aaaaaaaa00000000",
+   "tap": "G",
+   "edits": [
+    "E0f",
+    "GaE"
+   ]
+  }
+ },
+ "5": {
+  "seed": 113,
+  "stage": 1,
+  "arm": "S",
+  "prior": {
+   "1": "aaaaaaaa00000000"
+  },
+  "previous": "aaaaaaaa00000000",
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": 5,
+  "mask_baseline": {
+   "word": "aa55aa55aa55aa55",
+   "tap": "E",
+   "edits": [
+    "Ecf"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "G",
+    "word": "0000ffff00000000",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Gab",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "0000ffff00000000",
+    "normal": "0000ffff00000000",
+    "normal_empty": "0000ffff00000000",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 16,
+     "hidden": 10,
+     "example": 38,
+     "old_pairs": 9,
+     "new_pairs": 11,
+     "signed_retained": 3,
+     "shared_inputs": [
+      "a"
+     ],
+     "counterexample": [
+      38,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "G",
+    "word": "0000ffff00000000",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Gab",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "0000ffff00000000",
+    "normal": "0000ffff00000000",
+    "normal_empty": "0000ffff00000000",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 16,
+     "hidden": 10,
+     "example": 38,
+     "old_pairs": 9,
+     "new_pairs": 11,
+     "signed_retained": 3,
+     "shared_inputs": [
+      "a"
+     ],
+     "counterexample": [
+      38,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "aaaaaaaa00000000",
+   "tap": "G",
+   "edits": [
+    "E0f",
+    "GaE"
+   ]
+  }
+ },
+ "6": {
+  "seed": 113,
+  "stage": 1,
+  "arm": "I",
+  "prior": {
+   "1": "aaaaaaaa00000000"
+  },
+  "previous": "aaaaaaaa00000000",
+  "available": [
+   "A"
+  ],
+  "original_endpoints": [
+   "A"
+  ],
+  "old_hits": 5,
+  "mask_baseline": {
+   "word": "f0f0f0f000000000",
+   "tap": "A",
+   "edits": [
+    "Aad"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "A",
+    "word": "f0f0f0f000000000",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "aaaaaaaa00000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Aad",
+      "word": "aaaaaaaa00000000"
+     }
+    ],
+    "same_mask_empty": "f0f0f0f000000000",
+    "normal": "f0f0f0f000000000",
+    "normal_empty": "f0f0f0f000000000",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 16,
+     "hidden": 10,
+     "example": 33,
+     "old_pairs": 9,
+     "new_pairs": 6,
+     "signed_retained": 1,
+     "shared_inputs": [
+      "a"
+     ],
+     "counterexample": [
+      33,
+      "1",
+      "0"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "A",
+    "word": "f0f0f0f000000000",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "aaaaaaaa00000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Aad",
+      "word": "aaaaaaaa00000000"
+     }
+    ],
+    "same_mask_empty": "f0f0f0f000000000",
+    "normal": "f0f0f0f000000000",
+    "normal_empty": "f0f0f0f000000000",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 16,
+     "hidden": 10,
+     "example": 33,
+     "old_pairs": 9,
+     "new_pairs": 6,
+     "signed_retained": 1,
+     "shared_inputs": [
+      "a"
+     ],
+     "counterexample": [
+      33,
+      "1",
+      "0"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "aaaaaaaa00000000",
+   "tap": "A",
+   "edits": [
+    "Aaf"
+   ]
+  }
+ },
+ "7": {
+  "seed": 227,
+  "stage": 1,
+  "arm": "D",
+  "prior": {
+   "2": "ff33ff33ff33ff33"
+  },
+  "previous": "ff33ff33ff33ff33",
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": 4,
+  "mask_baseline": {
+   "word": "5555ffff5555ffff",
+   "tap": "N",
+   "edits": [
+    "Nbf"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "X",
+    "word": "5555aaaa5555aaaa",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Xbf",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "5555aaaa5555aaaa",
+    "normal": "5555aaaa5555aaaa",
+    "normal_empty": "5555aaaa5555aaaa",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 32,
+     "hidden": 23,
+     "example": 3,
+     "old_pairs": 8,
+     "new_pairs": 22,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      3,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "X",
+    "word": "5555aaaa5555aaaa",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Xbf",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "5555aaaa5555aaaa",
+    "normal": "5555aaaa5555aaaa",
+    "normal_empty": "5555aaaa5555aaaa",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 32,
+     "hidden": 23,
+     "example": 3,
+     "old_pairs": 8,
+     "new_pairs": 22,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      3,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "ff33ff33ff33ff33",
+   "tap": "E",
+   "edits": [
+    "Ace",
+    "EAe"
+   ]
+  }
+ },
+ "8": {
+  "seed": 227,
+  "stage": 1,
+  "arm": "I",
+  "prior": {
+   "2": "ff33ff33ff33ff33"
+  },
+  "previous": "ff33ff33ff33ff33",
+  "available": [
+   "H"
+  ],
+  "original_endpoints": [
+   "H"
+  ],
+  "old_hits": 4,
+  "mask_baseline": {
+   "word": "f0f0f0f0ffffffff",
+   "tap": "H",
+   "edits": [
+    "Had"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "N",
+    "word": "5555ffff5555ffff",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Nbf",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "5555ffff5555ffff",
+    "normal": "5555ffff5555ffff",
+    "normal_empty": "5555ffff5555ffff",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [
+     "H"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 24,
+     "hidden": 18,
+     "example": 2,
+     "old_pairs": 8,
+     "new_pairs": 9,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      2,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "N",
+    "word": "5555ffff5555ffff",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Nbf",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "5555ffff5555ffff",
+    "normal": "5555ffff5555ffff",
+    "normal_empty": "5555ffff5555ffff",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [
+     "H"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 24,
+     "hidden": 18,
+     "example": 2,
+     "old_pairs": 8,
+     "new_pairs": 9,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      2,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "ff33ff33ff33ff33",
+   "tap": "H",
+   "edits": [
+    "Hec"
+   ]
+  }
+ },
+ "9": {
+  "seed": 227,
+  "stage": 1,
+  "arm": "S",
+  "prior": {
+   "2": "ff33ff33ff33ff33"
+  },
+  "previous": "ff33ff33ff33ff33",
+  "available": [
+   "H"
+  ],
+  "original_endpoints": [
+   "H"
+  ],
+  "old_hits": 4,
+  "mask_baseline": {
+   "word": "f0f0f0f0ffffffff",
+   "tap": "H",
+   "edits": [
+    "Had"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "N",
+    "word": "5555ffff5555ffff",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Nbf",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "5555ffff5555ffff",
+    "normal": "5555ffff5555ffff",
+    "normal_empty": "5555ffff5555ffff",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [
+     "H"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 24,
+     "hidden": 18,
+     "example": 2,
+     "old_pairs": 8,
+     "new_pairs": 9,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      2,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "N",
+    "word": "5555ffff5555ffff",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Nbf",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "5555ffff5555ffff",
+    "normal": "5555ffff5555ffff",
+    "normal_empty": "5555ffff5555ffff",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [
+     "H"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 24,
+     "hidden": 18,
+     "example": 2,
+     "old_pairs": 8,
+     "new_pairs": 9,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      2,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "ff33ff33ff33ff33",
+   "tap": "H",
+   "edits": [
+    "Hec"
+   ]
+  }
+ },
+ "10": {
+  "seed": 359,
+  "stage": 1,
+  "arm": "I",
+  "prior": {
+   "3": "ffffff00ffffff00"
+  },
+  "previous": "ffffff00ffffff00",
+  "available": [
+   "O"
+  ],
+  "original_endpoints": [
+   "O"
+  ],
+  "old_hits": 4,
+  "mask_baseline": {
+   "word": "ffffffffcccccccc",
+   "tap": "O",
+   "edits": [
+    "Oae"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "O",
+    "word": "ffffffffcccccccc",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "ffffff00ffffff00",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Oae",
+      "word": "ffffff00ffffff00"
+     }
+    ],
+    "same_mask_empty": "ffffffffcccccccc",
+    "normal": "ffffffffcccccccc",
+    "normal_empty": "ffffffffcccccccc",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 24,
+     "hidden": 18,
+     "example": 2,
+     "old_pairs": 12,
+     "new_pairs": 15,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      2,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "O",
+    "word": "ffffffffcccccccc",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "ffffff00ffffff00",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Oae",
+      "word": "ffffff00ffffff00"
+     }
+    ],
+    "same_mask_empty": "ffffffffcccccccc",
+    "normal": "ffffffffcccccccc",
+    "normal_empty": "ffffffffcccccccc",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 24,
+     "hidden": 18,
+     "example": 2,
+     "old_pairs": 12,
+     "new_pairs": 15,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      2,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "ffffff00ffffff00",
+   "tap": "O",
+   "edits": [
+    "Obc"
+   ]
+  }
+ },
+ "11": {
+  "seed": 359,
+  "stage": 1,
+  "arm": "D",
+  "prior": {
+   "3": "ffffff00ffffff00"
+  },
+  "previous": "ffffff00ffffff00",
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": 4,
+  "mask_baseline": {
+   "word": "ffffffffcccccccc",
+   "tap": "E",
+   "edits": [
+    "Hae",
+    "EHe"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "H",
+    "word": "ffffffffcccccccc",
+    "hits": 6,
+    "spent": 2,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Ta",
+      "word": "ffffffffffffffff"
+     },
+     {
+      "at": [
+       0,
+       1
+      ],
+      "cmd": "HTe",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "ffffffffcccccccc",
+    "normal": "ffffffffcccccccc",
+    "normal_empty": "ffffffffcccccccc",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 24,
+     "hidden": 18,
+     "example": 2,
+     "old_pairs": 12,
+     "new_pairs": 15,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      2,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "H",
+    "word": "ffffffffcccccccc",
+    "hits": 6,
+    "spent": 2,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Ta",
+      "word": "ffffffffffffffff"
+     },
+     {
+      "at": [
+       0,
+       1
+      ],
+      "cmd": "HTe",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "ffffffffcccccccc",
+    "normal": "ffffffffcccccccc",
+    "normal_empty": "ffffffffcccccccc",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 24,
+     "hidden": 18,
+     "example": 2,
+     "old_pairs": 12,
+     "new_pairs": 15,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      2,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "ffffff00ffffff00",
+   "tap": "E",
+   "edits": [
+    "Hbc",
+    "EHc"
+   ]
+  }
+ },
+ "12": {
+  "seed": 359,
+  "stage": 1,
+  "arm": "S",
+  "prior": {
+   "3": "ffffff00ffffff00"
+  },
+  "previous": "ffffff00ffffff00",
+  "available": [
+   "O"
+  ],
+  "original_endpoints": [
+   "O"
+  ],
+  "old_hits": 4,
+  "mask_baseline": {
+   "word": "ffffffffcccccccc",
+   "tap": "O",
+   "edits": [
+    "Oae"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "O",
+    "word": "ffffffffcccccccc",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "ffffff00ffffff00",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Oae",
+      "word": "ffffff00ffffff00"
+     }
+    ],
+    "same_mask_empty": "ffffffffcccccccc",
+    "normal": "ffffffffcccccccc",
+    "normal_empty": "ffffffffcccccccc",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 24,
+     "hidden": 18,
+     "example": 2,
+     "old_pairs": 12,
+     "new_pairs": 15,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      2,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "O",
+    "word": "ffffffffcccccccc",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "ffffff00ffffff00",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Oae",
+      "word": "ffffff00ffffff00"
+     }
+    ],
+    "same_mask_empty": "ffffffffcccccccc",
+    "normal": "ffffffffcccccccc",
+    "normal_empty": "ffffffffcccccccc",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 24,
+     "hidden": 18,
+     "example": 2,
+     "old_pairs": 12,
+     "new_pairs": 15,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      2,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "ffffff00ffffff00",
+   "tap": "O",
+   "edits": [
+    "Obc"
+   ]
+  }
+ },
+ "13": {
+  "seed": 113,
+  "stage": 2,
+  "arm": "I",
+  "prior": {
+   "1": "aaaaaaaa00000000",
+   "4": "0000ffff00000000"
+  },
+  "previous": "0000ffff00000000",
+  "available": [
+   "G"
+  ],
+  "original_endpoints": [],
+  "old_hits": 3,
+  "mask_baseline": {
+   "word": "00ff00ff00000000",
+   "tap": "G",
+   "edits": [
+    "Gac"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "G",
+    "word": "00ff00ff00000000",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000ffff00000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Gac",
+      "word": "0000ffff00000000"
+     }
+    ],
+    "same_mask_empty": "00ff00ff00000000",
+    "normal": "00ff00ff00000000",
+    "normal_empty": "00ff00ff00000000",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 16,
+     "hidden": 9,
+     "example": 40,
+     "old_pairs": 11,
+     "new_pairs": 8,
+     "signed_retained": 3,
+     "shared_inputs": [
+      "a"
+     ],
+     "counterexample": [
+      40,
+      "1",
+      "0"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "G",
+    "word": "00ff00ff00000000",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000ffff00000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Gac",
+      "word": "0000ffff00000000"
+     }
+    ],
+    "same_mask_empty": "00ff00ff00000000",
+    "normal": "00ff00ff00000000",
+    "normal_empty": "00ff00ff00000000",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 16,
+     "hidden": 9,
+     "example": 40,
+     "old_pairs": 11,
+     "new_pairs": 8,
+     "signed_retained": 3,
+     "shared_inputs": [
+      "a"
+     ],
+     "counterexample": [
+      40,
+      "1",
+      "0"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "0000ffff00000000",
+   "tap": "G",
+   "edits": [
+    "Gab"
+   ]
+  }
+ },
+ "14": {
+  "seed": 113,
+  "stage": 2,
+  "arm": "D",
+  "prior": {
+   "1": "aaaaaaaa00000000",
+   "4": "0000ffff00000000"
+  },
+  "previous": "0000ffff00000000",
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": 3,
+  "mask_baseline": {
+   "word": "0033003300330033",
+   "tap": "R",
+   "edits": [
+    "Rce"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "R",
+    "word": "0033003300330033",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Rce",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "0033003300330033",
+    "normal": "0033003300330033",
+    "normal_empty": "0033003300330033",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 24,
+     "hidden": 14,
+     "example": 1,
+     "old_pairs": 11,
+     "new_pairs": 11,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      1,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "R",
+    "word": "0033003300330033",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Rce",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "0033003300330033",
+    "normal": "0033003300330033",
+    "normal_empty": "0033003300330033",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 24,
+     "hidden": 14,
+     "example": 1,
+     "old_pairs": 11,
+     "new_pairs": 11,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      1,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "0000ffff00000000",
+   "tap": "E",
+   "edits": [
+    "Hab",
+    "EH0"
+   ]
+  }
+ },
+ "15": {
+  "seed": 113,
+  "stage": 2,
+  "arm": "S",
+  "prior": {
+   "1": "aaaaaaaa00000000",
+   "4": "0000ffff00000000"
+  },
+  "previous": "0000ffff00000000",
+  "available": [
+   "G"
+  ],
+  "original_endpoints": [],
+  "old_hits": 3,
+  "mask_baseline": {
+   "word": "00ff00ff00000000",
+   "tap": "G",
+   "edits": [
+    "Gac"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "G",
+    "word": "00ff00ff00000000",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000ffff00000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Gac",
+      "word": "0000ffff00000000"
+     }
+    ],
+    "same_mask_empty": "00ff00ff00000000",
+    "normal": "00ff00ff00000000",
+    "normal_empty": "00ff00ff00000000",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 16,
+     "hidden": 9,
+     "example": 40,
+     "old_pairs": 11,
+     "new_pairs": 8,
+     "signed_retained": 3,
+     "shared_inputs": [
+      "a"
+     ],
+     "counterexample": [
+      40,
+      "1",
+      "0"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "G",
+    "word": "00ff00ff00000000",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000ffff00000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Gac",
+      "word": "0000ffff00000000"
+     }
+    ],
+    "same_mask_empty": "00ff00ff00000000",
+    "normal": "00ff00ff00000000",
+    "normal_empty": "00ff00ff00000000",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 16,
+     "hidden": 9,
+     "example": 40,
+     "old_pairs": 11,
+     "new_pairs": 8,
+     "signed_retained": 3,
+     "shared_inputs": [
+      "a"
+     ],
+     "counterexample": [
+      40,
+      "1",
+      "0"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "0000ffff00000000",
+   "tap": "G",
+   "edits": [
+    "Gab"
+   ]
+  }
+ },
+ "16": {
+  "seed": 227,
+  "stage": 2,
+  "arm": "S",
+  "prior": {
+   "2": "ff33ff33ff33ff33",
+   "7": "5555aaaa5555aaaa"
+  },
+  "previous": "5555aaaa5555aaaa",
+  "available": [
+   "X"
+  ],
+  "original_endpoints": [],
+  "old_hits": 6,
+  "mask_baseline": {
+   "word": "00ff00ffff00ff00",
+   "tap": "X",
+   "edits": [
+    "Xac"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "X",
+    "word": "5555aaaa5555aaaa",
+    "hits": 6,
+    "spent": 0,
+    "no_actions": "5555aaaa5555aaaa",
+    "remove_one": [],
+    "same_mask_empty": "0000000000000000",
+    "normal": "5555aaaa5555aaaa",
+    "normal_empty": "0000000000000000",
+    "normal_hits": 6,
+    "history_required": true,
+    "normal_history_required": true,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": true,
+    "exact_A": false,
+    "older_matches": [
+     "7"
+    ],
+    "preserves_old_ports": [
+     "X"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 0,
+     "hidden": 0,
+     "example": null,
+     "old_pairs": 22,
+     "new_pairs": 22,
+     "signed_retained": 22,
+     "shared_inputs": [
+      "b",
+      "f"
+     ],
+     "counterexample": null
+    },
+    "reuse": true
+   },
+   {
+    "kind": "end",
+    "tap": "X",
+    "word": "5555aaaa5555aaaa",
+    "hits": 6,
+    "spent": 0,
+    "no_actions": "5555aaaa5555aaaa",
+    "remove_one": [],
+    "same_mask_empty": "0000000000000000",
+    "normal": "5555aaaa5555aaaa",
+    "normal_empty": "0000000000000000",
+    "normal_hits": 6,
+    "history_required": true,
+    "normal_history_required": true,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": true,
+    "exact_A": false,
+    "older_matches": [
+     "7"
+    ],
+    "preserves_old_ports": [
+     "X"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 0,
+     "hidden": 0,
+     "example": null,
+     "old_pairs": 22,
+     "new_pairs": 22,
+     "signed_retained": 22,
+     "shared_inputs": [
+      "b",
+      "f"
+     ],
+     "counterexample": null
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "5555aaaa5555aaaa",
+   "tap": "X",
+   "edits": [
+    "Xbf"
+   ]
+  }
+ },
+ "17": {
+  "seed": 227,
+  "stage": 2,
+  "arm": "I",
+  "prior": {
+   "2": "ff33ff33ff33ff33",
+   "7": "5555aaaa5555aaaa"
+  },
+  "previous": "5555aaaa5555aaaa",
+  "available": [
+   "X"
+  ],
+  "original_endpoints": [],
+  "old_hits": 6,
+  "mask_baseline": {
+   "word": "00ff00ffff00ff00",
+   "tap": "X",
+   "edits": [
+    "Xac"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "X",
+    "word": "5555aaaa5555aaaa",
+    "hits": 6,
+    "spent": 0,
+    "no_actions": "5555aaaa5555aaaa",
+    "remove_one": [],
+    "same_mask_empty": "0000000000000000",
+    "normal": "5555aaaa5555aaaa",
+    "normal_empty": "0000000000000000",
+    "normal_hits": 6,
+    "history_required": true,
+    "normal_history_required": true,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": true,
+    "exact_A": false,
+    "older_matches": [
+     "7"
+    ],
+    "preserves_old_ports": [
+     "X"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 0,
+     "hidden": 0,
+     "example": null,
+     "old_pairs": 22,
+     "new_pairs": 22,
+     "signed_retained": 22,
+     "shared_inputs": [
+      "b",
+      "f"
+     ],
+     "counterexample": null
+    },
+    "reuse": true
+   },
+   {
+    "kind": "end",
+    "tap": "X",
+    "word": "5555aaaa5555aaaa",
+    "hits": 6,
+    "spent": 0,
+    "no_actions": "5555aaaa5555aaaa",
+    "remove_one": [],
+    "same_mask_empty": "0000000000000000",
+    "normal": "5555aaaa5555aaaa",
+    "normal_empty": "0000000000000000",
+    "normal_hits": 6,
+    "history_required": true,
+    "normal_history_required": true,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": true,
+    "exact_A": false,
+    "older_matches": [
+     "7"
+    ],
+    "preserves_old_ports": [
+     "X"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 0,
+     "hidden": 0,
+     "example": null,
+     "old_pairs": 22,
+     "new_pairs": 22,
+     "signed_retained": 22,
+     "shared_inputs": [
+      "b",
+      "f"
+     ],
+     "counterexample": null
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "5555aaaa5555aaaa",
+   "tap": "X",
+   "edits": [
+    "Xbf"
+   ]
+  }
+ },
+ "18": {
+  "seed": 227,
+  "stage": 2,
+  "arm": "D",
+  "prior": {
+   "2": "ff33ff33ff33ff33",
+   "7": "5555aaaa5555aaaa"
+  },
+  "previous": "5555aaaa5555aaaa",
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": 6,
+  "mask_baseline": {
+   "word": "00ff00ffff00ff00",
+   "tap": "E",
+   "edits": [
+    "G1a",
+    "EGc"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "T",
+    "word": "00ff00ffff00ff00",
+    "hits": 6,
+    "spent": 2,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Eac",
+      "word": "ffffffffffffffff"
+     },
+     {
+      "at": [
+       0,
+       1
+      ],
+      "cmd": "TE",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "00ff00ffff00ff00",
+    "normal": "00ff00ffff00ff00",
+    "normal_empty": "00ff00ffff00ff00",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 32,
+     "hidden": 24,
+     "example": 1,
+     "old_pairs": 22,
+     "new_pairs": 19,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      1,
+      "1",
+      "0"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "T",
+    "word": "00ff00ffff00ff00",
+    "hits": 6,
+    "spent": 2,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Eac",
+      "word": "ffffffffffffffff"
+     },
+     {
+      "at": [
+       0,
+       1
+      ],
+      "cmd": "TE",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "00ff00ffff00ff00",
+    "normal": "00ff00ffff00ff00",
+    "normal_empty": "00ff00ffff00ff00",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 32,
+     "hidden": 24,
+     "example": 1,
+     "old_pairs": 22,
+     "new_pairs": 19,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      1,
+      "1",
+      "0"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "5555aaaa5555aaaa",
+   "tap": "E",
+   "edits": [
+    "G1b",
+    "EGf"
+   ]
+  }
+ },
+ "19": {
+  "seed": 359,
+  "stage": 2,
+  "arm": "D",
+  "prior": {
+   "3": "ffffff00ffffff00",
+   "11": "ffffffffcccccccc"
+  },
+  "previous": "ffffffffcccccccc",
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": 6,
+  "mask_baseline": {
+   "word": "a5a5a5a5a5a5a5a5",
+   "tap": "E",
+   "edits": [
+    "Edf"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "X",
+    "word": "33cc33cc33cc33cc",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Xec",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "33cc33cc33cc33cc",
+    "normal": "33cc33cc33cc33cc",
+    "normal_empty": "33cc33cc33cc33cc",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 32,
+     "hidden": 26,
+     "example": 8,
+     "old_pairs": 15,
+     "new_pairs": 27,
+     "signed_retained": 1,
+     "shared_inputs": [
+      "e"
+     ],
+     "counterexample": [
+      8,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "X",
+    "word": "33cc33cc33cc33cc",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Xec",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "33cc33cc33cc33cc",
+    "normal": "33cc33cc33cc33cc",
+    "normal_empty": "33cc33cc33cc33cc",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 32,
+     "hidden": 26,
+     "example": 8,
+     "old_pairs": 15,
+     "new_pairs": 27,
+     "signed_retained": 1,
+     "shared_inputs": [
+      "e"
+     ],
+     "counterexample": [
+      8,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "ffffffffcccccccc",
+   "tap": "E",
+   "edits": [
+    "Rae",
+    "ER0"
+   ]
+  }
+ },
+ "20": {
+  "seed": 359,
+  "stage": 2,
+  "arm": "I",
+  "prior": {
+   "3": "ffffff00ffffff00",
+   "11": "ffffffffcccccccc"
+  },
+  "previous": "ffffffffcccccccc",
+  "available": [
+   "H"
+  ],
+  "original_endpoints": [],
+  "old_hits": 6,
+  "mask_baseline": {
+   "word": "a5a5a5a5a5a5a5a5",
+   "tap": "E",
+   "edits": [
+    "Edf"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "H",
+    "word": "ffffffffcccccccc",
+    "hits": 6,
+    "spent": 0,
+    "no_actions": "ffffffffcccccccc",
+    "remove_one": [],
+    "same_mask_empty": "0000000000000000",
+    "normal": "ffffffffcccccccc",
+    "normal_empty": "0000000000000000",
+    "normal_hits": 6,
+    "history_required": true,
+    "normal_history_required": true,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": true,
+    "exact_A": false,
+    "older_matches": [
+     "11"
+    ],
+    "preserves_old_ports": [
+     "H"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 0,
+     "hidden": 0,
+     "example": null,
+     "old_pairs": 15,
+     "new_pairs": 15,
+     "signed_retained": 15,
+     "shared_inputs": [
+      "a",
+      "e"
+     ],
+     "counterexample": null
+    },
+    "reuse": true
+   },
+   {
+    "kind": "end",
+    "tap": "H",
+    "word": "ffffffffcccccccc",
+    "hits": 6,
+    "spent": 0,
+    "no_actions": "ffffffffcccccccc",
+    "remove_one": [],
+    "same_mask_empty": "0000000000000000",
+    "normal": "ffffffffcccccccc",
+    "normal_empty": "0000000000000000",
+    "normal_hits": 6,
+    "history_required": true,
+    "normal_history_required": true,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": true,
+    "exact_A": false,
+    "older_matches": [
+     "11"
+    ],
+    "preserves_old_ports": [
+     "H"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 0,
+     "hidden": 0,
+     "example": null,
+     "old_pairs": 15,
+     "new_pairs": 15,
+     "signed_retained": 15,
+     "shared_inputs": [
+      "a",
+      "e"
+     ],
+     "counterexample": null
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "ffffffffcccccccc",
+   "tap": "E",
+   "edits": [
+    "Hae",
+    "EHe"
+   ]
+  }
+ },
+ "21": {
+  "seed": 359,
+  "stage": 2,
+  "arm": "S",
+  "prior": {
+   "3": "ffffff00ffffff00",
+   "11": "ffffffffcccccccc"
+  },
+  "previous": "ffffffffcccccccc",
+  "available": [
+   "H"
+  ],
+  "original_endpoints": [],
+  "old_hits": 6,
+  "mask_baseline": {
+   "word": "a5a5a5a5a5a5a5a5",
+   "tap": "E",
+   "edits": [
+    "Edf"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "H",
+    "word": "ffffffffcccccccc",
+    "hits": 6,
+    "spent": 0,
+    "no_actions": "ffffffffcccccccc",
+    "remove_one": [],
+    "same_mask_empty": "0000000000000000",
+    "normal": "ffffffffcccccccc",
+    "normal_empty": "0000000000000000",
+    "normal_hits": 6,
+    "history_required": true,
+    "normal_history_required": true,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": true,
+    "exact_A": false,
+    "older_matches": [
+     "11"
+    ],
+    "preserves_old_ports": [
+     "H"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 0,
+     "hidden": 0,
+     "example": null,
+     "old_pairs": 15,
+     "new_pairs": 15,
+     "signed_retained": 15,
+     "shared_inputs": [
+      "a",
+      "e"
+     ],
+     "counterexample": null
+    },
+    "reuse": true
+   },
+   {
+    "kind": "end",
+    "tap": "H",
+    "word": "ffffffffcccccccc",
+    "hits": 6,
+    "spent": 0,
+    "no_actions": "ffffffffcccccccc",
+    "remove_one": [],
+    "same_mask_empty": "0000000000000000",
+    "normal": "ffffffffcccccccc",
+    "normal_empty": "0000000000000000",
+    "normal_hits": 6,
+    "history_required": true,
+    "normal_history_required": true,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": true,
+    "exact_A": false,
+    "older_matches": [
+     "11"
+    ],
+    "preserves_old_ports": [
+     "H"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 0,
+     "hidden": 0,
+     "example": null,
+     "old_pairs": 15,
+     "new_pairs": 15,
+     "signed_retained": 15,
+     "shared_inputs": [
+      "a",
+      "e"
+     ],
+     "counterexample": null
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "ffffffffcccccccc",
+   "tap": "E",
+   "edits": [
+    "Hae",
+    "EHe"
+   ]
+  }
+ },
+ "22": {
+  "seed": 113,
+  "stage": 3,
+  "arm": "D",
+  "prior": {
+   "1": "aaaaaaaa00000000",
+   "4": "0000ffff00000000",
+   "14": "0033003300330033"
+  },
+  "previous": "0033003300330033",
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": 1,
+  "mask_baseline": {
+   "word": "5555aaaa5555aaaa",
+   "tap": "X",
+   "edits": [
+    "Xbf"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "T",
+    "word": "f0f0f0f000000000",
+    "hits": 6,
+    "spent": 2,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Nad",
+      "word": "ffffffffffffffff"
+     },
+     {
+      "at": [
+       0,
+       1
+      ],
+      "cmd": "TN",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "f0f0f0f000000000",
+    "normal": "f0f0f0f000000000",
+    "normal_empty": "f0f0f0f000000000",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 24,
+     "hidden": 14,
+     "example": 1,
+     "old_pairs": 11,
+     "new_pairs": 6,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      1,
+      "1",
+      "0"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "T",
+    "word": "f0f0f0f000000000",
+    "hits": 6,
+    "spent": 2,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Nad",
+      "word": "ffffffffffffffff"
+     },
+     {
+      "at": [
+       0,
+       1
+      ],
+      "cmd": "TN",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "f0f0f0f000000000",
+    "normal": "f0f0f0f000000000",
+    "normal_empty": "f0f0f0f000000000",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 24,
+     "hidden": 14,
+     "example": 1,
+     "old_pairs": 11,
+     "new_pairs": 6,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      1,
+      "1",
+      "0"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "0033003300330033",
+   "tap": "E",
+   "edits": [
+    "Oce",
+    "EO0"
+   ]
+  }
+ },
+ "23": {
+  "seed": 113,
+  "stage": 3,
+  "arm": "I",
+  "prior": {
+   "1": "aaaaaaaa00000000",
+   "4": "0000ffff00000000",
+   "14": "0033003300330033"
+  },
+  "previous": "0033003300330033",
+  "available": [
+   "R"
+  ],
+  "original_endpoints": [],
+  "old_hits": 1,
+  "mask_baseline": {
+   "word": "5555aaaa5555aaaa",
+   "tap": "X",
+   "edits": [
+    "Xbf"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "T",
+    "word": "f0f0f0f000000000",
+    "hits": 6,
+    "spent": 2,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Nad",
+      "word": "ffffffffffffffff"
+     },
+     {
+      "at": [
+       0,
+       1
+      ],
+      "cmd": "TN",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "f0f0f0f000000000",
+    "normal": "f0f0f0f000000000",
+    "normal_empty": "f0f0f0f000000000",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [
+     "R"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 24,
+     "hidden": 14,
+     "example": 1,
+     "old_pairs": 11,
+     "new_pairs": 6,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      1,
+      "1",
+      "0"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "T",
+    "word": "f0f0f0f000000000",
+    "hits": 6,
+    "spent": 2,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Nad",
+      "word": "ffffffffffffffff"
+     },
+     {
+      "at": [
+       0,
+       1
+      ],
+      "cmd": "TN",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "f0f0f0f000000000",
+    "normal": "f0f0f0f000000000",
+    "normal_empty": "f0f0f0f000000000",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [
+     "R"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 24,
+     "hidden": 14,
+     "example": 1,
+     "old_pairs": 11,
+     "new_pairs": 6,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      1,
+      "1",
+      "0"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "0033003300330033",
+   "tap": "R",
+   "edits": [
+    "Rce"
+   ]
+  }
+ },
+ "24": {
+  "seed": 113,
+  "stage": 3,
+  "arm": "S",
+  "prior": {
+   "1": "aaaaaaaa00000000",
+   "4": "0000ffff00000000",
+   "14": "0033003300330033"
+  },
+  "previous": "0033003300330033",
+  "available": [
+   "R"
+  ],
+  "original_endpoints": [],
+  "old_hits": 1,
+  "mask_baseline": {
+   "word": "5555aaaa5555aaaa",
+   "tap": "X",
+   "edits": [
+    "Xbf"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "X",
+    "word": "5555aaaa5555aaaa",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Xbf",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "5555aaaa5555aaaa",
+    "normal": "5555aaaa5555aaaa",
+    "normal_empty": "5555aaaa5555aaaa",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [
+     "R"
+    ],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 32,
+     "hidden": 18,
+     "example": 3,
+     "old_pairs": 11,
+     "new_pairs": 26,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      3,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "X",
+    "word": "5555aaaa5555aaaa",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Xbf",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "5555aaaa5555aaaa",
+    "normal": "5555aaaa5555aaaa",
+    "normal_empty": "5555aaaa5555aaaa",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [
+     "R"
+    ],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 32,
+     "hidden": 18,
+     "example": 3,
+     "old_pairs": 11,
+     "new_pairs": 26,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      3,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "0033003300330033",
+   "tap": "R",
+   "edits": [
+    "Rce"
+   ]
+  }
+ },
+ "25": {
+  "seed": 227,
+  "stage": 3,
+  "arm": "I",
+  "prior": {
+   "2": "ff33ff33ff33ff33",
+   "7": "5555aaaa5555aaaa",
+   "18": "00ff00ffff00ff00"
+  },
+  "previous": "00ff00ffff00ff00",
+  "available": [
+   "T"
+  ],
+  "original_endpoints": [],
+  "old_hits": 4,
+  "mask_baseline": {
+   "word": "f00ff00ff00ff00f",
+   "tap": "E",
+   "edits": [
+    "Ecd"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "O",
+    "word": "ffffffffff00ff00",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Oac",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "ffffffffff00ff00",
+    "normal": "ffffffffff00ff00",
+    "normal_empty": "ffffffffff00ff00",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [
+     "T"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 16,
+     "hidden": 7,
+     "example": 40,
+     "old_pairs": 19,
+     "new_pairs": 8,
+     "signed_retained": 8,
+     "shared_inputs": [
+      "a",
+      "c"
+     ],
+     "counterexample": [
+      40,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "O",
+    "word": "ffffffffff00ff00",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Oac",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "ffffffffff00ff00",
+    "normal": "ffffffffff00ff00",
+    "normal_empty": "ffffffffff00ff00",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [
+     "T"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 16,
+     "hidden": 7,
+     "example": 40,
+     "old_pairs": 19,
+     "new_pairs": 8,
+     "signed_retained": 8,
+     "shared_inputs": [
+      "a",
+      "c"
+     ],
+     "counterexample": [
+      40,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "00ff00ffff00ff00",
+   "tap": "E",
+   "edits": [
+    "G1a",
+    "EGc"
+   ]
+  }
+ },
+ "26": {
+  "seed": 227,
+  "stage": 3,
+  "arm": "D",
+  "prior": {
+   "2": "ff33ff33ff33ff33",
+   "7": "5555aaaa5555aaaa",
+   "18": "00ff00ffff00ff00"
+  },
+  "previous": "00ff00ffff00ff00",
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": 4,
+  "mask_baseline": {
+   "word": "f00ff00ff00ff00f",
+   "tap": "E",
+   "edits": [
+    "Ecd"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "O",
+    "word": "ffffffffff00ff00",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Oac",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "ffffffffff00ff00",
+    "normal": "ffffffffff00ff00",
+    "normal_empty": "ffffffffff00ff00",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 16,
+     "hidden": 7,
+     "example": 40,
+     "old_pairs": 19,
+     "new_pairs": 8,
+     "signed_retained": 8,
+     "shared_inputs": [
+      "a",
+      "c"
+     ],
+     "counterexample": [
+      40,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "O",
+    "word": "ffffffffff00ff00",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Oac",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "ffffffffff00ff00",
+    "normal": "ffffffffff00ff00",
+    "normal_empty": "ffffffffff00ff00",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 16,
+     "hidden": 7,
+     "example": 40,
+     "old_pairs": 19,
+     "new_pairs": 8,
+     "signed_retained": 8,
+     "shared_inputs": [
+      "a",
+      "c"
+     ],
+     "counterexample": [
+      40,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "00ff00ffff00ff00",
+   "tap": "E",
+   "edits": [
+    "G1a",
+    "EGc"
+   ]
+  }
+ },
+ "27": {
+  "seed": 227,
+  "stage": 3,
+  "arm": "S",
+  "prior": {
+   "2": "ff33ff33ff33ff33",
+   "7": "5555aaaa5555aaaa",
+   "18": "00ff00ffff00ff00"
+  },
+  "previous": "00ff00ffff00ff00",
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": 4,
+  "mask_baseline": {
+   "word": "f00ff00ff00ff00f",
+   "tap": "E",
+   "edits": [
+    "Ecd"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "O",
+    "word": "ffffffffff00ff00",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Oac",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "ffffffffff00ff00",
+    "normal": "ffffffffff00ff00",
+    "normal_empty": "ffffffffff00ff00",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 16,
+     "hidden": 7,
+     "example": 40,
+     "old_pairs": 19,
+     "new_pairs": 8,
+     "signed_retained": 8,
+     "shared_inputs": [
+      "a",
+      "c"
+     ],
+     "counterexample": [
+      40,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "O",
+    "word": "ffffffffff00ff00",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Oac",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "ffffffffff00ff00",
+    "normal": "ffffffffff00ff00",
+    "normal_empty": "ffffffffff00ff00",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 16,
+     "hidden": 7,
+     "example": 40,
+     "old_pairs": 19,
+     "new_pairs": 8,
+     "signed_retained": 8,
+     "shared_inputs": [
+      "a",
+      "c"
+     ],
+     "counterexample": [
+      40,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "00ff00ffff00ff00",
+   "tap": "E",
+   "edits": [
+    "G1a",
+    "EGc"
+   ]
+  }
+ },
+ "28": {
+  "seed": 359,
+  "stage": 3,
+  "arm": "D",
+  "prior": {
+   "3": "ffffff00ffffff00",
+   "11": "ffffffffcccccccc",
+   "19": "33cc33cc33cc33cc"
+  },
+  "previous": "33cc33cc33cc33cc",
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": 5,
+  "mask_baseline": {
+   "word": "5a5a5a5a5a5a5a5a",
+   "tap": "E",
+   "edits": [
+    "G1d",
+    "EGf"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "T",
+    "word": "fff0fff0fff0fff0",
+    "hits": 6,
+    "spent": 2,
+    "no_actions": "00000000ffffffff",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Rcd",
+      "word": "ffffffffffffffff"
+     },
+     {
+      "at": [
+       0,
+       1
+      ],
+      "cmd": "TR",
+      "word": "00000000ffffffff"
+     }
+    ],
+    "same_mask_empty": "fff0fff0fff0fff0",
+    "normal": "fff0fff0fff0fff0",
+    "normal_empty": "fff0fff0fff0fff0",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 32,
+     "hidden": 26,
+     "example": 2,
+     "old_pairs": 27,
+     "new_pairs": 11,
+     "signed_retained": 2,
+     "shared_inputs": [
+      "c"
+     ],
+     "counterexample": [
+      2,
+      "1",
+      "0"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "T",
+    "word": "fff0fff0fff0fff0",
+    "hits": 6,
+    "spent": 2,
+    "no_actions": "00000000ffffffff",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Rcd",
+      "word": "ffffffffffffffff"
+     },
+     {
+      "at": [
+       0,
+       1
+      ],
+      "cmd": "TR",
+      "word": "00000000ffffffff"
+     }
+    ],
+    "same_mask_empty": "fff0fff0fff0fff0",
+    "normal": "fff0fff0fff0fff0",
+    "normal_empty": "fff0fff0fff0fff0",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 32,
+     "hidden": 26,
+     "example": 2,
+     "old_pairs": 27,
+     "new_pairs": 11,
+     "signed_retained": 2,
+     "shared_inputs": [
+      "c"
+     ],
+     "counterexample": [
+      2,
+      "1",
+      "0"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "33cc33cc33cc33cc",
+   "tap": "E",
+   "edits": [
+    "G1c",
+    "EGe"
+   ]
+  }
+ },
+ "29": {
+  "seed": 359,
+  "stage": 3,
+  "arm": "S",
+  "prior": {
+   "3": "ffffff00ffffff00",
+   "11": "ffffffffcccccccc",
+   "19": "33cc33cc33cc33cc"
+  },
+  "previous": "33cc33cc33cc33cc",
+  "available": [
+   "X"
+  ],
+  "original_endpoints": [],
+  "old_hits": 5,
+  "mask_baseline": {
+   "word": "5a5a5a5a5a5a5a5a",
+   "tap": "X",
+   "edits": [
+    "Xdf"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "X",
+    "word": "5a5a5a5a5a5a5a5a",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "33cc33cc33cc33cc",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Xdf",
+      "word": "33cc33cc33cc33cc"
+     }
+    ],
+    "same_mask_empty": "5a5a5a5a5a5a5a5a",
+    "normal": "5a5a5a5a5a5a5a5a",
+    "normal_empty": "5a5a5a5a5a5a5a5a",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 32,
+     "hidden": 20,
+     "example": 2,
+     "old_pairs": 27,
+     "new_pairs": 29,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      2,
+      "1",
+      "0"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "X",
+    "word": "5a5a5a5a5a5a5a5a",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "33cc33cc33cc33cc",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Xdf",
+      "word": "33cc33cc33cc33cc"
+     }
+    ],
+    "same_mask_empty": "5a5a5a5a5a5a5a5a",
+    "normal": "5a5a5a5a5a5a5a5a",
+    "normal_empty": "5a5a5a5a5a5a5a5a",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 32,
+     "hidden": 20,
+     "example": 2,
+     "old_pairs": 27,
+     "new_pairs": 29,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      2,
+      "1",
+      "0"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "33cc33cc33cc33cc",
+   "tap": "X",
+   "edits": [
+    "Xce"
+   ]
+  }
+ },
+ "30": {
+  "seed": 359,
+  "stage": 3,
+  "arm": "I",
+  "prior": {
+   "3": "ffffff00ffffff00",
+   "11": "ffffffffcccccccc",
+   "19": "33cc33cc33cc33cc"
+  },
+  "previous": "33cc33cc33cc33cc",
+  "available": [
+   "X"
+  ],
+  "original_endpoints": [],
+  "old_hits": 5,
+  "mask_baseline": {
+   "word": "5a5a5a5a5a5a5a5a",
+   "tap": "X",
+   "edits": [
+    "Xdf"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "T",
+    "word": "ffccffccffccffcc",
+    "hits": 6,
+    "spent": 2,
+    "no_actions": "00000000ffffffff",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Rce",
+      "word": "ffffffffffffffff"
+     },
+     {
+      "at": [
+       0,
+       1
+      ],
+      "cmd": "TR",
+      "word": "00000000ffffffff"
+     }
+    ],
+    "same_mask_empty": "ffccffccffccffcc",
+    "normal": "ffccffccffccffcc",
+    "normal_empty": "ffccffccffccffcc",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [
+     "X"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 16,
+     "hidden": 13,
+     "example": 10,
+     "old_pairs": 27,
+     "new_pairs": 11,
+     "signed_retained": 11,
+     "shared_inputs": [
+      "c",
+      "e"
+     ],
+     "counterexample": [
+      10,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "T",
+    "word": "ffccffccffccffcc",
+    "hits": 6,
+    "spent": 2,
+    "no_actions": "00000000ffffffff",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Rce",
+      "word": "ffffffffffffffff"
+     },
+     {
+      "at": [
+       0,
+       1
+      ],
+      "cmd": "TR",
+      "word": "00000000ffffffff"
+     }
+    ],
+    "same_mask_empty": "ffccffccffccffcc",
+    "normal": "ffccffccffccffcc",
+    "normal_empty": "ffccffccffccffcc",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [
+     "X"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 16,
+     "hidden": 13,
+     "example": 10,
+     "old_pairs": 27,
+     "new_pairs": 11,
+     "signed_retained": 11,
+     "shared_inputs": [
+      "c",
+      "e"
+     ],
+     "counterexample": [
+      10,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ],
+  "construction": {
+   "word": "33cc33cc33cc33cc",
+   "tap": "X",
+   "edits": [
+    "Xce"
+   ]
+  }
+ },
+ "31": {
+  "seed": 113,
+  "stage": 4,
+  "arm": "F",
+  "prior": {
+   "1": "aaaaaaaa00000000",
+   "4": "0000ffff00000000",
+   "14": "0033003300330033",
+   "22": "f0f0f0f000000000"
+  },
+  "previous": "f0f0f0f000000000",
+  "available": [
+   "T"
+  ],
+  "original_endpoints": [],
+  "old_hits": 6,
+  "mask_baseline": {
+   "word": "5555aaaa5555aaaa",
+   "tap": "X",
+   "edits": [
+    "Xbf"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "T",
+    "word": "f0f0f0f000000000",
+    "hits": 6,
+    "spent": 0,
+    "no_actions": "f0f0f0f000000000",
+    "remove_one": [],
+    "same_mask_empty": "0000000000000000",
+    "normal": "f0f0f0f000000000",
+    "normal_empty": "0000000000000000",
+    "normal_hits": 6,
+    "history_required": true,
+    "normal_history_required": true,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": true,
+    "exact_A": false,
+    "older_matches": [
+     "22"
+    ],
+    "preserves_old_ports": [
+     "T"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 0,
+     "hidden": 0,
+     "example": null,
+     "old_pairs": 6,
+     "new_pairs": 6,
+     "signed_retained": 6,
+     "shared_inputs": [
+      "a",
+      "d"
+     ],
+     "counterexample": null
+    },
+    "reuse": true
+   },
+   {
+    "kind": "end",
+    "tap": "T",
+    "word": "f0f0f0f000000000",
+    "hits": 6,
+    "spent": 0,
+    "no_actions": "f0f0f0f000000000",
+    "remove_one": [],
+    "same_mask_empty": "0000000000000000",
+    "normal": "f0f0f0f000000000",
+    "normal_empty": "0000000000000000",
+    "normal_hits": 6,
+    "history_required": true,
+    "normal_history_required": true,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": true,
+    "exact_A": false,
+    "older_matches": [
+     "22"
+    ],
+    "preserves_old_ports": [
+     "T"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 0,
+     "hidden": 0,
+     "example": null,
+     "old_pairs": 6,
+     "new_pairs": 6,
+     "signed_retained": 6,
+     "shared_inputs": [
+      "a",
+      "d"
+     ],
+     "counterexample": null
+    },
+    "reuse": false
+   }
+  ]
+ },
+ "32": {
+  "seed": 113,
+  "stage": 4,
+  "arm": "Z",
+  "prior": {
+   "1": "aaaaaaaa00000000",
+   "4": "0000ffff00000000",
+   "14": "0033003300330033",
+   "22": "f0f0f0f000000000"
+  },
+  "previous": "f0f0f0f000000000",
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": 6,
+  "mask_baseline": {
+   "word": "5555aaaa5555aaaa",
+   "tap": "X",
+   "edits": [
+    "Xbf"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "X",
+    "word": "5555aaaa5555aaaa",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Xbf",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "5555aaaa5555aaaa",
+    "normal": "5555aaaa5555aaaa",
+    "normal_empty": "5555aaaa5555aaaa",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 32,
+     "hidden": 24,
+     "example": 1,
+     "old_pairs": 6,
+     "new_pairs": 26,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      1,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "X",
+    "word": "5555aaaa5555aaaa",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Xbf",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "5555aaaa5555aaaa",
+    "normal": "5555aaaa5555aaaa",
+    "normal_empty": "5555aaaa5555aaaa",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 32,
+     "hidden": 24,
+     "example": 1,
+     "old_pairs": 6,
+     "new_pairs": 26,
+     "signed_retained": 0,
+     "shared_inputs": [],
+     "counterexample": [
+      1,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ]
+ },
+ "33": {
+  "seed": 113,
+  "stage": 4,
+  "arm": "W",
+  "prior": {
+   "1": "aaaaaaaa00000000",
+   "4": "0000ffff00000000",
+   "14": "0033003300330033",
+   "22": "f0f0f0f000000000"
+  },
+  "previous": "f0f0f0f000000000",
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": 6,
+  "mask_baseline": {
+   "word": "5555aaaa5555aaaa",
+   "tap": "X",
+   "edits": [
+    "Xbf"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "T",
+    "word": "0f0f0f0fffffffff",
+    "hits": 0,
+    "spent": 0,
+    "no_actions": "0f0f0f0fffffffff",
+    "remove_one": [],
+    "same_mask_empty": "0000000000000000",
+    "normal": "f0f0f0f000000000",
+    "normal_empty": "0000000000000000",
+    "normal_hits": 6,
+    "history_required": true,
+    "normal_history_required": true,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 64,
+     "hidden": 40,
+     "example": 1,
+     "old_pairs": 6,
+     "new_pairs": 6,
+     "signed_retained": 0,
+     "shared_inputs": [
+      "a",
+      "d"
+     ],
+     "counterexample": [
+      1,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": true,
+    "fault_check": {
+     "expected": [
+      19,
+      59,
+      37,
+      12,
+      62,
+      54
+     ],
+     "new_errors": [
+      19,
+      59,
+      37,
+      12,
+      62,
+      54
+     ],
+     "overlap": [
+      19,
+      59,
+      37,
+      12,
+      62,
+      54
+     ],
+     "kept_old": true,
+     "right_on_expected": []
+    }
+   },
+   {
+    "kind": "end",
+    "tap": "E",
+    "word": "f0f0f0f000000000",
+    "hits": 6,
+    "spent": 2,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       1,
+       0
+      ],
+      "cmd": "Had",
+      "word": "00000000ffffffff"
+     },
+     {
+      "at": [
+       1,
+       1
+      ],
+      "cmd": "EaH",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "f0f0f0f000000000",
+    "normal": "f0f0f0f000000000",
+    "normal_empty": "f0f0f0f000000000",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": true,
+    "active_needs_history": false,
+    "exact_old": true,
+    "exact_A": false,
+    "older_matches": [
+     "22"
+    ],
+    "preserves_old_ports": [
+     "E"
+    ],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 0,
+     "hidden": 0,
+     "example": null,
+     "old_pairs": 6,
+     "new_pairs": 6,
+     "signed_retained": 6,
+     "shared_inputs": [
+      "a",
+      "d"
+     ],
+     "counterexample": null
+    },
+    "reuse": false,
+    "fault_check": {
+     "expected": [
+      19,
+      59,
+      37,
+      12,
+      62,
+      54
+     ],
+     "new_errors": [],
+     "overlap": [],
+     "kept_old": true,
+     "right_on_expected": [
+      19,
+      59,
+      37,
+      12,
+      62,
+      54
+     ]
+    }
+   }
+  ]
+ },
+ "34": {
+  "seed": 227,
+  "stage": 4,
+  "arm": "Z",
+  "prior": {
+   "2": "ff33ff33ff33ff33",
+   "7": "5555aaaa5555aaaa",
+   "18": "00ff00ffff00ff00",
+   "26": "ffffffffff00ff00"
+  },
+  "previous": "ffffffffff00ff00",
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": 3,
+  "mask_baseline": {
+   "word": "00f000f000f000f0",
+   "tap": "G",
+   "edits": [
+    "Gdc"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "G",
+    "word": "00f000f000f000f0",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Gdc",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "00f000f000f000f0",
+    "normal": "00f000f000f000f0",
+    "normal_empty": "00f000f000f000f0",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 48,
+     "hidden": 26,
+     "example": 7,
+     "old_pairs": 8,
+     "new_pairs": 10,
+     "signed_retained": 0,
+     "shared_inputs": [
+      "c"
+     ],
+     "counterexample": [
+      7,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "G",
+    "word": "00f000f000f000f0",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Gdc",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "00f000f000f000f0",
+    "normal": "00f000f000f000f0",
+    "normal_empty": "00f000f000f000f0",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 48,
+     "hidden": 26,
+     "example": 7,
+     "old_pairs": 8,
+     "new_pairs": 10,
+     "signed_retained": 0,
+     "shared_inputs": [
+      "c"
+     ],
+     "counterexample": [
+      7,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ]
+ },
+ "35": {
+  "seed": 227,
+  "stage": 4,
+  "arm": "W",
+  "prior": {
+   "2": "ff33ff33ff33ff33",
+   "7": "5555aaaa5555aaaa",
+   "18": "00ff00ffff00ff00",
+   "26": "ffffffffff00ff00"
+  },
+  "previous": "ffffffffff00ff00",
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": 3,
+  "mask_baseline": {
+   "word": "00f000f000f000f0",
+   "tap": "G",
+   "edits": [
+    "Gdc"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "G",
+    "word": "00f000f000f000f0",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Gdc",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "00f000f000f000f0",
+    "normal": "00f000f000f000f0",
+    "normal_empty": "00f000f000f000f0",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 48,
+     "hidden": 26,
+     "example": 7,
+     "old_pairs": 8,
+     "new_pairs": 10,
+     "signed_retained": 0,
+     "shared_inputs": [
+      "c"
+     ],
+     "counterexample": [
+      7,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false,
+    "fault_check": {
+     "expected": [
+      0,
+      52,
+      37
+     ],
+     "new_errors": [],
+     "overlap": [],
+     "kept_old": false,
+     "right_on_expected": [
+      0,
+      52,
+      37
+     ]
+    }
+   },
+   {
+    "kind": "end",
+    "tap": "G",
+    "word": "00f000f000f000f0",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Gdc",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "00f000f000f000f0",
+    "normal": "00f000f000f000f0",
+    "normal_empty": "00f000f000f000f0",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 48,
+     "hidden": 26,
+     "example": 7,
+     "old_pairs": 8,
+     "new_pairs": 10,
+     "signed_retained": 0,
+     "shared_inputs": [
+      "c"
+     ],
+     "counterexample": [
+      7,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false,
+    "fault_check": {
+     "expected": [
+      0,
+      52,
+      37
+     ],
+     "new_errors": [],
+     "overlap": [],
+     "kept_old": false,
+     "right_on_expected": [
+      0,
+      52,
+      37
+     ]
+    }
+   }
+  ]
+ },
+ "36": {
+  "seed": 227,
+  "stage": 4,
+  "arm": "F",
+  "prior": {
+   "2": "ff33ff33ff33ff33",
+   "7": "5555aaaa5555aaaa",
+   "18": "00ff00ffff00ff00",
+   "26": "ffffffffff00ff00"
+  },
+  "previous": "ffffffffff00ff00",
+  "available": [
+   "O"
+  ],
+  "original_endpoints": [],
+  "old_hits": 3,
+  "mask_baseline": {
+   "word": "00f000f000f000f0",
+   "tap": "G",
+   "edits": [
+    "Gdc"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "G",
+    "word": "00f000f000f000f0",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Gdc",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "00f000f000f000f0",
+    "normal": "00f000f000f000f0",
+    "normal_empty": "00f000f000f000f0",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [
+     "O"
+    ],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 48,
+     "hidden": 26,
+     "example": 7,
+     "old_pairs": 8,
+     "new_pairs": 10,
+     "signed_retained": 0,
+     "shared_inputs": [
+      "c"
+     ],
+     "counterexample": [
+      7,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "G",
+    "word": "00f000f000f000f0",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Gdc",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "00f000f000f000f0",
+    "normal": "00f000f000f000f0",
+    "normal_empty": "00f000f000f000f0",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [
+     "O"
+    ],
+    "mask_baseline_match": true,
+    "comparison": {
+     "full": 48,
+     "hidden": 26,
+     "example": 7,
+     "old_pairs": 8,
+     "new_pairs": 10,
+     "signed_retained": 0,
+     "shared_inputs": [
+      "c"
+     ],
+     "counterexample": [
+      7,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ]
+ },
+ "37": {
+  "seed": 359,
+  "stage": 4,
+  "arm": "W",
+  "prior": {
+   "3": "ffffff00ffffff00",
+   "11": "ffffffffcccccccc",
+   "19": "33cc33cc33cc33cc",
+   "28": "fff0fff0fff0fff0"
+  },
+  "previous": "fff0fff0fff0fff0",
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": 4,
+  "mask_baseline": {
+   "word": "aaaa5555aaaa5555",
+   "tap": "E",
+   "edits": [
+    "Ebf"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "T",
+    "word": "0033003300330033",
+    "hits": 0,
+    "spent": 1,
+    "no_actions": "000f000f000f000f",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Rce",
+      "word": "000f000f000f000f"
+     }
+    ],
+    "same_mask_empty": "0000000000000000",
+    "normal": "ffccffccffccffcc",
+    "normal_empty": "0000000000000000",
+    "normal_hits": 6,
+    "history_required": true,
+    "normal_history_required": true,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 48,
+     "hidden": 30,
+     "example": 8,
+     "old_pairs": 11,
+     "new_pairs": 11,
+     "signed_retained": 0,
+     "shared_inputs": [
+      "c"
+     ],
+     "counterexample": [
+      8,
+      "1",
+      "0"
+     ]
+    },
+    "reuse": false,
+    "fault_check": {
+     "expected": [
+      6,
+      48,
+      44,
+      57
+     ],
+     "new_errors": [
+      20,
+      6,
+      48,
+      44,
+      57,
+      5
+     ],
+     "overlap": [
+      6,
+      48,
+      44,
+      57
+     ],
+     "kept_old": false,
+     "right_on_expected": []
+    }
+   },
+   {
+    "kind": "end",
+    "tap": "E",
+    "word": "33cc33cc33cc33cc",
+    "hits": 6,
+    "spent": 3,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Rce",
+      "word": "33cc33cc33cc33cc"
+     },
+     {
+      "at": [
+       1,
+       0
+      ],
+      "cmd": "Ncc",
+      "word": "3333333333333333"
+     },
+     {
+      "at": [
+       1,
+       1
+      ],
+      "cmd": "ENe",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "33cc33cc33cc33cc",
+    "normal": "33cc33cc33cc33cc",
+    "normal_empty": "33cc33cc33cc33cc",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [
+     "19"
+    ],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 32,
+     "hidden": 26,
+     "example": 2,
+     "old_pairs": 11,
+     "new_pairs": 27,
+     "signed_retained": 2,
+     "shared_inputs": [
+      "c"
+     ],
+     "counterexample": [
+      2,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false,
+    "fault_check": {
+     "expected": [
+      6,
+      48,
+      44,
+      57
+     ],
+     "new_errors": [],
+     "overlap": [],
+     "kept_old": false,
+     "right_on_expected": [
+      6,
+      48,
+      44,
+      57
+     ]
+    }
+   }
+  ]
+ },
+ "38": {
+  "seed": 359,
+  "stage": 4,
+  "arm": "F",
+  "prior": {
+   "3": "ffffff00ffffff00",
+   "11": "ffffffffcccccccc",
+   "19": "33cc33cc33cc33cc",
+   "28": "fff0fff0fff0fff0"
+  },
+  "previous": "fff0fff0fff0fff0",
+  "available": [
+   "T"
+  ],
+  "original_endpoints": [],
+  "old_hits": 4,
+  "mask_baseline": {
+   "word": "aaaa5555aaaa5555",
+   "tap": "E",
+   "edits": [
+    "Ebf"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "T",
+    "word": "ffccffccffccffcc",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "fff0fff0fff0fff0",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Rce",
+      "word": "fff0fff0fff0fff0"
+     }
+    ],
+    "same_mask_empty": "0000000000000000",
+    "normal": "ffccffccffccffcc",
+    "normal_empty": "0000000000000000",
+    "normal_hits": 6,
+    "history_required": true,
+    "normal_history_required": true,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 16,
+     "hidden": 13,
+     "example": 2,
+     "old_pairs": 11,
+     "new_pairs": 11,
+     "signed_retained": 2,
+     "shared_inputs": [
+      "c"
+     ],
+     "counterexample": [
+      2,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "T",
+    "word": "ffccffccffccffcc",
+    "hits": 6,
+    "spent": 1,
+    "no_actions": "fff0fff0fff0fff0",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Rce",
+      "word": "fff0fff0fff0fff0"
+     }
+    ],
+    "same_mask_empty": "0000000000000000",
+    "normal": "ffccffccffccffcc",
+    "normal_empty": "0000000000000000",
+    "normal_hits": 6,
+    "history_required": true,
+    "normal_history_required": true,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 16,
+     "hidden": 13,
+     "example": 2,
+     "old_pairs": 11,
+     "new_pairs": 11,
+     "signed_retained": 2,
+     "shared_inputs": [
+      "c"
+     ],
+     "counterexample": [
+      2,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ]
+ },
+ "39": {
+  "seed": 359,
+  "stage": 4,
+  "arm": "Z",
+  "prior": {
+   "3": "ffffff00ffffff00",
+   "11": "ffffffffcccccccc",
+   "19": "33cc33cc33cc33cc",
+   "28": "fff0fff0fff0fff0"
+  },
+  "previous": "fff0fff0fff0fff0",
+  "available": [],
+  "original_endpoints": [],
+  "old_hits": 4,
+  "mask_baseline": {
+   "word": "aaaa5555aaaa5555",
+   "tap": "E",
+   "edits": [
+    "Ebf"
+   ]
+  },
+  "trials": [
+   {
+    "kind": "run",
+    "tap": "T",
+    "word": "ffccffccffccffcc",
+    "hits": 6,
+    "spent": 2,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Rce",
+      "word": "ffffffffffffffff"
+     },
+     {
+      "at": [
+       0,
+       1
+      ],
+      "cmd": "TR",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "ffccffccffccffcc",
+    "normal": "ffccffccffccffcc",
+    "normal_empty": "ffccffccffccffcc",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 16,
+     "hidden": 13,
+     "example": 2,
+     "old_pairs": 11,
+     "new_pairs": 11,
+     "signed_retained": 2,
+     "shared_inputs": [
+      "c"
+     ],
+     "counterexample": [
+      2,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   },
+   {
+    "kind": "end",
+    "tap": "T",
+    "word": "ffccffccffccffcc",
+    "hits": 6,
+    "spent": 2,
+    "no_actions": "0000000000000000",
+    "remove_one": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "cmd": "Rce",
+      "word": "ffffffffffffffff"
+     },
+     {
+      "at": [
+       0,
+       1
+      ],
+      "cmd": "TR",
+      "word": "0000000000000000"
+     }
+    ],
+    "same_mask_empty": "ffccffccffccffcc",
+    "normal": "ffccffccffccffcc",
+    "normal_empty": "ffccffccffccffcc",
+    "normal_hits": 6,
+    "history_required": false,
+    "normal_history_required": false,
+    "active_rebuild": false,
+    "active_needs_history": false,
+    "exact_old": false,
+    "exact_A": false,
+    "older_matches": [],
+    "preserves_old_ports": [],
+    "mask_baseline_match": false,
+    "comparison": {
+     "full": 16,
+     "hidden": 13,
+     "example": 2,
+     "old_pairs": 11,
+     "new_pairs": 11,
+     "signed_retained": 2,
+     "shared_inputs": [
+      "c"
+     ],
+     "counterexample": [
+      2,
+      "0",
+      "1"
+     ]
+    },
+    "reuse": false
+   }
+  ]
+ }
+}
