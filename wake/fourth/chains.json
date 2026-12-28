@@ -1,0 +1,2021 @@
+{
+  "groups": {
+    "07": {
+      "lineages": [
+        {
+          "seed": 1427,
+          "stages": [
+            {
+              "parent": 3,
+              "I": 8,
+              "S": 7,
+              "D": 9,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 9,
+              "I": 14,
+              "S": 15,
+              "D": 13,
+              "target": true,
+              "loss": true,
+              "restore": false,
+              "sham_loss": false
+            },
+            {
+              "parent": 13,
+              "I": 24,
+              "S": 23,
+              "D": 22,
+              "target": false,
+              "loss": false,
+              "restore": false,
+              "sham_loss": false
+            }
+          ],
+          "final": {
+            "F": 37,
+            "Z": 39,
+            "W": 38
+          },
+          "target": "110",
+          "loss": "110",
+          "restore": "100",
+          "sham_loss": "000"
+        },
+        {
+          "seed": 2689,
+          "stages": [
+            {
+              "parent": 1,
+              "I": 6,
+              "S": 4,
+              "D": 5,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 5,
+              "I": 17,
+              "S": 18,
+              "D": 16,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": true
+            },
+            {
+              "parent": 16,
+              "I": 27,
+              "S": 26,
+              "D": 25,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            }
+          ],
+          "final": {
+            "F": 33,
+            "Z": 31,
+            "W": 32
+          },
+          "target": "111",
+          "loss": "111",
+          "restore": "111",
+          "sham_loss": "010"
+        },
+        {
+          "seed": 3911,
+          "stages": [
+            {
+              "parent": 2,
+              "I": 10,
+              "S": 12,
+              "D": 11,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 11,
+              "I": 20,
+              "S": 21,
+              "D": 19,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 19,
+              "I": 30,
+              "S": 28,
+              "D": 29,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": true
+            }
+          ],
+          "final": {
+            "F": 34,
+            "Z": 36,
+            "W": 35
+          },
+          "target": "111",
+          "loss": "111",
+          "restore": "111",
+          "sham_loss": "001"
+        }
+      ],
+      "summary": {
+        "target": {
+          "n": 8,
+          "first": 3,
+          "first_two": 3,
+          "last_two": 2,
+          "all_three": 2
+        },
+        "loss": {
+          "n": 8,
+          "first": 3,
+          "first_two": 3,
+          "last_two": 2,
+          "all_three": 2
+        },
+        "restore": {
+          "n": 7,
+          "first": 3,
+          "first_two": 2,
+          "last_two": 2,
+          "all_three": 2
+        },
+        "sham_loss": {
+          "n": 2,
+          "first": 0,
+          "first_two": 0,
+          "last_two": 0,
+          "all_three": 0
+        }
+      }
+    },
+    "08": {
+      "lineages": [
+        {
+          "seed": 8401,
+          "stages": [
+            {
+              "parent": 1,
+              "I": 6,
+              "S": 5,
+              "D": 4,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 4,
+              "I": 14,
+              "S": 15,
+              "D": 13,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": true
+            },
+            {
+              "parent": 13,
+              "I": 22,
+              "S": 23,
+              "D": 24,
+              "target": true,
+              "loss": true,
+              "restore": false,
+              "sham_loss": true
+            }
+          ],
+          "final": {
+            "F": 33,
+            "Z": 31,
+            "W": 32
+          },
+          "target": "111",
+          "loss": "111",
+          "restore": "110",
+          "sham_loss": "011"
+        },
+        {
+          "seed": 8402,
+          "stages": [
+            {
+              "parent": 2,
+              "I": 9,
+              "S": 8,
+              "D": 7,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 7,
+              "I": 18,
+              "S": 17,
+              "D": 16,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": true
+            },
+            {
+              "parent": 16,
+              "I": 26,
+              "S": 27,
+              "D": 25,
+              "target": true,
+              "loss": true,
+              "restore": false,
+              "sham_loss": true
+            }
+          ],
+          "final": {
+            "F": 35,
+            "Z": 34,
+            "W": 36
+          },
+          "target": "111",
+          "loss": "111",
+          "restore": "110",
+          "sham_loss": "011"
+        },
+        {
+          "seed": 8403,
+          "stages": [
+            {
+              "parent": 3,
+              "I": 10,
+              "S": 11,
+              "D": 12,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 12,
+              "I": 20,
+              "S": 21,
+              "D": 19,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": true
+            },
+            {
+              "parent": 19,
+              "I": 30,
+              "S": 29,
+              "D": 28,
+              "target": true,
+              "loss": true,
+              "restore": false,
+              "sham_loss": true
+            }
+          ],
+          "final": {
+            "F": 39,
+            "Z": 37,
+            "W": 38
+          },
+          "target": "111",
+          "loss": "111",
+          "restore": "110",
+          "sham_loss": "011"
+        }
+      ],
+      "summary": {
+        "target": {
+          "n": 9,
+          "first": 3,
+          "first_two": 3,
+          "last_two": 3,
+          "all_three": 3
+        },
+        "loss": {
+          "n": 9,
+          "first": 3,
+          "first_two": 3,
+          "last_two": 3,
+          "all_three": 3
+        },
+        "restore": {
+          "n": 6,
+          "first": 3,
+          "first_two": 3,
+          "last_two": 0,
+          "all_three": 0
+        },
+        "sham_loss": {
+          "n": 6,
+          "first": 0,
+          "first_two": 0,
+          "last_two": 3,
+          "all_three": 0
+        }
+      }
+    },
+    "09": {
+      "lineages": [
+        {
+          "seed": 113,
+          "stages": [
+            {
+              "parent": 1,
+              "I": 6,
+              "S": 5,
+              "D": 4,
+              "target": true,
+              "loss": true,
+              "restore": false,
+              "sham_loss": true
+            },
+            {
+              "parent": 4,
+              "I": 13,
+              "S": 15,
+              "D": 14,
+              "target": true,
+              "loss": true,
+              "restore": false,
+              "sham_loss": false
+            },
+            {
+              "parent": 14,
+              "I": 23,
+              "S": 24,
+              "D": 22,
+              "target": true,
+              "loss": true,
+              "restore": false,
+              "sham_loss": false
+            }
+          ],
+          "final": {
+            "F": 31,
+            "Z": 32,
+            "W": 33
+          },
+          "target": "111",
+          "loss": "111",
+          "restore": "000",
+          "sham_loss": "100"
+        },
+        {
+          "seed": 227,
+          "stages": [
+            {
+              "parent": 2,
+              "I": 8,
+              "S": 9,
+              "D": 7,
+              "target": true,
+              "loss": true,
+              "restore": false,
+              "sham_loss": false
+            },
+            {
+              "parent": 7,
+              "I": 17,
+              "S": 16,
+              "D": 18,
+              "target": true,
+              "loss": true,
+              "restore": false,
+              "sham_loss": false
+            },
+            {
+              "parent": 18,
+              "I": 25,
+              "S": 27,
+              "D": 26,
+              "target": true,
+              "loss": true,
+              "restore": false,
+              "sham_loss": true
+            }
+          ],
+          "final": {
+            "F": 36,
+            "Z": 34,
+            "W": 35
+          },
+          "target": "111",
+          "loss": "111",
+          "restore": "000",
+          "sham_loss": "001"
+        },
+        {
+          "seed": 359,
+          "stages": [
+            {
+              "parent": 3,
+              "I": 10,
+              "S": 12,
+              "D": 11,
+              "target": true,
+              "loss": true,
+              "restore": false,
+              "sham_loss": false
+            },
+            {
+              "parent": 11,
+              "I": 20,
+              "S": 21,
+              "D": 19,
+              "target": true,
+              "loss": true,
+              "restore": false,
+              "sham_loss": false
+            },
+            {
+              "parent": 19,
+              "I": 30,
+              "S": 29,
+              "D": 28,
+              "target": true,
+              "loss": true,
+              "restore": false,
+              "sham_loss": false
+            }
+          ],
+          "final": {
+            "F": 38,
+            "Z": 39,
+            "W": 37
+          },
+          "target": "111",
+          "loss": "111",
+          "restore": "000",
+          "sham_loss": "000"
+        }
+      ],
+      "summary": {
+        "target": {
+          "n": 9,
+          "first": 3,
+          "first_two": 3,
+          "last_two": 3,
+          "all_three": 3
+        },
+        "loss": {
+          "n": 9,
+          "first": 3,
+          "first_two": 3,
+          "last_two": 3,
+          "all_three": 3
+        },
+        "restore": {
+          "n": 0,
+          "first": 0,
+          "first_two": 0,
+          "last_two": 0,
+          "all_three": 0
+        },
+        "sham_loss": {
+          "n": 2,
+          "first": 1,
+          "first_two": 0,
+          "last_two": 0,
+          "all_three": 0
+        }
+      }
+    },
+    "10": {
+      "lineages": [
+        {
+          "seed": 5101,
+          "stages": [
+            {
+              "parent": 1,
+              "I": 6,
+              "S": 7,
+              "D": 5,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 5,
+              "I": 18,
+              "S": 19,
+              "D": 17,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 17,
+              "I": 29,
+              "S": 30,
+              "D": 31,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            }
+          ],
+          "final": {
+            "F": 42,
+            "Z": 41,
+            "W": 43
+          },
+          "target": "111",
+          "loss": "111",
+          "restore": "111",
+          "sham_loss": "000"
+        },
+        {
+          "seed": 5102,
+          "stages": [
+            {
+              "parent": 2,
+              "I": 10,
+              "S": 8,
+              "D": 9,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 9,
+              "I": 21,
+              "S": 22,
+              "D": 20,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 20,
+              "I": 34,
+              "S": 33,
+              "D": 32,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            }
+          ],
+          "final": {
+            "F": 44,
+            "Z": 46,
+            "W": 45
+          },
+          "target": "111",
+          "loss": "111",
+          "restore": "111",
+          "sham_loss": "000"
+        },
+        {
+          "seed": 5103,
+          "stages": [
+            {
+              "parent": 3,
+              "I": 11,
+              "S": 13,
+              "D": 12,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 12,
+              "I": 24,
+              "S": 25,
+              "D": 23,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 23,
+              "I": 35,
+              "S": 36,
+              "D": 37,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            }
+          ],
+          "final": {
+            "F": 49,
+            "Z": 48,
+            "W": 47
+          },
+          "target": "111",
+          "loss": "111",
+          "restore": "111",
+          "sham_loss": "000"
+        },
+        {
+          "seed": 5104,
+          "stages": [
+            {
+              "parent": 4,
+              "I": 15,
+              "S": 16,
+              "D": 14,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 14,
+              "I": 26,
+              "S": 27,
+              "D": 28,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 28,
+              "I": 38,
+              "S": 39,
+              "D": 40,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            }
+          ],
+          "final": {
+            "F": 52,
+            "Z": 50,
+            "W": 51
+          },
+          "target": "111",
+          "loss": "111",
+          "restore": "111",
+          "sham_loss": "000"
+        }
+      ],
+      "summary": {
+        "target": {
+          "n": 12,
+          "first": 4,
+          "first_two": 4,
+          "last_two": 4,
+          "all_three": 4
+        },
+        "loss": {
+          "n": 12,
+          "first": 4,
+          "first_two": 4,
+          "last_two": 4,
+          "all_three": 4
+        },
+        "restore": {
+          "n": 12,
+          "first": 4,
+          "first_two": 4,
+          "last_two": 4,
+          "all_three": 4
+        },
+        "sham_loss": {
+          "n": 0,
+          "first": 0,
+          "first_two": 0,
+          "last_two": 0,
+          "all_three": 0
+        }
+      }
+    },
+    "11": {
+      "lineages": [
+        {
+          "seed": 47,
+          "stages": [
+            {
+              "parent": 3,
+              "I": 7,
+              "S": 8,
+              "D": 5,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 5,
+              "I": 19,
+              "S": 18,
+              "D": 13,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 13,
+              "I": 26,
+              "S": 27,
+              "D": 29,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            }
+          ],
+          "final": {
+            "F": 32,
+            "Z": 36,
+            "W": 31
+          },
+          "target": "111",
+          "loss": "111",
+          "restore": "111",
+          "sham_loss": "000"
+        },
+        {
+          "seed": 103,
+          "stages": [
+            {
+              "parent": 1,
+              "I": 6,
+              "S": 4,
+              "D": 11,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 11,
+              "I": 20,
+              "S": 16,
+              "D": 14,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 14,
+              "I": 24,
+              "S": 30,
+              "D": 28,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            }
+          ],
+          "final": {
+            "F": 33,
+            "Z": 37,
+            "W": 39
+          },
+          "target": "111",
+          "loss": "111",
+          "restore": "111",
+          "sham_loss": "000"
+        },
+        {
+          "seed": 229,
+          "stages": [
+            {
+              "parent": 2,
+              "I": 9,
+              "S": 12,
+              "D": 10,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 10,
+              "I": 21,
+              "S": 15,
+              "D": 17,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            },
+            {
+              "parent": 17,
+              "I": 25,
+              "S": 23,
+              "D": 22,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            }
+          ],
+          "final": {
+            "F": 38,
+            "Z": 35,
+            "W": 34
+          },
+          "target": "111",
+          "loss": "111",
+          "restore": "111",
+          "sham_loss": "000"
+        }
+      ],
+      "summary": {
+        "target": {
+          "n": 9,
+          "first": 3,
+          "first_two": 3,
+          "last_two": 3,
+          "all_three": 3
+        },
+        "loss": {
+          "n": 9,
+          "first": 3,
+          "first_two": 3,
+          "last_two": 3,
+          "all_three": 3
+        },
+        "restore": {
+          "n": 9,
+          "first": 3,
+          "first_two": 3,
+          "last_two": 3,
+          "all_three": 3
+        },
+        "sham_loss": {
+          "n": 0,
+          "first": 0,
+          "first_two": 0,
+          "last_two": 0,
+          "all_three": 0
+        }
+      }
+    },
+    "E3": {
+      "lineages": [
+        {
+          "seed": 1731,
+          "stages": [
+            {
+              "parent": 2,
+              "I": 9,
+              "S": 8,
+              "D": 7,
+              "target": true,
+              "loss": true,
+              "restore": false,
+              "sham_loss": true
+            },
+            {
+              "parent": 7,
+              "I": 19,
+              "S": 21,
+              "D": 20,
+              "target": false,
+              "loss": false,
+              "restore": false,
+              "sham_loss": false
+            },
+            {
+              "parent": 20,
+              "I": 28,
+              "S": 30,
+              "D": 29,
+              "target": true,
+              "loss": true,
+              "restore": true,
+              "sham_loss": false
+            }
+          ],
+          "final": {
+            "F": 32,
+            "Z": 33,
+            "W": 31
+          },
+          "target": "101",
+          "loss": "101",
+          "restore": "001",
+          "sham_loss": "100"
+        },
+        {
+          "seed": 4207,
+          "stages": [
+            {
+              "parent": 3,
+              "I": 4,
+              "S": 5,
+              "D": 6,
+              "target": true,
+              "loss": true,
+              "restore": false,
+              "sham_loss": true
+            },
+            {
+              "parent": 6,
+              "I": 14,
+              "S": 15,
+              "D": 13,
+              "target": false,
+              "loss": false,
+              "restore": false,
+              "sham_loss": false
+            },
+            {
+              "parent": 13,
+              "I": 24,
+              "S": 23,
+              "D": 22,
+              "target": false,
+              "loss": false,
+              "restore": false,
+              "sham_loss": false
+            }
+          ],
+          "final": {
+            "F": 36,
+            "Z": 34,
+            "W": 35
+          },
+          "target": "100",
+          "loss": "100",
+          "restore": "000",
+          "sham_loss": "100"
+        },
+        {
+          "seed": 8059,
+          "stages": [
+            {
+              "parent": 1,
+              "I": 12,
+              "S": 11,
+              "D": 10,
+              "target": true,
+              "loss": true,
+              "restore": false,
+              "sham_loss": true
+            },
+            {
+              "parent": 10,
+              "I": 16,
+              "S": 17,
+              "D": 18,
+              "target": false,
+              "loss": false,
+              "restore": false,
+              "sham_loss": false
+            },
+            {
+              "parent": 18,
+              "I": 26,
+              "S": 25,
+              "D": 27,
+              "target": false,
+              "loss": false,
+              "restore": false,
+              "sham_loss": false
+            }
+          ],
+          "final": {
+            "F": 39,
+            "Z": 38,
+            "W": 37
+          },
+          "target": "100",
+          "loss": "100",
+          "restore": "000",
+          "sham_loss": "100"
+        }
+      ],
+      "summary": {
+        "target": {
+          "n": 4,
+          "first": 3,
+          "first_two": 0,
+          "last_two": 0,
+          "all_three": 0
+        },
+        "loss": {
+          "n": 4,
+          "first": 3,
+          "first_two": 0,
+          "last_two": 0,
+          "all_three": 0
+        },
+        "restore": {
+          "n": 1,
+          "first": 0,
+          "first_two": 0,
+          "last_two": 0,
+          "all_three": 0
+        },
+        "sham_loss": {
+          "n": 3,
+          "first": 3,
+          "first_two": 0,
+          "last_two": 0,
+          "all_three": 0
+        }
+      }
+    }
+  },
+  "panels": [
+    {
+      "slot": 1,
+      "seed": 113,
+      "stage": 0,
+      "arm": "A",
+      "parent": null,
+      "old": null,
+      "last": "aaaaaaaa00000000",
+      "lost": false,
+      "other_port": false,
+      "first": {
+        "word": "aaaaaaaa00000000",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "aaaaaaaa00000000",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 2,
+      "seed": 227,
+      "stage": 0,
+      "arm": "A",
+      "parent": null,
+      "old": null,
+      "last": "ff33ff33ff33ff33",
+      "lost": false,
+      "other_port": false,
+      "first": {
+        "word": "ff33ff33ff33ff33",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "ff33ff33ff33ff33",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 3,
+      "seed": 359,
+      "stage": 0,
+      "arm": "A",
+      "parent": null,
+      "old": null,
+      "last": "ffffff00ffffff00",
+      "lost": false,
+      "other_port": false,
+      "first": {
+        "word": "ffffff00ffffff00",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "ffffff00ffffff00",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 4,
+      "seed": 113,
+      "stage": 1,
+      "arm": "D",
+      "parent": 1,
+      "old": "aaaaaaaa00000000",
+      "last": "0000ffff00000000",
+      "lost": true,
+      "other_port": false,
+      "first": {
+        "word": "0000ffff00000000",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "0000ffff00000000",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 5,
+      "seed": 113,
+      "stage": 1,
+      "arm": "S",
+      "parent": 1,
+      "old": "aaaaaaaa00000000",
+      "last": "0000ffff00000000",
+      "lost": true,
+      "other_port": false,
+      "first": {
+        "word": "0000ffff00000000",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "0000ffff00000000",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 6,
+      "seed": 113,
+      "stage": 1,
+      "arm": "I",
+      "parent": 1,
+      "old": "aaaaaaaa00000000",
+      "last": "f0f0f0f000000000",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "f0f0f0f000000000",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "f0f0f0f000000000",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 7,
+      "seed": 227,
+      "stage": 1,
+      "arm": "D",
+      "parent": 2,
+      "old": "ff33ff33ff33ff33",
+      "last": "5555aaaa5555aaaa",
+      "lost": true,
+      "other_port": false,
+      "first": {
+        "word": "5555aaaa5555aaaa",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "5555aaaa5555aaaa",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 8,
+      "seed": 227,
+      "stage": 1,
+      "arm": "I",
+      "parent": 2,
+      "old": "ff33ff33ff33ff33",
+      "last": "5555ffff5555ffff",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "5555ffff5555ffff",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "5555ffff5555ffff",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 9,
+      "seed": 227,
+      "stage": 1,
+      "arm": "S",
+      "parent": 2,
+      "old": "ff33ff33ff33ff33",
+      "last": "5555ffff5555ffff",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "5555ffff5555ffff",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "5555ffff5555ffff",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 10,
+      "seed": 359,
+      "stage": 1,
+      "arm": "I",
+      "parent": 3,
+      "old": "ffffff00ffffff00",
+      "last": "ffffffffcccccccc",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "ffffffffcccccccc",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "ffffffffcccccccc",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 11,
+      "seed": 359,
+      "stage": 1,
+      "arm": "D",
+      "parent": 3,
+      "old": "ffffff00ffffff00",
+      "last": "ffffffffcccccccc",
+      "lost": true,
+      "other_port": false,
+      "first": {
+        "word": "ffffffffcccccccc",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "ffffffffcccccccc",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 12,
+      "seed": 359,
+      "stage": 1,
+      "arm": "S",
+      "parent": 3,
+      "old": "ffffff00ffffff00",
+      "last": "ffffffffcccccccc",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "ffffffffcccccccc",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "ffffffffcccccccc",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 13,
+      "seed": 113,
+      "stage": 2,
+      "arm": "I",
+      "parent": 4,
+      "old": "0000ffff00000000",
+      "last": "00ff00ff00000000",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "00ff00ff00000000",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "00ff00ff00000000",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 14,
+      "seed": 113,
+      "stage": 2,
+      "arm": "D",
+      "parent": 4,
+      "old": "0000ffff00000000",
+      "last": "0033003300330033",
+      "lost": true,
+      "other_port": false,
+      "first": {
+        "word": "0033003300330033",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "0033003300330033",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 15,
+      "seed": 113,
+      "stage": 2,
+      "arm": "S",
+      "parent": 4,
+      "old": "0000ffff00000000",
+      "last": "00ff00ff00000000",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "00ff00ff00000000",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "00ff00ff00000000",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 16,
+      "seed": 227,
+      "stage": 2,
+      "arm": "S",
+      "parent": 7,
+      "old": "5555aaaa5555aaaa",
+      "last": "5555aaaa5555aaaa",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "5555aaaa5555aaaa",
+        "hits": 6,
+        "valid": true,
+        "new": false,
+        "clear_same": false
+      },
+      "final": {
+        "word": "5555aaaa5555aaaa",
+        "hits": 6,
+        "valid": true,
+        "new": false,
+        "clear_same": false
+      }
+    },
+    {
+      "slot": 17,
+      "seed": 227,
+      "stage": 2,
+      "arm": "I",
+      "parent": 7,
+      "old": "5555aaaa5555aaaa",
+      "last": "5555aaaa5555aaaa",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "5555aaaa5555aaaa",
+        "hits": 6,
+        "valid": true,
+        "new": false,
+        "clear_same": false
+      },
+      "final": {
+        "word": "5555aaaa5555aaaa",
+        "hits": 6,
+        "valid": true,
+        "new": false,
+        "clear_same": false
+      }
+    },
+    {
+      "slot": 18,
+      "seed": 227,
+      "stage": 2,
+      "arm": "D",
+      "parent": 7,
+      "old": "5555aaaa5555aaaa",
+      "last": "00ff00ffff00ff00",
+      "lost": true,
+      "other_port": false,
+      "first": {
+        "word": "00ff00ffff00ff00",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "00ff00ffff00ff00",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 19,
+      "seed": 359,
+      "stage": 2,
+      "arm": "D",
+      "parent": 11,
+      "old": "ffffffffcccccccc",
+      "last": "33cc33cc33cc33cc",
+      "lost": true,
+      "other_port": false,
+      "first": {
+        "word": "33cc33cc33cc33cc",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "33cc33cc33cc33cc",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 20,
+      "seed": 359,
+      "stage": 2,
+      "arm": "I",
+      "parent": 11,
+      "old": "ffffffffcccccccc",
+      "last": "ffffffffcccccccc",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "ffffffffcccccccc",
+        "hits": 6,
+        "valid": true,
+        "new": false,
+        "clear_same": false
+      },
+      "final": {
+        "word": "ffffffffcccccccc",
+        "hits": 6,
+        "valid": true,
+        "new": false,
+        "clear_same": false
+      }
+    },
+    {
+      "slot": 21,
+      "seed": 359,
+      "stage": 2,
+      "arm": "S",
+      "parent": 11,
+      "old": "ffffffffcccccccc",
+      "last": "ffffffffcccccccc",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "ffffffffcccccccc",
+        "hits": 6,
+        "valid": true,
+        "new": false,
+        "clear_same": false
+      },
+      "final": {
+        "word": "ffffffffcccccccc",
+        "hits": 6,
+        "valid": true,
+        "new": false,
+        "clear_same": false
+      }
+    },
+    {
+      "slot": 22,
+      "seed": 113,
+      "stage": 3,
+      "arm": "D",
+      "parent": 14,
+      "old": "0033003300330033",
+      "last": "f0f0f0f000000000",
+      "lost": true,
+      "other_port": false,
+      "first": {
+        "word": "f0f0f0f000000000",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "f0f0f0f000000000",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 23,
+      "seed": 113,
+      "stage": 3,
+      "arm": "I",
+      "parent": 14,
+      "old": "0033003300330033",
+      "last": "f0f0f0f000000000",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "f0f0f0f000000000",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "f0f0f0f000000000",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 24,
+      "seed": 113,
+      "stage": 3,
+      "arm": "S",
+      "parent": 14,
+      "old": "0033003300330033",
+      "last": "5555aaaa5555aaaa",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "5555aaaa5555aaaa",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "5555aaaa5555aaaa",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 25,
+      "seed": 227,
+      "stage": 3,
+      "arm": "I",
+      "parent": 18,
+      "old": "00ff00ffff00ff00",
+      "last": "ffffffffff00ff00",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "ffffffffff00ff00",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "ffffffffff00ff00",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 26,
+      "seed": 227,
+      "stage": 3,
+      "arm": "D",
+      "parent": 18,
+      "old": "00ff00ffff00ff00",
+      "last": "ffffffffff00ff00",
+      "lost": true,
+      "other_port": true,
+      "first": {
+        "word": "ffffffffff00ff00",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "ffffffffff00ff00",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 27,
+      "seed": 227,
+      "stage": 3,
+      "arm": "S",
+      "parent": 18,
+      "old": "00ff00ffff00ff00",
+      "last": "ffffffffff00ff00",
+      "lost": true,
+      "other_port": true,
+      "first": {
+        "word": "ffffffffff00ff00",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "ffffffffff00ff00",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 28,
+      "seed": 359,
+      "stage": 3,
+      "arm": "D",
+      "parent": 19,
+      "old": "33cc33cc33cc33cc",
+      "last": "fff0fff0fff0fff0",
+      "lost": true,
+      "other_port": false,
+      "first": {
+        "word": "fff0fff0fff0fff0",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "fff0fff0fff0fff0",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 29,
+      "seed": 359,
+      "stage": 3,
+      "arm": "S",
+      "parent": 19,
+      "old": "33cc33cc33cc33cc",
+      "last": "5a5a5a5a5a5a5a5a",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "5a5a5a5a5a5a5a5a",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "5a5a5a5a5a5a5a5a",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 30,
+      "seed": 359,
+      "stage": 3,
+      "arm": "I",
+      "parent": 19,
+      "old": "33cc33cc33cc33cc",
+      "last": "ffccffccffccffcc",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "ffccffccffccffcc",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "ffccffccffccffcc",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 31,
+      "seed": 113,
+      "stage": 4,
+      "arm": "F",
+      "parent": 22,
+      "old": "f0f0f0f000000000",
+      "last": "f0f0f0f000000000",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "f0f0f0f000000000",
+        "hits": 6,
+        "valid": true,
+        "new": false,
+        "clear_same": false
+      },
+      "final": {
+        "word": "f0f0f0f000000000",
+        "hits": 6,
+        "valid": true,
+        "new": false,
+        "clear_same": false
+      }
+    },
+    {
+      "slot": 32,
+      "seed": 113,
+      "stage": 4,
+      "arm": "Z",
+      "parent": 22,
+      "old": "f0f0f0f000000000",
+      "last": "5555aaaa5555aaaa",
+      "lost": true,
+      "other_port": false,
+      "first": {
+        "word": "5555aaaa5555aaaa",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "5555aaaa5555aaaa",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 33,
+      "seed": 113,
+      "stage": 4,
+      "arm": "W",
+      "parent": 22,
+      "old": "f0f0f0f000000000",
+      "last": "f0f0f0f000000000",
+      "lost": true,
+      "other_port": true,
+      "first": {
+        "word": "0f0f0f0fffffffff",
+        "hits": 0,
+        "valid": false,
+        "new": false,
+        "clear_same": false
+      },
+      "final": {
+        "word": "f0f0f0f000000000",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 34,
+      "seed": 227,
+      "stage": 4,
+      "arm": "Z",
+      "parent": 26,
+      "old": "ffffffffff00ff00",
+      "last": "00f000f000f000f0",
+      "lost": true,
+      "other_port": false,
+      "first": {
+        "word": "00f000f000f000f0",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "00f000f000f000f0",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 35,
+      "seed": 227,
+      "stage": 4,
+      "arm": "W",
+      "parent": 26,
+      "old": "ffffffffff00ff00",
+      "last": "00f000f000f000f0",
+      "lost": true,
+      "other_port": true,
+      "first": {
+        "word": "00f000f000f000f0",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "00f000f000f000f0",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 36,
+      "seed": 227,
+      "stage": 4,
+      "arm": "F",
+      "parent": 26,
+      "old": "ffffffffff00ff00",
+      "last": "00f000f000f000f0",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "00f000f000f000f0",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "00f000f000f000f0",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 37,
+      "seed": 359,
+      "stage": 4,
+      "arm": "W",
+      "parent": 28,
+      "old": "fff0fff0fff0fff0",
+      "last": "33cc33cc33cc33cc",
+      "lost": true,
+      "other_port": true,
+      "first": {
+        "word": "0033003300330033",
+        "hits": 0,
+        "valid": false,
+        "new": true,
+        "clear_same": false
+      },
+      "final": {
+        "word": "33cc33cc33cc33cc",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    },
+    {
+      "slot": 38,
+      "seed": 359,
+      "stage": 4,
+      "arm": "F",
+      "parent": 28,
+      "old": "fff0fff0fff0fff0",
+      "last": "ffccffccffccffcc",
+      "lost": false,
+      "other_port": true,
+      "first": {
+        "word": "ffccffccffccffcc",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": false
+      },
+      "final": {
+        "word": "ffccffccffccffcc",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": false
+      }
+    },
+    {
+      "slot": 39,
+      "seed": 359,
+      "stage": 4,
+      "arm": "Z",
+      "parent": 28,
+      "old": "fff0fff0fff0fff0",
+      "last": "ffccffccffccffcc",
+      "lost": true,
+      "other_port": false,
+      "first": {
+        "word": "ffccffccffccffcc",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      },
+      "final": {
+        "word": "ffccffccffccffcc",
+        "hits": 6,
+        "valid": true,
+        "new": true,
+        "clear_same": true
+      }
+    }
+  ]
+}
