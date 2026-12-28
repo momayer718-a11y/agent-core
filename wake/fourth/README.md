@@ -12,3 +12,5 @@
 |[10 撤掉联单，52 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-10/)|[E3 无文字换岗，另 39 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-transfer/)|
 
 已登记五线 16 条世系、208 席，E3 另 3 条、39 席，均不补样。57 个打断时点只是上限。总调度另做两项有限穷举，分别查损坏后的可辨性和逐步改写的上限。程序不占实访名额。
+
+[独立程序 A](MATERIAL.md)已复算。在 60,784 种本可全答对的布置里，有 3,712 种被逐次取走三处后仍全对，期间无人修补。另登记破平局的对照 A2。
