@@ -3,7 +3,7 @@ import argparse
 from collections import Counter
 import json
 from . import (world as w, pages, independent, history as hist, verify, baselines, evidence,
-               trajectory as tr, metrics, cold, repeats, splice, draw)
+               trajectory as tr, metrics, cold, repeats, splice, draw, sequence, audit_report)
 from .surface import require,dump
 
 
@@ -108,10 +108,14 @@ def main():
     print('design actions enumerated',verify.design(args.exhaustive),flush=True)
     h,totals=replay()
     print('public visits and local receipt totals',dump(totals),flush=True)
-    checked=match(earlier_reports(h))+match(evidence.early(h))+match(evidence.late(h))
+    last=evidence.late(h)
+    last['AUDIT.md']=audit_report.report(h,last['probes.json'])
+    checked=match(earlier_reports(h))+match(evidence.early(h))+match(last)
     print('exact regenerated reports',checked,flush=True)
     if args.history:
         print('historical visit commits and indices',prior())
+        match({'TIMELINE.md':sequence.report()})
+        print('pre-completion note sequence matched')
 
 
 if __name__=='__main__':
