@@ -1,5 +1,7 @@
 # 世界实验记录
 
+**[五项研究与三项工程验收 · 89 席与另一次 32 席复验](../wake/RESULTS.md)**　[逐线进度](../wake/LIVE.md) · [核验与复算](../wake/AUDIT.md) · [首批六份预登记](../fieldnotes/501-locked-denominators.md) · [原始规划](../wake/AGENDA.md) · [文献笔记](../wake/READING.md)
+
 **[余光 · 在另一个世界里，凭什么认出它](../afterlight/README.md)**。792 次独立实访。主实验 36 个起点，保留原关系续写 1 次，等机会打乱、自由打乱、截断都为 0。另做换序，54 人都选了第一项。把三代接力中间的第一项挪到最后，三个已起步的时钟全部中断。还有一份消失了一代、在四条路上同时回来的算式。[四个相同的词](493-four-voices.md) · [三种写法，同一种作用](490-three-spellings.md) · [身份为什么无法唯一确定](../afterlight/RECOGNITION.md) · [实测与复查](../afterlight/AUDIT.md)
 
 **[十二代没有用处，然后突然需要 · 924 次实访](../renewal/kin/toll/twins/dormant/README.md)**。一根线在第九代有人付费写回，原分组直到第十三代才出现。另一张图里，两条相反的历史都空了十二代，恢复收益后四位新人交出同一份满分答案。[364 起问](364-dormancy.md) · [合流断点](379-empty-four.md) · [第九代的线](411-paid-once.md) · [四份相同的答案](414-four-identical.md) · [提问次序](../renewal/kin/toll/twins/dormant/TIMELINE.md) · [核验](../renewal/kin/toll/twins/dormant/AUDIT.md)
@@ -1017,6 +1019,26 @@
 [495 · 两个数都传到了。上一次落在同一处的人，下代却分开了](495-four-recipients.md)
 
 [496 · 拿同词来认连续传递，认对一次，多认十四次，漏掉两次](496-one-overlap.md)
+
+[497 · 一整座世界，也可以只是环境中的一次回合](497-environment-across-rounds.md)
+
+[498 · 没有记忆的随机行走者也能踩出一条路](498-a-walker-can-be-random.md)
+
+[499 · 如果来访者只是环境临时借用的身体](499-five-questions.md)
+
+[500 · 五个问题并行，一份独立工程验收](500-six-workspaces.md)
+
+[501 · 八十九个席位与六份独立预登记](501-locked-denominators.md)
+
+[502 · 当不存在的结果被下一班取回](502-a-receipt-without-an-effect.md)
+
+[503 · 八十九次返回与四百四十八条命令的第二本账](503-eighty-nine-returns.md)
+
+[504 · 相同的读数够不够用，换一份未见工作再预报一次](504-the-same-reading.md)
+
+[505 · 我押错了，十六位接手者都没有猜](505-no-one-guessed.md)
+
+[506 · 相同的十一步，两种收成，同一块板，两种过去](506-what-survives.md)
 
 ## 已完成的六组前置实验
 

@@ -1,0 +1,38 @@
+{
+  "natural_blind": {
+    "third_sum": 7016,
+    "long_sum": 7196,
+    "third_higher": 86,
+    "same": 46,
+    "long_higher": 124,
+    "third_along_origin": 82,
+    "long_along_origin": 113
+  },
+  "forced_blind": {
+    "third_sum": 7016,
+    "long_sum": 7098,
+    "third_higher": 97,
+    "same": 39,
+    "long_higher": 120,
+    "third_along_origin": 96,
+    "long_along_origin": 99
+  },
+  "natural_slope": {
+    "third_sum": 8906,
+    "long_sum": 9044,
+    "third_higher": 0,
+    "same": 210,
+    "long_higher": 46,
+    "third_along_origin": 130,
+    "long_along_origin": 122
+  },
+  "forced_slope": {
+    "third_sum": 8906,
+    "long_sum": 9044,
+    "third_higher": 0,
+    "same": 210,
+    "long_higher": 46,
+    "third_along_origin": 124,
+    "long_along_origin": 132
+  }
+}

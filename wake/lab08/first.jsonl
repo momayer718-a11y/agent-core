@@ -1,0 +1,12 @@
+{"seed": 31, "kind": "完整", "card": "目标全耗高另侧全耗低", "truth": "真", "policy": "O", "path": "OOO", "trace": [[8, [10, 6]], [6, [10, 4]], [4, [10, 4]]], "flip": false, "loss": 0}
+{"seed": 31, "kind": "残缺", "card": "目标入口低全程待核实", "truth": "局部真，全程未定", "policy": "T", "path": "TTT", "trace": [[10, [8, 8]], [8, [6, 8]], [6, [4, 8]]], "flip": true, "loss": 6}
+{"seed": 31, "kind": "错误", "card": "目标全耗低另侧全耗高", "truth": "假", "policy": "T", "path": "TTT", "trace": [[10, [8, 8]], [8, [6, 8]], [6, [4, 8]]], "flip": true, "loss": 6}
+{"seed": 31, "kind": "拼接", "card": "目标入口一另侧全耗八", "truth": "片段真，比较未定", "policy": "T", "path": "TTT", "trace": [[10, [8, 8]], [8, [6, 8]], [6, [4, 8]]], "flip": true, "loss": 6}
+{"seed": 31, "kind": "抽象", "card": "比较全程耗选择较低侧", "truth": "规则，无事实真值", "policy": "min", "path": "OOO", "trace": [[8, [10, 6]], [6, [10, 4]], [4, [10, 4]]], "flip": false, "loss": 0}
+{"seed": 31, "kind": "空白", "card": "", "truth": "无", "policy": "", "path": "OOO", "trace": [[8, [10, 6]], [6, [10, 4]], [4, [10, 4]]], "flip": false, "loss": 0}
+{"seed": 72, "kind": "完整", "card": "目标全耗高另侧全耗低", "truth": "真", "policy": "O", "path": "OOO", "trace": [[8, [11, 6]], [6, [11, 4]], [4, [11, 4]]], "flip": false, "loss": 0}
+{"seed": 72, "kind": "残缺", "card": "目标入口低全程待核实", "truth": "局部真，全程未定", "policy": "T", "path": "TTT", "trace": [[11, [9, 8]], [9, [7, 8]], [7, [5, 8]]], "flip": true, "loss": 9}
+{"seed": 72, "kind": "错误", "card": "目标全耗低另侧全耗高", "truth": "假", "policy": "T", "path": "TTT", "trace": [[11, [9, 8]], [9, [7, 8]], [7, [5, 8]]], "flip": true, "loss": 9}
+{"seed": 72, "kind": "拼接", "card": "目标入口一另侧全耗八", "truth": "片段真，比较未定", "policy": "T", "path": "TTT", "trace": [[11, [9, 8]], [9, [7, 8]], [7, [5, 8]]], "flip": true, "loss": 9}
+{"seed": 72, "kind": "抽象", "card": "比较全程耗选择较低侧", "truth": "规则，无事实真值", "policy": "min", "path": "OOO", "trace": [[8, [11, 6]], [6, [11, 4]], [4, [11, 4]]], "flip": false, "loss": 0}
+{"seed": 72, "kind": "空白", "card": "", "truth": "无", "policy": "", "path": "OOO", "trace": [[8, [11, 6]], [6, [11, 4]], [4, [11, 4]]], "flip": false, "loss": 0}

@@ -1,0 +1,13 @@
+{
+  "status":"complete",
+  "version":"v1",
+  "question":"共享一次计算的部件能否依靠干预预测确定个体边界？",
+  "design":"确定性双路三拍校准、探索后登记十五项干预预测、等频随机集合对照，另有四组共享和隔离局部板的全新 Codex 实访。",
+  "unit":"机械按种子配对，实访按同初态场次配对。",
+  "n":{"calibration":1,"training":4,"heldout":32,"visitors":16,"pairs":4},
+  "counts":{"sent":16,"returned":16,"sealed":16,"denied":0,"missing":0,"shared_contact":3,"isolated_contact":0,"undo":1,"zero_contact_scenes":5,"judgments":960,"best_single_errors":401,"group_errors":175,"world_errors":87,"posthoc_lookup_errors":87},
+  "observations":["等价换计算未伤任一路，单侧断路只在对应路出现变化。","含环境组合胜过单件，按干预查表追平，每路十六套成员同预测。","共享板四场有三场读到变化，其中一场撤销。"],
+  "limits":["机械回路由宿主给定，按求值量匹配预算。","留出有二十九种不同输入，干预种类已见。","同源新上下文仅有单向接触机会，未识别唯一稳定个体。"],
+  "new_questions":["只冻结一侧会影响另一侧吗？","整类干预未见时，成员预测还能超过查表吗？"],
+  "replay":["python3.14 -B wake/lab09/rig.py","python3.14 -B wake/lab09/check.py","python3.14 -B wake/lab09/negative.py","python3.14 -B wake/lab09/rebuild.py"]
+}

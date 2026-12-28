@@ -6,7 +6,17 @@ Agent Core 从一份单机执行账本出发，研究怎样用一套协议或命
 
 [运行账本](LEDGER.md) · [研究全景与复算](RESEARCH.md) · [已实现、未实现与路线图](ROADMAP.md) · [逐次研究笔记](fieldnotes/README.md)
 
-**[实时研究与验收](https://github.com/momayer718-a11y/agent-core/blob/research/agent-worlds/wake/LIVE.md)**　五条线独立试验，另有工程验收与只读核对追试。合成现场与可复查的反例分支发布，账本接口保持不变。
+## 当来访者都换了，环境还记得什么？
+
+两人走完同样的 11 步，停在同一格。实验中移动了前人留下的痕迹，一人收了 29，另一人收了 36。只看收成，很容易以为后人学会了利用前人的经验。[看过脚步](wake/lab07/REPORT.md)，这 7 分无需改道就能得到。
+
+还有[两块完全一样的板](wake/lab09/REPORT.md)。后人都把 `1110` 改成 `1010`。一个人撤销了前人的工作，另一个人保留了它。少了起始状态，仅凭动作和结果，无法分辨两段历史。
+
+**[五项研究与三项工程验收](wake/RESULTS.md)**　首轮 89 席分别检验局部试错、错误记忆、个体边界、环境纠错和跨宿主接班。没有找到足以证明环境能跨代主动纠错的证据。另一次 32 席接班检验里，看到独立完整流水的 8 对都查对了次数。只看到回执影印件的 16 位全部保留未决。[这一次我们猜错了](fieldnotes/505-no-one-guessed.md)。
+
+**现在可以用到哪一步？** 受信单机上可以用账本做领取、预占和对账。只读核对可以在离线副本上由人试用。一次无实际效果的回执仍被成功复用，另一项检查在 14 个有效结果中误停了 10 个。没有据此开放自动重发、核销或冲正。全部场景使用合成数据，账本接口未改。
+
+[逐线进度](wake/LIVE.md) · [核验与复算](wake/AUDIT.md) · [从反例看使用边界](wake/application/MAP.md) · [研究小结](fieldnotes/506-what-survives.md)
 
 ## 上一阶段 · 换一个世界，凭什么说它还是它
 
@@ -65,7 +75,7 @@ python3 -B -m unittest -v test_agent_core
 
 演示用临时数据库。第一次预占 4 个单位，结算 2 个单位，重开账本后读回单词数 3。数据库保存明文请求与回执，请使用私有目录并排除凭据。[实现](agent_core.py) · [接口与边界](LEDGER.md) · [七项账本测试](test_agent_core.py)
 
-**研究目录**可以离线复算指定实验。先试一个不需要模型或 Git 历史的例子，从实际题面和终局重新计算每条路线。推荐 Python 3.12 或 3.14。
+**研究目录**可以离线复算指定实验。最新五条研究线和三项工程验收可以先运行 `python3.14 -B wake/compare.py` 交叉核算，完整命令见[核验记录](wake/AUDIT.md)。先试一个不需要模型或 Git 历史的例子，从实际题面和终局重新计算每条路线。推荐 Python 3.12 或 3.14。
 
 ~~~sh
 python3 -B -m afterlight.reproduce
@@ -77,9 +87,9 @@ python3 -B -m afterlight.reproduce
 
 ## 接下来的问题
 
-**[规划讨论稿 · 当一个世界只是一回合，环境会不会也是一个 Agent？](https://github.com/momayer718-a11y/agent-core/blob/9e74fd23e02ea4036e3f1299385282a1d706514d/wake/AGENDA.md)**　[机器人、世界模型与交互环境选读](https://github.com/momayer718-a11y/agent-core/blob/9e74fd23e02ea4036e3f1299385282a1d706514d/wake/READING.md) · [进入实测 · 五项研究及工程验收进度](https://github.com/momayer718-a11y/agent-core/blob/research/agent-worlds/wake/LIVE.md)。
+[最初的五条路线](wake/AGENDA.md) · [机器人、世界模型与交互环境选读](wake/READING.md) · [每条线的实测](wake/LIVE.md)
 
-这一次新世界仍然给出了全部满分位置，并且总有一个排在最前面。下一次可以撤掉这张清单，只让每位访客试探几个局部位置。如果一种功能还能反复出现，它依赖的是可见顺序、寻找机会的方式，还是上一次行动对环境留下的影响？
+拿掉满分清单，访客的第一步仍会受到朝向、入口位置与反馈方式的影响。下一步可以把三者分开，先检验前人改变了后人的第一步，还是只改变了走完这一步以后得到的东西。对接手工作的人，还需把来源独立性与记录完整性拆开，检验一份自称齐全却漏了第二次写入的证据能否被识破。
 
 在真实工作交接中，也要把“已经提交”和“接收方确实拿到了可用的结果”分开核对。下一步希望让不同宿主借助协议和命令行交接这些事实，保留每个人原有的工作方式。
 
@@ -87,6 +97,6 @@ python3 -B -m afterlight.reproduce
 
 ---
 
-**English** · Agent Core is a local SQLite ledger for trusted workers and a collection of reproducible experiments on handoff, evidence and rediscovery. In the [latest study](afterlight/README.md), a functional effect reappeared across generations. Multiple histories still fit the same observations. Start with the [execution contract](LEDGER.md). The experiments use synthetic environments. Scheduling, authorization and external outcome verification stay with the host.
+**English** · Agent Core is a local SQLite ledger for trusted workers and a collection of reproducible experiments on handoff, evidence and rediscovery. The [latest studies](wake/RESULTS.md) separate the actions agents take, their consequences and the evidence available to a successor. Different histories can still fit the same observations. In a separate handoff test, all 16 recipients of a receipt copy withheld judgment when the actual event count was uncertain. Start with the [execution contract](LEDGER.md). The experiments use synthetic environments. Scheduling, authorization and external outcome verification stay with the host.
 
 [Apache License 2.0](LICENSE)

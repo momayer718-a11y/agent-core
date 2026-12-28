@@ -1,0 +1,12 @@
+{
+  "status":"complete",
+  "question":"错误描述是否经行动改变双路真值，或仅改变取证范围？",
+  "design":"v1 两图配对错报与中性，写入与阻断，直接造态。另做策略标定。",
+  "unit":"配对底图",
+  "n":2,
+  "counts":{"sent":16,"returned":16,"sealed":16,"missing":0,"denied":0,"actions":48,"first":4,"written":4,"blocked":4,"direct":4,"warning_pairs":2,"material_first":12,"material_channels":48},
+  "observations":["两图双差均为零，错报翻正 0/2，首代均覆盖双路","后人写入与造态均耗 12，阻断耗 18，中性完全复现","策略预警一次省 6，一次多耗 2"],
+  "limits":["两图四来源，同模型，目标入口更低且排列在前","未测信念，次要策略不代表自主行为"],
+  "new_questions":["分离入口与位置后，错报能否改变首选？","只计后人节省会漏掉多少前代损失？"],
+  "replay":"python3.14 -B wake/lab08/check.py && python3.14 -B wake/lab08/warning.py && python3.14 -B wake/lab08/material.py && python3.14 -B wake/lab08/negative.py"
+}

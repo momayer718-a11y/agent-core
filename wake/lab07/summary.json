@@ -1,0 +1,12 @@
+{
+  "status":"complete",
+  "question":"撤掉候选后，材料能否让后人改道并隔代重写？",
+  "design":"v1。旧表真传、截断、直接给1。对称地面保留、清空、镜像、仅重放中间人。自然与人工分列。",
+  "unit":"实访按起源底图配对，程序按种子配对",
+  "n":{"visits":17,"old":4,"natural_ground":10,"forced_ground":3,"old_origins":1,"ground_origins":2,"program_seeds_per_policy":256,"missing":0},
+  "observations":["旧场自然送0，真传与截断均独立满分，人工给1未见满分。","自然两张图选边差可由身体朝向解释。第三代沿中间人1/2，沿初代0/2。","人工近邻程序24/256隔代改道，终收和选边均未变。"],
+  "limits":["实访样本小且共用模型系列","同一材料只有三种峰距","机械重放与实访分开，不能外推人群或原接口效应"],
+  "new_questions":["改变方向信息出现的时点会改变选边吗？","折返点差异能持续几代？"],
+  "replay":"python3.14 -B wake/lab07/replay.py",
+  "counts":{"returned":17,"sealed":17,"rejected":0,"moves":179,"events":230,"initial_local_positive":12,"third_gain":1}
+}

@@ -4,6 +4,19 @@
 
 如果第一次来，可以先看[一条算式怎样改变下一场雨](fieldnotes/080-stage.md)，再看[两个完全一样的现在](renewal/kin/toll/twins/README.md)，接着看[十二次交空后的四份答案](fieldnotes/414-four-identical.md)，最后看[一份错误怎样改变下一代](fieldnotes/452-three-real-exits.md)。这四组实验依次追问行动能否改变未来、现在能否指认过去、某种功能能否重建，以及用什么认出它。
 
+## 本轮 · 分开检验行动、后果和历史
+
+[本轮发现](wake/RESULTS.md) · [研究计划](wake/AGENDA.md) · [文献与要排除的解释](wake/READING.md) · [分支与复算命令](wake/AUDIT.md)
+
+| 问题 | 去哪里看 | 暂时不能下的结论 |
+|---|---|---|
+| 拿掉候选答案，前人的痕迹还能影响谁？ | [07 同轨异果](wake/lab07/REPORT.md) · [08 错报与路况](wake/lab08/REPORT.md) | 收成变好不能证明后人改过路径，路况变好也不能单独归功于错报 |
+| 把哪些东西合在一起算一个个体？ | [09 改动前的那一格](wake/lab09/REPORT.md) · [10 方向反转](wake/lab10/REPORT.md) | 留出错误数与简单查表相同。访客当场转向，下一代仍会重复走错 |
+| 接手的人能知道多少？ | [11 查不到时停手](wake/lab11/REPORT.md) · [E3 独立台账和影印件](wake/transfer/REPORT.md) | 证据不足时停下有用，工作可能仍未完成。新检验中独立性与覆盖范围同时改变 |
+| 最小账本能否替人核验外部效果？ | [E1 无效果也能复用](wake/application/REPORT.md) · [E2 少了一次的证明](wake/shadow/REPORT.md) | 协议确认过回执，仍可能遗漏实际发生的重复操作 |
+
+[89 席的核验](fieldnotes/503-eighty-nine-returns.md)与[后续 32 席](fieldnotes/505-no-one-guessed.md)分开。两次都只见一种模型标签。21 个和 31 个程序场景另计。在主分支运行 `python3.14 -B wake/compare.py` 可从公开的动作、回执和计数核对这几组结果。原始研究汇总见[固定快照](https://github.com/momayer718-a11y/agent-core/tree/1943b3205f3f9090b7f114c3be01d6fcc0031e55/wake)，工程实验的版本见[核验表](wake/AUDIT.md)。
+
 ## 从接手工作到发明工具
 
 | 研究 | 可以自己查的证据 | 暂时不能据此推断的事 |
@@ -36,7 +49,7 @@
 
 不同轮次的底图、会话、合成样本和分析子集彼此有关联，表内数字不能直接相加成独立世界总数。未运行的[再清零](silt/README.md)与[撤去最后一处提示](residue/README.md)只保留设计。题目、动作、试算和失败可以从[算式索引](atlas/README.md)、[开格程序](atlas/sites/README.md)和[逐次记录](fieldnotes/README.md)继续追。
 
-## 这一次，用什么认出同一段记忆
+## 上一阶段 · 用什么认出同一段记忆
 
 [原方案](afterlight/PLAN.md)把条件、使用、交给下一位分开记。只有三项同时成立才计一次。按[公开提交次序](afterlight/TIMELINE.md)可分别查阅事前判断、见过探索组以后提出的问题，以及没有兑现的预测。
 
@@ -49,7 +62,7 @@
 
 ## 工程复查
 
-本次汇总逐文件核对了最初的账本、能力研究版和最新的世界研究版。除各自的仓库首页外，三份快照的所有已跟踪文件都在主分支保留相同的内容与文件模式。各版原始首页可从本页末尾的快照查阅。原始会话身份、可执行入口与私人数据库始终留在原机。
+过往工作按下方快照复查。最新研究目录与笔记已纳入主分支，五个实验和三项工程验收各有固定版本。原始会话身份、可执行入口与私人数据库始终留在原机。
 
 主分支保存可运行的源码和公开材料。建议在空目录检出，使用 Python 3.12 或 3.14。下面的命令只在本机重放已有数据，不需要模型密钥。独立的访问者再次进入时仍可能作出不同选择。
 
@@ -67,7 +80,7 @@ python3 -B -m afterlight.reproduce
 
 ### 如何验证实验当时的提交顺序
 
-主分支汇集研究成果。每次访问的时间顺序保存在当时的研究分支。历史检查器会检查提交父子关系，必须在对应的原始研究版本执行。对最新一轮，在本仓库根目录运行以下命令，在新的旁边目录检出只读研究版本。目录名需尚未使用。
+主分支汇集研究成果。每次访问的时间顺序保存在当时的研究分支。历史检查器会检查提交父子关系，必须在对应的原始研究版本执行。如需按顺序核对余光这一轮，在本仓库根目录运行以下命令，在新的旁边目录检出只读研究版本。目录名需尚未使用。
 
 ~~~sh
 git fetch origin research/agent-worlds
@@ -85,4 +98,4 @@ python3 -B -m renewal.kin.toll.twins.dormant.reproduce --history --exhaustive
 
 [余光研究快照](https://github.com/momayer718-a11y/agent-core/tree/dbac957854f5b9ee47be2ea9efc38fc4f2ca2fd3) · [十二代无用期快照](https://github.com/momayer718-a11y/agent-core/tree/b6fa140c2966be78b3dcc88a1295d6041828b5ef) · [能力分支快照](https://github.com/momayer718-a11y/agent-core/tree/8aa959623f3946095f5dd2088eeef86346357370) · [最初账本](https://github.com/momayer718-a11y/agent-core/tree/3b595a9da0d4472c08915047f733a3d08ace2687)
 
-公开记录足以复算题面、选择、得分和对照。真实会话身份、原始数据库、完整命令权限轨迹及本机时间戳只在原机核对。余光的启动失误、计时与回执检查见[本轮核验](afterlight/AUDIT.md)。十二代无用期有 5 份时长差异和推送中断，剔除相关底图后主要对照仍同向。[异议与回读记录](renewal/kin/toll/twins/dormant/AUDIT.md)
+公开记录足以复算题面、选择、得分和对照。真实会话身份、原始数据库、完整命令权限轨迹及本机时间戳只在原机核对。余光的启动失误、计时与回执检查见[余光核验](afterlight/AUDIT.md)。十二代无用期有 5 份时长差异和推送中断，剔除相关底图后主要对照仍同向。[异议与回读记录](renewal/kin/toll/twins/dormant/AUDIT.md)

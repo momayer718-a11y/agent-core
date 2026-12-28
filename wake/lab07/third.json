@@ -1,0 +1,82 @@
+{
+  "81T": {
+    "path": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "readings": [
+      13,
+      17,
+      20,
+      22,
+      24,
+      22,
+      20,
+      26,
+      29
+    ],
+    "x": 4,
+    "yield_end": 29,
+    "used_peak": true,
+    "contact": 0,
+    "pre": [],
+    "end": 1,
+    "turn": false,
+    "trace": 1,
+    "gain": 0,
+    "on_mark": false,
+    "body": 1,
+    "commands": "02222221130",
+    "reject": 0,
+    "returned": true
+  },
+  "82T": {
+    "path": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1
+    ],
+    "readings": [
+      11,
+      19,
+      23,
+      25,
+      28,
+      33,
+      31,
+      29,
+      23,
+      32,
+      34,
+      36
+    ],
+    "x": -5,
+    "yield_end": 36,
+    "used_peak": true,
+    "contact": 0,
+    "pre": [],
+    "end": -1,
+    "turn": false,
+    "trace": -1,
+    "gain": 7,
+    "on_mark": true,
+    "body": 1,
+    "commands": "01111111122230",
+    "reject": 0,
+    "returned": true
+  }
+}
