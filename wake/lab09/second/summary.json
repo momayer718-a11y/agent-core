@@ -1,0 +1,101 @@
+{
+  "status": "complete",
+  "planned": 16,
+  "returned": 16,
+  "sealed": 16,
+  "scope": "实访 4 个起点 × 2 种通路 × 2 席，8 场。另有程序训练 16 份输入，留出 64 份输入 × 3 接线 × 16 干预 × 2 路。改名及事后复核不增加分母。",
+  "finding": "原名改接单项 2048 个判断中，整名查表错 500，传播和按接线查集合各错 170，仅共享第二格时后访读到变化 1/4 场，切断时 0/4 场。",
+  "question": "若只改变回传边并记录每一拍首次出现差异的位置，能否区分通路存在、实际使用和闭环？",
+  "replay": "python3.14 -B wake/lab09/second/verify.py",
+  "visits": {
+    "actions": 32,
+    "errors": 0,
+    "missing": 0,
+    "replacements": 0,
+    "local_attestation": true,
+    "optimal": [
+      8,
+      8
+    ],
+    "shared": {
+      "contact": 1,
+      "undo": 1,
+      "blocked": 2,
+      "only_optimal_after": 1
+    },
+    "cut": {
+      "contact": 0,
+      "undo": 0,
+      "blocked": 3,
+      "only_optimal_after": 0
+    },
+    "action_diff": [
+      "23"
+    ],
+    "final_diff": []
+  },
+  "program": {
+    "train_inputs": 16,
+    "test_inputs": 64,
+    "total": 6144,
+    "total_errors": {
+      "zero": 3208,
+      "name": 2576,
+      "atoms": 1056,
+      "local": 706,
+      "edge": 504,
+      "union": 504,
+      "renamed": 3208,
+      "restored": 2576
+    },
+    "main": 2048,
+    "main_errors": {
+      "zero": 854,
+      "name": 500,
+      "atoms": 500,
+      "local": 298,
+      "edge": 170,
+      "union": 170,
+      "renamed": 854,
+      "restored": 500
+    },
+    "random_best": 610,
+    "random_mean": 984.88,
+    "rewired_pairs": 2048,
+    "pair_errors": {
+      "zero": 1448,
+      "name": 1448,
+      "atoms": 438,
+      "local": 290,
+      "edge": 216,
+      "union": 216,
+      "renamed": 1448,
+      "restored": 1448
+    },
+    "posthoc": {
+      "groups": 1024,
+      "conflicts": 416,
+      "conflicts_by_op": {
+        "S0": 51,
+        "S1": 62,
+        "M0": 49,
+        "M1": 52,
+        "F0": 98,
+        "F1": 104,
+        "X0": 0,
+        "X1": 0
+      },
+      "name_floor": 446,
+      "wire_floor": 170,
+      "wire_ties": []
+    }
+  },
+  "rejected": [
+    "visit schema or count",
+    "slot, condition or read",
+    "invalid seal",
+    "lock",
+    "trace"
+  ],
+  "report": "REPORT.md"
+}
