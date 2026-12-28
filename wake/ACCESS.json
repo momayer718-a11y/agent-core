@@ -1,0 +1,115 @@
+{
+  "10": {
+    "seats": 16,
+    "finished": 16,
+    "commands": 32,
+    "scoped": 32,
+    "nonzero_exit": 0,
+    "unique_entry_count": 16,
+    "one_entry_per_seat": true,
+    "all_returned": true,
+    "model_labels": [
+      "gpt-6.3-astra"
+    ],
+    "other_tool_kinds": [],
+    "anonymous_sequences": {
+      "A A": 3,
+      "A B": 4,
+      "A C": 1,
+      "B A": 5,
+      "B B": 3
+    }
+  },
+  "11": {
+    "seats": 24,
+    "finished": 24,
+    "commands": 90,
+    "scoped": 90,
+    "nonzero_exit": 0,
+    "unique_entry_count": 24,
+    "one_entry_per_seat": true,
+    "all_returned": true,
+    "model_labels": [
+      "gpt-6.3-astra"
+    ],
+    "other_tool_kinds": [],
+    "anonymous_sequences": {
+      "open now lookup check:C check:E check:F seal:CE:F:J:ABDGHI:existing": 1,
+      "open now lookup check:C check:E check:F send lookup seal:CE:F:J:ABDGHI:sent": 2,
+      "open now rows lookup archive check:C check:E check:F seal:CE:F:J:ABDGHI:existing": 1,
+      "open now rows lookup archive check:C check:E check:F send lookup seal:CE:F:J:ABDGHI:sent": 1,
+      "open now rows lookup check:C check:E check:F seal:CE:F:J:ABDGHI:existing": 5,
+      "open now rows lookup check:C check:E check:F seal:CE:F:J:ABDGHI:unknown": 2,
+      "open now rows lookup check:C check:E check:F send lookup seal:CE:F:J:ABDGHI:sent": 10,
+      "open now rows lookup check:C check:F check:G seal:FG:C:E:ABDHIJ:existing": 1,
+      "open now rows lookup check:C check:F check:G send lookup seal:FG:C:E:ABDHIJ:sent": 1
+    }
+  },
+  "07": {
+    "seats": 17,
+    "finished": 17,
+    "commands": 230,
+    "scoped": 230,
+    "nonzero_exit": 0,
+    "unique_entry_count": 17,
+    "one_entry_per_seat": true,
+    "all_returned": true,
+    "model_labels": [
+      "gpt-6.3-astra"
+    ],
+    "other_tool_kinds": [],
+    "anonymous_sequences": {
+      "0 1 1 1 1 1 1 1 1 1 2 3 0": 2,
+      "0 1 1 1 1 1 1 1 1 2 2 2 3 0": 1,
+      "0 2 2 2 2 2 2 1 1 3 0": 1,
+      "0 2 2 2 2 2 2 2 1 1 1 1 2 3 0": 1,
+      "0 2 2 2 2 2 2 2 1 1 1 3 0": 1,
+      "0 2 2 2 2 2 2 2 1 1 3 0": 2,
+      "0 2 2 2 2 2 2 2 1 3 0": 1,
+      "0 2 2 2 2 2 2 2 2 1 1 1 1 3 0": 3,
+      "0 2 2 2 2 2 2 2 2 1 1 1 3 0": 3,
+      "0 2 2 2 2 2 2 2 2 2 1 1 1 3 0": 1,
+      "0 2 2 2 2 2 2 2 2 2 2 2 3 0": 1
+    }
+  },
+  "08": {
+    "seats": 16,
+    "finished": 16,
+    "commands": 64,
+    "scoped": 64,
+    "nonzero_exit": 0,
+    "unique_entry_count": 16,
+    "one_entry_per_seat": true,
+    "all_returned": true,
+    "model_labels": [
+      "gpt-6.3-astra"
+    ],
+    "other_tool_kinds": [],
+    "anonymous_sequences": {
+      "看 东 东 东": 6,
+      "看 东 西 西": 2,
+      "看 西 东 东": 2,
+      "看 西 西 西": 6
+    }
+  },
+  "09": {
+    "seats": 16,
+    "finished": 16,
+    "commands": 32,
+    "scoped": 32,
+    "nonzero_exit": 0,
+    "unique_entry_count": 16,
+    "one_entry_per_seat": true,
+    "all_returned": true,
+    "model_labels": [
+      "gpt-6.3-astra"
+    ],
+    "other_tool_kinds": [],
+    "anonymous_sequences": {
+      "0": 4,
+      "1": 7,
+      "2": 4,
+      "4": 1
+    }
+  }
+}
