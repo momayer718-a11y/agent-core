@@ -12,3 +12,4 @@
 - [复放](environment.py) `python3.14 -B -m wake.application.environment`。1 个 288 条的合成面板重建两次相同，机械最优 288/288。每次只改首个二阶段位置，删记录、改场值、改交接、改得分均拒绝。仅换动作日志，`verify.audit` 接受，`world.derive` 重算与记录不等。5 个扰动拦下 4 个。该反例只针对独立调用 audit，不能外推完整复算链。
 - [检查器](check.py) 已按[逐项期望](expected.json)复算 5/5 组，包括日志与派生记录不一致和自报 99 的反例。根目录执行 `python3.14 -B -m wake.application.check`。复现成功仅表示观察一致。
 - 补充完整流程 `python3.14 -B -m afterlight.reproduce` 退出 0。四组历史材料覆盖 792 次，摘要含 2304 个动作、2306 条命令、严格例外 1 和封存后命令 1，保留[原审计](../../afterlight/AUDIT.md)。未查私有身份与原始历史分支，未向完整流程注入错误。
+- 事后追加[截止点对照](deadline.py) `python3.14 -B -m wake.application.deadline`。前面均先扫描，故另建两库在相同相对截止点领第二页。未扫时成功，两笔 running 共持有 8。先扫则 paused，一笔 unknown 持有 4。不同页没有重复领取同键。扫描停摆时谁关闭新派发，须在宿主验收。
