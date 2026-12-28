@@ -2,6 +2,7 @@
 import json
 import sys
 from collections import Counter
+from . import forecast,prediction_check
 from . import (anchor,visibility,world as w,extract,verify,report,history,recognition,reference,price,twoviews)
 from .surface import dump,require
 from . import equivalence,diagnosis,orbit,alternate,appendix,lens,holdout,figures
@@ -89,7 +90,8 @@ def check(upto=4,git=False):
         r=relay.check()
         compare('relay/counts.json',dump(r)+'\n')
         compare('relay/observations.md',appendix.relay(r))
-        for key,value in unseen.render().items():
+        compare('forecast.json',dump(forecast.paths())+'\n')
+        for key,value in (unseen.render()|prediction_check.render()).items():
             compare(key,value)
         compare('lens.html',lens.render())
         compare('AUDIT.md',audit_index.render())

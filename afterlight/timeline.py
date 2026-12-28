@@ -13,6 +13,7 @@ def sequence(full=True):
     records=[]
     n=0
     added={}
+    forecast={}
     for sha,items in h.log(h.git('rev-parse','HEAD').strip()).items():
         if n==792:
             break
@@ -23,6 +24,9 @@ def sequence(full=True):
             if item.split('\t')[-1] in ('afterlight/reference.py','afterlight/reference.json'):
                 require(item.startswith('A\t'),'edited comparator')
                 added[item[2:]]=sha
+            if item.split('\t')[-1] in ('afterlight/forecast.py','afterlight/forecast.json'):
+                require(item.startswith('A\t'),'forecast amended')
+                forecast[item[2:]]=sha
             match=NOTE.fullmatch(item)
             if match:
                 path=Path(item[2:])
@@ -37,6 +41,9 @@ def sequence(full=True):
             observed[443]<288 and observed[445]==288,'early question misplaced')
     require(observed[429]<576 and observed[438]<630 and observed[439]<630 and
             observed[446]<630 and observed[449]<630,'follow up already started')
+    stamp=next(commit for i,_,commit,*_ in records if i==477)
+    require(len(forecast)==2 and set(forecast.values())=={stamp} and 576<=observed[477]<630,
+            'forecast not committed at stated time')
     if full:
         require(n==792,'not complete')
     return records
@@ -58,7 +65,7 @@ def report():
            '主要判据随 417 一起提交。三种简化选择在 419 具体化，当时已见过一部分初生者。'
            '440 点名留出组第 20 号。448 在部分预测失败后提交核对程序。'
            '后两组分别由 423 和 438 提出，后续程序与名册见 429、439。'
-           '441 的预演数有误，按 442 勘正。446 是接力时序复核器修正。','',
+           '441 的预演数有误，按 442 勘正。446 是接力时序复核器修正。477 在接力实访前写入逐位预测，允许在这一点前看到部分换序结果。','',
            '| 此前累计 | 记录 | 在研究分支核对 |','|---:|---|---|']
     for _,n,sha,title,path in records:
         lines.append(f'| {n} | [{title}](../{path}) | [{sha[:8]}]({URL}{sha}) |')
