@@ -57,3 +57,42 @@ def test_layout(slot,phase,w,m):
         if kind=='swap':
             require(sorted(w['pos'].values())==sorted(z['pos'].values()),'mass changed')
         yield dict(slot=slot,phase=phase,kind=kind,item=item,**links(z,m),**outside(z,m))
+
+
+def mask_test(w,m,g,rush):
+    """Remove every prior placement. Keep the same unavailable tables."""
+    blank=empty(w['closed'])
+    require(links(blank,m)['h']==0,'blank mediated')
+    # Fixed permutation under every possible hidden map; no access to placements.
+    demand=ORDERS[g][1]
+    guesses=[]
+    for perm in permutations(V):
+        hidden=dict(zip(BLADES,perm))
+        guesses.append(sum(hidden[k]==v for k,v in zip(rush,demand)))
+    return dict(mask=w['closed'],blank=links(blank,m)['h'],
+                fixed=sum(m[k]==v for k,v in zip(BLADES,demand)),
+                guess_hist=[guesses.count(i) for i in range(5)])
+
+
+def fill_in(w,g):
+    """Post hoc readout rule. Never consult the true lengths."""
+    pos=w['pos']
+    from machine import distance
+    found={}
+    for k in BLADES:
+        ds=sorted((distance(pos[k],pos[j]),j) for j in DIES)
+        if ds[0][0]<ds[1][0]:
+            found.setdefault(SIZE[ds[0][1]],k)
+    free=iter(k for k in BLADES if k not in found.values())
+    return ''.join(found[v] if v in found else next(free) for v in ORDERS[g][1])
+
+
+def transfer(w,m,g,rush):
+    demand=ORDERS[g][1]
+    guess=fill_in(w,g)
+    known=links(w,m)['right']
+    compatible=[p for p in permutations(V) if all(p[BLADES.index(k)]==SIZE[j] for k,j in known)]
+    return dict(**mask_test(w,m,g,rush),filled=guess,match=guess==rush,
+                fill_hits=sum(m[k]==v for k,v in zip(guess,demand)),
+                compatible_if_true=len(compatible),
+                exactly_supported=sum(rush[demand.index(SIZE[b])]==a for a,b in known) if rush else 0)
