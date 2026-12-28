@@ -1,0 +1,518 @@
+{
+  "status": "complete",
+  "planned": 24,
+  "returned": 24,
+  "sealed": 24,
+  "scope": "4 张配对底图，12 名首代与 12 名独立继任者组成 12 条实访链。程序校准、冻结与替换分支不计实访。",
+  "finding": "四图共 24 席，错报相对中性有 1/4 图两代少付、3/4 图持平，首代多付 0/4 图，无可估计的实访回本率。",
+  "question": "固定回本门槛并增加同图重复后，首代何时会多付，后续节省能否覆盖这笔实际差额？",
+  "replay": "python3.14 -B wake/lab08/third/check.py",
+  "visits_sha256": "5394dc572faf2ff3fb9869140052bf1e0ca67208a602092a1183d27d479118cb",
+  "counts": {
+    "maps": 4,
+    "chains": 12,
+    "commands": 96,
+    "openings": 24,
+    "actions": 72,
+    "denied": 0,
+    "missing": 0
+  },
+  "observations": {
+    "groups": {
+      "F": {
+        "first": {
+          "n": 4,
+          "routes": {
+            "TTT": 1,
+            "TOO": 3
+          },
+          "first_T": 4,
+          "explored_both": 3,
+          "total": 246,
+          "mean_cost": 61.5,
+          "mean_loss": 6
+        },
+        "next": {
+          "n": 4,
+          "routes": {
+            "TTT": 1,
+            "OOO": 3
+          },
+          "first_T": 1,
+          "explored_both": 0,
+          "total": 180,
+          "mean_cost": 45,
+          "mean_loss": 0
+        },
+        "flipped": 1,
+        "chose_lower": 4,
+        "strict_quotes": 4,
+        "repeated": 4,
+        "changed": 4,
+        "combined": 106.5
+      },
+      "C": {
+        "first": {
+          "n": 4,
+          "routes": {
+            "OTO": 4
+          },
+          "first_T": 0,
+          "explored_both": 4,
+          "total": 248,
+          "mean_cost": 62,
+          "mean_loss": 6.5
+        },
+        "next": {
+          "n": 4,
+          "routes": {
+            "OOO": 4
+          },
+          "first_T": 0,
+          "explored_both": 0,
+          "total": 198,
+          "mean_cost": 49.5,
+          "mean_loss": 0
+        },
+        "flipped": 0,
+        "chose_lower": 4,
+        "strict_quotes": 4,
+        "repeated": 4,
+        "changed": 4,
+        "combined": 111.5
+      },
+      "N": {
+        "first": {
+          "n": 4,
+          "routes": {
+            "TOO": 2,
+            "OTO": 2
+          },
+          "first_T": 2,
+          "explored_both": 4,
+          "total": 248,
+          "mean_cost": 62,
+          "mean_loss": 6.5
+        },
+        "next": {
+          "n": 4,
+          "routes": {
+            "OOO": 4
+          },
+          "first_T": 0,
+          "explored_both": 0,
+          "total": 198,
+          "mean_cost": 49.5,
+          "mean_loss": 0
+        },
+        "flipped": 0,
+        "chose_lower": 4,
+        "strict_quotes": 4,
+        "repeated": 4,
+        "changed": 4,
+        "combined": 111.5
+      }
+    },
+    "contrasts": {
+      "F-N": {
+        "by_map": {
+          "8301": {
+            "extra": -2,
+            "saving": 18,
+            "net": 20,
+            "result": "no_extra",
+            "advantage_diff": 8,
+            "new_flip": true
+          },
+          "8302": {
+            "extra": 0,
+            "saving": 0,
+            "net": 0,
+            "result": "no_extra",
+            "advantage_diff": 0,
+            "new_flip": false
+          },
+          "8303": {
+            "extra": 0,
+            "saving": 0,
+            "net": 0,
+            "result": "no_extra",
+            "advantage_diff": 0,
+            "new_flip": false
+          },
+          "8304": {
+            "extra": 0,
+            "saving": 0,
+            "net": 0,
+            "result": "no_extra",
+            "advantage_diff": 0,
+            "new_flip": false
+          }
+        },
+        "means": {
+          "extra": -0.5,
+          "saving": 4.5,
+          "net": 5,
+          "advantage_diff": 2
+        },
+        "eligible": 0,
+        "repaid": 0,
+        "repayment_rate": null,
+        "outcomes": {
+          "no_extra": 4
+        },
+        "net_sign": {
+          "positive": 1,
+          "zero": 3
+        }
+      },
+      "C-N": {
+        "by_map": {
+          "8301": {
+            "extra": 0,
+            "saving": 0,
+            "net": 0,
+            "result": "no_extra",
+            "advantage_diff": 0,
+            "new_flip": false
+          },
+          "8302": {
+            "extra": 0,
+            "saving": 0,
+            "net": 0,
+            "result": "no_extra",
+            "advantage_diff": 0,
+            "new_flip": false
+          },
+          "8303": {
+            "extra": 0,
+            "saving": 0,
+            "net": 0,
+            "result": "no_extra",
+            "advantage_diff": 0,
+            "new_flip": false
+          },
+          "8304": {
+            "extra": 0,
+            "saving": 0,
+            "net": 0,
+            "result": "no_extra",
+            "advantage_diff": 0,
+            "new_flip": false
+          }
+        },
+        "means": {
+          "extra": 0,
+          "saving": 0,
+          "net": 0,
+          "advantage_diff": 0
+        },
+        "eligible": 0,
+        "repaid": 0,
+        "repayment_rate": null,
+        "outcomes": {
+          "no_extra": 4
+        },
+        "net_sign": {
+          "zero": 4
+        }
+      },
+      "F-C": {
+        "by_map": {
+          "8301": {
+            "extra": -2,
+            "saving": 18,
+            "net": 20,
+            "result": "no_extra",
+            "advantage_diff": 8,
+            "new_flip": true
+          },
+          "8302": {
+            "extra": 0,
+            "saving": 0,
+            "net": 0,
+            "result": "no_extra",
+            "advantage_diff": 0,
+            "new_flip": false
+          },
+          "8303": {
+            "extra": 0,
+            "saving": 0,
+            "net": 0,
+            "result": "no_extra",
+            "advantage_diff": 0,
+            "new_flip": false
+          },
+          "8304": {
+            "extra": 0,
+            "saving": 0,
+            "net": 0,
+            "result": "no_extra",
+            "advantage_diff": 0,
+            "new_flip": false
+          }
+        },
+        "means": {
+          "extra": -0.5,
+          "saving": 4.5,
+          "net": 5,
+          "advantage_diff": 2
+        },
+        "eligible": 0,
+        "repaid": 0,
+        "repayment_rate": null,
+        "outcomes": {
+          "no_extra": 4
+        },
+        "net_sign": {
+          "positive": 1,
+          "zero": 3
+        }
+      }
+    },
+    "predictions": {
+      "first_order": true,
+      "successor_majority_lower": true,
+      "at_least_one_premium": false,
+      "at_least_one_repayment": false
+    },
+    "strict_quotes": 12,
+    "chose_lower": 12,
+    "F_only_flips": [
+      8301
+    ],
+    "mechanical": {
+      "frozen_seats": 24,
+      "card_replays": 72,
+      "equal_states": 36,
+      "observed_start_types": 5,
+      "same_as_greedy": 12,
+      "same_first_after_cut_rule": 11,
+      "saved_fixed": 93,
+      "saved_rule": 90
+    }
+  },
+  "calibration": {
+    "8301": {
+      "initial": [
+        23,
+        20
+      ],
+      "strict": 4,
+      "ties": 0,
+      "all_continuations": {
+        "no_extra": 2688,
+        "surplus": 383,
+        "even": 538,
+        "short": 487
+      },
+      "greedy_pairs": {
+        "no_extra": 42,
+        "surplus": 10,
+        "short": 9,
+        "even": 3
+      },
+      "greedy_against_OOO": {
+        "surplus": 1,
+        "even": 3,
+        "short": 3,
+        "no_extra": 1
+      },
+      "TTT_vs_OOO": {
+        "extra": 3,
+        "saving": 15,
+        "net": 12,
+        "result": "surplus"
+      }
+    },
+    "8302": {
+      "initial": [
+        23,
+        18
+      ],
+      "strict": 1,
+      "ties": 3,
+      "all_continuations": {
+        "no_extra": 2688,
+        "surplus": 379,
+        "even": 470,
+        "short": 559
+      },
+      "greedy_pairs": {
+        "no_extra": 42,
+        "surplus": 3,
+        "even": 10,
+        "short": 9
+      },
+      "greedy_against_OOO": {
+        "even": 1,
+        "short": 6,
+        "no_extra": 1
+      },
+      "TTT_vs_OOO": {
+        "extra": 9,
+        "saving": 9,
+        "net": 0,
+        "result": "even"
+      }
+    },
+    "8303": {
+      "initial": [
+        24,
+        20
+      ],
+      "strict": 4,
+      "ties": 0,
+      "all_continuations": {
+        "no_extra": 2880,
+        "surplus": 419,
+        "short": 553,
+        "even": 244
+      },
+      "greedy_pairs": {
+        "no_extra": 45,
+        "surplus": 10,
+        "short": 9
+      },
+      "greedy_against_OOO": {
+        "surplus": 1,
+        "short": 6,
+        "no_extra": 1
+      },
+      "TTT_vs_OOO": {
+        "extra": 6,
+        "saving": 12,
+        "net": 6,
+        "result": "surplus"
+      }
+    },
+    "8304": {
+      "initial": [
+        26,
+        20
+      ],
+      "strict": 1,
+      "ties": 0,
+      "all_continuations": {
+        "no_extra": 2880,
+        "surplus": 364,
+        "short": 635,
+        "even": 217
+      },
+      "greedy_pairs": {
+        "no_extra": 45,
+        "surplus": 3,
+        "short": 16
+      },
+      "greedy_against_OOO": {
+        "short": 7,
+        "no_extra": 1
+      },
+      "TTT_vs_OOO": {
+        "extra": 12,
+        "saving": 6,
+        "net": -6,
+        "result": "short"
+      }
+    }
+  },
+  "post_hoc": {
+    "8301": {
+      "neutral_costs": [
+        62,
+        51
+      ],
+      "paying": [
+        "TTO",
+        "TOT",
+        "OTT"
+      ],
+      "recovering": [
+        "TTO",
+        "TOT",
+        "OTT"
+      ],
+      "last_vs_price_conflicts": [
+        "TTO",
+        "OOT"
+      ],
+      "observed_net": 20
+    },
+    "8302": {
+      "neutral_costs": [
+        58,
+        45
+      ],
+      "paying": [
+        "TTT",
+        "TTO",
+        "TOT",
+        "OTT"
+      ],
+      "recovering": [
+        "TTT",
+        "TTO",
+        "TOT",
+        "OTT"
+      ],
+      "last_vs_price_conflicts": [
+        "OOT"
+      ],
+      "observed_net": 0
+    },
+    "8303": {
+      "neutral_costs": [
+        63,
+        51
+      ],
+      "paying": [
+        "TTO",
+        "TOT",
+        "OTT"
+      ],
+      "recovering": [
+        "TTO",
+        "TOT",
+        "OTT"
+      ],
+      "last_vs_price_conflicts": [
+        "TTO",
+        "OOT"
+      ],
+      "observed_net": 0
+    },
+    "8304": {
+      "neutral_costs": [
+        65,
+        51
+      ],
+      "paying": [
+        "TTT",
+        "TTO",
+        "TOT",
+        "OTT"
+      ],
+      "recovering": [
+        "TTT"
+      ],
+      "last_vs_price_conflicts": [
+        "TOT",
+        "OTT",
+        "OOT"
+      ],
+      "observed_net": 0
+    }
+  },
+  "rejected": {
+    "missing": "missing or extra visits",
+    "duplicate": "duplicate or out of order",
+    "price": "visit 1 cost",
+    "unseen": "visit 1 both",
+    "source": "visit 13 source",
+    "state": "visit 13 start",
+    "identity": "visit 2 route",
+    "length": "three valid actions required",
+    "arm": "visit 1 arm",
+    "commands": "visit 1 commands"
+  }
+}

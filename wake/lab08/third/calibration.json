@@ -1,0 +1,452 @@
+{
+  "8301": {
+    "initial": [
+      23,
+      20
+    ],
+    "by_path": {
+      "TTT": {
+        "first": 60,
+        "end": [
+          14,
+          20
+        ],
+        "advantage": 6,
+        "greedy": "TTT",
+        "later": 33
+      },
+      "TTO": {
+        "first": 63,
+        "end": [
+          17,
+          19
+        ],
+        "advantage": 2,
+        "greedy": "TTT",
+        "later": 42
+      },
+      "TOT": {
+        "first": 63,
+        "end": [
+          17,
+          19
+        ],
+        "advantage": 2,
+        "greedy": "TTT",
+        "later": 42
+      },
+      "TOO": {
+        "first": 62,
+        "end": [
+          20,
+          18
+        ],
+        "advantage": -2,
+        "greedy": "OOO",
+        "later": 51
+      },
+      "OTT": {
+        "first": 63,
+        "end": [
+          17,
+          19
+        ],
+        "advantage": 2,
+        "greedy": "TTT",
+        "later": 42
+      },
+      "OTO": {
+        "first": 62,
+        "end": [
+          20,
+          18
+        ],
+        "advantage": -2,
+        "greedy": "OOO",
+        "later": 51
+      },
+      "OOT": {
+        "first": 62,
+        "end": [
+          20,
+          18
+        ],
+        "advantage": -2,
+        "greedy": "OOO",
+        "later": 51
+      },
+      "OOO": {
+        "first": 57,
+        "end": [
+          23,
+          17
+        ],
+        "advantage": -6,
+        "greedy": "OOO",
+        "later": 48
+      }
+    },
+    "strict": 4,
+    "ties": 0,
+    "all_continuations": {
+      "no_extra": 2688,
+      "surplus": 383,
+      "even": 538,
+      "short": 487
+    },
+    "greedy_pairs": {
+      "no_extra": 42,
+      "surplus": 10,
+      "short": 9,
+      "even": 3
+    },
+    "greedy_against_OOO": {
+      "surplus": 1,
+      "even": 3,
+      "short": 3,
+      "no_extra": 1
+    },
+    "TTT_vs_OOO": {
+      "extra": 3,
+      "saving": 15,
+      "net": 12,
+      "result": "surplus"
+    }
+  },
+  "8302": {
+    "initial": [
+      23,
+      18
+    ],
+    "by_path": {
+      "TTT": {
+        "first": 60,
+        "end": [
+          14,
+          18
+        ],
+        "advantage": 4,
+        "greedy": "TTT",
+        "later": 33
+      },
+      "TTO": {
+        "first": 61,
+        "end": [
+          17,
+          17
+        ],
+        "advantage": 0,
+        "greedy": "TTT",
+        "later": 42
+      },
+      "TOT": {
+        "first": 61,
+        "end": [
+          17,
+          17
+        ],
+        "advantage": 0,
+        "greedy": "TTT",
+        "later": 42
+      },
+      "TOO": {
+        "first": 58,
+        "end": [
+          20,
+          16
+        ],
+        "advantage": -4,
+        "greedy": "OOO",
+        "later": 45
+      },
+      "OTT": {
+        "first": 61,
+        "end": [
+          17,
+          17
+        ],
+        "advantage": 0,
+        "greedy": "TTT",
+        "later": 42
+      },
+      "OTO": {
+        "first": 58,
+        "end": [
+          20,
+          16
+        ],
+        "advantage": -4,
+        "greedy": "OOO",
+        "later": 45
+      },
+      "OOT": {
+        "first": 58,
+        "end": [
+          20,
+          16
+        ],
+        "advantage": -4,
+        "greedy": "OOO",
+        "later": 45
+      },
+      "OOO": {
+        "first": 51,
+        "end": [
+          23,
+          15
+        ],
+        "advantage": -8,
+        "greedy": "OOO",
+        "later": 42
+      }
+    },
+    "strict": 1,
+    "ties": 3,
+    "all_continuations": {
+      "no_extra": 2688,
+      "surplus": 379,
+      "even": 470,
+      "short": 559
+    },
+    "greedy_pairs": {
+      "no_extra": 42,
+      "surplus": 3,
+      "even": 10,
+      "short": 9
+    },
+    "greedy_against_OOO": {
+      "even": 1,
+      "short": 6,
+      "no_extra": 1
+    },
+    "TTT_vs_OOO": {
+      "extra": 9,
+      "saving": 9,
+      "net": 0,
+      "result": "even"
+    }
+  },
+  "8303": {
+    "initial": [
+      24,
+      20
+    ],
+    "by_path": {
+      "TTT": {
+        "first": 63,
+        "end": [
+          15,
+          20
+        ],
+        "advantage": 5,
+        "greedy": "TTT",
+        "later": 36
+      },
+      "TTO": {
+        "first": 65,
+        "end": [
+          18,
+          19
+        ],
+        "advantage": 1,
+        "greedy": "TTT",
+        "later": 45
+      },
+      "TOT": {
+        "first": 65,
+        "end": [
+          18,
+          19
+        ],
+        "advantage": 1,
+        "greedy": "TTT",
+        "later": 45
+      },
+      "TOO": {
+        "first": 63,
+        "end": [
+          21,
+          18
+        ],
+        "advantage": -3,
+        "greedy": "OOO",
+        "later": 51
+      },
+      "OTT": {
+        "first": 65,
+        "end": [
+          18,
+          19
+        ],
+        "advantage": 1,
+        "greedy": "TTT",
+        "later": 45
+      },
+      "OTO": {
+        "first": 63,
+        "end": [
+          21,
+          18
+        ],
+        "advantage": -3,
+        "greedy": "OOO",
+        "later": 51
+      },
+      "OOT": {
+        "first": 63,
+        "end": [
+          21,
+          18
+        ],
+        "advantage": -3,
+        "greedy": "OOO",
+        "later": 51
+      },
+      "OOO": {
+        "first": 57,
+        "end": [
+          24,
+          17
+        ],
+        "advantage": -7,
+        "greedy": "OOO",
+        "later": 48
+      }
+    },
+    "strict": 4,
+    "ties": 0,
+    "all_continuations": {
+      "no_extra": 2880,
+      "surplus": 419,
+      "short": 553,
+      "even": 244
+    },
+    "greedy_pairs": {
+      "no_extra": 45,
+      "surplus": 10,
+      "short": 9
+    },
+    "greedy_against_OOO": {
+      "surplus": 1,
+      "short": 6,
+      "no_extra": 1
+    },
+    "TTT_vs_OOO": {
+      "extra": 6,
+      "saving": 12,
+      "net": 6,
+      "result": "surplus"
+    }
+  },
+  "8304": {
+    "initial": [
+      26,
+      20
+    ],
+    "by_path": {
+      "TTT": {
+        "first": 69,
+        "end": [
+          17,
+          20
+        ],
+        "advantage": 3,
+        "greedy": "TTT",
+        "later": 42
+      },
+      "TTO": {
+        "first": 69,
+        "end": [
+          20,
+          19
+        ],
+        "advantage": -1,
+        "greedy": "OOO",
+        "later": 54
+      },
+      "TOT": {
+        "first": 69,
+        "end": [
+          20,
+          19
+        ],
+        "advantage": -1,
+        "greedy": "OOO",
+        "later": 54
+      },
+      "TOO": {
+        "first": 65,
+        "end": [
+          23,
+          18
+        ],
+        "advantage": -5,
+        "greedy": "OOO",
+        "later": 51
+      },
+      "OTT": {
+        "first": 69,
+        "end": [
+          20,
+          19
+        ],
+        "advantage": -1,
+        "greedy": "OOO",
+        "later": 54
+      },
+      "OTO": {
+        "first": 65,
+        "end": [
+          23,
+          18
+        ],
+        "advantage": -5,
+        "greedy": "OOO",
+        "later": 51
+      },
+      "OOT": {
+        "first": 65,
+        "end": [
+          23,
+          18
+        ],
+        "advantage": -5,
+        "greedy": "OOO",
+        "later": 51
+      },
+      "OOO": {
+        "first": 57,
+        "end": [
+          26,
+          17
+        ],
+        "advantage": -9,
+        "greedy": "OOO",
+        "later": 48
+      }
+    },
+    "strict": 1,
+    "ties": 0,
+    "all_continuations": {
+      "no_extra": 2880,
+      "surplus": 364,
+      "short": 635,
+      "even": 217
+    },
+    "greedy_pairs": {
+      "no_extra": 45,
+      "surplus": 3,
+      "short": 16
+    },
+    "greedy_against_OOO": {
+      "short": 7,
+      "no_extra": 1
+    },
+    "TTT_vs_OOO": {
+      "extra": 12,
+      "saving": 6,
+      "net": -6,
+      "result": "short"
+    }
+  }
+}

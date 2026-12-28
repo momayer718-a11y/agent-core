@@ -1,0 +1,2787 @@
+{
+ "method_order": [
+  "name",
+  "members",
+  "reachable",
+  "time",
+  "interval",
+  "state"
+ ],
+ "first": {
+  "all": {
+   "n": 768,
+   "histogram": {
+    "2": 20,
+    "3": 96,
+    "6": 84,
+    "None": 344,
+    "4": 152,
+    "5": 72
+   },
+   "errors": {
+    "name": 672,
+    "members": 768,
+    "reachable": 548,
+    "time": 176,
+    "interval": 0,
+    "state": 0
+   }
+  },
+  "new_gate": {
+   "n": 192,
+   "histogram": {
+    "2": 20,
+    "3": 36,
+    "6": 20,
+    "None": 100,
+    "4": 16
+   },
+   "errors": {
+    "name": 156,
+    "members": 192,
+    "reachable": 88,
+    "time": 52,
+    "interval": 0,
+    "state": 0
+   }
+  },
+  "new_delay": {
+   "n": 192,
+   "histogram": {
+    "3": 40,
+    "4": 40,
+    "5": 72,
+    "None": 40
+   },
+   "errors": {
+    "name": 152,
+    "members": 192,
+    "reachable": 192,
+    "time": 40,
+    "interval": 0,
+    "state": 0
+   }
+  },
+  "both": {
+   "n": 384,
+   "histogram": {
+    "4": 96,
+    "3": 20,
+    "6": 64,
+    "None": 204
+   },
+   "errors": {
+    "name": 364,
+    "members": 384,
+    "reachable": 268,
+    "time": 84,
+    "interval": 0,
+    "state": 0
+   }
+  }
+ },
+ "ever": {
+  "all": {
+   "n": 4608,
+   "positives": 1168,
+   "edge_only": 208,
+   "origin_only": 0,
+   "name": {
+    "errors": 1944,
+    "fp": 1924,
+    "fn": 20
+   },
+   "members": {
+    "errors": 3440,
+    "fp": 3440,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 2144,
+    "fp": 2144,
+    "fn": 0
+   },
+   "time": {
+    "errors": 368,
+    "fp": 368,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 1536,
+    "name/reachable": 1392,
+    "name/time": 1584,
+    "name/interval": 1944,
+    "name/state": 1944,
+    "members/reachable": 1296,
+    "members/time": 3072,
+    "members/interval": 3440,
+    "members/state": 3440,
+    "reachable/time": 1776,
+    "reachable/interval": 2144,
+    "reachable/state": 2144,
+    "time/interval": 368,
+    "time/state": 368,
+    "interval/state": 0
+   },
+   "same_all": 1148
+  },
+  "new_gate": {
+   "n": 1152,
+   "positives": 312,
+   "edge_only": 64,
+   "origin_only": 0,
+   "name": {
+    "errors": 496,
+    "fp": 476,
+    "fn": 20
+   },
+   "members": {
+    "errors": 840,
+    "fp": 840,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 408,
+    "fp": 408,
+    "fn": 0
+   },
+   "time": {
+    "errors": 120,
+    "fp": 120,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 384,
+    "name/reachable": 336,
+    "name/time": 384,
+    "name/interval": 496,
+    "name/state": 496,
+    "members/reachable": 432,
+    "members/time": 720,
+    "members/interval": 840,
+    "members/state": 840,
+    "reachable/time": 288,
+    "reachable/interval": 408,
+    "reachable/state": 408,
+    "time/interval": 120,
+    "time/state": 120,
+    "interval/state": 0
+   },
+   "same_all": 292
+  },
+  "early": {
+   "n": 2016,
+   "positives": 0,
+   "edge_only": 14,
+   "origin_only": 0,
+   "name": {
+    "errors": 576,
+    "fp": 576,
+    "fn": 0
+   },
+   "members": {
+    "errors": 2016,
+    "fp": 2016,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 1248,
+    "fp": 1248,
+    "fn": 0
+   },
+   "time": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 1440,
+    "name/reachable": 864,
+    "name/time": 576,
+    "name/interval": 576,
+    "name/state": 576,
+    "members/reachable": 768,
+    "members/time": 2016,
+    "members/interval": 2016,
+    "members/state": 2016,
+    "reachable/time": 1248,
+    "reachable/interval": 1248,
+    "reachable/state": 1248,
+    "time/interval": 0,
+    "time/state": 0,
+    "interval/state": 0
+   },
+   "same_all": 0
+  },
+  "gate_010101": {
+   "n": 864,
+   "positives": 332,
+   "edge_only": 58,
+   "origin_only": 0,
+   "name": {
+    "errors": 284,
+    "fp": 264,
+    "fn": 20
+   },
+   "members": {
+    "errors": 532,
+    "fp": 532,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 388,
+    "fp": 388,
+    "fn": 0
+   },
+   "time": {
+    "errors": 100,
+    "fp": 100,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 288,
+    "name/reachable": 144,
+    "name/time": 192,
+    "name/interval": 284,
+    "name/state": 284,
+    "members/reachable": 144,
+    "members/time": 432,
+    "members/interval": 532,
+    "members/state": 532,
+    "reachable/time": 288,
+    "reachable/interval": 388,
+    "reachable/state": 388,
+    "time/interval": 100,
+    "time/state": 100,
+    "interval/state": 0
+   },
+   "same_all": 312
+  },
+  "delay_1": {
+   "n": 1152,
+   "positives": 312,
+   "edge_only": 64,
+   "origin_only": 0,
+   "name": {
+    "errors": 496,
+    "fp": 476,
+    "fn": 20
+   },
+   "members": {
+    "errors": 840,
+    "fp": 840,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 408,
+    "fp": 408,
+    "fn": 0
+   },
+   "time": {
+    "errors": 120,
+    "fp": 120,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 384,
+    "name/reachable": 336,
+    "name/time": 384,
+    "name/interval": 496,
+    "name/state": 496,
+    "members/reachable": 432,
+    "members/time": 720,
+    "members/interval": 840,
+    "members/state": 840,
+    "reachable/time": 288,
+    "reachable/interval": 408,
+    "reachable/state": 408,
+    "time/interval": 120,
+    "time/state": 120,
+    "interval/state": 0
+   },
+   "same_all": 292
+  },
+  "h1": {
+   "n": 768,
+   "positives": 0,
+   "edge_only": 0,
+   "origin_only": 0,
+   "name": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "members": {
+    "errors": 768,
+    "fp": 768,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 336,
+    "fp": 336,
+    "fn": 0
+   },
+   "time": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 768,
+    "name/reachable": 336,
+    "name/time": 0,
+    "name/interval": 0,
+    "name/state": 0,
+    "members/reachable": 432,
+    "members/time": 768,
+    "members/interval": 768,
+    "members/state": 768,
+    "reachable/time": 336,
+    "reachable/interval": 336,
+    "reachable/state": 336,
+    "time/interval": 0,
+    "time/state": 0,
+    "interval/state": 0
+   },
+   "same_all": 0
+  },
+  "op_K": {
+   "n": 1536,
+   "positives": 512,
+   "edge_only": 0,
+   "origin_only": 0,
+   "name": {
+    "errors": 528,
+    "fp": 520,
+    "fn": 8
+   },
+   "members": {
+    "errors": 1024,
+    "fp": 1024,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 592,
+    "fp": 592,
+    "fn": 0
+   },
+   "time": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 512,
+    "name/reachable": 464,
+    "name/time": 528,
+    "name/interval": 528,
+    "name/state": 528,
+    "members/reachable": 432,
+    "members/time": 1024,
+    "members/interval": 1024,
+    "members/state": 1024,
+    "reachable/time": 592,
+    "reachable/interval": 592,
+    "reachable/state": 592,
+    "time/interval": 0,
+    "time/state": 0,
+    "interval/state": 0
+   },
+   "same_all": 504
+  },
+  "opportunity": {
+   "n": 1536,
+   "positives": 1168,
+   "edge_only": 184,
+   "origin_only": 0,
+   "name": {
+    "errors": 384,
+    "fp": 364,
+    "fn": 20
+   },
+   "members": {
+    "errors": 368,
+    "fp": 368,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 368,
+    "fp": 368,
+    "fn": 0
+   },
+   "time": {
+    "errors": 368,
+    "fp": 368,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 24,
+    "name/reachable": 24,
+    "name/time": 24,
+    "name/interval": 384,
+    "name/state": 384,
+    "members/reachable": 0,
+    "members/time": 0,
+    "members/interval": 368,
+    "members/state": 368,
+    "reachable/time": 0,
+    "reachable/interval": 368,
+    "reachable/state": 368,
+    "time/interval": 368,
+    "time/state": 368,
+    "interval/state": 0
+   },
+   "same_all": 1148
+  },
+  "h2": {
+   "n": 768,
+   "positives": 20,
+   "edge_only": 4,
+   "origin_only": 0,
+   "name": {
+    "errors": 20,
+    "fp": 0,
+    "fn": 20
+   },
+   "members": {
+    "errors": 748,
+    "fp": 748,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 460,
+    "fp": 460,
+    "fn": 0
+   },
+   "time": {
+    "errors": 4,
+    "fp": 4,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 768,
+    "name/reachable": 480,
+    "name/time": 24,
+    "name/interval": 20,
+    "name/state": 20,
+    "members/reachable": 288,
+    "members/time": 744,
+    "members/interval": 748,
+    "members/state": 748,
+    "reachable/time": 456,
+    "reachable/interval": 460,
+    "reachable/state": 460,
+    "time/interval": 4,
+    "time/state": 4,
+    "interval/state": 0
+   },
+   "same_all": 0
+  },
+  "h3": {
+   "n": 768,
+   "positives": 116,
+   "edge_only": 22,
+   "origin_only": 0,
+   "name": {
+    "errors": 652,
+    "fp": 652,
+    "fn": 0
+   },
+   "members": {
+    "errors": 652,
+    "fp": 652,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 508,
+    "fp": 508,
+    "fn": 0
+   },
+   "time": {
+    "errors": 28,
+    "fp": 28,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 0,
+    "name/reachable": 144,
+    "name/time": 624,
+    "name/interval": 652,
+    "name/state": 652,
+    "members/reachable": 144,
+    "members/time": 624,
+    "members/interval": 652,
+    "members/state": 652,
+    "reachable/time": 480,
+    "reachable/interval": 508,
+    "reachable/state": 508,
+    "time/interval": 28,
+    "time/state": 28,
+    "interval/state": 0
+   },
+   "same_all": 116
+  },
+  "h4": {
+   "n": 768,
+   "positives": 268,
+   "edge_only": 42,
+   "origin_only": 0,
+   "name": {
+    "errors": 500,
+    "fp": 500,
+    "fn": 0
+   },
+   "members": {
+    "errors": 500,
+    "fp": 500,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 356,
+    "fp": 356,
+    "fn": 0
+   },
+   "time": {
+    "errors": 68,
+    "fp": 68,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 0,
+    "name/reachable": 144,
+    "name/time": 432,
+    "name/interval": 500,
+    "name/state": 500,
+    "members/reachable": 144,
+    "members/time": 432,
+    "members/interval": 500,
+    "members/state": 500,
+    "reachable/time": 288,
+    "reachable/interval": 356,
+    "reachable/state": 356,
+    "time/interval": 68,
+    "time/state": 68,
+    "interval/state": 0
+   },
+   "same_all": 268
+  },
+  "h5": {
+   "n": 768,
+   "positives": 340,
+   "edge_only": 50,
+   "origin_only": 0,
+   "name": {
+    "errors": 428,
+    "fp": 428,
+    "fn": 0
+   },
+   "members": {
+    "errors": 428,
+    "fp": 428,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 284,
+    "fp": 284,
+    "fn": 0
+   },
+   "time": {
+    "errors": 92,
+    "fp": 92,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 0,
+    "name/reachable": 144,
+    "name/time": 336,
+    "name/interval": 428,
+    "name/state": 428,
+    "members/reachable": 144,
+    "members/time": 336,
+    "members/interval": 428,
+    "members/state": 428,
+    "reachable/time": 192,
+    "reachable/interval": 284,
+    "reachable/state": 284,
+    "time/interval": 92,
+    "time/state": 92,
+    "interval/state": 0
+   },
+   "same_all": 340
+  },
+  "h6": {
+   "n": 768,
+   "positives": 424,
+   "edge_only": 90,
+   "origin_only": 0,
+   "name": {
+    "errors": 344,
+    "fp": 344,
+    "fn": 0
+   },
+   "members": {
+    "errors": 344,
+    "fp": 344,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 200,
+    "fp": 200,
+    "fn": 0
+   },
+   "time": {
+    "errors": 176,
+    "fp": 176,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 0,
+    "name/reachable": 144,
+    "name/time": 168,
+    "name/interval": 344,
+    "name/state": 344,
+    "members/reachable": 144,
+    "members/time": 168,
+    "members/interval": 344,
+    "members/state": 344,
+    "reachable/time": 24,
+    "reachable/interval": 200,
+    "reachable/state": 200,
+    "time/interval": 176,
+    "time/state": 176,
+    "interval/state": 0
+   },
+   "same_all": 424
+  },
+  "gate_001100": {
+   "n": 864,
+   "positives": 344,
+   "edge_only": 52,
+   "origin_only": 0,
+   "name": {
+    "errors": 232,
+    "fp": 232,
+    "fn": 0
+   },
+   "members": {
+    "errors": 520,
+    "fp": 520,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 232,
+    "fp": 232,
+    "fn": 0
+   },
+   "time": {
+    "errors": 88,
+    "fp": 88,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 288,
+    "name/reachable": 0,
+    "name/time": 144,
+    "name/interval": 232,
+    "name/state": 232,
+    "members/reachable": 288,
+    "members/time": 432,
+    "members/interval": 520,
+    "members/state": 520,
+    "reachable/time": 144,
+    "reachable/interval": 232,
+    "reachable/state": 232,
+    "time/interval": 88,
+    "time/state": 88,
+    "interval/state": 0
+   },
+   "same_all": 344
+  },
+  "blocked": {
+   "n": 1056,
+   "positives": 0,
+   "edge_only": 10,
+   "origin_only": 0,
+   "name": {
+    "errors": 984,
+    "fp": 984,
+    "fn": 0
+   },
+   "members": {
+    "errors": 1056,
+    "fp": 1056,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 528,
+    "fp": 528,
+    "fn": 0
+   },
+   "time": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 72,
+    "name/reachable": 504,
+    "name/time": 984,
+    "name/interval": 984,
+    "name/state": 984,
+    "members/reachable": 528,
+    "members/time": 1056,
+    "members/interval": 1056,
+    "members/state": 1056,
+    "reachable/time": 528,
+    "reachable/interval": 528,
+    "reachable/state": 528,
+    "time/interval": 0,
+    "time/state": 0,
+    "interval/state": 0
+   },
+   "same_all": 0
+  },
+  "gate_100001": {
+   "n": 864,
+   "positives": 68,
+   "edge_only": 38,
+   "origin_only": 0,
+   "name": {
+    "errors": 508,
+    "fp": 508,
+    "fn": 0
+   },
+   "members": {
+    "errors": 796,
+    "fp": 796,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 796,
+    "fp": 796,
+    "fn": 0
+   },
+   "time": {
+    "errors": 76,
+    "fp": 76,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 288,
+    "name/reachable": 288,
+    "name/time": 432,
+    "name/interval": 508,
+    "name/state": 508,
+    "members/reachable": 0,
+    "members/time": 720,
+    "members/interval": 796,
+    "members/state": 796,
+    "reachable/time": 720,
+    "reachable/interval": 796,
+    "reachable/state": 796,
+    "time/interval": 76,
+    "time/state": 76,
+    "interval/state": 0
+   },
+   "same_all": 68
+  },
+  "gate_000000": {
+   "n": 864,
+   "positives": 0,
+   "edge_only": 0,
+   "origin_only": 0,
+   "name": {
+    "errors": 576,
+    "fp": 576,
+    "fn": 0
+   },
+   "members": {
+    "errors": 864,
+    "fp": 864,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "time": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 288,
+    "name/reachable": 576,
+    "name/time": 576,
+    "name/interval": 576,
+    "name/state": 576,
+    "members/reachable": 864,
+    "members/time": 864,
+    "members/interval": 864,
+    "members/state": 864,
+    "reachable/time": 0,
+    "reachable/interval": 0,
+    "reachable/state": 0,
+    "time/interval": 0,
+    "time/state": 0,
+    "interval/state": 0
+   },
+   "same_all": 0
+  },
+  "new_delay": {
+   "n": 1152,
+   "positives": 424,
+   "edge_only": 60,
+   "origin_only": 0,
+   "name": {
+    "errors": 344,
+    "fp": 344,
+    "fn": 0
+   },
+   "members": {
+    "errors": 728,
+    "fp": 728,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 728,
+    "fp": 728,
+    "fn": 0
+   },
+   "time": {
+    "errors": 104,
+    "fp": 104,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 384,
+    "name/reachable": 384,
+    "name/time": 240,
+    "name/interval": 344,
+    "name/state": 344,
+    "members/reachable": 0,
+    "members/time": 624,
+    "members/interval": 728,
+    "members/state": 728,
+    "reachable/time": 624,
+    "reachable/interval": 728,
+    "reachable/state": 728,
+    "time/interval": 104,
+    "time/state": 104,
+    "interval/state": 0
+   },
+   "same_all": 424
+  },
+  "gate_111111": {
+   "n": 576,
+   "positives": 240,
+   "edge_only": 28,
+   "origin_only": 0,
+   "name": {
+    "errors": 144,
+    "fp": 144,
+    "fn": 0
+   },
+   "members": {
+    "errors": 336,
+    "fp": 336,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 336,
+    "fp": 336,
+    "fn": 0
+   },
+   "time": {
+    "errors": 48,
+    "fp": 48,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 192,
+    "name/reachable": 192,
+    "name/time": 96,
+    "name/interval": 144,
+    "name/state": 144,
+    "members/reachable": 0,
+    "members/time": 288,
+    "members/interval": 336,
+    "members/state": 336,
+    "reachable/time": 288,
+    "reachable/interval": 336,
+    "reachable/state": 336,
+    "time/interval": 48,
+    "time/state": 48,
+    "interval/state": 0
+   },
+   "same_all": 240
+  },
+  "delay_2": {
+   "n": 1728,
+   "positives": 520,
+   "edge_only": 84,
+   "origin_only": 0,
+   "name": {
+    "errors": 632,
+    "fp": 632,
+    "fn": 0
+   },
+   "members": {
+    "errors": 1208,
+    "fp": 1208,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 776,
+    "fp": 776,
+    "fn": 0
+   },
+   "time": {
+    "errors": 152,
+    "fp": 152,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 576,
+    "name/reachable": 528,
+    "name/time": 480,
+    "name/interval": 632,
+    "name/state": 632,
+    "members/reachable": 432,
+    "members/time": 1056,
+    "members/interval": 1208,
+    "members/state": 1208,
+    "reachable/time": 624,
+    "reachable/interval": 776,
+    "reachable/state": 776,
+    "time/interval": 152,
+    "time/state": 152,
+    "interval/state": 0
+   },
+   "same_all": 520
+  },
+  "gate_101010": {
+   "n": 576,
+   "positives": 184,
+   "edge_only": 32,
+   "origin_only": 0,
+   "name": {
+    "errors": 200,
+    "fp": 200,
+    "fn": 0
+   },
+   "members": {
+    "errors": 392,
+    "fp": 392,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 392,
+    "fp": 392,
+    "fn": 0
+   },
+   "time": {
+    "errors": 56,
+    "fp": 56,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 192,
+    "name/reachable": 192,
+    "name/time": 144,
+    "name/interval": 200,
+    "name/state": 200,
+    "members/reachable": 0,
+    "members/time": 336,
+    "members/interval": 392,
+    "members/state": 392,
+    "reachable/time": 336,
+    "reachable/interval": 392,
+    "reachable/state": 392,
+    "time/interval": 56,
+    "time/state": 56,
+    "interval/state": 0
+   },
+   "same_all": 184
+  },
+  "both": {
+   "n": 2304,
+   "positives": 432,
+   "edge_only": 84,
+   "origin_only": 0,
+   "name": {
+    "errors": 1104,
+    "fp": 1104,
+    "fn": 0
+   },
+   "members": {
+    "errors": 1872,
+    "fp": 1872,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 1008,
+    "fp": 1008,
+    "fn": 0
+   },
+   "time": {
+    "errors": 144,
+    "fp": 144,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 768,
+    "name/reachable": 672,
+    "name/time": 960,
+    "name/interval": 1104,
+    "name/state": 1104,
+    "members/reachable": 864,
+    "members/time": 1728,
+    "members/interval": 1872,
+    "members/state": 1872,
+    "reachable/time": 864,
+    "reachable/interval": 1008,
+    "reachable/state": 1008,
+    "time/interval": 144,
+    "time/state": 144,
+    "interval/state": 0
+   },
+   "same_all": 432
+  },
+  "delay_3": {
+   "n": 1728,
+   "positives": 336,
+   "edge_only": 60,
+   "origin_only": 0,
+   "name": {
+    "errors": 816,
+    "fp": 816,
+    "fn": 0
+   },
+   "members": {
+    "errors": 1392,
+    "fp": 1392,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 960,
+    "fp": 960,
+    "fn": 0
+   },
+   "time": {
+    "errors": 96,
+    "fp": 96,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 576,
+    "name/reachable": 528,
+    "name/time": 720,
+    "name/interval": 816,
+    "name/state": 816,
+    "members/reachable": 432,
+    "members/time": 1296,
+    "members/interval": 1392,
+    "members/state": 1392,
+    "reachable/time": 864,
+    "reachable/interval": 960,
+    "reachable/state": 960,
+    "time/interval": 96,
+    "time/state": 96,
+    "interval/state": 0
+   },
+   "same_all": 336
+  },
+  "op_L": {
+   "n": 1536,
+   "positives": 328,
+   "edge_only": 104,
+   "origin_only": 0,
+   "name": {
+    "errors": 708,
+    "fp": 702,
+    "fn": 6
+   },
+   "members": {
+    "errors": 1208,
+    "fp": 1208,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 776,
+    "fp": 776,
+    "fn": 0
+   },
+   "time": {
+    "errors": 184,
+    "fp": 184,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 512,
+    "name/reachable": 464,
+    "name/time": 528,
+    "name/interval": 708,
+    "name/state": 708,
+    "members/reachable": 432,
+    "members/time": 1024,
+    "members/interval": 1208,
+    "members/state": 1208,
+    "reachable/time": 592,
+    "reachable/interval": 776,
+    "reachable/state": 776,
+    "time/interval": 184,
+    "time/state": 184,
+    "interval/state": 0
+   },
+   "same_all": 322
+  },
+  "op_H": {
+   "n": 1536,
+   "positives": 328,
+   "edge_only": 104,
+   "origin_only": 0,
+   "name": {
+    "errors": 708,
+    "fp": 702,
+    "fn": 6
+   },
+   "members": {
+    "errors": 1208,
+    "fp": 1208,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 776,
+    "fp": 776,
+    "fn": 0
+   },
+   "time": {
+    "errors": 184,
+    "fp": 184,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 512,
+    "name/reachable": 464,
+    "name/time": 528,
+    "name/interval": 708,
+    "name/state": 708,
+    "members/reachable": 432,
+    "members/time": 1024,
+    "members/interval": 1208,
+    "members/state": 1208,
+    "reachable/time": 592,
+    "reachable/interval": 776,
+    "reachable/state": 776,
+    "time/interval": 184,
+    "time/state": 184,
+    "interval/state": 0
+   },
+   "same_all": 322
+  }
+ },
+ "now": {
+  "all": {
+   "n": 4608,
+   "positives": 1008,
+   "edge_only": 288,
+   "origin_only": 0,
+   "name": {
+    "errors": 1400,
+    "fp": 964,
+    "fn": 436
+   },
+   "members": {
+    "errors": 3600,
+    "fp": 3600,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 2304,
+    "fp": 2304,
+    "fn": 0
+   },
+   "time": {
+    "errors": 528,
+    "fp": 528,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 3072,
+    "name/reachable": 2352,
+    "name/time": 1872,
+    "name/interval": 1400,
+    "name/state": 1400,
+    "members/reachable": 1296,
+    "members/time": 3072,
+    "members/interval": 3600,
+    "members/state": 3600,
+    "reachable/time": 1776,
+    "reachable/interval": 2304,
+    "reachable/state": 2304,
+    "time/interval": 528,
+    "time/state": 528,
+    "interval/state": 0
+   },
+   "same_all": 572
+  },
+  "new_gate": {
+   "n": 1152,
+   "positives": 256,
+   "edge_only": 92,
+   "origin_only": 0,
+   "name": {
+    "errors": 304,
+    "fp": 216,
+    "fn": 88
+   },
+   "members": {
+    "errors": 896,
+    "fp": 896,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 464,
+    "fp": 464,
+    "fn": 0
+   },
+   "time": {
+    "errors": 176,
+    "fp": 176,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 768,
+    "name/reachable": 528,
+    "name/time": 448,
+    "name/interval": 304,
+    "name/state": 304,
+    "members/reachable": 432,
+    "members/time": 720,
+    "members/interval": 896,
+    "members/state": 896,
+    "reachable/time": 288,
+    "reachable/interval": 464,
+    "reachable/state": 464,
+    "time/interval": 176,
+    "time/state": 176,
+    "interval/state": 0
+   },
+   "same_all": 168
+  },
+  "early": {
+   "n": 2016,
+   "positives": 0,
+   "edge_only": 14,
+   "origin_only": 0,
+   "name": {
+    "errors": 480,
+    "fp": 480,
+    "fn": 0
+   },
+   "members": {
+    "errors": 2016,
+    "fp": 2016,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 1248,
+    "fp": 1248,
+    "fn": 0
+   },
+   "time": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 1536,
+    "name/reachable": 928,
+    "name/time": 480,
+    "name/interval": 480,
+    "name/state": 480,
+    "members/reachable": 768,
+    "members/time": 2016,
+    "members/interval": 2016,
+    "members/state": 2016,
+    "reachable/time": 1248,
+    "reachable/interval": 1248,
+    "reachable/state": 1248,
+    "time/interval": 0,
+    "time/state": 0,
+    "interval/state": 0
+   },
+   "same_all": 0
+  },
+  "gate_010101": {
+   "n": 864,
+   "positives": 276,
+   "edge_only": 86,
+   "origin_only": 0,
+   "name": {
+    "errors": 268,
+    "fp": 140,
+    "fn": 128
+   },
+   "members": {
+    "errors": 588,
+    "fp": 588,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 444,
+    "fp": 444,
+    "fn": 0
+   },
+   "time": {
+    "errors": 156,
+    "fp": 156,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 576,
+    "name/reachable": 432,
+    "name/time": 416,
+    "name/interval": 268,
+    "name/state": 268,
+    "members/reachable": 144,
+    "members/time": 432,
+    "members/interval": 588,
+    "members/state": 588,
+    "reachable/time": 288,
+    "reachable/interval": 444,
+    "reachable/state": 444,
+    "time/interval": 156,
+    "time/state": 156,
+    "interval/state": 0
+   },
+   "same_all": 148
+  },
+  "delay_1": {
+   "n": 1152,
+   "positives": 256,
+   "edge_only": 92,
+   "origin_only": 0,
+   "name": {
+    "errors": 304,
+    "fp": 216,
+    "fn": 88
+   },
+   "members": {
+    "errors": 896,
+    "fp": 896,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 464,
+    "fp": 464,
+    "fn": 0
+   },
+   "time": {
+    "errors": 176,
+    "fp": 176,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 768,
+    "name/reachable": 528,
+    "name/time": 448,
+    "name/interval": 304,
+    "name/state": 304,
+    "members/reachable": 432,
+    "members/time": 720,
+    "members/interval": 896,
+    "members/state": 896,
+    "reachable/time": 288,
+    "reachable/interval": 464,
+    "reachable/state": 464,
+    "time/interval": 176,
+    "time/state": 176,
+    "interval/state": 0
+   },
+   "same_all": 168
+  },
+  "h1": {
+   "n": 768,
+   "positives": 0,
+   "edge_only": 0,
+   "origin_only": 0,
+   "name": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "members": {
+    "errors": 768,
+    "fp": 768,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 336,
+    "fp": 336,
+    "fn": 0
+   },
+   "time": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 768,
+    "name/reachable": 336,
+    "name/time": 0,
+    "name/interval": 0,
+    "name/state": 0,
+    "members/reachable": 432,
+    "members/time": 768,
+    "members/interval": 768,
+    "members/state": 768,
+    "reachable/time": 336,
+    "reachable/interval": 336,
+    "reachable/state": 336,
+    "time/interval": 0,
+    "time/state": 0,
+    "interval/state": 0
+   },
+   "same_all": 0
+  },
+  "op_K": {
+   "n": 1536,
+   "positives": 512,
+   "edge_only": 0,
+   "origin_only": 0,
+   "name": {
+    "errors": 528,
+    "fp": 520,
+    "fn": 8
+   },
+   "members": {
+    "errors": 1024,
+    "fp": 1024,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 592,
+    "fp": 592,
+    "fn": 0
+   },
+   "time": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 512,
+    "name/reachable": 464,
+    "name/time": 528,
+    "name/interval": 528,
+    "name/state": 528,
+    "members/reachable": 432,
+    "members/time": 1024,
+    "members/interval": 1024,
+    "members/state": 1024,
+    "reachable/time": 592,
+    "reachable/interval": 592,
+    "reachable/state": 592,
+    "time/interval": 0,
+    "time/state": 0,
+    "interval/state": 0
+   },
+   "same_all": 504
+  },
+  "opportunity": {
+   "n": 1536,
+   "positives": 1008,
+   "edge_only": 264,
+   "origin_only": 0,
+   "name": {
+    "errors": 464,
+    "fp": 28,
+    "fn": 436
+   },
+   "members": {
+    "errors": 528,
+    "fp": 528,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 528,
+    "fp": 528,
+    "fn": 0
+   },
+   "time": {
+    "errors": 528,
+    "fp": 528,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 936,
+    "name/reachable": 936,
+    "name/time": 936,
+    "name/interval": 464,
+    "name/state": 464,
+    "members/reachable": 0,
+    "members/time": 0,
+    "members/interval": 528,
+    "members/state": 528,
+    "reachable/time": 0,
+    "reachable/interval": 528,
+    "reachable/state": 528,
+    "time/interval": 528,
+    "time/state": 528,
+    "interval/state": 0
+   },
+   "same_all": 572
+  },
+  "h2": {
+   "n": 768,
+   "positives": 20,
+   "edge_only": 4,
+   "origin_only": 0,
+   "name": {
+    "errors": 20,
+    "fp": 0,
+    "fn": 20
+   },
+   "members": {
+    "errors": 748,
+    "fp": 748,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 460,
+    "fp": 460,
+    "fn": 0
+   },
+   "time": {
+    "errors": 4,
+    "fp": 4,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 768,
+    "name/reachable": 480,
+    "name/time": 24,
+    "name/interval": 20,
+    "name/state": 20,
+    "members/reachable": 288,
+    "members/time": 744,
+    "members/interval": 748,
+    "members/state": 748,
+    "reachable/time": 456,
+    "reachable/interval": 460,
+    "reachable/state": 460,
+    "time/interval": 4,
+    "time/state": 4,
+    "interval/state": 0
+   },
+   "same_all": 0
+  },
+  "h3": {
+   "n": 768,
+   "positives": 116,
+   "edge_only": 22,
+   "origin_only": 0,
+   "name": {
+    "errors": 652,
+    "fp": 652,
+    "fn": 0
+   },
+   "members": {
+    "errors": 652,
+    "fp": 652,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 508,
+    "fp": 508,
+    "fn": 0
+   },
+   "time": {
+    "errors": 28,
+    "fp": 28,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 0,
+    "name/reachable": 144,
+    "name/time": 624,
+    "name/interval": 652,
+    "name/state": 652,
+    "members/reachable": 144,
+    "members/time": 624,
+    "members/interval": 652,
+    "members/state": 652,
+    "reachable/time": 480,
+    "reachable/interval": 508,
+    "reachable/state": 508,
+    "time/interval": 28,
+    "time/state": 28,
+    "interval/state": 0
+   },
+   "same_all": 116
+  },
+  "h4": {
+   "n": 768,
+   "positives": 244,
+   "edge_only": 54,
+   "origin_only": 0,
+   "name": {
+    "errors": 276,
+    "fp": 144,
+    "fn": 132
+   },
+   "members": {
+    "errors": 524,
+    "fp": 524,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 380,
+    "fp": 380,
+    "fn": 0
+   },
+   "time": {
+    "errors": 92,
+    "fp": 92,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 512,
+    "name/reachable": 464,
+    "name/time": 368,
+    "name/interval": 276,
+    "name/state": 276,
+    "members/reachable": 144,
+    "members/time": 432,
+    "members/interval": 524,
+    "members/state": 524,
+    "reachable/time": 288,
+    "reachable/interval": 380,
+    "reachable/state": 380,
+    "time/interval": 92,
+    "time/state": 92,
+    "interval/state": 0
+   },
+   "same_all": 112
+  },
+  "h5": {
+   "n": 768,
+   "positives": 296,
+   "edge_only": 72,
+   "origin_only": 0,
+   "name": {
+    "errors": 264,
+    "fp": 112,
+    "fn": 152
+   },
+   "members": {
+    "errors": 472,
+    "fp": 472,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 328,
+    "fp": 328,
+    "fn": 0
+   },
+   "time": {
+    "errors": 136,
+    "fp": 136,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 512,
+    "name/reachable": 464,
+    "name/time": 400,
+    "name/interval": 264,
+    "name/state": 264,
+    "members/reachable": 144,
+    "members/time": 336,
+    "members/interval": 472,
+    "members/state": 472,
+    "reachable/time": 192,
+    "reachable/interval": 328,
+    "reachable/state": 328,
+    "time/interval": 136,
+    "time/state": 136,
+    "interval/state": 0
+   },
+   "same_all": 144
+  },
+  "h6": {
+   "n": 768,
+   "positives": 332,
+   "edge_only": 136,
+   "origin_only": 0,
+   "name": {
+    "errors": 188,
+    "fp": 56,
+    "fn": 132
+   },
+   "members": {
+    "errors": 436,
+    "fp": 436,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 292,
+    "fp": 292,
+    "fn": 0
+   },
+   "time": {
+    "errors": 268,
+    "fp": 268,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 512,
+    "name/reachable": 464,
+    "name/time": 456,
+    "name/interval": 188,
+    "name/state": 188,
+    "members/reachable": 144,
+    "members/time": 168,
+    "members/interval": 436,
+    "members/state": 436,
+    "reachable/time": 24,
+    "reachable/interval": 292,
+    "reachable/state": 292,
+    "time/interval": 268,
+    "time/state": 268,
+    "interval/state": 0
+   },
+   "same_all": 200
+  },
+  "gate_001100": {
+   "n": 864,
+   "positives": 308,
+   "edge_only": 70,
+   "origin_only": 0,
+   "name": {
+    "errors": 244,
+    "fp": 112,
+    "fn": 132
+   },
+   "members": {
+    "errors": 556,
+    "fp": 556,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 268,
+    "fp": 268,
+    "fn": 0
+   },
+   "time": {
+    "errors": 124,
+    "fp": 124,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 576,
+    "name/reachable": 288,
+    "name/time": 336,
+    "name/interval": 244,
+    "name/state": 244,
+    "members/reachable": 288,
+    "members/time": 432,
+    "members/interval": 556,
+    "members/state": 556,
+    "reachable/time": 144,
+    "reachable/interval": 268,
+    "reachable/state": 268,
+    "time/interval": 124,
+    "time/state": 124,
+    "interval/state": 0
+   },
+   "same_all": 176
+  },
+  "blocked": {
+   "n": 1056,
+   "positives": 0,
+   "edge_only": 10,
+   "origin_only": 0,
+   "name": {
+    "errors": 456,
+    "fp": 456,
+    "fn": 0
+   },
+   "members": {
+    "errors": 1056,
+    "fp": 1056,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 528,
+    "fp": 528,
+    "fn": 0
+   },
+   "time": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 600,
+    "name/reachable": 488,
+    "name/time": 456,
+    "name/interval": 456,
+    "name/state": 456,
+    "members/reachable": 528,
+    "members/time": 1056,
+    "members/interval": 1056,
+    "members/state": 1056,
+    "reachable/time": 528,
+    "reachable/interval": 528,
+    "reachable/state": 528,
+    "time/interval": 0,
+    "time/state": 0,
+    "interval/state": 0
+   },
+   "same_all": 0
+  },
+  "gate_100001": {
+   "n": 864,
+   "positives": 68,
+   "edge_only": 38,
+   "origin_only": 0,
+   "name": {
+    "errors": 260,
+    "fp": 240,
+    "fn": 20
+   },
+   "members": {
+    "errors": 796,
+    "fp": 796,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 796,
+    "fp": 796,
+    "fn": 0
+   },
+   "time": {
+    "errors": 76,
+    "fp": 76,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 576,
+    "name/reachable": 576,
+    "name/time": 336,
+    "name/interval": 260,
+    "name/state": 260,
+    "members/reachable": 0,
+    "members/time": 720,
+    "members/interval": 796,
+    "members/state": 796,
+    "reachable/time": 720,
+    "reachable/interval": 796,
+    "reachable/state": 796,
+    "time/interval": 76,
+    "time/state": 76,
+    "interval/state": 0
+   },
+   "same_all": 48
+  },
+  "gate_000000": {
+   "n": 864,
+   "positives": 0,
+   "edge_only": 0,
+   "origin_only": 0,
+   "name": {
+    "errors": 288,
+    "fp": 288,
+    "fn": 0
+   },
+   "members": {
+    "errors": 864,
+    "fp": 864,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "time": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 576,
+    "name/reachable": 288,
+    "name/time": 288,
+    "name/interval": 288,
+    "name/state": 288,
+    "members/reachable": 864,
+    "members/time": 864,
+    "members/interval": 864,
+    "members/state": 864,
+    "reachable/time": 0,
+    "reachable/interval": 0,
+    "reachable/state": 0,
+    "time/interval": 0,
+    "time/state": 0,
+    "interval/state": 0
+   },
+   "same_all": 0
+  },
+  "new_delay": {
+   "n": 1152,
+   "positives": 356,
+   "edge_only": 94,
+   "origin_only": 0,
+   "name": {
+    "errors": 340,
+    "fp": 184,
+    "fn": 156
+   },
+   "members": {
+    "errors": 796,
+    "fp": 796,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 796,
+    "fp": 796,
+    "fn": 0
+   },
+   "time": {
+    "errors": 172,
+    "fp": 172,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 768,
+    "name/reachable": 768,
+    "name/time": 496,
+    "name/interval": 340,
+    "name/state": 340,
+    "members/reachable": 0,
+    "members/time": 624,
+    "members/interval": 796,
+    "members/state": 796,
+    "reachable/time": 624,
+    "reachable/interval": 796,
+    "reachable/state": 796,
+    "time/interval": 172,
+    "time/state": 172,
+    "interval/state": 0
+   },
+   "same_all": 200
+  },
+  "gate_111111": {
+   "n": 576,
+   "positives": 188,
+   "edge_only": 54,
+   "origin_only": 0,
+   "name": {
+    "errors": 164,
+    "fp": 84,
+    "fn": 80
+   },
+   "members": {
+    "errors": 388,
+    "fp": 388,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 388,
+    "fp": 388,
+    "fn": 0
+   },
+   "time": {
+    "errors": 100,
+    "fp": 100,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 384,
+    "name/reachable": 384,
+    "name/time": 256,
+    "name/interval": 164,
+    "name/state": 164,
+    "members/reachable": 0,
+    "members/time": 288,
+    "members/interval": 388,
+    "members/state": 388,
+    "reachable/time": 288,
+    "reachable/interval": 388,
+    "reachable/state": 388,
+    "time/interval": 100,
+    "time/state": 100,
+    "interval/state": 0
+   },
+   "same_all": 108
+  },
+  "delay_2": {
+   "n": 1728,
+   "positives": 440,
+   "edge_only": 124,
+   "origin_only": 0,
+   "name": {
+    "errors": 496,
+    "fp": 316,
+    "fn": 180
+   },
+   "members": {
+    "errors": 1288,
+    "fp": 1288,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 856,
+    "fp": 856,
+    "fn": 0
+   },
+   "time": {
+    "errors": 232,
+    "fp": 232,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 1152,
+    "name/reachable": 912,
+    "name/time": 704,
+    "name/interval": 496,
+    "name/state": 496,
+    "members/reachable": 432,
+    "members/time": 1056,
+    "members/interval": 1288,
+    "members/state": 1288,
+    "reachable/time": 624,
+    "reachable/interval": 856,
+    "reachable/state": 856,
+    "time/interval": 232,
+    "time/state": 232,
+    "interval/state": 0
+   },
+   "same_all": 260
+  },
+  "gate_101010": {
+   "n": 576,
+   "positives": 168,
+   "edge_only": 40,
+   "origin_only": 0,
+   "name": {
+    "errors": 176,
+    "fp": 100,
+    "fn": 76
+   },
+   "members": {
+    "errors": 408,
+    "fp": 408,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 408,
+    "fp": 408,
+    "fn": 0
+   },
+   "time": {
+    "errors": 72,
+    "fp": 72,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 384,
+    "name/reachable": 384,
+    "name/time": 240,
+    "name/interval": 176,
+    "name/state": 176,
+    "members/reachable": 0,
+    "members/time": 336,
+    "members/interval": 408,
+    "members/state": 408,
+    "reachable/time": 336,
+    "reachable/interval": 408,
+    "reachable/state": 408,
+    "time/interval": 72,
+    "time/state": 72,
+    "interval/state": 0
+   },
+   "same_all": 92
+  },
+  "both": {
+   "n": 2304,
+   "positives": 396,
+   "edge_only": 102,
+   "origin_only": 0,
+   "name": {
+    "errors": 756,
+    "fp": 564,
+    "fn": 192
+   },
+   "members": {
+    "errors": 1908,
+    "fp": 1908,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 1044,
+    "fp": 1044,
+    "fn": 0
+   },
+   "time": {
+    "errors": 180,
+    "fp": 180,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 1536,
+    "name/reachable": 1056,
+    "name/time": 928,
+    "name/interval": 756,
+    "name/state": 756,
+    "members/reachable": 864,
+    "members/time": 1728,
+    "members/interval": 1908,
+    "members/state": 1908,
+    "reachable/time": 864,
+    "reachable/interval": 1044,
+    "reachable/state": 1044,
+    "time/interval": 180,
+    "time/state": 180,
+    "interval/state": 0
+   },
+   "same_all": 204
+  },
+  "delay_3": {
+   "n": 1728,
+   "positives": 312,
+   "edge_only": 72,
+   "origin_only": 0,
+   "name": {
+    "errors": 600,
+    "fp": 432,
+    "fn": 168
+   },
+   "members": {
+    "errors": 1416,
+    "fp": 1416,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 984,
+    "fp": 984,
+    "fn": 0
+   },
+   "time": {
+    "errors": 120,
+    "fp": 120,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 1152,
+    "name/reachable": 912,
+    "name/time": 720,
+    "name/interval": 600,
+    "name/state": 600,
+    "members/reachable": 432,
+    "members/time": 1296,
+    "members/interval": 1416,
+    "members/state": 1416,
+    "reachable/time": 864,
+    "reachable/interval": 984,
+    "reachable/state": 984,
+    "time/interval": 120,
+    "time/state": 120,
+    "interval/state": 0
+   },
+   "same_all": 144
+  },
+  "op_L": {
+   "n": 1536,
+   "positives": 248,
+   "edge_only": 144,
+   "origin_only": 0,
+   "name": {
+    "errors": 436,
+    "fp": 222,
+    "fn": 214
+   },
+   "members": {
+    "errors": 1288,
+    "fp": 1288,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 856,
+    "fp": 856,
+    "fn": 0
+   },
+   "time": {
+    "errors": 264,
+    "fp": 264,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 1280,
+    "name/reachable": 944,
+    "name/time": 672,
+    "name/interval": 436,
+    "name/state": 436,
+    "members/reachable": 432,
+    "members/time": 1024,
+    "members/interval": 1288,
+    "members/state": 1288,
+    "reachable/time": 592,
+    "reachable/interval": 856,
+    "reachable/state": 856,
+    "time/interval": 264,
+    "time/state": 264,
+    "interval/state": 0
+   },
+   "same_all": 34
+  },
+  "op_H": {
+   "n": 1536,
+   "positives": 248,
+   "edge_only": 144,
+   "origin_only": 0,
+   "name": {
+    "errors": 436,
+    "fp": 222,
+    "fn": 214
+   },
+   "members": {
+    "errors": 1288,
+    "fp": 1288,
+    "fn": 0
+   },
+   "reachable": {
+    "errors": 856,
+    "fp": 856,
+    "fn": 0
+   },
+   "time": {
+    "errors": 264,
+    "fp": 264,
+    "fn": 0
+   },
+   "interval": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "state": {
+    "errors": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "different": {
+    "name/members": 1280,
+    "name/reachable": 944,
+    "name/time": 672,
+    "name/interval": 436,
+    "name/state": 436,
+    "members/reachable": 432,
+    "members/time": 1024,
+    "members/interval": 1288,
+    "members/state": 1288,
+    "reachable/time": 592,
+    "reachable/interval": 856,
+    "reachable/state": 856,
+    "time/interval": 264,
+    "time/state": 264,
+    "interval/state": 0
+   },
+   "same_all": 34
+  }
+ }
+}
