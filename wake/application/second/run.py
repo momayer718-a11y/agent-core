@@ -27,6 +27,11 @@ def observe(event, args):
         TRACE.append("l" if str(args[0]).endswith("?mode=ro&immutable=1") else "!")
 
 
+def prepare_observer():
+    # Path.as_uri() can lazily import standard-library modules on first use.
+    Path("agent-core.sqlite").absolute().as_uri()
+
+
 sys.addaudithook(observe)
 
 
@@ -78,6 +83,7 @@ def early(scene, case):
 
 
 def terminal(paths, label):
+    prepare_observer()
     for scene in paths:
         probes = []
         with guarded(scene / "F", probes) as snapshot:
@@ -102,6 +108,7 @@ def collect(seed, case, scene, n):
 
 
 def measure(base, group):
+    prepare_observer()
     require(not base.resolve().is_relative_to(ROOT), "use a private temporary directory")
     scenes = create(base, group)
     for _, case, scene, _ in scenes:
