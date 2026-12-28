@@ -1,5 +1,5 @@
 """Produce a self-contained file. The reader never opens the model or an original gate."""
-from . import world as w,pages
+from . import world as w,pages,anchor,recognition
 from .prism import pages as pp
 from .relay import pages as rp,world as rw
 from .surface import dump,require
@@ -28,7 +28,8 @@ def data(h):
                           t=t[0] if t else None,received=actual,model=c['model'],peaks=ids,
                           score=r['answer']['score'],file=file,
                           previews=[[v['expr'],v['parts'][0],v['score']] for v in r['tests']])
-    return dict(clocks=clocks,routes=shifts,profiles=w.ROWS,records=records)
+    return dict(questions=anchor.questions()["questions"],names=recognition.observed()["valid"],
+                clocks=clocks,routes=shifts,profiles=w.ROWS,records=records)
 
 
 def html(h):

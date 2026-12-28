@@ -23,6 +23,7 @@ hr{border:0;border-top:1px solid var(--line);margin:22px 0}section{margin-top:20
 .bar{height:59px;display:flex;align-items:end;justify-content:center;border-bottom:1px solid var(--line)}
 .bar i{display:block;width:63%;border-radius:3px 3px 0 0;background:#88afa6}.selected i{background:#b44f18}
 .rule{padding:14px 17px;border-left:4px solid var(--rich);background:#e1ece6;border-radius:2px 9px 9px 2px}details{margin:1em 0}summary{cursor:pointer}
+summary:focus-visible{outline:3px solid #b94900;outline-offset:3px}#witness summary,#verdict,#answers{margin-bottom:12px}#answers{margin-top:14px}.possibility{padding:14px 16px;background:#f2f3ec;border-radius:10px}.possibility strong{display:block;color:var(--rich)}#verdict{color:var(--ink);font-weight:600}
 @media(max-width:820px){.cards{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}main{padding:22px 18px}.panel{padding:17px}.card{padding:13px}}
 @media(max-width:430px){select{font-size:.9rem}.card h2{font-size:.95rem}.cards{gap:8px}.mini{font-size:.81rem}.controls{gap:7px}#who{width:100%}#sky{width:3.5rem;padding:.3em}#landing{width:4.5rem;padding:.3em}.adjust{column-gap:6px}.adjust button{padding:.3em .4em}}
 </style></head>
@@ -31,7 +32,7 @@ hr{border:0;border-top:1px solid var(--line);margin:22px 0}section{margin-top:20
 <h1>同一个动作，四个明天</h1>
 <p>先看一位来访者实际做过什么。改一个落点，或换掉一个条件，看当下的收获与下一代的机会能否分开。</p>
 <div class="controls"><label for="who">选择记录</label><select id="who"></select><button id="restore">回到真实选择</button><a id="file" href="#">核对原记录</a></div>
-<div class="controls"><span class="mini">从这里试</span><button data-id="06-20-K">258 与 364</button><button data-id="02-09-D">64 粒与 512 粒</button><button data-id="06-28-B">多走一步</button><button data-id="02-17-S">从别处回到 1</button><button data-id="03-02-K">相差一步</button><button data-id="04-37-J">三个同分时刻</button><button data-id="01-55-O">真正的接力</button></div>
+<div class="controls"><span class="mini">从这里试</span><button data-id="06-20-K">258 与 364</button><button data-id="02-09-D">64 粒与 512 粒</button><button data-id="06-28-B">多走一步</button><button data-id="02-17-S">从别处回到 1</button><button data-id="03-02-K">相差一步</button><button data-id="04-47-J">三个同分时刻</button><button data-id="01-55-O">真正的接力</button></div>
 <section class="panel"><div class="row"><h2 id="person">真实来访</h2><span id="model" class="mini"></span></div>
 <p id="observation"></p><p class="mini">气息　<span id="words"></span></p>
 <div class="controls" id="tried" aria-label="实际预演"></div>
@@ -48,6 +49,19 @@ hr{border:0;border-top:1px solid var(--line);margin:22px 0}section{margin-top:20
 <section><h2>认出一种作用，还能认出前身吗</h2>
 <p>条件 1 让两个原本落后的行同时追平。即使知道新世界的全部反应，旧世界的两个候选身份仍然可以互换。下面两种读法不改变本页任何一项收获或后果。</p>
 <div class="controls"><button id="swap" aria-pressed="false">交换旧名字</button><span id="names"></span></div>
+<details id="witness" class="panel">
+<summary><strong>只许问旧世界一个问题</strong>　<span class="mini">试试这 24 种问法</span></summary>
+<p>假如有一位知道新旧对应的见证人，能否只听它说一个“是”或“否”，就认出旧解 01248 在哪一行？这里一直用 20 号的 258 作例子，它属于第 122 行。上面的名字可以交换，这里始终保留四种可能。</p>
+<div class="controls">
+<label for="cause">新条件</label><select id="cause"></select>
+<label for="point">对应的旧线，碰到过端点</label><select id="point"></select><span>吗？</span>
+</div>
+<div class="controls"><button id="example3">条件 3 问端点 3</button><button id="example4">条件 3 问端点 4</button><a href="ANCHOR.md">看完整对照表</a></div>
+<div aria-live="polite">
+<div class="grid" id="answers"></div>
+<p id="verdict"></p></div>
+<p class="mini">两个回答并列展示。实验没有这样的见证人。这里不能选定一段历史，也不会改变上面的交接。</p>
+</details>
 <details><summary>怎样看这页的证据</summary><p>只有从条件 1 出发、停在新增的高产行并再次发出 1，才算续写。单纯把 1 从别处带进来，算一次新的出现。主实验的初生与第二代、追加接力的前两代有真实接收者。接力组直接给定开头的条件 1。第三代、独立探针和换序组的出口全为重算。初生者看到的每一处只有一粒，无法换入射。</p><p>全场有 882 个瞬间，0 与 881 相邻。对照页用公开数值重算，所有变化都只在当前页面内生效。没有访客进程，也不修改任何记录。</p></details>
 <p class="mini"><a href="PLAN.md">事前方案</a>　·　<a href="RECOGNITION.md">身份检验</a>　·　<a href="README.md">查看研究全貌</a></p></section></main>
 <script id="data" type="application/json">@@PUBLIC@@</script>
@@ -197,6 +211,49 @@ for(const b of document.querySelectorAll("[data-id]")){
  if(!cases[b.dataset.id])b.hidden=true
  else b.onclick=()=>loadCase(b.dataset.id)
 }
+for(let i=1;i<=6;i++)el('cause').add(new Option(i,i))
+for(const v of "3479")el('point').add(new Option(v,v))
+function oneQuestion(){
+ const e0=Number(el('cause').value),v=el('point').value
+ const q=data.questions.find(row=>row.e===e0&&row.v===v)
+ const cards=el('answers')
+ cards.replaceChildren()
+ for(const a of [...q.groups].reverse()){
+  const card=document.createElement('div')
+  card.className="possibility"
+  function row(tag,content){
+   const node=document.createElement(tag)
+   node.textContent=content
+   card.append(node)
+  }
+  row('h2',(a.answer?'是':'否')+'　·　'+a.ids.length+' 种译法')
+  if(!a.ids.length)row('p','这四种译法都不会给出这个回答。')
+  else{
+   const lines=[...new Set(a.ids.map(i=>data.names[i-1].old[e0-1]))]
+   row('p','旧线可能是 '+lines.join('、'))
+   for(const key of ['01248','01289']){
+    const pos=a.positions[key]
+    row(pos.length===1?'strong':'p',key+' → '+pos.join(' 或 '))
+   }
+   const targets=a.positions['01248']
+   row('p',targets.length===2?'还分不出 258 的旧名字。':
+    '258 会对应 '+(targets[0]===122?'实际用过的 01248。':'另一种旧解 01278。'))
+  }
+  cards.append(card)
+ }
+ $text('verdict',q.fixed.includes('01248')?'这个问题能认出 01248。实际回答决定它落在第 122 行还是第 123 行。':
+  q.fixed.includes('01289')?'同样排除一半译法，分清的却是 01289 和 01238。01248 仍有两个去处。':
+  '这个问题的答案已经写在共同的关系里。它无法排除四种译法中的任何一种。')
+}
+function example(v){
+ el('cause').value='3'
+ el('point').value=v
+ oneQuestion()
+}
+el('example3').onclick=()=>example('3')
+el('example4').onclick=()=>example('4')
+el('cause').onchange=el('point').onchange=oneQuestion
+example('3')
 function displayNames(){
  el("swap").setAttribute("aria-pressed",String(swap))
  $text("names",swap?"122 ↔ 01278　　 123 ↔ 01248":"122 ↔ 01248　　 123 ↔ 01278")
