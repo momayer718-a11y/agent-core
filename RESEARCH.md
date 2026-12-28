@@ -4,6 +4,18 @@
 
 如果第一次来，可以先看[一条算式怎样改变下一场雨](fieldnotes/080-stage.md)，再看[两个完全一样的现在](renewal/kin/toll/twins/README.md)，接着看[十二次交空后的四份答案](fieldnotes/414-four-identical.md)，最后看[一份错误怎样改变下一代](fieldnotes/452-three-real-exits.md)。这四组实验依次追问行动能否改变未来、现在能否指认过去、某种功能能否重建，以及用什么认出它。
 
+## 第四轮 · 前人留下的是工具、用法，还是一段来历？
+
+[总报告](wake/fourth/RESULTS.md) · [八项首版](wake/fourth/REGISTRY.md) · [19 条世系的三次打断](wake/fourth/CHAIN.md) · [四批追加与失败修订](wake/fourth/AUDIT.md) · [实访和反事实的区别](fieldnotes/510-the-pair.md)
+
+|问题|证据|尚未排除的解释|
+|---|---|---|
+|旧物在帮谁？|[配重和分拣](wake/fourth/ROUTES.md)有反复恢复的功能。[运费保持组](wake/fourth/PRICES.md)沿原路线的运费合计 78，按空台换算要 420。|位置和重量能直接改变成本，后来的人还可以亲自试。|
+|谁在保住老对应？|[刀模八次同损选择](wake/fourth/KEEP.md)中，优先拆新对应会强制留下老对应。[改费实访](wake/fourth/MIX.md)中，16 人摆出了 32 对服务于另一款产品的组合。|研究者的选靶及个人账单都能改变哪一种东西留下。|
+|能不能在新反馈前用上？|[接手实访](wake/fourth/readout/REPORT.md)保留两对时急件答对 28/32，撤一对 13/32，全撤 8/32。|当前订单仍可见，八份来源只有四种底图，空台八人都按同一顺序选。|
+|后来又出现的，过去一定存在吗？|[两种接线史](wake/fourth/RETURN.md)中，末岗同一函数既可隔代重现，也可首次出现。[替换同价前史](wake/fourth/CHOICE.md)使两组重造差额从 +2 翻到 −2。|看见后来人的完整操作也未必能识别来路。|
+|擦除痕迹够不够？|[E1、E2](wake/fourth/ENGINEERING.md)中，原格投递路径能替代姓名，拆除痕迹能给出完整映射。[换岗](wake/transfer/fourth/REPORT.md)仍有局部接触。|要分别验证信息是否可得、是否曾被使用、能否独立重测。|
+
 ## 第三轮 · 什么证据足以改变选择
 
 [总报告](wake/third/RESULTS.md) · [原判据与实测](wake/third/README.md) · [176 份分项文件与两项追加](wake/third/AUDIT.md) · [逐次研究笔记](fieldnotes/508-two-deadlines.md)
