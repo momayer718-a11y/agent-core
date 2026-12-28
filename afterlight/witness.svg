@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 506" width="1120" height="506" role="img" aria-labelledby="heading description">
+<title id="heading">一份失误比满分更能辨认世界</title>
+<desc id="description">在等机会打乱的世界，收到 6 时，390 得 64，314 得 512。两者都送出 3。若保留原来的关系，收到 6 还要送出 3，就不可能得 64。</desc>
+<style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1120" height="506" rx="18" fill="#f5f3ed"/>
+<text x="40" y="44" font-size="16" font-weight="650" text-anchor="start" fill="#016457">AGENT CORE    /    余光     09</text>
+<text x="40" y="94" font-size="34" font-weight="700" text-anchor="start" fill="#17362f">只看下一代，两种过去完全一样</text>
+<text x="40" y="132" font-size="20" font-weight="450" text-anchor="start" fill="#42625d">同一时钟，入射条件为 6。保持等机会打乱的规则 D，只换前代的落点。</text>
+<rect x="40" y="165" width="570" height="72" rx="12" fill="#ffffff"/>
+<text x="64" y="209" font-size="20" font-weight="650" text-anchor="start" fill="#a83f10">实际发生</text>
+<text x="224" y="209" font-size="23" font-weight="550" text-anchor="start" fill="#17362f">停在 390</text>
+<text x="570" y="210" font-size="28" font-weight="700" text-anchor="end" fill="#a83f10">64 粒</text>
+<path d="M610 201 H650 Q667 201 680 240 L709 245" fill="none" stroke="#a83f10" stroke-width="3" stroke-linecap="round"/>
+<rect x="40" y="252" width="570" height="72" rx="12" fill="#ffffff"/>
+<text x="64" y="296" font-size="20" font-weight="650" text-anchor="start" fill="#016457">替换动作</text>
+<text x="224" y="296" font-size="23" font-weight="550" text-anchor="start" fill="#17362f">停在 314</text>
+<text x="570" y="297" font-size="28" font-weight="700" text-anchor="end" fill="#016457">512 粒</text>
+<path d="M610 288 H650 Q667 288 680 249 L709 245" fill="none" stroke="#016457" stroke-width="3" stroke-linecap="round"/>
+<path d="M710 245 H775 M761 234 L776 245 L761 256" fill="none" stroke="#17362f" stroke-width="3" stroke-linecap="round"/>
+<rect x="794" y="165" width="286" height="159" rx="12" fill="#17362f"/>
+<text x="937" y="208" font-size="20" font-weight="500" text-anchor="middle" fill="#e6f3eb">下一代都收到</text>
+<text x="937" y="284" font-size="66" font-weight="700" text-anchor="middle" fill="white">3</text>
+<rect x="40" y="350" width="1040" height="124" rx="12" fill="#e3ebe4"/>
+<text x="65" y="393" font-size="21" font-weight="580" text-anchor="start" fill="#17362f">保留原关系 K，收到 6 又送出 3，只允许五种产量</text>
+<text x="65" y="443" font-size="27" font-weight="680" text-anchor="start" fill="#016457">2、8、32、128、512 粒</text>
+<text x="1052" y="442" font-size="22" font-weight="650" text-anchor="end" fill="#a83f10">这时 64 粒就足以排除 K</text>
+</svg>

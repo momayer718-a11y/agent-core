@@ -11,6 +11,16 @@
 
 这里的“同一”可以指三个不同层次。每次干预的后果是否相符，来访者是否真的做出了同样的因果作用，旧经历的主人是否还能认出来。前一项是装置验证，第二项需要行动，第三项需要别的来历解释不了的证据。
 
+## 已经可以复查
+
+[探索组汇总](../fieldnotes/445-close-discovery.md) · [所有成对选择](events1.md) · [两份不同历史为何不可辨认](RECOGNITION.md) · [能暴露规则的失误](ANONYMITY.md)
+
+![同样的后代不足以确定前代的收获](witness.svg)
+
+[按一个画面判断](diagnosis1.md) · [一条环会不会需要记忆](orbit1.md) · [隔一步才回来](alternate1.md) · [先写下的留出预测](../fieldnotes/440-before-the-twentieth-clock.md)
+
+另行登记的[三项换序](prism/PLAN.md)与[真实接力](relay/PLAN.md)分别检查是否跟随排列，以及位置变化能否改变真实交接。它们不加入自然出现率的分母。
+
 ## 先复查装置
 
 ~~~sh
