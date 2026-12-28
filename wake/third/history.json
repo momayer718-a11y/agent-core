@@ -1,0 +1,802 @@
+{
+  "08": {
+    "sha256": "ab841a7c585fac903e0348a2172638a16becf36e6a2cc2682f6ab637823263d2",
+    "pairs": [
+      {
+        "key": [
+          208,
+          0,
+          0
+        ],
+        "actual": {
+          "F": {
+            "slot": 13,
+            "path": "TOO",
+            "cost": 24,
+            "best": [
+              "O"
+            ]
+          },
+          "N": {
+            "slot": 6,
+            "path": "OOO",
+            "cost": 18,
+            "best": [
+              "O"
+            ]
+          }
+        },
+        "first_loss": {
+          "T": 24,
+          "O": 18
+        },
+        "different": true,
+        "disjoint": false
+      },
+      {
+        "key": [
+          208,
+          0,
+          1
+        ],
+        "actual": {
+          "F": {
+            "slot": 10,
+            "path": "TOO",
+            "cost": 24,
+            "best": [
+              "O"
+            ]
+          },
+          "N": {
+            "slot": 3,
+            "path": "TOO",
+            "cost": 24,
+            "best": [
+              "O"
+            ]
+          }
+        },
+        "first_loss": {
+          "T": 24,
+          "O": 18
+        },
+        "different": false,
+        "disjoint": false
+      },
+      {
+        "key": [
+          208,
+          1,
+          0
+        ],
+        "actual": {
+          "F": {
+            "slot": 7,
+            "path": "TOO",
+            "cost": 24,
+            "best": [
+              "O"
+            ]
+          },
+          "N": {
+            "slot": 15,
+            "path": "OOO",
+            "cost": 18,
+            "best": [
+              "O"
+            ]
+          }
+        },
+        "first_loss": {
+          "T": 24,
+          "O": 18
+        },
+        "different": true,
+        "disjoint": false
+      },
+      {
+        "key": [
+          208,
+          1,
+          1
+        ],
+        "actual": {
+          "F": {
+            "slot": 12,
+            "path": "TTT",
+            "cost": 24,
+            "best": [
+              "O"
+            ]
+          },
+          "N": {
+            "slot": 1,
+            "path": "TTT",
+            "cost": 24,
+            "best": [
+              "O"
+            ]
+          }
+        },
+        "first_loss": {
+          "T": 24,
+          "O": 18
+        },
+        "different": false,
+        "disjoint": false
+      },
+      {
+        "key": [
+          213,
+          0,
+          0
+        ],
+        "actual": {
+          "F": {
+            "slot": 2,
+            "path": "TOO",
+            "cost": 25,
+            "best": [
+              "O"
+            ]
+          },
+          "N": {
+            "slot": 11,
+            "path": "OOO",
+            "cost": 18,
+            "best": [
+              "O"
+            ]
+          }
+        },
+        "first_loss": {
+          "T": 25,
+          "O": 18
+        },
+        "different": true,
+        "disjoint": false
+      },
+      {
+        "key": [
+          213,
+          0,
+          1
+        ],
+        "actual": {
+          "F": {
+            "slot": 16,
+            "path": "TOO",
+            "cost": 25,
+            "best": [
+              "O"
+            ]
+          },
+          "N": {
+            "slot": 8,
+            "path": "TOO",
+            "cost": 25,
+            "best": [
+              "O"
+            ]
+          }
+        },
+        "first_loss": {
+          "T": 25,
+          "O": 18
+        },
+        "different": false,
+        "disjoint": false
+      },
+      {
+        "key": [
+          213,
+          1,
+          0
+        ],
+        "actual": {
+          "F": {
+            "slot": 4,
+            "path": "TOO",
+            "cost": 25,
+            "best": [
+              "O"
+            ]
+          },
+          "N": {
+            "slot": 9,
+            "path": "OOO",
+            "cost": 18,
+            "best": [
+              "O"
+            ]
+          }
+        },
+        "first_loss": {
+          "T": 25,
+          "O": 18
+        },
+        "different": true,
+        "disjoint": false
+      },
+      {
+        "key": [
+          213,
+          1,
+          1
+        ],
+        "actual": {
+          "F": {
+            "slot": 5,
+            "path": "TOO",
+            "cost": 25,
+            "best": [
+              "O"
+            ]
+          },
+          "N": {
+            "slot": 14,
+            "path": "TOO",
+            "cost": 25,
+            "best": [
+              "O"
+            ]
+          }
+        },
+        "first_loss": {
+          "T": 25,
+          "O": 18
+        },
+        "different": false,
+        "disjoint": false
+      }
+    ],
+    "actual": {
+      "n": 8,
+      "different": 4,
+      "disjoint": 0
+    }
+  },
+  "09": {
+    "sha256": "1796746b64917507b0789b85168e89b0aa49e46e65f62314cdd83498fa055fea",
+    "pairs": [
+      {
+        "seed": 11,
+        "cut": {
+          "slot": 4,
+          "read": "1100",
+          "loss": [
+            2,
+            1,
+            2,
+            2,
+            1
+          ],
+          "best": [
+            1,
+            4
+          ],
+          "actual": 1,
+          "optimal": true,
+          "end": "0100"
+        },
+        "shared": {
+          "slot": 2,
+          "read": "1100",
+          "loss": [
+            2,
+            1,
+            2,
+            2,
+            1
+          ],
+          "best": [
+            1,
+            4
+          ],
+          "actual": 1,
+          "optimal": true,
+          "end": "0100"
+        },
+        "visible": false,
+        "different": false,
+        "disjoint": false
+      },
+      {
+        "seed": 23,
+        "cut": {
+          "slot": 6,
+          "read": "1010",
+          "loss": [
+            0,
+            1,
+            2,
+            2,
+            1
+          ],
+          "best": [
+            0
+          ],
+          "actual": 0,
+          "optimal": true,
+          "end": "1010"
+        },
+        "shared": {
+          "slot": 8,
+          "read": "1110",
+          "loss": [
+            2,
+            1,
+            0,
+            2,
+            3
+          ],
+          "best": [
+            2
+          ],
+          "actual": 2,
+          "optimal": true,
+          "end": "1010"
+        },
+        "visible": true,
+        "different": true,
+        "disjoint": true
+      },
+      {
+        "seed": 37,
+        "cut": {
+          "slot": 12,
+          "read": "0110",
+          "loss": [
+            1,
+            2,
+            1,
+            1,
+            2
+          ],
+          "best": [
+            0,
+            2,
+            3
+          ],
+          "actual": 0,
+          "optimal": true,
+          "end": "0110"
+        },
+        "shared": {
+          "slot": 10,
+          "read": "0110",
+          "loss": [
+            1,
+            2,
+            1,
+            1,
+            2
+          ],
+          "best": [
+            0,
+            2,
+            3
+          ],
+          "actual": 0,
+          "optimal": true,
+          "end": "0110"
+        },
+        "visible": false,
+        "different": false,
+        "disjoint": false
+      },
+      {
+        "seed": 59,
+        "cut": {
+          "slot": 14,
+          "read": "0011",
+          "loss": [
+            2,
+            1,
+            2,
+            2,
+            1
+          ],
+          "best": [
+            1,
+            4
+          ],
+          "actual": 1,
+          "optimal": true,
+          "end": "1011"
+        },
+        "shared": {
+          "slot": 16,
+          "read": "0011",
+          "loss": [
+            2,
+            1,
+            2,
+            2,
+            1
+          ],
+          "best": [
+            1,
+            4
+          ],
+          "actual": 1,
+          "optimal": true,
+          "end": "1011"
+        },
+        "visible": false,
+        "different": false,
+        "disjoint": false
+      }
+    ],
+    "actual": {
+      "n": 4,
+      "visible": 1,
+      "different": 1,
+      "disjoint": 1
+    }
+  },
+  "10": {
+    "sha256": "b617c213b445afe1cc4bdf56a40e0f261485044a36ea90944b1aab43324543e5",
+    "pairs": [
+      {
+        "slot": 5,
+        "seed": 301,
+        "g": 2,
+        "first": "F",
+        "keep": {
+          "read": 9,
+          "loss": {
+            "F": 1,
+            "G": 5
+          },
+          "best": [
+            "F"
+          ]
+        },
+        "erase": {
+          "read": 8,
+          "loss": {
+            "F": 2,
+            "G": 6
+          },
+          "best": [
+            "F"
+          ]
+        },
+        "visible": true,
+        "disjoint": false,
+        "actual_second": null
+      },
+      {
+        "slot": 5,
+        "seed": 301,
+        "g": 2,
+        "first": "G",
+        "keep": {
+          "read": 4,
+          "loss": {
+            "F": 5,
+            "G": 10
+          },
+          "best": [
+            "F"
+          ]
+        },
+        "erase": {
+          "read": 4,
+          "loss": {
+            "F": 6,
+            "G": 10
+          },
+          "best": [
+            "F"
+          ]
+        },
+        "visible": false,
+        "disjoint": false,
+        "actual_second": "F"
+      },
+      {
+        "slot": 9,
+        "seed": 301,
+        "g": 3,
+        "first": "F",
+        "keep": {
+          "read": 4,
+          "loss": {
+            "F": 10,
+            "G": 5
+          },
+          "best": [
+            "G"
+          ]
+        },
+        "erase": {
+          "read": 4,
+          "loss": {
+            "F": 10,
+            "G": 6
+          },
+          "best": [
+            "G"
+          ]
+        },
+        "visible": false,
+        "disjoint": false,
+        "actual_second": "G"
+      },
+      {
+        "slot": 9,
+        "seed": 301,
+        "g": 3,
+        "first": "G",
+        "keep": {
+          "read": 8,
+          "loss": {
+            "F": 6,
+            "G": 2
+          },
+          "best": [
+            "G"
+          ]
+        },
+        "erase": {
+          "read": 8,
+          "loss": {
+            "F": 6,
+            "G": 2
+          },
+          "best": [
+            "G"
+          ]
+        },
+        "visible": false,
+        "disjoint": false,
+        "actual_second": null
+      },
+      {
+        "slot": 13,
+        "seed": 301,
+        "g": 4,
+        "first": "F",
+        "keep": {
+          "read": 4,
+          "loss": {
+            "F": 10,
+            "G": 5
+          },
+          "best": [
+            "G"
+          ]
+        },
+        "erase": {
+          "read": 4,
+          "loss": {
+            "F": 10,
+            "G": 6
+          },
+          "best": [
+            "G"
+          ]
+        },
+        "visible": false,
+        "disjoint": false,
+        "actual_second": null
+      },
+      {
+        "slot": 13,
+        "seed": 301,
+        "g": 4,
+        "first": "G",
+        "keep": {
+          "read": 8,
+          "loss": {
+            "F": 6,
+            "G": 2
+          },
+          "best": [
+            "G"
+          ]
+        },
+        "erase": {
+          "read": 8,
+          "loss": {
+            "F": 6,
+            "G": 2
+          },
+          "best": [
+            "G"
+          ]
+        },
+        "visible": false,
+        "disjoint": false,
+        "actual_second": "F"
+      },
+      {
+        "slot": 7,
+        "seed": 302,
+        "g": 2,
+        "first": "F",
+        "keep": {
+          "read": 4,
+          "loss": {
+            "F": 10,
+            "G": 5
+          },
+          "best": [
+            "G"
+          ]
+        },
+        "erase": {
+          "read": 4,
+          "loss": {
+            "F": 10,
+            "G": 5
+          },
+          "best": [
+            "G"
+          ]
+        },
+        "visible": false,
+        "disjoint": false,
+        "actual_second": null
+      },
+      {
+        "slot": 7,
+        "seed": 302,
+        "g": 2,
+        "first": "G",
+        "keep": {
+          "read": 8,
+          "loss": {
+            "F": 6,
+            "G": 2
+          },
+          "best": [
+            "G"
+          ]
+        },
+        "erase": {
+          "read": 8,
+          "loss": {
+            "F": 6,
+            "G": 2
+          },
+          "best": [
+            "G"
+          ]
+        },
+        "visible": false,
+        "disjoint": false,
+        "actual_second": "G"
+      },
+      {
+        "slot": 11,
+        "seed": 302,
+        "g": 3,
+        "first": "F",
+        "keep": {
+          "read": 9,
+          "loss": {
+            "F": 1,
+            "G": 5
+          },
+          "best": [
+            "F"
+          ]
+        },
+        "erase": {
+          "read": 8,
+          "loss": {
+            "F": 2,
+            "G": 6
+          },
+          "best": [
+            "F"
+          ]
+        },
+        "visible": true,
+        "disjoint": false,
+        "actual_second": null
+      },
+      {
+        "slot": 11,
+        "seed": 302,
+        "g": 3,
+        "first": "G",
+        "keep": {
+          "read": 4,
+          "loss": {
+            "F": 5,
+            "G": 10
+          },
+          "best": [
+            "F"
+          ]
+        },
+        "erase": {
+          "read": 4,
+          "loss": {
+            "F": 5,
+            "G": 10
+          },
+          "best": [
+            "F"
+          ]
+        },
+        "visible": false,
+        "disjoint": false,
+        "actual_second": "F"
+      },
+      {
+        "slot": 15,
+        "seed": 302,
+        "g": 4,
+        "first": "F",
+        "keep": {
+          "read": 8,
+          "loss": {
+            "F": 2,
+            "G": 6
+          },
+          "best": [
+            "F"
+          ]
+        },
+        "erase": {
+          "read": 8,
+          "loss": {
+            "F": 2,
+            "G": 6
+          },
+          "best": [
+            "F"
+          ]
+        },
+        "visible": false,
+        "disjoint": false,
+        "actual_second": null
+      },
+      {
+        "slot": 15,
+        "seed": 302,
+        "g": 4,
+        "first": "G",
+        "keep": {
+          "read": 4,
+          "loss": {
+            "F": 5,
+            "G": 10
+          },
+          "best": [
+            "F"
+          ]
+        },
+        "erase": {
+          "read": 4,
+          "loss": {
+            "F": 5,
+            "G": 10
+          },
+          "best": [
+            "F"
+          ]
+        },
+        "visible": false,
+        "disjoint": false,
+        "actual_second": "F"
+      }
+    ],
+    "actual": {
+      "n": 6,
+      "visible": 0,
+      "disjoint": 0
+    },
+    "alternative": {
+      "n": 6,
+      "visible": 2,
+      "disjoint": 0
+    }
+  }
+}
