@@ -148,8 +148,19 @@ def count_signals(b, expected):
 
 def run():
     cal = json.loads((LAB / "calibration.json").read_text())["seeds"]
-    seats = {x["slot"]:x for x in map(json.loads,(LAB / "seats.jsonl").read_text().splitlines())}
-    records = {x["slot"]:x for x in map(json.loads,(LAB / "moves.jsonl").read_text().splitlines())}
+    def indexed(name):
+        lines = [json.loads(x) for x in (LAB / name).read_text().splitlines()]
+        require(len(lines) == 39 and all(type(x["slot"]) is int for x in lines), "record count")
+        items = {x["slot"]:x for x in lines}
+        require(len(items) == len(lines), "duplicate slot")
+        return items
+
+    seats = indexed("seats.jsonl")
+    records = indexed("moves.jsonl")
+    for r in records.values():
+        require(set(r) == {"slot","returned","sealed","errors","calls"}, "receipt schema")
+        require(r["returned"] is True and r["sealed"] is True, "not finished")
+        require(type(r["errors"]) is int and r["errors"] == 0, "unexpected rejection")
     require(set(seats) == set(records) == set(range(1,40)), "roster")
     actions = {i: r["calls"] for i, r in records.items()}
     reduced = {}

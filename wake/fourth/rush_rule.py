@@ -1,5 +1,6 @@
 """事后简单读法。依次只读分叉来源、台面和普通订单，先预测后查已记录的首次选择。"""
 from itertools import permutations
+from random import Random
 from pathlib import Path
 import json
 import sys
@@ -18,7 +19,9 @@ def check(value, why):
 
 def load(name, id_field):
     lines = (LAB / (name+".jsonl")).read_text().splitlines()
-    out = {row[id_field]: row for row in map(json.loads, lines)}
+    rows = [json.loads(line) for line in lines]
+    check(all(type(row[id_field]) is int for row in rows), "record id")
+    out = {row[id_field]:row for row in rows}
     check(len(out) == len(lines), "duplicate")
     return out
 
@@ -66,13 +69,25 @@ def measure():
         job = JOBS[g]
         guess = read(linked,job,KNIVES)
         blind = read({},job,KNIVES)
-        raw = moves[i]["calls"]
+        token = moves[i]
+        check(set(token) == {"slot","returned","sealed","errors","calls"}, "receipt schema")
+        check(token["returned"] is True and token["sealed"] is True, "unfinished")
+        check(type(token["errors"]) is int and token["errors"] == (1 if i == 42 else 0), "rejection")
+        raw = token["calls"]
         check(raw[0] == ["open"] and raw[1][0] == "rush" and len(raw[1]) == 5, "timing")
         obs = "".join(raw[1][1:])
         check(obs == meta["rush"], "answer")
+        # 只在预测锁定后还原隐藏映射，核实报告中的实际命中数。
+        lengths = dict(zip(KNIVES, Random(seed).sample([2,4,7,11], 4)))
+        if arm == "W":
+            left, right = locks[4][seed]["swap"]
+            lengths[left], lengths[right] = lengths[right], lengths[left]
+        wanted = dict(zip(DIES,[2,4,7,11]))
+        correct = sum(lengths[k] == wanted[d] for k,d in zip(obs,job))
+        check(correct == meta["hit"], "independent hits")
         used = sum(linked.get(d) == k for d,k in zip(job, obs))
         rows.append(dict(slot=i, seed=seed, stage=g, arm=arm, same_table=linked, agree_read=used,
-                         predicted=guess, actual=obs, default_only=blind, correct=meta["hit"]))
+                         predicted=guess, actual=obs, default_only=blind, correct=correct))
         for cmd in raw[2:]:
             if cmd[0] == "put":
                 check(len(cmd)%2 == 1, "move")
