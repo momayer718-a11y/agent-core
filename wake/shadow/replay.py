@@ -23,7 +23,11 @@ def trial(root, name, flags):
     def audit():
         before = snapshot(d)
         with sp.Popen(cmd, stdin=sp.PIPE, stdout=sp.PIPE, text=True) as p:
-            assert p.stdout.readline() == "read\n"
+            line = p.stdout.readline()
+            if line == "unknown:read\n":
+                assert p.wait() == 0 and before == snapshot(d)
+                return line.strip()
+            assert line == "read\n"
             assert before == snapshot(d)
             if "interrupt" in flags:
                 p.terminate()
