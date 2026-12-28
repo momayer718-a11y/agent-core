@@ -1,0 +1,68 @@
+{
+  "learn_closed": {
+    "n": 64,
+    "weak": 31,
+    "match": 0,
+    "reverse": 0,
+    "stable": 0,
+    "lost": 0,
+    "new": 0,
+    "quiet": 60,
+    "mono": 0
+  },
+  "learn_direct": {
+    "n": 64,
+    "weak": 31,
+    "match": 22,
+    "reverse": 0,
+    "stable": 22,
+    "lost": 2,
+    "new": 0,
+    "quiet": 24,
+    "mono": 0
+  },
+  "learn_shuffled": {
+    "n": 64,
+    "weak": 31,
+    "match": 0,
+    "reverse": 0,
+    "stable": 0,
+    "lost": 0,
+    "new": 0,
+    "quiet": 54,
+    "mono": 0
+  },
+  "fixed_closed": {
+    "n": 64,
+    "weak": 31,
+    "match": 0,
+    "reverse": 0,
+    "stable": 0,
+    "lost": 0,
+    "new": 0,
+    "quiet": 63,
+    "mono": 0
+  },
+  "fixed_direct": {
+    "n": 64,
+    "weak": 31,
+    "match": 20,
+    "reverse": 0,
+    "stable": 20,
+    "lost": 5,
+    "new": 0,
+    "quiet": 23,
+    "mono": 0
+  },
+  "fixed_shuffled": {
+    "n": 64,
+    "weak": 31,
+    "match": 0,
+    "reverse": 0,
+    "stable": 0,
+    "lost": 0,
+    "new": 0,
+    "quiet": 59,
+    "mono": 0
+  }
+}
