@@ -12,6 +12,7 @@ from residue import residue
 from incentives import incentives
 from rebate import rebate
 from crosscheck import independently
+from fixed import fixed
 
 # Stable pre-registration and the last raw release. Consequences are rebuilt below.
 DIGESTS={
@@ -159,6 +160,12 @@ def rebuild_all():
                 incentives=list(incentives(states,locks)),rebate=list(rebate(states,locks)))
     for name,data in tables.items():
         verify(name+'.jsonl',lines(data))
+    fixed_runs=list(fixed(rows,states,locks))
+    verify('fixed.jsonl',lines(fixed_runs))
+    for direction in ('FW','WF'):
+        group=[r for r in fixed_runs if r['direction']==direction]
+        require(len(group)==4 and sum(r['good'] for r in group)==9 and
+                sum(len(r['wrong_same_size']) for r in group)==8,'fixed operations')
     return summarize(rows,states,locks,*tables.values(),extra)
 
 
