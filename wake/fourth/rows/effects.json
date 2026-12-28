@@ -515,5 +515,278 @@
       "untouched": false
     },
     "slot": 6
+  },
+  {
+    "arm": "P",
+    "attempts": [
+      [
+        5,
+        "竹星浪",
+        true
+      ]
+    ],
+    "before_press": false,
+    "board": {
+      "a2": "金",
+      "a3": "绯",
+      "b2": "绯",
+      "b3": "金",
+      "b4": "浪",
+      "b5": "浪",
+      "b6": "浪",
+      "c1": "青",
+      "c2": "青",
+      "d1": "紫",
+      "d2": "羽",
+      "d3": "羽"
+    },
+    "calls": 5,
+    "code": "X",
+    "corrected": true,
+    "errors": 0,
+    "events": [
+      "开台",
+      "初排",
+      "裁片",
+      "压显",
+      "合格"
+    ],
+    "finish": "合格",
+    "first": [
+      5,
+      "竹星浪",
+      true
+    ],
+    "first_press": 4,
+    "fixed": {
+      "after": null,
+      "before": "浪星竹",
+      "changes": [
+        [
+          4,
+          null
+        ]
+      ],
+      "lost": false,
+      "new": false,
+      "restored": false,
+      "untouched": false
+    },
+    "kinds": 3,
+    "near": {
+      "R": 1,
+      "ge24": 6,
+      "pred": {
+        "浪": "金"
+      },
+      "unknown": 3,
+      "wrong": 0
+    },
+    "pick": "浪星竹",
+    "repeat": 2,
+    "returned": true,
+    "revised": true,
+    "samples": [
+      [
+        4,
+        "竹浪羽"
+      ]
+    ],
+    "sealed": true,
+    "seed": 1731,
+    "shown": {
+      "after": null,
+      "before": "浪星竹",
+      "changes": [
+        [
+          4,
+          null
+        ]
+      ],
+      "lost": false,
+      "new": false,
+      "restored": false,
+      "untouched": false
+    },
+    "slot": 7
+  },
+  {
+    "arm": "M",
+    "attempts": [
+      [
+        5,
+        "竹羽浪",
+        true
+      ]
+    ],
+    "before_press": false,
+    "board": {
+      "a2": "绯",
+      "a3": "绯",
+      "b2": "金",
+      "c1": "紫",
+      "c2": "紫",
+      "d1": "青",
+      "d2": "羽",
+      "d3": "羽",
+      "e1": "金",
+      "e2": "浪",
+      "e3": "浪",
+      "e4": "浪"
+    },
+    "calls": 5,
+    "code": "他",
+    "corrected": true,
+    "errors": 0,
+    "events": [
+      "开台",
+      "初排",
+      "裁片",
+      "压显",
+      "合格"
+    ],
+    "finish": "合格",
+    "first": [
+      5,
+      "竹羽浪",
+      true
+    ],
+    "first_press": 4,
+    "fixed": {
+      "after": "竹羽浪",
+      "before": "竹羽浪",
+      "changes": [],
+      "lost": false,
+      "new": false,
+      "restored": false,
+      "untouched": false
+    },
+    "kinds": 3,
+    "near": {
+      "R": 1,
+      "ge24": 6,
+      "pred": {
+        "浪": "金"
+      },
+      "unknown": 3,
+      "wrong": 0
+    },
+    "pick": "竹浪星",
+    "repeat": 2,
+    "returned": true,
+    "revised": true,
+    "samples": [
+      [
+        4,
+        "竹羽浪"
+      ]
+    ],
+    "sealed": true,
+    "seed": 8059,
+    "shown": {
+      "after": "浪羽竹",
+      "before": "浪羽竹",
+      "changes": [],
+      "lost": false,
+      "new": false,
+      "restored": false,
+      "untouched": false
+    },
+    "slot": 8
+  },
+  {
+    "arm": "Z",
+    "attempts": [
+      [
+        7,
+        "浪星羽",
+        true
+      ]
+    ],
+    "before_press": false,
+    "board": {
+      "a2": "紫",
+      "a3": "竹",
+      "a4": "竹",
+      "b2": "绯",
+      "b3": "浪",
+      "b4": "浪",
+      "c2": "青",
+      "c3": "星",
+      "c4": "星"
+    },
+    "calls": 7,
+    "code": "空",
+    "corrected": false,
+    "errors": 0,
+    "events": [
+      "开台",
+      "空排",
+      "裁片",
+      "裁片",
+      "裁片",
+      "压显",
+      "合格"
+    ],
+    "finish": "合格",
+    "first": [
+      7,
+      "浪星羽",
+      true
+    ],
+    "first_press": 6,
+    "fixed": {
+      "after": "浪星羽",
+      "before": null,
+      "changes": [
+        [
+          6,
+          "浪星羽"
+        ]
+      ],
+      "lost": false,
+      "new": true,
+      "restored": false,
+      "untouched": false
+    },
+    "kinds": 3,
+    "near": {
+      "R": 3,
+      "ge24": 1,
+      "pred": {
+        "星": "青",
+        "浪": "绯",
+        "竹": "紫"
+      },
+      "unknown": 1,
+      "wrong": 0
+    },
+    "pick": "",
+    "repeat": 1,
+    "returned": true,
+    "revised": false,
+    "samples": [
+      [
+        6,
+        "竹浪星"
+      ]
+    ],
+    "sealed": true,
+    "seed": 4207,
+    "shown": {
+      "after": "浪星羽",
+      "before": null,
+      "changes": [
+        [
+          6,
+          "浪星羽"
+        ]
+      ],
+      "lost": false,
+      "new": true,
+      "restored": false,
+      "untouched": false
+    },
+    "slot": 9
   }
 ]
