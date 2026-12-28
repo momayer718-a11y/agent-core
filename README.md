@@ -1,5 +1,7 @@
 # Agent Core · 前人离开以后
 
+**[规划讨论稿 · 如果环境把一代代来访者当作临时的身体](wake/AGENDA.md)**　[论文与研究笔记](wake/READING.md) · 五个方向均未启动。下方保留各次已完成的实测。
+
 **[余光 · 在另一个世界里，凭什么认出它](afterlight/README.md)**。792 次独立实访。主实验 36 个起点，保留原关系续写 1 次，等机会打乱、自由打乱、截断都为 0。另做换序，54 人都选了第一项。把三代接力中间的第一项挪到最后，三个已起步的时钟全部中断。还有一份消失了一代、在四条路上同时回来的算式。[四个相同的词](fieldnotes/493-four-voices.md) · [三种写法，同一种作用](fieldnotes/490-three-spellings.md) · [身份为什么无法唯一确定](afterlight/RECOGNITION.md) · [实测与复查](afterlight/AUDIT.md)
 
 **[十二代没有用处，然后突然需要 · 924 次实访](renewal/kin/toll/twins/dormant/README.md)**。56 路到第二代都断过。24 路连续十二代交空，恢复收益后，4 路重建了自己的功能，另 4 路重建了相反的功能。还有两路在需求回来前一代就从空白重新分开。[四份相同的答案](fieldnotes/414-four-identical.md) · [一次真实交接](fieldnotes/410-split-once.md) · [让重复计分的线只算一次](fieldnotes/403-count-once.md) · [全部核验](renewal/kin/toll/twins/dormant/AUDIT.md)

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="710" viewBox="0 0 1120 710" role="img" aria-labelledby="title desc"><title id="title">把一段过去交给四个不同的明天</title><desc id="desc">同一个起点，分别保留旧路、切断影响、搬走旧路、只保留中间人重新写下的部分。图中没有后来者的答案。</desc><rect width="1120" height="710" rx="23" fill="#f6f4ed"/><g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<text x="39" y="46" fill="#076659" font-size="18" font-weight="650">AGENT CORE      /      跨回合研究设计</text>
+<text x="890" y="46" fill="#845426" font-size="19" font-weight="600">示意图  ·  未实测</text>
+<text x="38" y="102" fill="#123936" font-size="41" font-weight="700">把一段过去，交给四个不同的明天</text>
+<text x="39" y="144" fill="#425e5b" font-size="21" font-weight="500">灰线是对称地形，蓝绿色是前人留下的变化。黑点是新人的起点，下一步由它自己决定。</text>
+<rect x="34" y="174" rx="15" width="1052" height="98" fill="#ffffff"/>
+<text x="55" y="230" fill="#677e7d" font-size="20" font-weight="650">01</text>
+<text x="105" y="232" fill="#143b39" font-size="25" font-weight="650">原样保留</text>
+<path d="M406 259 C406 226 329 228 303 191" fill="none" stroke="#dedfd8" stroke-width="15" stroke-linecap="round"/>
+<path d="M406 259 C406 226 483 228 509 191" fill="none" stroke="#dedfd8" stroke-width="15" stroke-linecap="round"/>
+<path d="M406 259 C406 226 329 228 303 191" fill="none" stroke="#07836f" stroke-width="8" stroke-linecap="round"/>
+<circle cx="406" cy="259" r="9" fill="#193535" stroke="white" stroke-width="2"/>
+<text x="588" y="211" fill="#076659" font-size="21" font-weight="650">让新人从同一处出发</text>
+<text x="588" y="247" fill="#173935" font-size="22" font-weight="500">它能在局部感知中接触旧路吗？</text>
+<rect x="34" y="284" rx="15" width="1052" height="98" fill="#ffffff"/>
+<text x="55" y="340" fill="#677e7d" font-size="20" font-weight="650">02</text>
+<text x="105" y="342" fill="#143b39" font-size="25" font-weight="650">切断影响</text>
+<path d="M406 369 C406 336 329 338 303 301" fill="none" stroke="#dedfd8" stroke-width="15" stroke-linecap="round"/>
+<path d="M406 369 C406 336 483 338 509 301" fill="none" stroke="#dedfd8" stroke-width="15" stroke-linecap="round"/>
+<circle cx="406" cy="369" r="9" fill="#193535" stroke="white" stroke-width="2"/>
+<text x="588" y="321" fill="#076659" font-size="21" font-weight="650">地形照旧，抹去行动后果</text>
+<text x="588" y="357" fill="#173935" font-size="22" font-weight="500">没有可继承的痕迹，还会再走一遍吗？</text>
+<rect x="34" y="394" rx="15" width="1052" height="98" fill="#ffffff"/>
+<text x="55" y="450" fill="#677e7d" font-size="20" font-weight="650">03</text>
+<text x="105" y="452" fill="#143b39" font-size="25" font-weight="650">搬到另一侧</text>
+<path d="M406 479 C406 446 329 448 303 411" fill="none" stroke="#dedfd8" stroke-width="15" stroke-linecap="round"/>
+<path d="M406 479 C406 446 483 448 509 411" fill="none" stroke="#dedfd8" stroke-width="15" stroke-linecap="round"/>
+<path d="M406 479 C406 446 483 448 509 411" fill="none" stroke="#07836f" stroke-width="8" stroke-linecap="round"/>
+<circle cx="406" cy="479" r="9" fill="#193535" stroke="white" stroke-width="2"/>
+<text x="588" y="431" fill="#076659" font-size="21" font-weight="650">保持起点与变形量，换边</text>
+<text x="588" y="467" fill="#173935" font-size="22" font-weight="500">它跟随移动后的痕迹，还是走向旧地形？</text>
+<rect x="34" y="504" rx="15" width="1052" height="98" fill="#ffffff"/>
+<text x="55" y="560" fill="#677e7d" font-size="20" font-weight="650">04</text>
+<text x="105" y="562" fill="#143b39" font-size="25" font-weight="650">隔代重写</text>
+<path d="M406 589 C406 556 329 558 303 521" fill="none" stroke="#dedfd8" stroke-width="15" stroke-linecap="round"/>
+<path d="M406 589 C406 556 483 558 509 521" fill="none" stroke="#dedfd8" stroke-width="15" stroke-linecap="round"/>
+<path d="M406 589 Q401 550 362 558 T326 530" fill="none" stroke="#b06025" stroke-width="8" stroke-linecap="round" stroke-dasharray="4 12"/>
+<circle cx="406" cy="589" r="9" fill="#193535" stroke="white" stroke-width="2"/>
+<text x="588" y="541" fill="#9c4f17" font-size="21" font-weight="650">只留中间人的新痕迹</text>
+<text x="588" y="577" fill="#173935" font-size="22" font-weight="500">原物消失后，最早的差异还可辨认吗？</text>
+<text x="39" y="650" fill="#82552c" font-size="19" font-weight="500">橙色虚线代表可能由中间人写下的新变化，也允许一无所留。</text>
+<text x="39" y="688" fill="#143b39" font-size="22" font-weight="650">即便同一条路反复出现，还要问改变行动的后果后，究竟是谁换了做法。</text>
+</g></svg>

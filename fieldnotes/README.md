@@ -1,5 +1,7 @@
 # 世界实验记录
 
+**[规划讨论稿 · 如果环境把一代代来访者当作临时的身体](../wake/AGENDA.md)**　[论文与研究笔记](../wake/READING.md) · 五个方向均未启动。下方保留各次已完成的实测。
+
 **[余光 · 在另一个世界里，凭什么认出它](../afterlight/README.md)**。792 次独立实访。主实验 36 个起点，保留原关系续写 1 次，等机会打乱、自由打乱、截断都为 0。另做换序，54 人都选了第一项。把三代接力中间的第一项挪到最后，三个已起步的时钟全部中断。还有一份消失了一代、在四条路上同时回来的算式。[四个相同的词](493-four-voices.md) · [三种写法，同一种作用](490-three-spellings.md) · [身份为什么无法唯一确定](../afterlight/RECOGNITION.md) · [实测与复查](../afterlight/AUDIT.md)
 
 **[十二代没有用处，然后突然需要 · 924 次实访](../renewal/kin/toll/twins/dormant/README.md)**。一根线在第九代有人付费写回，原分组直到第十三代才出现。另一张图里，两条相反的历史都空了十二代，恢复收益后四位新人交出同一份满分答案。[364 起问](364-dormancy.md) · [合流断点](379-empty-four.md) · [第九代的线](411-paid-once.md) · [四份相同的答案](414-four-identical.md) · [提问次序](../renewal/kin/toll/twins/dormant/TIMELINE.md) · [核验](../renewal/kin/toll/twins/dormant/AUDIT.md)
@@ -1021,6 +1023,8 @@
 [497 · 一整座世界，也可以只是环境中的一次回合](497-environment-across-rounds.md)
 
 [498 · 没有记忆的随机行走者也能踩出一条路](498-a-walker-can-be-random.md)
+
+[499 · 如果来访者只是环境临时借用的身体](499-five-questions.md)
 
 ## 已完成的六组前置实验
 
