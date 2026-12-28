@@ -9,3 +9,4 @@
 - [证据](evidence.py) `python3.14 -B -m wake.application.evidence`。2 张图各撤 a 一次。仅 a 支持时直接与间接两项转未知，有备用 b 时两项均保留，无关项两次均保留。原请求仍 2/2 命中 3，同键更新 epoch 则 2/2 拒绝，包含仍有支持的场景。需由宿主另查当前依赖，如何避免整批失效仍待验证。
 - 补充校准 `python3.14 -B -m unittest -v frontiers.inference.test_inference frontiers.context_os.test_context capability_discovery.test_registry`，分别 9/9、10/10、7/7 通过，无跳过、失败或错误。仅覆盖列出模块。
 - [只读影子演示](shadow.py) 在仓库根运行 `python3.14 -B -m wake.application.shadow`。甲用 Store 生成单条合成记录后退出，乙用只读 SQLite 和正则计数。6 个独立库，完整例 agree，缺源 missing，同词数换文 binding，撤权 denied，未知 hold，错误输出 99 review。6/6 数据库字节未变。权限位由装置提供，乙依赖当前表结构和共用摘要函数，没有通用授权或互操作保证。
+- [复放](environment.py) `python3.14 -B -m wake.application.environment`。1 个 288 条的合成面板重建两次相同，机械最优 288/288。每次只改首个二阶段位置，删记录、改场值、改交接、改得分均拒绝。仅换动作日志，`verify.audit` 接受，`world.derive` 重算与记录不等。5 个扰动拦下 4 个。该反例只针对独立调用 audit，不能外推完整复算链。
