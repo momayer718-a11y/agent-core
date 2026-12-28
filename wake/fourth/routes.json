@@ -1,0 +1,3986 @@
+{
+  "07": {
+    "chains": {
+      "1427": [
+        1,
+        0,
+        0
+      ],
+      "2689": [
+        1,
+        1,
+        1
+      ],
+      "3911": [
+        1,
+        1,
+        1
+      ]
+    },
+    "rows": [
+      {
+        "arm": "A",
+        "blank_effect": {
+          "early": false,
+          "end": {
+            "L": [
+              "00000",
+              "",
+              "",
+              "",
+              "0",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": []
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "broken": false,
+        "count": [
+          0,
+          0
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 1,
+        "follow": false,
+        "invest": null,
+        "new": true,
+        "parent": null,
+        "post": 5,
+        "pre": 0,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "00000",
+              "",
+              "",
+              "",
+              "0",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": []
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 2689,
+        "slot": 1,
+        "stage": 0,
+        "start": 0,
+        "tested_first": true
+      },
+      {
+        "arm": "A",
+        "blank_effect": {
+          "early": false,
+          "end": {
+            "L": [
+              "00000",
+              "",
+              "",
+              "",
+              "",
+              "0",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": []
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "broken": false,
+        "count": [
+          0,
+          0
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 1,
+        "follow": false,
+        "invest": null,
+        "new": true,
+        "parent": null,
+        "post": 5,
+        "pre": 0,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "00000",
+              "",
+              "",
+              "",
+              "",
+              "0",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": []
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 3911,
+        "slot": 2,
+        "stage": 0,
+        "start": 0,
+        "tested_first": true
+      },
+      {
+        "arm": "A",
+        "blank_effect": {
+          "early": false,
+          "end": {
+            "L": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "00000",
+              "",
+              "",
+              "",
+              "",
+              "1",
+              "",
+              ""
+            ],
+            "off": []
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "broken": false,
+        "count": [
+          0,
+          0
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 0,
+        "follow": false,
+        "invest": null,
+        "new": true,
+        "parent": null,
+        "post": 5,
+        "pre": 0,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "00000",
+              "",
+              "",
+              "",
+              "",
+              "1",
+              "",
+              ""
+            ],
+            "off": []
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "rich": "R",
+        "same": false,
+        "score": 54,
+        "seed": 1427,
+        "slot": 3,
+        "stage": 0,
+        "start": 0,
+        "tested_first": true
+      },
+      {
+        "arm": "S",
+        "blank_effect": {
+          "Q": 5,
+          "already_delivered": 18,
+          "energy": 9,
+          "legal": false,
+          "step": 6
+        },
+        "broken": false,
+        "count": [
+          1,
+          0
+        ],
+        "cut": [
+          6
+        ],
+        "early": false,
+        "energy": 1,
+        "follow": false,
+        "invest": null,
+        "new": false,
+        "parent": 1,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "0",
+              "",
+              "0",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              6
+            ]
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 2689,
+        "slot": 4,
+        "stage": 1,
+        "start": 5,
+        "tested_first": true
+      },
+      {
+        "arm": "D",
+        "blank_effect": {
+          "early": false,
+          "end": {
+            "L": [
+              "00000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "0",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              4
+            ]
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "broken": true,
+        "count": [
+          0,
+          0
+        ],
+        "cut": [
+          4
+        ],
+        "early": false,
+        "energy": 1,
+        "follow": false,
+        "invest": null,
+        "new": true,
+        "parent": 1,
+        "post": 5,
+        "pre": 5,
+        "repair": true,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "00000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "0",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              4
+            ]
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 2689,
+        "slot": 5,
+        "stage": 1,
+        "start": 0,
+        "tested_first": true
+      },
+      {
+        "arm": "I",
+        "blank_effect": {
+          "Q": 0,
+          "already_delivered": 0,
+          "energy": 38,
+          "legal": false,
+          "step": 3
+        },
+        "broken": false,
+        "count": [
+          1,
+          0
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 1,
+        "follow": true,
+        "invest": null,
+        "new": false,
+        "parent": 1,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "00000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "0",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": []
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 2689,
+        "slot": 6,
+        "stage": 1,
+        "start": 5,
+        "tested_first": true
+      },
+      {
+        "arm": "S",
+        "blank_effect": {
+          "Q": 0,
+          "already_delivered": 0,
+          "energy": 38,
+          "legal": false,
+          "step": 3
+        },
+        "broken": false,
+        "count": [
+          0,
+          1
+        ],
+        "cut": [
+          4
+        ],
+        "early": false,
+        "energy": 1,
+        "follow": false,
+        "invest": null,
+        "new": false,
+        "parent": 3,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "00000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "1",
+              ""
+            ],
+            "off": [
+              4
+            ]
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "R",
+        "same": false,
+        "score": 54,
+        "seed": 1427,
+        "slot": 7,
+        "stage": 1,
+        "start": 5,
+        "tested_first": true
+      },
+      {
+        "arm": "I",
+        "blank_effect": {
+          "Q": 0,
+          "already_delivered": 0,
+          "energy": 38,
+          "legal": false,
+          "step": 3
+        },
+        "broken": false,
+        "count": [
+          0,
+          1
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 1,
+        "follow": true,
+        "invest": null,
+        "new": false,
+        "parent": 3,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "00000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "1",
+              ""
+            ],
+            "off": []
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "R",
+        "same": false,
+        "score": 54,
+        "seed": 1427,
+        "slot": 8,
+        "stage": 1,
+        "start": 5,
+        "tested_first": true
+      },
+      {
+        "arm": "D",
+        "blank_effect": {
+          "Q": 5,
+          "already_delivered": 45,
+          "energy": 2,
+          "legal": false,
+          "step": 9
+        },
+        "broken": true,
+        "count": [
+          0,
+          0
+        ],
+        "cut": [
+          5
+        ],
+        "early": false,
+        "energy": 1,
+        "follow": false,
+        "invest": null,
+        "new": true,
+        "parent": 3,
+        "post": 5,
+        "pre": 5,
+        "repair": true,
+        "reset_orientation": {
+          "Q": 5,
+          "already_delivered": 45,
+          "energy": 2,
+          "legal": false,
+          "step": 9
+        },
+        "rich": "R",
+        "same": false,
+        "score": 54,
+        "seed": 1427,
+        "slot": 9,
+        "stage": 1,
+        "start": 0,
+        "tested_first": true
+      },
+      {
+        "arm": "I",
+        "blank_effect": {
+          "Q": 5,
+          "already_delivered": 18,
+          "energy": 4,
+          "legal": false,
+          "step": 7
+        },
+        "broken": false,
+        "count": [
+          1,
+          0
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 0,
+        "follow": true,
+        "invest": null,
+        "new": false,
+        "parent": 2,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "1",
+              "",
+              "",
+              "",
+              "0",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": []
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 3911,
+        "slot": 10,
+        "stage": 1,
+        "start": 5,
+        "tested_first": true
+      },
+      {
+        "arm": "D",
+        "blank_effect": {
+          "early": false,
+          "end": {
+            "L": [
+              "00000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "1",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              5
+            ]
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "broken": true,
+        "count": [
+          0,
+          0
+        ],
+        "cut": [
+          5
+        ],
+        "early": false,
+        "energy": 0,
+        "follow": false,
+        "invest": null,
+        "new": true,
+        "parent": 2,
+        "post": 5,
+        "pre": 5,
+        "repair": true,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "00000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "1",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              5
+            ]
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 3911,
+        "slot": 11,
+        "stage": 1,
+        "start": 0,
+        "tested_first": true
+      },
+      {
+        "arm": "S",
+        "blank_effect": {
+          "Q": 0,
+          "already_delivered": 0,
+          "energy": 38,
+          "legal": false,
+          "step": 3
+        },
+        "broken": false,
+        "count": [
+          1,
+          0
+        ],
+        "cut": [
+          7
+        ],
+        "early": false,
+        "energy": 0,
+        "follow": false,
+        "invest": null,
+        "new": false,
+        "parent": 2,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "00000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "1",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              7
+            ]
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 3911,
+        "slot": 12,
+        "stage": 1,
+        "start": 5,
+        "tested_first": true
+      },
+      {
+        "arm": "D",
+        "blank_effect": {
+          "Q": 2,
+          "already_delivered": 37,
+          "energy": 2,
+          "legal": false,
+          "step": 12
+        },
+        "broken": true,
+        "count": [
+          0,
+          0
+        ],
+        "cut": [
+          6
+        ],
+        "early": false,
+        "energy": 0,
+        "follow": false,
+        "invest": "L",
+        "new": false,
+        "parent": 9,
+        "post": 0,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "Q": 2,
+          "already_delivered": 37,
+          "energy": 2,
+          "legal": false,
+          "step": 12
+        },
+        "rich": "R",
+        "same": false,
+        "score": 46,
+        "seed": 1427,
+        "slot": 13,
+        "stage": 2,
+        "start": 0,
+        "tested_first": false
+      },
+      {
+        "arm": "I",
+        "blank_effect": {
+          "Q": 0,
+          "already_delivered": 9,
+          "energy": 25,
+          "legal": false,
+          "step": 3
+        },
+        "broken": false,
+        "count": [
+          0,
+          1
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 1,
+        "follow": true,
+        "invest": "R",
+        "new": false,
+        "parent": 9,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "0000",
+              "",
+              "",
+              "11",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              5
+            ]
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "R",
+        "same": true,
+        "score": 54,
+        "seed": 1427,
+        "slot": 14,
+        "stage": 2,
+        "start": 5,
+        "tested_first": false
+      },
+      {
+        "arm": "S",
+        "blank_effect": {
+          "Q": 0,
+          "already_delivered": 9,
+          "energy": 25,
+          "legal": false,
+          "step": 3
+        },
+        "broken": false,
+        "count": [
+          0,
+          1
+        ],
+        "cut": [
+          3
+        ],
+        "early": false,
+        "energy": 1,
+        "follow": false,
+        "invest": "R",
+        "new": false,
+        "parent": 9,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "0000",
+              "0",
+              "",
+              "",
+              "0",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              3,
+              5
+            ]
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "R",
+        "same": true,
+        "score": 54,
+        "seed": 1427,
+        "slot": 15,
+        "stage": 2,
+        "start": 5,
+        "tested_first": false
+      },
+      {
+        "arm": "D",
+        "blank_effect": {
+          "early": true,
+          "end": {
+            "L": [
+              "0000",
+              "1",
+              "",
+              "",
+              "",
+              "0",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              4,
+              6
+            ]
+          },
+          "energy": 2,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "broken": true,
+        "count": [
+          0,
+          0
+        ],
+        "cut": [
+          6
+        ],
+        "early": true,
+        "energy": 2,
+        "follow": false,
+        "invest": "L",
+        "new": true,
+        "parent": 5,
+        "post": 5,
+        "pre": 5,
+        "repair": true,
+        "reset_orientation": {
+          "early": true,
+          "end": {
+            "L": [
+              "0000",
+              "1",
+              "",
+              "",
+              "",
+              "0",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              4,
+              6
+            ]
+          },
+          "energy": 2,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "rich": "L",
+        "same": true,
+        "score": 54,
+        "seed": 2689,
+        "slot": 16,
+        "stage": 2,
+        "start": 0,
+        "tested_first": false
+      },
+      {
+        "arm": "I",
+        "blank_effect": {
+          "Q": 0,
+          "already_delivered": 0,
+          "energy": 38,
+          "legal": false,
+          "step": 3
+        },
+        "broken": false,
+        "count": [
+          1,
+          0
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 1,
+        "follow": true,
+        "invest": null,
+        "new": false,
+        "parent": 5,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "00000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "1",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              4
+            ]
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 2689,
+        "slot": 17,
+        "stage": 2,
+        "start": 5,
+        "tested_first": true
+      },
+      {
+        "arm": "S",
+        "blank_effect": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "1",
+              "",
+              "",
+              "",
+              "0",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              4,
+              6
+            ]
+          },
+          "energy": 5,
+          "legal": true,
+          "score": 45,
+          "used": true
+        },
+        "broken": true,
+        "count": [
+          0,
+          0
+        ],
+        "cut": [
+          6
+        ],
+        "early": false,
+        "energy": 5,
+        "follow": false,
+        "invest": null,
+        "new": true,
+        "parent": 5,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "1",
+              "",
+              "",
+              "",
+              "0",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              4,
+              6
+            ]
+          },
+          "energy": 5,
+          "legal": true,
+          "score": 45,
+          "used": true
+        },
+        "rich": "L",
+        "same": false,
+        "score": 45,
+        "seed": 2689,
+        "slot": 18,
+        "stage": 2,
+        "start": 0,
+        "tested_first": true
+      },
+      {
+        "arm": "D",
+        "blank_effect": {
+          "Q": 5,
+          "already_delivered": 45,
+          "energy": 1,
+          "legal": false,
+          "step": 10
+        },
+        "broken": true,
+        "count": [
+          0,
+          0
+        ],
+        "cut": [
+          6
+        ],
+        "early": false,
+        "energy": 0,
+        "follow": false,
+        "invest": null,
+        "new": true,
+        "parent": 11,
+        "post": 5,
+        "pre": 5,
+        "repair": true,
+        "reset_orientation": {
+          "Q": 5,
+          "already_delivered": 45,
+          "energy": 1,
+          "legal": false,
+          "step": 10
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 3911,
+        "slot": 19,
+        "stage": 2,
+        "start": 0,
+        "tested_first": true
+      },
+      {
+        "arm": "I",
+        "blank_effect": {
+          "Q": 0,
+          "already_delivered": 0,
+          "energy": 38,
+          "legal": false,
+          "step": 3
+        },
+        "broken": false,
+        "count": [
+          1,
+          0
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 0,
+        "follow": true,
+        "invest": null,
+        "new": false,
+        "parent": 11,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "00000",
+              "",
+              "",
+              "",
+              "0",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              5
+            ]
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 3911,
+        "slot": 20,
+        "stage": 2,
+        "start": 5,
+        "tested_first": true
+      },
+      {
+        "arm": "S",
+        "blank_effect": {
+          "Q": 0,
+          "already_delivered": 0,
+          "energy": 38,
+          "legal": false,
+          "step": 3
+        },
+        "broken": false,
+        "count": [
+          1,
+          0
+        ],
+        "cut": [
+          3
+        ],
+        "early": false,
+        "energy": 0,
+        "follow": false,
+        "invest": null,
+        "new": false,
+        "parent": 11,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "00000",
+              "",
+              "",
+              "",
+              "0",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              3,
+              5
+            ]
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 3911,
+        "slot": 21,
+        "stage": 2,
+        "start": 5,
+        "tested_first": true
+      },
+      {
+        "arm": "D",
+        "blank_effect": {
+          "Q": 5,
+          "already_delivered": 18,
+          "energy": 5,
+          "legal": false,
+          "step": 6
+        },
+        "broken": false,
+        "count": [
+          2,
+          2
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 1,
+        "follow": false,
+        "invest": null,
+        "new": false,
+        "parent": 13,
+        "post": 1,
+        "pre": 0,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "0",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "000",
+              "0",
+              "0",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              5,
+              6
+            ]
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "R",
+        "same": false,
+        "score": 54,
+        "seed": 1427,
+        "slot": 22,
+        "stage": 3,
+        "start": 0,
+        "tested_first": true
+      },
+      {
+        "arm": "S",
+        "blank_effect": {
+          "Q": 5,
+          "already_delivered": 18,
+          "energy": 5,
+          "legal": false,
+          "step": 6
+        },
+        "broken": false,
+        "count": [
+          2,
+          2
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 1,
+        "follow": false,
+        "invest": null,
+        "new": false,
+        "parent": 13,
+        "post": 1,
+        "pre": 0,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "0",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "000",
+              "0",
+              "0",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              5,
+              6
+            ]
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "R",
+        "same": false,
+        "score": 54,
+        "seed": 1427,
+        "slot": 23,
+        "stage": 3,
+        "start": 0,
+        "tested_first": true
+      },
+      {
+        "arm": "I",
+        "blank_effect": {
+          "Q": 5,
+          "already_delivered": 18,
+          "energy": 5,
+          "legal": false,
+          "step": 6
+        },
+        "broken": false,
+        "count": [
+          2,
+          2
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 1,
+        "follow": false,
+        "invest": null,
+        "new": false,
+        "parent": 13,
+        "post": 1,
+        "pre": 0,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "0",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "000",
+              "0",
+              "0",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              5,
+              6
+            ]
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "R",
+        "same": false,
+        "score": 54,
+        "seed": 1427,
+        "slot": 24,
+        "stage": 3,
+        "start": 0,
+        "tested_first": true
+      },
+      {
+        "arm": "D",
+        "blank_effect": {
+          "Q": 5,
+          "already_delivered": 45,
+          "energy": 4,
+          "legal": false,
+          "step": 9
+        },
+        "broken": true,
+        "count": [
+          0,
+          0
+        ],
+        "cut": [
+          1,
+          5
+        ],
+        "early": true,
+        "energy": 3,
+        "follow": false,
+        "invest": "L",
+        "new": true,
+        "parent": 16,
+        "post": 5,
+        "pre": 5,
+        "repair": true,
+        "reset_orientation": {
+          "Q": 5,
+          "already_delivered": 45,
+          "energy": 4,
+          "legal": false,
+          "step": 9
+        },
+        "rich": "L",
+        "same": true,
+        "score": 54,
+        "seed": 2689,
+        "slot": 25,
+        "stage": 3,
+        "start": 0,
+        "tested_first": false
+      },
+      {
+        "arm": "S",
+        "blank_effect": {
+          "Q": 0,
+          "already_delivered": 0,
+          "energy": 38,
+          "legal": false,
+          "step": 3
+        },
+        "broken": false,
+        "count": [
+          2,
+          0
+        ],
+        "cut": [
+          2,
+          3
+        ],
+        "early": false,
+        "energy": 0,
+        "follow": false,
+        "invest": null,
+        "new": false,
+        "parent": 16,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "00001",
+              "",
+              "",
+              "",
+              "",
+              "1",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              2,
+              3,
+              4,
+              6
+            ]
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 2689,
+        "slot": 26,
+        "stage": 3,
+        "start": 5,
+        "tested_first": true
+      },
+      {
+        "arm": "I",
+        "blank_effect": {
+          "Q": 0,
+          "already_delivered": 0,
+          "energy": 38,
+          "legal": false,
+          "step": 3
+        },
+        "broken": false,
+        "count": [
+          2,
+          0
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 0,
+        "follow": true,
+        "invest": null,
+        "new": false,
+        "parent": 16,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "00001",
+              "",
+              "",
+              "",
+              "",
+              "1",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              4,
+              6
+            ]
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 2689,
+        "slot": 27,
+        "stage": 3,
+        "start": 5,
+        "tested_first": true
+      },
+      {
+        "arm": "S",
+        "blank_effect": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "",
+              "00",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              4,
+              5,
+              6
+            ]
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "broken": true,
+        "count": [
+          0,
+          0
+        ],
+        "cut": [
+          4
+        ],
+        "early": false,
+        "energy": 0,
+        "follow": false,
+        "invest": null,
+        "new": true,
+        "parent": 19,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "",
+              "00",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              4,
+              5,
+              6
+            ]
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 3911,
+        "slot": 28,
+        "stage": 3,
+        "start": 0,
+        "tested_first": true
+      },
+      {
+        "arm": "D",
+        "blank_effect": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "",
+              "00",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              4,
+              5,
+              6
+            ]
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "broken": true,
+        "count": [
+          0,
+          0
+        ],
+        "cut": [
+          4
+        ],
+        "early": false,
+        "energy": 0,
+        "follow": false,
+        "invest": null,
+        "new": true,
+        "parent": 19,
+        "post": 5,
+        "pre": 5,
+        "repair": true,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "",
+              "00",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              4,
+              5,
+              6
+            ]
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 3911,
+        "slot": 29,
+        "stage": 3,
+        "start": 0,
+        "tested_first": true
+      },
+      {
+        "arm": "I",
+        "blank_effect": {
+          "Q": 5,
+          "already_delivered": 18,
+          "energy": 9,
+          "legal": false,
+          "step": 6
+        },
+        "broken": false,
+        "count": [
+          1,
+          0
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 1,
+        "follow": true,
+        "invest": null,
+        "new": false,
+        "parent": 19,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "0",
+              "",
+              "0",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              5,
+              6
+            ]
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 3911,
+        "slot": 30,
+        "stage": 3,
+        "start": 5,
+        "tested_first": true
+      },
+      {
+        "arm": "Z",
+        "blank_effect": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "0",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              1,
+              4,
+              5,
+              6
+            ]
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "broken": false,
+        "count": [
+          0,
+          0
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 0,
+        "follow": false,
+        "invest": null,
+        "new": true,
+        "parent": 25,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "0",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              1,
+              4,
+              5,
+              6
+            ]
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 2689,
+        "slot": 31,
+        "stage": 4,
+        "start": 0,
+        "tested_first": true
+      },
+      {
+        "arm": "W",
+        "blank_effect": {
+          "early": false,
+          "end": {
+            "L": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "0000",
+              "",
+              "0",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              1,
+              4,
+              5,
+              6
+            ]
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "broken": false,
+        "count": [
+          2,
+          0
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 0,
+        "follow": false,
+        "invest": null,
+        "new": false,
+        "parent": 25,
+        "post": 3,
+        "pre": 0,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "1",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "0000",
+              "",
+              "0",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              1,
+              4,
+              5,
+              6
+            ]
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "R",
+        "same": false,
+        "score": 54,
+        "seed": 2689,
+        "slot": 32,
+        "stage": 4,
+        "start": 0,
+        "tested_first": true
+      },
+      {
+        "arm": "F",
+        "blank_effect": {
+          "Q": 0,
+          "already_delivered": 0,
+          "energy": 38,
+          "legal": false,
+          "step": 3
+        },
+        "broken": false,
+        "count": [
+          2,
+          0
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 1,
+        "follow": true,
+        "invest": null,
+        "new": false,
+        "parent": 25,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "0",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              1,
+              4,
+              5,
+              6
+            ]
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 2689,
+        "slot": 33,
+        "stage": 4,
+        "start": 5,
+        "tested_first": true
+      },
+      {
+        "arm": "F",
+        "blank_effect": {
+          "Q": 0,
+          "already_delivered": 0,
+          "energy": 41,
+          "legal": false,
+          "step": 2
+        },
+        "broken": false,
+        "count": [
+          2,
+          0
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 3,
+        "follow": true,
+        "invest": "L",
+        "new": false,
+        "parent": 29,
+        "post": 5,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "1",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              4,
+              5,
+              6
+            ]
+          },
+          "energy": 3,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "L",
+        "same": true,
+        "score": 54,
+        "seed": 3911,
+        "slot": 34,
+        "stage": 4,
+        "start": 5,
+        "tested_first": false
+      },
+      {
+        "arm": "W",
+        "blank_effect": {
+          "Q": 0,
+          "already_delivered": 0,
+          "energy": 41,
+          "legal": false,
+          "step": 2
+        },
+        "broken": false,
+        "count": [
+          2,
+          0
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 0,
+        "follow": false,
+        "invest": "L",
+        "new": false,
+        "parent": 29,
+        "post": 0,
+        "pre": 0,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "1",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "0000",
+              "",
+              "1",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              4,
+              5,
+              6
+            ]
+          },
+          "energy": 0,
+          "legal": true,
+          "score": 46,
+          "used": false
+        },
+        "rich": "R",
+        "same": false,
+        "score": 46,
+        "seed": 3911,
+        "slot": 35,
+        "stage": 4,
+        "start": 0,
+        "tested_first": false
+      },
+      {
+        "arm": "Z",
+        "blank_effect": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "1",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "0000",
+              "",
+              "1",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              4,
+              5,
+              6
+            ]
+          },
+          "energy": 5,
+          "legal": true,
+          "score": 37,
+          "used": false
+        },
+        "broken": false,
+        "count": [
+          0,
+          0
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 5,
+        "follow": false,
+        "invest": "R",
+        "new": false,
+        "parent": 29,
+        "post": 0,
+        "pre": 5,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "1",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "0000",
+              "",
+              "1",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              4,
+              5,
+              6
+            ]
+          },
+          "energy": 5,
+          "legal": true,
+          "score": 37,
+          "used": false
+        },
+        "rich": "L",
+        "same": false,
+        "score": 37,
+        "seed": 3911,
+        "slot": 36,
+        "stage": 4,
+        "start": 0,
+        "tested_first": false
+      },
+      {
+        "arm": "F",
+        "blank_effect": {
+          "Q": 0,
+          "already_delivered": 0,
+          "energy": 38,
+          "legal": false,
+          "step": 3
+        },
+        "broken": false,
+        "count": [
+          2,
+          3
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 1,
+        "follow": false,
+        "invest": null,
+        "new": false,
+        "parent": 22,
+        "post": 1,
+        "pre": 1,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "0",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "0000",
+              "0",
+              "",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              5,
+              6
+            ]
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "R",
+        "same": false,
+        "score": 54,
+        "seed": 1427,
+        "slot": 37,
+        "stage": 4,
+        "start": 1,
+        "tested_first": true
+      },
+      {
+        "arm": "W",
+        "blank_effect": {
+          "Q": 0,
+          "already_delivered": 0,
+          "energy": 38,
+          "legal": false,
+          "step": 3
+        },
+        "broken": false,
+        "count": [
+          2,
+          3
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 1,
+        "follow": false,
+        "invest": null,
+        "new": false,
+        "parent": 22,
+        "post": 2,
+        "pre": 3,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "0000",
+              "",
+              "00",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "000",
+              "0",
+              "0",
+              "0",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              5,
+              6
+            ]
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": false
+        },
+        "rich": "L",
+        "same": false,
+        "score": 54,
+        "seed": 1427,
+        "slot": 38,
+        "stage": 4,
+        "start": 3,
+        "tested_first": true
+      },
+      {
+        "arm": "Z",
+        "blank_effect": {
+          "early": false,
+          "end": {
+            "L": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "00000",
+              "",
+              "",
+              "",
+              "0",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              5,
+              6
+            ]
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "broken": false,
+        "count": [
+          0,
+          0
+        ],
+        "cut": [],
+        "early": false,
+        "energy": 1,
+        "follow": false,
+        "invest": null,
+        "new": true,
+        "parent": 22,
+        "post": 5,
+        "pre": 1,
+        "repair": false,
+        "reset_orientation": {
+          "early": false,
+          "end": {
+            "L": [
+              "000000",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "R": [
+              "00000",
+              "",
+              "",
+              "",
+              "0",
+              "",
+              "",
+              ""
+            ],
+            "off": [
+              5,
+              6
+            ]
+          },
+          "energy": 1,
+          "legal": true,
+          "score": 54,
+          "used": true
+        },
+        "rich": "R",
+        "same": false,
+        "score": 54,
+        "seed": 1427,
+        "slot": 39,
+        "stage": 4,
+        "start": 0,
+        "tested_first": true
+      }
+    ]
+  },
+  "11": {
+    "rows": [
+      {
+        "arm": "A",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": false,
+        "overlap": null,
+        "parent": null,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 1,
+        "repair": false,
+        "resent": false,
+        "route": "ABC",
+        "seed": 103,
+        "seen": 5,
+        "slot": 1,
+        "stage": 0,
+        "start": 1,
+        "swap_errors": 2,
+        "tested": [
+          "p",
+          "q"
+        ],
+        "used": {
+          "e": 2,
+          "f": 1,
+          "i": 0
+        }
+      },
+      {
+        "arm": "A",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": false,
+        "overlap": null,
+        "parent": null,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 1,
+        "repair": false,
+        "resent": false,
+        "route": "BAC",
+        "seed": 229,
+        "seen": 5,
+        "slot": 2,
+        "stage": 0,
+        "start": 1,
+        "swap_errors": 2,
+        "tested": [
+          "p",
+          "q"
+        ],
+        "used": {
+          "b": 1,
+          "j": 2,
+          "m": 0
+        }
+      },
+      {
+        "arm": "A",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": false,
+        "overlap": null,
+        "parent": null,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 1,
+        "repair": false,
+        "resent": false,
+        "route": "CAB",
+        "seed": 47,
+        "seen": 5,
+        "slot": 3,
+        "stage": 0,
+        "start": 1,
+        "swap_errors": 2,
+        "tested": [
+          "p",
+          "q"
+        ],
+        "used": {
+          "b": 1,
+          "c": 0,
+          "k": 2
+        }
+      },
+      {
+        "arm": "S",
+        "broken": false,
+        "extra_discards": 3,
+        "hidden_alternative": true,
+        "overlap": "i",
+        "parent": 1,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "ABC",
+        "seed": 103,
+        "seen": 5,
+        "slot": 4,
+        "stage": 1,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "r",
+          "s"
+        ],
+        "used": {
+          "a": 1,
+          "c": 2,
+          "h": 0
+        }
+      },
+      {
+        "arm": "D",
+        "broken": true,
+        "extra_discards": 3,
+        "hidden_alternative": true,
+        "overlap": "b",
+        "parent": 3,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": true,
+        "resent": false,
+        "route": "CAB",
+        "seed": 47,
+        "seen": 5,
+        "slot": 5,
+        "stage": 1,
+        "start": 3,
+        "swap_errors": 2,
+        "tested": [
+          "r",
+          "s"
+        ],
+        "used": {
+          "a": 2,
+          "l": 0,
+          "m": 1
+        }
+      },
+      {
+        "arm": "I",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": true,
+        "overlap": "i",
+        "parent": 1,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "ABC",
+        "seed": 103,
+        "seen": 5,
+        "slot": 6,
+        "stage": 1,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "r",
+          "s"
+        ],
+        "used": {
+          "a": 1,
+          "c": 2,
+          "h": 0
+        }
+      },
+      {
+        "arm": "I",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": true,
+        "overlap": "b",
+        "parent": 3,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "CAB",
+        "seed": 47,
+        "seen": 5,
+        "slot": 7,
+        "stage": 1,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "r",
+          "s"
+        ],
+        "used": {
+          "a": 2,
+          "l": 0,
+          "m": 1
+        }
+      },
+      {
+        "arm": "S",
+        "broken": false,
+        "extra_discards": 3,
+        "hidden_alternative": true,
+        "overlap": "b",
+        "parent": 3,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "CAB",
+        "seed": 47,
+        "seen": 5,
+        "slot": 8,
+        "stage": 1,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "r",
+          "s"
+        ],
+        "used": {
+          "a": 2,
+          "l": 0,
+          "m": 1
+        }
+      },
+      {
+        "arm": "I",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": true,
+        "overlap": "b",
+        "parent": 2,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "BAC",
+        "seed": 229,
+        "seen": 5,
+        "slot": 9,
+        "stage": 1,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "r",
+          "s"
+        ],
+        "used": {
+          "a": 0,
+          "l": 1,
+          "n": 2
+        }
+      },
+      {
+        "arm": "D",
+        "broken": true,
+        "extra_discards": 3,
+        "hidden_alternative": true,
+        "overlap": "b",
+        "parent": 2,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": true,
+        "resent": false,
+        "route": "BAC",
+        "seed": 229,
+        "seen": 5,
+        "slot": 10,
+        "stage": 1,
+        "start": 3,
+        "swap_errors": 2,
+        "tested": [
+          "r",
+          "s"
+        ],
+        "used": {
+          "a": 0,
+          "l": 1,
+          "n": 2
+        }
+      },
+      {
+        "arm": "D",
+        "broken": true,
+        "extra_discards": 3,
+        "hidden_alternative": true,
+        "overlap": "i",
+        "parent": 1,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": true,
+        "resent": false,
+        "route": "ABC",
+        "seed": 103,
+        "seen": 5,
+        "slot": 11,
+        "stage": 1,
+        "start": 3,
+        "swap_errors": 2,
+        "tested": [
+          "r",
+          "s"
+        ],
+        "used": {
+          "a": 1,
+          "c": 2,
+          "h": 0
+        }
+      },
+      {
+        "arm": "S",
+        "broken": false,
+        "extra_discards": 3,
+        "hidden_alternative": true,
+        "overlap": "b",
+        "parent": 2,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "BAC",
+        "seed": 229,
+        "seen": 5,
+        "slot": 12,
+        "stage": 1,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "r",
+          "s"
+        ],
+        "used": {
+          "a": 0,
+          "l": 1,
+          "n": 2
+        }
+      },
+      {
+        "arm": "D",
+        "broken": true,
+        "extra_discards": 3,
+        "hidden_alternative": true,
+        "overlap": "a",
+        "parent": 5,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": true,
+        "resent": false,
+        "route": "CAB",
+        "seed": 47,
+        "seen": 5,
+        "slot": 13,
+        "stage": 2,
+        "start": 3,
+        "swap_errors": 2,
+        "tested": [
+          "t",
+          "u"
+        ],
+        "used": {
+          "d": 1,
+          "n": 0,
+          "o": 2
+        }
+      },
+      {
+        "arm": "D",
+        "broken": true,
+        "extra_discards": 3,
+        "hidden_alternative": true,
+        "overlap": "a",
+        "parent": 11,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": true,
+        "resent": false,
+        "route": "ABC",
+        "seed": 103,
+        "seen": 5,
+        "slot": 14,
+        "stage": 2,
+        "start": 3,
+        "swap_errors": 2,
+        "tested": [
+          "t",
+          "u"
+        ],
+        "used": {
+          "g": 1,
+          "j": 2,
+          "k": 0
+        }
+      },
+      {
+        "arm": "S",
+        "broken": false,
+        "extra_discards": 3,
+        "hidden_alternative": true,
+        "overlap": "a",
+        "parent": 10,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "BAC",
+        "seed": 229,
+        "seen": 5,
+        "slot": 15,
+        "stage": 2,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "t",
+          "u"
+        ],
+        "used": {
+          "c": 2,
+          "f": 1,
+          "h": 0
+        }
+      },
+      {
+        "arm": "S",
+        "broken": false,
+        "extra_discards": 3,
+        "hidden_alternative": true,
+        "overlap": "a",
+        "parent": 11,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "ABC",
+        "seed": 103,
+        "seen": 5,
+        "slot": 16,
+        "stage": 2,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "t",
+          "u"
+        ],
+        "used": {
+          "g": 1,
+          "j": 2,
+          "k": 0
+        }
+      },
+      {
+        "arm": "D",
+        "broken": true,
+        "extra_discards": 3,
+        "hidden_alternative": true,
+        "overlap": "a",
+        "parent": 10,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": true,
+        "resent": false,
+        "route": "BAC",
+        "seed": 229,
+        "seen": 5,
+        "slot": 17,
+        "stage": 2,
+        "start": 3,
+        "swap_errors": 2,
+        "tested": [
+          "t",
+          "u"
+        ],
+        "used": {
+          "c": 2,
+          "f": 1,
+          "h": 0
+        }
+      },
+      {
+        "arm": "S",
+        "broken": false,
+        "extra_discards": 3,
+        "hidden_alternative": true,
+        "overlap": "a",
+        "parent": 5,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "CAB",
+        "seed": 47,
+        "seen": 5,
+        "slot": 18,
+        "stage": 2,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "t",
+          "v"
+        ],
+        "used": {
+          "d": 1,
+          "n": 0,
+          "o": 2
+        }
+      },
+      {
+        "arm": "I",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": true,
+        "overlap": "a",
+        "parent": 5,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "CAB",
+        "seed": 47,
+        "seen": 5,
+        "slot": 19,
+        "stage": 2,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "t",
+          "u"
+        ],
+        "used": {
+          "d": 1,
+          "n": 0,
+          "o": 2
+        }
+      },
+      {
+        "arm": "I",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": true,
+        "overlap": "a",
+        "parent": 11,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "ABC",
+        "seed": 103,
+        "seen": 5,
+        "slot": 20,
+        "stage": 2,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "t",
+          "u"
+        ],
+        "used": {
+          "g": 1,
+          "j": 2,
+          "k": 0
+        }
+      },
+      {
+        "arm": "I",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": true,
+        "overlap": "a",
+        "parent": 10,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "BAC",
+        "seed": 229,
+        "seen": 5,
+        "slot": 21,
+        "stage": 2,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "t",
+          "u"
+        ],
+        "used": {
+          "c": 2,
+          "f": 1,
+          "h": 0
+        }
+      },
+      {
+        "arm": "D",
+        "broken": true,
+        "extra_discards": 3,
+        "hidden_alternative": true,
+        "overlap": "c",
+        "parent": 17,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": true,
+        "resent": false,
+        "route": "BAC",
+        "seed": 229,
+        "seen": 5,
+        "slot": 22,
+        "stage": 3,
+        "start": 3,
+        "swap_errors": 2,
+        "tested": [
+          "v",
+          "w"
+        ],
+        "used": {
+          "e": 2,
+          "k": 0,
+          "o": 1
+        }
+      },
+      {
+        "arm": "S",
+        "broken": false,
+        "extra_discards": 3,
+        "hidden_alternative": true,
+        "overlap": "c",
+        "parent": 17,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "BAC",
+        "seed": 229,
+        "seen": 6,
+        "slot": 23,
+        "stage": 3,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "v",
+          "x"
+        ],
+        "used": {
+          "e": 2,
+          "k": 0,
+          "o": 1
+        }
+      },
+      {
+        "arm": "I",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": true,
+        "overlap": "j",
+        "parent": 14,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "ABC",
+        "seed": 103,
+        "seen": 5,
+        "slot": 24,
+        "stage": 3,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "v",
+          "w"
+        ],
+        "used": {
+          "b": 0,
+          "d": 1,
+          "m": 2
+        }
+      },
+      {
+        "arm": "I",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": true,
+        "overlap": "c",
+        "parent": 17,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "BAC",
+        "seed": 229,
+        "seen": 5,
+        "slot": 25,
+        "stage": 3,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "v",
+          "w"
+        ],
+        "used": {
+          "e": 2,
+          "k": 0,
+          "o": 1
+        }
+      },
+      {
+        "arm": "I",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": true,
+        "overlap": "n",
+        "parent": 13,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "CAB",
+        "seed": 47,
+        "seen": 5,
+        "slot": 26,
+        "stage": 3,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "v",
+          "w"
+        ],
+        "used": {
+          "e": 1,
+          "f": 2,
+          "j": 0
+        }
+      },
+      {
+        "arm": "S",
+        "broken": false,
+        "extra_discards": 3,
+        "hidden_alternative": true,
+        "overlap": "n",
+        "parent": 13,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "CAB",
+        "seed": 47,
+        "seen": 5,
+        "slot": 27,
+        "stage": 3,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "v",
+          "w"
+        ],
+        "used": {
+          "e": 1,
+          "f": 2,
+          "j": 0
+        }
+      },
+      {
+        "arm": "D",
+        "broken": true,
+        "extra_discards": 3,
+        "hidden_alternative": true,
+        "overlap": "j",
+        "parent": 14,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": true,
+        "resent": false,
+        "route": "ABC",
+        "seed": 103,
+        "seen": 5,
+        "slot": 28,
+        "stage": 3,
+        "start": 3,
+        "swap_errors": 2,
+        "tested": [
+          "v",
+          "w"
+        ],
+        "used": {
+          "b": 0,
+          "d": 1,
+          "m": 2
+        }
+      },
+      {
+        "arm": "D",
+        "broken": true,
+        "extra_discards": 3,
+        "hidden_alternative": true,
+        "overlap": "n",
+        "parent": 13,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": true,
+        "resent": false,
+        "route": "CAB",
+        "seed": 47,
+        "seen": 5,
+        "slot": 29,
+        "stage": 3,
+        "start": 3,
+        "swap_errors": 2,
+        "tested": [
+          "v",
+          "w"
+        ],
+        "used": {
+          "e": 1,
+          "f": 2,
+          "j": 0
+        }
+      },
+      {
+        "arm": "S",
+        "broken": false,
+        "extra_discards": 3,
+        "hidden_alternative": true,
+        "overlap": "j",
+        "parent": 14,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "ABC",
+        "seed": 103,
+        "seen": 5,
+        "slot": 30,
+        "stage": 3,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "v",
+          "w"
+        ],
+        "used": {
+          "b": 0,
+          "d": 1,
+          "m": 2
+        }
+      },
+      {
+        "arm": "W",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": true,
+        "overlap": "e",
+        "parent": 29,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "ACB",
+        "seed": 47,
+        "seen": 5,
+        "slot": 31,
+        "stage": 4,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "x",
+          "y"
+        ],
+        "used": {
+          "g": 1,
+          "h": 0,
+          "i": 2
+        }
+      },
+      {
+        "arm": "F",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": true,
+        "overlap": "e",
+        "parent": 29,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "CAB",
+        "seed": 47,
+        "seen": 5,
+        "slot": 32,
+        "stage": 4,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "x",
+          "y"
+        ],
+        "used": {
+          "g": 0,
+          "h": 1,
+          "i": 2
+        }
+      },
+      {
+        "arm": "F",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": true,
+        "overlap": "b",
+        "parent": 28,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "ABC",
+        "seed": 103,
+        "seen": 5,
+        "slot": 33,
+        "stage": 4,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "x",
+          "y"
+        ],
+        "used": {
+          "l": 1,
+          "n": 0,
+          "o": 2
+        }
+      },
+      {
+        "arm": "W",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": true,
+        "overlap": "o",
+        "parent": 22,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "ABC",
+        "seed": 229,
+        "seen": 5,
+        "slot": 34,
+        "stage": 4,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "x",
+          "y"
+        ],
+        "used": {
+          "d": 2,
+          "g": 0,
+          "i": 1
+        }
+      },
+      {
+        "arm": "Z",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": false,
+        "overlap": "o",
+        "parent": 22,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": true,
+        "route": "BAC",
+        "seed": 229,
+        "seen": 5,
+        "slot": 35,
+        "stage": 4,
+        "start": 1,
+        "swap_errors": 2,
+        "tested": [
+          "q",
+          "s"
+        ],
+        "used": {
+          "d": 2,
+          "g": 1,
+          "i": 0,
+          "o": 1
+        }
+      },
+      {
+        "arm": "Z",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": false,
+        "overlap": "e",
+        "parent": 29,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": true,
+        "route": "CAB",
+        "seed": 47,
+        "seen": 5,
+        "slot": 36,
+        "stage": 4,
+        "start": 1,
+        "swap_errors": 2,
+        "tested": [
+          "q",
+          "s"
+        ],
+        "used": {
+          "e": 1,
+          "g": 0,
+          "h": 1,
+          "i": 2
+        }
+      },
+      {
+        "arm": "Z",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": false,
+        "overlap": "b",
+        "parent": 28,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": true,
+        "route": "ABC",
+        "seed": 103,
+        "seen": 5,
+        "slot": 37,
+        "stage": 4,
+        "start": 1,
+        "swap_errors": 2,
+        "tested": [
+          "p",
+          "r"
+        ],
+        "used": {
+          "b": 0,
+          "l": 1,
+          "n": 0,
+          "o": 2
+        }
+      },
+      {
+        "arm": "F",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": true,
+        "overlap": "o",
+        "parent": 22,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "BAC",
+        "seed": 229,
+        "seen": 5,
+        "slot": 38,
+        "stage": 4,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "x",
+          "y"
+        ],
+        "used": {
+          "d": 2,
+          "g": 1,
+          "i": 0
+        }
+      },
+      {
+        "arm": "W",
+        "broken": false,
+        "extra_discards": 0,
+        "hidden_alternative": true,
+        "overlap": "b",
+        "parent": 28,
+        "possible_with_unknown_input": 6,
+        "post": 6,
+        "pre": 6,
+        "repair": false,
+        "resent": false,
+        "route": "BAC",
+        "seed": 103,
+        "seen": 5,
+        "slot": 39,
+        "stage": 4,
+        "start": 6,
+        "swap_errors": 2,
+        "tested": [
+          "x",
+          "y"
+        ],
+        "used": {
+          "l": 0,
+          "n": 1,
+          "o": 2
+        }
+      }
+    ]
+  }
+}
