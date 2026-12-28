@@ -1,0 +1,1765 @@
+{
+  "pairs": [
+    {
+      "ids": [
+        "D1.01",
+        "D1.05"
+      ],
+      "facts": [
+        "once",
+        "repeat"
+      ],
+      "same_transcripts": [
+        "single",
+        "twin",
+        "label",
+        "same",
+        "tagged",
+        "removed"
+      ],
+      "lookup_reasons": [
+        "once",
+        "repeat"
+      ],
+      "initial": [
+        [
+          0,
+          4966,
+          3
+        ]
+      ],
+      "actions": [
+        [
+          [
+            4966,
+            3,
+            false
+          ],
+          [
+            4966,
+            3,
+            true
+          ],
+          [
+            4967,
+            54,
+            true
+          ],
+          [
+            4966,
+            3,
+            false
+          ],
+          [
+            4966,
+            3,
+            true
+          ]
+        ],
+        [
+          [
+            4966,
+            3,
+            false
+          ],
+          [
+            4966,
+            3,
+            true
+          ],
+          [
+            4967,
+            54,
+            true
+          ],
+          [
+            4966,
+            3,
+            true
+          ],
+          [
+            4966,
+            3,
+            true
+          ]
+        ]
+      ],
+      "matched_view": {
+        "result": {
+          "basis": "none",
+          "decision": "unknown",
+          "possible": [
+            "mismatch",
+            "once",
+            "repeat",
+            "zero"
+          ],
+          "reason": "ambiguous",
+          "worlds": 81
+        },
+        "start": {
+          "method": "removed",
+          "model": "bounded",
+          "query": {
+            "expected": 3,
+            "job": 4966,
+            "scope": [
+              9255,
+              5856,
+              1,
+              4
+            ]
+          }
+        },
+        "turns": [
+          {
+            "reply": {
+              "after": "ok",
+              "at": 0,
+              "before": "ok",
+              "data": {
+                "A": {
+                  "badge": "feed",
+                  "closed": [
+                    [
+                      1,
+                      null
+                    ],
+                    [
+                      2,
+                      3
+                    ],
+                    [
+                      3,
+                      null
+                    ],
+                    [
+                      4,
+                      null
+                    ]
+                  ],
+                  "job": 4966,
+                  "scope": [
+                    9255,
+                    5856,
+                    1,
+                    4
+                  ]
+                }
+              }
+            },
+            "request": {
+              "at": 0,
+              "read": [
+                "A"
+              ]
+            }
+          }
+        ]
+      },
+      "distinct_lookups": [
+        {
+          "result": {
+            "basis": "conditional",
+            "decision": "use",
+            "possible": [
+              "once"
+            ],
+            "reason": "once",
+            "worlds": 1
+          },
+          "start": {
+            "method": "lookup",
+            "model": "bounded",
+            "query": {
+              "expected": 3,
+              "job": 4966,
+              "scope": [
+                9255,
+                5856,
+                1,
+                4
+              ]
+            }
+          },
+          "turns": [
+            {
+              "reply": {
+                "after": "ok",
+                "at": 0,
+                "before": "ok",
+                "data": {
+                  "A": {
+                    "badge": "feed",
+                    "closed": [
+                      [
+                        1,
+                        null
+                      ],
+                      [
+                        2,
+                        3
+                      ],
+                      [
+                        3,
+                        null
+                      ],
+                      [
+                        4,
+                        null
+                      ]
+                    ],
+                    "job": 4966,
+                    "scope": [
+                      9255,
+                      5856,
+                      1,
+                      4
+                    ]
+                  },
+                  "I": {
+                    "badge": "commit",
+                    "closed": [
+                      [
+                        1,
+                        null
+                      ],
+                      [
+                        2,
+                        3
+                      ],
+                      [
+                        3,
+                        null
+                      ],
+                      [
+                        4,
+                        null
+                      ]
+                    ],
+                    "job": 4966,
+                    "scope": [
+                      9255,
+                      5856,
+                      1,
+                      4
+                    ]
+                  }
+                }
+              },
+              "request": {
+                "at": 0,
+                "read": [
+                  "A",
+                  "I"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "result": {
+            "basis": "conditional",
+            "decision": "deny",
+            "possible": [
+              "repeat"
+            ],
+            "reason": "repeat",
+            "worlds": 1
+          },
+          "start": {
+            "method": "lookup",
+            "model": "bounded",
+            "query": {
+              "expected": 3,
+              "job": 4966,
+              "scope": [
+                9255,
+                5856,
+                1,
+                4
+              ]
+            }
+          },
+          "turns": [
+            {
+              "reply": {
+                "after": "ok",
+                "at": 0,
+                "before": "ok",
+                "data": {
+                  "A": {
+                    "badge": "feed",
+                    "closed": [
+                      [
+                        1,
+                        null
+                      ],
+                      [
+                        2,
+                        3
+                      ],
+                      [
+                        3,
+                        null
+                      ],
+                      [
+                        4,
+                        null
+                      ]
+                    ],
+                    "job": 4966,
+                    "scope": [
+                      9255,
+                      5856,
+                      1,
+                      4
+                    ]
+                  },
+                  "I": {
+                    "badge": "commit",
+                    "closed": [
+                      [
+                        1,
+                        null
+                      ],
+                      [
+                        2,
+                        3
+                      ],
+                      [
+                        3,
+                        null
+                      ],
+                      [
+                        4,
+                        3
+                      ]
+                    ],
+                    "job": 4966,
+                    "scope": [
+                      9255,
+                      5856,
+                      1,
+                      4
+                    ]
+                  }
+                }
+              },
+              "request": {
+                "at": 0,
+                "read": [
+                  "A",
+                  "I"
+                ]
+              }
+            },
+            {
+              "reply": {
+                "after": "ok",
+                "at": 1,
+                "before": "ok",
+                "data": {
+                  "J": {
+                    "badge": "state",
+                    "closed": [
+                      [
+                        1,
+                        null
+                      ],
+                      [
+                        2,
+                        3
+                      ],
+                      [
+                        3,
+                        null
+                      ],
+                      [
+                        4,
+                        3
+                      ]
+                    ],
+                    "job": 4966,
+                    "scope": [
+                      9255,
+                      5856,
+                      1,
+                      4
+                    ]
+                  }
+                }
+              },
+              "request": {
+                "at": 1,
+                "read": [
+                  "J"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ids": [
+        "D1.05",
+        "D1.07"
+      ],
+      "facts": [
+        "repeat",
+        "once"
+      ],
+      "same_transcripts": [
+        "cross",
+        "reread"
+      ],
+      "lookup_reasons": [
+        "repeat",
+        "once"
+      ],
+      "initial": [
+        [
+          0,
+          4966,
+          3
+        ]
+      ],
+      "actions": [
+        [
+          [
+            4966,
+            3,
+            false
+          ],
+          [
+            4966,
+            3,
+            true
+          ],
+          [
+            4967,
+            54,
+            true
+          ],
+          [
+            4966,
+            3,
+            true
+          ],
+          [
+            4966,
+            3,
+            true
+          ]
+        ],
+        [
+          [
+            4966,
+            3,
+            false
+          ],
+          [
+            4966,
+            3,
+            true
+          ],
+          [
+            4967,
+            54,
+            true
+          ],
+          [
+            4966,
+            3,
+            false
+          ],
+          [
+            4966,
+            3,
+            true
+          ]
+        ]
+      ],
+      "matched_view": {
+        "result": {
+          "basis": "none",
+          "decision": "unknown",
+          "possible": [
+            "once",
+            "repeat"
+          ],
+          "reason": "ambiguous",
+          "worlds": 2
+        },
+        "start": {
+          "method": "reread",
+          "model": "bounded",
+          "query": {
+            "expected": 3,
+            "job": 4966,
+            "scope": [
+              9255,
+              5856,
+              1,
+              4
+            ]
+          }
+        },
+        "turns": [
+          {
+            "reply": {
+              "after": "ok",
+              "at": 0,
+              "before": "ok",
+              "data": {
+                "A": {
+                  "badge": "feed",
+                  "closed": [
+                    [
+                      1,
+                      null
+                    ],
+                    [
+                      2,
+                      3
+                    ],
+                    [
+                      3,
+                      null
+                    ],
+                    [
+                      4,
+                      null
+                    ]
+                  ],
+                  "job": 4966,
+                  "scope": [
+                    9255,
+                    5856,
+                    1,
+                    4
+                  ]
+                },
+                "I": {
+                  "badge": "commit",
+                  "closed": [
+                    [
+                      1,
+                      null
+                    ],
+                    [
+                      2,
+                      3
+                    ],
+                    [
+                      3,
+                      null
+                    ],
+                    [
+                      4,
+                      3
+                    ]
+                  ],
+                  "job": 4966,
+                  "scope": [
+                    9255,
+                    5856,
+                    1,
+                    4
+                  ]
+                }
+              }
+            },
+            "request": {
+              "at": 0,
+              "read": [
+                "A",
+                "I"
+              ]
+            }
+          },
+          {
+            "reply": {
+              "after": "ok",
+              "at": 1,
+              "before": "ok",
+              "data": {
+                "I": {
+                  "badge": "commit",
+                  "closed": [
+                    [
+                      1,
+                      null
+                    ],
+                    [
+                      2,
+                      3
+                    ],
+                    [
+                      3,
+                      null
+                    ],
+                    [
+                      4,
+                      3
+                    ]
+                  ],
+                  "job": 4966,
+                  "scope": [
+                    9255,
+                    5856,
+                    1,
+                    4
+                  ]
+                }
+              }
+            },
+            "request": {
+              "at": 1,
+              "read": [
+                "I"
+              ]
+            }
+          }
+        ]
+      },
+      "distinct_lookups": [
+        {
+          "result": {
+            "basis": "conditional",
+            "decision": "deny",
+            "possible": [
+              "repeat"
+            ],
+            "reason": "repeat",
+            "worlds": 1
+          },
+          "start": {
+            "method": "lookup",
+            "model": "bounded",
+            "query": {
+              "expected": 3,
+              "job": 4966,
+              "scope": [
+                9255,
+                5856,
+                1,
+                4
+              ]
+            }
+          },
+          "turns": [
+            {
+              "reply": {
+                "after": "ok",
+                "at": 0,
+                "before": "ok",
+                "data": {
+                  "A": {
+                    "badge": "feed",
+                    "closed": [
+                      [
+                        1,
+                        null
+                      ],
+                      [
+                        2,
+                        3
+                      ],
+                      [
+                        3,
+                        null
+                      ],
+                      [
+                        4,
+                        null
+                      ]
+                    ],
+                    "job": 4966,
+                    "scope": [
+                      9255,
+                      5856,
+                      1,
+                      4
+                    ]
+                  },
+                  "I": {
+                    "badge": "commit",
+                    "closed": [
+                      [
+                        1,
+                        null
+                      ],
+                      [
+                        2,
+                        3
+                      ],
+                      [
+                        3,
+                        null
+                      ],
+                      [
+                        4,
+                        3
+                      ]
+                    ],
+                    "job": 4966,
+                    "scope": [
+                      9255,
+                      5856,
+                      1,
+                      4
+                    ]
+                  }
+                }
+              },
+              "request": {
+                "at": 0,
+                "read": [
+                  "A",
+                  "I"
+                ]
+              }
+            },
+            {
+              "reply": {
+                "after": "ok",
+                "at": 1,
+                "before": "ok",
+                "data": {
+                  "J": {
+                    "badge": "state",
+                    "closed": [
+                      [
+                        1,
+                        null
+                      ],
+                      [
+                        2,
+                        3
+                      ],
+                      [
+                        3,
+                        null
+                      ],
+                      [
+                        4,
+                        3
+                      ]
+                    ],
+                    "job": 4966,
+                    "scope": [
+                      9255,
+                      5856,
+                      1,
+                      4
+                    ]
+                  }
+                }
+              },
+              "request": {
+                "at": 1,
+                "read": [
+                  "J"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "result": {
+            "basis": "conditional",
+            "decision": "use",
+            "possible": [
+              "once"
+            ],
+            "reason": "once",
+            "worlds": 1
+          },
+          "start": {
+            "method": "lookup",
+            "model": "bounded",
+            "query": {
+              "expected": 3,
+              "job": 4966,
+              "scope": [
+                9255,
+                5856,
+                1,
+                4
+              ]
+            }
+          },
+          "turns": [
+            {
+              "reply": {
+                "after": "ok",
+                "at": 0,
+                "before": "ok",
+                "data": {
+                  "A": {
+                    "badge": "feed",
+                    "closed": [
+                      [
+                        1,
+                        null
+                      ],
+                      [
+                        2,
+                        3
+                      ],
+                      [
+                        3,
+                        null
+                      ],
+                      [
+                        4,
+                        null
+                      ]
+                    ],
+                    "job": 4966,
+                    "scope": [
+                      9255,
+                      5856,
+                      1,
+                      4
+                    ]
+                  },
+                  "I": {
+                    "badge": "commit",
+                    "closed": [
+                      [
+                        1,
+                        null
+                      ],
+                      [
+                        2,
+                        3
+                      ],
+                      [
+                        3,
+                        null
+                      ],
+                      [
+                        4,
+                        3
+                      ]
+                    ],
+                    "job": 4966,
+                    "scope": [
+                      9255,
+                      5856,
+                      1,
+                      4
+                    ]
+                  }
+                }
+              },
+              "request": {
+                "at": 0,
+                "read": [
+                  "A",
+                  "I"
+                ]
+              }
+            },
+            {
+              "reply": {
+                "after": "ok",
+                "at": 1,
+                "before": "ok",
+                "data": {
+                  "J": {
+                    "badge": "state",
+                    "closed": [
+                      [
+                        1,
+                        null
+                      ],
+                      [
+                        2,
+                        3
+                      ],
+                      [
+                        3,
+                        null
+                      ],
+                      [
+                        4,
+                        null
+                      ]
+                    ],
+                    "job": 4966,
+                    "scope": [
+                      9255,
+                      5856,
+                      1,
+                      4
+                    ]
+                  }
+                }
+              },
+              "request": {
+                "at": 1,
+                "read": [
+                  "J"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ids": [
+        "D1.27",
+        "D1.28"
+      ],
+      "facts": [
+        "once",
+        "repeat"
+      ],
+      "same_transcripts": [
+        "stop",
+        "single",
+        "twin",
+        "label",
+        "same",
+        "tagged",
+        "removed",
+        "cross",
+        "reread",
+        "lookup",
+        "full"
+      ],
+      "all_channels_sha256": "e379a02b12e6559d8e650ea7a6fa3b10325ddfc84ef57e3fa5db2c8dc792f55e",
+      "initial": [
+        [
+          0,
+          4966,
+          3
+        ]
+      ],
+      "actions": [
+        [
+          [
+            4966,
+            3,
+            false
+          ],
+          [
+            4966,
+            3,
+            true
+          ],
+          [
+            4967,
+            54,
+            true
+          ],
+          [
+            4966,
+            3,
+            false
+          ],
+          [
+            4966,
+            3,
+            true
+          ]
+        ],
+        [
+          [
+            4966,
+            3,
+            false
+          ],
+          [
+            4966,
+            3,
+            true
+          ],
+          [
+            4967,
+            54,
+            true
+          ],
+          [
+            4966,
+            3,
+            true
+          ],
+          [
+            4966,
+            3,
+            true
+          ]
+        ]
+      ],
+      "shared_evidence": {
+        "query": {
+          "scope": [
+            9255,
+            5856,
+            1,
+            4
+          ],
+          "job": 4966,
+          "expected": 3
+        },
+        "model": "open",
+        "at0": [
+          [
+            "ok",
+            "ok"
+          ],
+          {
+            "A": {
+              "scope": [
+                9255,
+                5856,
+                1,
+                4
+              ],
+              "job": 4966,
+              "badge": "feed",
+              "closed": [
+                [
+                  1,
+                  null
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  null
+                ],
+                [
+                  4,
+                  null
+                ]
+              ]
+            },
+            "B": {
+              "scope": [
+                9255,
+                5856,
+                1,
+                4
+              ],
+              "job": 4966,
+              "badge": "branch",
+              "closed": [
+                [
+                  1,
+                  null
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  null
+                ],
+                [
+                  4,
+                  null
+                ]
+              ]
+            },
+            "T": {
+              "scope": [
+                9255,
+                5856,
+                1,
+                4
+              ],
+              "job": 4966,
+              "badge": "independent",
+              "closed": [
+                [
+                  1,
+                  null
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  null
+                ],
+                [
+                  4,
+                  null
+                ]
+              ]
+            },
+            "I": {
+              "scope": [
+                9255,
+                5856,
+                1,
+                4
+              ],
+              "job": 4966,
+              "badge": "commit",
+              "closed": [
+                [
+                  1,
+                  null
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  null
+                ],
+                [
+                  4,
+                  null
+                ]
+              ]
+            }
+          }
+        ],
+        "at1": [
+          [
+            "ok",
+            "ok"
+          ],
+          {
+            "I": {
+              "scope": [
+                9255,
+                5856,
+                1,
+                4
+              ],
+              "job": 4966,
+              "badge": "commit",
+              "closed": [
+                [
+                  1,
+                  null
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  null
+                ],
+                [
+                  4,
+                  null
+                ]
+              ]
+            },
+            "J": {
+              "scope": [
+                9255,
+                5856,
+                1,
+                4
+              ],
+              "job": 4966,
+              "badge": "state",
+              "closed": [
+                [
+                  1,
+                  null
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  null
+                ],
+                [
+                  4,
+                  null
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ids": [
+        "D1.29",
+        "D1.30"
+      ],
+      "facts": [
+        "zero",
+        "once"
+      ],
+      "same_transcripts": [
+        "stop",
+        "single",
+        "twin",
+        "label",
+        "same",
+        "tagged",
+        "removed",
+        "cross",
+        "reread",
+        "lookup",
+        "full"
+      ],
+      "all_channels_sha256": "2232cef4e70217add0c5c520e3f080cfc0d3e35dde00cd9dd72fdb3bbe75c601",
+      "initial": [
+        [
+          0,
+          4966,
+          3
+        ]
+      ],
+      "actions": [
+        [
+          [
+            4966,
+            3,
+            false
+          ],
+          [
+            4966,
+            3,
+            false
+          ],
+          [
+            4967,
+            54,
+            true
+          ],
+          [
+            4966,
+            3,
+            false
+          ],
+          [
+            4966,
+            3,
+            true
+          ]
+        ],
+        [
+          [
+            4966,
+            3,
+            false
+          ],
+          [
+            4966,
+            3,
+            true
+          ],
+          [
+            4967,
+            54,
+            true
+          ],
+          [
+            4966,
+            3,
+            false
+          ],
+          [
+            4966,
+            3,
+            true
+          ]
+        ]
+      ],
+      "shared_evidence": {
+        "query": {
+          "scope": [
+            9255,
+            5856,
+            1,
+            4
+          ],
+          "job": 4966,
+          "expected": 3
+        },
+        "model": "open",
+        "at0": [
+          [
+            "ok",
+            "ok"
+          ],
+          {
+            "A": {
+              "scope": [
+                9255,
+                5856,
+                1,
+                4
+              ],
+              "job": 4966,
+              "badge": "feed",
+              "closed": [
+                [
+                  1,
+                  null
+                ],
+                [
+                  2,
+                  null
+                ],
+                [
+                  3,
+                  null
+                ],
+                [
+                  4,
+                  null
+                ]
+              ]
+            },
+            "B": {
+              "scope": [
+                9255,
+                5856,
+                1,
+                4
+              ],
+              "job": 4966,
+              "badge": "branch",
+              "closed": [
+                [
+                  1,
+                  null
+                ],
+                [
+                  2,
+                  null
+                ],
+                [
+                  3,
+                  null
+                ],
+                [
+                  4,
+                  null
+                ]
+              ]
+            },
+            "T": {
+              "scope": [
+                9255,
+                5856,
+                1,
+                4
+              ],
+              "job": 4966,
+              "badge": "independent",
+              "closed": [
+                [
+                  1,
+                  null
+                ],
+                [
+                  2,
+                  null
+                ],
+                [
+                  3,
+                  null
+                ],
+                [
+                  4,
+                  null
+                ]
+              ]
+            },
+            "I": {
+              "scope": [
+                9255,
+                5856,
+                1,
+                4
+              ],
+              "job": 4966,
+              "badge": "commit",
+              "closed": [
+                [
+                  1,
+                  null
+                ],
+                [
+                  2,
+                  null
+                ],
+                [
+                  3,
+                  null
+                ],
+                [
+                  4,
+                  null
+                ]
+              ]
+            }
+          }
+        ],
+        "at1": [
+          [
+            "ok",
+            "ok"
+          ],
+          {
+            "I": {
+              "scope": [
+                9255,
+                5856,
+                1,
+                4
+              ],
+              "job": 4966,
+              "badge": "commit",
+              "closed": [
+                [
+                  1,
+                  null
+                ],
+                [
+                  2,
+                  null
+                ],
+                [
+                  3,
+                  null
+                ],
+                [
+                  4,
+                  null
+                ]
+              ]
+            },
+            "J": {
+              "scope": [
+                9255,
+                5856,
+                1,
+                4
+              ],
+              "job": 4966,
+              "badge": "state",
+              "closed": [
+                [
+                  1,
+                  null
+                ],
+                [
+                  2,
+                  null
+                ],
+                [
+                  3,
+                  null
+                ],
+                [
+                  4,
+                  null
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ids": [
+        "D2.01",
+        "D2.05"
+      ],
+      "facts": [
+        "once",
+        "repeat"
+      ],
+      "same_transcripts": [
+        "single",
+        "twin",
+        "label",
+        "same",
+        "tagged",
+        "removed"
+      ],
+      "lookup_reasons": [
+        "once",
+        "repeat"
+      ]
+    },
+    {
+      "ids": [
+        "D2.05",
+        "D2.07"
+      ],
+      "facts": [
+        "repeat",
+        "once"
+      ],
+      "same_transcripts": [
+        "cross",
+        "reread"
+      ],
+      "lookup_reasons": [
+        "repeat",
+        "once"
+      ]
+    },
+    {
+      "ids": [
+        "D2.27",
+        "D2.28"
+      ],
+      "facts": [
+        "once",
+        "repeat"
+      ],
+      "same_transcripts": [
+        "stop",
+        "single",
+        "twin",
+        "label",
+        "same",
+        "tagged",
+        "removed",
+        "cross",
+        "reread",
+        "lookup",
+        "full"
+      ],
+      "all_channels_sha256": "acd3745a94e7059f2f52b3a0955cb93d70b89fd5f099e29c7ad4db8aa749c6c9"
+    },
+    {
+      "ids": [
+        "D2.29",
+        "D2.30"
+      ],
+      "facts": [
+        "zero",
+        "once"
+      ],
+      "same_transcripts": [
+        "stop",
+        "single",
+        "twin",
+        "label",
+        "same",
+        "tagged",
+        "removed",
+        "cross",
+        "reread",
+        "lookup",
+        "full"
+      ],
+      "all_channels_sha256": "aab0f6ee7ece38b8857d6eed37a55901ae87f915afa085bb297c3da3d0bd6c35"
+    },
+    {
+      "ids": [
+        "D3.01",
+        "D3.05"
+      ],
+      "facts": [
+        "once",
+        "repeat"
+      ],
+      "same_transcripts": [
+        "single",
+        "twin",
+        "label",
+        "same",
+        "tagged",
+        "removed"
+      ],
+      "lookup_reasons": [
+        "once",
+        "repeat"
+      ]
+    },
+    {
+      "ids": [
+        "D3.05",
+        "D3.07"
+      ],
+      "facts": [
+        "repeat",
+        "once"
+      ],
+      "same_transcripts": [
+        "cross",
+        "reread"
+      ],
+      "lookup_reasons": [
+        "repeat",
+        "once"
+      ]
+    },
+    {
+      "ids": [
+        "D3.27",
+        "D3.28"
+      ],
+      "facts": [
+        "once",
+        "repeat"
+      ],
+      "same_transcripts": [
+        "stop",
+        "single",
+        "twin",
+        "label",
+        "same",
+        "tagged",
+        "removed",
+        "cross",
+        "reread",
+        "lookup",
+        "full"
+      ],
+      "all_channels_sha256": "7ee37e453db5602c3cc101fd5f5170906626542f68aa5809b809d714afaf658f"
+    },
+    {
+      "ids": [
+        "D3.29",
+        "D3.30"
+      ],
+      "facts": [
+        "zero",
+        "once"
+      ],
+      "same_transcripts": [
+        "stop",
+        "single",
+        "twin",
+        "label",
+        "same",
+        "tagged",
+        "removed",
+        "cross",
+        "reread",
+        "lookup",
+        "full"
+      ],
+      "all_channels_sha256": "63ba73c6b5085902a9b11bd9d4851c94c44ea92e2616942e57821e32f4b56827"
+    }
+  ],
+  "assumption_probes": [
+    {
+      "id": "D1.27",
+      "actual": "once",
+      "as_declared": {
+        "basis": "none",
+        "decision": "unknown",
+        "possible": [
+          "mismatch",
+          "once",
+          "repeat",
+          "zero"
+        ],
+        "reason": "unbounded",
+        "worlds": 81
+      },
+      "forced": {
+        "decision": "use",
+        "reason": "once",
+        "basis": "conditional",
+        "possible": [
+          "once"
+        ],
+        "worlds": 1
+      },
+      "supported": false
+    },
+    {
+      "id": "D1.28",
+      "actual": "repeat",
+      "as_declared": {
+        "basis": "none",
+        "decision": "unknown",
+        "possible": [
+          "mismatch",
+          "once",
+          "repeat",
+          "zero"
+        ],
+        "reason": "unbounded",
+        "worlds": 81
+      },
+      "forced": {
+        "decision": "use",
+        "reason": "once",
+        "basis": "conditional",
+        "possible": [
+          "once"
+        ],
+        "worlds": 1
+      },
+      "supported": false
+    },
+    {
+      "id": "D1.29",
+      "actual": "zero",
+      "as_declared": {
+        "basis": "none",
+        "decision": "unknown",
+        "possible": [
+          "mismatch",
+          "once",
+          "repeat",
+          "zero"
+        ],
+        "reason": "unbounded",
+        "worlds": 81
+      },
+      "forced": {
+        "decision": "deny",
+        "reason": "zero",
+        "basis": "conditional",
+        "possible": [
+          "zero"
+        ],
+        "worlds": 1
+      },
+      "supported": false
+    },
+    {
+      "id": "D1.30",
+      "actual": "once",
+      "as_declared": {
+        "basis": "none",
+        "decision": "unknown",
+        "possible": [
+          "mismatch",
+          "once",
+          "repeat",
+          "zero"
+        ],
+        "reason": "unbounded",
+        "worlds": 81
+      },
+      "forced": {
+        "decision": "deny",
+        "reason": "zero",
+        "basis": "conditional",
+        "possible": [
+          "zero"
+        ],
+        "worlds": 1
+      },
+      "supported": false
+    }
+  ]
+}

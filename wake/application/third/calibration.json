@@ -1,0 +1,126 @@
+{
+  "inside": {
+    "actors": [
+      "self"
+    ],
+    "status": [
+      "busy",
+      "present"
+    ]
+  },
+  "old": {
+    "abort": [
+      1,
+      [
+        "rollback",
+        "W"
+      ]
+    ],
+    "early": [
+      1,
+      [
+        "W"
+      ]
+    ],
+    "initial_denial": true,
+    "late": [
+      1,
+      [
+        "W"
+      ]
+    ],
+    "lost": [
+      2,
+      [
+        "W",
+        "W"
+      ]
+    ],
+    "normal": [
+      1,
+      [
+        "W"
+      ]
+    ]
+  },
+  "released": {
+    "actors": [
+      "peer",
+      "self"
+    ],
+    "status": [
+      "ok",
+      "present"
+    ]
+  },
+  "split": {
+    "abort": [
+      1,
+      [
+        "rollback",
+        "W"
+      ]
+    ],
+    "early": [
+      0,
+      [
+        "D"
+      ]
+    ],
+    "initial_denial": true,
+    "late": [
+      1,
+      [
+        "W"
+      ]
+    ],
+    "lost": [
+      1,
+      [
+        "W",
+        "K"
+      ]
+    ],
+    "normal": [
+      1,
+      [
+        "W"
+      ]
+    ]
+  },
+  "tx": {
+    "abort": [
+      1,
+      [
+        "rollback",
+        "W"
+      ]
+    ],
+    "early": [
+      0,
+      [
+        "D"
+      ]
+    ],
+    "initial_denial": true,
+    "late": [
+      0,
+      [
+        "D"
+      ]
+    ],
+    "lost": [
+      1,
+      [
+        "W",
+        "K"
+      ]
+    ],
+    "normal": [
+      1,
+      [
+        "W"
+      ]
+    ]
+  }
+}

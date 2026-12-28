@@ -1,0 +1,18 @@
+{
+  "two_roots": {
+    "ambiguous": 34527,
+    "repeat": 30976,
+    "zero": 1,
+    "once": 16,
+    "mismatch": 16
+  },
+  "same_root": {
+    "ambiguous": 256
+  },
+  "complete_triples": {
+    "zero": 241,
+    "once": 964,
+    "mismatch": 964,
+    "repeat": 17352
+  }
+}

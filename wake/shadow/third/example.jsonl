@@ -1,0 +1,3 @@
+{"method":"lookup","model":"bounded","query":{"expected":3,"job":4966,"scope":[9255,5856,1,4]}}
+{"after":"ok","at":0,"before":"ok","data":{"A":{"badge":"feed","closed":[[1,null],[2,3],[3,null],[4,null]],"job":4966,"scope":[9255,5856,1,4]},"I":{"badge":"commit","closed":[[1,null],[2,3],[3,null],[4,3]],"job":4966,"scope":[9255,5856,1,4]}}}
+{"after":"ok","at":1,"before":"ok","data":{"J":{"badge":"state","closed":[[1,null],[2,3],[3,null],[4,3]],"job":4966,"scope":[9255,5856,1,4]}}}
