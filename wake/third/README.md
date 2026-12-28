@@ -30,3 +30,5 @@
 [分项实访回读](RECEIPTS.md) 已逐项重数五线 607 次、E3 另 128 次。读表 80 次与 07 的 12 席预算复测继续分开。
 
 [独立检验 D 与读数延迟预判](DECISIONS.md) 已核五线和 307 单图复测。[工程重算](https://github.com/momayer718-a11y/agent-core/blob/e7b95ac041c1f6469449d710d5f6eac37e143abf/wake/third/ENGINEERING.md)另列。
+
+[延迟检验](DELAY.md) 已用两种程序逐项核对。307 图有 10 步预算时，晚四步仍能取得满额，晚五步则失去区分价值。
