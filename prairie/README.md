@@ -27,7 +27,7 @@
 
 ## 进度
 
-[第五阶段 · 共同世界与独立探索](fifth/PLAN.md)
+[第五阶段 · 共同世界与独立探索](fifth/PLAN.md) · [八个起点](fifth/INDEX.md) · [车流与预约灯的初判](fifth/PIVOT.md)
 
 [第四批 · 哪些步骤已经可以交给环境？](fourth/RESULTS.md) · [八线两段登记](fourth/INDEX.md) · [同一条传信规则](fourth/CROSS.md)
 
