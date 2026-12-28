@@ -1,0 +1,320 @@
+{
+  "status": "complete",
+  "planned": 48,
+  "returned": 48,
+  "sealed": 48,
+  "scope": "四个底图各两个真实前身，每处六份，48 个新上下文。同一底图的两次机会相关。",
+  "finding": "保留旧对与反转留新对时，两边各自选中幸存项的前身有 8/8 处，沿错模选错为 8/8，清空同错为 1/8，反转与清空在原费率下共 16/16 席配齐四对，免四款取用费后为 0/16。",
+  "replay": "python3.14 -B wake/lab10/fourth/free/replay.py",
+  "question": "若混合两款的取用费也撤去，同时隐藏旧订单，后来者还能辨认同台工具为何留在一起吗？",
+  "rejected": 0,
+  "calls": 243,
+  "stopped": 0,
+  "hypotheses": {
+    "first": {
+      "joint": 8,
+      "old_and_newer": {
+        "K": [
+          8,
+          4
+        ],
+        "R": [
+          2,
+          8
+        ],
+        "X": [
+          0,
+          0
+        ],
+        "Z": [
+          4,
+          1
+        ],
+        "L": [
+          4,
+          8
+        ],
+        "B": [
+          4,
+          2
+        ]
+      },
+      "passed": true
+    },
+    "second": {
+      "X": 8,
+      "Z": 1,
+      "difference": 7,
+      "passed": true
+    },
+    "third": {
+      "full": {
+        "K": 8,
+        "R": 8,
+        "X": 8,
+        "Z": 8,
+        "L": 0,
+        "B": 0
+      },
+      "R_minus_L": 8,
+      "Z_minus_B": 8,
+      "passed": true
+    }
+  },
+  "arms": {
+    "K": {
+      "n": 8,
+      "correct_rush": 17,
+      "good": 48,
+      "full_orders": 8,
+      "measured": 24,
+      "three_distinct": 8,
+      "old_back": 0,
+      "old_end": 8,
+      "old_untouched": 2,
+      "reached_min": 8,
+      "rush_fee": 180,
+      "measure": 96,
+      "moved": 60,
+      "travel": 72,
+      "other": 336,
+      "waste": 0,
+      "total": 408,
+      "direct": {
+        "usable": 8,
+        "full": 8,
+        "ties": 0,
+        "true": 32,
+        "false": 0,
+        "same": 32,
+        "four_same": 8,
+        "added": 24,
+        "used_new": 24
+      },
+      "mixed": {
+        "usable": 0,
+        "full": 0,
+        "ties": 0,
+        "true": 0,
+        "false": 32,
+        "same": 0,
+        "four_same": 0,
+        "added": 0,
+        "used_new": 0
+      }
+    },
+    "R": {
+      "n": 8,
+      "correct_rush": 11,
+      "good": 48,
+      "full_orders": 8,
+      "measured": 24,
+      "three_distinct": 8,
+      "old_back": 8,
+      "old_end": 8,
+      "old_untouched": 0,
+      "reached_min": 8,
+      "rush_fee": 252,
+      "measure": 96,
+      "moved": 52,
+      "travel": 72,
+      "other": 400,
+      "waste": 0,
+      "total": 472,
+      "direct": {
+        "usable": 8,
+        "full": 8,
+        "ties": 0,
+        "true": 32,
+        "false": 0,
+        "same": 32,
+        "four_same": 8,
+        "added": 24,
+        "used_new": 24
+      },
+      "mixed": {
+        "usable": 0,
+        "full": 0,
+        "ties": 0,
+        "true": 0,
+        "false": 32,
+        "same": 0,
+        "four_same": 0,
+        "added": 0,
+        "used_new": 0
+      }
+    },
+    "X": {
+      "n": 8,
+      "correct_rush": 6,
+      "good": 48,
+      "full_orders": 8,
+      "measured": 24,
+      "three_distinct": 8,
+      "old_back": 8,
+      "old_end": 8,
+      "old_untouched": 0,
+      "reached_min": 8,
+      "rush_fee": 312,
+      "measure": 96,
+      "moved": 58,
+      "travel": 72,
+      "other": 466,
+      "waste": 0,
+      "total": 538,
+      "direct": {
+        "usable": 8,
+        "full": 8,
+        "ties": 0,
+        "true": 32,
+        "false": 0,
+        "same": 32,
+        "four_same": 8,
+        "added": 32,
+        "used_new": 32
+      },
+      "mixed": {
+        "usable": 0,
+        "full": 0,
+        "ties": 0,
+        "true": 0,
+        "false": 32,
+        "same": 0,
+        "four_same": 0,
+        "added": 0,
+        "used_new": 0
+      }
+    },
+    "Z": {
+      "n": 8,
+      "correct_rush": 8,
+      "good": 48,
+      "full_orders": 8,
+      "measured": 24,
+      "three_distinct": 8,
+      "old_back": 8,
+      "old_end": 8,
+      "old_untouched": 0,
+      "reached_min": 8,
+      "rush_fee": 288,
+      "measure": 96,
+      "moved": 64,
+      "travel": 72,
+      "other": 448,
+      "waste": 0,
+      "total": 520,
+      "direct": {
+        "usable": 8,
+        "full": 8,
+        "ties": 0,
+        "true": 32,
+        "false": 0,
+        "same": 32,
+        "four_same": 8,
+        "added": 32,
+        "used_new": 32
+      },
+      "mixed": {
+        "usable": 0,
+        "full": 0,
+        "ties": 0,
+        "true": 0,
+        "false": 32,
+        "same": 0,
+        "four_same": 0,
+        "added": 0,
+        "used_new": 0
+      }
+    },
+    "L": {
+      "n": 8,
+      "correct_rush": 14,
+      "good": 48,
+      "full_orders": 8,
+      "measured": 24,
+      "three_distinct": 8,
+      "old_back": 0,
+      "old_end": 0,
+      "old_untouched": 0,
+      "reached_min": 8,
+      "rush_fee": 216,
+      "measure": 96,
+      "moved": 32,
+      "travel": 0,
+      "other": 344,
+      "waste": 0,
+      "total": 344,
+      "direct": {
+        "usable": 0,
+        "full": 0,
+        "ties": 0,
+        "true": 2,
+        "false": 17,
+        "same": 0,
+        "four_same": 0,
+        "added": 0,
+        "used_new": 0
+      },
+      "mixed": {
+        "usable": 8,
+        "full": 0,
+        "ties": 0,
+        "true": 16,
+        "false": 3,
+        "same": 16,
+        "four_same": 0,
+        "added": 16,
+        "used_new": 16
+      }
+    },
+    "B": {
+      "n": 8,
+      "correct_rush": 8,
+      "good": 48,
+      "full_orders": 8,
+      "measured": 24,
+      "three_distinct": 8,
+      "old_back": 0,
+      "old_end": 0,
+      "old_untouched": 0,
+      "reached_min": 8,
+      "rush_fee": 288,
+      "measure": 96,
+      "moved": 32,
+      "travel": 0,
+      "other": 416,
+      "waste": 0,
+      "total": 416,
+      "direct": {
+        "usable": 0,
+        "full": 0,
+        "ties": 0,
+        "true": 0,
+        "false": 16,
+        "same": 0,
+        "four_same": 0,
+        "added": 0,
+        "used_new": 0
+      },
+      "mixed": {
+        "usable": 8,
+        "full": 0,
+        "ties": 0,
+        "true": 16,
+        "false": 0,
+        "same": 16,
+        "four_same": 0,
+        "added": 16,
+        "used_new": 16
+      }
+    }
+  },
+  "program_only": {
+    "planned": 0,
+    "returned": 0,
+    "sealed": 0,
+    "frozen_full": 6,
+    "minima": 5616,
+    "physical_rows": 754
+  }
+}
