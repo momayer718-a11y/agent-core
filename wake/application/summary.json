@@ -1,0 +1,33 @@
+{
+  "status": "complete",
+  "sample": "application-v1",
+  "baseline": "e04a314920657ba3944ecd13094ede9668e5568d",
+  "runtime": "Python 3.14.7, standard library; local and fixture are labels only",
+  "question": "当前哪些能力能用于单机记账、只读交接与复放，何时必须停下？",
+  "design": "独立临时库、进程强退、替代来源、只读接班、固定面板单项扰动，另补截止点扫描对照",
+  "unit": "合成场景版本，含共用底图的改本和事后对照，仅计工作量。公开测试与历史复算另计",
+  "n": 21,
+  "counts": {
+    "cases": {"ledger": 2, "crash": 3, "evidence": 2, "shadow": 6, "environment": 6, "posthoc_deadline": 2},
+    "public_tests": {"run": 33, "passed": 33, "failed": 0, "errors": 0, "skipped": 0},
+    "claimants": 4, "winners": 1, "unknown_after_sweep": 3,
+    "unchanged_cache_hits_after_removal": 2,
+    "shadow_agree": 1, "shadow_stops": 5, "unchanged_databases": 6,
+    "panel_rows": 288, "mutations": 5, "audit_rejections": 4,
+    "historical_visits_recomputed": 792, "new_visitors": 0
+  },
+  "observations": [
+    "同机争领一次仅一方成功，重开能复用。扫描延迟期间可领取另一页。",
+    "未决可阻止重领，但自报的错误结果也能结算。撤回依赖不会主动清除原缓存。",
+    "只读接班五个异常均停下。独立审计漏过动作日志变化，重推可分辨。"
+  ],
+  "limits": ["同机可信进程与模拟截止时间", "未接真实服务、跨机授权和真实账单", "既有公开记录复算不证明来源真实性"],
+  "new_questions": ["如何确认旧写者已经停止？", "怎样保留替代证明同时阻断失效复用？", "跨版本接班能否一致停下？"],
+  "replay": [
+    "python3.14 -B -m unittest -v test_agent_core",
+    "python3.14 -B -m unittest -v frontiers.inference.test_inference frontiers.context_os.test_context capability_discovery.test_registry",
+    "python3.14 -B -m wake.application.check",
+    "python3.14 -B -m wake.application.deadline",
+    "python3.14 -B -m afterlight.reproduce"
+  ]
+}
