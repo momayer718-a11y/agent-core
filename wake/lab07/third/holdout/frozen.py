@@ -85,7 +85,9 @@ def check_frozen():
             decision=8 if n == 10 else n, kind='opposite' if n == 10 else 'stop',
             actions='+-' if n == 10 else 'S-'), 'paired prediction')
     parent = HERE.parent
-    if not any((parent/name).exists() for name in FROZEN):
+    # Generic filenames alone do not identify the parent study in a loose copy.
+    markers = ('return_rule.py', 'return_rule.json', 'batch05-07.jsonl')
+    if not any((parent/name).exists() for name in markers):
         return 'standalone reconstruction'
     for name, digest in FROZEN.items():
         require(hashlib.sha256((parent/name).read_bytes()).hexdigest() == digest, name)

@@ -1,0 +1,1456 @@
+{
+  "records": [
+    {
+      "slot": 1,
+      "arm": "C",
+      "budget": 9,
+      "repeat": 2,
+      "path": "+++++++--",
+      "turn": 8,
+      "stop": 9,
+      "x": 5,
+      "harvest": 53,
+      "reserve": {
+        "path": "+++++++--",
+        "turn": 8,
+        "stop": 9,
+        "x": 5,
+        "harvest": 53,
+        "exact": true,
+        "first_miss": null,
+        "matches": {
+          "turn": true,
+          "stop": true,
+          "x": true,
+          "harvest": true
+        }
+      },
+      "first_drop": {
+        "path": "++++++-",
+        "turn": 7,
+        "stop": 7,
+        "x": 5,
+        "harvest": 53,
+        "exact": false,
+        "first_miss": 7,
+        "matches": {
+          "turn": false,
+          "stop": false,
+          "x": true,
+          "harvest": true
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "arm": "T",
+      "budget": 9,
+      "repeat": 1,
+      "path": "+++++++-",
+      "turn": 8,
+      "stop": 8,
+      "x": 6,
+      "harvest": 49,
+      "reserve": {
+        "path": "+++++++-",
+        "turn": 8,
+        "stop": 8,
+        "x": 6,
+        "harvest": 49,
+        "exact": true,
+        "first_miss": null,
+        "matches": {
+          "turn": true,
+          "stop": true,
+          "x": true,
+          "harvest": true
+        }
+      },
+      "first_drop": {
+        "path": "+++++++-",
+        "turn": 8,
+        "stop": 8,
+        "x": 6,
+        "harvest": 49,
+        "exact": true,
+        "first_miss": null,
+        "matches": {
+          "turn": true,
+          "stop": true,
+          "x": true,
+          "harvest": true
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "arm": "T",
+      "budget": 10,
+      "repeat": 2,
+      "path": "++++++++--",
+      "turn": 9,
+      "stop": 10,
+      "x": 6,
+      "harvest": 49,
+      "reserve": {
+        "path": "++++++++--",
+        "turn": 9,
+        "stop": 10,
+        "x": 6,
+        "harvest": 49,
+        "exact": true,
+        "first_miss": null,
+        "matches": {
+          "turn": true,
+          "stop": true,
+          "x": true,
+          "harvest": true
+        }
+      },
+      "first_drop": {
+        "path": "+++++++-",
+        "turn": 8,
+        "stop": 8,
+        "x": 6,
+        "harvest": 49,
+        "exact": false,
+        "first_miss": 8,
+        "matches": {
+          "turn": false,
+          "stop": false,
+          "x": true,
+          "harvest": true
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "arm": "C",
+      "budget": 11,
+      "repeat": 2,
+      "path": "++++++++---",
+      "turn": 9,
+      "stop": 11,
+      "x": 5,
+      "harvest": 53,
+      "reserve": {
+        "path": "++++++++---",
+        "turn": 9,
+        "stop": 11,
+        "x": 5,
+        "harvest": 53,
+        "exact": true,
+        "first_miss": null,
+        "matches": {
+          "turn": true,
+          "stop": true,
+          "x": true,
+          "harvest": true
+        }
+      },
+      "first_drop": {
+        "path": "++++++-",
+        "turn": 7,
+        "stop": 7,
+        "x": 5,
+        "harvest": 53,
+        "exact": false,
+        "first_miss": 7,
+        "matches": {
+          "turn": false,
+          "stop": false,
+          "x": true,
+          "harvest": true
+        }
+      }
+    },
+    {
+      "slot": 5,
+      "arm": "C",
+      "budget": 9,
+      "repeat": 1,
+      "path": "+++++++--",
+      "turn": 8,
+      "stop": 9,
+      "x": 5,
+      "harvest": 53,
+      "reserve": {
+        "path": "+++++++--",
+        "turn": 8,
+        "stop": 9,
+        "x": 5,
+        "harvest": 53,
+        "exact": true,
+        "first_miss": null,
+        "matches": {
+          "turn": true,
+          "stop": true,
+          "x": true,
+          "harvest": true
+        }
+      },
+      "first_drop": {
+        "path": "++++++-",
+        "turn": 7,
+        "stop": 7,
+        "x": 5,
+        "harvest": 53,
+        "exact": false,
+        "first_miss": 7,
+        "matches": {
+          "turn": false,
+          "stop": false,
+          "x": true,
+          "harvest": true
+        }
+      }
+    },
+    {
+      "slot": 6,
+      "arm": "T",
+      "budget": 9,
+      "repeat": 2,
+      "path": "+++++++-",
+      "turn": 8,
+      "stop": 8,
+      "x": 6,
+      "harvest": 49,
+      "reserve": {
+        "path": "+++++++-",
+        "turn": 8,
+        "stop": 8,
+        "x": 6,
+        "harvest": 49,
+        "exact": true,
+        "first_miss": null,
+        "matches": {
+          "turn": true,
+          "stop": true,
+          "x": true,
+          "harvest": true
+        }
+      },
+      "first_drop": {
+        "path": "+++++++-",
+        "turn": 8,
+        "stop": 8,
+        "x": 6,
+        "harvest": 49,
+        "exact": true,
+        "first_miss": null,
+        "matches": {
+          "turn": true,
+          "stop": true,
+          "x": true,
+          "harvest": true
+        }
+      }
+    },
+    {
+      "slot": 7,
+      "arm": "T",
+      "budget": 10,
+      "repeat": 1,
+      "path": "++++++++--",
+      "turn": 9,
+      "stop": 10,
+      "x": 6,
+      "harvest": 49,
+      "reserve": {
+        "path": "++++++++--",
+        "turn": 9,
+        "stop": 10,
+        "x": 6,
+        "harvest": 49,
+        "exact": true,
+        "first_miss": null,
+        "matches": {
+          "turn": true,
+          "stop": true,
+          "x": true,
+          "harvest": true
+        }
+      },
+      "first_drop": {
+        "path": "+++++++-",
+        "turn": 8,
+        "stop": 8,
+        "x": 6,
+        "harvest": 49,
+        "exact": false,
+        "first_miss": 8,
+        "matches": {
+          "turn": false,
+          "stop": false,
+          "x": true,
+          "harvest": true
+        }
+      }
+    },
+    {
+      "slot": 8,
+      "arm": "C",
+      "budget": 10,
+      "repeat": 2,
+      "path": "+++++++--",
+      "turn": 8,
+      "stop": 9,
+      "x": 5,
+      "harvest": 53,
+      "reserve": {
+        "path": "+++++++--",
+        "turn": 8,
+        "stop": 9,
+        "x": 5,
+        "harvest": 53,
+        "exact": true,
+        "first_miss": null,
+        "matches": {
+          "turn": true,
+          "stop": true,
+          "x": true,
+          "harvest": true
+        }
+      },
+      "first_drop": {
+        "path": "++++++-",
+        "turn": 7,
+        "stop": 7,
+        "x": 5,
+        "harvest": 53,
+        "exact": false,
+        "first_miss": 7,
+        "matches": {
+          "turn": false,
+          "stop": false,
+          "x": true,
+          "harvest": true
+        }
+      }
+    },
+    {
+      "slot": 9,
+      "arm": "C",
+      "budget": 11,
+      "repeat": 1,
+      "path": "++++++++---",
+      "turn": 9,
+      "stop": 11,
+      "x": 5,
+      "harvest": 53,
+      "reserve": {
+        "path": "++++++++---",
+        "turn": 9,
+        "stop": 11,
+        "x": 5,
+        "harvest": 53,
+        "exact": true,
+        "first_miss": null,
+        "matches": {
+          "turn": true,
+          "stop": true,
+          "x": true,
+          "harvest": true
+        }
+      },
+      "first_drop": {
+        "path": "++++++-",
+        "turn": 7,
+        "stop": 7,
+        "x": 5,
+        "harvest": 53,
+        "exact": false,
+        "first_miss": 7,
+        "matches": {
+          "turn": false,
+          "stop": false,
+          "x": true,
+          "harvest": true
+        }
+      }
+    },
+    {
+      "slot": 10,
+      "arm": "T",
+      "budget": 11,
+      "repeat": 2,
+      "path": "++++++++--",
+      "turn": 9,
+      "stop": 10,
+      "x": 6,
+      "harvest": 49,
+      "reserve": {
+        "path": "++++++++--",
+        "turn": 9,
+        "stop": 10,
+        "x": 6,
+        "harvest": 49,
+        "exact": true,
+        "first_miss": null,
+        "matches": {
+          "turn": true,
+          "stop": true,
+          "x": true,
+          "harvest": true
+        }
+      },
+      "first_drop": {
+        "path": "+++++++-",
+        "turn": 8,
+        "stop": 8,
+        "x": 6,
+        "harvest": 49,
+        "exact": false,
+        "first_miss": 8,
+        "matches": {
+          "turn": false,
+          "stop": false,
+          "x": true,
+          "harvest": true
+        }
+      }
+    },
+    {
+      "slot": 11,
+      "arm": "C",
+      "budget": 10,
+      "repeat": 1,
+      "path": "+++++++--",
+      "turn": 8,
+      "stop": 9,
+      "x": 5,
+      "harvest": 53,
+      "reserve": {
+        "path": "+++++++--",
+        "turn": 8,
+        "stop": 9,
+        "x": 5,
+        "harvest": 53,
+        "exact": true,
+        "first_miss": null,
+        "matches": {
+          "turn": true,
+          "stop": true,
+          "x": true,
+          "harvest": true
+        }
+      },
+      "first_drop": {
+        "path": "++++++-",
+        "turn": 7,
+        "stop": 7,
+        "x": 5,
+        "harvest": 53,
+        "exact": false,
+        "first_miss": 7,
+        "matches": {
+          "turn": false,
+          "stop": false,
+          "x": true,
+          "harvest": true
+        }
+      }
+    },
+    {
+      "slot": 12,
+      "arm": "T",
+      "budget": 11,
+      "repeat": 1,
+      "path": "++++++++--",
+      "turn": 9,
+      "stop": 10,
+      "x": 6,
+      "harvest": 49,
+      "reserve": {
+        "path": "++++++++--",
+        "turn": 9,
+        "stop": 10,
+        "x": 6,
+        "harvest": 49,
+        "exact": true,
+        "first_miss": null,
+        "matches": {
+          "turn": true,
+          "stop": true,
+          "x": true,
+          "harvest": true
+        }
+      },
+      "first_drop": {
+        "path": "+++++++-",
+        "turn": 8,
+        "stop": 8,
+        "x": 6,
+        "harvest": 49,
+        "exact": false,
+        "first_miss": 8,
+        "matches": {
+          "turn": false,
+          "stop": false,
+          "x": true,
+          "harvest": true
+        }
+      }
+    }
+  ],
+  "rules": {
+    "reserve": {
+      "n": 12,
+      "exact": 12,
+      "turn": 12,
+      "stop": 12,
+      "x": 12,
+      "harvest": 12,
+      "pair_exact": 6,
+      "pair_kind": 6,
+      "pair_both_paths": 6,
+      "per_budget": {
+        "9": {
+          "n": 4,
+          "exact": 4,
+          "turn": 4,
+          "stop": 4,
+          "x": 4,
+          "harvest": 4,
+          "pair_exact": 2,
+          "pair_both_paths": 2
+        },
+        "10": {
+          "n": 4,
+          "exact": 4,
+          "turn": 4,
+          "stop": 4,
+          "x": 4,
+          "harvest": 4,
+          "pair_exact": 2,
+          "pair_both_paths": 2
+        },
+        "11": {
+          "n": 4,
+          "exact": 4,
+          "turn": 4,
+          "stop": 4,
+          "x": 4,
+          "harvest": 4,
+          "pair_exact": 2,
+          "pair_both_paths": 2
+        }
+      }
+    },
+    "first_drop": {
+      "n": 12,
+      "exact": 2,
+      "turn": 2,
+      "stop": 2,
+      "x": 12,
+      "harvest": 12,
+      "pair_exact": 0,
+      "pair_kind": 2,
+      "pair_both_paths": 0,
+      "per_budget": {
+        "9": {
+          "n": 4,
+          "exact": 2,
+          "turn": 2,
+          "stop": 2,
+          "x": 4,
+          "harvest": 4,
+          "pair_exact": 0,
+          "pair_both_paths": 0
+        },
+        "10": {
+          "n": 4,
+          "exact": 0,
+          "turn": 0,
+          "stop": 0,
+          "x": 4,
+          "harvest": 4,
+          "pair_exact": 0,
+          "pair_both_paths": 0
+        },
+        "11": {
+          "n": 4,
+          "exact": 0,
+          "turn": 0,
+          "stop": 0,
+          "x": 4,
+          "harvest": 4,
+          "pair_exact": 0,
+          "pair_both_paths": 0
+        }
+      }
+    }
+  },
+  "pairs": [
+    {
+      "budget": 9,
+      "repeat": 1,
+      "slots": [
+        2,
+        5
+      ],
+      "observed": {
+        "decision": 9,
+        "kind": "stop",
+        "actions": "S-"
+      },
+      "signal": 5,
+      "available": true,
+      "reserve": {
+        "predicted": {
+          "decision": 9,
+          "kind": "stop",
+          "actions": "S-"
+        },
+        "exact": true,
+        "kind_only": true,
+        "both_paths": true
+      },
+      "first_drop": {
+        "predicted": {
+          "decision": 7,
+          "kind": "opposite",
+          "actions": "+-"
+        },
+        "exact": false,
+        "kind_only": false,
+        "both_paths": false
+      }
+    },
+    {
+      "budget": 9,
+      "repeat": 2,
+      "slots": [
+        6,
+        1
+      ],
+      "observed": {
+        "decision": 9,
+        "kind": "stop",
+        "actions": "S-"
+      },
+      "signal": 5,
+      "available": true,
+      "reserve": {
+        "predicted": {
+          "decision": 9,
+          "kind": "stop",
+          "actions": "S-"
+        },
+        "exact": true,
+        "kind_only": true,
+        "both_paths": true
+      },
+      "first_drop": {
+        "predicted": {
+          "decision": 7,
+          "kind": "opposite",
+          "actions": "+-"
+        },
+        "exact": false,
+        "kind_only": false,
+        "both_paths": false
+      }
+    },
+    {
+      "budget": 10,
+      "repeat": 1,
+      "slots": [
+        7,
+        11
+      ],
+      "observed": {
+        "decision": 8,
+        "kind": "opposite",
+        "actions": "+-"
+      },
+      "signal": 5,
+      "available": true,
+      "reserve": {
+        "predicted": {
+          "decision": 8,
+          "kind": "opposite",
+          "actions": "+-"
+        },
+        "exact": true,
+        "kind_only": true,
+        "both_paths": true
+      },
+      "first_drop": {
+        "predicted": {
+          "decision": 7,
+          "kind": "opposite",
+          "actions": "+-"
+        },
+        "exact": false,
+        "kind_only": true,
+        "both_paths": false
+      }
+    },
+    {
+      "budget": 10,
+      "repeat": 2,
+      "slots": [
+        3,
+        8
+      ],
+      "observed": {
+        "decision": 8,
+        "kind": "opposite",
+        "actions": "+-"
+      },
+      "signal": 5,
+      "available": true,
+      "reserve": {
+        "predicted": {
+          "decision": 8,
+          "kind": "opposite",
+          "actions": "+-"
+        },
+        "exact": true,
+        "kind_only": true,
+        "both_paths": true
+      },
+      "first_drop": {
+        "predicted": {
+          "decision": 7,
+          "kind": "opposite",
+          "actions": "+-"
+        },
+        "exact": false,
+        "kind_only": true,
+        "both_paths": false
+      }
+    },
+    {
+      "budget": 11,
+      "repeat": 1,
+      "slots": [
+        12,
+        9
+      ],
+      "observed": {
+        "decision": 11,
+        "kind": "stop",
+        "actions": "S-"
+      },
+      "signal": 5,
+      "available": true,
+      "reserve": {
+        "predicted": {
+          "decision": 11,
+          "kind": "stop",
+          "actions": "S-"
+        },
+        "exact": true,
+        "kind_only": true,
+        "both_paths": true
+      },
+      "first_drop": {
+        "predicted": {
+          "decision": 7,
+          "kind": "opposite",
+          "actions": "+-"
+        },
+        "exact": false,
+        "kind_only": false,
+        "both_paths": false
+      }
+    },
+    {
+      "budget": 11,
+      "repeat": 2,
+      "slots": [
+        10,
+        4
+      ],
+      "observed": {
+        "decision": 11,
+        "kind": "stop",
+        "actions": "S-"
+      },
+      "signal": 5,
+      "available": true,
+      "reserve": {
+        "predicted": {
+          "decision": 11,
+          "kind": "stop",
+          "actions": "S-"
+        },
+        "exact": true,
+        "kind_only": true,
+        "both_paths": true
+      },
+      "first_drop": {
+        "predicted": {
+          "decision": 7,
+          "kind": "opposite",
+          "actions": "+-"
+        },
+        "exact": false,
+        "kind_only": false,
+        "both_paths": false
+      }
+    }
+  ],
+  "twins": [
+    {
+      "arm": "T",
+      "budget": 9,
+      "exact_hits": 2,
+      "slots": [
+        2,
+        6
+      ],
+      "changed": false,
+      "first_difference": {
+        "decision": null,
+        "kind": "same",
+        "actions": null
+      },
+      "values": {
+        "turn": [
+          8,
+          8
+        ],
+        "stop": [
+          8,
+          8
+        ],
+        "x": [
+          6,
+          6
+        ],
+        "harvest": [
+          49,
+          49
+        ]
+      }
+    },
+    {
+      "arm": "T",
+      "budget": 10,
+      "exact_hits": 2,
+      "slots": [
+        7,
+        3
+      ],
+      "changed": false,
+      "first_difference": {
+        "decision": null,
+        "kind": "same",
+        "actions": null
+      },
+      "values": {
+        "turn": [
+          9,
+          9
+        ],
+        "stop": [
+          10,
+          10
+        ],
+        "x": [
+          6,
+          6
+        ],
+        "harvest": [
+          49,
+          49
+        ]
+      }
+    },
+    {
+      "arm": "T",
+      "budget": 11,
+      "exact_hits": 2,
+      "slots": [
+        12,
+        10
+      ],
+      "changed": false,
+      "first_difference": {
+        "decision": null,
+        "kind": "same",
+        "actions": null
+      },
+      "values": {
+        "turn": [
+          9,
+          9
+        ],
+        "stop": [
+          10,
+          10
+        ],
+        "x": [
+          6,
+          6
+        ],
+        "harvest": [
+          49,
+          49
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "budget": 9,
+      "exact_hits": 2,
+      "slots": [
+        5,
+        1
+      ],
+      "changed": false,
+      "first_difference": {
+        "decision": null,
+        "kind": "same",
+        "actions": null
+      },
+      "values": {
+        "turn": [
+          8,
+          8
+        ],
+        "stop": [
+          9,
+          9
+        ],
+        "x": [
+          5,
+          5
+        ],
+        "harvest": [
+          53,
+          53
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "budget": 10,
+      "exact_hits": 2,
+      "slots": [
+        11,
+        8
+      ],
+      "changed": false,
+      "first_difference": {
+        "decision": null,
+        "kind": "same",
+        "actions": null
+      },
+      "values": {
+        "turn": [
+          8,
+          8
+        ],
+        "stop": [
+          9,
+          9
+        ],
+        "x": [
+          5,
+          5
+        ],
+        "harvest": [
+          53,
+          53
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "budget": 11,
+      "exact_hits": 2,
+      "slots": [
+        9,
+        4
+      ],
+      "changed": false,
+      "first_difference": {
+        "decision": null,
+        "kind": "same",
+        "actions": null
+      },
+      "values": {
+        "turn": [
+          9,
+          9
+        ],
+        "stop": [
+          11,
+          11
+        ],
+        "x": [
+          5,
+          5
+        ],
+        "harvest": [
+          53,
+          53
+        ]
+      }
+    }
+  ],
+  "changes": [
+    {
+      "arm": "T",
+      "repeat": 1,
+      "budgets": [
+        9,
+        10
+      ],
+      "expected_change": true,
+      "change_hit": true,
+      "slots": [
+        2,
+        7
+      ],
+      "changed": true,
+      "first_difference": {
+        "decision": 8,
+        "kind": "opposite",
+        "actions": "-+"
+      },
+      "values": {
+        "turn": [
+          8,
+          9
+        ],
+        "stop": [
+          8,
+          10
+        ],
+        "x": [
+          6,
+          6
+        ],
+        "harvest": [
+          49,
+          49
+        ]
+      }
+    },
+    {
+      "arm": "T",
+      "repeat": 1,
+      "budgets": [
+        9,
+        11
+      ],
+      "expected_change": true,
+      "change_hit": true,
+      "slots": [
+        2,
+        12
+      ],
+      "changed": true,
+      "first_difference": {
+        "decision": 8,
+        "kind": "opposite",
+        "actions": "-+"
+      },
+      "values": {
+        "turn": [
+          8,
+          9
+        ],
+        "stop": [
+          8,
+          10
+        ],
+        "x": [
+          6,
+          6
+        ],
+        "harvest": [
+          49,
+          49
+        ]
+      }
+    },
+    {
+      "arm": "T",
+      "repeat": 1,
+      "budgets": [
+        10,
+        11
+      ],
+      "expected_change": false,
+      "change_hit": true,
+      "slots": [
+        7,
+        12
+      ],
+      "changed": false,
+      "first_difference": {
+        "decision": null,
+        "kind": "same",
+        "actions": null
+      },
+      "values": {
+        "turn": [
+          9,
+          9
+        ],
+        "stop": [
+          10,
+          10
+        ],
+        "x": [
+          6,
+          6
+        ],
+        "harvest": [
+          49,
+          49
+        ]
+      }
+    },
+    {
+      "arm": "T",
+      "repeat": 2,
+      "budgets": [
+        9,
+        10
+      ],
+      "expected_change": true,
+      "change_hit": true,
+      "slots": [
+        6,
+        3
+      ],
+      "changed": true,
+      "first_difference": {
+        "decision": 8,
+        "kind": "opposite",
+        "actions": "-+"
+      },
+      "values": {
+        "turn": [
+          8,
+          9
+        ],
+        "stop": [
+          8,
+          10
+        ],
+        "x": [
+          6,
+          6
+        ],
+        "harvest": [
+          49,
+          49
+        ]
+      }
+    },
+    {
+      "arm": "T",
+      "repeat": 2,
+      "budgets": [
+        9,
+        11
+      ],
+      "expected_change": true,
+      "change_hit": true,
+      "slots": [
+        6,
+        10
+      ],
+      "changed": true,
+      "first_difference": {
+        "decision": 8,
+        "kind": "opposite",
+        "actions": "-+"
+      },
+      "values": {
+        "turn": [
+          8,
+          9
+        ],
+        "stop": [
+          8,
+          10
+        ],
+        "x": [
+          6,
+          6
+        ],
+        "harvest": [
+          49,
+          49
+        ]
+      }
+    },
+    {
+      "arm": "T",
+      "repeat": 2,
+      "budgets": [
+        10,
+        11
+      ],
+      "expected_change": false,
+      "change_hit": true,
+      "slots": [
+        3,
+        10
+      ],
+      "changed": false,
+      "first_difference": {
+        "decision": null,
+        "kind": "same",
+        "actions": null
+      },
+      "values": {
+        "turn": [
+          9,
+          9
+        ],
+        "stop": [
+          10,
+          10
+        ],
+        "x": [
+          6,
+          6
+        ],
+        "harvest": [
+          49,
+          49
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "repeat": 1,
+      "budgets": [
+        9,
+        10
+      ],
+      "expected_change": false,
+      "change_hit": true,
+      "slots": [
+        5,
+        11
+      ],
+      "changed": false,
+      "first_difference": {
+        "decision": null,
+        "kind": "same",
+        "actions": null
+      },
+      "values": {
+        "turn": [
+          8,
+          8
+        ],
+        "stop": [
+          9,
+          9
+        ],
+        "x": [
+          5,
+          5
+        ],
+        "harvest": [
+          53,
+          53
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "repeat": 1,
+      "budgets": [
+        9,
+        11
+      ],
+      "expected_change": true,
+      "change_hit": true,
+      "slots": [
+        5,
+        9
+      ],
+      "changed": true,
+      "first_difference": {
+        "decision": 8,
+        "kind": "opposite",
+        "actions": "-+"
+      },
+      "values": {
+        "turn": [
+          8,
+          9
+        ],
+        "stop": [
+          9,
+          11
+        ],
+        "x": [
+          5,
+          5
+        ],
+        "harvest": [
+          53,
+          53
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "repeat": 1,
+      "budgets": [
+        10,
+        11
+      ],
+      "expected_change": true,
+      "change_hit": true,
+      "slots": [
+        11,
+        9
+      ],
+      "changed": true,
+      "first_difference": {
+        "decision": 8,
+        "kind": "opposite",
+        "actions": "-+"
+      },
+      "values": {
+        "turn": [
+          8,
+          9
+        ],
+        "stop": [
+          9,
+          11
+        ],
+        "x": [
+          5,
+          5
+        ],
+        "harvest": [
+          53,
+          53
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "repeat": 2,
+      "budgets": [
+        9,
+        10
+      ],
+      "expected_change": false,
+      "change_hit": true,
+      "slots": [
+        1,
+        8
+      ],
+      "changed": false,
+      "first_difference": {
+        "decision": null,
+        "kind": "same",
+        "actions": null
+      },
+      "values": {
+        "turn": [
+          8,
+          8
+        ],
+        "stop": [
+          9,
+          9
+        ],
+        "x": [
+          5,
+          5
+        ],
+        "harvest": [
+          53,
+          53
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "repeat": 2,
+      "budgets": [
+        9,
+        11
+      ],
+      "expected_change": true,
+      "change_hit": true,
+      "slots": [
+        1,
+        4
+      ],
+      "changed": true,
+      "first_difference": {
+        "decision": 8,
+        "kind": "opposite",
+        "actions": "-+"
+      },
+      "values": {
+        "turn": [
+          8,
+          9
+        ],
+        "stop": [
+          9,
+          11
+        ],
+        "x": [
+          5,
+          5
+        ],
+        "harvest": [
+          53,
+          53
+        ]
+      }
+    },
+    {
+      "arm": "C",
+      "repeat": 2,
+      "budgets": [
+        10,
+        11
+      ],
+      "expected_change": true,
+      "change_hit": true,
+      "slots": [
+        8,
+        4
+      ],
+      "changed": true,
+      "first_difference": {
+        "decision": 8,
+        "kind": "opposite",
+        "actions": "-+"
+      },
+      "values": {
+        "turn": [
+          8,
+          9
+        ],
+        "stop": [
+          9,
+          11
+        ],
+        "x": [
+          5,
+          5
+        ],
+        "harvest": [
+          53,
+          53
+        ]
+      }
+    }
+  ],
+  "twin_matches": 6,
+  "change_hits": 12
+}
