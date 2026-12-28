@@ -55,7 +55,7 @@ def show(s, n):
     return ''.join('0+1-'[s >> (2*i) & 3] for i in range(n))
 
 
-def witness(graph, degree, parent, n):
+def witness(graph, degree, parent, label):
     # Every remaining vertex has a remaining predecessor. Walk backwards to a cycle.
     pred = {}
     for s in graph:
@@ -74,7 +74,7 @@ def witness(graph, degree, parent, n):
     while parent[s] is not None:
         s = parent[s]
         prefix.append(s)
-    return [show(t, n) for t in reversed(prefix)], [show(t, n) for t in loop]
+    return [label(t) for t in reversed(prefix)], [label(t) for t in loop]
 
 
 def measure(n, moves, dirty=False, trace=True):
@@ -108,9 +108,18 @@ def measure(n, moves, dirty=False, trace=True):
             enabled |= 1 << (((s ^ t).bit_length()-1)//2)
         signature[2*s] = enabled & 255
         signature[2*s+1] = enabled >> 8
+    result = topology(graph, degree, parent, lambda t: show(t, n), trace)
+    out = dict(states=len(graph), edges=edges, bad=bad, mobile=mobile,
+               longest=result.pop("longest"), sha256=sha256(signature).hexdigest(), **result)
+    return out
+
+
+def topology(graph, degree, parent, label, trace=True):
+    queue = deque()
+    for s in graph:
         if not degree[s]:
             queue.append(s)
-    height = [0]*cap
+    height = [0]*len(degree)
     removed = 0
     while queue:
         s = queue.popleft()
@@ -121,10 +130,9 @@ def measure(n, moves, dirty=False, trace=True):
             if not degree[t]:
                 queue.append(t)
     cyclic = removed != len(graph)
-    out = dict(states=len(graph), edges=edges, bad=bad, mobile=mobile,
-               longest=-1 if cyclic else max(height), sha256=sha256(signature).hexdigest())
+    out = dict(longest=-1 if cyclic else max(height))
     if cyclic and trace:
-        out['prefix'], out['cycle'] = witness(graph, degree, parent, n)
+        out['prefix'], out['cycle'] = witness(graph, degree, parent, label)
     return out
 
 
