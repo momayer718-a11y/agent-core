@@ -1,0 +1,4 @@
+{"seed":5101,"keys":"AB","old":{"Z":1,"F":2,"W":2},"joint":true,"W_trials":"ABC","W_good":6,"W_restaged":2,"W_directly_tested":2}
+{"seed":5102,"keys":"AB","old":{"F":2,"W":2,"Z":1},"joint":true,"W_trials":"ABC","W_good":6,"W_restaged":2,"W_directly_tested":2}
+{"seed":5103,"keys":"AB","old":{"W":2,"Z":0,"F":2},"joint":true,"W_trials":"CDA","W_good":6,"W_restaged":2,"W_directly_tested":1}
+{"seed":5104,"keys":"AB","old":{"Z":1,"W":2,"F":2},"joint":true,"W_trials":"ABC","W_good":6,"W_restaged":2,"W_directly_tested":2}
