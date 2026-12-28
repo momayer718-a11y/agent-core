@@ -1,6 +1,6 @@
 # 世界实验记录
 
-**[余光 · 当一个世界不再存在](../afterlight/README.md)**。换掉物质、身体、语言、工具与任务，只留一张无名的干预关系表。每个初生动作分四路，真实走三代。另用独立访客检查七种条件。计划 36 个种子，共 576 份。[事先定下的身份判断](../afterlight/PLAN.md) · [第一组实时记录](../afterlight/first/README.md) · [留出组](../afterlight/second/README.md)
+**[余光 · 在另一个世界里，凭什么认出它](../afterlight/README.md)**。792 次独立实访。主实验 36 个起点，保留原关系续写 1 次，等机会打乱、自由打乱、截断都为 0。另做换序，54 人都选了第一项。把三代接力中间的第一项挪到最后，三个已起步的时钟全部中断。还有一份消失了一代、在四条路上同时回来的算式。[四个相同的词](493-four-voices.md) · [三种写法，同一种作用](490-three-spellings.md) · [身份为什么无法唯一确定](../afterlight/RECOGNITION.md) · [实测与复查](../afterlight/AUDIT.md)
 
 **[十二代没有用处，然后突然需要 · 924 次实访](../renewal/kin/toll/twins/dormant/README.md)**。一根线在第九代有人付费写回，原分组直到第十三代才出现。另一张图里，两条相反的历史都空了十二代，恢复收益后四位新人交出同一份满分答案。[364 起问](364-dormancy.md) · [合流断点](379-empty-four.md) · [第九代的线](411-paid-once.md) · [四份相同的答案](414-four-identical.md) · [提问次序](../renewal/kin/toll/twins/dormant/TIMELINE.md) · [核验](../renewal/kin/toll/twins/dormant/AUDIT.md)
 
