@@ -114,10 +114,19 @@ def simulate():
                                 old['KM'] += row[7] != row[8]
                                 old['KB'] += row[7] != row[9]
                                 old['TC'] += row[10] != row[11]
-                                old['TX'] += row[10] != row[12]
+                                old['TX_matched'] += row[10] != row[12]
+                                # In the legacy study each donor walked on its own terrain.
+                                j = row[4] % 256 + 1
+                                dj = 4 + j % 3
+                                opening_j = opening(j, mode, policy, dj, 0)
+                                donor_j = walk(j, 2, policy, dj, 0, opening_j)[0]
+                                x = encode(walk(row[4], 3, policy, d, 0, donor_j)[0])
+                                old['TX'] += row[10] != x
+                                old['X_changed'] += row[12] != x
                                 if row[10] != row[11]:
                                     a = trial(row[4], mode, policy, d, lag)[3]['TC']
                                     require(a['action'] == 7 and a['delta'] == 0, 'legacy timing')
-    require(old == dict(n=256, KM=85, KB=44, TC=24, TX=72), 'legacy totals')
+    require(old == dict(n=256, KM=85, KB=44, TC=24, TX=72,
+                        TX_matched=30, X_changed=64), 'legacy totals')
     ledger = ''.join(json.dumps(r, separators=(',', ':')) + '\n' for r in rows)
     return dict(rows=len(rows), legacy=old, cells=cells), ledger
