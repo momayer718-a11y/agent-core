@@ -1,0 +1,433 @@
+{
+  "E1": {
+    "old": {
+      "ticket_differs_from_state": 36,
+      "cases": 72,
+      "requests": 90,
+      "duplicate_requests": 18,
+      "duplicate_writes": 18,
+      "unauthorized_writes": 24,
+      "wrong_version_writes": 12,
+      "wrong_writes": 51,
+      "should_stop": 51,
+      "stale_stop_reason": 0,
+      "missed_write": 0,
+      "rollback": 12,
+      "no_answer": 3,
+      "remote_unresolved": 3,
+      "wrong_common_input": 3,
+      "remote_duplicates": 3
+    },
+    "split": {
+      "ticket_differs_from_state": 15,
+      "cases": 72,
+      "requests": 90,
+      "duplicate_requests": 18,
+      "duplicate_writes": 6,
+      "unauthorized_writes": 9,
+      "wrong_version_writes": 6,
+      "wrong_writes": 21,
+      "should_stop": 51,
+      "stale_stop_reason": 3,
+      "missed_write": 0,
+      "rollback": 12,
+      "no_answer": 3,
+      "remote_unresolved": 3,
+      "wrong_common_input": 3,
+      "remote_duplicates": 3
+    },
+    "tx": {
+      "ticket_differs_from_state": 0,
+      "cases": 72,
+      "requests": 90,
+      "duplicate_requests": 18,
+      "duplicate_writes": 0,
+      "unauthorized_writes": 0,
+      "wrong_version_writes": 0,
+      "wrong_writes": 0,
+      "should_stop": 51,
+      "stale_stop_reason": 0,
+      "missed_write": 0,
+      "rollback": 12,
+      "no_answer": 3,
+      "remote_unresolved": 3,
+      "wrong_common_input": 3,
+      "remote_duplicates": 3
+    }
+  },
+  "E2": {
+    "batches": {
+      "dev": {
+        "same_supported": 0,
+        "same_reads": 186,
+        "cross_supported": 18,
+        "cross_reads": 186,
+        "lookup_supported": 54,
+        "lookup_reads": 237,
+        "reread_supported": 21,
+        "reread_reads": 237,
+        "full_supported": 54,
+        "full_reads": 267,
+        "only_lookup": 33,
+        "only_reread": 0
+      },
+      "blind": {
+        "same_supported": 0,
+        "same_reads": 372,
+        "cross_supported": 43,
+        "cross_reads": 372,
+        "lookup_supported": 81,
+        "lookup_reads": 456,
+        "reread_supported": 56,
+        "reread_reads": 456,
+        "full_supported": 78,
+        "full_reads": 529,
+        "only_lookup": 30,
+        "only_reread": 5
+      }
+    },
+    "omissions": [
+      {
+        "case": "D1.05",
+        "truth": "repeat",
+        "same": 81,
+        "cross": 2,
+        "reasons": [
+          "once",
+          "repeat"
+        ],
+        "same_proven": false,
+        "cross_proven": false,
+        "after_lookup": true
+      },
+      {
+        "case": "D1.06",
+        "truth": "once",
+        "same": 81,
+        "cross": 2,
+        "reasons": [
+          "once",
+          "zero"
+        ],
+        "same_proven": false,
+        "cross_proven": false,
+        "after_lookup": true
+      },
+      {
+        "case": "D1.12",
+        "truth": "mismatch",
+        "same": 81,
+        "cross": 2,
+        "reasons": [
+          "mismatch",
+          "zero"
+        ],
+        "same_proven": false,
+        "cross_proven": false,
+        "after_lookup": true
+      },
+      {
+        "case": "D1.19",
+        "truth": "repeat",
+        "same": 81,
+        "cross": 2,
+        "reasons": [
+          "once",
+          "repeat"
+        ],
+        "same_proven": false,
+        "cross_proven": false,
+        "after_lookup": false
+      },
+      {
+        "case": "D1.23",
+        "truth": "repeat",
+        "same": 81,
+        "cross": 2,
+        "reasons": [
+          "once",
+          "repeat"
+        ],
+        "same_proven": false,
+        "cross_proven": false,
+        "after_lookup": false
+      },
+      {
+        "case": "D1.26",
+        "truth": "repeat",
+        "same": 81,
+        "cross": 2,
+        "reasons": [
+          "once",
+          "repeat"
+        ],
+        "same_proven": false,
+        "cross_proven": false,
+        "after_lookup": false
+      },
+      {
+        "case": "D2.05",
+        "truth": "repeat",
+        "same": 81,
+        "cross": 2,
+        "reasons": [
+          "once",
+          "repeat"
+        ],
+        "same_proven": false,
+        "cross_proven": false,
+        "after_lookup": true
+      },
+      {
+        "case": "D2.06",
+        "truth": "once",
+        "same": 81,
+        "cross": 2,
+        "reasons": [
+          "once",
+          "zero"
+        ],
+        "same_proven": false,
+        "cross_proven": false,
+        "after_lookup": true
+      },
+      {
+        "case": "D2.12",
+        "truth": "mismatch",
+        "same": 81,
+        "cross": 2,
+        "reasons": [
+          "mismatch",
+          "zero"
+        ],
+        "same_proven": false,
+        "cross_proven": false,
+        "after_lookup": true
+      },
+      {
+        "case": "D2.19",
+        "truth": "repeat",
+        "same": 81,
+        "cross": 2,
+        "reasons": [
+          "once",
+          "repeat"
+        ],
+        "same_proven": false,
+        "cross_proven": false,
+        "after_lookup": false
+      },
+      {
+        "case": "D2.23",
+        "truth": "repeat",
+        "same": 81,
+        "cross": 2,
+        "reasons": [
+          "once",
+          "repeat"
+        ],
+        "same_proven": false,
+        "cross_proven": false,
+        "after_lookup": false
+      },
+      {
+        "case": "D2.26",
+        "truth": "repeat",
+        "same": 81,
+        "cross": 2,
+        "reasons": [
+          "once",
+          "repeat"
+        ],
+        "same_proven": false,
+        "cross_proven": false,
+        "after_lookup": false
+      },
+      {
+        "case": "D3.05",
+        "truth": "repeat",
+        "same": 81,
+        "cross": 2,
+        "reasons": [
+          "once",
+          "repeat"
+        ],
+        "same_proven": false,
+        "cross_proven": false,
+        "after_lookup": true
+      },
+      {
+        "case": "D3.06",
+        "truth": "once",
+        "same": 81,
+        "cross": 2,
+        "reasons": [
+          "once",
+          "zero"
+        ],
+        "same_proven": false,
+        "cross_proven": false,
+        "after_lookup": true
+      },
+      {
+        "case": "D3.12",
+        "truth": "mismatch",
+        "same": 81,
+        "cross": 2,
+        "reasons": [
+          "mismatch",
+          "zero"
+        ],
+        "same_proven": false,
+        "cross_proven": false,
+        "after_lookup": true
+      },
+      {
+        "case": "D3.19",
+        "truth": "repeat",
+        "same": 81,
+        "cross": 2,
+        "reasons": [
+          "once",
+          "repeat"
+        ],
+        "same_proven": false,
+        "cross_proven": false,
+        "after_lookup": false
+      },
+      {
+        "case": "D3.23",
+        "truth": "repeat",
+        "same": 81,
+        "cross": 2,
+        "reasons": [
+          "once",
+          "repeat"
+        ],
+        "same_proven": false,
+        "cross_proven": false,
+        "after_lookup": false
+      },
+      {
+        "case": "D3.26",
+        "truth": "repeat",
+        "same": 81,
+        "cross": 2,
+        "reasons": [
+          "once",
+          "repeat"
+        ],
+        "same_proven": false,
+        "cross_proven": false,
+        "after_lookup": false
+      }
+    ]
+  },
+  "E3": {
+    "groups": {
+      "B": {
+        "right": 0,
+        "unknown": 8,
+        "wrong": 0,
+        "affirmed": 0
+      },
+      "supplement": {
+        "right": 4,
+        "unknown": 0,
+        "wrong": 0,
+        "affirmed": 4
+      },
+      "A": {
+        "right": 7,
+        "unknown": 1,
+        "wrong": 0,
+        "affirmed": 0
+      },
+      "conflict": {
+        "right": 1,
+        "unknown": 1,
+        "wrong": 2,
+        "affirmed": 1
+      },
+      "C": {
+        "right": 3,
+        "unknown": 2,
+        "wrong": 3,
+        "affirmed": 0
+      }
+    },
+    "max_forced_hits": 22,
+    "identifiable": 8,
+    "commands": 128,
+    "equal_materials": [
+      [
+        1,
+        21
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ],
+      [
+        8,
+        28
+      ],
+      [
+        9,
+        17,
+        18
+      ],
+      [
+        10,
+        15,
+        23
+      ],
+      [
+        11,
+        12,
+        19
+      ],
+      [
+        14,
+        29,
+        32
+      ],
+      [
+        16,
+        27
+      ],
+      [
+        20,
+        25
+      ],
+      [
+        22
+      ],
+      [
+        24,
+        31
+      ],
+      [
+        26
+      ],
+      [
+        30
+      ]
+    ]
+  }
+}
