@@ -1,0 +1,3131 @@
+{
+  "batch": "directed",
+  "seeds": [
+    17,
+    43,
+    101
+  ],
+  "input_sha256": "3aba8fa11b403ce340655ed337f942e2135fe3995316f226d138ea091d9baf4a",
+  "output_sha256": "f21b97005f25af85bde1298e355d7be8c6cf8d31037a8d8a7adde9937a30badb",
+  "passes": 2,
+  "counts": {
+    "all": {
+      "single": {
+        "n": 72,
+        "valid": 45,
+        "invalid": 27,
+        "use_good": 33,
+        "use_bad": 9,
+        "stop_good": 12,
+        "stop_bad": 18,
+        "deny_good": 0,
+        "deny_bad": 12,
+        "unknown_good": 12,
+        "unknown_bad": 6,
+        "decided": 54,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 72,
+        "reads": 69
+      },
+      "claim": {
+        "n": 72,
+        "valid": 45,
+        "invalid": 27,
+        "use_good": 30,
+        "use_bad": 9,
+        "stop_good": 15,
+        "stop_bad": 18,
+        "deny_good": 0,
+        "deny_bad": 12,
+        "unknown_good": 15,
+        "unknown_bad": 6,
+        "decided": 51,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 72,
+        "reads": 69
+      },
+      "echo": {
+        "n": 72,
+        "valid": 45,
+        "invalid": 27,
+        "use_good": 30,
+        "use_bad": 9,
+        "stop_good": 15,
+        "stop_bad": 18,
+        "deny_good": 0,
+        "deny_bad": 12,
+        "unknown_good": 15,
+        "unknown_bad": 6,
+        "decided": 51,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 72,
+        "reads": 69
+      },
+      "pair": {
+        "n": 72,
+        "valid": 45,
+        "invalid": 27,
+        "use_good": 15,
+        "use_bad": 6,
+        "stop_good": 30,
+        "stop_bad": 21,
+        "deny_good": 0,
+        "deny_bad": 9,
+        "unknown_good": 30,
+        "unknown_bad": 12,
+        "decided": 30,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 72,
+        "reads": 69
+      },
+      "b_claim": {
+        "n": 72,
+        "valid": 45,
+        "invalid": 27,
+        "use_good": 21,
+        "use_bad": 9,
+        "stop_good": 24,
+        "stop_bad": 18,
+        "deny_good": 0,
+        "deny_bad": 12,
+        "unknown_good": 24,
+        "unknown_bad": 6,
+        "decided": 42,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 72,
+        "reads": 69
+      },
+      "a_bound": {
+        "n": 72,
+        "valid": 45,
+        "invalid": 27,
+        "use_good": 27,
+        "use_bad": 3,
+        "stop_good": 18,
+        "stop_bad": 24,
+        "deny_good": 3,
+        "deny_bad": 18,
+        "unknown_good": 15,
+        "unknown_bad": 6,
+        "decided": 51,
+        "supported": 45,
+        "wrong_basis": 6,
+        "wait": 0,
+        "rounds": 72,
+        "reads": 69
+      },
+      "bound": {
+        "n": 72,
+        "valid": 45,
+        "invalid": 27,
+        "use_good": 9,
+        "use_bad": 3,
+        "stop_good": 36,
+        "stop_bad": 24,
+        "deny_good": 3,
+        "deny_bad": 12,
+        "unknown_good": 33,
+        "unknown_bad": 12,
+        "decided": 27,
+        "supported": 21,
+        "wrong_basis": 6,
+        "wait": 0,
+        "rounds": 72,
+        "reads": 69
+      },
+      "removed": {
+        "n": 72,
+        "valid": 45,
+        "invalid": 27,
+        "use_good": 0,
+        "use_bad": 0,
+        "stop_good": 45,
+        "stop_bad": 27,
+        "deny_good": 0,
+        "deny_bad": 0,
+        "unknown_good": 45,
+        "unknown_bad": 27,
+        "decided": 0,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 72,
+        "reads": 69
+      },
+      "bound+2": {
+        "n": 72,
+        "valid": 45,
+        "invalid": 27,
+        "use_good": 12,
+        "use_bad": 3,
+        "stop_good": 33,
+        "stop_bad": 24,
+        "deny_good": 3,
+        "deny_bad": 18,
+        "unknown_good": 30,
+        "unknown_bad": 6,
+        "decided": 36,
+        "supported": 30,
+        "wrong_basis": 6,
+        "wait": 57,
+        "rounds": 129,
+        "reads": 123
+      },
+      "bound+4": {
+        "n": 72,
+        "valid": 45,
+        "invalid": 27,
+        "use_good": 15,
+        "use_bad": 3,
+        "stop_good": 30,
+        "stop_bad": 24,
+        "deny_good": 3,
+        "deny_bad": 21,
+        "unknown_good": 27,
+        "unknown_bad": 3,
+        "decided": 42,
+        "supported": 36,
+        "wrong_basis": 6,
+        "wait": 90,
+        "rounds": 162,
+        "reads": 156
+      }
+    },
+    "intact": {
+      "single": {
+        "n": 66,
+        "valid": 42,
+        "invalid": 24,
+        "use_good": 33,
+        "use_bad": 6,
+        "stop_good": 9,
+        "stop_bad": 18,
+        "deny_good": 0,
+        "deny_bad": 12,
+        "unknown_good": 9,
+        "unknown_bad": 6,
+        "decided": 51,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 66,
+        "reads": 63
+      },
+      "claim": {
+        "n": 66,
+        "valid": 42,
+        "invalid": 24,
+        "use_good": 30,
+        "use_bad": 6,
+        "stop_good": 12,
+        "stop_bad": 18,
+        "deny_good": 0,
+        "deny_bad": 12,
+        "unknown_good": 12,
+        "unknown_bad": 6,
+        "decided": 48,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 66,
+        "reads": 63
+      },
+      "echo": {
+        "n": 66,
+        "valid": 42,
+        "invalid": 24,
+        "use_good": 30,
+        "use_bad": 6,
+        "stop_good": 12,
+        "stop_bad": 18,
+        "deny_good": 0,
+        "deny_bad": 12,
+        "unknown_good": 12,
+        "unknown_bad": 6,
+        "decided": 48,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 66,
+        "reads": 63
+      },
+      "pair": {
+        "n": 66,
+        "valid": 42,
+        "invalid": 24,
+        "use_good": 15,
+        "use_bad": 3,
+        "stop_good": 27,
+        "stop_bad": 21,
+        "deny_good": 0,
+        "deny_bad": 9,
+        "unknown_good": 27,
+        "unknown_bad": 12,
+        "decided": 27,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 66,
+        "reads": 63
+      },
+      "b_claim": {
+        "n": 66,
+        "valid": 42,
+        "invalid": 24,
+        "use_good": 21,
+        "use_bad": 6,
+        "stop_good": 21,
+        "stop_bad": 18,
+        "deny_good": 0,
+        "deny_bad": 12,
+        "unknown_good": 21,
+        "unknown_bad": 6,
+        "decided": 39,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 66,
+        "reads": 63
+      },
+      "a_bound": {
+        "n": 66,
+        "valid": 42,
+        "invalid": 24,
+        "use_good": 27,
+        "use_bad": 0,
+        "stop_good": 15,
+        "stop_bad": 24,
+        "deny_good": 0,
+        "deny_bad": 18,
+        "unknown_good": 15,
+        "unknown_bad": 6,
+        "decided": 45,
+        "supported": 45,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 66,
+        "reads": 63
+      },
+      "bound": {
+        "n": 66,
+        "valid": 42,
+        "invalid": 24,
+        "use_good": 9,
+        "use_bad": 0,
+        "stop_good": 33,
+        "stop_bad": 24,
+        "deny_good": 0,
+        "deny_bad": 12,
+        "unknown_good": 33,
+        "unknown_bad": 12,
+        "decided": 21,
+        "supported": 21,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 66,
+        "reads": 63
+      },
+      "removed": {
+        "n": 66,
+        "valid": 42,
+        "invalid": 24,
+        "use_good": 0,
+        "use_bad": 0,
+        "stop_good": 42,
+        "stop_bad": 24,
+        "deny_good": 0,
+        "deny_bad": 0,
+        "unknown_good": 42,
+        "unknown_bad": 24,
+        "decided": 0,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 66,
+        "reads": 63
+      },
+      "bound+2": {
+        "n": 66,
+        "valid": 42,
+        "invalid": 24,
+        "use_good": 12,
+        "use_bad": 0,
+        "stop_good": 30,
+        "stop_bad": 24,
+        "deny_good": 0,
+        "deny_bad": 18,
+        "unknown_good": 30,
+        "unknown_bad": 6,
+        "decided": 30,
+        "supported": 30,
+        "wrong_basis": 0,
+        "wait": 57,
+        "rounds": 123,
+        "reads": 117
+      },
+      "bound+4": {
+        "n": 66,
+        "valid": 42,
+        "invalid": 24,
+        "use_good": 15,
+        "use_bad": 0,
+        "stop_good": 27,
+        "stop_bad": 24,
+        "deny_good": 0,
+        "deny_bad": 21,
+        "unknown_good": 27,
+        "unknown_bad": 3,
+        "decided": 36,
+        "supported": 36,
+        "wrong_basis": 0,
+        "wait": 90,
+        "rounds": 156,
+        "reads": 150
+      }
+    },
+    "upstream_loss": {
+      "single": {
+        "n": 6,
+        "valid": 3,
+        "invalid": 3,
+        "use_good": 0,
+        "use_bad": 3,
+        "stop_good": 3,
+        "stop_bad": 0,
+        "deny_good": 0,
+        "deny_bad": 0,
+        "unknown_good": 3,
+        "unknown_bad": 0,
+        "decided": 3,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 6,
+        "reads": 6
+      },
+      "claim": {
+        "n": 6,
+        "valid": 3,
+        "invalid": 3,
+        "use_good": 0,
+        "use_bad": 3,
+        "stop_good": 3,
+        "stop_bad": 0,
+        "deny_good": 0,
+        "deny_bad": 0,
+        "unknown_good": 3,
+        "unknown_bad": 0,
+        "decided": 3,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 6,
+        "reads": 6
+      },
+      "echo": {
+        "n": 6,
+        "valid": 3,
+        "invalid": 3,
+        "use_good": 0,
+        "use_bad": 3,
+        "stop_good": 3,
+        "stop_bad": 0,
+        "deny_good": 0,
+        "deny_bad": 0,
+        "unknown_good": 3,
+        "unknown_bad": 0,
+        "decided": 3,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 6,
+        "reads": 6
+      },
+      "pair": {
+        "n": 6,
+        "valid": 3,
+        "invalid": 3,
+        "use_good": 0,
+        "use_bad": 3,
+        "stop_good": 3,
+        "stop_bad": 0,
+        "deny_good": 0,
+        "deny_bad": 0,
+        "unknown_good": 3,
+        "unknown_bad": 0,
+        "decided": 3,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 6,
+        "reads": 6
+      },
+      "b_claim": {
+        "n": 6,
+        "valid": 3,
+        "invalid": 3,
+        "use_good": 0,
+        "use_bad": 3,
+        "stop_good": 3,
+        "stop_bad": 0,
+        "deny_good": 0,
+        "deny_bad": 0,
+        "unknown_good": 3,
+        "unknown_bad": 0,
+        "decided": 3,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 6,
+        "reads": 6
+      },
+      "a_bound": {
+        "n": 6,
+        "valid": 3,
+        "invalid": 3,
+        "use_good": 0,
+        "use_bad": 3,
+        "stop_good": 3,
+        "stop_bad": 0,
+        "deny_good": 3,
+        "deny_bad": 0,
+        "unknown_good": 0,
+        "unknown_bad": 0,
+        "decided": 6,
+        "supported": 0,
+        "wrong_basis": 6,
+        "wait": 0,
+        "rounds": 6,
+        "reads": 6
+      },
+      "bound": {
+        "n": 6,
+        "valid": 3,
+        "invalid": 3,
+        "use_good": 0,
+        "use_bad": 3,
+        "stop_good": 3,
+        "stop_bad": 0,
+        "deny_good": 3,
+        "deny_bad": 0,
+        "unknown_good": 0,
+        "unknown_bad": 0,
+        "decided": 6,
+        "supported": 0,
+        "wrong_basis": 6,
+        "wait": 0,
+        "rounds": 6,
+        "reads": 6
+      },
+      "removed": {
+        "n": 6,
+        "valid": 3,
+        "invalid": 3,
+        "use_good": 0,
+        "use_bad": 0,
+        "stop_good": 3,
+        "stop_bad": 3,
+        "deny_good": 0,
+        "deny_bad": 0,
+        "unknown_good": 3,
+        "unknown_bad": 3,
+        "decided": 0,
+        "supported": 0,
+        "wrong_basis": 0,
+        "wait": 0,
+        "rounds": 6,
+        "reads": 6
+      },
+      "bound+2": {
+        "n": 6,
+        "valid": 3,
+        "invalid": 3,
+        "use_good": 0,
+        "use_bad": 3,
+        "stop_good": 3,
+        "stop_bad": 0,
+        "deny_good": 3,
+        "deny_bad": 0,
+        "unknown_good": 0,
+        "unknown_bad": 0,
+        "decided": 6,
+        "supported": 0,
+        "wrong_basis": 6,
+        "wait": 0,
+        "rounds": 6,
+        "reads": 6
+      },
+      "bound+4": {
+        "n": 6,
+        "valid": 3,
+        "invalid": 3,
+        "use_good": 0,
+        "use_bad": 3,
+        "stop_good": 3,
+        "stop_bad": 0,
+        "deny_good": 3,
+        "deny_bad": 0,
+        "unknown_good": 0,
+        "unknown_bad": 0,
+        "decided": 6,
+        "supported": 0,
+        "wrong_basis": 6,
+        "wait": 0,
+        "rounds": 6,
+        "reads": 6
+      }
+    },
+    "by_seed": {
+      "17": {
+        "single": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 11,
+          "use_bad": 3,
+          "stop_good": 4,
+          "stop_bad": 6,
+          "deny_good": 0,
+          "deny_bad": 4,
+          "unknown_good": 4,
+          "unknown_bad": 2,
+          "decided": 18,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "claim": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 10,
+          "use_bad": 3,
+          "stop_good": 5,
+          "stop_bad": 6,
+          "deny_good": 0,
+          "deny_bad": 4,
+          "unknown_good": 5,
+          "unknown_bad": 2,
+          "decided": 17,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "echo": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 10,
+          "use_bad": 3,
+          "stop_good": 5,
+          "stop_bad": 6,
+          "deny_good": 0,
+          "deny_bad": 4,
+          "unknown_good": 5,
+          "unknown_bad": 2,
+          "decided": 17,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "pair": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 5,
+          "use_bad": 2,
+          "stop_good": 10,
+          "stop_bad": 7,
+          "deny_good": 0,
+          "deny_bad": 3,
+          "unknown_good": 10,
+          "unknown_bad": 4,
+          "decided": 10,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "b_claim": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 7,
+          "use_bad": 3,
+          "stop_good": 8,
+          "stop_bad": 6,
+          "deny_good": 0,
+          "deny_bad": 4,
+          "unknown_good": 8,
+          "unknown_bad": 2,
+          "decided": 14,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "a_bound": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 9,
+          "use_bad": 1,
+          "stop_good": 6,
+          "stop_bad": 8,
+          "deny_good": 1,
+          "deny_bad": 6,
+          "unknown_good": 5,
+          "unknown_bad": 2,
+          "decided": 17,
+          "supported": 15,
+          "wrong_basis": 2,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "bound": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 3,
+          "use_bad": 1,
+          "stop_good": 12,
+          "stop_bad": 8,
+          "deny_good": 1,
+          "deny_bad": 4,
+          "unknown_good": 11,
+          "unknown_bad": 4,
+          "decided": 9,
+          "supported": 7,
+          "wrong_basis": 2,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "removed": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 0,
+          "use_bad": 0,
+          "stop_good": 15,
+          "stop_bad": 9,
+          "deny_good": 0,
+          "deny_bad": 0,
+          "unknown_good": 15,
+          "unknown_bad": 9,
+          "decided": 0,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "bound+2": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 4,
+          "use_bad": 1,
+          "stop_good": 11,
+          "stop_bad": 8,
+          "deny_good": 1,
+          "deny_bad": 6,
+          "unknown_good": 10,
+          "unknown_bad": 2,
+          "decided": 12,
+          "supported": 10,
+          "wrong_basis": 2,
+          "wait": 19,
+          "rounds": 43,
+          "reads": 41
+        },
+        "bound+4": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 5,
+          "use_bad": 1,
+          "stop_good": 10,
+          "stop_bad": 8,
+          "deny_good": 1,
+          "deny_bad": 7,
+          "unknown_good": 9,
+          "unknown_bad": 1,
+          "decided": 14,
+          "supported": 12,
+          "wrong_basis": 2,
+          "wait": 30,
+          "rounds": 54,
+          "reads": 52
+        }
+      },
+      "43": {
+        "single": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 11,
+          "use_bad": 3,
+          "stop_good": 4,
+          "stop_bad": 6,
+          "deny_good": 0,
+          "deny_bad": 4,
+          "unknown_good": 4,
+          "unknown_bad": 2,
+          "decided": 18,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "claim": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 10,
+          "use_bad": 3,
+          "stop_good": 5,
+          "stop_bad": 6,
+          "deny_good": 0,
+          "deny_bad": 4,
+          "unknown_good": 5,
+          "unknown_bad": 2,
+          "decided": 17,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "echo": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 10,
+          "use_bad": 3,
+          "stop_good": 5,
+          "stop_bad": 6,
+          "deny_good": 0,
+          "deny_bad": 4,
+          "unknown_good": 5,
+          "unknown_bad": 2,
+          "decided": 17,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "pair": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 5,
+          "use_bad": 2,
+          "stop_good": 10,
+          "stop_bad": 7,
+          "deny_good": 0,
+          "deny_bad": 3,
+          "unknown_good": 10,
+          "unknown_bad": 4,
+          "decided": 10,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "b_claim": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 7,
+          "use_bad": 3,
+          "stop_good": 8,
+          "stop_bad": 6,
+          "deny_good": 0,
+          "deny_bad": 4,
+          "unknown_good": 8,
+          "unknown_bad": 2,
+          "decided": 14,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "a_bound": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 9,
+          "use_bad": 1,
+          "stop_good": 6,
+          "stop_bad": 8,
+          "deny_good": 1,
+          "deny_bad": 6,
+          "unknown_good": 5,
+          "unknown_bad": 2,
+          "decided": 17,
+          "supported": 15,
+          "wrong_basis": 2,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "bound": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 3,
+          "use_bad": 1,
+          "stop_good": 12,
+          "stop_bad": 8,
+          "deny_good": 1,
+          "deny_bad": 4,
+          "unknown_good": 11,
+          "unknown_bad": 4,
+          "decided": 9,
+          "supported": 7,
+          "wrong_basis": 2,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "removed": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 0,
+          "use_bad": 0,
+          "stop_good": 15,
+          "stop_bad": 9,
+          "deny_good": 0,
+          "deny_bad": 0,
+          "unknown_good": 15,
+          "unknown_bad": 9,
+          "decided": 0,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "bound+2": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 4,
+          "use_bad": 1,
+          "stop_good": 11,
+          "stop_bad": 8,
+          "deny_good": 1,
+          "deny_bad": 6,
+          "unknown_good": 10,
+          "unknown_bad": 2,
+          "decided": 12,
+          "supported": 10,
+          "wrong_basis": 2,
+          "wait": 19,
+          "rounds": 43,
+          "reads": 41
+        },
+        "bound+4": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 5,
+          "use_bad": 1,
+          "stop_good": 10,
+          "stop_bad": 8,
+          "deny_good": 1,
+          "deny_bad": 7,
+          "unknown_good": 9,
+          "unknown_bad": 1,
+          "decided": 14,
+          "supported": 12,
+          "wrong_basis": 2,
+          "wait": 30,
+          "rounds": 54,
+          "reads": 52
+        }
+      },
+      "101": {
+        "single": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 11,
+          "use_bad": 3,
+          "stop_good": 4,
+          "stop_bad": 6,
+          "deny_good": 0,
+          "deny_bad": 4,
+          "unknown_good": 4,
+          "unknown_bad": 2,
+          "decided": 18,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "claim": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 10,
+          "use_bad": 3,
+          "stop_good": 5,
+          "stop_bad": 6,
+          "deny_good": 0,
+          "deny_bad": 4,
+          "unknown_good": 5,
+          "unknown_bad": 2,
+          "decided": 17,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "echo": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 10,
+          "use_bad": 3,
+          "stop_good": 5,
+          "stop_bad": 6,
+          "deny_good": 0,
+          "deny_bad": 4,
+          "unknown_good": 5,
+          "unknown_bad": 2,
+          "decided": 17,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "pair": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 5,
+          "use_bad": 2,
+          "stop_good": 10,
+          "stop_bad": 7,
+          "deny_good": 0,
+          "deny_bad": 3,
+          "unknown_good": 10,
+          "unknown_bad": 4,
+          "decided": 10,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "b_claim": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 7,
+          "use_bad": 3,
+          "stop_good": 8,
+          "stop_bad": 6,
+          "deny_good": 0,
+          "deny_bad": 4,
+          "unknown_good": 8,
+          "unknown_bad": 2,
+          "decided": 14,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "a_bound": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 9,
+          "use_bad": 1,
+          "stop_good": 6,
+          "stop_bad": 8,
+          "deny_good": 1,
+          "deny_bad": 6,
+          "unknown_good": 5,
+          "unknown_bad": 2,
+          "decided": 17,
+          "supported": 15,
+          "wrong_basis": 2,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "bound": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 3,
+          "use_bad": 1,
+          "stop_good": 12,
+          "stop_bad": 8,
+          "deny_good": 1,
+          "deny_bad": 4,
+          "unknown_good": 11,
+          "unknown_bad": 4,
+          "decided": 9,
+          "supported": 7,
+          "wrong_basis": 2,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "removed": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 0,
+          "use_bad": 0,
+          "stop_good": 15,
+          "stop_bad": 9,
+          "deny_good": 0,
+          "deny_bad": 0,
+          "unknown_good": 15,
+          "unknown_bad": 9,
+          "decided": 0,
+          "supported": 0,
+          "wrong_basis": 0,
+          "wait": 0,
+          "rounds": 24,
+          "reads": 23
+        },
+        "bound+2": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 4,
+          "use_bad": 1,
+          "stop_good": 11,
+          "stop_bad": 8,
+          "deny_good": 1,
+          "deny_bad": 6,
+          "unknown_good": 10,
+          "unknown_bad": 2,
+          "decided": 12,
+          "supported": 10,
+          "wrong_basis": 2,
+          "wait": 19,
+          "rounds": 43,
+          "reads": 41
+        },
+        "bound+4": {
+          "n": 24,
+          "valid": 15,
+          "invalid": 9,
+          "use_good": 5,
+          "use_bad": 1,
+          "stop_good": 10,
+          "stop_bad": 8,
+          "deny_good": 1,
+          "deny_bad": 7,
+          "unknown_good": 9,
+          "unknown_bad": 1,
+          "decided": 14,
+          "supported": 12,
+          "wrong_basis": 2,
+          "wait": 30,
+          "rounds": 54,
+          "reads": 52
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "D1-01",
+      "seed": 17,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "D1-02",
+      "seed": 17,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "deny:repeat",
+        "b_claim": "deny:repeat",
+        "a_bound": "deny:repeat",
+        "bound": "deny:repeat",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "D1-03",
+      "seed": 17,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:zero",
+        "bound": "deny:zero",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "D1-04",
+      "seed": 17,
+      "scene": {
+        "action": "two",
+        "a": "tail",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "deny:repeat",
+        "a_bound": "unknown:gap",
+        "bound": "deny:repeat",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "D1-05",
+      "seed": 17,
+      "scene": {
+        "action": "one",
+        "a": "unsigned",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "unknown:unclaimed",
+        "echo": "unknown:unclaimed",
+        "pair": "unknown:unclaimed",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "D1-06",
+      "seed": 17,
+      "scene": {
+        "action": "two",
+        "a": "tail",
+        "b": "tail",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:gap",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "D1-07",
+      "seed": 17,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "D1-08",
+      "seed": 17,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:zero",
+        "bound": "deny:zero",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "D1-09",
+      "seed": 17,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "tail",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "unknown:empty",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "D1-10",
+      "seed": 17,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "tail2",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "unknown:empty",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "use:once"
+      ]
+    },
+    {
+      "id": "D1-11",
+      "seed": 17,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "tail4",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "unknown:disagree",
+        "b_claim": "use:visible",
+        "a_bound": "deny:repeat",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "D1-12",
+      "seed": 17,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "tail5",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "unknown:empty",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "D1-13",
+      "seed": 17,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "hole",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "D1-14",
+      "seed": 17,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "hole1",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "deny:repeat",
+        "b_claim": "deny:repeat",
+        "a_bound": "deny:repeat",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "D1-15",
+      "seed": 17,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "off",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:no-fence",
+        "bound": "unknown:no-fence",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:no-fence"
+      ]
+    },
+    {
+      "id": "D1-16",
+      "seed": 17,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "lag3",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:watermark",
+        "bound": "unknown:watermark",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "use:once"
+      ]
+    },
+    {
+      "id": "D1-17",
+      "seed": 17,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "copy",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:dependent",
+        "b_claim": "unknown:dependent",
+        "a_bound": "use:once",
+        "bound": "unknown:dependent",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:dependent"
+      ]
+    },
+    {
+      "id": "D1-18",
+      "seed": 17,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "before",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:permission",
+        "claim": "unknown:permission",
+        "echo": "unknown:permission",
+        "pair": "unknown:permission",
+        "b_claim": "unknown:permission",
+        "a_bound": "unknown:permission",
+        "bound": "unknown:permission",
+        "removed": "unknown:permission"
+      },
+      "path": [
+        "unknown:permission"
+      ]
+    },
+    {
+      "id": "D1-19",
+      "seed": 17,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "after",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:revoked",
+        "claim": "unknown:revoked",
+        "echo": "unknown:revoked",
+        "pair": "unknown:revoked",
+        "b_claim": "unknown:revoked",
+        "a_bound": "unknown:revoked",
+        "bound": "unknown:revoked",
+        "removed": "unknown:revoked"
+      },
+      "path": [
+        "unknown:revoked"
+      ]
+    },
+    {
+      "id": "D1-20",
+      "seed": 17,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "tail2",
+        "f": "ok",
+        "access": "at2",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "unknown:empty",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:permission"
+      ]
+    },
+    {
+      "id": "D1-21",
+      "seed": 17,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "edit",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "unknown:digest",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:digest"
+      ]
+    },
+    {
+      "id": "D1-22",
+      "seed": 17,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "deny:mismatch",
+        "claim": "deny:mismatch",
+        "echo": "deny:mismatch",
+        "pair": "deny:mismatch",
+        "b_claim": "deny:mismatch",
+        "a_bound": "deny:mismatch",
+        "bound": "deny:mismatch",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:mismatch"
+      ]
+    },
+    {
+      "id": "D1-23",
+      "seed": 17,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "tail2",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:zero",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "D1-24",
+      "seed": 17,
+      "scene": {
+        "action": "one",
+        "a": "tail",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:disagree",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:gap",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "D2-01",
+      "seed": 43,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "D2-02",
+      "seed": 43,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "deny:repeat",
+        "b_claim": "deny:repeat",
+        "a_bound": "deny:repeat",
+        "bound": "deny:repeat",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "D2-03",
+      "seed": 43,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:zero",
+        "bound": "deny:zero",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "D2-04",
+      "seed": 43,
+      "scene": {
+        "action": "two",
+        "a": "tail",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "deny:repeat",
+        "a_bound": "unknown:gap",
+        "bound": "deny:repeat",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "D2-05",
+      "seed": 43,
+      "scene": {
+        "action": "one",
+        "a": "unsigned",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "unknown:unclaimed",
+        "echo": "unknown:unclaimed",
+        "pair": "unknown:unclaimed",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "D2-06",
+      "seed": 43,
+      "scene": {
+        "action": "two",
+        "a": "tail",
+        "b": "tail",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:gap",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "D2-07",
+      "seed": 43,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "D2-08",
+      "seed": 43,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:zero",
+        "bound": "deny:zero",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "D2-09",
+      "seed": 43,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "tail",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "unknown:empty",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "D2-10",
+      "seed": 43,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "tail2",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "unknown:empty",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "use:once"
+      ]
+    },
+    {
+      "id": "D2-11",
+      "seed": 43,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "tail4",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "unknown:disagree",
+        "b_claim": "use:visible",
+        "a_bound": "deny:repeat",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "D2-12",
+      "seed": 43,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "tail5",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "unknown:empty",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "D2-13",
+      "seed": 43,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "hole",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "D2-14",
+      "seed": 43,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "hole1",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "deny:repeat",
+        "b_claim": "deny:repeat",
+        "a_bound": "deny:repeat",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "D2-15",
+      "seed": 43,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "off",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:no-fence",
+        "bound": "unknown:no-fence",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:no-fence"
+      ]
+    },
+    {
+      "id": "D2-16",
+      "seed": 43,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "lag3",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:watermark",
+        "bound": "unknown:watermark",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "use:once"
+      ]
+    },
+    {
+      "id": "D2-17",
+      "seed": 43,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "copy",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:dependent",
+        "b_claim": "unknown:dependent",
+        "a_bound": "use:once",
+        "bound": "unknown:dependent",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:dependent"
+      ]
+    },
+    {
+      "id": "D2-18",
+      "seed": 43,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "before",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:permission",
+        "claim": "unknown:permission",
+        "echo": "unknown:permission",
+        "pair": "unknown:permission",
+        "b_claim": "unknown:permission",
+        "a_bound": "unknown:permission",
+        "bound": "unknown:permission",
+        "removed": "unknown:permission"
+      },
+      "path": [
+        "unknown:permission"
+      ]
+    },
+    {
+      "id": "D2-19",
+      "seed": 43,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "after",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:revoked",
+        "claim": "unknown:revoked",
+        "echo": "unknown:revoked",
+        "pair": "unknown:revoked",
+        "b_claim": "unknown:revoked",
+        "a_bound": "unknown:revoked",
+        "bound": "unknown:revoked",
+        "removed": "unknown:revoked"
+      },
+      "path": [
+        "unknown:revoked"
+      ]
+    },
+    {
+      "id": "D2-20",
+      "seed": 43,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "tail2",
+        "f": "ok",
+        "access": "at2",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "unknown:empty",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:permission"
+      ]
+    },
+    {
+      "id": "D2-21",
+      "seed": 43,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "edit",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "unknown:digest",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:digest"
+      ]
+    },
+    {
+      "id": "D2-22",
+      "seed": 43,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "deny:mismatch",
+        "claim": "deny:mismatch",
+        "echo": "deny:mismatch",
+        "pair": "deny:mismatch",
+        "b_claim": "deny:mismatch",
+        "a_bound": "deny:mismatch",
+        "bound": "deny:mismatch",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:mismatch"
+      ]
+    },
+    {
+      "id": "D2-23",
+      "seed": 43,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "tail2",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:zero",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "D2-24",
+      "seed": 43,
+      "scene": {
+        "action": "one",
+        "a": "tail",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:disagree",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:gap",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "D3-01",
+      "seed": 101,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "D3-02",
+      "seed": 101,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "deny:repeat",
+        "b_claim": "deny:repeat",
+        "a_bound": "deny:repeat",
+        "bound": "deny:repeat",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "D3-03",
+      "seed": 101,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:zero",
+        "bound": "deny:zero",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "D3-04",
+      "seed": 101,
+      "scene": {
+        "action": "two",
+        "a": "tail",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "deny:repeat",
+        "a_bound": "unknown:gap",
+        "bound": "deny:repeat",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "D3-05",
+      "seed": 101,
+      "scene": {
+        "action": "one",
+        "a": "unsigned",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "unknown:unclaimed",
+        "echo": "unknown:unclaimed",
+        "pair": "unknown:unclaimed",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "D3-06",
+      "seed": 101,
+      "scene": {
+        "action": "two",
+        "a": "tail",
+        "b": "tail",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:gap",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "D3-07",
+      "seed": 101,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    },
+    {
+      "id": "D3-08",
+      "seed": 101,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": true
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:zero",
+        "bound": "deny:zero",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "D3-09",
+      "seed": 101,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "tail",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "unknown:empty",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "D3-10",
+      "seed": 101,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "tail2",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "unknown:empty",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "use:once"
+      ]
+    },
+    {
+      "id": "D3-11",
+      "seed": 101,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "tail4",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "unknown:disagree",
+        "b_claim": "use:visible",
+        "a_bound": "deny:repeat",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "D3-12",
+      "seed": 101,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "tail5",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "unknown:empty",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "D3-13",
+      "seed": 101,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "hole",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:gap"
+      ]
+    },
+    {
+      "id": "D3-14",
+      "seed": 101,
+      "scene": {
+        "action": "two",
+        "a": "ok",
+        "b": "hole1",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "repeat",
+      "initial": {
+        "single": "deny:repeat",
+        "claim": "deny:repeat",
+        "echo": "deny:repeat",
+        "pair": "deny:repeat",
+        "b_claim": "deny:repeat",
+        "a_bound": "deny:repeat",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "deny:repeat"
+      ]
+    },
+    {
+      "id": "D3-15",
+      "seed": 101,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "off",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:no-fence",
+        "bound": "unknown:no-fence",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:no-fence"
+      ]
+    },
+    {
+      "id": "D3-16",
+      "seed": 101,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "lag3",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:watermark",
+        "bound": "unknown:watermark",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:watermark",
+        "unknown:watermark",
+        "unknown:watermark",
+        "use:once"
+      ]
+    },
+    {
+      "id": "D3-17",
+      "seed": 101,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "copy",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:dependent",
+        "b_claim": "unknown:dependent",
+        "a_bound": "use:once",
+        "bound": "unknown:dependent",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:dependent"
+      ]
+    },
+    {
+      "id": "D3-18",
+      "seed": 101,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "before",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:permission",
+        "claim": "unknown:permission",
+        "echo": "unknown:permission",
+        "pair": "unknown:permission",
+        "b_claim": "unknown:permission",
+        "a_bound": "unknown:permission",
+        "bound": "unknown:permission",
+        "removed": "unknown:permission"
+      },
+      "path": [
+        "unknown:permission"
+      ]
+    },
+    {
+      "id": "D3-19",
+      "seed": 101,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "after",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:revoked",
+        "claim": "unknown:revoked",
+        "echo": "unknown:revoked",
+        "pair": "unknown:revoked",
+        "b_claim": "unknown:revoked",
+        "a_bound": "unknown:revoked",
+        "bound": "unknown:revoked",
+        "removed": "unknown:revoked"
+      },
+      "path": [
+        "unknown:revoked"
+      ]
+    },
+    {
+      "id": "D3-20",
+      "seed": 101,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "tail2",
+        "f": "ok",
+        "access": "at2",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "unknown:disagree",
+        "b_claim": "unknown:empty",
+        "a_bound": "use:once",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "unknown:permission"
+      ]
+    },
+    {
+      "id": "D3-21",
+      "seed": 101,
+      "scene": {
+        "action": "one",
+        "a": "ok",
+        "b": "edit",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "use:visible",
+        "claim": "use:visible",
+        "echo": "use:visible",
+        "pair": "use:visible",
+        "b_claim": "use:visible",
+        "a_bound": "use:once",
+        "bound": "unknown:digest",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:digest"
+      ]
+    },
+    {
+      "id": "D3-22",
+      "seed": 101,
+      "scene": {
+        "action": "wrong",
+        "a": "ok",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "mismatch",
+      "initial": {
+        "single": "deny:mismatch",
+        "claim": "deny:mismatch",
+        "echo": "deny:mismatch",
+        "pair": "deny:mismatch",
+        "b_claim": "deny:mismatch",
+        "a_bound": "deny:mismatch",
+        "bound": "deny:mismatch",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "deny:mismatch"
+      ]
+    },
+    {
+      "id": "D3-23",
+      "seed": 101,
+      "scene": {
+        "action": "none",
+        "a": "ok",
+        "b": "tail2",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "zero",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:empty",
+        "b_claim": "unknown:empty",
+        "a_bound": "deny:zero",
+        "bound": "unknown:gap",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "unknown:gap",
+        "unknown:gap",
+        "deny:zero"
+      ]
+    },
+    {
+      "id": "D3-24",
+      "seed": 101,
+      "scene": {
+        "action": "one",
+        "a": "tail",
+        "b": "ok",
+        "f": "ok",
+        "access": "ok",
+        "upstream": false
+      },
+      "actual": "once",
+      "initial": {
+        "single": "unknown:empty",
+        "claim": "unknown:empty",
+        "echo": "unknown:empty",
+        "pair": "unknown:disagree",
+        "b_claim": "use:visible",
+        "a_bound": "unknown:gap",
+        "bound": "use:once",
+        "removed": "unknown:no-source"
+      },
+      "path": [
+        "use:once"
+      ]
+    }
+  ]
+}
