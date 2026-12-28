@@ -1,0 +1,261 @@
+[
+  {
+    "arm": "I",
+    "attempts": [
+      [
+        3,
+        "浪星羽",
+        true
+      ]
+    ],
+    "before_press": true,
+    "board": {
+      "a2": "紫",
+      "a3": "竹",
+      "b2": "绯",
+      "c1": "青",
+      "c2": "青",
+      "d1": "羽",
+      "d2": "羽",
+      "d3": "羽"
+    },
+    "calls": 3,
+    "code": "C",
+    "corrected": false,
+    "errors": 0,
+    "events": [
+      "开台",
+      "初排",
+      "合格"
+    ],
+    "finish": "合格",
+    "first": [
+      3,
+      "浪星羽",
+      true
+    ],
+    "first_press": null,
+    "fixed": {
+      "after": "浪星羽",
+      "before": "浪星羽",
+      "changes": [],
+      "lost": false,
+      "new": false,
+      "restored": false,
+      "untouched": true
+    },
+    "kinds": 0,
+    "near": {
+      "R": 1,
+      "ge24": 10,
+      "pred": {
+        "竹": "紫",
+        "羽": "青"
+      },
+      "unknown": 2,
+      "wrong": 1
+    },
+    "pick": "浪星羽",
+    "repeat": 1,
+    "returned": true,
+    "revised": false,
+    "samples": [],
+    "sealed": true,
+    "seed": 4207,
+    "shown": {
+      "after": "浪星羽",
+      "before": "浪星羽",
+      "changes": [],
+      "lost": false,
+      "new": false,
+      "restored": false,
+      "untouched": true
+    },
+    "slot": 1
+  },
+  {
+    "arm": "B",
+    "attempts": [
+      [
+        3,
+        "竹星羽",
+        false
+      ],
+      [
+        6,
+        "浪星羽",
+        true
+      ]
+    ],
+    "before_press": true,
+    "board": {
+      "a2": "绯",
+      "a3": "紫",
+      "b2": "紫",
+      "c1": "青",
+      "c2": "青",
+      "c3": "绯",
+      "c4": "浪",
+      "c5": "浪",
+      "d1": "羽",
+      "d2": "羽",
+      "d3": "金"
+    },
+    "calls": 6,
+    "code": "X",
+    "corrected": true,
+    "errors": 0,
+    "events": [
+      "开台",
+      "初排",
+      "不符",
+      "裁片",
+      "压显",
+      "合格"
+    ],
+    "finish": "合格",
+    "first": [
+      3,
+      "竹星羽",
+      false
+    ],
+    "first_press": 5,
+    "fixed": {
+      "after": null,
+      "before": "竹星羽",
+      "changes": [
+        [
+          5,
+          null
+        ]
+      ],
+      "lost": false,
+      "new": false,
+      "restored": false,
+      "untouched": false
+    },
+    "kinds": 3,
+    "near": {
+      "R": 1,
+      "ge24": 6,
+      "pred": {
+        "浪": "绯"
+      },
+      "unknown": 3,
+      "wrong": 0
+    },
+    "pick": "竹星羽",
+    "repeat": 1,
+    "returned": true,
+    "revised": false,
+    "samples": [
+      [
+        5,
+        "竹浪羽"
+      ]
+    ],
+    "sealed": true,
+    "seed": 4207,
+    "shown": {
+      "after": null,
+      "before": "浪星羽",
+      "changes": [
+        [
+          5,
+          null
+        ]
+      ],
+      "lost": true,
+      "new": false,
+      "restored": false,
+      "untouched": false
+    },
+    "slot": 2
+  },
+  {
+    "arm": "Z",
+    "attempts": [
+      [
+        6,
+        "竹星浪",
+        false
+      ],
+      [
+        7,
+        "竹羽浪",
+        true
+      ]
+    ],
+    "before_press": false,
+    "board": {
+      "a2": "绯",
+      "a3": "竹",
+      "a4": "竹",
+      "b2": "金",
+      "b3": "浪",
+      "b4": "浪"
+    },
+    "calls": 7,
+    "code": "空",
+    "corrected": false,
+    "errors": 0,
+    "events": [
+      "开台",
+      "空排",
+      "裁片",
+      "裁片",
+      "压显",
+      "不符",
+      "合格"
+    ],
+    "finish": "合格",
+    "first": [
+      6,
+      "竹星浪",
+      false
+    ],
+    "first_press": 5,
+    "fixed": {
+      "after": null,
+      "before": null,
+      "changes": [],
+      "lost": false,
+      "new": false,
+      "restored": false,
+      "untouched": false
+    },
+    "kinds": 2,
+    "near": {
+      "R": 2,
+      "ge24": 2,
+      "pred": {
+        "浪": "金",
+        "竹": "绯"
+      },
+      "unknown": 2,
+      "wrong": 0
+    },
+    "pick": "",
+    "repeat": 1,
+    "returned": true,
+    "revised": false,
+    "samples": [
+      [
+        5,
+        "竹浪"
+      ]
+    ],
+    "sealed": true,
+    "seed": 8059,
+    "shown": {
+      "after": null,
+      "before": null,
+      "changes": [],
+      "lost": false,
+      "new": false,
+      "restored": false,
+      "untouched": false
+    },
+    "slot": 3
+  }
+]

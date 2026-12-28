@@ -1,0 +1,354 @@
+{
+  "arms": {
+    "B": {
+      "codes": {
+        "X": 1
+      },
+      "commands": 6,
+      "corrected": 1,
+      "errors": 0,
+      "first_before_press": 1,
+      "first_ok": 0,
+      "first_ok_before_press": 0,
+      "fixed": {
+        "lost": 0,
+        "new": 0,
+        "restored": 0,
+        "untouched": 0
+      },
+      "kinds": {
+        "3": 1
+      },
+      "measured": 1,
+      "near_usable": 0,
+      "passed": 1,
+      "revised": 0,
+      "seats": 1,
+      "shown": {
+        "lost": 1,
+        "new": 0,
+        "restored": 0,
+        "untouched": 0
+      }
+    },
+    "I": {
+      "codes": {
+        "C": 1
+      },
+      "commands": 3,
+      "corrected": 0,
+      "errors": 0,
+      "first_before_press": 1,
+      "first_ok": 1,
+      "first_ok_before_press": 1,
+      "fixed": {
+        "lost": 0,
+        "new": 0,
+        "restored": 0,
+        "untouched": 1
+      },
+      "kinds": {
+        "0": 1
+      },
+      "measured": 0,
+      "near_usable": 0,
+      "passed": 1,
+      "revised": 0,
+      "seats": 1,
+      "shown": {
+        "lost": 0,
+        "new": 0,
+        "restored": 0,
+        "untouched": 1
+      }
+    },
+    "M": {
+      "codes": {},
+      "commands": 0,
+      "corrected": 0,
+      "errors": 0,
+      "first_before_press": 0,
+      "first_ok": 0,
+      "first_ok_before_press": 0,
+      "fixed": {
+        "lost": 0,
+        "new": 0,
+        "restored": 0,
+        "untouched": 0
+      },
+      "kinds": {},
+      "measured": 0,
+      "near_usable": 0,
+      "passed": 0,
+      "revised": 0,
+      "seats": 0,
+      "shown": {
+        "lost": 0,
+        "new": 0,
+        "restored": 0,
+        "untouched": 0
+      }
+    },
+    "P": {
+      "codes": {},
+      "commands": 0,
+      "corrected": 0,
+      "errors": 0,
+      "first_before_press": 0,
+      "first_ok": 0,
+      "first_ok_before_press": 0,
+      "fixed": {
+        "lost": 0,
+        "new": 0,
+        "restored": 0,
+        "untouched": 0
+      },
+      "kinds": {},
+      "measured": 0,
+      "near_usable": 0,
+      "passed": 0,
+      "revised": 0,
+      "seats": 0,
+      "shown": {
+        "lost": 0,
+        "new": 0,
+        "restored": 0,
+        "untouched": 0
+      }
+    },
+    "U": {
+      "codes": {},
+      "commands": 0,
+      "corrected": 0,
+      "errors": 0,
+      "first_before_press": 0,
+      "first_ok": 0,
+      "first_ok_before_press": 0,
+      "fixed": {
+        "lost": 0,
+        "new": 0,
+        "restored": 0,
+        "untouched": 0
+      },
+      "kinds": {},
+      "measured": 0,
+      "near_usable": 0,
+      "passed": 0,
+      "revised": 0,
+      "seats": 0,
+      "shown": {
+        "lost": 0,
+        "new": 0,
+        "restored": 0,
+        "untouched": 0
+      }
+    },
+    "Z": {
+      "codes": {
+        "空": 1
+      },
+      "commands": 7,
+      "corrected": 0,
+      "errors": 0,
+      "first_before_press": 0,
+      "first_ok": 0,
+      "first_ok_before_press": 0,
+      "fixed": {
+        "lost": 0,
+        "new": 0,
+        "restored": 0,
+        "untouched": 0
+      },
+      "kinds": {
+        "2": 1
+      },
+      "measured": 1,
+      "near_usable": 1,
+      "passed": 1,
+      "revised": 0,
+      "seats": 1,
+      "shown": {
+        "lost": 0,
+        "new": 0,
+        "restored": 0,
+        "untouched": 0
+      }
+    }
+  },
+  "blocks": [
+    {
+      "cleared": "--",
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "repeat": 1,
+      "seed": 1731,
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "vector": "----"
+    },
+    {
+      "cleared": "--",
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "repeat": 2,
+      "seed": 1731,
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "vector": "----"
+    },
+    {
+      "cleared": "--",
+      "picks": [
+        "浪星羽",
+        null,
+        null,
+        "竹星羽",
+        null,
+        null
+      ],
+      "repeat": 1,
+      "seed": 4207,
+      "slots": [
+        1,
+        null,
+        null,
+        2,
+        null,
+        null
+      ],
+      "vector": "C--X"
+    },
+    {
+      "cleared": "--",
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "repeat": 2,
+      "seed": 4207,
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "vector": "----"
+    },
+    {
+      "cleared": "空-",
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      "repeat": 1,
+      "seed": 8059,
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        3,
+        null
+      ],
+      "vector": "----"
+    },
+    {
+      "cleared": "--",
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "repeat": 2,
+      "seed": 8059,
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "vector": "----"
+    }
+  ],
+  "overall": {
+    "codes": {
+      "C": 1,
+      "X": 1,
+      "空": 1
+    },
+    "commands": 16,
+    "corrected": 1,
+    "errors": 0,
+    "first_before_press": 2,
+    "first_ok": 1,
+    "first_ok_before_press": 1,
+    "fixed": {
+      "lost": 0,
+      "new": 0,
+      "restored": 0,
+      "untouched": 1
+    },
+    "kinds": {
+      "0": 1,
+      "2": 1,
+      "3": 1
+    },
+    "measured": 2,
+    "near_usable": 1,
+    "passed": 3,
+    "revised": 0,
+    "seats": 3,
+    "shown": {
+      "lost": 1,
+      "new": 0,
+      "restored": 0,
+      "untouched": 1
+    }
+  },
+  "pairs": [],
+  "planned": 36,
+  "recorded": 3,
+  "returned": 3,
+  "scope": "三张已有台面的六个配对块。单列追加，不增加原世系机会。",
+  "sealed": 3,
+  "status": "partial"
+}
