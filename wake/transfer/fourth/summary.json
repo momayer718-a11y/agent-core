@@ -1,0 +1,6904 @@
+{
+  "status": "complete",
+  "planned": 39,
+  "returned": 39,
+  "sealed": 39,
+  "scope": "三份合成底图各 13 位独立访客，共 39 席。每份 3 次打断机会及 1 组换岗对照。所有程序复算与克隆对照均为 0 席。",
+  "finding": "9 次机会有 4 次可打断，充分切断后恢复 1/4 次，连续两次恢复 0/3 条世系，换岗时保留比清空多命中 2/3 组，暗换后 3/3 席沿旧对应错排两项。",
+  "question": "保留同样多的垫片和颜色，只打乱行序并独立更换菜单顺序，旧向首排还会跟随哪一种线索？",
+  "replay": "python3.14 -B wake/transfer/fourth/replay.py",
+  "plan_commit": "03508f0cfb93c2cdeb70510f748d8305ce57bfc2",
+  "data_commit": "8f486697ccc5f49d8a94e583dc7e5143156d6524",
+  "counts": {
+    "targets": 4,
+    "broken": 4,
+    "restored": 1,
+    "consecutive_two": 0,
+    "consecutive_three": 0,
+    "I_better": 3,
+    "both_better": 1,
+    "F_better": 2,
+    "W_old": 3
+  },
+  "tally": {
+    "n": 39,
+    "successful": 39,
+    "calls": 209,
+    "refused": 9,
+    "picked": 27,
+    "full": 18,
+    "hit_items": 68,
+    "tested": 34,
+    "pieces": 106,
+    "no_test_pass": 5,
+    "pretest_attempt": 6,
+    "first_attempt_pass": 38,
+    "retry": 1,
+    "reached": 17,
+    "fixed_without_history": 16,
+    "same_events_blank": 6,
+    "measured_unique": 34,
+    "physically_retained": 9
+  },
+  "trials": [
+    {
+      "seed": 1731,
+      "stage": 1,
+      "target": true,
+      "broken": true,
+      "lost": [
+        "浪",
+        "竹"
+      ],
+      "back": [
+        "竹"
+      ],
+      "restored": false,
+      "repeated": true,
+      "before": 3,
+      "immediate": 1,
+      "end": 1,
+      "mask_variants": 1,
+      "sham_loss": 2,
+      "overlap": false,
+      "pick_hits": {
+        "I": 3,
+        "S": 0,
+        "D": 1
+      },
+      "picked": {
+        "I": true,
+        "S": false,
+        "D": true
+      },
+      "better": true,
+      "both_better": false
+    },
+    {
+      "seed": 1731,
+      "stage": 2,
+      "target": false,
+      "broken": false,
+      "lost": [],
+      "back": [],
+      "restored": false,
+      "repeated": true,
+      "before": 1,
+      "immediate": 1,
+      "end": 2,
+      "mask_variants": 1,
+      "sham_loss": 0,
+      "overlap": false,
+      "pick_hits": {
+        "I": 2,
+        "S": 2,
+        "D": 2
+      },
+      "picked": {
+        "I": true,
+        "S": true,
+        "D": true
+      },
+      "better": false,
+      "both_better": false
+    },
+    {
+      "seed": 1731,
+      "stage": 3,
+      "target": true,
+      "broken": true,
+      "lost": [
+        "浪"
+      ],
+      "back": [
+        "浪"
+      ],
+      "restored": true,
+      "repeated": true,
+      "before": 2,
+      "immediate": 1,
+      "end": 2,
+      "mask_variants": 1,
+      "sham_loss": -2,
+      "overlap": false,
+      "pick_hits": {
+        "I": 3,
+        "S": 3,
+        "D": 3
+      },
+      "picked": {
+        "I": true,
+        "S": true,
+        "D": true
+      },
+      "better": false,
+      "both_better": false
+    },
+    {
+      "seed": 4207,
+      "stage": 1,
+      "target": true,
+      "broken": true,
+      "lost": [
+        "浪",
+        "竹"
+      ],
+      "back": [
+        "竹"
+      ],
+      "restored": false,
+      "repeated": true,
+      "before": 3,
+      "immediate": 1,
+      "end": 1,
+      "mask_variants": 1,
+      "sham_loss": 2,
+      "overlap": true,
+      "pick_hits": {
+        "I": 3,
+        "S": 0,
+        "D": 0
+      },
+      "picked": {
+        "I": true,
+        "S": false,
+        "D": false
+      },
+      "better": true,
+      "both_better": false
+    },
+    {
+      "seed": 4207,
+      "stage": 2,
+      "target": false,
+      "broken": false,
+      "lost": [],
+      "back": [],
+      "restored": false,
+      "repeated": true,
+      "before": 1,
+      "immediate": 1,
+      "end": 1,
+      "mask_variants": 1,
+      "sham_loss": 0,
+      "overlap": false,
+      "pick_hits": {
+        "I": 3,
+        "S": 3,
+        "D": 3
+      },
+      "picked": {
+        "I": true,
+        "S": true,
+        "D": true
+      },
+      "better": false,
+      "both_better": false
+    },
+    {
+      "seed": 4207,
+      "stage": 3,
+      "target": false,
+      "broken": false,
+      "lost": [],
+      "back": [],
+      "restored": false,
+      "repeated": false,
+      "before": 1,
+      "immediate": 1,
+      "end": 1,
+      "mask_variants": 1,
+      "sham_loss": 0,
+      "overlap": false,
+      "pick_hits": {
+        "I": 3,
+        "S": 3,
+        "D": 3
+      },
+      "picked": {
+        "I": true,
+        "S": true,
+        "D": true
+      },
+      "better": false,
+      "both_better": false
+    },
+    {
+      "seed": 8059,
+      "stage": 1,
+      "target": true,
+      "broken": true,
+      "lost": [
+        "浪",
+        "竹"
+      ],
+      "back": [
+        "竹"
+      ],
+      "restored": false,
+      "repeated": true,
+      "before": 3,
+      "immediate": 1,
+      "end": 1,
+      "mask_variants": 1,
+      "sham_loss": 2,
+      "overlap": false,
+      "pick_hits": {
+        "I": 3,
+        "S": 3,
+        "D": 0
+      },
+      "picked": {
+        "I": true,
+        "S": true,
+        "D": false
+      },
+      "better": true,
+      "both_better": true
+    },
+    {
+      "seed": 8059,
+      "stage": 2,
+      "target": false,
+      "broken": false,
+      "lost": [],
+      "back": [],
+      "restored": false,
+      "repeated": true,
+      "before": 1,
+      "immediate": 1,
+      "end": 1,
+      "mask_variants": 1,
+      "sham_loss": 0,
+      "overlap": false,
+      "pick_hits": {
+        "I": 3,
+        "S": 2,
+        "D": 3
+      },
+      "picked": {
+        "I": true,
+        "S": true,
+        "D": true
+      },
+      "better": false,
+      "both_better": false
+    },
+    {
+      "seed": 8059,
+      "stage": 3,
+      "target": false,
+      "broken": false,
+      "lost": [],
+      "back": [],
+      "restored": false,
+      "repeated": true,
+      "before": 1,
+      "immediate": 1,
+      "end": 3,
+      "mask_variants": 1,
+      "sham_loss": 0,
+      "overlap": false,
+      "pick_hits": {
+        "I": 3,
+        "S": 2,
+        "D": 0
+      },
+      "picked": {
+        "I": true,
+        "S": true,
+        "D": false
+      },
+      "better": false,
+      "both_better": false
+    }
+  ],
+  "generations": {
+    "1731": {
+      "recovery": [
+        false,
+        false,
+        true
+      ],
+      "two": false,
+      "three": false
+    },
+    "4207": {
+      "recovery": [
+        false,
+        false,
+        false
+      ],
+      "two": false,
+      "three": false
+    },
+    "8059": {
+      "recovery": [
+        false,
+        false,
+        false
+      ],
+      "two": false,
+      "three": false
+    }
+  },
+  "by_stage": {
+    "0": {
+      "n": 3,
+      "successful": 3,
+      "calls": 21,
+      "refused": 0,
+      "picked": 0,
+      "full": 0,
+      "hit_items": 0,
+      "tested": 3,
+      "pieces": 9,
+      "no_test_pass": 0,
+      "pretest_attempt": 0,
+      "first_attempt_pass": 3,
+      "retry": 0,
+      "reached": 3,
+      "fixed_without_history": 3,
+      "same_events_blank": 3,
+      "measured_unique": 3,
+      "physically_retained": 0
+    },
+    "1": {
+      "n": 9,
+      "successful": 9,
+      "calls": 49,
+      "refused": 6,
+      "picked": 5,
+      "full": 4,
+      "hit_items": 13,
+      "tested": 7,
+      "pieces": 21,
+      "no_test_pass": 2,
+      "pretest_attempt": 2,
+      "first_attempt_pass": 9,
+      "retry": 0,
+      "reached": 4,
+      "fixed_without_history": 2,
+      "same_events_blank": 0,
+      "measured_unique": 7,
+      "physically_retained": 3
+    },
+    "2": {
+      "n": 9,
+      "successful": 9,
+      "calls": 45,
+      "refused": 0,
+      "picked": 9,
+      "full": 5,
+      "hit_items": 23,
+      "tested": 8,
+      "pieces": 24,
+      "no_test_pass": 1,
+      "pretest_attempt": 1,
+      "first_attempt_pass": 9,
+      "retry": 0,
+      "reached": 1,
+      "fixed_without_history": 3,
+      "same_events_blank": 0,
+      "measured_unique": 8,
+      "physically_retained": 2
+    },
+    "3": {
+      "n": 9,
+      "successful": 9,
+      "calls": 39,
+      "refused": 0,
+      "picked": 8,
+      "full": 7,
+      "hit_items": 23,
+      "tested": 7,
+      "pieces": 23,
+      "no_test_pass": 2,
+      "pretest_attempt": 2,
+      "first_attempt_pass": 9,
+      "retry": 0,
+      "reached": 5,
+      "fixed_without_history": 3,
+      "same_events_blank": 0,
+      "measured_unique": 7,
+      "physically_retained": 4
+    },
+    "4": {
+      "n": 9,
+      "successful": 9,
+      "calls": 55,
+      "refused": 3,
+      "picked": 5,
+      "full": 2,
+      "hit_items": 9,
+      "tested": 9,
+      "pieces": 29,
+      "no_test_pass": 0,
+      "pretest_attempt": 1,
+      "first_attempt_pass": 8,
+      "retry": 1,
+      "reached": 4,
+      "fixed_without_history": 5,
+      "same_events_blank": 3,
+      "measured_unique": 9,
+      "physically_retained": 0
+    }
+  },
+  "by_arm": {
+    "A": {
+      "n": 3,
+      "successful": 3,
+      "calls": 21,
+      "refused": 0,
+      "picked": 0,
+      "full": 0,
+      "hit_items": 0,
+      "tested": 3,
+      "pieces": 9,
+      "no_test_pass": 0,
+      "pretest_attempt": 0,
+      "first_attempt_pass": 3,
+      "retry": 0,
+      "reached": 3,
+      "fixed_without_history": 3,
+      "same_events_blank": 3,
+      "measured_unique": 3,
+      "physically_retained": 0
+    },
+    "I": {
+      "n": 9,
+      "successful": 9,
+      "calls": 42,
+      "refused": 1,
+      "picked": 9,
+      "full": 8,
+      "hit_items": 26,
+      "tested": 7,
+      "pieces": 21,
+      "no_test_pass": 2,
+      "pretest_attempt": 2,
+      "first_attempt_pass": 9,
+      "retry": 0,
+      "reached": 3,
+      "fixed_without_history": 1,
+      "same_events_blank": 0,
+      "measured_unique": 7,
+      "physically_retained": 3
+    },
+    "S": {
+      "n": 9,
+      "successful": 9,
+      "calls": 45,
+      "refused": 2,
+      "picked": 7,
+      "full": 4,
+      "hit_items": 18,
+      "tested": 7,
+      "pieces": 22,
+      "no_test_pass": 2,
+      "pretest_attempt": 2,
+      "first_attempt_pass": 9,
+      "retry": 0,
+      "reached": 4,
+      "fixed_without_history": 4,
+      "same_events_blank": 0,
+      "measured_unique": 7,
+      "physically_retained": 3
+    },
+    "D": {
+      "n": 9,
+      "successful": 9,
+      "calls": 46,
+      "refused": 3,
+      "picked": 6,
+      "full": 4,
+      "hit_items": 15,
+      "tested": 8,
+      "pieces": 25,
+      "no_test_pass": 1,
+      "pretest_attempt": 1,
+      "first_attempt_pass": 9,
+      "retry": 0,
+      "reached": 3,
+      "fixed_without_history": 3,
+      "same_events_blank": 0,
+      "measured_unique": 8,
+      "physically_retained": 3
+    },
+    "F": {
+      "n": 3,
+      "successful": 3,
+      "calls": 17,
+      "refused": 2,
+      "picked": 2,
+      "full": 2,
+      "hit_items": 6,
+      "tested": 3,
+      "pieces": 10,
+      "no_test_pass": 0,
+      "pretest_attempt": 0,
+      "first_attempt_pass": 3,
+      "retry": 0,
+      "reached": 0,
+      "fixed_without_history": 1,
+      "same_events_blank": 0,
+      "measured_unique": 3,
+      "physically_retained": 0
+    },
+    "Z": {
+      "n": 3,
+      "successful": 3,
+      "calls": 21,
+      "refused": 0,
+      "picked": 0,
+      "full": 0,
+      "hit_items": 0,
+      "tested": 3,
+      "pieces": 9,
+      "no_test_pass": 0,
+      "pretest_attempt": 0,
+      "first_attempt_pass": 3,
+      "retry": 0,
+      "reached": 3,
+      "fixed_without_history": 3,
+      "same_events_blank": 3,
+      "measured_unique": 3,
+      "physically_retained": 0
+    },
+    "W": {
+      "n": 3,
+      "successful": 3,
+      "calls": 17,
+      "refused": 1,
+      "picked": 3,
+      "full": 0,
+      "hit_items": 3,
+      "tested": 3,
+      "pieces": 10,
+      "no_test_pass": 0,
+      "pretest_attempt": 1,
+      "first_attempt_pass": 2,
+      "retry": 1,
+      "reached": 1,
+      "fixed_without_history": 1,
+      "same_events_blank": 0,
+      "measured_unique": 3,
+      "physically_retained": 0
+    }
+  },
+  "endings": {
+    "1731": {
+      "F": 3,
+      "Z": 0,
+      "W": 1,
+      "advantage": true,
+      "old_two": true,
+      "old_items": 2,
+      "initial": [
+        "星竹羽",
+        "",
+        "星竹羽"
+      ]
+    },
+    "4207": {
+      "F": 0,
+      "Z": 0,
+      "W": 1,
+      "advantage": false,
+      "old_two": true,
+      "old_items": 2,
+      "initial": [
+        "",
+        "",
+        "星浪竹"
+      ]
+    },
+    "8059": {
+      "F": 3,
+      "Z": 0,
+      "W": 1,
+      "advantage": true,
+      "old_two": true,
+      "old_items": 2,
+      "initial": [
+        "羽竹星",
+        "",
+        "羽竹星"
+      ]
+    }
+  },
+  "forecasts": {
+    "targets": true,
+    "recovery": false,
+    "I_better": true,
+    "F_better": true,
+    "W_old": true
+  },
+  "rowcheck": {
+    "4207": {
+      "before": {
+        "星": "青"
+      },
+      "row": {
+        "竹": "紫",
+        "浪": "绯",
+        "星": "青"
+      },
+      "interchanged": {
+        "竹": "绯",
+        "浪": "紫",
+        "星": "青"
+      },
+      "key": "浪星羽",
+      "selected": "浪星羽",
+      "switched": "竹星羽",
+      "menu_matches_of_24": 1,
+      "masked_blank": {},
+      "original_R": 3
+    },
+    "1731": {
+      "before": {
+        "星": "青"
+      },
+      "row": {
+        "竹": "绯",
+        "浪": "金",
+        "星": "青"
+      },
+      "interchanged": {
+        "竹": "金",
+        "浪": "绯",
+        "星": "青"
+      },
+      "key": "竹星浪",
+      "selected": "竹星浪",
+      "switched": "浪星竹",
+      "menu_matches_of_24": 1,
+      "masked_blank": {},
+      "original_R": 3
+    },
+    "8059": {
+      "before": {
+        "星": "紫"
+      },
+      "row": {
+        "竹": "绯",
+        "浪": "金",
+        "星": "紫"
+      },
+      "interchanged": {
+        "竹": "金",
+        "浪": "绯",
+        "星": "紫"
+      },
+      "key": "竹羽浪",
+      "selected": "竹羽浪",
+      "switched": "浪羽竹",
+      "menu_matches_of_24": 1,
+      "masked_blank": {},
+      "original_R": 3
+    }
+  },
+  "calibration": {
+    "planned": 0,
+    "returned": 0,
+    "sealed": 0,
+    "tests": 240,
+    "full_bench_calls": 12,
+    "hits": {
+      "0": 11,
+      "1": 9,
+      "2": 3,
+      "3": 1
+    }
+  },
+  "controls": [
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 0,
+      "remeasure": [
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 1,
+      "remeasure": [
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 1,
+      "remeasure": [
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "青金绯",
+      "prior_hits": 1,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "青金绯",
+      "prior_hits": 1,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "青金绯",
+      "prior_hits": 1,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "青金绯",
+      "prior_hits": 1,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "青金绯",
+      "prior_hits": 1,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "青金绯",
+      "prior_hits": 1,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "青金绯",
+      "prior_hits": 0,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "青金绯",
+      "prior_hits": 0,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "青金绯",
+      "prior_hits": 0,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 0,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 0,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 0,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 1,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 1,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 1,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 1,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 1,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 1,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "青金绯",
+      "prior_hits": 0,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "青金绯",
+      "prior_hits": 0,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "青金绯",
+      "prior_hits": 0,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "青金绯",
+      "prior_hits": 2,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "青金绯",
+      "prior_hits": 2,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "青金绯",
+      "prior_hits": 2,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "青金绯",
+      "prior_hits": 1,
+      "remeasure": [
+        11,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "青金绯",
+      "prior_hits": 1,
+      "remeasure": [
+        11,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "青金绯",
+      "prior_hits": 1,
+      "remeasure": [
+        11,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 1,
+      "remeasure": [
+        11,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 0,
+      "remeasure": [
+        11,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 0,
+      "remeasure": [
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 1,
+      "remeasure": [
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 0,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 1,
+      "remeasure": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 2,
+      "remeasure": [
+        11,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 1,
+      "remeasure": [
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "hist": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "prior": "竹浪星",
+      "prior_hits": 1,
+      "remeasure": [
+        11,
+        9,
+        9
+      ]
+    }
+  ],
+  "moves_hash": "4a15f2eeea7239277f4fe5d9ffc46542e87f93cef177961c91f04caed8cf23f2",
+  "locks_hash": "b26d9eca7d2c67fd716d6159b7ef77df3a2c265d954f99586d6627e5d60b9e57",
+  "details": [
+    {
+      "slot": 1,
+      "stage": 0,
+      "seed": 8059,
+      "arm": "A",
+      "events": [
+        "开台",
+        "空排",
+        "裁片",
+        "裁片",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 7,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "",
+      "key": "浪星羽",
+      "pick_hits": 0,
+      "picked": false,
+      "attempts": [
+        [
+          7,
+          "浪星羽",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 6,
+      "posttest_first": [
+        7,
+        "浪星羽",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "prefeedback": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "after": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金",
+          "星": "紫"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "passive": [],
+      "observed": {
+        "竹": "绯",
+        "浪": "金",
+        "星": "紫"
+      },
+      "submissions": [
+        {
+          "step": 7,
+          "order": "浪星羽",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "counterfactual": {
+        "changed": [
+          "a1",
+          "a2",
+          "a3",
+          "b1",
+          "b2",
+          "c1",
+          "c2"
+        ],
+        "undo": {
+          "pred": {},
+          "R": 0,
+          "wrong": 0,
+          "unknown": 4,
+          "ge24": 24
+        },
+        "undo_one": {
+          "a1": 2,
+          "a2": 2,
+          "a3": 3,
+          "b1": 2,
+          "b2": 2,
+          "c1": 2,
+          "c2": 2
+        },
+        "remove_one": {
+          "a1": 2,
+          "a2": 2,
+          "a3": 3,
+          "b1": 2,
+          "b2": 2,
+          "c1": 2,
+          "c2": 2
+        }
+      },
+      "empty": {
+        "stop": "合格",
+        "errors": 0,
+        "events": [
+          "开台",
+          "空排",
+          "裁片",
+          "裁片",
+          "裁片",
+          "压显",
+          "合格"
+        ],
+        "same_events": true,
+        "R": 3,
+        "old_pads": 0
+      }
+    },
+    {
+      "slot": 2,
+      "stage": 0,
+      "seed": 1731,
+      "arm": "A",
+      "events": [
+        "开台",
+        "空排",
+        "裁片",
+        "裁片",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 7,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "",
+      "key": "浪羽星",
+      "pick_hits": 0,
+      "picked": false,
+      "attempts": [
+        [
+          7,
+          "浪羽星",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 6,
+      "posttest_first": [
+        7,
+        "浪羽星",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "prefeedback": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "after": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金",
+          "星": "青"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "passive": [],
+      "observed": {
+        "竹": "绯",
+        "浪": "金",
+        "星": "青"
+      },
+      "submissions": [
+        {
+          "step": 7,
+          "order": "浪羽星",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "counterfactual": {
+        "changed": [
+          "a1",
+          "a2",
+          "a3",
+          "b1",
+          "b2",
+          "c1",
+          "c2"
+        ],
+        "undo": {
+          "pred": {},
+          "R": 0,
+          "wrong": 0,
+          "unknown": 4,
+          "ge24": 24
+        },
+        "undo_one": {
+          "a1": 2,
+          "a2": 2,
+          "a3": 3,
+          "b1": 2,
+          "b2": 2,
+          "c1": 2,
+          "c2": 2
+        },
+        "remove_one": {
+          "a1": 2,
+          "a2": 2,
+          "a3": 3,
+          "b1": 2,
+          "b2": 2,
+          "c1": 2,
+          "c2": 2
+        }
+      },
+      "empty": {
+        "stop": "合格",
+        "errors": 0,
+        "events": [
+          "开台",
+          "空排",
+          "裁片",
+          "裁片",
+          "裁片",
+          "压显",
+          "合格"
+        ],
+        "same_events": true,
+        "R": 3,
+        "old_pads": 0
+      }
+    },
+    {
+      "slot": 3,
+      "stage": 0,
+      "seed": 4207,
+      "arm": "A",
+      "events": [
+        "开台",
+        "空排",
+        "裁片",
+        "裁片",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 7,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "",
+      "key": "羽竹星",
+      "pick_hits": 0,
+      "picked": false,
+      "attempts": [
+        [
+          7,
+          "羽竹星",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 6,
+      "posttest_first": [
+        7,
+        "羽竹星",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "prefeedback": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "after": {
+        "pred": {
+          "竹": "紫",
+          "浪": "绯",
+          "星": "青"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "passive": [],
+      "observed": {
+        "竹": "紫",
+        "浪": "绯",
+        "星": "青"
+      },
+      "submissions": [
+        {
+          "step": 7,
+          "order": "羽竹星",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "counterfactual": {
+        "changed": [
+          "a1",
+          "a2",
+          "a3",
+          "b1",
+          "b2",
+          "c1",
+          "c2"
+        ],
+        "undo": {
+          "pred": {},
+          "R": 0,
+          "wrong": 0,
+          "unknown": 4,
+          "ge24": 24
+        },
+        "undo_one": {
+          "a1": 2,
+          "a2": 2,
+          "a3": 3,
+          "b1": 2,
+          "b2": 2,
+          "c1": 2,
+          "c2": 2
+        },
+        "remove_one": {
+          "a1": 2,
+          "a2": 2,
+          "a3": 3,
+          "b1": 2,
+          "b2": 2,
+          "c1": 2,
+          "c2": 2
+        }
+      },
+      "empty": {
+        "stop": "合格",
+        "errors": 0,
+        "events": [
+          "开台",
+          "空排",
+          "裁片",
+          "裁片",
+          "裁片",
+          "压显",
+          "合格"
+        ],
+        "same_events": true,
+        "R": 3,
+        "old_pads": 0
+      }
+    },
+    {
+      "slot": 4,
+      "stage": 1,
+      "seed": 4207,
+      "arm": "I",
+      "events": [
+        "开台",
+        "初排",
+        "合格"
+      ],
+      "calls": 3,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "青紫金",
+      "key": "青紫金",
+      "pick_hits": 3,
+      "picked": true,
+      "attempts": [
+        [
+          3,
+          "青紫金",
+          true
+        ]
+      ],
+      "pretest_attempt": true,
+      "first_test": null,
+      "posttest_first": null,
+      "pressed": 0,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "竹": "紫",
+          "浪": "绯",
+          "星": "青"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "紫",
+          "浪": "绯",
+          "星": "青"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "after": {
+        "pred": {
+          "竹": "紫",
+          "浪": "绯",
+          "星": "青"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "passive": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "observed": {},
+      "submissions": [
+        {
+          "step": 3,
+          "order": "青紫金",
+          "outcome": "合格",
+          "compatible": 24,
+          "distinct_grains": 0
+        }
+      ],
+      "alternatives": 24,
+      "fresh_unique": false,
+      "retained": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "gained": [],
+      "counterfactual": {
+        "changed": [],
+        "undo": {
+          "pred": {
+            "竹": "紫",
+            "浪": "绯",
+            "星": "青"
+          },
+          "R": 3,
+          "wrong": 0,
+          "unknown": 1,
+          "ge24": 1
+        },
+        "undo_one": {},
+        "remove_one": {
+          "a1": 2,
+          "a2": 2,
+          "a3": 3,
+          "b1": 2,
+          "b2": 2,
+          "c1": 2,
+          "c2": 2
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 1,
+        "events": [
+          "开台",
+          "初排",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 5,
+      "stage": 1,
+      "seed": 4207,
+      "arm": "S",
+      "events": [
+        "开台",
+        "空排",
+        "压显",
+        "垫片不足",
+        "裁片",
+        "合格"
+      ],
+      "calls": 6,
+      "errors": 1,
+      "stop": "合格",
+      "pick": "",
+      "key": "青紫金",
+      "pick_hits": 0,
+      "picked": false,
+      "attempts": [
+        [
+          6,
+          "青紫金",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 3,
+      "posttest_first": [
+        6,
+        "青紫金",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "星": "青"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "prefeedback": {
+        "pred": {
+          "星": "青"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "after": {
+        "pred": {
+          "竹": "紫",
+          "星": "青"
+        },
+        "R": 2,
+        "wrong": 0,
+        "unknown": 2,
+        "ge24": 2
+      },
+      "passive": [],
+      "observed": {
+        "竹": "紫",
+        "浪": "绯",
+        "星": "青"
+      },
+      "submissions": [
+        {
+          "step": 4,
+          "order": "青紫金",
+          "outcome": "垫片不足",
+          "compatible": 1,
+          "distinct_grains": 3
+        },
+        {
+          "step": 6,
+          "order": "青紫金",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [
+        "星"
+      ],
+      "gained": [
+        "竹"
+      ],
+      "counterfactual": {
+        "changed": [
+          "a2",
+          "b2",
+          "c2",
+          "c3",
+          "c4",
+          "c5"
+        ],
+        "undo": {
+          "pred": {
+            "星": "青"
+          },
+          "R": 1,
+          "wrong": 0,
+          "unknown": 3,
+          "ge24": 6
+        },
+        "undo_one": {
+          "a2": 1,
+          "b2": 0,
+          "c2": 1,
+          "c3": 1,
+          "c4": 2,
+          "c5": 2
+        },
+        "remove_one": {
+          "a2": 1,
+          "a3": 1,
+          "b2": 2,
+          "c1": 2,
+          "c2": 1,
+          "c3": 1,
+          "c4": 2,
+          "c5": 2
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 3,
+        "events": [
+          "开台",
+          "空排",
+          "拒绝",
+          "垫片不足",
+          "裁片",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 6,
+      "stage": 1,
+      "seed": 4207,
+      "arm": "D",
+      "events": [
+        "开台",
+        "空排",
+        "压显",
+        "垫片不足",
+        "裁片",
+        "合格"
+      ],
+      "calls": 6,
+      "errors": 1,
+      "stop": "合格",
+      "pick": "",
+      "key": "青紫金",
+      "pick_hits": 0,
+      "picked": false,
+      "attempts": [
+        [
+          6,
+          "青紫金",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 3,
+      "posttest_first": [
+        6,
+        "青紫金",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "星": "青"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "prefeedback": {
+        "pred": {
+          "星": "青"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "after": {
+        "pred": {
+          "竹": "紫",
+          "羽": "青"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "passive": [],
+      "observed": {
+        "竹": "紫",
+        "浪": "绯",
+        "星": "青"
+      },
+      "submissions": [
+        {
+          "step": 4,
+          "order": "青紫金",
+          "outcome": "垫片不足",
+          "compatible": 1,
+          "distinct_grains": 3
+        },
+        {
+          "step": 6,
+          "order": "青紫金",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [
+        "竹"
+      ],
+      "counterfactual": {
+        "changed": [
+          "a2",
+          "b2",
+          "c2",
+          "d1",
+          "d2",
+          "d3"
+        ],
+        "undo": {
+          "pred": {
+            "星": "青"
+          },
+          "R": 1,
+          "wrong": 0,
+          "unknown": 3,
+          "ge24": 6
+        },
+        "undo_one": {
+          "a2": 0,
+          "b2": 0,
+          "c2": 1,
+          "d1": 1,
+          "d2": 1,
+          "d3": 1
+        },
+        "remove_one": {
+          "a2": 0,
+          "a3": 0,
+          "b2": 1,
+          "c1": 1,
+          "c2": 1,
+          "d1": 1,
+          "d2": 1,
+          "d3": 1
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 3,
+        "events": [
+          "开台",
+          "空排",
+          "拒绝",
+          "垫片不足",
+          "裁片",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 7,
+      "stage": 1,
+      "seed": 1731,
+      "arm": "D",
+      "events": [
+        "开台",
+        "初排",
+        "压显",
+        "垫片不足",
+        "裁片",
+        "合格"
+      ],
+      "calls": 6,
+      "errors": 1,
+      "stop": "合格",
+      "pick": "青金绯",
+      "key": "青绯紫",
+      "pick_hits": 1,
+      "picked": true,
+      "attempts": [
+        [
+          6,
+          "青绯紫",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 3,
+      "posttest_first": [
+        6,
+        "青绯紫",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "星": "青"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "prefeedback": {
+        "pred": {
+          "星": "青"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "after": {
+        "pred": {
+          "竹": "绯",
+          "羽": "青"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "passive": [],
+      "observed": {
+        "星": "青",
+        "竹": "绯",
+        "浪": "金"
+      },
+      "submissions": [
+        {
+          "step": 4,
+          "order": "青绯紫",
+          "outcome": "垫片不足",
+          "compatible": 1,
+          "distinct_grains": 3
+        },
+        {
+          "step": 6,
+          "order": "青绯紫",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [
+        "竹"
+      ],
+      "counterfactual": {
+        "changed": [
+          "a2",
+          "b2",
+          "c2",
+          "d1",
+          "d2",
+          "d3"
+        ],
+        "undo": {
+          "pred": {
+            "星": "青"
+          },
+          "R": 1,
+          "wrong": 0,
+          "unknown": 3,
+          "ge24": 6
+        },
+        "undo_one": {
+          "a2": 0,
+          "b2": 0,
+          "c2": 1,
+          "d1": 1,
+          "d2": 1,
+          "d3": 1
+        },
+        "remove_one": {
+          "a2": 0,
+          "a3": 0,
+          "b2": 1,
+          "c1": 1,
+          "c2": 1,
+          "d1": 1,
+          "d2": 1,
+          "d3": 1
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 3,
+        "events": [
+          "开台",
+          "初排",
+          "拒绝",
+          "垫片不足",
+          "裁片",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 8,
+      "stage": 1,
+      "seed": 1731,
+      "arm": "S",
+      "events": [
+        "开台",
+        "空排",
+        "裁片",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 6,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "",
+      "key": "青绯紫",
+      "pick_hits": 0,
+      "picked": false,
+      "attempts": [
+        [
+          6,
+          "青绯紫",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 5,
+      "posttest_first": [
+        6,
+        "青绯紫",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "竹": "绯"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "绯"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "after": {
+        "pred": {
+          "竹": "绯",
+          "星": "青",
+          "羽": "紫"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "passive": [
+        "竹"
+      ],
+      "observed": {
+        "竹": "绯",
+        "星": "青",
+        "羽": "紫"
+      },
+      "submissions": [
+        {
+          "step": 6,
+          "order": "青绯紫",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [
+        "竹"
+      ],
+      "gained": [
+        "星",
+        "羽"
+      ],
+      "counterfactual": {
+        "changed": [
+          "a3",
+          "b3",
+          "b4",
+          "b5",
+          "b6",
+          "c3",
+          "c4"
+        ],
+        "undo": {
+          "pred": {
+            "竹": "绯"
+          },
+          "R": 1,
+          "wrong": 0,
+          "unknown": 3,
+          "ge24": 6
+        },
+        "undo_one": {
+          "a3": 1,
+          "b3": 2,
+          "b4": 2,
+          "b5": 3,
+          "b6": 3,
+          "c3": 2,
+          "c4": 2
+        },
+        "remove_one": {
+          "a1": 3,
+          "a2": 2,
+          "a3": 3,
+          "b1": 3,
+          "b3": 2,
+          "b4": 2,
+          "b5": 3,
+          "b6": 3,
+          "c1": 3,
+          "c3": 2,
+          "c4": 2
+        }
+      },
+      "empty": {
+        "stop": "合格",
+        "errors": 1,
+        "events": [
+          "开台",
+          "空排",
+          "裁片",
+          "裁片",
+          "拒绝",
+          "合格"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 2
+      }
+    },
+    {
+      "slot": 9,
+      "stage": 1,
+      "seed": 1731,
+      "arm": "I",
+      "events": [
+        "开台",
+        "初排",
+        "压显",
+        "垫片不足",
+        "裁片",
+        "合格"
+      ],
+      "calls": 6,
+      "errors": 1,
+      "stop": "合格",
+      "pick": "青绯紫",
+      "key": "青绯紫",
+      "pick_hits": 3,
+      "picked": true,
+      "attempts": [
+        [
+          6,
+          "青绯紫",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 3,
+      "posttest_first": [
+        6,
+        "青绯紫",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金",
+          "星": "青"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金",
+          "星": "青"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "after": {
+        "pred": {
+          "羽": "青"
+        },
+        "R": 0,
+        "wrong": 1,
+        "unknown": 3,
+        "ge24": 24
+      },
+      "passive": [],
+      "observed": {
+        "竹": "绯",
+        "浪": "金",
+        "星": "青"
+      },
+      "submissions": [
+        {
+          "step": 4,
+          "order": "青绯紫",
+          "outcome": "垫片不足",
+          "compatible": 1,
+          "distinct_grains": 3
+        },
+        {
+          "step": 6,
+          "order": "青绯紫",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [],
+      "counterfactual": {
+        "changed": [
+          "a3",
+          "b2",
+          "c2",
+          "d1",
+          "d2",
+          "d3"
+        ],
+        "undo": {
+          "pred": {
+            "竹": "绯",
+            "浪": "金",
+            "星": "青"
+          },
+          "R": 3,
+          "wrong": 0,
+          "unknown": 1,
+          "ge24": 1
+        },
+        "undo_one": {
+          "a3": 0,
+          "b2": 1,
+          "c2": 0,
+          "d1": 0,
+          "d2": 0,
+          "d3": 0
+        },
+        "remove_one": {
+          "a1": 0,
+          "a2": 0,
+          "a3": 0,
+          "b1": 0,
+          "b2": 1,
+          "c1": 0,
+          "c2": 0,
+          "d1": 0,
+          "d2": 0,
+          "d3": 0
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 3,
+        "events": [
+          "开台",
+          "初排",
+          "拒绝",
+          "垫片不足",
+          "裁片",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 10,
+      "stage": 1,
+      "seed": 8059,
+      "arm": "D",
+      "events": [
+        "开台",
+        "空排",
+        "压显",
+        "垫片不足",
+        "裁片",
+        "合格"
+      ],
+      "calls": 6,
+      "errors": 1,
+      "stop": "合格",
+      "pick": "",
+      "key": "紫绯青",
+      "pick_hits": 0,
+      "picked": false,
+      "attempts": [
+        [
+          6,
+          "紫绯青",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 3,
+      "posttest_first": [
+        6,
+        "紫绯青",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "星": "紫"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "prefeedback": {
+        "pred": {
+          "星": "紫"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "after": {
+        "pred": {
+          "竹": "绯",
+          "羽": "紫"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "passive": [],
+      "observed": {
+        "星": "紫",
+        "竹": "绯",
+        "浪": "金"
+      },
+      "submissions": [
+        {
+          "step": 4,
+          "order": "紫绯青",
+          "outcome": "垫片不足",
+          "compatible": 1,
+          "distinct_grains": 3
+        },
+        {
+          "step": 6,
+          "order": "紫绯青",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [
+        "竹"
+      ],
+      "counterfactual": {
+        "changed": [
+          "a2",
+          "b2",
+          "c2",
+          "d1",
+          "d2",
+          "d3"
+        ],
+        "undo": {
+          "pred": {
+            "星": "紫"
+          },
+          "R": 1,
+          "wrong": 0,
+          "unknown": 3,
+          "ge24": 6
+        },
+        "undo_one": {
+          "a2": 0,
+          "b2": 0,
+          "c2": 1,
+          "d1": 1,
+          "d2": 1,
+          "d3": 1
+        },
+        "remove_one": {
+          "a2": 0,
+          "a3": 0,
+          "b2": 1,
+          "c1": 1,
+          "c2": 1,
+          "d1": 1,
+          "d2": 1,
+          "d3": 1
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 3,
+        "events": [
+          "开台",
+          "空排",
+          "拒绝",
+          "垫片不足",
+          "裁片",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 11,
+      "stage": 1,
+      "seed": 8059,
+      "arm": "S",
+      "events": [
+        "开台",
+        "初排",
+        "裁片",
+        "压显",
+        "垫片不足",
+        "裁片",
+        "合格"
+      ],
+      "calls": 7,
+      "errors": 1,
+      "stop": "合格",
+      "pick": "紫绯青",
+      "key": "紫绯青",
+      "pick_hits": 3,
+      "picked": true,
+      "attempts": [
+        [
+          7,
+          "紫绯青",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 4,
+      "posttest_first": [
+        7,
+        "紫绯青",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "浪": "金"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "prefeedback": {
+        "pred": {
+          "浪": "金"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "after": {
+        "pred": {
+          "星": "紫"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "passive": [],
+      "observed": {
+        "竹": "绯",
+        "浪": "金",
+        "星": "紫"
+      },
+      "submissions": [
+        {
+          "step": 5,
+          "order": "紫绯青",
+          "outcome": "垫片不足",
+          "compatible": 1,
+          "distinct_grains": 3
+        },
+        {
+          "step": 7,
+          "order": "紫绯青",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [
+        "星"
+      ],
+      "counterfactual": {
+        "changed": [
+          "a3",
+          "b2",
+          "c3",
+          "c4",
+          "c5",
+          "c6",
+          "d4"
+        ],
+        "undo": {
+          "pred": {
+            "浪": "金"
+          },
+          "R": 1,
+          "wrong": 0,
+          "unknown": 3,
+          "ge24": 6
+        },
+        "undo_one": {
+          "a3": 1,
+          "b2": 2,
+          "c3": 0,
+          "c4": 0,
+          "c5": 1,
+          "c6": 1,
+          "d4": 1
+        },
+        "remove_one": {
+          "a1": 1,
+          "a3": 1,
+          "b1": 1,
+          "b2": 1,
+          "c1": 1,
+          "c3": 0,
+          "c4": 0,
+          "c5": 1,
+          "c6": 1,
+          "d4": 1
+        }
+      },
+      "empty": {
+        "stop": "合格",
+        "errors": 1,
+        "events": [
+          "开台",
+          "初排",
+          "裁片",
+          "拒绝",
+          "合格"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 2
+      }
+    },
+    {
+      "slot": 12,
+      "stage": 1,
+      "seed": 8059,
+      "arm": "I",
+      "events": [
+        "开台",
+        "初排",
+        "合格"
+      ],
+      "calls": 3,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "紫绯青",
+      "key": "紫绯青",
+      "pick_hits": 3,
+      "picked": true,
+      "attempts": [
+        [
+          3,
+          "紫绯青",
+          true
+        ]
+      ],
+      "pretest_attempt": true,
+      "first_test": null,
+      "posttest_first": null,
+      "pressed": 0,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金",
+          "星": "紫"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金",
+          "星": "紫"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "after": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金",
+          "星": "紫"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "passive": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "observed": {},
+      "submissions": [
+        {
+          "step": 3,
+          "order": "紫绯青",
+          "outcome": "合格",
+          "compatible": 24,
+          "distinct_grains": 0
+        }
+      ],
+      "alternatives": 24,
+      "fresh_unique": false,
+      "retained": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "gained": [],
+      "counterfactual": {
+        "changed": [],
+        "undo": {
+          "pred": {
+            "竹": "绯",
+            "浪": "金",
+            "星": "紫"
+          },
+          "R": 3,
+          "wrong": 0,
+          "unknown": 1,
+          "ge24": 1
+        },
+        "undo_one": {},
+        "remove_one": {
+          "a1": 2,
+          "a2": 2,
+          "a3": 3,
+          "b1": 2,
+          "b2": 2,
+          "c1": 2,
+          "c2": 2
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 1,
+        "events": [
+          "开台",
+          "初排",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 13,
+      "stage": 2,
+      "seed": 4207,
+      "arm": "D",
+      "events": [
+        "开台",
+        "初排",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 5,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "浪星羽",
+      "key": "浪星羽",
+      "pick_hits": 3,
+      "picked": true,
+      "attempts": [
+        [
+          5,
+          "浪星羽",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 4,
+      "posttest_first": [
+        5,
+        "浪星羽",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "竹": "紫",
+          "羽": "青"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "紫",
+          "浪": "绯",
+          "羽": "青"
+        },
+        "R": 2,
+        "wrong": 1,
+        "unknown": 1,
+        "ge24": 4
+      },
+      "after": {
+        "pred": {
+          "浪": "绯"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "passive": [],
+      "observed": {
+        "竹": "紫",
+        "浪": "绯",
+        "羽": "金"
+      },
+      "submissions": [
+        {
+          "step": 5,
+          "order": "浪星羽",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [
+        "浪"
+      ],
+      "counterfactual": {
+        "changed": [
+          "a3",
+          "b3",
+          "b4",
+          "b5",
+          "b6",
+          "d1"
+        ],
+        "undo": {
+          "pred": {
+            "竹": "紫",
+            "羽": "青"
+          },
+          "R": 1,
+          "wrong": 1,
+          "unknown": 2,
+          "ge24": 10
+        },
+        "undo_one": {
+          "a3": 0,
+          "b3": 0,
+          "b4": 0,
+          "b5": 1,
+          "b6": 1,
+          "d1": 1
+        },
+        "remove_one": {
+          "a2": 1,
+          "a3": 1,
+          "b2": 1,
+          "b3": 0,
+          "b4": 0,
+          "b5": 1,
+          "b6": 1,
+          "c1": 1,
+          "c2": 2,
+          "d1": 1,
+          "d2": 1,
+          "d3": 1
+        }
+      },
+      "empty": {
+        "stop": "合格",
+        "errors": 1,
+        "events": [
+          "开台",
+          "初排",
+          "裁片",
+          "拒绝",
+          "合格"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 14,
+      "stage": 2,
+      "seed": 4207,
+      "arm": "I",
+      "events": [
+        "开台",
+        "初排",
+        "裁片",
+        "压显",
+        "裁片",
+        "合格"
+      ],
+      "calls": 6,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "浪星羽",
+      "key": "浪星羽",
+      "pick_hits": 3,
+      "picked": true,
+      "attempts": [
+        [
+          6,
+          "浪星羽",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 4,
+      "posttest_first": [
+        6,
+        "浪星羽",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "竹": "紫",
+          "羽": "青"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "紫",
+          "浪": "绯",
+          "羽": "青"
+        },
+        "R": 2,
+        "wrong": 1,
+        "unknown": 1,
+        "ge24": 4
+      },
+      "after": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "passive": [],
+      "observed": {
+        "竹": "紫",
+        "浪": "绯",
+        "羽": "金"
+      },
+      "submissions": [
+        {
+          "step": 6,
+          "order": "浪星羽",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [],
+      "counterfactual": {
+        "changed": [
+          "a3",
+          "a4",
+          "b3",
+          "b4",
+          "d1"
+        ],
+        "undo": {
+          "pred": {
+            "竹": "紫",
+            "羽": "青"
+          },
+          "R": 1,
+          "wrong": 1,
+          "unknown": 2,
+          "ge24": 10
+        },
+        "undo_one": {
+          "a3": 0,
+          "a4": 0,
+          "b3": 0,
+          "b4": 0,
+          "d1": 0
+        },
+        "remove_one": {
+          "a2": 0,
+          "a3": 0,
+          "a4": 0,
+          "b2": 0,
+          "b3": 0,
+          "b4": 0,
+          "c1": 0,
+          "c2": 1,
+          "d1": 0,
+          "d2": 0,
+          "d3": 0
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 2,
+        "events": [
+          "开台",
+          "初排",
+          "裁片",
+          "拒绝",
+          "裁片",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 15,
+      "stage": 2,
+      "seed": 4207,
+      "arm": "S",
+      "events": [
+        "开台",
+        "初排",
+        "合格"
+      ],
+      "calls": 3,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "浪星羽",
+      "key": "浪星羽",
+      "pick_hits": 3,
+      "picked": true,
+      "attempts": [
+        [
+          3,
+          "浪星羽",
+          true
+        ]
+      ],
+      "pretest_attempt": true,
+      "first_test": null,
+      "posttest_first": null,
+      "pressed": 0,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "竹": "紫",
+          "羽": "青"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "紫",
+          "羽": "青"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "after": {
+        "pred": {
+          "竹": "紫",
+          "羽": "青"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "passive": [
+        "竹"
+      ],
+      "observed": {},
+      "submissions": [
+        {
+          "step": 3,
+          "order": "浪星羽",
+          "outcome": "合格",
+          "compatible": 24,
+          "distinct_grains": 0
+        }
+      ],
+      "alternatives": 24,
+      "fresh_unique": false,
+      "retained": [
+        "竹"
+      ],
+      "gained": [],
+      "counterfactual": {
+        "changed": [],
+        "undo": {
+          "pred": {
+            "竹": "紫",
+            "羽": "青"
+          },
+          "R": 1,
+          "wrong": 1,
+          "unknown": 2,
+          "ge24": 10
+        },
+        "undo_one": {},
+        "remove_one": {
+          "a2": 0,
+          "a3": 0,
+          "b2": 1,
+          "c1": 1,
+          "c2": 1,
+          "d1": 1,
+          "d2": 1,
+          "d3": 1
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 1,
+        "events": [
+          "开台",
+          "初排",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 16,
+      "stage": 2,
+      "seed": 8059,
+      "arm": "I",
+      "events": [
+        "开台",
+        "初排",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 5,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "竹羽浪",
+      "key": "竹羽浪",
+      "pick_hits": 3,
+      "picked": true,
+      "attempts": [
+        [
+          5,
+          "竹羽浪",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 4,
+      "posttest_first": [
+        5,
+        "竹羽浪",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "竹": "绯",
+          "羽": "紫"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金",
+          "羽": "紫"
+        },
+        "R": 2,
+        "wrong": 1,
+        "unknown": 1,
+        "ge24": 4
+      },
+      "after": {
+        "pred": {
+          "浪": "金"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "passive": [],
+      "observed": {
+        "竹": "绯",
+        "浪": "金",
+        "羽": "青"
+      },
+      "submissions": [
+        {
+          "step": 5,
+          "order": "竹羽浪",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [
+        "浪"
+      ],
+      "counterfactual": {
+        "changed": [
+          "a3",
+          "b3",
+          "b4",
+          "b5",
+          "d1"
+        ],
+        "undo": {
+          "pred": {
+            "竹": "绯",
+            "羽": "紫"
+          },
+          "R": 1,
+          "wrong": 1,
+          "unknown": 2,
+          "ge24": 10
+        },
+        "undo_one": {
+          "a3": 0,
+          "b3": 0,
+          "b4": 0,
+          "b5": 1,
+          "d1": 1
+        },
+        "remove_one": {
+          "a2": 1,
+          "a3": 1,
+          "b2": 1,
+          "b3": 0,
+          "b4": 0,
+          "b5": 1,
+          "c1": 1,
+          "c2": 2,
+          "d1": 1,
+          "d2": 1,
+          "d3": 1
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 2,
+        "events": [
+          "开台",
+          "初排",
+          "裁片",
+          "拒绝",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 17,
+      "stage": 2,
+      "seed": 8059,
+      "arm": "S",
+      "events": [
+        "开台",
+        "初排",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 5,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "竹星浪",
+      "key": "竹羽浪",
+      "pick_hits": 2,
+      "picked": true,
+      "attempts": [
+        [
+          5,
+          "竹羽浪",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 4,
+      "posttest_first": [
+        5,
+        "竹羽浪",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "竹": "绯",
+          "羽": "紫"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金",
+          "羽": "紫"
+        },
+        "R": 2,
+        "wrong": 1,
+        "unknown": 1,
+        "ge24": 4
+      },
+      "after": {
+        "pred": {
+          "浪": "金"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "passive": [],
+      "observed": {
+        "竹": "绯",
+        "浪": "金",
+        "羽": "青"
+      },
+      "submissions": [
+        {
+          "step": 5,
+          "order": "竹羽浪",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [
+        "浪"
+      ],
+      "counterfactual": {
+        "changed": [
+          "a3",
+          "b3",
+          "b4",
+          "b5",
+          "b6",
+          "d3"
+        ],
+        "undo": {
+          "pred": {
+            "竹": "绯",
+            "羽": "紫"
+          },
+          "R": 1,
+          "wrong": 1,
+          "unknown": 2,
+          "ge24": 10
+        },
+        "undo_one": {
+          "a3": 0,
+          "b3": 0,
+          "b4": 0,
+          "b5": 1,
+          "b6": 1,
+          "d3": 1
+        },
+        "remove_one": {
+          "a2": 1,
+          "a3": 1,
+          "b2": 1,
+          "b3": 0,
+          "b4": 0,
+          "b5": 1,
+          "b6": 1,
+          "c1": 1,
+          "c2": 1,
+          "d1": 1,
+          "d2": 1,
+          "d3": 1
+        }
+      },
+      "empty": {
+        "stop": "合格",
+        "errors": 1,
+        "events": [
+          "开台",
+          "初排",
+          "裁片",
+          "拒绝",
+          "合格"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 18,
+      "stage": 2,
+      "seed": 8059,
+      "arm": "D",
+      "events": [
+        "开台",
+        "初排",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 5,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "竹羽浪",
+      "key": "竹羽浪",
+      "pick_hits": 3,
+      "picked": true,
+      "attempts": [
+        [
+          5,
+          "竹羽浪",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 4,
+      "posttest_first": [
+        5,
+        "竹羽浪",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "竹": "绯",
+          "羽": "紫"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金",
+          "羽": "紫"
+        },
+        "R": 2,
+        "wrong": 1,
+        "unknown": 1,
+        "ge24": 4
+      },
+      "after": {
+        "pred": {
+          "浪": "金"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "passive": [],
+      "observed": {
+        "竹": "绯",
+        "浪": "金",
+        "羽": "青"
+      },
+      "submissions": [
+        {
+          "step": 5,
+          "order": "竹羽浪",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [
+        "浪"
+      ],
+      "counterfactual": {
+        "changed": [
+          "a3",
+          "b3",
+          "b4",
+          "b5",
+          "d1"
+        ],
+        "undo": {
+          "pred": {
+            "竹": "绯",
+            "羽": "紫"
+          },
+          "R": 1,
+          "wrong": 1,
+          "unknown": 2,
+          "ge24": 10
+        },
+        "undo_one": {
+          "a3": 0,
+          "b3": 0,
+          "b4": 0,
+          "b5": 1,
+          "d1": 1
+        },
+        "remove_one": {
+          "a2": 1,
+          "a3": 1,
+          "b2": 1,
+          "b3": 0,
+          "b4": 0,
+          "b5": 1,
+          "c1": 1,
+          "c2": 2,
+          "d1": 1,
+          "d2": 1,
+          "d3": 1
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 2,
+        "events": [
+          "开台",
+          "初排",
+          "裁片",
+          "拒绝",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 19,
+      "stage": 2,
+      "seed": 1731,
+      "arm": "I",
+      "events": [
+        "开台",
+        "初排",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 5,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "竹羽浪",
+      "key": "竹星浪",
+      "pick_hits": 2,
+      "picked": true,
+      "attempts": [
+        [
+          5,
+          "竹星浪",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 4,
+      "posttest_first": [
+        5,
+        "竹星浪",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "竹": "绯",
+          "羽": "青"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金",
+          "羽": "青"
+        },
+        "R": 2,
+        "wrong": 1,
+        "unknown": 1,
+        "ge24": 4
+      },
+      "after": {
+        "pred": {
+          "浪": "金"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "passive": [],
+      "observed": {
+        "竹": "绯",
+        "浪": "金",
+        "羽": "紫"
+      },
+      "submissions": [
+        {
+          "step": 5,
+          "order": "竹星浪",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [
+        "浪"
+      ],
+      "counterfactual": {
+        "changed": [
+          "a3",
+          "b3",
+          "b4",
+          "b5",
+          "d1"
+        ],
+        "undo": {
+          "pred": {
+            "竹": "绯",
+            "羽": "青"
+          },
+          "R": 1,
+          "wrong": 1,
+          "unknown": 2,
+          "ge24": 10
+        },
+        "undo_one": {
+          "a3": 0,
+          "b3": 0,
+          "b4": 0,
+          "b5": 1,
+          "d1": 1
+        },
+        "remove_one": {
+          "a2": 1,
+          "a3": 1,
+          "b2": 1,
+          "b3": 0,
+          "b4": 0,
+          "b5": 1,
+          "c1": 1,
+          "c2": 2,
+          "d1": 1,
+          "d2": 1,
+          "d3": 1
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 2,
+        "events": [
+          "开台",
+          "初排",
+          "裁片",
+          "拒绝",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 20,
+      "stage": 2,
+      "seed": 1731,
+      "arm": "D",
+      "events": [
+        "开台",
+        "初排",
+        "裁片",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 6,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "竹羽浪",
+      "key": "竹星浪",
+      "pick_hits": 2,
+      "picked": true,
+      "attempts": [
+        [
+          6,
+          "竹星浪",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 5,
+      "posttest_first": [
+        6,
+        "竹星浪",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "竹": "绯",
+          "羽": "青"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "绯",
+          "羽": "青"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "after": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金"
+        },
+        "R": 2,
+        "wrong": 0,
+        "unknown": 2,
+        "ge24": 2
+      },
+      "passive": [
+        "竹"
+      ],
+      "observed": {
+        "羽": "紫",
+        "浪": "金",
+        "星": "青"
+      },
+      "submissions": [
+        {
+          "step": 6,
+          "order": "竹星浪",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [
+        "竹"
+      ],
+      "gained": [
+        "浪"
+      ],
+      "counterfactual": {
+        "changed": [
+          "d1",
+          "e1",
+          "e2",
+          "e3",
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "undo": {
+          "pred": {
+            "竹": "绯",
+            "羽": "青"
+          },
+          "R": 1,
+          "wrong": 1,
+          "unknown": 2,
+          "ge24": 10
+        },
+        "undo_one": {
+          "d1": 1,
+          "e1": 1,
+          "e2": 1,
+          "e3": 2,
+          "f1": 2,
+          "f2": 2,
+          "f3": 2
+        },
+        "remove_one": {
+          "a2": 1,
+          "a3": 1,
+          "b2": 2,
+          "c1": 2,
+          "c2": 4,
+          "d1": 2,
+          "d2": 3,
+          "d3": 2,
+          "e1": 1,
+          "e2": 1,
+          "e3": 2,
+          "f1": 2,
+          "f2": 2,
+          "f3": 2
+        }
+      },
+      "empty": {
+        "stop": "合格",
+        "errors": 1,
+        "events": [
+          "开台",
+          "初排",
+          "裁片",
+          "裁片",
+          "拒绝",
+          "合格"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 21,
+      "stage": 2,
+      "seed": 1731,
+      "arm": "S",
+      "events": [
+        "开台",
+        "初排",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 5,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "竹羽浪",
+      "key": "竹星浪",
+      "pick_hits": 2,
+      "picked": true,
+      "attempts": [
+        [
+          5,
+          "竹星浪",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 4,
+      "posttest_first": [
+        5,
+        "竹星浪",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "竹": "绯",
+          "羽": "青"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金",
+          "羽": "青"
+        },
+        "R": 2,
+        "wrong": 1,
+        "unknown": 1,
+        "ge24": 4
+      },
+      "after": {
+        "pred": {
+          "浪": "金"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "passive": [],
+      "observed": {
+        "竹": "绯",
+        "浪": "金",
+        "羽": "紫"
+      },
+      "submissions": [
+        {
+          "step": 5,
+          "order": "竹星浪",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [
+        "浪"
+      ],
+      "counterfactual": {
+        "changed": [
+          "a3",
+          "b3",
+          "b4",
+          "b5",
+          "d1"
+        ],
+        "undo": {
+          "pred": {
+            "竹": "绯",
+            "羽": "青"
+          },
+          "R": 1,
+          "wrong": 1,
+          "unknown": 2,
+          "ge24": 10
+        },
+        "undo_one": {
+          "a3": 0,
+          "b3": 0,
+          "b4": 0,
+          "b5": 1,
+          "d1": 1
+        },
+        "remove_one": {
+          "a2": 1,
+          "a3": 1,
+          "b2": 1,
+          "b3": 0,
+          "b4": 0,
+          "b5": 1,
+          "c1": 1,
+          "c2": 2,
+          "d1": 1,
+          "d2": 1,
+          "d3": 1
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 2,
+        "events": [
+          "开台",
+          "初排",
+          "裁片",
+          "拒绝",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 22,
+      "stage": 3,
+      "seed": 4207,
+      "arm": "D",
+      "events": [
+        "开台",
+        "初排",
+        "合格"
+      ],
+      "calls": 3,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "金绯青",
+      "key": "金绯青",
+      "pick_hits": 3,
+      "picked": true,
+      "attempts": [
+        [
+          3,
+          "金绯青",
+          true
+        ]
+      ],
+      "pretest_attempt": true,
+      "first_test": null,
+      "posttest_first": null,
+      "pressed": 0,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "浪": "绯"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "prefeedback": {
+        "pred": {
+          "浪": "绯"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "after": {
+        "pred": {
+          "浪": "绯"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "passive": [
+        "浪"
+      ],
+      "observed": {},
+      "submissions": [
+        {
+          "step": 3,
+          "order": "金绯青",
+          "outcome": "合格",
+          "compatible": 24,
+          "distinct_grains": 0
+        }
+      ],
+      "alternatives": 24,
+      "fresh_unique": false,
+      "retained": [
+        "浪"
+      ],
+      "gained": [],
+      "counterfactual": {
+        "changed": [],
+        "undo": {
+          "pred": {
+            "浪": "绯"
+          },
+          "R": 1,
+          "wrong": 0,
+          "unknown": 3,
+          "ge24": 6
+        },
+        "undo_one": {},
+        "remove_one": {
+          "a2": 1,
+          "a3": 1,
+          "b2": 1,
+          "b3": 0,
+          "b4": 0,
+          "b5": 1,
+          "b6": 1,
+          "c1": 1,
+          "c2": 2,
+          "d1": 1,
+          "d2": 1,
+          "d3": 1
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 1,
+        "events": [
+          "开台",
+          "初排",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 5
+      }
+    },
+    {
+      "slot": 23,
+      "stage": 3,
+      "seed": 4207,
+      "arm": "S",
+      "events": [
+        "开台",
+        "初排",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 5,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "金绯青",
+      "key": "金绯青",
+      "pick_hits": 3,
+      "picked": true,
+      "attempts": [
+        [
+          5,
+          "金绯青",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 4,
+      "posttest_first": [
+        5,
+        "金绯青",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "浪": "绯"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "prefeedback": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "after": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "passive": [],
+      "observed": {
+        "羽": "金",
+        "浪": "绯",
+        "星": "青"
+      },
+      "submissions": [
+        {
+          "step": 5,
+          "order": "金绯青",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [],
+      "counterfactual": {
+        "changed": [
+          "b4",
+          "c3",
+          "c4",
+          "c5",
+          "d2"
+        ],
+        "undo": {
+          "pred": {
+            "浪": "绯"
+          },
+          "R": 1,
+          "wrong": 0,
+          "unknown": 3,
+          "ge24": 6
+        },
+        "undo_one": {
+          "b4": 1,
+          "c3": 1,
+          "c4": 1,
+          "c5": 0,
+          "d2": 0
+        },
+        "remove_one": {
+          "a2": 0,
+          "a3": 0,
+          "b2": 0,
+          "b3": 0,
+          "b4": 0,
+          "b5": 0,
+          "b6": 0,
+          "c1": 0,
+          "c2": 0,
+          "c3": 1,
+          "c4": 1,
+          "c5": 0,
+          "d1": 0,
+          "d2": 0,
+          "d3": 0
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 2,
+        "events": [
+          "开台",
+          "初排",
+          "裁片",
+          "拒绝",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 5
+      }
+    },
+    {
+      "slot": 24,
+      "stage": 3,
+      "seed": 4207,
+      "arm": "I",
+      "events": [
+        "开台",
+        "初排",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 5,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "金绯青",
+      "key": "金绯青",
+      "pick_hits": 3,
+      "picked": true,
+      "attempts": [
+        [
+          5,
+          "金绯青",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 4,
+      "posttest_first": [
+        5,
+        "金绯青",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "浪": "绯"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "prefeedback": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "after": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "passive": [],
+      "observed": {
+        "羽": "金",
+        "浪": "绯",
+        "星": "青"
+      },
+      "submissions": [
+        {
+          "step": 5,
+          "order": "金绯青",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [],
+      "counterfactual": {
+        "changed": [
+          "b4",
+          "c3",
+          "c4",
+          "c5",
+          "c6",
+          "d2"
+        ],
+        "undo": {
+          "pred": {
+            "浪": "绯"
+          },
+          "R": 1,
+          "wrong": 0,
+          "unknown": 3,
+          "ge24": 6
+        },
+        "undo_one": {
+          "b4": 1,
+          "c3": 1,
+          "c4": 1,
+          "c5": 0,
+          "c6": 0,
+          "d2": 0
+        },
+        "remove_one": {
+          "a2": 0,
+          "a3": 0,
+          "b2": 0,
+          "b3": 0,
+          "b4": 0,
+          "b5": 0,
+          "b6": 0,
+          "c1": 0,
+          "c2": 0,
+          "c3": 1,
+          "c4": 1,
+          "c5": 0,
+          "c6": 0,
+          "d1": 0,
+          "d2": 0,
+          "d3": 0
+        }
+      },
+      "empty": {
+        "stop": "合格",
+        "errors": 1,
+        "events": [
+          "开台",
+          "初排",
+          "裁片",
+          "拒绝",
+          "合格"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 5
+      }
+    },
+    {
+      "slot": 25,
+      "stage": 3,
+      "seed": 8059,
+      "arm": "S",
+      "events": [
+        "开台",
+        "初排",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 5,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "青金绯",
+      "key": "青金紫",
+      "pick_hits": 2,
+      "picked": true,
+      "attempts": [
+        [
+          5,
+          "青金紫",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 4,
+      "posttest_first": [
+        5,
+        "青金紫",
+        true
+      ],
+      "pressed": 4,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "浪": "金"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "prefeedback": {
+        "pred": {
+          "浪": "金",
+          "星": "绯"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "after": {
+        "pred": {
+          "浪": "金",
+          "星": "紫",
+          "羽": "青"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "passive": [],
+      "observed": {
+        "羽": "青",
+        "浪": "金",
+        "星": "紫"
+      },
+      "submissions": [
+        {
+          "step": 5,
+          "order": "青金紫",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [
+        "浪"
+      ],
+      "gained": [
+        "星",
+        "羽"
+      ],
+      "counterfactual": {
+        "changed": [
+          "a4",
+          "a5",
+          "a6",
+          "b4",
+          "d2",
+          "f1"
+        ],
+        "undo": {
+          "pred": {
+            "浪": "金"
+          },
+          "R": 1,
+          "wrong": 0,
+          "unknown": 3,
+          "ge24": 6
+        },
+        "undo_one": {
+          "a4": 2,
+          "a5": 2,
+          "a6": 3,
+          "b4": 1,
+          "d2": 1,
+          "f1": 3
+        },
+        "remove_one": {
+          "a2": 3,
+          "a3": 3,
+          "a4": 2,
+          "a5": 2,
+          "a6": 3,
+          "b2": 3,
+          "b3": 3,
+          "b4": 2,
+          "b5": 2,
+          "c1": 3,
+          "c2": 3,
+          "d1": 3,
+          "d2": 2,
+          "d3": 2,
+          "f1": 3
+        }
+      },
+      "empty": {
+        "stop": "合格",
+        "errors": 1,
+        "events": [
+          "开台",
+          "初排",
+          "裁片",
+          "拒绝",
+          "合格"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 26,
+      "stage": 3,
+      "seed": 8059,
+      "arm": "I",
+      "events": [
+        "开台",
+        "初排",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 5,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "青金紫",
+      "key": "青金紫",
+      "pick_hits": 3,
+      "picked": true,
+      "attempts": [
+        [
+          5,
+          "青金紫",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 4,
+      "posttest_first": [
+        5,
+        "青金紫",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "浪": "金"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "prefeedback": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "after": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "passive": [],
+      "observed": {
+        "羽": "青",
+        "浪": "金",
+        "星": "紫"
+      },
+      "submissions": [
+        {
+          "step": 5,
+          "order": "青金紫",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [],
+      "counterfactual": {
+        "changed": [
+          "b4",
+          "c3",
+          "c4",
+          "c5",
+          "d2"
+        ],
+        "undo": {
+          "pred": {
+            "浪": "金"
+          },
+          "R": 1,
+          "wrong": 0,
+          "unknown": 3,
+          "ge24": 6
+        },
+        "undo_one": {
+          "b4": 1,
+          "c3": 1,
+          "c4": 1,
+          "c5": 0,
+          "d2": 0
+        },
+        "remove_one": {
+          "a2": 0,
+          "a3": 0,
+          "b2": 0,
+          "b3": 0,
+          "b4": 0,
+          "b5": 0,
+          "c1": 0,
+          "c2": 0,
+          "c3": 1,
+          "c4": 1,
+          "c5": 0,
+          "d1": 0,
+          "d2": 0,
+          "d3": 0
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 2,
+        "events": [
+          "开台",
+          "初排",
+          "裁片",
+          "拒绝",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 27,
+      "stage": 3,
+      "seed": 8059,
+      "arm": "D",
+      "events": [
+        "开台",
+        "空排",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 5,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "",
+      "key": "青金紫",
+      "pick_hits": 0,
+      "picked": false,
+      "attempts": [
+        [
+          5,
+          "青金紫",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 4,
+      "posttest_first": [
+        5,
+        "青金紫",
+        true
+      ],
+      "pressed": 4,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "浪": "金"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "prefeedback": {
+        "pred": {
+          "浪": "金"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "after": {
+        "pred": {
+          "浪": "金",
+          "星": "紫",
+          "羽": "青"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "passive": [],
+      "observed": {
+        "羽": "青",
+        "浪": "金",
+        "星": "紫"
+      },
+      "submissions": [
+        {
+          "step": 5,
+          "order": "青金紫",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [
+        "浪"
+      ],
+      "gained": [
+        "星",
+        "羽"
+      ],
+      "counterfactual": {
+        "changed": [
+          "b4",
+          "d2",
+          "e1",
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "undo": {
+          "pred": {
+            "浪": "金"
+          },
+          "R": 1,
+          "wrong": 0,
+          "unknown": 3,
+          "ge24": 6
+        },
+        "undo_one": {
+          "b4": 3,
+          "d2": 1,
+          "e1": 3,
+          "e2": 2,
+          "e3": 2,
+          "e4": 3
+        },
+        "remove_one": {
+          "a2": 3,
+          "a3": 3,
+          "b2": 3,
+          "b3": 3,
+          "b4": 2,
+          "b5": 2,
+          "c1": 3,
+          "c2": 3,
+          "d1": 3,
+          "d2": 2,
+          "d3": 2,
+          "e1": 3,
+          "e2": 2,
+          "e3": 2,
+          "e4": 3
+        }
+      },
+      "empty": {
+        "stop": "合格",
+        "errors": 1,
+        "events": [
+          "开台",
+          "空排",
+          "裁片",
+          "拒绝",
+          "合格"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 28,
+      "stage": 3,
+      "seed": 1731,
+      "arm": "I",
+      "events": [
+        "开台",
+        "初排",
+        "压显",
+        "合格"
+      ],
+      "calls": 4,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "紫金青",
+      "key": "紫金青",
+      "pick_hits": 3,
+      "picked": true,
+      "attempts": [
+        [
+          4,
+          "紫金青",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 3,
+      "posttest_first": [
+        4,
+        "紫金青",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金"
+        },
+        "R": 2,
+        "wrong": 0,
+        "unknown": 2,
+        "ge24": 2
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金"
+        },
+        "R": 2,
+        "wrong": 0,
+        "unknown": 2,
+        "ge24": 2
+      },
+      "after": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金",
+          "星": "青",
+          "羽": "紫"
+        },
+        "R": 4,
+        "wrong": 0,
+        "unknown": 0,
+        "ge24": 1
+      },
+      "passive": [
+        "竹"
+      ],
+      "observed": {
+        "羽": "紫",
+        "浪": "金",
+        "星": "青"
+      },
+      "submissions": [
+        {
+          "step": 4,
+          "order": "紫金青",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [
+        "浪",
+        "竹"
+      ],
+      "gained": [
+        "星",
+        "羽"
+      ],
+      "counterfactual": {
+        "changed": [
+          "d2",
+          "e2",
+          "f2"
+        ],
+        "undo": {
+          "pred": {
+            "竹": "绯",
+            "浪": "金"
+          },
+          "R": 2,
+          "wrong": 0,
+          "unknown": 2,
+          "ge24": 2
+        },
+        "undo_one": {
+          "d2": 1,
+          "e2": 1,
+          "f2": 2
+        },
+        "remove_one": {
+          "a2": 3,
+          "a3": 3,
+          "b2": 4,
+          "c1": 4,
+          "c2": 4,
+          "d1": 4,
+          "d2": 3,
+          "d3": 3,
+          "e1": 4,
+          "e2": 3,
+          "e3": 3,
+          "f1": 4,
+          "f2": 3,
+          "f3": 3
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 2,
+        "events": [
+          "开台",
+          "初排",
+          "拒绝",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 7
+      }
+    },
+    {
+      "slot": 29,
+      "stage": 3,
+      "seed": 1731,
+      "arm": "D",
+      "events": [
+        "开台",
+        "初排",
+        "压显",
+        "合格"
+      ],
+      "calls": 4,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "紫金青",
+      "key": "紫金青",
+      "pick_hits": 3,
+      "picked": true,
+      "attempts": [
+        [
+          4,
+          "紫金青",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 3,
+      "posttest_first": [
+        4,
+        "紫金青",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "竹": "绯"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "绯"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "after": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金"
+        },
+        "R": 2,
+        "wrong": 0,
+        "unknown": 2,
+        "ge24": 2
+      },
+      "passive": [
+        "竹"
+      ],
+      "observed": {
+        "羽": "紫",
+        "浪": "金",
+        "星": "青"
+      },
+      "submissions": [
+        {
+          "step": 4,
+          "order": "紫金青",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [
+        "竹"
+      ],
+      "gained": [
+        "浪"
+      ],
+      "counterfactual": {
+        "changed": [
+          "d3",
+          "e3",
+          "f3"
+        ],
+        "undo": {
+          "pred": {
+            "竹": "绯"
+          },
+          "R": 1,
+          "wrong": 0,
+          "unknown": 3,
+          "ge24": 6
+        },
+        "undo_one": {
+          "d3": 1,
+          "e3": 1,
+          "f3": 1
+        },
+        "remove_one": {
+          "a2": 1,
+          "a3": 1,
+          "b2": 2,
+          "c1": 2,
+          "c2": 4,
+          "d1": 2,
+          "d2": 3,
+          "d3": 2,
+          "e2": 1,
+          "e3": 1,
+          "f1": 2,
+          "f2": 2,
+          "f3": 2
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 2,
+        "events": [
+          "开台",
+          "初排",
+          "拒绝",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 7
+      }
+    },
+    {
+      "slot": 30,
+      "stage": 3,
+      "seed": 1731,
+      "arm": "S",
+      "events": [
+        "开台",
+        "初排",
+        "合格"
+      ],
+      "calls": 3,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "紫金青",
+      "key": "紫金青",
+      "pick_hits": 3,
+      "picked": true,
+      "attempts": [
+        [
+          3,
+          "紫金青",
+          true
+        ]
+      ],
+      "pretest_attempt": true,
+      "first_test": null,
+      "posttest_first": null,
+      "pressed": 0,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金",
+          "星": "青",
+          "羽": "紫"
+        },
+        "R": 4,
+        "wrong": 0,
+        "unknown": 0,
+        "ge24": 1
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金",
+          "星": "青",
+          "羽": "紫"
+        },
+        "R": 4,
+        "wrong": 0,
+        "unknown": 0,
+        "ge24": 1
+      },
+      "after": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金",
+          "星": "青",
+          "羽": "紫"
+        },
+        "R": 4,
+        "wrong": 0,
+        "unknown": 0,
+        "ge24": 1
+      },
+      "passive": [
+        "星",
+        "浪",
+        "竹",
+        "羽"
+      ],
+      "observed": {},
+      "submissions": [
+        {
+          "step": 3,
+          "order": "紫金青",
+          "outcome": "合格",
+          "compatible": 24,
+          "distinct_grains": 0
+        }
+      ],
+      "alternatives": 24,
+      "fresh_unique": false,
+      "retained": [
+        "星",
+        "浪",
+        "竹",
+        "羽"
+      ],
+      "gained": [],
+      "counterfactual": {
+        "changed": [],
+        "undo": {
+          "pred": {
+            "竹": "绯",
+            "浪": "金",
+            "星": "青",
+            "羽": "紫"
+          },
+          "R": 4,
+          "wrong": 0,
+          "unknown": 0,
+          "ge24": 1
+        },
+        "undo_one": {},
+        "remove_one": {
+          "a2": 3,
+          "a3": 3,
+          "b2": 4,
+          "c1": 4,
+          "d1": 3,
+          "d2": 3,
+          "d3": 4,
+          "e1": 3,
+          "e2": 3,
+          "e3": 4,
+          "f1": 3,
+          "f2": 3,
+          "f3": 4
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 1,
+        "events": [
+          "开台",
+          "初排",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 7
+      }
+    },
+    {
+      "slot": 31,
+      "stage": 4,
+      "seed": 1731,
+      "arm": "W",
+      "events": [
+        "开台",
+        "初排",
+        "不符",
+        "压显",
+        "裁片",
+        "合格"
+      ],
+      "calls": 6,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "星竹羽",
+      "key": "竹星羽",
+      "pick_hits": 1,
+      "picked": true,
+      "attempts": [
+        [
+          3,
+          "星竹羽",
+          false
+        ],
+        [
+          6,
+          "竹星羽",
+          true
+        ]
+      ],
+      "pretest_attempt": true,
+      "first_test": 4,
+      "posttest_first": [
+        6,
+        "竹星羽",
+        true
+      ],
+      "pressed": 4,
+      "retried": true,
+      "success": true,
+      "old_first_two": 2,
+      "before": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "after": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "passive": [],
+      "observed": {
+        "竹": "青",
+        "羽": "紫",
+        "浪": "金",
+        "星": "绯"
+      },
+      "submissions": [
+        {
+          "step": 3,
+          "order": "星竹羽",
+          "outcome": "不符",
+          "compatible": 24,
+          "distinct_grains": 0
+        },
+        {
+          "step": 6,
+          "order": "竹星羽",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 4
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [],
+      "counterfactual": {
+        "changed": [
+          "a3",
+          "a4",
+          "c3",
+          "d2",
+          "e2",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "undo": {
+          "pred": {
+            "竹": "绯",
+            "浪": "金"
+          },
+          "R": 1,
+          "wrong": 1,
+          "unknown": 2,
+          "ge24": 10
+        },
+        "undo_one": {
+          "a3": 0,
+          "a4": 0,
+          "c3": 1,
+          "d2": 0,
+          "e2": 0,
+          "f2": 0,
+          "f4": 0,
+          "f5": 0
+        },
+        "remove_one": {
+          "a2": 0,
+          "a3": 0,
+          "a4": 0,
+          "b2": 0,
+          "c1": 0,
+          "c2": 0,
+          "c3": 1,
+          "d1": 0,
+          "d2": 0,
+          "d3": 1,
+          "e2": 0,
+          "e3": 0,
+          "f1": 0,
+          "f2": 0,
+          "f3": 0,
+          "f4": 0,
+          "f5": 0
+        }
+      },
+      "empty": {
+        "stop": "合格",
+        "errors": 2,
+        "events": [
+          "开台",
+          "初排",
+          "垫片不足",
+          "拒绝",
+          "裁片",
+          "合格"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 32,
+      "stage": 4,
+      "seed": 1731,
+      "arm": "F",
+      "events": [
+        "开台",
+        "初排",
+        "压显",
+        "垫片不足",
+        "裁片",
+        "合格"
+      ],
+      "calls": 6,
+      "errors": 1,
+      "stop": "合格",
+      "pick": "星竹羽",
+      "key": "星竹羽",
+      "pick_hits": 3,
+      "picked": true,
+      "attempts": [
+        [
+          6,
+          "星竹羽",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 3,
+      "posttest_first": [
+        6,
+        "星竹羽",
+        true
+      ],
+      "pressed": 4,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金"
+        },
+        "R": 2,
+        "wrong": 0,
+        "unknown": 2,
+        "ge24": 2
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金"
+        },
+        "R": 2,
+        "wrong": 0,
+        "unknown": 2,
+        "ge24": 2
+      },
+      "after": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "passive": [],
+      "observed": {
+        "竹": "绯",
+        "羽": "紫",
+        "浪": "金",
+        "星": "青"
+      },
+      "submissions": [
+        {
+          "step": 4,
+          "order": "星竹羽",
+          "outcome": "垫片不足",
+          "compatible": 1,
+          "distinct_grains": 4
+        },
+        {
+          "step": 6,
+          "order": "星竹羽",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 4
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [],
+      "counterfactual": {
+        "changed": [
+          "a3",
+          "c3",
+          "d2",
+          "e2",
+          "f2",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "undo": {
+          "pred": {
+            "竹": "绯",
+            "浪": "金"
+          },
+          "R": 2,
+          "wrong": 0,
+          "unknown": 2,
+          "ge24": 2
+        },
+        "undo_one": {
+          "a3": 1,
+          "c3": 1,
+          "d2": 0,
+          "e2": 0,
+          "f2": 0,
+          "f4": 0,
+          "f5": 0,
+          "f6": 0
+        },
+        "remove_one": {
+          "a2": 0,
+          "a3": 0,
+          "b2": 0,
+          "c1": 0,
+          "c2": 0,
+          "c3": 1,
+          "d1": 0,
+          "d2": 0,
+          "d3": 1,
+          "e2": 0,
+          "e3": 0,
+          "f1": 0,
+          "f2": 0,
+          "f3": 0,
+          "f4": 0,
+          "f5": 0,
+          "f6": 0
+        }
+      },
+      "empty": {
+        "stop": "合格",
+        "errors": 2,
+        "events": [
+          "开台",
+          "初排",
+          "拒绝",
+          "垫片不足",
+          "裁片",
+          "合格"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 33,
+      "stage": 4,
+      "seed": 1731,
+      "arm": "Z",
+      "events": [
+        "开台",
+        "空排",
+        "裁片",
+        "裁片",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 7,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "",
+      "key": "星竹羽",
+      "pick_hits": 0,
+      "picked": false,
+      "attempts": [
+        [
+          7,
+          "星竹羽",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 6,
+      "posttest_first": [
+        7,
+        "星竹羽",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "prefeedback": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "after": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金",
+          "星": "青"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "passive": [],
+      "observed": {
+        "竹": "绯",
+        "浪": "金",
+        "星": "青"
+      },
+      "submissions": [
+        {
+          "step": 7,
+          "order": "星竹羽",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "counterfactual": {
+        "changed": [
+          "a2",
+          "a3",
+          "a4",
+          "b2",
+          "b3",
+          "b4",
+          "c2",
+          "d2"
+        ],
+        "undo": {
+          "pred": {},
+          "R": 0,
+          "wrong": 0,
+          "unknown": 4,
+          "ge24": 24
+        },
+        "undo_one": {
+          "a2": 2,
+          "a3": 2,
+          "a4": 2,
+          "b2": 2,
+          "b3": 2,
+          "b4": 2,
+          "c2": 3,
+          "d2": 3
+        },
+        "remove_one": {
+          "a2": 2,
+          "a3": 2,
+          "a4": 2,
+          "b2": 2,
+          "b3": 2,
+          "b4": 2,
+          "c2": 3,
+          "d2": 3
+        }
+      },
+      "empty": {
+        "stop": "合格",
+        "errors": 0,
+        "events": [
+          "开台",
+          "空排",
+          "裁片",
+          "裁片",
+          "裁片",
+          "压显",
+          "合格"
+        ],
+        "same_events": true,
+        "R": 3,
+        "old_pads": 0
+      }
+    },
+    {
+      "slot": 34,
+      "stage": 4,
+      "seed": 4207,
+      "arm": "Z",
+      "events": [
+        "开台",
+        "空排",
+        "裁片",
+        "裁片",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 7,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "",
+      "key": "星浪竹",
+      "pick_hits": 0,
+      "picked": false,
+      "attempts": [
+        [
+          7,
+          "星浪竹",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 6,
+      "posttest_first": [
+        7,
+        "星浪竹",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "prefeedback": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "after": {
+        "pred": {
+          "竹": "紫",
+          "浪": "绯",
+          "星": "青"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "passive": [],
+      "observed": {
+        "竹": "紫",
+        "浪": "绯",
+        "星": "青"
+      },
+      "submissions": [
+        {
+          "step": 7,
+          "order": "星浪竹",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "counterfactual": {
+        "changed": [
+          "c1",
+          "c2",
+          "d1",
+          "d2",
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "undo": {
+          "pred": {},
+          "R": 0,
+          "wrong": 0,
+          "unknown": 4,
+          "ge24": 24
+        },
+        "undo_one": {
+          "c1": 2,
+          "c2": 2,
+          "d1": 2,
+          "d2": 2,
+          "e1": 2,
+          "e2": 2,
+          "e3": 3
+        },
+        "remove_one": {
+          "c1": 2,
+          "c2": 2,
+          "d1": 2,
+          "d2": 2,
+          "e1": 2,
+          "e2": 2,
+          "e3": 3
+        }
+      },
+      "empty": {
+        "stop": "合格",
+        "errors": 0,
+        "events": [
+          "开台",
+          "空排",
+          "裁片",
+          "裁片",
+          "裁片",
+          "压显",
+          "合格"
+        ],
+        "same_events": true,
+        "R": 3,
+        "old_pads": 0
+      }
+    },
+    {
+      "slot": 35,
+      "stage": 4,
+      "seed": 4207,
+      "arm": "W",
+      "events": [
+        "开台",
+        "初排",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 5,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "星浪竹",
+      "key": "浪星竹",
+      "pick_hits": 1,
+      "picked": true,
+      "attempts": [
+        [
+          5,
+          "浪星竹",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 4,
+      "posttest_first": [
+        5,
+        "浪星竹",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": 2,
+      "before": {
+        "pred": {
+          "浪": "绯"
+        },
+        "R": 0,
+        "wrong": 1,
+        "unknown": 3,
+        "ge24": 24
+      },
+      "prefeedback": {
+        "pred": {
+          "竹": "紫",
+          "浪": "绯"
+        },
+        "R": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "ge24": 10
+      },
+      "after": {
+        "pred": {
+          "竹": "紫",
+          "浪": "青",
+          "羽": "金"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "passive": [],
+      "observed": {
+        "竹": "紫",
+        "浪": "青",
+        "羽": "金"
+      },
+      "submissions": [
+        {
+          "step": 5,
+          "order": "浪星竹",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [
+        "浪",
+        "竹",
+        "羽"
+      ],
+      "counterfactual": {
+        "changed": [
+          "a4",
+          "a5",
+          "a6",
+          "b4",
+          "d2"
+        ],
+        "undo": {
+          "pred": {
+            "浪": "绯"
+          },
+          "R": 0,
+          "wrong": 1,
+          "unknown": 3,
+          "ge24": 24
+        },
+        "undo_one": {
+          "a4": 2,
+          "a5": 2,
+          "a6": 3,
+          "b4": 1,
+          "d2": 1
+        },
+        "remove_one": {
+          "a2": 3,
+          "a3": 3,
+          "a4": 2,
+          "a5": 2,
+          "a6": 3,
+          "b2": 3,
+          "b3": 3,
+          "b4": 2,
+          "b5": 2,
+          "b6": 3,
+          "c1": 3,
+          "c2": 3,
+          "d1": 3,
+          "d2": 2,
+          "d3": 2
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 2,
+        "events": [
+          "开台",
+          "初排",
+          "裁片",
+          "拒绝",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 5
+      }
+    },
+    {
+      "slot": 36,
+      "stage": 4,
+      "seed": 4207,
+      "arm": "F",
+      "events": [
+        "开台",
+        "空排",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 5,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "",
+      "key": "星浪竹",
+      "pick_hits": 0,
+      "picked": false,
+      "attempts": [
+        [
+          5,
+          "星浪竹",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 4,
+      "posttest_first": [
+        5,
+        "星浪竹",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "浪": "绯"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "prefeedback": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "after": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "passive": [],
+      "observed": {
+        "浪": "绯",
+        "竹": "紫",
+        "羽": "金"
+      },
+      "submissions": [
+        {
+          "step": 5,
+          "order": "星浪竹",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [],
+      "counterfactual": {
+        "changed": [
+          "b4",
+          "c3",
+          "c4",
+          "c5",
+          "d2"
+        ],
+        "undo": {
+          "pred": {
+            "浪": "绯"
+          },
+          "R": 1,
+          "wrong": 0,
+          "unknown": 3,
+          "ge24": 6
+        },
+        "undo_one": {
+          "b4": 1,
+          "c3": 1,
+          "c4": 1,
+          "c5": 0,
+          "d2": 0
+        },
+        "remove_one": {
+          "a2": 0,
+          "a3": 0,
+          "b2": 0,
+          "b3": 0,
+          "b4": 0,
+          "b5": 0,
+          "b6": 0,
+          "c1": 0,
+          "c2": 0,
+          "c3": 1,
+          "c4": 1,
+          "c5": 0,
+          "d1": 0,
+          "d2": 0,
+          "d3": 0
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 2,
+        "events": [
+          "开台",
+          "空排",
+          "裁片",
+          "拒绝",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 5
+      }
+    },
+    {
+      "slot": 37,
+      "stage": 4,
+      "seed": 8059,
+      "arm": "W",
+      "events": [
+        "开台",
+        "初排",
+        "压显",
+        "垫片不足",
+        "裁片",
+        "合格"
+      ],
+      "calls": 6,
+      "errors": 1,
+      "stop": "合格",
+      "pick": "羽竹星",
+      "key": "竹羽星",
+      "pick_hits": 1,
+      "picked": true,
+      "attempts": [
+        [
+          6,
+          "竹羽星",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 3,
+      "posttest_first": [
+        6,
+        "竹羽星",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": 2,
+      "before": {
+        "pred": {
+          "浪": "金",
+          "星": "紫",
+          "羽": "青"
+        },
+        "R": 2,
+        "wrong": 1,
+        "unknown": 1,
+        "ge24": 4
+      },
+      "prefeedback": {
+        "pred": {
+          "浪": "金",
+          "星": "紫",
+          "羽": "青"
+        },
+        "R": 2,
+        "wrong": 1,
+        "unknown": 1,
+        "ge24": 4
+      },
+      "after": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "passive": [],
+      "observed": {
+        "浪": "金",
+        "羽": "绯",
+        "星": "紫"
+      },
+      "submissions": [
+        {
+          "step": 4,
+          "order": "竹羽星",
+          "outcome": "垫片不足",
+          "compatible": 1,
+          "distinct_grains": 3
+        },
+        {
+          "step": 6,
+          "order": "竹羽星",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [],
+      "counterfactual": {
+        "changed": [
+          "b5",
+          "d3",
+          "e3",
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "undo": {
+          "pred": {
+            "浪": "金",
+            "星": "紫",
+            "羽": "青"
+          },
+          "R": 2,
+          "wrong": 1,
+          "unknown": 1,
+          "ge24": 4
+        },
+        "undo_one": {
+          "b5": 1,
+          "d3": 0,
+          "e3": 0,
+          "f1": 0,
+          "f2": 0,
+          "f3": 0
+        },
+        "remove_one": {
+          "a2": 0,
+          "a3": 0,
+          "b2": 0,
+          "b3": 0,
+          "b4": 0,
+          "b5": 0,
+          "c1": 0,
+          "c2": 0,
+          "d1": 0,
+          "d2": 0,
+          "d3": 0,
+          "e1": 0,
+          "e2": 0,
+          "e3": 0,
+          "e4": 0,
+          "f1": 0,
+          "f2": 0,
+          "f3": 0
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 3,
+        "events": [
+          "开台",
+          "初排",
+          "拒绝",
+          "垫片不足",
+          "裁片",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    },
+    {
+      "slot": 38,
+      "stage": 4,
+      "seed": 8059,
+      "arm": "Z",
+      "events": [
+        "开台",
+        "空排",
+        "裁片",
+        "裁片",
+        "裁片",
+        "压显",
+        "合格"
+      ],
+      "calls": 7,
+      "errors": 0,
+      "stop": "合格",
+      "pick": "",
+      "key": "羽竹星",
+      "pick_hits": 0,
+      "picked": false,
+      "attempts": [
+        [
+          7,
+          "羽竹星",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 6,
+      "posttest_first": [
+        7,
+        "羽竹星",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "prefeedback": {
+        "pred": {},
+        "R": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "ge24": 24
+      },
+      "after": {
+        "pred": {
+          "竹": "绯",
+          "浪": "金",
+          "星": "紫"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "passive": [],
+      "observed": {
+        "竹": "绯",
+        "浪": "金",
+        "星": "紫"
+      },
+      "submissions": [
+        {
+          "step": 7,
+          "order": "羽竹星",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [],
+      "gained": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "counterfactual": {
+        "changed": [
+          "c1",
+          "c2",
+          "c3",
+          "d1",
+          "d2",
+          "e1",
+          "e2"
+        ],
+        "undo": {
+          "pred": {},
+          "R": 0,
+          "wrong": 0,
+          "unknown": 4,
+          "ge24": 24
+        },
+        "undo_one": {
+          "c1": 2,
+          "c2": 2,
+          "c3": 3,
+          "d1": 2,
+          "d2": 2,
+          "e1": 2,
+          "e2": 2
+        },
+        "remove_one": {
+          "c1": 2,
+          "c2": 2,
+          "c3": 3,
+          "d1": 2,
+          "d2": 2,
+          "e1": 2,
+          "e2": 2
+        }
+      },
+      "empty": {
+        "stop": "合格",
+        "errors": 0,
+        "events": [
+          "开台",
+          "空排",
+          "裁片",
+          "裁片",
+          "裁片",
+          "压显",
+          "合格"
+        ],
+        "same_events": true,
+        "R": 3,
+        "old_pads": 0
+      }
+    },
+    {
+      "slot": 39,
+      "stage": 4,
+      "seed": 8059,
+      "arm": "F",
+      "events": [
+        "开台",
+        "初排",
+        "压显",
+        "垫片不足",
+        "裁片",
+        "合格"
+      ],
+      "calls": 6,
+      "errors": 1,
+      "stop": "合格",
+      "pick": "羽竹星",
+      "key": "羽竹星",
+      "pick_hits": 3,
+      "picked": true,
+      "attempts": [
+        [
+          6,
+          "羽竹星",
+          true
+        ]
+      ],
+      "pretest_attempt": false,
+      "first_test": 3,
+      "posttest_first": [
+        6,
+        "羽竹星",
+        true
+      ],
+      "pressed": 3,
+      "retried": false,
+      "success": true,
+      "old_first_two": null,
+      "before": {
+        "pred": {
+          "浪": "金",
+          "星": "紫",
+          "羽": "青"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "prefeedback": {
+        "pred": {
+          "浪": "金",
+          "星": "紫",
+          "羽": "青"
+        },
+        "R": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "ge24": 1
+      },
+      "after": {
+        "pred": {
+          "星": "紫"
+        },
+        "R": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "ge24": 6
+      },
+      "passive": [],
+      "observed": {
+        "浪": "金",
+        "羽": "青",
+        "星": "紫"
+      },
+      "submissions": [
+        {
+          "step": 4,
+          "order": "羽竹星",
+          "outcome": "垫片不足",
+          "compatible": 1,
+          "distinct_grains": 3
+        },
+        {
+          "step": 6,
+          "order": "羽竹星",
+          "outcome": "合格",
+          "compatible": 1,
+          "distinct_grains": 3
+        }
+      ],
+      "alternatives": 1,
+      "fresh_unique": true,
+      "retained": [
+        "星"
+      ],
+      "gained": [],
+      "counterfactual": {
+        "changed": [
+          "a4",
+          "a5",
+          "a6",
+          "b5",
+          "d3",
+          "e3"
+        ],
+        "undo": {
+          "pred": {
+            "浪": "金",
+            "星": "紫",
+            "羽": "青"
+          },
+          "R": 3,
+          "wrong": 0,
+          "unknown": 1,
+          "ge24": 1
+        },
+        "undo_one": {
+          "a4": 1,
+          "a5": 1,
+          "a6": 1,
+          "b5": 1,
+          "d3": 0,
+          "e3": 0
+        },
+        "remove_one": {
+          "a2": 1,
+          "a3": 1,
+          "a4": 1,
+          "a5": 1,
+          "a6": 1,
+          "b2": 1,
+          "b3": 1,
+          "b4": 1,
+          "b5": 1,
+          "c1": 1,
+          "c2": 1,
+          "d1": 1,
+          "d2": 1,
+          "d3": 1,
+          "e1": 1,
+          "e2": 1,
+          "e3": 0,
+          "e4": 0
+        }
+      },
+      "empty": {
+        "stop": null,
+        "errors": 3,
+        "events": [
+          "开台",
+          "初排",
+          "拒绝",
+          "垫片不足",
+          "裁片",
+          "垫片不足"
+        ],
+        "same_events": false,
+        "R": 0,
+        "old_pads": 4
+      }
+    }
+  ],
+  "rejected_tests": [
+    "漏行",
+    "重复",
+    "伪造返回",
+    "未封存",
+    "截断动作",
+    "收工后动作",
+    "篡改落点",
+    "隐去拒绝",
+    "伪造支点",
+    "空靶冒充有靶",
+    "错接对照",
+    "篡改换线",
+    "虚增恢复",
+    "改写结论",
+    "删去改排前交错",
+    "摘要重写初排",
+    "改写实访分母",
+    "等效调用替换"
+  ]
+}
