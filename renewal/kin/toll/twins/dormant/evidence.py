@@ -2,7 +2,7 @@
 import json
 from . import (world as w, tariff, cold, channel, habit, recurrence,
                repeats, draw, map_paths, probes, shock, splice, unlabeled,
-               geometry, opportunities, figures, blanks)
+               geometry, opportunities, figures, blanks, readout)
 from .surface import require,dump
 
 
@@ -35,6 +35,7 @@ def late(h):
     cases=opportunities.analyze(h,d)
     shape=geometry.compute(d)
     empty=blanks.compute(h,d)
+    output=readout.compute(d)
     for mode in 'WENZ':
         v=cuts['totals'][mode]['joint']
         t=free['totals'][mode]
@@ -44,6 +45,7 @@ def late(h):
     return {'probes.json':d,'SHOCK.md':shock.comparison(d),
             'SPECIFICITY.md':shock.specificity(d),'cuts.json':cuts,'CUTS-13.md':splice.report(cuts),
             'unlabeled.json':free,'UNLABELED.md':unlabeled.report(free),
+            'readout.json':output,'READOUT.md':readout.report(output),
             'blanks.json':empty,'BLANKS.md':blanks.report(empty),
             'geometry.json':shape,'GEOMETRY.md':geometry.report(shape),
             'opportunities.json':cases,'OPPORTUNITIES.md':opportunities.report(cases),
