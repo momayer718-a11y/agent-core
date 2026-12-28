@@ -1,0 +1,146 @@
+{
+  "status": "complete",
+  "planned": 20,
+  "returned": 20,
+  "sealed": 20,
+  "scope": "4 组分别由 1 位首访、2 位中间访客和 2 位末访接续，8 条分支共享 4 次首访。另有程序训练 96 场，留出 768 场，每项 4608 个重复前缀判断。",
+  "finding": "4 组实访中 3 组回程通断使末位读数不同，固定动作撤去首访送出差异后仅 2 组可追溯到首访，程序留出中区间法和逐拍模拟的首次返回预测均错 0/768 场。",
+  "question": "若中间人能根据读数决定是否同值重写，怎样分开材料直接传递和经选择重新产生的影响？",
+  "replay": "python3.14 -B wake/lab09/third/verify.py",
+  "report": "REPORT.md",
+  "visits": {
+    "commands": 40,
+    "decisions": 20,
+    "errors": 0,
+    "missing": 0,
+    "replacements": 0,
+    "optimal": 20,
+    "totals": {
+      "forward": 3,
+      "mid_choices_differ": 0,
+      "read_diff": 3,
+      "source_diff": 2,
+      "last_choices_differ": 4,
+      "final_diff": 3,
+      "read_without_source": 1,
+      "final_without_read": 1,
+      "source_hidden_at_final": 1,
+      "final_disagrees_with_fixed_open": 1,
+      "final_disagrees_with_fixed_cut": 2
+    },
+    "fixed_counts": {
+      "open": {
+        "edge_pre": 3,
+        "origin_pre": 2,
+        "edge_final": 2,
+        "origin_final": 1
+      },
+      "cut": {
+        "edge_pre": 3,
+        "origin_pre": 2,
+        "edge_final": 3,
+        "origin_final": 2
+      }
+    },
+    "first_origin": {
+      "31": 2,
+      "47": null,
+      "68": 3,
+      "92": null
+    },
+    "evidence": "实际派出和返回由本机日志核对，公开部分只复原动作和后果。"
+  },
+  "program": {
+    "training": 96,
+    "held_out": 768,
+    "prefixes": 4608,
+    "first": {
+      "n": 768,
+      "histogram": {
+        "2": 20,
+        "3": 96,
+        "6": 84,
+        "None": 344,
+        "4": 152,
+        "5": 72
+      },
+      "errors": {
+        "name": 672,
+        "members": 768,
+        "reachable": 548,
+        "time": 176,
+        "interval": 0,
+        "state": 0
+      }
+    },
+    "ever_errors": {
+      "name": 1944,
+      "members": 3440,
+      "reachable": 2144,
+      "time": 368,
+      "interval": 0,
+      "state": 0
+    },
+    "now_errors": {
+      "name": 1400,
+      "members": 3600,
+      "reachable": 2304,
+      "time": 528,
+      "interval": 0,
+      "state": 0
+    },
+    "opportunities": 1536,
+    "eligible_errors": {
+      "name": 384,
+      "members": 368,
+      "reachable": 368,
+      "time": 368,
+      "interval": 0,
+      "state": 0
+    },
+    "arrived": 424,
+    "remaining": 332,
+    "same_all_ever": 1148,
+    "same_all_now": 572,
+    "visible_without_origin": 288
+  },
+  "posthoc": {
+    "groups": 416,
+    "first": {
+      "ambiguous_cells": 42,
+      "affected_judgments": 148,
+      "min_errors": 48,
+      "groups_with_conflict": 42,
+      "affected_cases": 148
+    },
+    "ever": {
+      "ambiguous_cells": 120,
+      "affected_judgments": 432,
+      "min_errors": 138,
+      "groups_with_conflict": 42,
+      "affected_cases": 148
+    },
+    "now": {
+      "ambiguous_cells": 108,
+      "affected_judgments": 390,
+      "min_errors": 128,
+      "groups_with_conflict": 42,
+      "affected_cases": 148
+    },
+    "edge_only_now": {
+      "no_origin_yet": 208,
+      "earlier_origin": 80
+    }
+  },
+  "rejection_tests": [
+    "missing or extra slot",
+    "duplicate slot",
+    "impossible read",
+    "seal mismatch",
+    "branch mapping",
+    "incomplete cases",
+    "duplicate case",
+    "independent trace",
+    "forecast lock"
+  ]
+}
