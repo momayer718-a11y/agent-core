@@ -1,0 +1,66 @@
+{
+  "07": {
+    "base": "ce53096973b77a13debf3d311606b0f15dfc7e98",
+    "branch": "research/wake-07",
+    "dir": "wake/lab07/third",
+    "plan": "1db50a56f28ab3e58d0441679782b8c374fc898b",
+    "plan_blob": "a218c1aae6c927013d8ed68f6acf5588552448e8",
+    "n": 24
+  },
+  "08": {
+    "base": "31bfbb0f9e1c0493c98f78e44ee499824624640f",
+    "branch": "research/wake-08",
+    "dir": "wake/lab08/third",
+    "plan": "ce1ed07a38ac0cb0755899abe40052071252fb33",
+    "plan_blob": "1822222367fbc57b62d45da271bd08b06dde59cf",
+    "n": 24
+  },
+  "09": {
+    "base": "ea5adc7c724030849d363d9acbbd3385633d5964",
+    "branch": "research/wake-09",
+    "dir": "wake/lab09/third",
+    "plan": "165c0c70fa09c58afda73af41445af94fbe880dd",
+    "plan_blob": "be10b8dda4c28a42d29e17e2a946b64ea1b4117d",
+    "n": 20
+  },
+  "10": {
+    "base": "38df7a2804834fd06116a48eac2b755e3d04c55a",
+    "branch": "research/wake-10",
+    "dir": "wake/lab10/third",
+    "plan": "558f3ef22e022fbb642f42521c1ab88b44dae96d",
+    "plan_blob": "add51cbb960389ab7c952e9ca21850f5c56b0579",
+    "n": 32
+  },
+  "11": {
+    "base": "8c29ff0df15dfa3b5b4dffa2c0d158484bc6def9",
+    "branch": "research/wake-11",
+    "dir": "wake/lab11/third",
+    "plan": "22b2fc019f61a3f29a169911ad8fe8b29706e4e3",
+    "plan_blob": "c14029c53750812577d2ec7a7a920e2f31b088fe",
+    "n": 16
+  },
+  "E1": {
+    "base": "4a5070cd80f72b6b55ee4fc1972af08646157979",
+    "branch": "research/wake-use",
+    "dir": "wake/application/third",
+    "plan": "1fd8471108822d058cbca7ec0aa88e1d6b420cf1",
+    "plan_blob": "d5aca0d896049d5a6a26fabb27e81181b87d3dc5",
+    "n": 0
+  },
+  "E2": {
+    "base": "069cb2cdfcdbac61d3cb7e1398528cef695c1fe8",
+    "branch": "research/wake-shadow",
+    "dir": "wake/shadow/third",
+    "plan": "37387461ebd5dfe496a5bcfcb8eb6fd583275701",
+    "plan_blob": "0bf2a5755eac7af25ef338d1bf0396683a598f06",
+    "n": 0
+  },
+  "E3": {
+    "base": "e643cc2c4a4484cc31c144544994ce28ec8c8be8",
+    "branch": "research/wake-transfer",
+    "dir": "wake/transfer/third",
+    "plan": "e3a341ef55866a04b0496e91e704e55acd798b9f",
+    "plan_blob": "5393dd2b1743c9fd543719a1ee5f5efca68d36ca",
+    "n": 32
+  }
+}

@@ -12,3 +12,5 @@
 | [10 及时、迟到与接反，32 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-10/) | [E3 没有页数提示，另 32 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-transfer/) |
 
 [独立检验 A](HISTORY.md) 已复算。上轮一对改变动作后消掉了原本可见的差别，另两例改键重放能提早分辨，最佳第二键仍相同。
+
+[八项首版与比较口径](REGISTRY.md) 已固定。总调度与分项的不同判据独立保留。
