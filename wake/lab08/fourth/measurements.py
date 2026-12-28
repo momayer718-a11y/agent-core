@@ -114,3 +114,17 @@ def reconstruct(rows):
         if arm in ("A","D"):
             previous[seed]=(result,y)
     return results,ends,previous
+
+
+def inputs(rows,results,ends):
+    starts=[]; previous={}; level=0
+    current={s:dict(A=initial(s)) for s in SEEDS}
+    for row,r,y in zip(rows,results,ends,strict=True):
+        seed,g,arm=schedule()[row["slot"]]
+        if g!=level:
+            _,current=interventions(g,previous)
+            level=g
+        starts.append(current[seed][arm])
+        if arm in ("A","D"):
+            previous[seed]=(r,y)
+    return starts
