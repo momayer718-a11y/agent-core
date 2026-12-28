@@ -70,3 +70,34 @@ def rebuild(rows, count=32):
                 'contradiction at slot '+str(slot))
         out.append(expected)
     return out, first, pairs
+
+
+def rejection_tests():
+    rows = inputs()
+    rebuild(rows)
+    tests = [('duplicate', 3, 'slot', '3'), ('missing', 31, None, None),
+             ('source action', 0, 'commands', 'EN'), ('clone', 8, 'opening', '5'),
+             ('late leak', 10, 'bar', '9'), ('wrong wire', 8, 'bar', '9'),
+             ('after decision read', 9, 'commands', 'JM'), ('unlogged query', 15, 'read_at', '1'),
+             ('key', 11, 'commands', 'MK'), ('fee', 17, 'cost', '5'),
+             ('seal', 31, 'sealed', '0'), ('return', 29, 'returned', '0')]
+    rejected = []
+    for name, index, key, value in tests:
+        altered = [row.copy() for row in rows]
+        if key is None:
+            del altered[index]
+        else:
+            altered[index][key] = value
+        try:
+            rebuild(altered)
+        except ValueError:
+            rejected.append(name)
+        else:
+            raise ValueError('undetected: '+name)
+    return rejected
+
+
+if __name__ == '__main__':
+    rows, first, pairs = rebuild(inputs())
+    verify('pairs.csv', csv_text(pairs))
+    print(len(rows), 'replayed, rejected', rejection_tests())

@@ -63,5 +63,77 @@ def audit_space():
     return len(sources), len(cases)
 
 
+def audit_visits():
+    from random import Random
+    rows = read('visits.csv')
+    ensure(len(rows)==32 and [int(r['slot']) for r in rows]==list(range(1,33)), 'visit order')
+    choices = read('decisions.csv')
+    ensure(len(choices)==24, 'decision count')
+    remainders = []
+    counts = {}
+    for idx,r in enumerate(rows[:8]):
+        seed = 401 + idx//2
+        tank, mains, extra, goals, *_ = SPEC[seed]
+        take, add = r['commands']
+        x, y = mains['QE'.index(take)], extra['UN'.index(add)]
+        goal = goals[idx%2]
+        ensure((tank,goal,x+y,tank-x,2+abs(goal-x-y)) ==
+               tuple(int(r[k]) for k in ('opening','target','end','residue','cost')), 'first result')
+        remainders.append(tank-x)
+    for i,q in enumerate(remainders):
+        s = 401+i//2
+        _, _, _, _, (_,p), target, doses, _ = SPEC[s]
+        schedule = ['early','late','swap']
+        Random(8082+i).shuffle(schedule)
+        for index,arm in enumerate(schedule):
+            pos = i*3+index
+            r, item = rows[8+pos], choices[pos]
+            ensure((int(r['source']),int(r['seed']),r['arm']) == (i+1,s,arm), 'assignment')
+            indicated = remainders[i^1] if arm=='swap' else q
+            expected = '' if arm=='late' else str(indicated)
+            ensure((r['bar'],r['after'])==(expected,str(indicated)), 'observation')
+            symbols = item['gauge'].replace(' ','')
+            ensure(symbols == ('?'*16 if not expected else '■'*indicated+'□'*(16-indicated)),
+                   'bar rendering')
+            cmd = r['commands']
+            ensure(cmd in ('J','K','MJ','MK'), 'operation')
+            action = cmd[-1]
+            final = p+q+doses['JK'.index(action)]
+            loss = abs(final-target)
+            best = 'JK'[doses.index(target-p-q)]
+            ensure((q, target, final, 0, 1+loss, len(cmd)) ==
+                   tuple(int(r[k]) for k in ('opening','target','end','residue','cost','calls')),
+                   'physical copy')
+            ensure((action,best,loss,abs(doses[0]-doses[1])-loss) ==
+                   (item['choice'],item['best'],int(item['regret']),int(item['avoided'])),
+                   'choice scores')
+            total = counts.setdefault(arm,dict(n=0,correct=0,regret=0,query=0))
+            total['n'] += 1
+            total['correct'] += final == target
+            total['regret'] += loss
+            total['query'] += len(cmd)==2
+    return counts
+
+
+def audit_replays():
+    trials = read('visits.csv')[8:]
+    table = read('replays.csv')
+    ensure(len(table)==120, 'tape count')
+    for i,obs in enumerate(trials):
+        s = 401+i//6
+        _, _, _, _, (_,p), goal, doses, menu = SPEC[s]
+        block = table[5*i:5*i+5]
+        ensure([r['mode'] for r in block]==['early','late','swap','reference','empty'], 'tape modes')
+        q = int(obs['opening'])
+        for row, volume in zip(block, [q,q,q,{401:9,402:5,403:6,404:9}[s],0], strict=True):
+            key = obs['commands'][-1]
+            final = p+volume+doses['JK'.index(key)]
+            best_error = min(abs(p+volume+d-goal) for d in doses)
+            ensure((key,volume,final,abs(final-goal)+1,best_error+1) ==
+                   (row['key'],int(row['q']),int(row['end']),int(row['cost']),int(row['min_cost'])),
+                   'same key replay')
+    return len(table)
+
+
 if __name__ == '__main__':
-    print('independent audit', audit_space())
+    print('independent audit', audit_space(), audit_visits(), audit_replays())
