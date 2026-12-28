@@ -1,0 +1,234 @@
+{
+  "inputs": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "rules": 83521,
+  "initial": {
+    "(2, 1)": 81,
+    "(2, 2)": 1088,
+    "(3, 2)": 2176,
+    "(3, 3)": 19392,
+    "(4, 2)": 544,
+    "(4, 3)": 9696,
+    "(4, 4)": 50544
+  },
+  "by_occupied": {
+    "0": {
+      "rules": 1
+    },
+    "1": {
+      "rules": 64,
+      "full_x": 8,
+      "full_xy": 0,
+      "target1_x": 0,
+      "target1_xy": 0,
+      "target1_partial_x": 0,
+      "target1_different": 0,
+      "target2_x": 0,
+      "target2_xy": 0,
+      "target2_partial_x": 0,
+      "target2_different": 0,
+      "target3_x": 0,
+      "target3_xy": 0,
+      "target3_partial_x": 0,
+      "target3_different": 0,
+      "blind_x_paths": 48,
+      "active_first_x_paths": 0,
+      "blind_different_paths": 48,
+      "active_first_different_paths": 0
+    },
+    "2": {
+      "rules": 1536,
+      "full_x": 504,
+      "full_xy": 144,
+      "target1_x": 24,
+      "target1_xy": 0,
+      "target1_partial_x": 288,
+      "target1_different": 456,
+      "target2_x": 0,
+      "target2_xy": 0,
+      "target2_partial_x": 0,
+      "target2_different": 0,
+      "target3_x": 0,
+      "target3_xy": 0,
+      "target3_partial_x": 0,
+      "target3_different": 0,
+      "blind_x_paths": 2304,
+      "active_first_x_paths": 0,
+      "blind_different_paths": 5760,
+      "active_first_different_paths": 0,
+      "joint_only": 144
+    },
+    "3": {
+      "rules": 16384,
+      "full_x": 9632,
+      "full_xy": 6720,
+      "target1_x": 1280,
+      "target1_xy": 192,
+      "target1_partial_x": 7296,
+      "target1_different": 9536,
+      "target2_x": 640,
+      "target2_xy": 0,
+      "target2_partial_x": 2944,
+      "target2_different": 7744,
+      "target3_x": 0,
+      "target3_xy": 0,
+      "target3_partial_x": 0,
+      "target3_different": 0,
+      "blind_x_paths": 36864,
+      "active_first_x_paths": 0,
+      "blind_different_paths": 161280,
+      "active_first_different_paths": 0,
+      "joint_only": 4224
+    },
+    "4": {
+      "rules": 65536,
+      "full_x": 50640,
+      "full_xy": 43680,
+      "target1_x": 15056,
+      "target1_xy": 5472,
+      "target1_partial_x": 33920,
+      "target1_different": 50576,
+      "target2_x": 9152,
+      "target2_xy": 768,
+      "target2_partial_x": 26176,
+      "target2_different": 48800,
+      "target3_x": 3712,
+      "target3_xy": 0,
+      "target3_partial_x": 17792,
+      "target3_different": 34816,
+      "blind_x_paths": 196608,
+      "active_first_x_paths": 196608,
+      "blind_different_paths": 1099776,
+      "active_first_different_paths": 1099776,
+      "joint_only": 23520
+    }
+  },
+  "diagnostics": {
+    "greedy_x_above_min": 13872,
+    "greedy_pair_above_min": 14224,
+    "greedy_below_best_blind": 47072
+  },
+  "examples": {
+    "greedy_below_best_blind": [
+      [
+        "-",
+        "-",
+        "-",
+        "0011"
+      ],
+      [
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "joint_only": [
+      [
+        "-",
+        "-",
+        "0001",
+        "0010"
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "greedy_x_above_min": [
+      [
+        "0000",
+        "0000",
+        "0011",
+        "0011"
+      ],
+      [
+        [
+          1,
+          4,
+          2
+        ],
+        [
+          2,
+          4,
+          2
+        ],
+        [
+          3,
+          4,
+          2
+        ]
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "greedy_pair_above_min": [
+      [
+        "0000",
+        "0000",
+        "0011",
+        "0011"
+      ],
+      [
+        [
+          1,
+          4,
+          2
+        ],
+        [
+          2,
+          4,
+          2
+        ],
+        [
+          3,
+          4,
+          2
+        ]
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  "after_clear_out_of_8": {
+    "empty": [
+      4,
+      2
+    ],
+    "x": [
+      8,
+      4
+    ],
+    "xy": [
+      8,
+      8
+    ],
+    "x_new_y": [
+      8,
+      4
+    ]
+  }
+}
