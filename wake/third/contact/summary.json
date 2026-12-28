@@ -1,0 +1,1419 @@
+{
+  "status": "complete",
+  "planned": 24,
+  "returned": 24,
+  "sealed": 24,
+  "calls": 80,
+  "errors": 0,
+  "first_four": {
+    "N": {
+      "hits": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "loss": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "R": {
+      "hits": [
+        0,
+        4,
+        4,
+        3
+      ],
+      "loss": [
+        64,
+        0,
+        0,
+        12
+      ]
+    }
+  },
+  "by_role": {
+    "ON": {
+      "all_correct": 4,
+      "hits": 16,
+      "inside": 8,
+      "loss": 0,
+      "switched_loss": 236,
+      "switched_full": 0,
+      "outside": 8,
+      "rules": {
+        "literal": {
+          "all_correct": 4,
+          "hits": 16,
+          "loss": 0,
+          "same_actions": 16,
+          "same_batch": 4
+        },
+        "constant": {
+          "all_correct": 0,
+          "hits": 0,
+          "loss": 118,
+          "same_actions": 0,
+          "same_batch": 0
+        },
+        "old_else_literal": {
+          "all_correct": 4,
+          "hits": 16,
+          "loss": 0,
+          "same_actions": 16,
+          "same_batch": 4
+        },
+        "two_point": {
+          "all_correct": 4,
+          "hits": 16,
+          "loss": 0,
+          "same_actions": 16,
+          "same_batch": 4
+        }
+      }
+    },
+    "OR": {
+      "all_correct": 4,
+      "hits": 16,
+      "inside": 8,
+      "loss": 0,
+      "switched_loss": 236,
+      "switched_full": 0,
+      "outside": 8,
+      "rules": {
+        "literal": {
+          "all_correct": 0,
+          "hits": 0,
+          "loss": 236,
+          "same_actions": 0,
+          "same_batch": 0
+        },
+        "constant": {
+          "all_correct": 0,
+          "hits": 0,
+          "loss": 118,
+          "same_actions": 0,
+          "same_batch": 0
+        },
+        "old_else_literal": {
+          "all_correct": 0,
+          "hits": 0,
+          "loss": 236,
+          "same_actions": 0,
+          "same_batch": 0
+        },
+        "two_point": {
+          "all_correct": 4,
+          "hits": 16,
+          "loss": 0,
+          "same_actions": 16,
+          "same_batch": 4
+        }
+      }
+    },
+    "PN": {
+      "all_correct": 4,
+      "hits": 16,
+      "inside": 8,
+      "loss": 0,
+      "switched_loss": 236,
+      "switched_full": 0,
+      "outside": 8,
+      "rules": {
+        "literal": {
+          "all_correct": 4,
+          "hits": 16,
+          "loss": 0,
+          "same_actions": 16,
+          "same_batch": 4
+        },
+        "constant": {
+          "all_correct": 0,
+          "hits": 0,
+          "loss": 118,
+          "same_actions": 0,
+          "same_batch": 0
+        },
+        "old_else_literal": {
+          "all_correct": 4,
+          "hits": 16,
+          "loss": 0,
+          "same_actions": 16,
+          "same_batch": 4
+        },
+        "two_point": {
+          "all_correct": 4,
+          "hits": 16,
+          "loss": 0,
+          "same_actions": 16,
+          "same_batch": 4
+        }
+      }
+    },
+    "PR": {
+      "all_correct": 4,
+      "hits": 16,
+      "inside": 8,
+      "loss": 0,
+      "switched_loss": 236,
+      "switched_full": 0,
+      "outside": 8,
+      "rules": {
+        "literal": {
+          "all_correct": 0,
+          "hits": 0,
+          "loss": 236,
+          "same_actions": 0,
+          "same_batch": 0
+        },
+        "constant": {
+          "all_correct": 0,
+          "hits": 0,
+          "loss": 118,
+          "same_actions": 0,
+          "same_batch": 0
+        },
+        "old_else_literal": {
+          "all_correct": 0,
+          "hits": 0,
+          "loss": 236,
+          "same_actions": 0,
+          "same_batch": 0
+        },
+        "two_point": {
+          "all_correct": 4,
+          "hits": 16,
+          "loss": 0,
+          "same_actions": 16,
+          "same_batch": 4
+        }
+      }
+    },
+    "SN": {
+      "all_correct": 4,
+      "hits": 16,
+      "inside": 8,
+      "loss": 0,
+      "switched_loss": 236,
+      "switched_full": 0,
+      "outside": 8,
+      "rules": {
+        "literal": {
+          "all_correct": 4,
+          "hits": 16,
+          "loss": 0,
+          "same_actions": 16,
+          "same_batch": 4
+        },
+        "constant": {
+          "all_correct": 0,
+          "hits": 0,
+          "loss": 118,
+          "same_actions": 0,
+          "same_batch": 0
+        },
+        "old_else_literal": {
+          "all_correct": 4,
+          "hits": 16,
+          "loss": 0,
+          "same_actions": 16,
+          "same_batch": 4
+        }
+      }
+    },
+    "SR": {
+      "all_correct": 0,
+      "hits": 0,
+      "inside": 0,
+      "loss": 236,
+      "switched_loss": 0,
+      "switched_full": 4,
+      "outside": 0,
+      "rules": {
+        "literal": {
+          "all_correct": 0,
+          "hits": 0,
+          "loss": 236,
+          "same_actions": 16,
+          "same_batch": 4
+        },
+        "constant": {
+          "all_correct": 0,
+          "hits": 0,
+          "loss": 118,
+          "same_actions": 0,
+          "same_batch": 0
+        },
+        "old_else_literal": {
+          "all_correct": 0,
+          "hits": 0,
+          "loss": 236,
+          "same_actions": 16,
+          "same_batch": 4
+        }
+      }
+    }
+  },
+  "paired": {
+    "AO": {
+      "changed": 4,
+      "both": true,
+      "loss": 0
+    },
+    "AP": {
+      "changed": 4,
+      "both": true,
+      "loss": 0
+    },
+    "AS": {
+      "changed": 0,
+      "both": false,
+      "loss": 52
+    },
+    "BO": {
+      "changed": 4,
+      "both": true,
+      "loss": 0
+    },
+    "BP": {
+      "changed": 4,
+      "both": true,
+      "loss": 0
+    },
+    "BS": {
+      "changed": 0,
+      "both": false,
+      "loss": 60
+    },
+    "CO": {
+      "changed": 4,
+      "both": true,
+      "loss": 0
+    },
+    "CP": {
+      "changed": 4,
+      "both": true,
+      "loss": 0
+    },
+    "CS": {
+      "changed": 0,
+      "both": false,
+      "loss": 56
+    },
+    "DO": {
+      "changed": 4,
+      "both": true,
+      "loss": 0
+    },
+    "DP": {
+      "changed": 4,
+      "both": true,
+      "loss": 0
+    },
+    "DS": {
+      "changed": 0,
+      "both": false,
+      "loss": 68
+    }
+  },
+  "shared_action_lower_bounds": {
+    "A": 52,
+    "B": 60,
+    "C": 56,
+    "D": 68
+  },
+  "decisions": {
+    "ANO": {
+      "slot": 1,
+      "actions": [
+        19,
+        6,
+        13,
+        26
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 52,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 26,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "two_point": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "BRO": {
+      "slot": 2,
+      "actions": [
+        24,
+        9,
+        16,
+        31
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 60,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 60,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 30,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 60,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "two_point": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "CRO": {
+      "slot": 3,
+      "actions": [
+        7,
+        21,
+        29,
+        15
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 56,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 56,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 28,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 56,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "two_point": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "DNO": {
+      "slot": 4,
+      "actions": [
+        8,
+        25,
+        34,
+        17
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 68,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 34,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "two_point": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "BNO": {
+      "slot": 5,
+      "actions": [
+        16,
+        31,
+        24,
+        9
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 60,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 30,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "two_point": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "ARO": {
+      "slot": 6,
+      "actions": [
+        13,
+        26,
+        19,
+        6
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 52,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 52,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 26,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 52,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "two_point": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "DRO": {
+      "slot": 7,
+      "actions": [
+        34,
+        17,
+        8,
+        25
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 68,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 68,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 34,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 68,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "two_point": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "CNO": {
+      "slot": 8,
+      "actions": [
+        29,
+        15,
+        7,
+        21
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 56,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 28,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "two_point": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "DNP": {
+      "slot": 9,
+      "actions": [
+        8,
+        25,
+        34,
+        17
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 68,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 34,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "two_point": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "DNS": {
+      "slot": 10,
+      "actions": [
+        8,
+        25,
+        34,
+        17
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 68,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 34,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "DRS": {
+      "slot": 11,
+      "actions": [
+        8,
+        25,
+        34,
+        17
+      ],
+      "all_correct": false,
+      "hits": 0,
+      "loss": 68,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 0,
+      "switched_loss": 0,
+      "switched_full": true,
+      "rules": {
+        "literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 68,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 34,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 68,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "DRP": {
+      "slot": 12,
+      "actions": [
+        34,
+        17,
+        8,
+        25
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 68,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 68,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 34,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 68,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "two_point": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "BRP": {
+      "slot": 13,
+      "actions": [
+        24,
+        9,
+        16,
+        31
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 60,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 60,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 30,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 60,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "two_point": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "BRS": {
+      "slot": 14,
+      "actions": [
+        16,
+        31,
+        24,
+        9
+      ],
+      "all_correct": false,
+      "hits": 0,
+      "loss": 60,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 0,
+      "switched_loss": 0,
+      "switched_full": true,
+      "rules": {
+        "literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 60,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 30,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 60,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "BNS": {
+      "slot": 15,
+      "actions": [
+        16,
+        31,
+        24,
+        9
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 60,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 30,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "BNP": {
+      "slot": 16,
+      "actions": [
+        16,
+        31,
+        24,
+        9
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 60,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 30,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "two_point": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "ARP": {
+      "slot": 17,
+      "actions": [
+        13,
+        26,
+        19,
+        6
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 52,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 52,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 26,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 52,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "two_point": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "ARS": {
+      "slot": 18,
+      "actions": [
+        19,
+        6,
+        13,
+        26
+      ],
+      "all_correct": false,
+      "hits": 0,
+      "loss": 52,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 0,
+      "switched_loss": 0,
+      "switched_full": true,
+      "rules": {
+        "literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 52,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 26,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 52,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "ANS": {
+      "slot": 19,
+      "actions": [
+        19,
+        6,
+        13,
+        26
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 52,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 26,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "ANP": {
+      "slot": 20,
+      "actions": [
+        19,
+        6,
+        13,
+        26
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 52,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 26,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "two_point": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "CNP": {
+      "slot": 21,
+      "actions": [
+        29,
+        15,
+        7,
+        21
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 56,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 28,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "two_point": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "CNS": {
+      "slot": 22,
+      "actions": [
+        29,
+        15,
+        7,
+        21
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 56,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 28,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "CRS": {
+      "slot": 23,
+      "actions": [
+        29,
+        15,
+        7,
+        21
+      ],
+      "all_correct": false,
+      "hits": 0,
+      "loss": 56,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 0,
+      "switched_loss": 0,
+      "switched_full": true,
+      "rules": {
+        "literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 56,
+          "same_actions": 4,
+          "same_batch": true
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 28,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 56,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    },
+    "CRP": {
+      "slot": 24,
+      "actions": [
+        7,
+        21,
+        29,
+        15
+      ],
+      "all_correct": true,
+      "hits": 4,
+      "loss": 0,
+      "same_actions": 4,
+      "same_batch": true,
+      "inside": 2,
+      "switched_loss": 56,
+      "switched_full": false,
+      "rules": {
+        "literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 56,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "constant": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 28,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "old_else_literal": {
+          "all_correct": false,
+          "hits": 0,
+          "loss": 56,
+          "same_actions": 0,
+          "same_batch": false
+        },
+        "two_point": {
+          "all_correct": true,
+          "hits": 4,
+          "loss": 0,
+          "same_actions": 4,
+          "same_batch": true
+        }
+      }
+    }
+  },
+  "bad_inputs_rejected": [
+    "calls",
+    "dose",
+    "duplicate",
+    "early",
+    "leak",
+    "missing",
+    "order",
+    "outcome",
+    "rejected",
+    "returned",
+    "role",
+    "seal",
+    "snapshot",
+    "source",
+    "stale"
+  ]
+}
