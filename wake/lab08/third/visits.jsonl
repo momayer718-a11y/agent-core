@@ -1,0 +1,3 @@
+{"slot":1,"seed":8302,"arm":"C","generation":1,"source":null,"route":"西东西","path":"OTO","start":[23,18],"cost":[18,23,17],"both":[[23,17],[20,17],[20,16]],"commands":4,"denied":[]}
+{"slot":2,"seed":8303,"arm":"N","generation":1,"source":null,"route":"西东东","path":"TOO","start":[24,20],"cost":[24,20,19],"both":[[21,20],[21,19],[21,18]],"commands":4,"denied":[]}
+{"slot":3,"seed":8301,"arm":"F","generation":1,"source":null,"route":"东东东","path":"TTT","start":[23,20],"cost":[23,20,17],"both":[[20,20],[17,20],[14,20]],"commands":4,"denied":[]}
