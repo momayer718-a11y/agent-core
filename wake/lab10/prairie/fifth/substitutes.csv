@@ -1,0 +1,10 @@
+mode,size,tested,pass,first,initial,also_from_0
+live,1,2,0,-,-,0
+edit,1,2,0,-,-,0
+once,1,2,0,-,-,0
+live,2,128,0,-,-,0
+edit,2,128,0,-,-,0
+once,2,128,0,-,-,0
+live,3,17496,6,010 021 102,2,6
+edit,3,17496,0,-,-,0
+once,3,17496,0,-,-,0
