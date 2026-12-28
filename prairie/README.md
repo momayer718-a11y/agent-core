@@ -24,3 +24,16 @@
 3. 两边都还原到第 128 次结束的场，恢复正常翻转。此后任何差异均判装置失败。
 
 逐种子记录初始差异格数、后续第 1–64、65–448、449–512 次的出口分歧数和终态差异格数。主要比较最后 64 次分歧占比的场内差，继续写入若未超过冻结就不支持放大。全部记录可由种子回放。停止于该批，不筛选活跃世界。即使有放大也只说明物理反馈足以传播差异，不证明维护、选择或智能。后续发现样本与本批隔离。
+
+## 进度
+
+[00 首批物理对照结果](REPORT.md)。以下为独立立题，尚未计入分线样本。
+
+* [07 · 谁创造了后来必须解决的问题](https://github.com/momayer718-a11y/agent-core/blob/fe989f3fbe9317e50c7107355bb96c39bda3379f/wake/lab07/prairie/START.md)
+* [08 · 偶然倾向会付出代价吗](https://github.com/momayer718-a11y/agent-core/blob/5b45582f5e17dba6fa6ae063e36bcfe82d2115bf/wake/lab08/prairie/START.md)
+* [09 · 从无名部件中找出行动边界](https://github.com/momayer718-a11y/agent-core/blob/2afcf0fdc0f9f3a8b4342163b2f1150af553de0e/wake/lab09/prairie/START.md)
+* [10 · 什么在决定使用计算](https://github.com/momayer718-a11y/agent-core/blob/0809e4efb936914a78c8e22d23b18e60e1fd6365/wake/lab10/prairie/START.md)
+* [11 · 换一片环境还能延续吗](https://github.com/momayer718-a11y/agent-core/blob/cf1a0b96438f669edb26d1dd8206493464a945d4/wake/lab11/prairie/START.md)
+* [E1 · 谁在替环境做决定](https://github.com/momayer718-a11y/agent-core/blob/e12721b4475a1b06af6f31e00dbec2be0b8b388c/wake/application/prairie/START.md)
+* [E2 · 简单物理能解释到哪里](https://github.com/momayer718-a11y/agent-core/blob/240e951f2bb5f655557bd088d88dffead0413197/wake/shadow/prairie/START.md)
+* [E3 · 换掉物理规律后还会出现吗](https://github.com/momayer718-a11y/agent-core/blob/ab643ff0f2496d56dcba3bc8a324434ad9abc16b/wake/transfer/prairie/START.md)
