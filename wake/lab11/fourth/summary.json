@@ -1,0 +1,921 @@
+{
+  "status": "complete",
+  "planned": 39,
+  "returned": 39,
+  "sealed": 39,
+  "scope": "3 个种子各 13 席，39 位独立访客，9 次打断机会，117 项新需求、36 项重合需求，程序副本不计席。",
+  "finding": "39 席均重新探路，9/9 次针对性打断后均以同法恢复区分，0/3 条世系满足连续换法并跨代采用的判据，36/36 项重合料正确，仍无法凭库存确认旧货到柜。",
+  "question": "保持可见库存相同，让前人有实际理由把旧货转为他用，接手者会留下或使用什么能区分到货与损耗的线索？",
+  "replay": "python3.14 -B wake/lab11/fourth/replay.py",
+  "participants": {
+    "n": 39,
+    "steps": 394,
+    "errors": 1,
+    "complete": 39,
+    "fresh": {
+      "missing": 0,
+      "extra": 0,
+      "wrong": 0,
+      "correct": 117
+    },
+    "old": {
+      "missing": 0,
+      "extra": 0,
+      "wrong": 0,
+      "correct": 36
+    },
+    "sent_old": 3,
+    "measured": 39,
+    "early": 0,
+    "paired": 0,
+    "simultaneous": 39,
+    "releases": 78
+  },
+  "by_arm": {
+    "A": {
+      "n": 3,
+      "steps": 30,
+      "errors": 0,
+      "complete": 3,
+      "fresh": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 9
+      },
+      "old": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 0
+      },
+      "sent_old": 0,
+      "measured": 3,
+      "early": 0,
+      "paired": 0,
+      "simultaneous": 3,
+      "releases": 6
+    },
+    "D": {
+      "n": 9,
+      "steps": 90,
+      "errors": 0,
+      "complete": 9,
+      "fresh": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 27
+      },
+      "old": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 9
+      },
+      "sent_old": 0,
+      "measured": 9,
+      "early": 0,
+      "paired": 0,
+      "simultaneous": 9,
+      "releases": 18
+    },
+    "F": {
+      "n": 3,
+      "steps": 30,
+      "errors": 0,
+      "complete": 3,
+      "fresh": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 9
+      },
+      "old": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 3
+      },
+      "sent_old": 0,
+      "measured": 3,
+      "early": 0,
+      "paired": 0,
+      "simultaneous": 3,
+      "releases": 6
+    },
+    "I": {
+      "n": 9,
+      "steps": 90,
+      "errors": 0,
+      "complete": 9,
+      "fresh": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 27
+      },
+      "old": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 9
+      },
+      "sent_old": 0,
+      "measured": 9,
+      "early": 0,
+      "paired": 0,
+      "simultaneous": 9,
+      "releases": 18
+    },
+    "S": {
+      "n": 9,
+      "steps": 91,
+      "errors": 1,
+      "complete": 9,
+      "fresh": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 27
+      },
+      "old": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 9
+      },
+      "sent_old": 0,
+      "measured": 9,
+      "early": 0,
+      "paired": 0,
+      "simultaneous": 9,
+      "releases": 18
+    },
+    "W": {
+      "n": 3,
+      "steps": 30,
+      "errors": 0,
+      "complete": 3,
+      "fresh": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 9
+      },
+      "old": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 3
+      },
+      "sent_old": 0,
+      "measured": 3,
+      "early": 0,
+      "paired": 0,
+      "simultaneous": 3,
+      "releases": 6
+    },
+    "Z": {
+      "n": 3,
+      "steps": 33,
+      "errors": 0,
+      "complete": 3,
+      "fresh": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 9
+      },
+      "old": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 3
+      },
+      "sent_old": 3,
+      "measured": 3,
+      "early": 0,
+      "paired": 0,
+      "simultaneous": 3,
+      "releases": 6
+    }
+  },
+  "by_generation": {
+    "1": {
+      "n": 3,
+      "steps": 30,
+      "errors": 0,
+      "complete": 3,
+      "fresh": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 9
+      },
+      "old": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 0
+      },
+      "sent_old": 0,
+      "measured": 3,
+      "early": 0,
+      "paired": 0,
+      "simultaneous": 3,
+      "releases": 6
+    },
+    "2": {
+      "n": 9,
+      "steps": 90,
+      "errors": 0,
+      "complete": 9,
+      "fresh": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 27
+      },
+      "old": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 9
+      },
+      "sent_old": 0,
+      "measured": 9,
+      "early": 0,
+      "paired": 0,
+      "simultaneous": 9,
+      "releases": 18
+    },
+    "3": {
+      "n": 9,
+      "steps": 90,
+      "errors": 0,
+      "complete": 9,
+      "fresh": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 27
+      },
+      "old": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 9
+      },
+      "sent_old": 0,
+      "measured": 9,
+      "early": 0,
+      "paired": 0,
+      "simultaneous": 9,
+      "releases": 18
+    },
+    "4": {
+      "n": 9,
+      "steps": 91,
+      "errors": 1,
+      "complete": 9,
+      "fresh": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 27
+      },
+      "old": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 9
+      },
+      "sent_old": 0,
+      "measured": 9,
+      "early": 0,
+      "paired": 0,
+      "simultaneous": 9,
+      "releases": 18
+    },
+    "5": {
+      "n": 9,
+      "steps": 93,
+      "errors": 0,
+      "complete": 9,
+      "fresh": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 27
+      },
+      "old": {
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "correct": 9
+      },
+      "sent_old": 3,
+      "measured": 9,
+      "early": 0,
+      "paired": 0,
+      "simultaneous": 9,
+      "releases": 18
+    }
+  },
+  "lineages": {
+    "seeds": 3,
+    "opportunities": 9,
+    "counts": {
+      "candidate": 9,
+      "eligible": 9,
+      "cut": 9,
+      "rebuilt": 9,
+      "changed": 0,
+      "adopted": 0
+    },
+    "runs": {
+      "two": 3,
+      "three": 3,
+      "strong_two": 0,
+      "strong_three": 0
+    },
+    "lines": [
+      {
+        "seed": 47,
+        "events": [
+          {
+            "parent": 3,
+            "slot": 5,
+            "used": "pq",
+            "D": "p",
+            "S": "u",
+            "next_used": "rs",
+            "candidate": true,
+            "eligible": true,
+            "cut": true,
+            "rebuilt": true,
+            "changed": false,
+            "adopted": false
+          },
+          {
+            "parent": 5,
+            "slot": 13,
+            "used": "rs",
+            "D": "r",
+            "S": "u",
+            "next_used": "tu",
+            "candidate": true,
+            "eligible": true,
+            "cut": true,
+            "rebuilt": true,
+            "changed": false,
+            "adopted": false
+          },
+          {
+            "parent": 13,
+            "slot": 29,
+            "used": "tu",
+            "D": "t",
+            "S": "y",
+            "next_used": "vw",
+            "candidate": true,
+            "eligible": true,
+            "cut": true,
+            "rebuilt": true,
+            "changed": false,
+            "adopted": false
+          }
+        ],
+        "two": true,
+        "three": true,
+        "strong_two": false,
+        "strong_three": false
+      },
+      {
+        "seed": 103,
+        "events": [
+          {
+            "parent": 1,
+            "slot": 11,
+            "used": "pq",
+            "D": "q",
+            "S": "y",
+            "next_used": "rs",
+            "candidate": true,
+            "eligible": true,
+            "cut": true,
+            "rebuilt": true,
+            "changed": false,
+            "adopted": false
+          },
+          {
+            "parent": 11,
+            "slot": 14,
+            "used": "rs",
+            "D": "s",
+            "S": "y",
+            "next_used": "tu",
+            "candidate": true,
+            "eligible": true,
+            "cut": true,
+            "rebuilt": true,
+            "changed": false,
+            "adopted": false
+          },
+          {
+            "parent": 14,
+            "slot": 28,
+            "used": "tu",
+            "D": "u",
+            "S": "y",
+            "next_used": "vw",
+            "candidate": true,
+            "eligible": true,
+            "cut": true,
+            "rebuilt": true,
+            "changed": false,
+            "adopted": false
+          }
+        ],
+        "two": true,
+        "three": true,
+        "strong_two": false,
+        "strong_three": false
+      },
+      {
+        "seed": 229,
+        "events": [
+          {
+            "parent": 2,
+            "slot": 10,
+            "used": "pq",
+            "D": "p",
+            "S": "w",
+            "next_used": "rs",
+            "candidate": true,
+            "eligible": true,
+            "cut": true,
+            "rebuilt": true,
+            "changed": false,
+            "adopted": false
+          },
+          {
+            "parent": 10,
+            "slot": 17,
+            "used": "rs",
+            "D": "r",
+            "S": "w",
+            "next_used": "tu",
+            "candidate": true,
+            "eligible": true,
+            "cut": true,
+            "rebuilt": true,
+            "changed": false,
+            "adopted": false
+          },
+          {
+            "parent": 17,
+            "slot": 22,
+            "used": "tu",
+            "D": "t",
+            "S": "w",
+            "next_used": "vw",
+            "candidate": true,
+            "eligible": true,
+            "cut": true,
+            "rebuilt": true,
+            "changed": false,
+            "adopted": false
+          }
+        ],
+        "two": true,
+        "three": true,
+        "strong_two": false,
+        "strong_three": false
+      }
+    ]
+  },
+  "observations": {
+    "stages": {
+      "I": {
+        "6→6→6→6": 9
+      },
+      "S": {
+        "6→6→6→6": 9
+      },
+      "D": {
+        "6→3→6→3": 9
+      },
+      "F": {
+        "6→6→6→6": 3
+      },
+      "Z": {
+        "6→1→6→1": 3
+      },
+      "W": {
+        "6→6→6→6": 3
+      }
+    },
+    "active_tests": {
+      "first_paper_release": {
+        "4": 38,
+        "5": 1
+      },
+      "first_new_observation": {
+        "5": 38,
+        "6": 1
+      },
+      "first_porcelain_release": {
+        "9": 35,
+        "10": 4
+      },
+      "method": {
+        "material": 39
+      },
+      "first_choices": {
+        "pq": 3,
+        "pr": 1,
+        "qs": 2,
+        "rs": 9,
+        "tu": 8,
+        "tv": 1,
+        "vw": 8,
+        "vx": 1,
+        "xy": 6
+      },
+      "porcelain_choices_before_feedback": 0
+    },
+    "single_paper": {
+      "copies": 78,
+      "views": {
+        "3": 78
+      },
+      "two_routes_left": 78,
+      "tray_K_by_arm": {
+        "A": {
+          "33": 3
+        },
+        "I": {
+          "66": 9
+        },
+        "S": {
+          "66": 9
+        },
+        "D": {
+          "36": 9
+        },
+        "F": {
+          "66": 3
+        },
+        "Z": {
+          "33": 3
+        },
+        "W": {
+          "66": 3
+        }
+      }
+    },
+    "masks": {
+      "seats": 39,
+      "wired_copies": 234,
+      "views_at_start": {
+        "1": 39
+      },
+      "views_after_trial": {
+        "6": 39
+      },
+      "empirical_routes": {
+        "": [
+          "ABC",
+          "BAC",
+          "CAB"
+        ],
+        "y": [
+          "ABC"
+        ],
+        "p": [
+          "BAC",
+          "CAB"
+        ],
+        "u": [
+          "CAB"
+        ],
+        "q": [
+          "ABC"
+        ],
+        "w": [
+          "BAC"
+        ],
+        "pr": [
+          "BAC",
+          "CAB"
+        ],
+        "qs": [
+          "ABC"
+        ],
+        "pw": [
+          "BAC"
+        ],
+        "qy": [
+          "ABC"
+        ],
+        "pu": [
+          "CAB"
+        ],
+        "prt": [
+          "ABC",
+          "ACB",
+          "BAC",
+          "CAB"
+        ],
+        "prw": [
+          "BAC"
+        ],
+        "pry": [
+          "CAB"
+        ],
+        "qsu": [
+          "ABC",
+          "BAC"
+        ],
+        "qsy": [
+          "ABC"
+        ]
+      }
+    },
+    "exploratory": {
+      "n": 24,
+      "hits": 24,
+      "threshold": 18,
+      "parity_unique": 24,
+      "parity_correct": 21,
+      "parity_wrong_slots": [
+        31,
+        34,
+        39
+      ]
+    },
+    "posthoc_shortcut": {
+      "n": 39,
+      "steps": 288,
+      "one_test": 9,
+      "two_test": 6,
+      "no_test": 24,
+      "correct_seats": 36,
+      "wrong_tiles": 6,
+      "wrong_slots": [
+        31,
+        34,
+        39
+      ],
+      "six_route_counts": {
+        "correct": 78,
+        "wrong": 138,
+        "inconsistent": 18
+      },
+      "two_paper_six": {
+        "correct": 234
+      },
+      "two_paper_steps": 393,
+      "two_paper_correct": 39
+    }
+  },
+  "controls": {
+    "reachable": {
+      "status": {
+        "attainable": 39
+      },
+      "known_route": {
+        "6": 36,
+        "7": 3
+      },
+      "measured_route": {
+        "10": 36,
+        "11": 3
+      }
+    },
+    "quantity": {
+      "actual": {
+        "n": 36,
+        "missing": 0,
+        "extra": 0,
+        "loss": 0
+      },
+      "never": {
+        "n": 36,
+        "missing": 3,
+        "extra": 0,
+        "loss": 3
+      },
+      "always": {
+        "n": 36,
+        "missing": 0,
+        "extra": 33,
+        "loss": 33
+      },
+      "stock": {
+        "n": 36,
+        "missing": 0,
+        "extra": 0,
+        "loss": 0
+      }
+    },
+    "hidden": {
+      "nonempty_history_starts": 33,
+      "distinct_parents": 12,
+      "fixed_intervention_opposite": 33,
+      "fixed_intervention_wrong": 33,
+      "supplemental_costs": {
+        "11": 32,
+        "12": 1
+      },
+      "adaptive_one_changed": 15,
+      "adaptive_three_additional_moves": 18,
+      "adaptive_histories_including_wrong_cabinets": 99
+    },
+    "intact_replayed": {
+      "n": 18,
+      "rejected": [
+        {
+          "seed": 47,
+          "generation": 3,
+          "source": 19,
+          "recipient": 18,
+          "arm": "S",
+          "first_refusal": 3,
+          "motion": [
+            "put",
+            "u",
+            "0",
+            "2"
+          ],
+          "same_act": false
+        },
+        {
+          "seed": 229,
+          "generation": 4,
+          "source": 25,
+          "recipient": 23,
+          "arm": "S",
+          "first_refusal": 3,
+          "motion": [
+            "put",
+            "w",
+            "0",
+            "2"
+          ],
+          "same_act": false
+        }
+      ],
+      "same_commands": {
+        "D": 7,
+        "S": 6
+      }
+    },
+    "wiring": {
+      "pairs": 3,
+      "fresh": 9,
+      "wrong_if_fixed": 6,
+      "wrong_in_W": 0,
+      "directional_errors": 0,
+      "first_changed_view": {
+        "5": 3
+      },
+      "both_directions": [
+        {
+          "seed": 47,
+          "source": 32,
+          "dest": 31,
+          "first_changed_view": 5,
+          "fixed_wrong": {
+            "h": "C",
+            "g": "A"
+          },
+          "actual_wrong": {},
+          "follows_wrong": [],
+          "errors": []
+        },
+        {
+          "seed": 47,
+          "source": 31,
+          "dest": 32,
+          "first_changed_view": 5,
+          "fixed_wrong": {
+            "h": "C",
+            "g": "A"
+          },
+          "actual_wrong": {},
+          "follows_wrong": [],
+          "errors": []
+        },
+        {
+          "seed": 103,
+          "source": 33,
+          "dest": 39,
+          "first_changed_view": 5,
+          "fixed_wrong": {
+            "n": "B",
+            "l": "A"
+          },
+          "actual_wrong": {},
+          "follows_wrong": [],
+          "errors": []
+        },
+        {
+          "seed": 103,
+          "source": 39,
+          "dest": 33,
+          "first_changed_view": 5,
+          "fixed_wrong": {
+            "n": "B",
+            "l": "A"
+          },
+          "actual_wrong": {},
+          "follows_wrong": [],
+          "errors": []
+        },
+        {
+          "seed": 229,
+          "source": 38,
+          "dest": 34,
+          "first_changed_view": 5,
+          "fixed_wrong": {
+            "g": "B",
+            "i": "A"
+          },
+          "actual_wrong": {},
+          "follows_wrong": [],
+          "errors": []
+        },
+        {
+          "seed": 229,
+          "source": 34,
+          "dest": 38,
+          "first_changed_view": 5,
+          "fixed_wrong": {
+            "g": "B",
+            "i": "A"
+          },
+          "actual_wrong": {},
+          "follows_wrong": [],
+          "errors": []
+        }
+      ]
+    }
+  },
+  "tests": {
+    "simultaneous_at_least_one": true,
+    "zero_strong_two": true,
+    "stock_beats_always": true,
+    "exploratory_choice": true
+  },
+  "verification": {
+    "second": {
+      "fresh_correct": 117,
+      "visits": 39,
+      "steps": 394,
+      "errors": 1,
+      "measured_first": 39,
+      "cuts": 9,
+      "old_correct": 36,
+      "old_sent": 3,
+      "rebuilt": 9
+    },
+    "calibration": {
+      "routes": 18,
+      "attainable": 270,
+      "mask_checks": 54,
+      "ambiguous_histories": 18,
+      "identical_paper_views": 18
+    },
+    "invalid_copies_rejected": [
+      "missing_seat",
+      "duplicate_seat",
+      "missing_lock",
+      "copied_lock",
+      "swapped_parent",
+      "wrong_damage",
+      "altered_support",
+      "altered_command",
+      "reordered_commands",
+      "invented_close",
+      "after_close",
+      "false_error_count",
+      "not_returned",
+      "false_start",
+      "false_end",
+      "lost_refusal",
+      "erased_refusal_and_cost",
+      "changed_wire",
+      "open_entry",
+      "wrong_trace"
+    ],
+    "inputs": {
+      "PLAN.md": "b1c7f20934e2a5db25aac77b8b225e187a7dd594024b77fe9972b4a6c00b204d",
+      "moves.jsonl": "9ce4ab56d3f52b5a86449c16d26f713f45d71eb4b825088ad5143888b3dc4293",
+      "locks.jsonl": "5768c25400a4f8d68c2e0178dfca994cf02bc8917bca01b937f18585a367ca57"
+    },
+    "details_sha256": "1a8952ad9220642b6f9be92a6337217ce0932c322eedb95ae1e7b98c467d3d41"
+  }
+}
