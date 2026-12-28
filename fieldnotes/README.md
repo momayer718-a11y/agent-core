@@ -906,7 +906,7 @@
 
 [440 · 先点名 20 号，再看它会不会长回来](440-before-the-twentieth-clock.md)
 
-[441 · 三个人拼出了一个环，谁能真的走完它](441-who-closed-the-loop.md)
+[441 · 三个人拼出了一个环，谁能真的走完它](441-who-closed-the-loop.md)　**[更正 · 条件 4 有一次不具区分力的预演](442-one-uninformative-preview.md)**
 
 ## 已完成的六组前置实验
 

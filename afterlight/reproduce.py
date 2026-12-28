@@ -4,7 +4,7 @@ import sys
 from collections import Counter
 from . import (world as w,extract,verify,report,history,recognition,reference,price,twoviews)
 from .surface import dump,require
-from . import equivalence,diagnosis,appendix,lens
+from . import equivalence,diagnosis,orbit,appendix,lens
 from .relay import verify as relay,history as rh
 from .prism import verify as diagnostic,history as ph
 
@@ -57,6 +57,7 @@ def check(upto=4,git=False):
     for a in range(1,min(upto,2)+1):
         files=report.produce(a)
         files.update(diagnosis.report(a))
+        files.update(orbit.report(a))
         for key,value in files.items():
             compare(key,value)
         material=json.loads(files[f'counts{a}.json'])
