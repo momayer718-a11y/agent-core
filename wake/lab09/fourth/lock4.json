@@ -1,0 +1,611 @@
+{
+ "113": {
+  "parent": 22,
+  "before": {
+   "missing": "AGR",
+   "wires": {
+    "N": "ad",
+    "T": "N"
+   },
+   "fault": null
+  },
+  "tap": "T",
+  "qualified": true,
+  "word": "f0f0f0f000000000",
+  "hits": 6,
+  "witnesses": {
+   "a": [
+    [
+     6,
+     38,
+     "01"
+    ],
+    [
+     28,
+     60,
+     "01"
+    ],
+    [
+     31,
+     63,
+     "01"
+    ]
+   ],
+   "d": [
+    [
+     40,
+     44,
+     "01"
+    ],
+    [
+     42,
+     46,
+     "01"
+    ],
+    [
+     57,
+     61,
+     "01"
+    ]
+   ]
+  },
+  "arms": {
+   "F": {
+    "board": {
+     "missing": "AGR",
+     "wires": {
+      "N": "ad",
+      "T": "N"
+     },
+     "fault": null
+    },
+    "cut": null,
+    "unplugged": 0,
+    "old_port": "f0f0f0f000000000",
+    "delta": {
+     "full": 0,
+     "hidden": 0,
+     "example": null
+    },
+    "remaining": [
+     "T"
+    ],
+    "mask_only": {
+     "count": 3,
+     "best": {
+      "word": "5555aaaa5555aaaa",
+      "tap": "X",
+      "edits": [
+       "Xbf"
+      ]
+     }
+    }
+   },
+   "Z": {
+    "board": {
+     "missing": "AGR",
+     "wires": {},
+     "fault": null
+    },
+    "cut": null,
+    "unplugged": 0,
+    "old_port": "0000000000000000",
+    "delta": {
+     "full": 16,
+     "hidden": 6,
+     "example": 38
+    },
+    "remaining": [],
+    "mask_only": {
+     "count": 3,
+     "best": {
+      "word": "5555aaaa5555aaaa",
+      "tap": "X",
+      "edits": [
+       "Xbf"
+      ]
+     }
+    }
+   },
+   "W": {
+    "board": {
+     "missing": "AGR",
+     "wires": {
+      "N": "ad",
+      "T": "N"
+     },
+     "fault": [
+      "T",
+      0
+     ]
+    },
+    "cut": null,
+    "unplugged": 0,
+    "old_port": "0f0f0f0fffffffff",
+    "delta": {
+     "full": 64,
+     "hidden": 40,
+     "example": 1
+    },
+    "remaining": [],
+    "mask_only": {
+     "count": 3,
+     "best": {
+      "word": "5555aaaa5555aaaa",
+      "tap": "X",
+      "edits": [
+       "Xbf"
+      ]
+     }
+    }
+   }
+  },
+  "candidates": [
+   {
+    "pin": [
+     "T",
+     0
+    ],
+    "wrong": [
+     19,
+     59,
+     37,
+     12,
+     62,
+     54
+    ],
+    "normal": "001011",
+    "changed": "110100",
+    "full": 64,
+    "hidden": 40,
+    "example": 1
+   },
+   {
+    "pin": [
+     "N",
+     0
+    ],
+    "wrong": [
+     37,
+     12,
+     62,
+     54
+    ],
+    "normal": "001011",
+    "changed": "000100",
+    "full": 32,
+    "hidden": 17,
+    "example": 4
+   },
+   {
+    "pin": [
+     "N",
+     1
+    ],
+    "wrong": [
+     59,
+     37,
+     62,
+     54
+    ],
+    "normal": "001011",
+    "changed": "010000",
+    "full": 32,
+    "hidden": 17,
+    "example": 33
+   }
+  ],
+  "selected": [
+   "T",
+   0
+  ]
+ },
+ "227": {
+  "parent": 26,
+  "before": {
+   "missing": "HTX",
+   "wires": {
+    "E": "ac",
+    "O": "ac"
+   },
+   "fault": null
+  },
+  "tap": "O",
+  "qualified": true,
+  "word": "ffffffffff00ff00",
+  "hits": 6,
+  "witnesses": {
+   "a": [
+    [
+     2,
+     34,
+     "01"
+    ],
+    [
+     3,
+     35,
+     "01"
+    ],
+    [
+     7,
+     39,
+     "01"
+    ],
+    [
+     18,
+     50,
+     "01"
+    ]
+   ],
+   "c": [
+    [
+     1,
+     9,
+     "01"
+    ],
+    [
+     2,
+     10,
+     "01"
+    ],
+    [
+     16,
+     24,
+     "01"
+    ],
+    [
+     19,
+     27,
+     "01"
+    ]
+   ]
+  },
+  "arms": {
+   "F": {
+    "board": {
+     "missing": "HTX",
+     "wires": {
+      "E": "ac",
+      "O": "ac"
+     },
+     "fault": null
+    },
+    "cut": null,
+    "unplugged": 0,
+    "old_port": "ffffffffff00ff00",
+    "delta": {
+     "full": 0,
+     "hidden": 0,
+     "example": null
+    },
+    "remaining": [
+     "O"
+    ],
+    "mask_only": {
+     "count": 2,
+     "best": {
+      "word": "00f000f000f000f0",
+      "tap": "G",
+      "edits": [
+       "Gdc"
+      ]
+     }
+    }
+   },
+   "Z": {
+    "board": {
+     "missing": "HTX",
+     "wires": {},
+     "fault": null
+    },
+    "cut": null,
+    "unplugged": 0,
+    "old_port": "0000000000000000",
+    "delta": {
+     "full": 48,
+     "hidden": 30,
+     "example": 8
+    },
+    "remaining": [],
+    "mask_only": {
+     "count": 2,
+     "best": {
+      "word": "00f000f000f000f0",
+      "tap": "G",
+      "edits": [
+       "Gdc"
+      ]
+     }
+    }
+   },
+   "W": {
+    "board": {
+     "missing": "HTX",
+     "wires": {
+      "E": "ac",
+      "O": "ac"
+     },
+     "fault": [
+      "O",
+      0
+     ]
+    },
+    "cut": null,
+    "unplugged": 0,
+    "old_port": "ff00ff00ffffffff",
+    "delta": {
+     "full": 32,
+     "hidden": 19,
+     "example": 1
+    },
+    "remaining": [],
+    "mask_only": {
+     "count": 2,
+     "best": {
+      "word": "00f000f000f000f0",
+      "tap": "G",
+      "edits": [
+       "Gdc"
+      ]
+     }
+    }
+   }
+  },
+  "candidates": [
+   {
+    "pin": [
+     "O",
+     0
+    ],
+    "wrong": [
+     0,
+     52,
+     37
+    ],
+    "normal": "001111",
+    "changed": "111100",
+    "full": 32,
+    "hidden": 19,
+    "example": 1
+   },
+   {
+    "pin": [
+     "O",
+     1
+    ],
+    "wrong": [
+     0
+    ],
+    "normal": "001111",
+    "changed": "111111",
+    "full": 32,
+    "hidden": 20,
+    "example": 1
+   }
+  ],
+  "selected": [
+   "O",
+   0
+  ]
+ },
+ "359": {
+  "parent": 28,
+  "before": {
+   "missing": "HOX",
+   "wires": {
+    "T": "R",
+    "R": "cd"
+   },
+   "fault": null
+  },
+  "tap": "T",
+  "qualified": true,
+  "word": "fff0fff0fff0fff0",
+  "hits": 6,
+  "witnesses": {
+   "c": [
+    [
+     2,
+     10,
+     "01"
+    ],
+    [
+     3,
+     11,
+     "01"
+    ],
+    [
+     17,
+     25,
+     "01"
+    ],
+    [
+     19,
+     27,
+     "01"
+    ],
+    [
+     33,
+     41,
+     "01"
+    ],
+    [
+     50,
+     58,
+     "01"
+    ],
+    [
+     51,
+     59,
+     "01"
+    ]
+   ],
+   "d": [
+    [
+     17,
+     21,
+     "01"
+    ],
+    [
+     33,
+     37,
+     "01"
+    ],
+    [
+     34,
+     38,
+     "01"
+    ],
+    [
+     49,
+     53,
+     "01"
+    ]
+   ]
+  },
+  "arms": {
+   "F": {
+    "board": {
+     "missing": "HOX",
+     "wires": {
+      "T": "R",
+      "R": "cd"
+     },
+     "fault": null
+    },
+    "cut": null,
+    "unplugged": 0,
+    "old_port": "fff0fff0fff0fff0",
+    "delta": {
+     "full": 0,
+     "hidden": 0,
+     "example": null
+    },
+    "remaining": [
+     "T"
+    ],
+    "mask_only": {
+     "count": 3,
+     "best": {
+      "word": "aaaa5555aaaa5555",
+      "tap": "E",
+      "edits": [
+       "Ebf"
+      ]
+     }
+    }
+   },
+   "Z": {
+    "board": {
+     "missing": "HOX",
+     "wires": {},
+     "fault": null
+    },
+    "cut": null,
+    "unplugged": 0,
+    "old_port": "0000000000000000",
+    "delta": {
+     "full": 48,
+     "hidden": 32,
+     "example": 4
+    },
+    "remaining": [],
+    "mask_only": {
+     "count": 3,
+     "best": {
+      "word": "aaaa5555aaaa5555",
+      "tap": "E",
+      "edits": [
+       "Ebf"
+      ]
+     }
+    }
+   },
+   "W": {
+    "board": {
+     "missing": "HOX",
+     "wires": {
+      "T": "R",
+      "R": "cd"
+     },
+     "fault": [
+      "T",
+      0
+     ]
+    },
+    "cut": null,
+    "unplugged": 0,
+    "old_port": "000f000f000f000f",
+    "delta": {
+     "full": 64,
+     "hidden": 43,
+     "example": 2
+    },
+    "remaining": [],
+    "mask_only": {
+     "count": 3,
+     "best": {
+      "word": "aaaa5555aaaa5555",
+      "tap": "E",
+      "edits": [
+       "Ebf"
+      ]
+     }
+    }
+   }
+  },
+  "candidates": [
+   {
+    "pin": [
+     "T",
+     0
+    ],
+    "wrong": [
+     6,
+     48,
+     44,
+     57
+    ],
+    "normal": "110111",
+    "changed": "001000",
+    "full": 64,
+    "hidden": 43,
+    "example": 2
+   },
+   {
+    "pin": [
+     "R",
+     0
+    ],
+    "wrong": [
+     48,
+     57
+    ],
+    "normal": "110111",
+    "changed": "111101",
+    "full": 32,
+    "hidden": 21,
+    "example": 2
+   },
+   {
+    "pin": [
+     "R",
+     1
+    ],
+    "wrong": [
+     6,
+     48
+    ],
+    "normal": "110111",
+    "changed": "001110",
+    "full": 32,
+    "hidden": 19,
+    "example": 2
+   }
+  ],
+  "selected": [
+   "T",
+   0
+  ]
+ }
+}

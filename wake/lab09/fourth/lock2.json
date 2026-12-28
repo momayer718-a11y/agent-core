@@ -1,0 +1,616 @@
+{
+ "113": {
+  "parent": 4,
+  "before": {
+   "missing": "A",
+   "wires": {
+    "G": "ab"
+   },
+   "fault": null
+  },
+  "tap": "G",
+  "qualified": true,
+  "word": "0000ffff00000000",
+  "hits": 6,
+  "witnesses": {
+   "a": [
+    [
+     1,
+     33,
+     "01"
+    ],
+    [
+     3,
+     35,
+     "01"
+    ],
+    [
+     6,
+     38,
+     "01"
+    ],
+    [
+     8,
+     40,
+     "01"
+    ],
+    [
+     9,
+     41,
+     "01"
+    ],
+    [
+     10,
+     42,
+     "01"
+    ]
+   ],
+   "b": [
+    [
+     33,
+     49,
+     "10"
+    ],
+    [
+     35,
+     51,
+     "10"
+    ],
+    [
+     41,
+     57,
+     "10"
+    ],
+    [
+     42,
+     58,
+     "10"
+    ],
+    [
+     44,
+     60,
+     "10"
+    ]
+   ]
+  },
+  "arms": {
+   "I": {
+    "board": {
+     "missing": "A",
+     "wires": {
+      "G": "ab"
+     },
+     "fault": null
+    },
+    "cut": null,
+    "unplugged": 0,
+    "old_port": "0000ffff00000000",
+    "delta": {
+     "full": 0,
+     "hidden": 0,
+     "example": null
+    },
+    "remaining": [
+     "G"
+    ],
+    "mask_only": {
+     "count": 5,
+     "best": {
+      "word": "00ff00ff00000000",
+      "tap": "G",
+      "edits": [
+       "Gac"
+      ]
+     }
+    }
+   },
+   "S": {
+    "board": {
+     "missing": "AH",
+     "wires": {
+      "G": "ab"
+     },
+     "fault": null
+    },
+    "cut": "H",
+    "unplugged": 0,
+    "old_port": "0000ffff00000000",
+    "delta": {
+     "full": 0,
+     "hidden": 0,
+     "example": null
+    },
+    "remaining": [
+     "G"
+    ],
+    "mask_only": {
+     "count": 5,
+     "best": {
+      "word": "00ff00ff00000000",
+      "tap": "G",
+      "edits": [
+       "Gac"
+      ]
+     }
+    }
+   },
+   "D": {
+    "board": {
+     "missing": "AG",
+     "wires": {},
+     "fault": null
+    },
+    "cut": "G",
+    "unplugged": 2,
+    "old_port": "0000000000000000",
+    "delta": {
+     "full": 16,
+     "hidden": 8,
+     "example": 33
+    },
+    "remaining": [],
+    "mask_only": {
+     "count": 5,
+     "best": {
+      "word": "0033003300330033",
+      "tap": "R",
+      "edits": [
+       "Rce"
+      ]
+     }
+    }
+   }
+  },
+  "candidates": [
+   {
+    "part": "G",
+    "reserve": [],
+    "new": true,
+    "full": 16,
+    "hidden": 8,
+    "example": 33
+   }
+  ],
+  "selected": "G",
+  "sham": "H"
+ },
+ "227": {
+  "parent": 7,
+  "before": {
+   "missing": "H",
+   "wires": {
+    "X": "bf"
+   },
+   "fault": null
+  },
+  "tap": "X",
+  "qualified": true,
+  "word": "5555aaaa5555aaaa",
+  "hits": 6,
+  "witnesses": {
+   "b": [
+    [
+     2,
+     18,
+     "01"
+    ],
+    [
+     3,
+     19,
+     "10"
+    ],
+    [
+     8,
+     24,
+     "01"
+    ],
+    [
+     9,
+     25,
+     "10"
+    ],
+    [
+     13,
+     29,
+     "10"
+    ],
+    [
+     14,
+     30,
+     "01"
+    ],
+    [
+     34,
+     50,
+     "01"
+    ],
+    [
+     38,
+     54,
+     "01"
+    ],
+    [
+     39,
+     55,
+     "10"
+    ],
+    [
+     40,
+     56,
+     "01"
+    ],
+    [
+     45,
+     61,
+     "10"
+    ]
+   ],
+   "f": [
+    [
+     2,
+     3,
+     "01"
+    ],
+    [
+     8,
+     9,
+     "01"
+    ],
+    [
+     12,
+     13,
+     "01"
+    ],
+    [
+     18,
+     19,
+     "10"
+    ],
+    [
+     24,
+     25,
+     "10"
+    ],
+    [
+     30,
+     31,
+     "10"
+    ],
+    [
+     34,
+     35,
+     "01"
+    ],
+    [
+     38,
+     39,
+     "01"
+    ],
+    [
+     40,
+     41,
+     "01"
+    ],
+    [
+     44,
+     45,
+     "01"
+    ],
+    [
+     54,
+     55,
+     "10"
+    ]
+   ]
+  },
+  "arms": {
+   "I": {
+    "board": {
+     "missing": "H",
+     "wires": {
+      "X": "bf"
+     },
+     "fault": null
+    },
+    "cut": null,
+    "unplugged": 0,
+    "old_port": "5555aaaa5555aaaa",
+    "delta": {
+     "full": 0,
+     "hidden": 0,
+     "example": null
+    },
+    "remaining": [
+     "X"
+    ],
+    "mask_only": {
+     "count": 2,
+     "best": {
+      "word": "00ff00ffff00ff00",
+      "tap": "X",
+      "edits": [
+       "Xac"
+      ]
+     }
+    }
+   },
+   "S": {
+    "board": {
+     "missing": "EH",
+     "wires": {
+      "X": "bf"
+     },
+     "fault": null
+    },
+    "cut": "E",
+    "unplugged": 0,
+    "old_port": "5555aaaa5555aaaa",
+    "delta": {
+     "full": 0,
+     "hidden": 0,
+     "example": null
+    },
+    "remaining": [
+     "X"
+    ],
+    "mask_only": {
+     "count": 2,
+     "best": {
+      "word": "00ff00ffff00ff00",
+      "tap": "X",
+      "edits": [
+       "Xac"
+      ]
+     }
+    }
+   },
+   "D": {
+    "board": {
+     "missing": "HX",
+     "wires": {},
+     "fault": null
+    },
+    "cut": "X",
+    "unplugged": 2,
+    "old_port": "0000000000000000",
+    "delta": {
+     "full": 32,
+     "hidden": 17,
+     "example": 1
+    },
+    "remaining": [],
+    "mask_only": {
+     "count": 2,
+     "best": {
+      "word": "00ff00ffff00ff00",
+      "tap": "E",
+      "edits": [
+       "G1a",
+       "EGc"
+      ]
+     }
+    }
+   }
+  },
+  "candidates": [
+   {
+    "part": "X",
+    "reserve": [],
+    "new": true,
+    "full": 32,
+    "hidden": 17,
+    "example": 1
+   }
+  ],
+  "selected": "X",
+  "sham": "E"
+ },
+ "359": {
+  "parent": 11,
+  "before": {
+   "missing": "O",
+   "wires": {
+    "T": "a",
+    "H": "Te"
+   },
+   "fault": null
+  },
+  "tap": "H",
+  "qualified": true,
+  "word": "ffffffffcccccccc",
+  "hits": 6,
+  "witnesses": {
+   "a": [
+    [
+     4,
+     36,
+     "01"
+    ],
+    [
+     9,
+     41,
+     "01"
+    ],
+    [
+     13,
+     45,
+     "01"
+    ],
+    [
+     17,
+     49,
+     "01"
+    ],
+    [
+     21,
+     53,
+     "01"
+    ],
+    [
+     28,
+     60,
+     "01"
+    ],
+    [
+     29,
+     61,
+     "01"
+    ]
+   ],
+   "e": [
+    [
+     8,
+     10,
+     "01"
+    ],
+    [
+     9,
+     11,
+     "01"
+    ],
+    [
+     12,
+     14,
+     "01"
+    ],
+    [
+     13,
+     15,
+     "01"
+    ],
+    [
+     17,
+     19,
+     "01"
+    ],
+    [
+     25,
+     27,
+     "01"
+    ],
+    [
+     28,
+     30,
+     "01"
+    ],
+    [
+     29,
+     31,
+     "01"
+    ]
+   ]
+  },
+  "arms": {
+   "I": {
+    "board": {
+     "missing": "O",
+     "wires": {
+      "T": "a",
+      "H": "Te"
+     },
+     "fault": null
+    },
+    "cut": null,
+    "unplugged": 0,
+    "old_port": "ffffffffcccccccc",
+    "delta": {
+     "full": 0,
+     "hidden": 0,
+     "example": null
+    },
+    "remaining": [
+     "H"
+    ],
+    "mask_only": {
+     "count": 4,
+     "best": {
+      "word": "a5a5a5a5a5a5a5a5",
+      "tap": "E",
+      "edits": [
+       "Edf"
+      ]
+     }
+    }
+   },
+   "S": {
+    "board": {
+     "missing": "OR",
+     "wires": {
+      "T": "a",
+      "H": "Te"
+     },
+     "fault": null
+    },
+    "cut": "R",
+    "unplugged": 0,
+    "old_port": "ffffffffcccccccc",
+    "delta": {
+     "full": 0,
+     "hidden": 0,
+     "example": null
+    },
+    "remaining": [
+     "H"
+    ],
+    "mask_only": {
+     "count": 4,
+     "best": {
+      "word": "a5a5a5a5a5a5a5a5",
+      "tap": "E",
+      "edits": [
+       "Edf"
+      ]
+     }
+    }
+   },
+   "D": {
+    "board": {
+     "missing": "HO",
+     "wires": {
+      "T": "a"
+     },
+     "fault": null
+    },
+    "cut": "H",
+    "unplugged": 2,
+    "old_port": "0000000000000000",
+    "delta": {
+     "full": 48,
+     "hidden": 32,
+     "example": 2
+    },
+    "remaining": [],
+    "mask_only": {
+     "count": 4,
+     "best": {
+      "word": "a5a5a5a5a5a5a5a5",
+      "tap": "E",
+      "edits": [
+       "Edf"
+      ]
+     }
+    }
+   }
+  },
+  "candidates": [
+   {
+    "part": "H",
+    "reserve": [],
+    "new": true,
+    "full": 48,
+    "hidden": 32,
+    "example": 2
+   },
+   {
+    "part": "T",
+    "reserve": [],
+    "new": true,
+    "full": 16,
+    "hidden": 11,
+    "example": 4
+   }
+  ],
+  "selected": "H",
+  "sham": "R"
+ }
+}
