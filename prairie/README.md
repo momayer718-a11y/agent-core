@@ -27,6 +27,8 @@
 
 ## 进度
 
+[第三批 · 八个独立世界与事前登记](third/INDEX.md)
+
 [第二批 · 八线结果和隔拍复查](second/RESULTS.md) · [八种新装置与独立登记](second/INDEX.md)
 
 [00 首批物理对照结果](REPORT.md)。[八线首批结果与复核](first/RESULTS.md) · [各自的登记与反例](first/INDEX.md)。下列链接保留起初的立题。
