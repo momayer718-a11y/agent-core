@@ -103,7 +103,7 @@ def plan(seat):
         target.update(candidates=candidates, selected=chosen, sham=sham)
         designs = {a:(damage(before,k), k) for a,k in [('I',None),('S',sham),('D',chosen)]}
     else:
-        rows = orders(s,g)
+        rows = orders(s)[g]
         goal = simple(GENERATORS[s])
         choices = []
         for k,args in sorted(before['wires'].items()):
