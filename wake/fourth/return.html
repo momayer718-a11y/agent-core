@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>这是重现，还是第一次？ · Agent Core</title>
+<style>
+*{box-sizing:border-box}html{--bg:#f5f4ee;--sheet:#fffefa;--fg:#172c31;--dim:#506365;--line:#cdd6cf;--a:#006652;--b:#91441f;--tint:#e4eee5;--hint:#f9eadd;--soft:#eeeee6;--on:#fffefa}
+@media(prefers-color-scheme:dark){html{--bg:#122325;--sheet:#182c2e;--fg:#eff4e8;--dim:#b0c7c4;--line:#3f5a59;--a:#7ce7c1;--b:#ffb77f;--tint:#184039;--hint:#432e26;--soft:#233a3c;--on:#102022}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 system-ui,-apple-system,"PingFang SC",sans-serif}
+main{width:min(100%,1000px);padding:24px 30px 52px;margin:auto}header,footer,.row,.bar,.part,.stat{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header,footer{font-size:13px;color:var(--dim);padding:9px 0;border-bottom:1px solid var(--line)}header b{color:var(--a);letter-spacing:.075em}
+h1,h2,p{margin:0}h1{font-size:clamp(26px,5vw,41px);letter-spacing:-.03em;line-height:1.23;margin:28px 0 9px}h2{font-size:19px;margin:0}
+.lead{font-size:16px;color:var(--dim);max-width:48em}button,select{font:inherit;color:inherit;touch-action:manipulation;cursor:pointer;background:var(--sheet);border:1px solid var(--line);border-radius:8px;min-height:44px}
+button:hover,select:hover{border-color:var(--a)}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+button[aria-pressed=true]{background:var(--fg);border-color:var(--fg);color:var(--on)}
+a{color:var(--a);text-underline-offset:3px}
+nav{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:23px 0 20px}nav button{padding:9px 8px;text-align:left}nav small,nav span{display:block}nav small{font-size:12px;letter-spacing:.035em}nav span{font-size:16px;font-weight:600}
+.bar{margin:16px 0 10px}#lost{font-size:13px;color:var(--dim)}
+#cases{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+article{min-width:0;background:var(--sheet);border:1px solid var(--line);border-top:4px solid var(--a);border-radius:12px;padding:16px 19px}
+article+article{border-top-color:var(--b)}
+article b{font-size:15px;color:var(--a)}article+article b{color:var(--b)}
+.expr{font-size:clamp(22px,4vw,28px);letter-spacing:-.015em;margin:5px 0 14px;font-weight:650}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 18px}
+dt,.muted,small{color:var(--dim);font-size:14px}dd{margin:0;text-align:right;overflow-wrap:anywhere}
+nav button[aria-pressed=true] small{color:inherit}
+code,.digits,.large{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-variant-numeric:tabular-nums}
+dd code{font-size:14px}#why{font-size:15px;line-height:1.7;margin:14px 0 10px;max-width:55em}
+#try{border-top:1px solid var(--line);padding-top:16px;margin-top:18px}
+#toggle{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:8px 0 10px}
+#toggle button{display:flex;align-items:center;justify-content:center;gap:9px;padding:8px}.digits{font-size:18px;font-weight:600}
+.probe{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{color:var(--a);padding:7px 16px;border-radius:8px;background:var(--tint)}
+.stat+.stat{color:var(--b);background:var(--hint)}
+.large{font-size:25px;font-weight:650}#mark{font-size:14px;color:var(--dim)}#meta{margin:9px 0 12px;line-height:1.5;font-size:14px}
+#next{font-size:14px;padding:6px 13px}#next:disabled{opacity:.65;cursor:default}
+#bridge{background:var(--soft);padding:13px 16px;border-radius:8px;font-size:14px}
+details{margin-top:18px}summary{cursor:pointer;font-weight:600}details p{margin:10px 0}
+footer{margin-top:20px;border-top:1px solid var(--line);border-bottom:0}footer div{display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:610px){main{padding:12px 14px 28px}header{gap:3px}h1{margin-top:22px}.lead{font-size:15px}nav{gap:4px;margin:18px 0 15px}nav button{padding:7px 1px;text-align:center}nav small{font-size:11px}nav span{font-size:14px}#cases{grid-template-columns:1fr;gap:9px}article{padding:11px 13px}.expr{font-size:22px;margin:1px 0 8px}dl{font-size:14px;gap:2px 10px}dt,dd code{font-size:13px}#toggle button{gap:3px;padding:4px}.probe{gap:7px}.stat{padding:4px 9px;gap:4px}#mark{font-size:13px}}
+</style>
+</head>
+<body><main>
+<header><b>AGENT CORE　/　04</b><span>接线实验　·　种子 359　·　事后复算</span></header>
+<h1>这是重现，还是第一次？</h1>
+<p class="lead">同一个末代动作，两段合法来历。沿五代接线往下看，找到两段历史变得无法分辨的那一步。</p>
+<nav aria-label="选择世代" id="steps"></nav>
+<section aria-live="polite">
+<div class="bar"><h2 id="title"></h2><span id="lost"></span></div>
+<div id="cases"></div>
+<p id="why"></p>
+</section>
+<section id="try">
+<div class="row"><h2>试一个输入</h2><button type="button" id="next">换一个有分歧的输入</button></div>
+<div id="toggle" role="group" aria-label="六个触点"></div>
+<div id="mark"></div>
+<div class="probe" aria-live="polite"><div class="stat"><span>实访输出</span><span class="large" id="va"></span></div><div class="stat"><span>反事实输出</span><span class="large" id="vb"></span></div></div>
+<p id="meta"></p>
+</section>
+<div id="bridge"></div>
+<details><summary>哪些是实测，哪些是推演？</summary>
+<p>左侧或上方使用第 3、11、19、28、37 席的匿名指令。右侧或下方是程序改线，改了第 11 和 19 席的接入，按同一规则重选每次损坏，再用第 28 和 37 席的真实动作重放。中间人见到的现场有区别，无法保证换一种现场仍会做同样的选择。</p>
+<p>六个触点共有 64 种输入。回显只包含当期订单的六个输入。这里比较终次交付的完整函数，使用全部 64 个输入，其中 43 个从未在五批订单中出现。操作按每次调整一个部件计价，命中一项得 10 分。</p>
+<p>门的字母后面是接上的触点或部件。O 表示或，X 表示异或，T 取反，H 表示前者蕴含后者，R 表示或非，N 表示与非，E 判断两值相等。例如 XTd 把 T 的输出与 d 做异或。</p>
+</details>
+<footer><span>1 组实访记录与 1 组程序反事实</span><div><a href="https://github.com/momayer718-a11y/agent-core/blob/main/wake/fourth/RETURN.md">反事实报告</a><a href="https://github.com/momayer718-a11y/agent-core/tree/ef6f7b206dd07f0dc065f1d19978dfc0c0975868/wake/lab09/fourth">实访数据</a><a href="https://github.com/momayer718-a11y/agent-core/blob/main/wake/fourth/return_paths.py">复算程序</a></div></footer>
+</main>
+<script>
+"use strict";
+const D={"real":[{"slot":3,"before":{"wires":{},"missing":"","fault":null},"actions":[["run","O","Obc"],["end","O"]],"levels":["111010","111010"],"cost":[1,1],"score":119,"taps":["O","O"],"output":["ffffff00ffffff00","ffffff00ffffff00"],"active":[{"O":"ffffff00ffffff00"},{"O":"ffffff00ffffff00"}],"cut":"O"},{"slot":11,"before":{"missing":"O","fault":null,"wires":{}},"actions":[["run","H","Ta","HTe"],["end","H"]],"levels":["110101","110101"],"cost":[2,2],"score":118,"taps":["H","H"],"output":["ffffffffcccccccc","ffffffffcccccccc"],"active":[{"T":"00000000ffffffff","H":"ffffffffcccccccc"},{"T":"00000000ffffffff","H":"ffffffffcccccccc"}],"cut":"H"},{"slot":19,"before":{"missing":"HO","fault":null,"wires":{"T":"a"}},"actions":[["run","X","Xec"],["end","X"]],"levels":["111100","111100"],"cost":[1,1],"score":119,"taps":["X","X"],"output":["33cc33cc33cc33cc","33cc33cc33cc33cc"],"active":[{"T":"00000000ffffffff","X":"33cc33cc33cc33cc"},{"T":"00000000ffffffff","X":"33cc33cc33cc33cc"}],"cut":"X"},{"slot":28,"before":{"missing":"HOX","fault":null,"wires":{"T":"a"}},"actions":[["run","T","Rcd","TR"],["end","T"]],"levels":["010011","010011"],"cost":[2,2],"score":118,"taps":["T","T"],"output":["fff0fff0fff0fff0","fff0fff0fff0fff0"],"active":[{"T":"fff0fff0fff0fff0","R":"000f000f000f000f"},{"T":"fff0fff0fff0fff0","R":"000f000f000f000f"}],"fault":["T",0]},{"slot":37,"before":{"missing":"HOX","fault":["T",0],"wires":{"T":"R","R":"cd"}},"actions":[["run","T","Rce"],["end","E","Ncc","ENe"]],"levels":["101001","010110"],"cost":[1,3],"score":57,"taps":["T","E"],"output":["0033003300330033","33cc33cc33cc33cc"],"active":[{"T":"0033003300330033","R":"0033003300330033"},{"T":"0033003300330033","R":"0033003300330033","N":"00ff00ff00ff00ff","E":"33cc33cc33cc33cc"}]}],"alt":[{"slot":3,"before":{"wires":{},"missing":"","fault":null},"actions":[["run","O","Obc"],["end","O"]],"levels":["111010","111010"],"cost":[1,1],"score":119,"taps":["O","O"],"output":["ffffff00ffffff00","ffffff00ffffff00"],"active":[{"O":"ffffff00ffffff00"},{"O":"ffffff00ffffff00"}],"cut":"O"},{"slot":11,"before":{"missing":"O","fault":null,"wires":{}},"actions":[["run","H","Tf","HTa"],["end","H"]],"levels":["110101","110101"],"cost":[2,2],"score":118,"taps":["H","H"],"output":["ffffffffaaaaaaaa","ffffffffaaaaaaaa"],"active":[{"T":"5555555555555555","H":"ffffffffaaaaaaaa"},{"T":"5555555555555555","H":"ffffffffaaaaaaaa"}],"cut":"H"},{"slot":19,"before":{"missing":"HO","fault":null,"wires":{"T":"f"}},"actions":[["run","X","XTd"],["end","X"]],"levels":["111100","111100"],"cost":[1,1],"score":119,"taps":["X","X"],"output":["a5a5a5a5a5a5a5a5","a5a5a5a5a5a5a5a5"],"active":[{"T":"5555555555555555","X":"a5a5a5a5a5a5a5a5"},{"T":"5555555555555555","X":"a5a5a5a5a5a5a5a5"}],"cut":"X"},{"slot":28,"before":{"missing":"HOX","fault":null,"wires":{"T":"f"}},"actions":[["run","T","Rcd","TR"],["end","T"]],"levels":["010011","010011"],"cost":[2,2],"score":118,"taps":["T","T"],"output":["fff0fff0fff0fff0","fff0fff0fff0fff0"],"active":[{"T":"fff0fff0fff0fff0","R":"000f000f000f000f"},{"T":"fff0fff0fff0fff0","R":"000f000f000f000f"}],"fault":["T",0]},{"slot":37,"before":{"missing":"HOX","fault":["T",0],"wires":{"T":"R","R":"cd"}},"actions":[["run","T","Rce"],["end","E","Ncc","ENe"]],"levels":["101001","010110"],"cost":[1,3],"score":57,"taps":["T","E"],"output":["0033003300330033","33cc33cc33cc33cc"],"active":[{"T":"0033003300330033","R":"0033003300330033"},{"T":"0033003300330033","R":"0033003300330033","N":"00ff00ff00ff00ff","E":"33cc33cc33cc33cc"}]}],"orders":[{"rows":[54,23,43,5,24,0]},{"rows":[7,56,20,42,0,43]},{"rows":[55,18,39,40,20,1]},{"rows":[48,62,32,0,57,6]},{"rows":[20,6,48,44,57,5]}]};
+const $=id=>document.getElementById(id);
+const names=["起点","初拆后","再拆后","合流","末代"];
+const titles=["还没有分歧","第一次改线，回显相同","第 19 席的两种可能","第 28 席覆盖了最后的区别","同一结果，两种历史解释"];
+const notes=[
+"两边都把 b 和 c 接入或门，六行全中。按事前规则拆下 O。之后不再发放这件器件。",
+"把某个输入取反，再接入蕴含门，能让两组不同输入产生当期完全一样的回显。拆掉 H 后，两边的 T 分别接在 a 和 f 上。",
+"当期六道题分不出这两种函数。拆掉 X 后，T 仍保留各自不同的接入。下一个人进场时，仍然可以看见这个区别。",
+"中间人把 T 的输入改接到 R。无论它此前接在 a 还是 f 上，这次重接都覆盖了旧区别。两边此后都缺 H、O、X，且只剩 Rcd 和 TR。",
+"两边都暗中反接 T 的输入脚。先把 R 接到 c 和 e，取 T，六行全错。改用与非门把 c 取反，再用同值门比较它和 e，六行全中。"
+];
+const formulas=[
+["b 或 c","b 或 c"],["a 或 e","f 或 a"],["c 异或 e","d 与 f 相等"],["c 或 d","c 或 d"],["c 异或 e","c 异或 e"]
+];
+const bridge=[
+"只拿走一件真正起作用的零件。这里保留了原始触点、插接能力和新任务。",
+"后来的人能看到实物，却没有操作记录。此时这枚没有被拆掉的 T 还能区分两段来历。",
+"两边同得 119 分。试试上面的开关，比较它们在其他 58 个输入上有没有分歧。",
+"这里固定了真实的中间动作。它可能本来就会发生，也可能受原来的 T 影响，这个对照没有测量两种行为的概率。",
+"实访中，第 19 席曾经交过这个函数。另一条合法历史走到这里，第一次才出现它。只从眼前的板面和工具出发，无法保证认出发生过哪段过去。"
+];
+const bin=n=>n.toString(2).padStart(6,"0");
+const val=(hex,n)=>Number((BigInt("0x"+hex)>>BigInt(n))&1n);
+const seen=new Set(D.orders.flatMap(v=>v.rows));
+const idx=Array.from({length:64},(_,j)=>j);
+let which=2,input=3;
+const buttons=names.map((name,i)=>{
+ let v=document.createElement("button");
+ v.type="button";v.innerHTML="<small>第 "+(i+1)+" 代</small><span>"+name+"</span>";
+ v.addEventListener("click",()=>{which=i;show(true)});$("steps").append(v);return v;
+});
+const pins=Array.from("abcdef",(name,i)=>{
+ let v=document.createElement("button");v.type="button";
+ v.addEventListener("click",()=>{input^=32>>i;probe()});$("toggle").append(v);return v;
+});
+function readings(){
+ return [D.real[which],D.alt[which]].map(x=>x.output[1]);
+}
+function differences(){
+ let [a,b]=readings();return idx.filter(n=>val(a,n)!==val(b,n));
+}
+function panel(s,i){
+ const before=Object.entries(s.before.wires).map(([n,a])=>n+a).join(" · ")||"没有接线";
+ const time=s.actions.map(a=>a.slice(2).join(" + ")).filter(Boolean).join(" → ");
+ const a=document.createElement("article");
+ a.innerHTML="<div class='part'><b>"+(i===0?"实访轨迹":"替换后的轨迹")+"</b><small>"+(i===0?"第 "+s.slot+" 席":"程序反事实")+"</small></div>"+
+ "<div class='expr'>"+formulas[which][i]+"</div><dl><dt>入场接线</dt><dd><code>"+before+"</code></dd><dt>当次调整</dt><dd><code>"+time+"</code></dd><dt>两次回显</dt><dd><code>"+s.levels.join(" · ")+"</code></dd><dt>净得分</dt><dd>"+s.score+"</dd></dl>";
+ return a;
+}
+function probe(){
+ const [a,b]=readings(),x=val(a,input),y=val(b,input);
+ pins.forEach((v,i)=>{
+  let ch="abcdef"[i],z=bin(input)[i];
+  v.innerHTML="<span>"+ch+"</span><span class='digits'>"+z+"</span>";
+  v.setAttribute("aria-label","触点 "+ch+" 当前 "+z);
+  v.setAttribute("aria-pressed",String(z==="1"));
+ });
+ const used=D.orders[which].rows.includes(input)?"本批订单":seen.has(input)?"只在其他批次出现":"五批都没出现过";
+ $("mark").textContent=bin(input)+"　·　"+used+"　·　"+(x===y?"两边相同":"输出不同");
+ $("va").textContent=x;$("vb").textContent=y;
+}
+function show(auto){
+ buttons.forEach((btn,j)=>btn.setAttribute("aria-pressed",String(which===j)));
+ $("title").textContent=titles[which];
+ const a=D.real[which], b=D.alt[which], dif=differences();
+ $("lost").textContent="入场已缺 "+(a.before.missing||"无")+"　·　"+(a.cut?"之后移除 "+a.cut:a.fault?"之后反接 T":"反接仍在");
+ $("cases").replaceChildren(panel(a,0),panel(b,1));
+ $("why").textContent=notes[which];$("bridge").textContent=bridge[which];
+ if(auto&&dif.length&&!dif.includes(input))input=dif.find(n=>!seen.has(n))??dif[0];
+ $("next").disabled=!dif.length;
+ $("next").textContent=dif.length?"换一个有分歧的输入":"64 项都相同";
+ $("meta").textContent="终次函数共 "+dif.length+" / 64 项不同，未用于订单的输入中有 "+dif.filter(v=>!seen.has(v)).length+" / "+(64-seen.size)+" 项不同。";
+ probe();
+}
+$("next").addEventListener("click",()=>{
+ const dif=differences();if(dif.length){input=dif.find(i=>i>input)??dif[0];probe()}
+});
+show(true);
+</script></body></html>

@@ -35,4 +35,6 @@
 
 [E1、E2 独立复核](https://github.com/momayer718-a11y/agent-core/blob/d1322ea6f80bc885d8e83b39484aecd5d359d476/wake/fourth/ENGINEERING.md)逐项核对 352 份预算决策和 3,328 条程序轨迹。三轮合看能泄漏逐轮看不到的对应。
 
-[换行的逐批记录](rows/README.md)按登记顺序继续。[08 单位块追加登记](https://github.com/momayer718-a11y/agent-core/blob/$(git -C 主分支 rev-parse c89215be)/wake/lab08/fourth/unit/PLAN.md)另取 18 席，用三种任务价格检查有料以后的重建。总数 247 + 36 + 18，三份各判。
+[换行的逐批记录](rows/README.md)按登记顺序继续。[08 单位块追加登记](https://github.com/momayer718-a11y/agent-core/blob/c89215befeae8e2fb4ccdcbd8a84b17e4d303bec/wake/lab08/fourth/unit/PLAN.md)另取 18 席，用三种任务价格检查有料以后的重建。总数 247 + 36 + 18，三份各判。
+
+[359 离线交互回放](return.html)可下载后用浏览器打开。切换五代，拨动六个输入，同时看实访和程序替换的末次输出。另见[完整复算](RETURN.md)。上一版单位块登记链接未展开版本号，本版更正，登记与样本均未变化。
