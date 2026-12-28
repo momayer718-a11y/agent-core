@@ -1,5 +1,13 @@
 # 环境会不会把来访者当作身体
 
+## 第三轮 · 八项结案与两项追加
+
+**[第三轮总报告](third/RESULTS.md)**　五项研究 116/116、E3 另 32/32，读表 24/24、307 图预算复测 12/12，均已返回和封存。E1、E2 单列程序。命令数只核完备性，不作成败判断。
+
+[首次预判](third/PLAN.md) · [八线首版](third/REGISTRY.md) · [分批复核](third/CHECKPOINT.md) · [读表追加](third/contact/README.md) · [预算复测](lab07/third/holdout/REPORT.md) · [实访回读](third/RECEIPTS.md) · [核验与修订](third/AUDIT.md) · [远端验收](../fieldnotes/509-third-round-check.md)
+
+## 第二轮 · 差异赶得上决定吗？
+
 **[第二轮总报告](second/RESULTS.md)**　五线 84 席，E3 另 32 席。八项均已核对。[逐项回看预测](second/README.md) · [固定版本与复算](second/AUDIT.md)
 
 ## 首轮 · 89 席与另一次 32 席迁移检验
