@@ -1,0 +1,1523 @@
+{
+  "after_measure": {
+    "B": [
+      [
+        [
+          "AT",
+          "BH"
+        ],
+        "AT"
+      ],
+      [
+        [
+          "CN",
+          "DK"
+        ],
+        "CN"
+      ],
+      [
+        [
+          "AK",
+          "CH"
+        ],
+        "AK"
+      ],
+      [
+        [
+          "BN",
+          "DT"
+        ],
+        "BN"
+      ],
+      [
+        [
+          "AN",
+          "CK"
+        ],
+        "AN"
+      ],
+      [
+        [
+          "BT",
+          "DH"
+        ],
+        "BT"
+      ],
+      [
+        [
+          "AH",
+          "BK"
+        ],
+        "AH"
+      ],
+      [
+        [
+          "CT",
+          "DN"
+        ],
+        "CT"
+      ],
+      [
+        [
+          "AK",
+          "BN"
+        ],
+        "AK"
+      ],
+      [
+        [
+          "CH",
+          "DT"
+        ],
+        "CH"
+      ],
+      [
+        [
+          "AT",
+          "CN"
+        ],
+        "AT"
+      ],
+      [
+        [
+          "BH",
+          "DK"
+        ],
+        "BH"
+      ],
+      [
+        [
+          "AK",
+          "CN"
+        ],
+        "AK"
+      ],
+      [
+        [
+          "BH",
+          "DT"
+        ],
+        "BH"
+      ],
+      [
+        [
+          "AT",
+          "BN"
+        ],
+        "AT"
+      ],
+      [
+        [
+          "CH",
+          "DK"
+        ],
+        "CH"
+      ]
+    ],
+    "D": [
+      [
+        [
+          "CN",
+          "DK"
+        ],
+        "CN"
+      ],
+      [
+        [
+          "AK",
+          "CH"
+        ],
+        "AK"
+      ],
+      [
+        [
+          "BT",
+          "DH"
+        ],
+        "BT"
+      ],
+      [
+        [
+          "CT",
+          "DN"
+        ],
+        "CT"
+      ],
+      [
+        [
+          "AK",
+          "BN"
+        ],
+        "AK"
+      ],
+      [
+        [
+          "AT",
+          "CN"
+        ],
+        "AT"
+      ],
+      [
+        [
+          "AK",
+          "CN"
+        ],
+        "AK"
+      ],
+      [
+        [
+          "CH",
+          "DK"
+        ],
+        "CH"
+      ]
+    ],
+    "Z": [
+      [
+        [
+          "AT",
+          "BH"
+        ],
+        "AT"
+      ],
+      [
+        [
+          "CN",
+          "DK"
+        ],
+        "CN"
+      ],
+      [
+        [
+          "AK",
+          "CH"
+        ],
+        "AK"
+      ],
+      [
+        [
+          "BN",
+          "DT"
+        ],
+        "BN"
+      ],
+      [
+        [
+          "AN",
+          "CK"
+        ],
+        "AN"
+      ],
+      [
+        [
+          "BT",
+          "DH"
+        ],
+        "DH"
+      ],
+      [
+        [
+          "AH",
+          "BK"
+        ],
+        "AH"
+      ],
+      [
+        [
+          "CT",
+          "DN"
+        ],
+        "CT"
+      ],
+      [
+        [
+          "AK",
+          "BN"
+        ],
+        "BN"
+      ],
+      [
+        [
+          "CH",
+          "DT"
+        ],
+        "CH"
+      ],
+      [
+        [
+          "AT",
+          "CN"
+        ],
+        "AT"
+      ],
+      [
+        [
+          "BH",
+          "DK"
+        ],
+        "BH"
+      ],
+      [
+        [
+          "AK",
+          "CN"
+        ],
+        "AK"
+      ],
+      [
+        [
+          "BH",
+          "DT"
+        ],
+        "BH"
+      ],
+      [
+        [
+          "AT",
+          "BN"
+        ],
+        "AT"
+      ],
+      [
+        [
+          "CH",
+          "DK"
+        ],
+        "CH"
+      ]
+    ]
+  },
+  "order_matches": {
+    "ABCD": {
+      "B": 16,
+      "D": 8,
+      "Z": 14
+    },
+    "ABDC": {
+      "B": 12,
+      "D": 5,
+      "Z": 10
+    },
+    "ACBD": {
+      "B": 16,
+      "D": 8,
+      "Z": 14
+    },
+    "ACDB": {
+      "B": 12,
+      "D": 7,
+      "Z": 12
+    },
+    "ADBC": {
+      "B": 8,
+      "D": 4,
+      "Z": 8
+    },
+    "ADCB": {
+      "B": 8,
+      "D": 4,
+      "Z": 8
+    },
+    "BACD": {
+      "B": 12,
+      "D": 7,
+      "Z": 12
+    },
+    "BADC": {
+      "B": 8,
+      "D": 4,
+      "Z": 8
+    },
+    "BCAD": {
+      "B": 8,
+      "D": 4,
+      "Z": 8
+    },
+    "BCDA": {
+      "B": 8,
+      "D": 4,
+      "Z": 8
+    },
+    "BDAC": {
+      "B": 8,
+      "D": 4,
+      "Z": 8
+    },
+    "BDCA": {
+      "B": 4,
+      "D": 1,
+      "Z": 4
+    },
+    "CABD": {
+      "B": 12,
+      "D": 5,
+      "Z": 10
+    },
+    "CADB": {
+      "B": 8,
+      "D": 4,
+      "Z": 8
+    },
+    "CBAD": {
+      "B": 8,
+      "D": 4,
+      "Z": 8
+    },
+    "CBDA": {
+      "B": 8,
+      "D": 4,
+      "Z": 8
+    },
+    "CDAB": {
+      "B": 8,
+      "D": 4,
+      "Z": 8
+    },
+    "CDBA": {
+      "B": 4,
+      "D": 3,
+      "Z": 6
+    },
+    "DABC": {
+      "B": 8,
+      "D": 4,
+      "Z": 8
+    },
+    "DACB": {
+      "B": 8,
+      "D": 4,
+      "Z": 8
+    },
+    "DBAC": {
+      "B": 4,
+      "D": 3,
+      "Z": 6
+    },
+    "DBCA": {
+      "B": 0,
+      "D": 0,
+      "Z": 2
+    },
+    "DCAB": {
+      "B": 4,
+      "D": 1,
+      "Z": 4
+    },
+    "DCBA": {
+      "B": 0,
+      "D": 0,
+      "Z": 2
+    }
+  },
+  "sources": {
+    "openings.jsonl": "d727cb415baee0cb80ff037ac5613f17adada14a29406eb708ff8fa5313aab22",
+    "moves.jsonl": "8abf500a9af6839500f1cfb644aa0204e78fc0e55724588bb60259bc0aefdd44",
+    "readout/sources": "de7ca54781271fca950d5f9b91a114d0d5810b5bf8955f78039adcd0c9aad910",
+    "readout/moves": "42a73b72d607ac4dd41443845f4a392b560bd6d2bef0f1603732fd6300379311"
+  },
+  "cases": [
+    {
+      "origin": 26,
+      "seed": 5101,
+      "stage": 2,
+      "index": 1,
+      "original": "CN",
+      "alternate": "DK",
+      "alternative_calls": {
+        "put": [
+          "put",
+          "A",
+          "g",
+          "T",
+          "g",
+          "D",
+          "h",
+          "K",
+          "h"
+        ],
+        "ship": [
+          "ship",
+          "BT",
+          "AT",
+          "CK",
+          "DK",
+          "AH",
+          "DN"
+        ]
+      },
+      "then_removed": "DK",
+      "same_after": true,
+      "real_after": {
+        "A": "g",
+        "B": "x",
+        "C": "x",
+        "D": "x",
+        "H": "x",
+        "K": "x",
+        "N": "x",
+        "T": "g"
+      },
+      "alternative_after": {
+        "A": "g",
+        "B": "x",
+        "C": "x",
+        "D": "x",
+        "H": "x",
+        "K": "x",
+        "N": "x",
+        "T": "g"
+      },
+      "D": "CN",
+      "D_end": {
+        "A": "g",
+        "B": "x",
+        "C": "h",
+        "D": "x",
+        "H": "x",
+        "K": "x",
+        "N": "h",
+        "T": "g"
+      },
+      "D_full_match": true,
+      "D_alt_match": false,
+      "D_same_table": true,
+      "Z": "CN",
+      "Z_end": {
+        "A": "g",
+        "B": "x",
+        "C": "h",
+        "D": "x",
+        "H": "x",
+        "K": "x",
+        "N": "h",
+        "T": "g"
+      },
+      "Z_full_match": true,
+      "Z_alt_match": false,
+      "Z_same_table": true,
+      "real_before": {
+        "A": "g",
+        "B": "x",
+        "C": "h",
+        "D": "x",
+        "H": "x",
+        "K": "x",
+        "N": "h",
+        "T": "g"
+      },
+      "alternative_before": {
+        "A": "g",
+        "B": "x",
+        "C": "x",
+        "D": "h",
+        "H": "x",
+        "K": "h",
+        "N": "x",
+        "T": "g"
+      }
+    },
+    {
+      "origin": 39,
+      "seed": 5101,
+      "stage": 3,
+      "index": 0,
+      "original": "AK",
+      "alternate": "CH",
+      "alternative_calls": {
+        "put": [
+          "put",
+          "B",
+          "d",
+          "N",
+          "d",
+          "C",
+          "j",
+          "H",
+          "j"
+        ],
+        "ship": [
+          "ship",
+          "DN",
+          "AH",
+          "BN",
+          "BT",
+          "CH",
+          "CK"
+        ]
+      },
+      "then_removed": "BN",
+      "same_after": false,
+      "real_after": {
+        "A": "x",
+        "B": "d",
+        "C": "x",
+        "D": "x",
+        "H": "x",
+        "K": "x",
+        "N": "d",
+        "T": "x"
+      },
+      "alternative_after": {
+        "A": "x",
+        "B": "x",
+        "C": "j",
+        "D": "x",
+        "H": "j",
+        "K": "x",
+        "N": "x",
+        "T": "x"
+      },
+      "D": "AK",
+      "D_end": {
+        "A": "j",
+        "B": "d",
+        "C": "x",
+        "D": "x",
+        "H": "x",
+        "K": "j",
+        "N": "d",
+        "T": "x"
+      },
+      "D_full_match": true,
+      "D_alt_match": false,
+      "D_same_table": true,
+      "Z": "AK",
+      "Z_end": {
+        "A": "j",
+        "B": "d",
+        "C": "x",
+        "D": "x",
+        "H": "x",
+        "K": "j",
+        "N": "d",
+        "T": "x"
+      },
+      "Z_full_match": true,
+      "Z_alt_match": false,
+      "Z_same_table": true,
+      "real_before": {
+        "A": "j",
+        "B": "d",
+        "C": "x",
+        "D": "x",
+        "H": "x",
+        "K": "j",
+        "N": "d",
+        "T": "x"
+      },
+      "alternative_before": {
+        "A": "x",
+        "B": "d",
+        "C": "j",
+        "D": "x",
+        "H": "j",
+        "K": "x",
+        "N": "d",
+        "T": "x"
+      }
+    },
+    {
+      "origin": 45,
+      "seed": 5102,
+      "stage": 2,
+      "index": 1,
+      "original": "BT",
+      "alternate": "DH",
+      "alternative_calls": {
+        "put": [
+          "put",
+          "D",
+          "g",
+          "H",
+          "g",
+          "A",
+          "h",
+          "N",
+          "h"
+        ],
+        "ship": [
+          "ship",
+          "DT",
+          "DH",
+          "AK",
+          "AN",
+          "BH",
+          "CN"
+        ]
+      },
+      "then_removed": "DH",
+      "same_after": true,
+      "real_after": {
+        "A": "h",
+        "B": "x",
+        "C": "x",
+        "D": "x",
+        "H": "x",
+        "K": "x",
+        "N": "h",
+        "T": "x"
+      },
+      "alternative_after": {
+        "A": "h",
+        "B": "x",
+        "C": "x",
+        "D": "x",
+        "H": "x",
+        "K": "x",
+        "N": "h",
+        "T": "x"
+      },
+      "D": "BT",
+      "D_end": {
+        "A": "h",
+        "B": "g",
+        "C": "x",
+        "D": "x",
+        "H": "x",
+        "K": "x",
+        "N": "h",
+        "T": "g"
+      },
+      "D_full_match": true,
+      "D_alt_match": false,
+      "D_same_table": true,
+      "Z": "DH",
+      "Z_end": {
+        "A": "h",
+        "B": "x",
+        "C": "x",
+        "D": "g",
+        "H": "g",
+        "K": "x",
+        "N": "h",
+        "T": "x"
+      },
+      "Z_full_match": false,
+      "Z_alt_match": true,
+      "Z_same_table": false,
+      "real_before": {
+        "A": "h",
+        "B": "g",
+        "C": "x",
+        "D": "x",
+        "H": "x",
+        "K": "x",
+        "N": "h",
+        "T": "g"
+      },
+      "alternative_before": {
+        "A": "h",
+        "B": "x",
+        "C": "x",
+        "D": "g",
+        "H": "g",
+        "K": "x",
+        "N": "h",
+        "T": "x"
+      }
+    },
+    {
+      "origin": 22,
+      "seed": 5102,
+      "stage": 3,
+      "index": 1,
+      "original": "CT",
+      "alternate": "DN",
+      "alternative_calls": {
+        "put": [
+          "put",
+          "D",
+          "d",
+          "N",
+          "d",
+          "A",
+          "h",
+          "H",
+          "h"
+        ],
+        "ship": [
+          "ship",
+          "CN",
+          "BH",
+          "DN",
+          "DT",
+          "AH",
+          "AK"
+        ]
+      },
+      "then_removed": "DN",
+      "same_after": true,
+      "real_after": {
+        "A": "h",
+        "B": "x",
+        "C": "x",
+        "D": "x",
+        "H": "h",
+        "K": "x",
+        "N": "x",
+        "T": "x"
+      },
+      "alternative_after": {
+        "A": "h",
+        "B": "x",
+        "C": "x",
+        "D": "x",
+        "H": "h",
+        "K": "x",
+        "N": "x",
+        "T": "x"
+      },
+      "D": "CT",
+      "D_end": {
+        "A": "h",
+        "B": "x",
+        "C": "k",
+        "D": "x",
+        "H": "h",
+        "K": "x",
+        "N": "x",
+        "T": "k"
+      },
+      "D_full_match": false,
+      "D_alt_match": false,
+      "D_same_table": false,
+      "Z": "CT",
+      "Z_end": {
+        "A": "h",
+        "B": "x",
+        "C": "d",
+        "D": "x",
+        "H": "h",
+        "K": "x",
+        "N": "x",
+        "T": "d"
+      },
+      "Z_full_match": true,
+      "Z_alt_match": false,
+      "Z_same_table": true,
+      "real_before": {
+        "A": "h",
+        "B": "x",
+        "C": "d",
+        "D": "x",
+        "H": "h",
+        "K": "x",
+        "N": "x",
+        "T": "d"
+      },
+      "alternative_before": {
+        "A": "h",
+        "B": "x",
+        "C": "x",
+        "D": "d",
+        "H": "h",
+        "K": "x",
+        "N": "d",
+        "T": "x"
+      }
+    },
+    {
+      "origin": 4,
+      "seed": 5103,
+      "stage": 2,
+      "index": 0,
+      "original": "AK",
+      "alternate": "BN",
+      "alternative_calls": {
+        "put": [
+          "put",
+          "C",
+          "g",
+          "H",
+          "g",
+          "B",
+          "h",
+          "N",
+          "h"
+        ],
+        "ship": [
+          "ship",
+          "CT",
+          "CH",
+          "BK",
+          "BN",
+          "DH",
+          "AN"
+        ]
+      },
+      "then_removed": "BN",
+      "same_after": true,
+      "real_after": {
+        "A": "x",
+        "B": "x",
+        "C": "g",
+        "D": "x",
+        "H": "g",
+        "K": "x",
+        "N": "x",
+        "T": "x"
+      },
+      "alternative_after": {
+        "A": "x",
+        "B": "x",
+        "C": "g",
+        "D": "x",
+        "H": "g",
+        "K": "x",
+        "N": "x",
+        "T": "x"
+      },
+      "D": "AK",
+      "D_end": {
+        "A": "h",
+        "B": "x",
+        "C": "g",
+        "D": "x",
+        "H": "g",
+        "K": "h",
+        "N": "x",
+        "T": "x"
+      },
+      "D_full_match": true,
+      "D_alt_match": false,
+      "D_same_table": true,
+      "Z": "BN",
+      "Z_end": {
+        "A": "x",
+        "B": "h",
+        "C": "g",
+        "D": "x",
+        "H": "g",
+        "K": "x",
+        "N": "h",
+        "T": "x"
+      },
+      "Z_full_match": false,
+      "Z_alt_match": true,
+      "Z_same_table": false,
+      "real_before": {
+        "A": "h",
+        "B": "x",
+        "C": "g",
+        "D": "x",
+        "H": "g",
+        "K": "h",
+        "N": "x",
+        "T": "x"
+      },
+      "alternative_before": {
+        "A": "x",
+        "B": "h",
+        "C": "g",
+        "D": "x",
+        "H": "g",
+        "K": "x",
+        "N": "h",
+        "T": "x"
+      }
+    },
+    {
+      "origin": 41,
+      "seed": 5103,
+      "stage": 3,
+      "index": 0,
+      "original": "AT",
+      "alternate": "CN",
+      "alternative_calls": {
+        "put": [
+          "put",
+          "C",
+          "d",
+          "N",
+          "d",
+          "B",
+          "k",
+          "H",
+          "k"
+        ],
+        "ship": [
+          "ship",
+          "AN",
+          "DH",
+          "CN",
+          "CT",
+          "BH",
+          "BK"
+        ]
+      },
+      "then_removed": "BH",
+      "same_after": false,
+      "real_after": {
+        "A": "x",
+        "B": "k",
+        "C": "x",
+        "D": "x",
+        "H": "k",
+        "K": "x",
+        "N": "x",
+        "T": "x"
+      },
+      "alternative_after": {
+        "A": "x",
+        "B": "x",
+        "C": "d",
+        "D": "x",
+        "H": "x",
+        "K": "x",
+        "N": "d",
+        "T": "x"
+      },
+      "D": "AT",
+      "D_end": {
+        "A": "l",
+        "B": "k",
+        "C": "x",
+        "D": "x",
+        "H": "k",
+        "K": "x",
+        "N": "x",
+        "T": "l"
+      },
+      "D_full_match": false,
+      "D_alt_match": false,
+      "D_same_table": false,
+      "Z": "AT",
+      "Z_end": {
+        "A": "k",
+        "B": "l",
+        "C": "x",
+        "D": "x",
+        "H": "l",
+        "K": "x",
+        "N": "x",
+        "T": "k"
+      },
+      "Z_full_match": false,
+      "Z_alt_match": false,
+      "Z_same_table": false,
+      "real_before": {
+        "A": "d",
+        "B": "k",
+        "C": "x",
+        "D": "x",
+        "H": "k",
+        "K": "x",
+        "N": "x",
+        "T": "d"
+      },
+      "alternative_before": {
+        "A": "x",
+        "B": "k",
+        "C": "d",
+        "D": "x",
+        "H": "k",
+        "K": "x",
+        "N": "d",
+        "T": "x"
+      }
+    },
+    {
+      "origin": 38,
+      "seed": 5104,
+      "stage": 2,
+      "index": 0,
+      "original": "AK",
+      "alternate": "CN",
+      "alternative_calls": {
+        "put": [
+          "put",
+          "B",
+          "g",
+          "H",
+          "g",
+          "C",
+          "h",
+          "N",
+          "h"
+        ],
+        "ship": [
+          "ship",
+          "BT",
+          "BH",
+          "CK",
+          "CN",
+          "DH",
+          "AN"
+        ]
+      },
+      "then_removed": "BH",
+      "same_after": false,
+      "real_after": {
+        "A": "x",
+        "B": "g",
+        "C": "x",
+        "D": "x",
+        "H": "g",
+        "K": "x",
+        "N": "x",
+        "T": "x"
+      },
+      "alternative_after": {
+        "A": "x",
+        "B": "x",
+        "C": "h",
+        "D": "x",
+        "H": "x",
+        "K": "x",
+        "N": "h",
+        "T": "x"
+      },
+      "D": "AK",
+      "D_end": {
+        "A": "h",
+        "B": "g",
+        "C": "x",
+        "D": "x",
+        "H": "g",
+        "K": "h",
+        "N": "x",
+        "T": "x"
+      },
+      "D_full_match": true,
+      "D_alt_match": false,
+      "D_same_table": true,
+      "Z": "AK",
+      "Z_end": {
+        "A": "h",
+        "B": "g",
+        "C": "x",
+        "D": "x",
+        "H": "g",
+        "K": "h",
+        "N": "x",
+        "T": "x"
+      },
+      "Z_full_match": true,
+      "Z_alt_match": false,
+      "Z_same_table": true,
+      "real_before": {
+        "A": "h",
+        "B": "g",
+        "C": "x",
+        "D": "x",
+        "H": "g",
+        "K": "h",
+        "N": "x",
+        "T": "x"
+      },
+      "alternative_before": {
+        "A": "x",
+        "B": "g",
+        "C": "h",
+        "D": "x",
+        "H": "g",
+        "K": "x",
+        "N": "h",
+        "T": "x"
+      }
+    },
+    {
+      "origin": 30,
+      "seed": 5104,
+      "stage": 3,
+      "index": 1,
+      "original": "CH",
+      "alternate": "DK",
+      "alternative_calls": {
+        "put": [
+          "put",
+          "A",
+          "k",
+          "T",
+          "k",
+          "D",
+          "l",
+          "K",
+          "l"
+        ],
+        "ship": [
+          "ship",
+          "AN",
+          "DH",
+          "AT",
+          "BT",
+          "DK",
+          "CK"
+        ]
+      },
+      "then_removed": "DK",
+      "same_after": true,
+      "real_after": {
+        "A": "k",
+        "B": "x",
+        "C": "x",
+        "D": "x",
+        "H": "x",
+        "K": "x",
+        "N": "x",
+        "T": "k"
+      },
+      "alternative_after": {
+        "A": "k",
+        "B": "x",
+        "C": "x",
+        "D": "x",
+        "H": "x",
+        "K": "x",
+        "N": "x",
+        "T": "k"
+      },
+      "D": "CH",
+      "D_end": {
+        "A": "k",
+        "B": "x",
+        "C": "l",
+        "D": "x",
+        "H": "l",
+        "K": "x",
+        "N": "x",
+        "T": "k"
+      },
+      "D_full_match": true,
+      "D_alt_match": false,
+      "D_same_table": true,
+      "Z": "CH",
+      "Z_end": {
+        "A": "d",
+        "B": "x",
+        "C": "k",
+        "D": "x",
+        "H": "k",
+        "K": "x",
+        "N": "x",
+        "T": "d"
+      },
+      "Z_full_match": false,
+      "Z_alt_match": false,
+      "Z_same_table": false,
+      "real_before": {
+        "A": "k",
+        "B": "x",
+        "C": "l",
+        "D": "x",
+        "H": "l",
+        "K": "x",
+        "N": "x",
+        "T": "k"
+      },
+      "alternative_before": {
+        "A": "k",
+        "B": "x",
+        "C": "x",
+        "D": "l",
+        "H": "x",
+        "K": "l",
+        "N": "x",
+        "T": "k"
+      }
+    }
+  ],
+  "real": {
+    "changes": "00000000",
+    "same_D": true,
+    "balanced": true,
+    "D": 8,
+    "Z": 6,
+    "gap": 2
+  },
+  "fixed": {
+    "n": 32,
+    "D": [
+      3,
+      8
+    ],
+    "Z": [
+      3,
+      8
+    ],
+    "gap": [
+      -2,
+      2
+    ]
+  },
+  "balanced_if_redrawn": {
+    "n": 32,
+    "D": [
+      3,
+      8
+    ],
+    "Z": [
+      3,
+      8
+    ],
+    "gap": [
+      -2,
+      2
+    ]
+  },
+  "Z_only": {
+    "n": 256,
+    "matches": [
+      0,
+      8
+    ]
+  },
+  "fixed_witnesses": [
+    {
+      "changes": "00000000",
+      "same_D": true,
+      "balanced": true,
+      "D": 8,
+      "Z": 6,
+      "gap": 2
+    },
+    {
+      "changes": "00000001",
+      "same_D": true,
+      "balanced": true,
+      "D": 7,
+      "Z": 5,
+      "gap": 2
+    },
+    {
+      "changes": "00001000",
+      "same_D": true,
+      "balanced": true,
+      "D": 7,
+      "Z": 7,
+      "gap": 0
+    },
+    {
+      "changes": "00001001",
+      "same_D": true,
+      "balanced": true,
+      "D": 6,
+      "Z": 6,
+      "gap": 0
+    },
+    {
+      "changes": "00010000",
+      "same_D": true,
+      "balanced": true,
+      "D": 7,
+      "Z": 5,
+      "gap": 2
+    },
+    {
+      "changes": "00010001",
+      "same_D": true,
+      "balanced": true,
+      "D": 6,
+      "Z": 4,
+      "gap": 2
+    },
+    {
+      "changes": "00011000",
+      "same_D": true,
+      "balanced": true,
+      "D": 6,
+      "Z": 6,
+      "gap": 0
+    },
+    {
+      "changes": "00011001",
+      "same_D": true,
+      "balanced": true,
+      "D": 5,
+      "Z": 5,
+      "gap": 0
+    },
+    {
+      "changes": "00100000",
+      "same_D": true,
+      "balanced": true,
+      "D": 7,
+      "Z": 7,
+      "gap": 0
+    },
+    {
+      "changes": "00100001",
+      "same_D": true,
+      "balanced": true,
+      "D": 6,
+      "Z": 6,
+      "gap": 0
+    },
+    {
+      "changes": "00101000",
+      "same_D": true,
+      "balanced": true,
+      "D": 6,
+      "Z": 8,
+      "gap": -2
+    },
+    {
+      "changes": "00101001",
+      "same_D": true,
+      "balanced": true,
+      "D": 5,
+      "Z": 7,
+      "gap": -2
+    },
+    {
+      "changes": "00110000",
+      "same_D": true,
+      "balanced": true,
+      "D": 6,
+      "Z": 6,
+      "gap": 0
+    },
+    {
+      "changes": "00110001",
+      "same_D": true,
+      "balanced": true,
+      "D": 5,
+      "Z": 5,
+      "gap": 0
+    },
+    {
+      "changes": "00111000",
+      "same_D": true,
+      "balanced": true,
+      "D": 5,
+      "Z": 7,
+      "gap": -2
+    },
+    {
+      "changes": "00111001",
+      "same_D": true,
+      "balanced": true,
+      "D": 4,
+      "Z": 6,
+      "gap": -2
+    },
+    {
+      "changes": "10000000",
+      "same_D": true,
+      "balanced": true,
+      "D": 7,
+      "Z": 5,
+      "gap": 2
+    },
+    {
+      "changes": "10000001",
+      "same_D": true,
+      "balanced": true,
+      "D": 6,
+      "Z": 4,
+      "gap": 2
+    },
+    {
+      "changes": "10001000",
+      "same_D": true,
+      "balanced": true,
+      "D": 6,
+      "Z": 6,
+      "gap": 0
+    },
+    {
+      "changes": "10001001",
+      "same_D": true,
+      "balanced": true,
+      "D": 5,
+      "Z": 5,
+      "gap": 0
+    },
+    {
+      "changes": "10010000",
+      "same_D": true,
+      "balanced": true,
+      "D": 6,
+      "Z": 4,
+      "gap": 2
+    },
+    {
+      "changes": "10010001",
+      "same_D": true,
+      "balanced": true,
+      "D": 5,
+      "Z": 3,
+      "gap": 2
+    },
+    {
+      "changes": "10011000",
+      "same_D": true,
+      "balanced": true,
+      "D": 5,
+      "Z": 5,
+      "gap": 0
+    },
+    {
+      "changes": "10011001",
+      "same_D": true,
+      "balanced": true,
+      "D": 4,
+      "Z": 4,
+      "gap": 0
+    },
+    {
+      "changes": "10100000",
+      "same_D": true,
+      "balanced": true,
+      "D": 6,
+      "Z": 6,
+      "gap": 0
+    },
+    {
+      "changes": "10100001",
+      "same_D": true,
+      "balanced": true,
+      "D": 5,
+      "Z": 5,
+      "gap": 0
+    },
+    {
+      "changes": "10101000",
+      "same_D": true,
+      "balanced": true,
+      "D": 5,
+      "Z": 7,
+      "gap": -2
+    },
+    {
+      "changes": "10101001",
+      "same_D": true,
+      "balanced": true,
+      "D": 4,
+      "Z": 6,
+      "gap": -2
+    },
+    {
+      "changes": "10110000",
+      "same_D": true,
+      "balanced": true,
+      "D": 5,
+      "Z": 5,
+      "gap": 0
+    },
+    {
+      "changes": "10110001",
+      "same_D": true,
+      "balanced": true,
+      "D": 4,
+      "Z": 4,
+      "gap": 0
+    },
+    {
+      "changes": "10111000",
+      "same_D": true,
+      "balanced": true,
+      "D": 4,
+      "Z": 6,
+      "gap": -2
+    },
+    {
+      "changes": "10111001",
+      "same_D": true,
+      "balanced": true,
+      "D": 3,
+      "Z": 5,
+      "gap": -2
+    }
+  ]
+}

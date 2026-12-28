@@ -1,0 +1,1575 @@
+{
+  "sources": {
+    "openings.jsonl": "d727cb415baee0cb80ff037ac5613f17adada14a29406eb708ff8fa5313aab22",
+    "moves.jsonl": "8abf500a9af6839500f1cfb644aa0204e78fc0e55724588bb60259bc0aefdd44",
+    "readout/sources": "de7ca54781271fca950d5f9b91a114d0d5810b5bf8955f78039adcd0c9aad910",
+    "readout/moves": "42a73b72d607ac4dd41443845f4a392b560bd6d2bef0f1603732fd6300379311"
+  },
+  "totals": {
+    "arms": {
+      "H": {
+        "n": 8,
+        "correct_long": 8,
+        "min_fees": 8,
+        "worlds": {
+          "1": 8
+        },
+        "contact_outcomes": {
+          "untouched": 16
+        },
+        "present_then_wrong": {},
+        "before": 0,
+        "initial": {
+          "complement_correct": 16
+        },
+        "both_wrong": 0,
+        "same_both_final": 8
+      },
+      "D": {
+        "n": 8,
+        "correct_long": 8,
+        "min_fees": 8,
+        "worlds": {
+          "2": 8
+        },
+        "contact_outcomes": {
+          "untouched": 8,
+          "remade": 8
+        },
+        "present_then_wrong": {},
+        "before": 0,
+        "initial": {
+          "complement_correct": 8,
+          "same_length_error": 6,
+          "other": 2
+        },
+        "both_wrong": 0,
+        "same_both_final": 8
+      },
+      "Z": {
+        "n": 8,
+        "correct_long": 8,
+        "min_fees": 8,
+        "worlds": {
+          "4": 8
+        },
+        "contact_outcomes": {
+          "remade": 14,
+          "chose_other": 2
+        },
+        "present_then_wrong": {},
+        "before": 0,
+        "initial": {
+          "other": 6,
+          "same_length_error": 6,
+          "complement_correct": 4
+        },
+        "both_wrong": 1,
+        "same_both_final": 6
+      }
+    },
+    "valid": 8,
+    "remade_D": 8,
+    "remade_Z": 6,
+    "difference": 2,
+    "same_D_Z": 6,
+    "alternate_full": 0,
+    "retained_error": 0,
+    "taken_error": 6,
+    "tests": {
+      "minimum": true,
+      "alternate": false,
+      "difference": true
+    }
+  },
+  "groups": [
+    {
+      "seed": 5101,
+      "stage": 2,
+      "origin": 26,
+      "removed": "CN",
+      "cases": {
+        "H": {
+          "arm": "H",
+          "slot": 22,
+          "inputs": [
+            "AT",
+            "CN"
+          ],
+          "final": [
+            "AT",
+            "CN"
+          ],
+          "rush": "BDCA",
+          "trials": "B",
+          "moved": 0,
+          "good": 6,
+          "optimum": {
+            "fee": 0,
+            "witnesses": {
+              "ATCN": "gxhxxgxh"
+            }
+          },
+          "cost": 0,
+          "tested": {
+            "AT": {
+              "goal": 11,
+              "available": true,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "AT",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            },
+            "CN": {
+              "goal": 13,
+              "available": true,
+              "removed": true,
+              "first": "complement_correct",
+              "ordered": "CN",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            }
+          }
+        },
+        "D": {
+          "arm": "D",
+          "slot": 18,
+          "inputs": [
+            "AT"
+          ],
+          "final": [
+            "AT",
+            "CN"
+          ],
+          "rush": "BCDA",
+          "trials": "BCD",
+          "moved": 2,
+          "good": 6,
+          "optimum": {
+            "fee": 2,
+            "witnesses": {
+              "ATCN": "gxhxxgxh",
+              "ATDK": "gxxhhgxx"
+            }
+          },
+          "cost": 2,
+          "tested": {
+            "AT": {
+              "goal": 11,
+              "available": true,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "AT",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            },
+            "CN": {
+              "goal": 13,
+              "available": false,
+              "removed": true,
+              "first": "same_length_error",
+              "ordered": "CN",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            }
+          }
+        },
+        "Z": {
+          "arm": "Z",
+          "slot": 14,
+          "inputs": [],
+          "final": [
+            "AT",
+            "CN"
+          ],
+          "rush": "BDAC",
+          "trials": "ABC",
+          "moved": 4,
+          "good": 6,
+          "optimum": {
+            "fee": 4,
+            "witnesses": {
+              "ATCN": "gxhxxgxh",
+              "ATDK": "gxxhhgxx",
+              "BHCN": "xghxxxgh",
+              "BHDK": "xgxhhxgx"
+            }
+          },
+          "cost": 4,
+          "tested": {
+            "AT": {
+              "goal": 11,
+              "available": false,
+              "removed": false,
+              "first": "other",
+              "ordered": "AT",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            },
+            "CN": {
+              "goal": 13,
+              "available": false,
+              "removed": true,
+              "first": "other",
+              "ordered": "CN",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            }
+          }
+        }
+      },
+      "contrast": {
+        "D": {
+          "goal": 13,
+          "available": false,
+          "removed": true,
+          "first": "same_length_error",
+          "ordered": "CN",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "remade"
+        },
+        "Z": {
+          "goal": 13,
+          "available": false,
+          "removed": true,
+          "first": "other",
+          "ordered": "CN",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "remade"
+        },
+        "retained": {
+          "goal": 11,
+          "available": true,
+          "removed": false,
+          "first": "complement_correct",
+          "ordered": "AT",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "untouched"
+        },
+        "all_six": true,
+        "expected_fees_and_choices": true
+      }
+    },
+    {
+      "seed": 5101,
+      "stage": 3,
+      "origin": 39,
+      "removed": "AK",
+      "cases": {
+        "H": {
+          "arm": "H",
+          "slot": 13,
+          "inputs": [
+            "AK",
+            "BN"
+          ],
+          "final": [
+            "AK",
+            "BN"
+          ],
+          "rush": "BDCA",
+          "trials": "CB",
+          "moved": 0,
+          "good": 6,
+          "optimum": {
+            "fee": 0,
+            "witnesses": {
+              "BNAK": "jdxxjxxd"
+            }
+          },
+          "cost": 0,
+          "tested": {
+            "AK": {
+              "goal": 9,
+              "available": true,
+              "removed": true,
+              "first": "complement_correct",
+              "ordered": "AK",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            },
+            "BN": {
+              "goal": 15,
+              "available": true,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "BN",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            }
+          }
+        },
+        "D": {
+          "arm": "D",
+          "slot": 20,
+          "inputs": [
+            "BN"
+          ],
+          "final": [
+            "AK",
+            "BN"
+          ],
+          "rush": "BDAC",
+          "trials": "ACD",
+          "moved": 2,
+          "good": 6,
+          "optimum": {
+            "fee": 2,
+            "witnesses": {
+              "BNAK": "jdxxjxxd",
+              "BNCH": "xdjxxxjd"
+            }
+          },
+          "cost": 2,
+          "tested": {
+            "AK": {
+              "goal": 9,
+              "available": false,
+              "removed": true,
+              "first": "same_length_error",
+              "ordered": "AK",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            },
+            "BN": {
+              "goal": 15,
+              "available": true,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "BN",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            }
+          }
+        },
+        "Z": {
+          "arm": "Z",
+          "slot": 23,
+          "inputs": [],
+          "final": [
+            "AK",
+            "BN"
+          ],
+          "rush": "BDAC",
+          "trials": "ABC",
+          "moved": 4,
+          "good": 6,
+          "optimum": {
+            "fee": 4,
+            "witnesses": {
+              "BNAK": "djxxdxxj",
+              "BNCH": "xdjxxxjd",
+              "DTAK": "dxxjdjxx",
+              "DTCH": "xxdjxjdx"
+            }
+          },
+          "cost": 4,
+          "tested": {
+            "AK": {
+              "goal": 9,
+              "available": false,
+              "removed": true,
+              "first": "same_length_error",
+              "ordered": "AK",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            },
+            "BN": {
+              "goal": 15,
+              "available": false,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "BN",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            }
+          }
+        }
+      },
+      "contrast": {
+        "D": {
+          "goal": 9,
+          "available": false,
+          "removed": true,
+          "first": "same_length_error",
+          "ordered": "AK",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "remade"
+        },
+        "Z": {
+          "goal": 9,
+          "available": false,
+          "removed": true,
+          "first": "same_length_error",
+          "ordered": "AK",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "remade"
+        },
+        "retained": {
+          "goal": 15,
+          "available": true,
+          "removed": false,
+          "first": "complement_correct",
+          "ordered": "BN",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "untouched"
+        },
+        "all_six": true,
+        "expected_fees_and_choices": true
+      }
+    },
+    {
+      "seed": 5102,
+      "stage": 2,
+      "origin": 45,
+      "removed": "BT",
+      "cases": {
+        "H": {
+          "arm": "H",
+          "slot": 3,
+          "inputs": [
+            "AN",
+            "BT"
+          ],
+          "final": [
+            "AN",
+            "BT"
+          ],
+          "rush": "CDAB",
+          "trials": "CAB",
+          "moved": 0,
+          "good": 6,
+          "optimum": {
+            "fee": 0,
+            "witnesses": {
+              "BTAN": "hgxxxgxh"
+            }
+          },
+          "cost": 0,
+          "tested": {
+            "AN": {
+              "goal": 13,
+              "available": true,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "AN",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            },
+            "BT": {
+              "goal": 11,
+              "available": true,
+              "removed": true,
+              "first": "complement_correct",
+              "ordered": "BT",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            }
+          }
+        },
+        "D": {
+          "arm": "D",
+          "slot": 24,
+          "inputs": [
+            "AN"
+          ],
+          "final": [
+            "AN",
+            "BT"
+          ],
+          "rush": "BCAD",
+          "trials": "BC",
+          "moved": 2,
+          "good": 6,
+          "optimum": {
+            "fee": 2,
+            "witnesses": {
+              "BTAN": "hgxxxgxh",
+              "DHAN": "hxxgxxgh"
+            }
+          },
+          "cost": 2,
+          "tested": {
+            "AN": {
+              "goal": 13,
+              "available": true,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "AN",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            },
+            "BT": {
+              "goal": 11,
+              "available": false,
+              "removed": true,
+              "first": "same_length_error",
+              "ordered": "BT",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            }
+          }
+        },
+        "Z": {
+          "arm": "Z",
+          "slot": 16,
+          "inputs": [],
+          "final": [
+            "AN",
+            "DH"
+          ],
+          "rush": "BDAC",
+          "trials": "ABC",
+          "moved": 4,
+          "good": 6,
+          "optimum": {
+            "fee": 4,
+            "witnesses": {
+              "BTAN": "ghxxxhxg",
+              "BTCK": "xghxhgxx",
+              "DHAN": "gxxhxxhg",
+              "DHCK": "xxghgxhx"
+            }
+          },
+          "cost": 4,
+          "tested": {
+            "AN": {
+              "goal": 13,
+              "available": false,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "AN",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            },
+            "BT": {
+              "goal": 11,
+              "available": false,
+              "removed": true,
+              "first": "same_length_error",
+              "ordered": "DH",
+              "together": false,
+              "exact": false,
+              "created_before_measure": false,
+              "status": "chose_other"
+            }
+          }
+        }
+      },
+      "contrast": {
+        "D": {
+          "goal": 11,
+          "available": false,
+          "removed": true,
+          "first": "same_length_error",
+          "ordered": "BT",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "remade"
+        },
+        "Z": {
+          "goal": 11,
+          "available": false,
+          "removed": true,
+          "first": "same_length_error",
+          "ordered": "DH",
+          "together": false,
+          "exact": false,
+          "created_before_measure": false,
+          "status": "chose_other"
+        },
+        "retained": {
+          "goal": 13,
+          "available": true,
+          "removed": false,
+          "first": "complement_correct",
+          "ordered": "AN",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "untouched"
+        },
+        "all_six": true,
+        "expected_fees_and_choices": true
+      }
+    },
+    {
+      "seed": 5102,
+      "stage": 3,
+      "origin": 22,
+      "removed": "CT",
+      "cases": {
+        "H": {
+          "arm": "H",
+          "slot": 11,
+          "inputs": [
+            "AH",
+            "CT"
+          ],
+          "final": [
+            "AH",
+            "CT"
+          ],
+          "rush": "BCAD",
+          "trials": "B",
+          "moved": 0,
+          "good": 6,
+          "optimum": {
+            "fee": 0,
+            "witnesses": {
+              "CTAH": "hxdxxdhx"
+            }
+          },
+          "cost": 0,
+          "tested": {
+            "AH": {
+              "goal": 9,
+              "available": true,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "AH",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            },
+            "CT": {
+              "goal": 15,
+              "available": true,
+              "removed": true,
+              "first": "complement_correct",
+              "ordered": "CT",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            }
+          }
+        },
+        "D": {
+          "arm": "D",
+          "slot": 6,
+          "inputs": [
+            "AH"
+          ],
+          "final": [
+            "AH",
+            "CT"
+          ],
+          "rush": "BDAC",
+          "trials": "BCD",
+          "moved": 2,
+          "good": 6,
+          "optimum": {
+            "fee": 2,
+            "witnesses": {
+              "CTAH": "hxdxxdhx",
+              "DNAH": "hxxdxxhd"
+            }
+          },
+          "cost": 2,
+          "tested": {
+            "AH": {
+              "goal": 9,
+              "available": true,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "AH",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            },
+            "CT": {
+              "goal": 15,
+              "available": false,
+              "removed": true,
+              "first": "other",
+              "ordered": "CT",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            }
+          }
+        },
+        "Z": {
+          "arm": "Z",
+          "slot": 9,
+          "inputs": [],
+          "final": [
+            "AH",
+            "CT"
+          ],
+          "rush": "BDAC",
+          "trials": "ABC",
+          "moved": 4,
+          "good": 6,
+          "optimum": {
+            "fee": 4,
+            "witnesses": {
+              "CTAH": "dxhxxhdx",
+              "CTBK": "xdhxdhxx",
+              "DNAH": "dxxhxxdh",
+              "DNBK": "xdxhdxxh"
+            }
+          },
+          "cost": 4,
+          "tested": {
+            "AH": {
+              "goal": 9,
+              "available": false,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "AH",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            },
+            "CT": {
+              "goal": 15,
+              "available": false,
+              "removed": true,
+              "first": "other",
+              "ordered": "CT",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            }
+          }
+        }
+      },
+      "contrast": {
+        "D": {
+          "goal": 15,
+          "available": false,
+          "removed": true,
+          "first": "other",
+          "ordered": "CT",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "remade"
+        },
+        "Z": {
+          "goal": 15,
+          "available": false,
+          "removed": true,
+          "first": "other",
+          "ordered": "CT",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "remade"
+        },
+        "retained": {
+          "goal": 9,
+          "available": true,
+          "removed": false,
+          "first": "complement_correct",
+          "ordered": "AH",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "untouched"
+        },
+        "all_six": true,
+        "expected_fees_and_choices": true
+      }
+    },
+    {
+      "seed": 5103,
+      "stage": 2,
+      "origin": 4,
+      "removed": "AK",
+      "cases": {
+        "H": {
+          "arm": "H",
+          "slot": 4,
+          "inputs": [
+            "AK",
+            "CH"
+          ],
+          "final": [
+            "AK",
+            "CH"
+          ],
+          "rush": "CABD",
+          "trials": "ABC",
+          "moved": 0,
+          "good": 6,
+          "optimum": {
+            "fee": 0,
+            "witnesses": {
+              "CHAK": "hxgxhxgx"
+            }
+          },
+          "cost": 0,
+          "tested": {
+            "AK": {
+              "goal": 13,
+              "available": true,
+              "removed": true,
+              "first": "complement_correct",
+              "ordered": "AK",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            },
+            "CH": {
+              "goal": 11,
+              "available": true,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "CH",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            }
+          }
+        },
+        "D": {
+          "arm": "D",
+          "slot": 7,
+          "inputs": [
+            "CH"
+          ],
+          "final": [
+            "AK",
+            "CH"
+          ],
+          "rush": "CDAB",
+          "trials": "ABD",
+          "moved": 2,
+          "good": 6,
+          "optimum": {
+            "fee": 2,
+            "witnesses": {
+              "CHAK": "hxgxhxgx",
+              "CHBN": "xhgxxxgh"
+            }
+          },
+          "cost": 2,
+          "tested": {
+            "AK": {
+              "goal": 13,
+              "available": false,
+              "removed": true,
+              "first": "same_length_error",
+              "ordered": "AK",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            },
+            "CH": {
+              "goal": 11,
+              "available": true,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "CH",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            }
+          }
+        },
+        "Z": {
+          "arm": "Z",
+          "slot": 8,
+          "inputs": [],
+          "final": [
+            "BN",
+            "CH"
+          ],
+          "rush": "BDAC",
+          "trials": "ABC",
+          "moved": 4,
+          "good": 6,
+          "optimum": {
+            "fee": 4,
+            "witnesses": {
+              "CHAK": "gxhxgxhx",
+              "CHBN": "xghxxxhg",
+              "DTAK": "gxxhghxx",
+              "DTBN": "xgxhxhxg"
+            }
+          },
+          "cost": 4,
+          "tested": {
+            "AK": {
+              "goal": 13,
+              "available": false,
+              "removed": true,
+              "first": "same_length_error",
+              "ordered": "BN",
+              "together": false,
+              "exact": false,
+              "created_before_measure": false,
+              "status": "chose_other"
+            },
+            "CH": {
+              "goal": 11,
+              "available": false,
+              "removed": false,
+              "first": "same_length_error",
+              "ordered": "CH",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            }
+          }
+        }
+      },
+      "contrast": {
+        "D": {
+          "goal": 13,
+          "available": false,
+          "removed": true,
+          "first": "same_length_error",
+          "ordered": "AK",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "remade"
+        },
+        "Z": {
+          "goal": 13,
+          "available": false,
+          "removed": true,
+          "first": "same_length_error",
+          "ordered": "BN",
+          "together": false,
+          "exact": false,
+          "created_before_measure": false,
+          "status": "chose_other"
+        },
+        "retained": {
+          "goal": 11,
+          "available": true,
+          "removed": false,
+          "first": "complement_correct",
+          "ordered": "CH",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "untouched"
+        },
+        "all_six": true,
+        "expected_fees_and_choices": true
+      }
+    },
+    {
+      "seed": 5103,
+      "stage": 3,
+      "origin": 41,
+      "removed": "AT",
+      "cases": {
+        "H": {
+          "arm": "H",
+          "slot": 12,
+          "inputs": [
+            "AT",
+            "BH"
+          ],
+          "final": [
+            "AT",
+            "BH"
+          ],
+          "rush": "CABD",
+          "trials": "CAB",
+          "moved": 0,
+          "good": 6,
+          "optimum": {
+            "fee": 0,
+            "witnesses": {
+              "ATBH": "dkxxxdkx"
+            }
+          },
+          "cost": 0,
+          "tested": {
+            "AT": {
+              "goal": 15,
+              "available": true,
+              "removed": true,
+              "first": "complement_correct",
+              "ordered": "AT",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            },
+            "BH": {
+              "goal": 9,
+              "available": true,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "BH",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            }
+          }
+        },
+        "D": {
+          "arm": "D",
+          "slot": 21,
+          "inputs": [
+            "BH"
+          ],
+          "final": [
+            "AT",
+            "BH"
+          ],
+          "rush": "ACBD",
+          "trials": "ACD",
+          "moved": 2,
+          "good": 6,
+          "optimum": {
+            "fee": 2,
+            "witnesses": {
+              "ATBH": "dkxxxdkx",
+              "CNBH": "xkdxxxkd"
+            }
+          },
+          "cost": 2,
+          "tested": {
+            "AT": {
+              "goal": 15,
+              "available": false,
+              "removed": true,
+              "first": "same_length_error",
+              "ordered": "AT",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            },
+            "BH": {
+              "goal": 9,
+              "available": true,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "BH",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            }
+          }
+        },
+        "Z": {
+          "arm": "Z",
+          "slot": 17,
+          "inputs": [],
+          "final": [
+            "AT",
+            "BH"
+          ],
+          "rush": "BDAC",
+          "trials": "ABC",
+          "moved": 4,
+          "good": 6,
+          "optimum": {
+            "fee": 4,
+            "witnesses": {
+              "ATBH": "dkxxxdkx",
+              "ATDK": "dxxkkdxx",
+              "CNBH": "xdkxxxdk",
+              "CNDK": "xxdkkxxd"
+            }
+          },
+          "cost": 4,
+          "tested": {
+            "AT": {
+              "goal": 15,
+              "available": false,
+              "removed": true,
+              "first": "other",
+              "ordered": "AT",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            },
+            "BH": {
+              "goal": 9,
+              "available": false,
+              "removed": false,
+              "first": "other",
+              "ordered": "BH",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            }
+          }
+        }
+      },
+      "contrast": {
+        "D": {
+          "goal": 15,
+          "available": false,
+          "removed": true,
+          "first": "same_length_error",
+          "ordered": "AT",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "remade"
+        },
+        "Z": {
+          "goal": 15,
+          "available": false,
+          "removed": true,
+          "first": "other",
+          "ordered": "AT",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "remade"
+        },
+        "retained": {
+          "goal": 9,
+          "available": true,
+          "removed": false,
+          "first": "complement_correct",
+          "ordered": "BH",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "untouched"
+        },
+        "all_six": true,
+        "expected_fees_and_choices": true
+      }
+    },
+    {
+      "seed": 5104,
+      "stage": 2,
+      "origin": 38,
+      "removed": "AK",
+      "cases": {
+        "H": {
+          "arm": "H",
+          "slot": 5,
+          "inputs": [
+            "AK",
+            "BH"
+          ],
+          "final": [
+            "AK",
+            "BH"
+          ],
+          "rush": "BACD",
+          "trials": "CDA",
+          "moved": 0,
+          "good": 6,
+          "optimum": {
+            "fee": 0,
+            "witnesses": {
+              "BHAK": "hgxxhxgx"
+            }
+          },
+          "cost": 0,
+          "tested": {
+            "AK": {
+              "goal": 13,
+              "available": true,
+              "removed": true,
+              "first": "complement_correct",
+              "ordered": "AK",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            },
+            "BH": {
+              "goal": 11,
+              "available": true,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "BH",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            }
+          }
+        },
+        "D": {
+          "arm": "D",
+          "slot": 19,
+          "inputs": [
+            "BH"
+          ],
+          "final": [
+            "AK",
+            "BH"
+          ],
+          "rush": "BDAC",
+          "trials": "ACD",
+          "moved": 2,
+          "good": 6,
+          "optimum": {
+            "fee": 2,
+            "witnesses": {
+              "BHAK": "hgxxhxgx",
+              "BHCN": "xghxxxgh"
+            }
+          },
+          "cost": 2,
+          "tested": {
+            "AK": {
+              "goal": 13,
+              "available": false,
+              "removed": true,
+              "first": "same_length_error",
+              "ordered": "AK",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            },
+            "BH": {
+              "goal": 11,
+              "available": true,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "BH",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            }
+          }
+        },
+        "Z": {
+          "arm": "Z",
+          "slot": 15,
+          "inputs": [],
+          "final": [
+            "AK",
+            "BH"
+          ],
+          "rush": "BDAC",
+          "trials": "ABC",
+          "moved": 4,
+          "good": 6,
+          "optimum": {
+            "fee": 4,
+            "witnesses": {
+              "BHAK": "ghxxgxhx",
+              "BHCN": "xghxxxgh",
+              "DTAK": "gxxhghxx",
+              "DTCN": "xxghxhxg"
+            }
+          },
+          "cost": 4,
+          "tested": {
+            "AK": {
+              "goal": 13,
+              "available": false,
+              "removed": true,
+              "first": "same_length_error",
+              "ordered": "AK",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            },
+            "BH": {
+              "goal": 11,
+              "available": false,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "BH",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            }
+          }
+        }
+      },
+      "contrast": {
+        "D": {
+          "goal": 13,
+          "available": false,
+          "removed": true,
+          "first": "same_length_error",
+          "ordered": "AK",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "remade"
+        },
+        "Z": {
+          "goal": 13,
+          "available": false,
+          "removed": true,
+          "first": "same_length_error",
+          "ordered": "AK",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "remade"
+        },
+        "retained": {
+          "goal": 11,
+          "available": true,
+          "removed": false,
+          "first": "complement_correct",
+          "ordered": "BH",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "untouched"
+        },
+        "all_six": true,
+        "expected_fees_and_choices": true
+      }
+    },
+    {
+      "seed": 5104,
+      "stage": 3,
+      "origin": 30,
+      "removed": "CH",
+      "cases": {
+        "H": {
+          "arm": "H",
+          "slot": 10,
+          "inputs": [
+            "AT",
+            "CH"
+          ],
+          "final": [
+            "AT",
+            "CH"
+          ],
+          "rush": "BACD",
+          "trials": "ABC",
+          "moved": 0,
+          "good": 6,
+          "optimum": {
+            "fee": 0,
+            "witnesses": {
+              "ATCH": "kxlxxklx"
+            }
+          },
+          "cost": 0,
+          "tested": {
+            "AT": {
+              "goal": 15,
+              "available": true,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "AT",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            },
+            "CH": {
+              "goal": 9,
+              "available": true,
+              "removed": true,
+              "first": "complement_correct",
+              "ordered": "CH",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            }
+          }
+        },
+        "D": {
+          "arm": "D",
+          "slot": 1,
+          "inputs": [
+            "AT"
+          ],
+          "final": [
+            "AT",
+            "CH"
+          ],
+          "rush": "CABD",
+          "trials": "BCD",
+          "moved": 2,
+          "good": 6,
+          "optimum": {
+            "fee": 2,
+            "witnesses": {
+              "ATCH": "kxdxxkdx",
+              "ATDK": "kxxddkxx"
+            }
+          },
+          "cost": 2,
+          "tested": {
+            "AT": {
+              "goal": 15,
+              "available": true,
+              "removed": false,
+              "first": "complement_correct",
+              "ordered": "AT",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "untouched"
+            },
+            "CH": {
+              "goal": 9,
+              "available": false,
+              "removed": true,
+              "first": "other",
+              "ordered": "CH",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            }
+          }
+        },
+        "Z": {
+          "arm": "Z",
+          "slot": 2,
+          "inputs": [],
+          "final": [
+            "AT",
+            "CH"
+          ],
+          "rush": "BDAC",
+          "trials": "ABC",
+          "moved": 4,
+          "good": 6,
+          "optimum": {
+            "fee": 4,
+            "witnesses": {
+              "ATCH": "dxkxxdkx",
+              "ATDK": "dxxkkdxx",
+              "BNCH": "xdkxxxkd",
+              "BNDK": "xdxkkxxd"
+            }
+          },
+          "cost": 4,
+          "tested": {
+            "AT": {
+              "goal": 15,
+              "available": false,
+              "removed": false,
+              "first": "other",
+              "ordered": "AT",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            },
+            "CH": {
+              "goal": 9,
+              "available": false,
+              "removed": true,
+              "first": "same_length_error",
+              "ordered": "CH",
+              "together": true,
+              "exact": true,
+              "created_before_measure": false,
+              "status": "remade"
+            }
+          }
+        }
+      },
+      "contrast": {
+        "D": {
+          "goal": 9,
+          "available": false,
+          "removed": true,
+          "first": "other",
+          "ordered": "CH",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "remade"
+        },
+        "Z": {
+          "goal": 9,
+          "available": false,
+          "removed": true,
+          "first": "same_length_error",
+          "ordered": "CH",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "remade"
+        },
+        "retained": {
+          "goal": 15,
+          "available": true,
+          "removed": false,
+          "first": "complement_correct",
+          "ordered": "AT",
+          "together": true,
+          "exact": true,
+          "created_before_measure": false,
+          "status": "untouched"
+        },
+        "all_six": true,
+        "expected_fees_and_choices": true
+      }
+    }
+  ]
+}
