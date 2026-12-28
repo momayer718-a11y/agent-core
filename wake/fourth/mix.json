@@ -1,0 +1,5195 @@
+{
+  "sources": {
+    "openings": "d727cb415baee0cb80ff037ac5613f17adada14a29406eb708ff8fa5313aab22",
+    "moves": "8abf500a9af6839500f1cfb644aa0204e78fc0e55724588bb60259bc0aefdd44"
+  },
+  "totals": {
+    "K": {
+      "n": 8,
+      "contacts": 32,
+      "less_than_two": 0,
+      "old_pass": 8,
+      "mixed_pass": 0,
+      "replacement": 0,
+      "true_mixed": 0,
+      "newly_formed": 0,
+      "used_in_shipments": 0,
+      "mixed_errors": 32,
+      "became_errors": 0,
+      "two_switched": 0,
+      "probe": {
+        "shared": {
+          "identified": 8
+        },
+        "one_exception": {
+          "identified": 8
+        },
+        "unrestricted": {
+          "ambiguous": 8
+        }
+      }
+    },
+    "R": {
+      "n": 8,
+      "contacts": 32,
+      "less_than_two": 0,
+      "old_pass": 8,
+      "mixed_pass": 0,
+      "replacement": 0,
+      "true_mixed": 0,
+      "newly_formed": 0,
+      "used_in_shipments": 0,
+      "mixed_errors": 32,
+      "became_errors": 0,
+      "two_switched": 0,
+      "probe": {
+        "shared": {
+          "identified": 8
+        },
+        "one_exception": {
+          "identified": 8
+        },
+        "unrestricted": {
+          "ambiguous": 8
+        }
+      }
+    },
+    "X": {
+      "n": 8,
+      "contacts": 32,
+      "less_than_two": 0,
+      "old_pass": 8,
+      "mixed_pass": 0,
+      "replacement": 0,
+      "true_mixed": 0,
+      "newly_formed": 0,
+      "used_in_shipments": 0,
+      "mixed_errors": 32,
+      "became_errors": 0,
+      "two_switched": 0,
+      "probe": {
+        "shared": {
+          "identified": 8
+        },
+        "one_exception": {
+          "identified": 8
+        },
+        "unrestricted": {
+          "ambiguous": 8
+        }
+      }
+    },
+    "Z": {
+      "n": 8,
+      "contacts": 32,
+      "less_than_two": 0,
+      "old_pass": 8,
+      "mixed_pass": 0,
+      "replacement": 0,
+      "true_mixed": 0,
+      "newly_formed": 0,
+      "used_in_shipments": 0,
+      "mixed_errors": 32,
+      "became_errors": 0,
+      "two_switched": 0,
+      "probe": {
+        "shared": {
+          "identified": 8
+        },
+        "one_exception": {
+          "identified": 8
+        },
+        "unrestricted": {
+          "ambiguous": 8
+        }
+      }
+    },
+    "L": {
+      "n": 8,
+      "contacts": 16,
+      "less_than_two": 0,
+      "old_pass": 0,
+      "mixed_pass": 8,
+      "replacement": 8,
+      "true_mixed": 16,
+      "newly_formed": 16,
+      "used_in_shipments": 16,
+      "mixed_errors": 0,
+      "became_errors": 16,
+      "two_switched": 8,
+      "probe": {
+        "shared": {
+          "identified": 8
+        },
+        "one_exception": {
+          "ambiguous": 8
+        },
+        "unrestricted": {
+          "ambiguous": 8
+        }
+      }
+    },
+    "B": {
+      "n": 8,
+      "contacts": 16,
+      "less_than_two": 0,
+      "old_pass": 0,
+      "mixed_pass": 8,
+      "replacement": 8,
+      "true_mixed": 16,
+      "newly_formed": 16,
+      "used_in_shipments": 16,
+      "mixed_errors": 0,
+      "became_errors": 16,
+      "two_switched": 8,
+      "probe": {
+        "shared": {
+          "identified": 8
+        },
+        "one_exception": {
+          "ambiguous": 8
+        },
+        "unrestricted": {
+          "ambiguous": 8
+        }
+      }
+    },
+    "LB": {
+      "n": 16,
+      "contacts": 32,
+      "less_than_two": 0,
+      "old_pass": 0,
+      "mixed_pass": 16,
+      "replacement": 16,
+      "true_mixed": 32,
+      "newly_formed": 32,
+      "used_in_shipments": 32,
+      "mixed_errors": 0,
+      "became_errors": 32,
+      "two_switched": 16,
+      "probe": {
+        "shared": {
+          "identified": 16
+        },
+        "one_exception": {
+          "ambiguous": 16
+        },
+        "unrestricted": {
+          "ambiguous": 16
+        }
+      }
+    },
+    "KRXZLB": {
+      "n": 48,
+      "contacts": 160,
+      "less_than_two": 0,
+      "old_pass": 32,
+      "mixed_pass": 16,
+      "replacement": 16,
+      "true_mixed": 32,
+      "newly_formed": 32,
+      "used_in_shipments": 32,
+      "mixed_errors": 128,
+      "became_errors": 32,
+      "two_switched": 16,
+      "probe": {
+        "shared": {
+          "identified": 48
+        },
+        "one_exception": {
+          "identified": 32,
+          "ambiguous": 16
+        },
+        "unrestricted": {
+          "ambiguous": 48
+        }
+      }
+    }
+  },
+  "predictions": {
+    "L": true,
+    "B": true,
+    "changed_order": true,
+    "one_cut": true
+  },
+  "matched": {
+    "5101-2": {
+      "LR": [
+        34,
+        24,
+        1
+      ],
+      "BZ": [
+        26,
+        2,
+        1
+      ]
+    },
+    "5101-3": {
+      "LR": [
+        19,
+        40,
+        1
+      ],
+      "BZ": [
+        39,
+        23,
+        1
+      ]
+    },
+    "5102-2": {
+      "LR": [
+        47,
+        31,
+        1
+      ],
+      "BZ": [
+        45,
+        42,
+        1
+      ]
+    },
+    "5102-3": {
+      "LR": [
+        33,
+        32,
+        1
+      ],
+      "BZ": [
+        22,
+        18,
+        1
+      ]
+    },
+    "5103-2": {
+      "LR": [
+        12,
+        14,
+        1
+      ],
+      "BZ": [
+        4,
+        37,
+        1
+      ]
+    },
+    "5103-3": {
+      "LR": [
+        7,
+        13,
+        1
+      ],
+      "BZ": [
+        41,
+        48,
+        1
+      ]
+    },
+    "5104-2": {
+      "LR": [
+        43,
+        46,
+        1
+      ],
+      "BZ": [
+        38,
+        28,
+        1
+      ]
+    },
+    "5104-3": {
+      "LR": [
+        11,
+        27,
+        1
+      ],
+      "BZ": [
+        30,
+        10,
+        1
+      ]
+    }
+  },
+  "rows": [
+    {
+      "slot": 1,
+      "seed": 5103,
+      "stage": 3,
+      "arm": "X",
+      "pos": {
+        "A": "m",
+        "B": "l",
+        "C": "n",
+        "D": "k",
+        "H": "k",
+        "K": "l",
+        "N": "m",
+        "T": "n"
+      },
+      "urgent": "ACBD",
+      "tests": "ABC",
+      "orders": [
+        "AN",
+        "DH",
+        "CN",
+        "CT",
+        "BH",
+        "BK"
+      ],
+      "initial": {
+        "D": "N"
+      },
+      "final": {
+        "A": "N",
+        "B": "K",
+        "C": "T",
+        "D": "H"
+      },
+      "old": {
+        "good": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "bad": [],
+        "new": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "seed": 5101,
+      "stage": 2,
+      "arm": "Z",
+      "pos": {
+        "A": "h",
+        "B": "g",
+        "C": "i",
+        "D": "j",
+        "H": "h",
+        "K": "i",
+        "N": "j",
+        "T": "g"
+      },
+      "urgent": "DCBA",
+      "tests": "ABC",
+      "orders": [
+        "BT",
+        "BH",
+        "CK",
+        "CN",
+        "AH",
+        "DN"
+      ],
+      "initial": {},
+      "final": {
+        "A": "H",
+        "B": "T",
+        "C": "K",
+        "D": "N"
+      },
+      "old": {
+        "good": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "bad": [],
+        "new": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "seed": 5102,
+      "stage": 3,
+      "arm": "K",
+      "pos": {
+        "A": "k",
+        "B": "l",
+        "C": "h",
+        "D": "i",
+        "H": "l",
+        "K": "k",
+        "N": "h",
+        "T": "i"
+      },
+      "urgent": "ADBC",
+      "tests": "ABC",
+      "orders": [
+        "CN",
+        "BH",
+        "CT",
+        "DT",
+        "AH",
+        "AK"
+      ],
+      "initial": {
+        "D": "T"
+      },
+      "final": {
+        "A": "K",
+        "B": "H",
+        "C": "N",
+        "D": "T"
+      },
+      "old": {
+        "good": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "bad": [],
+        "new": [
+          "AK",
+          "BH",
+          "CN"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "seed": 5103,
+      "stage": 2,
+      "arm": "B",
+      "pos": {
+        "A": "h",
+        "B": "x",
+        "C": "g",
+        "D": "x",
+        "H": "g",
+        "K": "h",
+        "N": "x",
+        "T": "x"
+      },
+      "urgent": "DCBA",
+      "tests": "ABC",
+      "orders": [
+        "CT",
+        "CH",
+        "BK",
+        "AK",
+        "DH",
+        "AN"
+      ],
+      "initial": {},
+      "final": {
+        "A": "K",
+        "C": "H"
+      },
+      "old": {
+        "good": [],
+        "bad": [
+          "AK",
+          "CH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "mixed": {
+        "good": [
+          "AK",
+          "CH"
+        ],
+        "bad": [],
+        "new": [
+          "AK",
+          "CH"
+        ],
+        "used": [
+          "AK",
+          "CH"
+        ],
+        "passed": true
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AK",
+          "CH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [
+        "AK",
+        "CH"
+      ],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 6,
+          "states_after": 2,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 30,
+          "states_after": 10,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 5,
+      "seed": 5102,
+      "stage": 2,
+      "arm": "K",
+      "pos": {
+        "A": "j",
+        "B": "i",
+        "C": "k",
+        "D": "h",
+        "H": "i",
+        "K": "j",
+        "N": "k",
+        "T": "h"
+      },
+      "urgent": "ABDC",
+      "tests": "ABC",
+      "orders": [
+        "DT",
+        "DH",
+        "AK",
+        "AN",
+        "BH",
+        "CN"
+      ],
+      "initial": {
+        "D": "T"
+      },
+      "final": {
+        "A": "K",
+        "B": "H",
+        "C": "N",
+        "D": "T"
+      },
+      "old": {
+        "good": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "bad": [],
+        "new": [
+          "AK",
+          "BH",
+          "CN"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 6,
+      "seed": 5101,
+      "stage": 3,
+      "arm": "X",
+      "pos": {
+        "A": "n",
+        "B": "m",
+        "C": "o",
+        "D": "l",
+        "H": "n",
+        "K": "o",
+        "N": "l",
+        "T": "m"
+      },
+      "urgent": "ABDC",
+      "tests": "ABD",
+      "orders": [
+        "DN",
+        "AH",
+        "DT",
+        "BT",
+        "AK",
+        "CK"
+      ],
+      "initial": {
+        "C": "N"
+      },
+      "final": {
+        "A": "H",
+        "B": "T",
+        "C": "K",
+        "D": "N"
+      },
+      "old": {
+        "good": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "bad": [],
+        "new": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 7,
+      "seed": 5103,
+      "stage": 3,
+      "arm": "L",
+      "pos": {
+        "A": "l",
+        "B": "x",
+        "C": "x",
+        "D": "m",
+        "H": "k",
+        "K": "m",
+        "N": "x",
+        "T": "l"
+      },
+      "urgent": "ABDC",
+      "tests": "ABC",
+      "orders": [
+        "AN",
+        "DH",
+        "AT",
+        "CT",
+        "DK",
+        "BK"
+      ],
+      "initial": {
+        "D": "H"
+      },
+      "final": {
+        "A": "T",
+        "D": "K"
+      },
+      "old": {
+        "good": [],
+        "bad": [
+          "AT",
+          "DK"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "mixed": {
+        "good": [
+          "AT",
+          "DK"
+        ],
+        "bad": [],
+        "new": [
+          "AT",
+          "DK"
+        ],
+        "used": [
+          "AT",
+          "DK"
+        ],
+        "passed": true
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AT",
+          "DK"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [
+        "AT",
+        "DK"
+      ],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 6,
+          "states_after": 2,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 30,
+          "states_after": 8,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 8,
+      "seed": 5101,
+      "stage": 3,
+      "arm": "K",
+      "pos": {
+        "A": "m",
+        "B": "l",
+        "C": "n",
+        "D": "k",
+        "H": "m",
+        "K": "n",
+        "N": "k",
+        "T": "l"
+      },
+      "urgent": "ABCD",
+      "tests": "ABC",
+      "orders": [
+        "DN",
+        "AH",
+        "DT",
+        "BT",
+        "AK",
+        "CK"
+      ],
+      "initial": {
+        "D": "N"
+      },
+      "final": {
+        "A": "H",
+        "B": "T",
+        "C": "K",
+        "D": "N"
+      },
+      "old": {
+        "good": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "bad": [],
+        "new": [
+          "AH",
+          "BT",
+          "CK"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 9,
+      "seed": 5104,
+      "stage": 2,
+      "arm": "K",
+      "pos": {
+        "A": "k",
+        "B": "h",
+        "C": "j",
+        "D": "i",
+        "H": "i",
+        "K": "j",
+        "N": "k",
+        "T": "h"
+      },
+      "urgent": "ACBD",
+      "tests": "ACD",
+      "orders": [
+        "BT",
+        "BH",
+        "CK",
+        "AK",
+        "DH",
+        "AN"
+      ],
+      "initial": {
+        "B": "T"
+      },
+      "final": {
+        "A": "N",
+        "B": "T",
+        "C": "K",
+        "D": "H"
+      },
+      "old": {
+        "good": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "bad": [],
+        "new": [
+          "AN",
+          "CK",
+          "DH"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 10,
+      "seed": 5104,
+      "stage": 3,
+      "arm": "Z",
+      "pos": {
+        "A": "k",
+        "B": "l",
+        "C": "n",
+        "D": "m",
+        "H": "m",
+        "K": "n",
+        "N": "k",
+        "T": "l"
+      },
+      "urgent": "ABCD",
+      "tests": "ABC",
+      "orders": [
+        "AN",
+        "DH",
+        "AT",
+        "BT",
+        "DK",
+        "CK"
+      ],
+      "initial": {},
+      "final": {
+        "A": "N",
+        "B": "T",
+        "C": "K",
+        "D": "H"
+      },
+      "old": {
+        "good": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "bad": [],
+        "new": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 11,
+      "seed": 5104,
+      "stage": 3,
+      "arm": "L",
+      "pos": {
+        "A": "l",
+        "B": "x",
+        "C": "x",
+        "D": "k",
+        "H": "x",
+        "K": "k",
+        "N": "x",
+        "T": "l"
+      },
+      "urgent": "ABDC",
+      "tests": "ABC",
+      "orders": [
+        "AN",
+        "DH",
+        "AT",
+        "BT",
+        "DK",
+        "CK"
+      ],
+      "initial": {
+        "D": "H"
+      },
+      "final": {
+        "A": "T",
+        "D": "K"
+      },
+      "old": {
+        "good": [],
+        "bad": [
+          "AT",
+          "DK"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "mixed": {
+        "good": [
+          "AT",
+          "DK"
+        ],
+        "bad": [],
+        "new": [
+          "AT",
+          "DK"
+        ],
+        "used": [
+          "AT",
+          "DK"
+        ],
+        "passed": true
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AT",
+          "DK"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [
+        "AT",
+        "DK"
+      ],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 6,
+          "states_after": 2,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 30,
+          "states_after": 8,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 12,
+      "seed": 5103,
+      "stage": 2,
+      "arm": "L",
+      "pos": {
+        "A": "i",
+        "B": "x",
+        "C": "g",
+        "D": "h",
+        "H": "x",
+        "K": "i",
+        "N": "x",
+        "T": "h"
+      },
+      "urgent": "ABCD",
+      "tests": "ABD",
+      "orders": [
+        "CT",
+        "DT",
+        "BK",
+        "AK",
+        "DH",
+        "AN"
+      ],
+      "initial": {
+        "C": "T"
+      },
+      "final": {
+        "A": "K",
+        "D": "T"
+      },
+      "old": {
+        "good": [],
+        "bad": [
+          "AK",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "mixed": {
+        "good": [
+          "AK",
+          "DT"
+        ],
+        "bad": [],
+        "new": [
+          "AK",
+          "DT"
+        ],
+        "used": [
+          "AK",
+          "DT"
+        ],
+        "passed": true
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AK",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [
+        "AK",
+        "DT"
+      ],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 6,
+          "states_after": 2,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 30,
+          "states_after": 8,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 13,
+      "seed": 5103,
+      "stage": 3,
+      "arm": "R",
+      "pos": {
+        "A": "m",
+        "B": "l",
+        "C": "n",
+        "D": "k",
+        "H": "k",
+        "K": "l",
+        "N": "m",
+        "T": "n"
+      },
+      "urgent": "ABDC",
+      "tests": "ABC",
+      "orders": [
+        "AN",
+        "DH",
+        "AT",
+        "CT",
+        "BH",
+        "BK"
+      ],
+      "initial": {
+        "D": "H"
+      },
+      "final": {
+        "A": "N",
+        "B": "K",
+        "C": "T",
+        "D": "H"
+      },
+      "old": {
+        "good": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "bad": [],
+        "new": [
+          "AN",
+          "BK",
+          "CT"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 14,
+      "seed": 5103,
+      "stage": 2,
+      "arm": "R",
+      "pos": {
+        "A": "j",
+        "B": "i",
+        "C": "g",
+        "D": "h",
+        "H": "h",
+        "K": "i",
+        "N": "j",
+        "T": "g"
+      },
+      "urgent": "DBCA",
+      "tests": "ABD",
+      "orders": [
+        "CT",
+        "CH",
+        "BK",
+        "BN",
+        "DH",
+        "AN"
+      ],
+      "initial": {
+        "C": "T"
+      },
+      "final": {
+        "A": "N",
+        "B": "K",
+        "C": "T",
+        "D": "H"
+      },
+      "old": {
+        "good": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "bad": [],
+        "new": [
+          "AN",
+          "BK",
+          "DH"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 15,
+      "seed": 5104,
+      "stage": 2,
+      "arm": "X",
+      "pos": {
+        "A": "g",
+        "B": "i",
+        "C": "h",
+        "D": "j",
+        "H": "j",
+        "K": "h",
+        "N": "g",
+        "T": "i"
+      },
+      "urgent": "DCAB",
+      "tests": "BCD",
+      "orders": [
+        "BT",
+        "BH",
+        "CK",
+        "AK",
+        "DH",
+        "AN"
+      ],
+      "initial": {
+        "A": "T"
+      },
+      "final": {
+        "A": "N",
+        "B": "T",
+        "C": "K",
+        "D": "H"
+      },
+      "old": {
+        "good": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "bad": [],
+        "new": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 16,
+      "seed": 5101,
+      "stage": 2,
+      "arm": "X",
+      "pos": {
+        "A": "j",
+        "B": "i",
+        "C": "g",
+        "D": "h",
+        "H": "j",
+        "K": "g",
+        "N": "h",
+        "T": "i"
+      },
+      "urgent": "CDBA",
+      "tests": "ABD",
+      "orders": [
+        "BT",
+        "AT",
+        "CK",
+        "CN",
+        "AH",
+        "DN"
+      ],
+      "initial": {
+        "C": "N"
+      },
+      "final": {
+        "A": "H",
+        "B": "T",
+        "C": "K",
+        "D": "N"
+      },
+      "old": {
+        "good": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "bad": [],
+        "new": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 17,
+      "seed": 5102,
+      "stage": 3,
+      "arm": "X",
+      "pos": {
+        "A": "m",
+        "B": "n",
+        "C": "k",
+        "D": "l",
+        "H": "n",
+        "K": "m",
+        "N": "k",
+        "T": "l"
+      },
+      "urgent": "ACBD",
+      "tests": "ABD",
+      "orders": [
+        "CN",
+        "BH",
+        "CT",
+        "DT",
+        "AH",
+        "AK"
+      ],
+      "initial": {
+        "C": "T"
+      },
+      "final": {
+        "A": "K",
+        "B": "H",
+        "C": "N",
+        "D": "T"
+      },
+      "old": {
+        "good": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "bad": [],
+        "new": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 18,
+      "seed": 5102,
+      "stage": 3,
+      "arm": "Z",
+      "pos": {
+        "A": "n",
+        "B": "m",
+        "C": "k",
+        "D": "l",
+        "H": "m",
+        "K": "n",
+        "N": "k",
+        "T": "l"
+      },
+      "urgent": "BDAC",
+      "tests": "ABC",
+      "orders": [
+        "CN",
+        "BH",
+        "CT",
+        "DT",
+        "AH",
+        "AK"
+      ],
+      "initial": {},
+      "final": {
+        "A": "K",
+        "B": "H",
+        "C": "N",
+        "D": "T"
+      },
+      "old": {
+        "good": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "bad": [],
+        "new": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 19,
+      "seed": 5101,
+      "stage": 3,
+      "arm": "L",
+      "pos": {
+        "A": "l",
+        "B": "x",
+        "C": "j",
+        "D": "m",
+        "H": "x",
+        "K": "l",
+        "N": "x",
+        "T": "m"
+      },
+      "urgent": "CABD",
+      "tests": "ABD",
+      "orders": [
+        "DN",
+        "AH",
+        "DT",
+        "BT",
+        "AK",
+        "CK"
+      ],
+      "initial": {
+        "C": "K"
+      },
+      "final": {
+        "A": "K",
+        "D": "T"
+      },
+      "old": {
+        "good": [],
+        "bad": [
+          "AK",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "mixed": {
+        "good": [
+          "AK",
+          "DT"
+        ],
+        "bad": [],
+        "new": [
+          "AK",
+          "DT"
+        ],
+        "used": [
+          "AK",
+          "DT"
+        ],
+        "passed": true
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AK",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [
+        "AK",
+        "DT"
+      ],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 6,
+          "states_after": 2,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 30,
+          "states_after": 8,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 20,
+      "seed": 5103,
+      "stage": 2,
+      "arm": "K",
+      "pos": {
+        "A": "k",
+        "B": "j",
+        "C": "h",
+        "D": "i",
+        "H": "i",
+        "K": "j",
+        "N": "k",
+        "T": "h"
+      },
+      "urgent": "ABCD",
+      "tests": "BCD",
+      "orders": [
+        "CT",
+        "CH",
+        "BK",
+        "BN",
+        "DH",
+        "AN"
+      ],
+      "initial": {
+        "A": "N"
+      },
+      "final": {
+        "A": "N",
+        "B": "K",
+        "C": "T",
+        "D": "H"
+      },
+      "old": {
+        "good": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "bad": [],
+        "new": [
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 21,
+      "seed": 5101,
+      "stage": 2,
+      "arm": "K",
+      "pos": {
+        "A": "j",
+        "B": "k",
+        "C": "i",
+        "D": "h",
+        "H": "j",
+        "K": "i",
+        "N": "h",
+        "T": "k"
+      },
+      "urgent": "DCBA",
+      "tests": "ABC",
+      "orders": [
+        "BT",
+        "AT",
+        "CK",
+        "CN",
+        "AH",
+        "DN"
+      ],
+      "initial": {
+        "D": "N"
+      },
+      "final": {
+        "A": "H",
+        "B": "T",
+        "C": "K",
+        "D": "N"
+      },
+      "old": {
+        "good": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "bad": [],
+        "new": [
+          "AH",
+          "BT",
+          "CK"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 22,
+      "seed": 5102,
+      "stage": 3,
+      "arm": "B",
+      "pos": {
+        "A": "h",
+        "B": "x",
+        "C": "d",
+        "D": "x",
+        "H": "h",
+        "K": "x",
+        "N": "x",
+        "T": "d"
+      },
+      "urgent": "ABCD",
+      "tests": "ABC",
+      "orders": [
+        "CN",
+        "BH",
+        "CT",
+        "DT",
+        "AH",
+        "AK"
+      ],
+      "initial": {},
+      "final": {
+        "A": "H",
+        "C": "T"
+      },
+      "old": {
+        "good": [],
+        "bad": [
+          "AH",
+          "CT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "mixed": {
+        "good": [
+          "AH",
+          "CT"
+        ],
+        "bad": [],
+        "new": [
+          "AH",
+          "CT"
+        ],
+        "used": [
+          "AH",
+          "CT"
+        ],
+        "passed": true
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AH",
+          "CT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [
+        "AH",
+        "CT"
+      ],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 6,
+          "states_after": 2,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 30,
+          "states_after": 10,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 23,
+      "seed": 5101,
+      "stage": 3,
+      "arm": "Z",
+      "pos": {
+        "A": "n",
+        "B": "m",
+        "C": "o",
+        "D": "l",
+        "H": "n",
+        "K": "o",
+        "N": "l",
+        "T": "m"
+      },
+      "urgent": "ABCD",
+      "tests": "ABC",
+      "orders": [
+        "DN",
+        "AH",
+        "DT",
+        "BT",
+        "AK",
+        "CK"
+      ],
+      "initial": {},
+      "final": {
+        "A": "H",
+        "B": "T",
+        "C": "K",
+        "D": "N"
+      },
+      "old": {
+        "good": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "bad": [],
+        "new": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 24,
+      "seed": 5101,
+      "stage": 2,
+      "arm": "R",
+      "pos": {
+        "A": "i",
+        "B": "j",
+        "C": "g",
+        "D": "h",
+        "H": "i",
+        "K": "g",
+        "N": "h",
+        "T": "j"
+      },
+      "urgent": "ABDC",
+      "tests": "ABD",
+      "orders": [
+        "BT",
+        "BH",
+        "CK",
+        "CN",
+        "AH",
+        "DN"
+      ],
+      "initial": {
+        "C": "K"
+      },
+      "final": {
+        "A": "H",
+        "B": "T",
+        "C": "K",
+        "D": "N"
+      },
+      "old": {
+        "good": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "bad": [],
+        "new": [
+          "AH",
+          "BT",
+          "DN"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 25,
+      "seed": 5103,
+      "stage": 2,
+      "arm": "X",
+      "pos": {
+        "A": "j",
+        "B": "i",
+        "C": "g",
+        "D": "h",
+        "H": "h",
+        "K": "i",
+        "N": "j",
+        "T": "g"
+      },
+      "urgent": "CDBA",
+      "tests": "ABD",
+      "orders": [
+        "CT",
+        "CH",
+        "BK",
+        "AK",
+        "DH",
+        "AN"
+      ],
+      "initial": {
+        "C": "N"
+      },
+      "final": {
+        "A": "N",
+        "B": "K",
+        "C": "T",
+        "D": "H"
+      },
+      "old": {
+        "good": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "bad": [],
+        "new": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 26,
+      "seed": 5101,
+      "stage": 2,
+      "arm": "B",
+      "pos": {
+        "A": "g",
+        "B": "x",
+        "C": "h",
+        "D": "x",
+        "H": "x",
+        "K": "x",
+        "N": "h",
+        "T": "g"
+      },
+      "urgent": "BDAC",
+      "tests": "ABC",
+      "orders": [
+        "BT",
+        "AT",
+        "CK",
+        "CN",
+        "AH",
+        "DN"
+      ],
+      "initial": {},
+      "final": {
+        "A": "T",
+        "C": "N"
+      },
+      "old": {
+        "good": [],
+        "bad": [
+          "AT",
+          "CN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "mixed": {
+        "good": [
+          "AT",
+          "CN"
+        ],
+        "bad": [],
+        "new": [
+          "AT",
+          "CN"
+        ],
+        "used": [
+          "AT",
+          "CN"
+        ],
+        "passed": true
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AT",
+          "CN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [
+        "AT",
+        "CN"
+      ],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 6,
+          "states_after": 2,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 30,
+          "states_after": 10,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 27,
+      "seed": 5104,
+      "stage": 3,
+      "arm": "R",
+      "pos": {
+        "A": "m",
+        "B": "n",
+        "C": "l",
+        "D": "k",
+        "H": "k",
+        "K": "l",
+        "N": "m",
+        "T": "n"
+      },
+      "urgent": "ABDC",
+      "tests": "ABC",
+      "orders": [
+        "AN",
+        "DH",
+        "AT",
+        "BT",
+        "DK",
+        "CK"
+      ],
+      "initial": {
+        "D": "H"
+      },
+      "final": {
+        "A": "N",
+        "B": "T",
+        "C": "K",
+        "D": "H"
+      },
+      "old": {
+        "good": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "bad": [],
+        "new": [
+          "AN",
+          "BT",
+          "CK"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 28,
+      "seed": 5104,
+      "stage": 2,
+      "arm": "Z",
+      "pos": {
+        "A": "j",
+        "B": "g",
+        "C": "i",
+        "D": "h",
+        "H": "h",
+        "K": "i",
+        "N": "j",
+        "T": "g"
+      },
+      "urgent": "CADB",
+      "tests": "ABC",
+      "orders": [
+        "BT",
+        "BH",
+        "CK",
+        "CN",
+        "DH",
+        "AN"
+      ],
+      "initial": {},
+      "final": {
+        "A": "N",
+        "B": "T",
+        "C": "K",
+        "D": "H"
+      },
+      "old": {
+        "good": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "bad": [],
+        "new": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 29,
+      "seed": 5103,
+      "stage": 3,
+      "arm": "K",
+      "pos": {
+        "A": "l",
+        "B": "o",
+        "C": "m",
+        "D": "n",
+        "H": "n",
+        "K": "o",
+        "N": "l",
+        "T": "m"
+      },
+      "urgent": "CBDA",
+      "tests": "BCD",
+      "orders": [
+        "AN",
+        "DH",
+        "AT",
+        "CT",
+        "DK",
+        "BK"
+      ],
+      "initial": {
+        "A": "N"
+      },
+      "final": {
+        "A": "N",
+        "B": "K",
+        "C": "T",
+        "D": "H"
+      },
+      "old": {
+        "good": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "bad": [],
+        "new": [
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 30,
+      "seed": 5104,
+      "stage": 3,
+      "arm": "B",
+      "pos": {
+        "A": "k",
+        "B": "x",
+        "C": "l",
+        "D": "x",
+        "H": "l",
+        "K": "x",
+        "N": "x",
+        "T": "k"
+      },
+      "urgent": "ABCD",
+      "tests": "ABC",
+      "orders": [
+        "AN",
+        "DH",
+        "AT",
+        "BT",
+        "CH",
+        "CK"
+      ],
+      "initial": {},
+      "final": {
+        "A": "T",
+        "C": "H"
+      },
+      "old": {
+        "good": [],
+        "bad": [
+          "AT",
+          "CH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "mixed": {
+        "good": [
+          "AT",
+          "CH"
+        ],
+        "bad": [],
+        "new": [
+          "AT",
+          "CH"
+        ],
+        "used": [
+          "AT",
+          "CH"
+        ],
+        "passed": true
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AT",
+          "CH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [
+        "AT",
+        "CH"
+      ],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 6,
+          "states_after": 2,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 30,
+          "states_after": 10,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 31,
+      "seed": 5102,
+      "stage": 2,
+      "arm": "R",
+      "pos": {
+        "A": "h",
+        "B": "j",
+        "C": "g",
+        "D": "i",
+        "H": "j",
+        "K": "h",
+        "N": "g",
+        "T": "i"
+      },
+      "urgent": "CABD",
+      "tests": "ABD",
+      "orders": [
+        "DT",
+        "DH",
+        "AK",
+        "AN",
+        "BH",
+        "CN"
+      ],
+      "initial": {
+        "C": "N"
+      },
+      "final": {
+        "A": "K",
+        "B": "H",
+        "C": "N",
+        "D": "T"
+      },
+      "old": {
+        "good": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "bad": [],
+        "new": [
+          "AK",
+          "BH",
+          "DT"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 32,
+      "seed": 5102,
+      "stage": 3,
+      "arm": "R",
+      "pos": {
+        "A": "n",
+        "B": "m",
+        "C": "k",
+        "D": "l",
+        "H": "m",
+        "K": "n",
+        "N": "k",
+        "T": "l"
+      },
+      "urgent": "ABDC",
+      "tests": "ABD",
+      "orders": [
+        "CN",
+        "BH",
+        "CT",
+        "DT",
+        "BK",
+        "AK"
+      ],
+      "initial": {
+        "C": "N"
+      },
+      "final": {
+        "A": "K",
+        "B": "H",
+        "C": "N",
+        "D": "T"
+      },
+      "old": {
+        "good": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "bad": [],
+        "new": [
+          "AK",
+          "BH",
+          "DT"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 33,
+      "seed": 5102,
+      "stage": 3,
+      "arm": "L",
+      "pos": {
+        "A": "h",
+        "B": "x",
+        "C": "p",
+        "D": "d",
+        "H": "h",
+        "K": "x",
+        "N": "d",
+        "T": "x"
+      },
+      "urgent": "ABDC",
+      "tests": "ABD",
+      "orders": [
+        "CN",
+        "BH",
+        "DN",
+        "DT",
+        "AH",
+        "AK"
+      ],
+      "initial": {
+        "C": "N"
+      },
+      "final": {
+        "A": "H",
+        "D": "N"
+      },
+      "old": {
+        "good": [],
+        "bad": [
+          "AH",
+          "DN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "mixed": {
+        "good": [
+          "AH",
+          "DN"
+        ],
+        "bad": [],
+        "new": [
+          "AH",
+          "DN"
+        ],
+        "used": [
+          "AH",
+          "DN"
+        ],
+        "passed": true
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AH",
+          "DN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [
+        "AH",
+        "DN"
+      ],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 6,
+          "states_after": 2,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 30,
+          "states_after": 8,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 34,
+      "seed": 5101,
+      "stage": 2,
+      "arm": "L",
+      "pos": {
+        "A": "h",
+        "B": "x",
+        "C": "i",
+        "D": "x",
+        "H": "x",
+        "K": "g",
+        "N": "i",
+        "T": "h"
+      },
+      "urgent": "ABDC",
+      "tests": "ABD",
+      "orders": [
+        "BT",
+        "AT",
+        "CK",
+        "CN",
+        "AH",
+        "DN"
+      ],
+      "initial": {
+        "C": "K"
+      },
+      "final": {
+        "A": "T",
+        "C": "N"
+      },
+      "old": {
+        "good": [],
+        "bad": [
+          "AT",
+          "CN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "mixed": {
+        "good": [
+          "AT",
+          "CN"
+        ],
+        "bad": [],
+        "new": [
+          "AT",
+          "CN"
+        ],
+        "used": [
+          "AT",
+          "CN"
+        ],
+        "passed": true
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AT",
+          "CN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [
+        "AT",
+        "CN"
+      ],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 6,
+          "states_after": 2,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 30,
+          "states_after": 10,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 35,
+      "seed": 5104,
+      "stage": 3,
+      "arm": "X",
+      "pos": {
+        "A": "n",
+        "B": "m",
+        "C": "l",
+        "D": "k",
+        "H": "k",
+        "K": "l",
+        "N": "n",
+        "T": "m"
+      },
+      "urgent": "ADBC",
+      "tests": "ABC",
+      "orders": [
+        "AN",
+        "DH",
+        "AT",
+        "BT",
+        "DK",
+        "CK"
+      ],
+      "initial": {
+        "D": "T"
+      },
+      "final": {
+        "A": "N",
+        "B": "T",
+        "C": "K",
+        "D": "H"
+      },
+      "old": {
+        "good": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "bad": [],
+        "new": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 36,
+      "seed": 5104,
+      "stage": 3,
+      "arm": "K",
+      "pos": {
+        "A": "l",
+        "B": "m",
+        "C": "n",
+        "D": "o",
+        "H": "o",
+        "K": "n",
+        "N": "l",
+        "T": "m"
+      },
+      "urgent": "ABCD",
+      "tests": "ACD",
+      "orders": [
+        "AN",
+        "DH",
+        "AT",
+        "BT",
+        "CH",
+        "CK"
+      ],
+      "initial": {
+        "B": "T"
+      },
+      "final": {
+        "A": "N",
+        "B": "T",
+        "C": "K",
+        "D": "H"
+      },
+      "old": {
+        "good": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "bad": [],
+        "new": [
+          "AN",
+          "CK",
+          "DH"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 37,
+      "seed": 5103,
+      "stage": 2,
+      "arm": "Z",
+      "pos": {
+        "A": "j",
+        "B": "i",
+        "C": "g",
+        "D": "h",
+        "H": "h",
+        "K": "i",
+        "N": "j",
+        "T": "g"
+      },
+      "urgent": "DCBA",
+      "tests": "ABC",
+      "orders": [
+        "CT",
+        "CH",
+        "BK",
+        "BN",
+        "DH",
+        "AN"
+      ],
+      "initial": {},
+      "final": {
+        "A": "N",
+        "B": "K",
+        "C": "T",
+        "D": "H"
+      },
+      "old": {
+        "good": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "bad": [],
+        "new": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 38,
+      "seed": 5104,
+      "stage": 2,
+      "arm": "B",
+      "pos": {
+        "A": "h",
+        "B": "g",
+        "C": "x",
+        "D": "x",
+        "H": "g",
+        "K": "h",
+        "N": "x",
+        "T": "x"
+      },
+      "urgent": "DCBA",
+      "tests": "ABC",
+      "orders": [
+        "BT",
+        "BH",
+        "CK",
+        "AK",
+        "DH",
+        "AN"
+      ],
+      "initial": {},
+      "final": {
+        "A": "K",
+        "B": "H"
+      },
+      "old": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "mixed": {
+        "good": [
+          "AK",
+          "BH"
+        ],
+        "bad": [],
+        "new": [
+          "AK",
+          "BH"
+        ],
+        "used": [
+          "AK",
+          "BH"
+        ],
+        "passed": true
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [
+        "AK",
+        "BH"
+      ],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 6,
+          "states_after": 2,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 30,
+          "states_after": 10,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 39,
+      "seed": 5101,
+      "stage": 3,
+      "arm": "B",
+      "pos": {
+        "A": "j",
+        "B": "d",
+        "C": "x",
+        "D": "x",
+        "H": "x",
+        "K": "j",
+        "N": "d",
+        "T": "x"
+      },
+      "urgent": "ABCD",
+      "tests": "ABC",
+      "orders": [
+        "DN",
+        "AH",
+        "BN",
+        "BT",
+        "AK",
+        "CK"
+      ],
+      "initial": {},
+      "final": {
+        "A": "K",
+        "B": "N"
+      },
+      "old": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "mixed": {
+        "good": [
+          "AK",
+          "BN"
+        ],
+        "bad": [],
+        "new": [
+          "AK",
+          "BN"
+        ],
+        "used": [
+          "AK",
+          "BN"
+        ],
+        "passed": true
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [
+        "AK",
+        "BN"
+      ],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 6,
+          "states_after": 2,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 30,
+          "states_after": 10,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 40,
+      "seed": 5101,
+      "stage": 3,
+      "arm": "R",
+      "pos": {
+        "A": "m",
+        "B": "n",
+        "C": "l",
+        "D": "o",
+        "H": "m",
+        "K": "l",
+        "N": "o",
+        "T": "n"
+      },
+      "urgent": "CABD",
+      "tests": "ABD",
+      "orders": [
+        "DN",
+        "AH",
+        "DT",
+        "BT",
+        "CH",
+        "CK"
+      ],
+      "initial": {
+        "C": "K"
+      },
+      "final": {
+        "A": "H",
+        "B": "T",
+        "C": "K",
+        "D": "N"
+      },
+      "old": {
+        "good": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "bad": [],
+        "new": [
+          "AH",
+          "BT",
+          "DN"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 41,
+      "seed": 5103,
+      "stage": 3,
+      "arm": "B",
+      "pos": {
+        "A": "d",
+        "B": "k",
+        "C": "x",
+        "D": "x",
+        "H": "k",
+        "K": "x",
+        "N": "x",
+        "T": "d"
+      },
+      "urgent": "ABCD",
+      "tests": "ABC",
+      "orders": [
+        "AN",
+        "DH",
+        "AT",
+        "CT",
+        "BH",
+        "BK"
+      ],
+      "initial": {},
+      "final": {
+        "A": "T",
+        "B": "H"
+      },
+      "old": {
+        "good": [],
+        "bad": [
+          "AT",
+          "BH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "mixed": {
+        "good": [
+          "AT",
+          "BH"
+        ],
+        "bad": [],
+        "new": [
+          "AT",
+          "BH"
+        ],
+        "used": [
+          "AT",
+          "BH"
+        ],
+        "passed": true
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AT",
+          "BH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [
+        "AT",
+        "BH"
+      ],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 6,
+          "states_after": 2,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 30,
+          "states_after": 10,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 42,
+      "seed": 5102,
+      "stage": 2,
+      "arm": "Z",
+      "pos": {
+        "A": "i",
+        "B": "h",
+        "C": "j",
+        "D": "g",
+        "H": "h",
+        "K": "i",
+        "N": "j",
+        "T": "g"
+      },
+      "urgent": "DCBA",
+      "tests": "ABC",
+      "orders": [
+        "DT",
+        "DH",
+        "AK",
+        "AN",
+        "BH",
+        "CN"
+      ],
+      "initial": {},
+      "final": {
+        "A": "K",
+        "B": "H",
+        "C": "N",
+        "D": "T"
+      },
+      "old": {
+        "good": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "bad": [],
+        "new": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 43,
+      "seed": 5104,
+      "stage": 2,
+      "arm": "L",
+      "pos": {
+        "A": "g",
+        "B": "h",
+        "C": "i",
+        "D": "x",
+        "H": "h",
+        "K": "x",
+        "N": "i",
+        "T": "x"
+      },
+      "urgent": "ACBD",
+      "tests": "BCD",
+      "orders": [
+        "BT",
+        "BH",
+        "CK",
+        "CN",
+        "DH",
+        "AN"
+      ],
+      "initial": {
+        "A": "N"
+      },
+      "final": {
+        "B": "H",
+        "C": "N"
+      },
+      "old": {
+        "good": [],
+        "bad": [
+          "BH",
+          "CN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "mixed": {
+        "good": [
+          "BH",
+          "CN"
+        ],
+        "bad": [],
+        "new": [
+          "BH",
+          "CN"
+        ],
+        "used": [
+          "BH",
+          "CN"
+        ],
+        "passed": true
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "BH",
+          "CN"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [
+        "BH",
+        "CN"
+      ],
+      "probe": "B",
+      "inference": {
+        "shared": {
+          "states_before": 6,
+          "states_after": 2,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 30,
+          "states_after": 8,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 44,
+      "seed": 5102,
+      "stage": 2,
+      "arm": "X",
+      "pos": {
+        "A": "j",
+        "B": "h",
+        "C": "i",
+        "D": "g",
+        "H": "h",
+        "K": "j",
+        "N": "i",
+        "T": "g"
+      },
+      "urgent": "DACB",
+      "tests": "ABC",
+      "orders": [
+        "DT",
+        "BT",
+        "AK",
+        "CK",
+        "BH",
+        "CN"
+      ],
+      "initial": {
+        "C": "T"
+      },
+      "final": {
+        "A": "K",
+        "B": "H",
+        "C": "N",
+        "D": "T"
+      },
+      "old": {
+        "good": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "bad": [],
+        "new": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 45,
+      "seed": 5102,
+      "stage": 2,
+      "arm": "B",
+      "pos": {
+        "A": "h",
+        "B": "g",
+        "C": "x",
+        "D": "x",
+        "H": "x",
+        "K": "x",
+        "N": "h",
+        "T": "g"
+      },
+      "urgent": "CADB",
+      "tests": "ABC",
+      "orders": [
+        "DT",
+        "BT",
+        "AK",
+        "AN",
+        "BH",
+        "CN"
+      ],
+      "initial": {},
+      "final": {
+        "A": "N",
+        "B": "T"
+      },
+      "old": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "mixed": {
+        "good": [
+          "AN",
+          "BT"
+        ],
+        "bad": [],
+        "new": [
+          "AN",
+          "BT"
+        ],
+        "used": [
+          "AN",
+          "BT"
+        ],
+        "passed": true
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [
+        "AN",
+        "BT"
+      ],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 6,
+          "states_after": 2,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 30,
+          "states_after": 10,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 46,
+      "seed": 5104,
+      "stage": 2,
+      "arm": "R",
+      "pos": {
+        "A": "g",
+        "B": "i",
+        "C": "h",
+        "D": "j",
+        "H": "j",
+        "K": "h",
+        "N": "g",
+        "T": "i"
+      },
+      "urgent": "ABCD",
+      "tests": "BCD",
+      "orders": [
+        "BT",
+        "BH",
+        "CK",
+        "AK",
+        "DH",
+        "AN"
+      ],
+      "initial": {
+        "A": "N"
+      },
+      "final": {
+        "A": "N",
+        "B": "T",
+        "C": "K",
+        "D": "H"
+      },
+      "old": {
+        "good": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "bad": [],
+        "new": [
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 47,
+      "seed": 5102,
+      "stage": 2,
+      "arm": "L",
+      "pos": {
+        "A": "h",
+        "B": "i",
+        "C": "g",
+        "D": "x",
+        "H": "x",
+        "K": "x",
+        "N": "h",
+        "T": "i"
+      },
+      "urgent": "CBAD",
+      "tests": "ABD",
+      "orders": [
+        "DT",
+        "BT",
+        "AK",
+        "AN",
+        "BH",
+        "CN"
+      ],
+      "initial": {
+        "C": "N"
+      },
+      "final": {
+        "A": "N",
+        "B": "T"
+      },
+      "old": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "mixed": {
+        "good": [
+          "AN",
+          "BT"
+        ],
+        "bad": [],
+        "new": [
+          "AN",
+          "BT"
+        ],
+        "used": [
+          "AN",
+          "BT"
+        ],
+        "passed": true
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BT"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [
+        "AN",
+        "BT"
+      ],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 6,
+          "states_after": 2,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 30,
+          "states_after": 10,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 4,
+          "after": 3,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    },
+    {
+      "slot": 48,
+      "seed": 5103,
+      "stage": 3,
+      "arm": "Z",
+      "pos": {
+        "A": "k",
+        "B": "n",
+        "C": "l",
+        "D": "m",
+        "H": "m",
+        "K": "n",
+        "N": "k",
+        "T": "l"
+      },
+      "urgent": "ABCD",
+      "tests": "ABC",
+      "orders": [
+        "AN",
+        "DH",
+        "AT",
+        "CT",
+        "DK",
+        "BK"
+      ],
+      "initial": {},
+      "final": {
+        "A": "N",
+        "B": "K",
+        "C": "T",
+        "D": "H"
+      },
+      "old": {
+        "good": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "bad": [],
+        "new": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "used": [],
+        "passed": true
+      },
+      "mixed": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "other": {
+        "good": [],
+        "bad": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "new": [],
+        "used": [],
+        "passed": false
+      },
+      "switched": [],
+      "probe": "A",
+      "inference": {
+        "shared": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "one_exception": {
+          "states_before": 3,
+          "states_after": 1,
+          "before": 3,
+          "after": 1,
+          "contains_true": true,
+          "result": "identified"
+        },
+        "unrestricted": {
+          "states_before": 24,
+          "states_after": 6,
+          "before": 24,
+          "after": 6,
+          "contains_true": true,
+          "result": "ambiguous"
+        }
+      }
+    }
+  ]
+}
