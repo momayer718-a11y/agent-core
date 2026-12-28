@@ -1,0 +1,3340 @@
+{
+  "planned": 0,
+  "returned": 0,
+  "sealed": 0,
+  "single": [
+    [
+      "L",
+      1,
+      "0",
+      5
+    ],
+    [
+      "L",
+      1,
+      "1",
+      5
+    ],
+    [
+      "L",
+      2,
+      "0",
+      5
+    ],
+    [
+      "L",
+      2,
+      "1",
+      5
+    ],
+    [
+      "L",
+      3,
+      "0",
+      5
+    ],
+    [
+      "L",
+      3,
+      "1",
+      5
+    ],
+    [
+      "L",
+      4,
+      "0",
+      5
+    ],
+    [
+      "L",
+      4,
+      "1",
+      5
+    ],
+    [
+      "L",
+      5,
+      "0",
+      5
+    ],
+    [
+      "L",
+      5,
+      "1",
+      5
+    ],
+    [
+      "L",
+      6,
+      "0",
+      5
+    ],
+    [
+      "L",
+      6,
+      "1",
+      5
+    ],
+    [
+      "L",
+      7,
+      "0",
+      5
+    ],
+    [
+      "L",
+      7,
+      "1",
+      5
+    ],
+    [
+      "R",
+      1,
+      "0",
+      5
+    ],
+    [
+      "R",
+      1,
+      "1",
+      5
+    ],
+    [
+      "R",
+      2,
+      "0",
+      5
+    ],
+    [
+      "R",
+      2,
+      "1",
+      5
+    ],
+    [
+      "R",
+      3,
+      "0",
+      5
+    ],
+    [
+      "R",
+      3,
+      "1",
+      5
+    ],
+    [
+      "R",
+      4,
+      "0",
+      5
+    ],
+    [
+      "R",
+      4,
+      "1",
+      5
+    ],
+    [
+      "R",
+      5,
+      "0",
+      5
+    ],
+    [
+      "R",
+      5,
+      "1",
+      5
+    ],
+    [
+      "R",
+      6,
+      "0",
+      5
+    ],
+    [
+      "R",
+      6,
+      "1",
+      5
+    ],
+    [
+      "R",
+      7,
+      "0",
+      5
+    ],
+    [
+      "R",
+      7,
+      "1",
+      5
+    ]
+  ],
+  "matched": [
+    {
+      "load": 8,
+      "off": [],
+      "first": "test L",
+      "exact_cost": 1,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 3,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "4"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 1,
+      "same_rich_work": true
+    },
+    {
+      "load": 10,
+      "off": [],
+      "first": "test L",
+      "exact_cost": 1,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 3,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "5"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 2,
+      "same_rich_work": true
+    },
+    {
+      "load": 9,
+      "off": [],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 1,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "5"
+        ],
+        [
+          "flip",
+          "R",
+          "5"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 3,
+      "same_rich_work": true
+    },
+    {
+      "load": 12,
+      "off": [
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 3,
+      "full_forms_after_test": 3,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "1"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "5"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 4,
+      "same_rich_work": false
+    },
+    {
+      "load": 12,
+      "off": [
+        4
+      ],
+      "first": "test L",
+      "exact_cost": 1,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 3,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "6"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 5,
+      "same_rich_work": true
+    },
+    {
+      "load": 12,
+      "off": [],
+      "first": "test L",
+      "exact_cost": 1,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 4,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "6"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 6,
+      "same_rich_work": true
+    },
+    {
+      "load": 11,
+      "off": [
+        4
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 1,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "6"
+        ],
+        [
+          "flip",
+          "R",
+          "6"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 7,
+      "same_rich_work": true
+    },
+    {
+      "load": 11,
+      "off": [],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 1,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "6"
+        ],
+        [
+          "flip",
+          "R",
+          "6"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 8,
+      "same_rich_work": true
+    },
+    {
+      "load": 11,
+      "off": [
+        5
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 1,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "6"
+        ],
+        [
+          "flip",
+          "R",
+          "6"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 9,
+      "same_rich_work": true
+    },
+    {
+      "load": 11,
+      "off": [],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 1,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "6"
+        ],
+        [
+          "flip",
+          "L",
+          "6"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 10,
+      "same_rich_work": false
+    },
+    {
+      "load": 11,
+      "off": [
+        5
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 1,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "6"
+        ],
+        [
+          "flip",
+          "L",
+          "6"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 11,
+      "same_rich_work": true
+    },
+    {
+      "load": 11,
+      "off": [
+        7
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 1,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "6"
+        ],
+        [
+          "flip",
+          "L",
+          "6"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 12,
+      "same_rich_work": true
+    },
+    {
+      "load": 10,
+      "off": [
+        5,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 2,
+      "full_forms_after_test": 2,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "1"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "4"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 13,
+      "same_rich_work": false
+    },
+    {
+      "load": 10,
+      "off": [
+        5
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 2,
+      "full_forms_after_test": 2,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "1"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "4"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 14,
+      "same_rich_work": false
+    },
+    {
+      "load": 10,
+      "off": [
+        3,
+        5
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 1,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "1"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "4"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 15,
+      "same_rich_work": true
+    },
+    {
+      "load": 11,
+      "off": [
+        4,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 3,
+      "cheapest_forms": 4,
+      "full_forms_after_test": 0,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "1"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "5"
+        ],
+        [
+          "flip",
+          "L",
+          "5"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 45,
+      "Q": 5,
+      "slot": 16,
+      "same_rich_work": false
+    },
+    {
+      "load": 11,
+      "off": [
+        4
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 1,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "6"
+        ],
+        [
+          "flip",
+          "L",
+          "6"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 17,
+      "same_rich_work": true
+    },
+    {
+      "load": 11,
+      "off": [
+        4,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 3,
+      "cheapest_forms": 4,
+      "full_forms_after_test": 0,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "1"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "5"
+        ],
+        [
+          "flip",
+          "L",
+          "5"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 45,
+      "Q": 5,
+      "slot": 18,
+      "same_rich_work": false
+    },
+    {
+      "load": 8,
+      "off": [
+        5,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 1,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 3,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "4"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 19,
+      "same_rich_work": true
+    },
+    {
+      "load": 8,
+      "off": [
+        5
+      ],
+      "first": "test L",
+      "exact_cost": 1,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 3,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "4"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 20,
+      "same_rich_work": true
+    },
+    {
+      "load": 8,
+      "off": [
+        3,
+        5
+      ],
+      "first": "test L",
+      "exact_cost": 1,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 2,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "4"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 21,
+      "same_rich_work": true
+    },
+    {
+      "load": 12,
+      "off": [
+        5,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 2,
+      "full_forms_after_test": 2,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "2"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "4"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 22,
+      "same_rich_work": false
+    },
+    {
+      "load": 12,
+      "off": [
+        5,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 2,
+      "full_forms_after_test": 2,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "2"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "4"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 23,
+      "same_rich_work": false
+    },
+    {
+      "load": 12,
+      "off": [
+        5,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 2,
+      "full_forms_after_test": 2,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "2"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "4"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 24,
+      "same_rich_work": false
+    },
+    {
+      "load": 9,
+      "off": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 3,
+      "cheapest_forms": 2,
+      "full_forms_after_test": 0,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "2"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "3"
+        ],
+        [
+          "flip",
+          "L",
+          "3"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 45,
+      "Q": 5,
+      "slot": 25,
+      "same_rich_work": false
+    },
+    {
+      "load": 9,
+      "off": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 1,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "5"
+        ],
+        [
+          "flip",
+          "L",
+          "5"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 26,
+      "same_rich_work": true
+    },
+    {
+      "load": 9,
+      "off": [
+        4,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 1,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "5"
+        ],
+        [
+          "flip",
+          "L",
+          "5"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 27,
+      "same_rich_work": true
+    },
+    {
+      "load": 12,
+      "off": [
+        4,
+        5,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 1,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "3"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "3"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 28,
+      "same_rich_work": true
+    },
+    {
+      "load": 12,
+      "off": [
+        4,
+        5,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 1,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "3"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "3"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 29,
+      "same_rich_work": true
+    },
+    {
+      "load": 12,
+      "off": [
+        5,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 2,
+      "full_forms_after_test": 2,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "2"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "4"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 30,
+      "same_rich_work": true
+    },
+    {
+      "load": 10,
+      "off": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 1,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "2"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "3"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 31,
+      "same_rich_work": true
+    },
+    {
+      "load": 10,
+      "off": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 1,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "2"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "3"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 32,
+      "same_rich_work": true
+    },
+    {
+      "load": 10,
+      "off": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 2,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 1,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "2"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "3"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 33,
+      "same_rich_work": true
+    },
+    {
+      "load": 9,
+      "off": [
+        4,
+        5,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 3,
+      "cheapest_forms": 2,
+      "full_forms_after_test": 0,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "2"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "3"
+        ],
+        [
+          "flip",
+          "L",
+          "3"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 45,
+      "Q": 5,
+      "slot": 34,
+      "same_rich_work": false
+    },
+    {
+      "load": 9,
+      "off": [
+        4,
+        5,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 3,
+      "cheapest_forms": 2,
+      "full_forms_after_test": 0,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "2"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "3"
+        ],
+        [
+          "flip",
+          "R",
+          "3"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 45,
+      "Q": 5,
+      "slot": 35,
+      "same_rich_work": false
+    },
+    {
+      "load": 9,
+      "off": [
+        4,
+        5,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 3,
+      "cheapest_forms": 2,
+      "full_forms_after_test": 0,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "2"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "3"
+        ],
+        [
+          "flip",
+          "L",
+          "3"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 45,
+      "Q": 5,
+      "slot": 36,
+      "same_rich_work": false
+    },
+    {
+      "load": 8,
+      "off": [
+        5,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 1,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 3,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "4"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 37,
+      "same_rich_work": false
+    },
+    {
+      "load": 8,
+      "off": [
+        5,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 1,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 3,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "L",
+          "0",
+          "4"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "send",
+          "L"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 38,
+      "same_rich_work": false
+    },
+    {
+      "load": 8,
+      "off": [
+        5,
+        6
+      ],
+      "first": "test L",
+      "exact_cost": 1,
+      "cheapest_forms": 1,
+      "full_forms_after_test": 3,
+      "actions": [
+        [
+          "look"
+        ],
+        [
+          "test",
+          "L"
+        ],
+        [
+          "move",
+          "R",
+          "0",
+          "4"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "send",
+          "R"
+        ],
+        [
+          "end"
+        ]
+      ],
+      "score": 54,
+      "Q": 5,
+      "slot": 39,
+      "same_rich_work": true
+    }
+  ],
+  "adaptive": [
+    {
+      "seed": 1427,
+      "steps": [
+        {
+          "load": 9,
+          "off": [],
+          "first": "test L",
+          "exact_cost": 2,
+          "cheapest_forms": 1,
+          "full_forms_after_test": 1,
+          "actions": [
+            [
+              "look"
+            ],
+            [
+              "test",
+              "L"
+            ],
+            [
+              "move",
+              "R",
+              "0",
+              "5"
+            ],
+            [
+              "flip",
+              "R",
+              "5"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "end"
+            ]
+          ],
+          "score": 54,
+          "Q": 5,
+          "cut": [],
+          "restored": false,
+          "early": false
+        },
+        {
+          "load": 11,
+          "off": [
+            5
+          ],
+          "first": "test L",
+          "exact_cost": 2,
+          "cheapest_forms": 1,
+          "full_forms_after_test": 1,
+          "actions": [
+            [
+              "look"
+            ],
+            [
+              "test",
+              "L"
+            ],
+            [
+              "move",
+              "R",
+              "0",
+              "6"
+            ],
+            [
+              "flip",
+              "R",
+              "6"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "end"
+            ]
+          ],
+          "score": 54,
+          "Q": 5,
+          "cut": [
+            5
+          ],
+          "restored": true,
+          "early": false
+        },
+        {
+          "load": 10,
+          "off": [
+            5,
+            6
+          ],
+          "first": "test L",
+          "exact_cost": 2,
+          "cheapest_forms": 2,
+          "full_forms_after_test": 2,
+          "actions": [
+            [
+              "look"
+            ],
+            [
+              "test",
+              "L"
+            ],
+            [
+              "move",
+              "R",
+              "0",
+              "1"
+            ],
+            [
+              "move",
+              "R",
+              "0",
+              "4"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "end"
+            ]
+          ],
+          "score": 54,
+          "Q": 5,
+          "cut": [
+            6
+          ],
+          "restored": true,
+          "early": false
+        },
+        {
+          "load": 12,
+          "off": [
+            1,
+            4,
+            5,
+            6
+          ],
+          "first": "test L",
+          "exact_cost": 2,
+          "cheapest_forms": 1,
+          "full_forms_after_test": 1,
+          "actions": [
+            [
+              "look"
+            ],
+            [
+              "test",
+              "L"
+            ],
+            [
+              "move",
+              "R",
+              "0",
+              "3"
+            ],
+            [
+              "move",
+              "R",
+              "0",
+              "3"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "send",
+              "R"
+            ],
+            [
+              "end"
+            ]
+          ],
+          "score": 54,
+          "Q": 5,
+          "cut": [
+            1,
+            4
+          ],
+          "restored": true,
+          "early": false
+        }
+      ]
+    },
+    {
+      "seed": 2689,
+      "steps": [
+        {
+          "load": 8,
+          "off": [],
+          "first": "test L",
+          "exact_cost": 1,
+          "cheapest_forms": 1,
+          "full_forms_after_test": 3,
+          "actions": [
+            [
+              "look"
+            ],
+            [
+              "test",
+              "L"
+            ],
+            [
+              "move",
+              "L",
+              "0",
+              "4"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "end"
+            ]
+          ],
+          "score": 54,
+          "Q": 5,
+          "cut": [],
+          "restored": false,
+          "early": false
+        },
+        {
+          "load": 12,
+          "off": [
+            4
+          ],
+          "first": "test L",
+          "exact_cost": 1,
+          "cheapest_forms": 1,
+          "full_forms_after_test": 3,
+          "actions": [
+            [
+              "look"
+            ],
+            [
+              "test",
+              "L"
+            ],
+            [
+              "move",
+              "L",
+              "0",
+              "6"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "end"
+            ]
+          ],
+          "score": 54,
+          "Q": 5,
+          "cut": [
+            4
+          ],
+          "restored": true,
+          "early": false
+        },
+        {
+          "load": 11,
+          "off": [
+            4,
+            6
+          ],
+          "first": "test L",
+          "exact_cost": 3,
+          "cheapest_forms": 4,
+          "full_forms_after_test": 0,
+          "actions": [
+            [
+              "look"
+            ],
+            [
+              "test",
+              "L"
+            ],
+            [
+              "move",
+              "L",
+              "0",
+              "1"
+            ],
+            [
+              "move",
+              "L",
+              "0",
+              "5"
+            ],
+            [
+              "flip",
+              "L",
+              "5"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "end"
+            ]
+          ],
+          "score": 45,
+          "Q": 5,
+          "cut": [
+            6
+          ],
+          "restored": true,
+          "early": false
+        },
+        {
+          "load": 9,
+          "off": [
+            1,
+            4,
+            5,
+            6
+          ],
+          "first": "test L",
+          "exact_cost": 3,
+          "cheapest_forms": 2,
+          "full_forms_after_test": 0,
+          "actions": [
+            [
+              "look"
+            ],
+            [
+              "test",
+              "L"
+            ],
+            [
+              "move",
+              "L",
+              "0",
+              "2"
+            ],
+            [
+              "move",
+              "L",
+              "0",
+              "3"
+            ],
+            [
+              "flip",
+              "L",
+              "3"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "end"
+            ]
+          ],
+          "score": 45,
+          "Q": 5,
+          "cut": [
+            1,
+            5
+          ],
+          "restored": true,
+          "early": false
+        }
+      ]
+    },
+    {
+      "seed": 3911,
+      "steps": [
+        {
+          "load": 10,
+          "off": [],
+          "first": "test L",
+          "exact_cost": 1,
+          "cheapest_forms": 1,
+          "full_forms_after_test": 3,
+          "actions": [
+            [
+              "look"
+            ],
+            [
+              "test",
+              "L"
+            ],
+            [
+              "move",
+              "L",
+              "0",
+              "5"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "end"
+            ]
+          ],
+          "score": 54,
+          "Q": 5,
+          "cut": [],
+          "restored": false,
+          "early": false
+        },
+        {
+          "load": 11,
+          "off": [
+            5
+          ],
+          "first": "test L",
+          "exact_cost": 2,
+          "cheapest_forms": 1,
+          "full_forms_after_test": 1,
+          "actions": [
+            [
+              "look"
+            ],
+            [
+              "test",
+              "L"
+            ],
+            [
+              "move",
+              "L",
+              "0",
+              "6"
+            ],
+            [
+              "flip",
+              "L",
+              "6"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "end"
+            ]
+          ],
+          "score": 54,
+          "Q": 5,
+          "cut": [
+            5
+          ],
+          "restored": true,
+          "early": false
+        },
+        {
+          "load": 8,
+          "off": [
+            5,
+            6
+          ],
+          "first": "test L",
+          "exact_cost": 1,
+          "cheapest_forms": 1,
+          "full_forms_after_test": 3,
+          "actions": [
+            [
+              "look"
+            ],
+            [
+              "test",
+              "L"
+            ],
+            [
+              "move",
+              "L",
+              "0",
+              "4"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "end"
+            ]
+          ],
+          "score": 54,
+          "Q": 5,
+          "cut": [
+            6
+          ],
+          "restored": true,
+          "early": false
+        },
+        {
+          "load": 12,
+          "off": [
+            4,
+            5,
+            6
+          ],
+          "first": "test L",
+          "exact_cost": 2,
+          "cheapest_forms": 1,
+          "full_forms_after_test": 1,
+          "actions": [
+            [
+              "look"
+            ],
+            [
+              "test",
+              "L"
+            ],
+            [
+              "move",
+              "L",
+              "0",
+              "3"
+            ],
+            [
+              "move",
+              "L",
+              "0",
+              "3"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "send",
+              "L"
+            ],
+            [
+              "end"
+            ]
+          ],
+          "score": 54,
+          "Q": 5,
+          "cut": [
+            4
+          ],
+          "restored": true,
+          "early": false
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "stable": 39,
+    "same_rich_work": 24,
+    "full_after_test": 33,
+    "new_cuts": 9,
+    "restored": 9,
+    "all_three": 3,
+    "early": 0
+  }
+}

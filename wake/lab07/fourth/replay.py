@@ -3,6 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 from aggregate import aggregate
+from fresh import run as fresh_control, verify as check_fresh
 from basin import analyze, bare, schedule
 from calibration import run as calibrated
 from controls import trace_checks
@@ -134,6 +135,8 @@ def validate(root=BASE,deep=True):
     counts=details(root)
     same(make_summary(counts),load((root/'summary.json').read_text()),'summary')
     if deep:
+        same(fresh_control(rows(root,'records.jsonl')),load((root/'fresh.json').read_text()),'no history control')
+        require(check_fresh(load((root/'fresh.json').read_text()))==25,'shadow paths')
         computed=calibrated()
         same(computed,load((root/'calibration.json').read_text()),'calibration')
         require(price_check(computed)==39,'independent allocation')
