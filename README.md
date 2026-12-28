@@ -6,7 +6,9 @@ Agent Core 从一份单机执行账本出发，研究怎样用一套协议或命
 
 [运行账本](LEDGER.md) · [研究全景与复算](RESEARCH.md) · [已实现、未实现与路线图](ROADMAP.md) · [逐次研究笔记](fieldnotes/README.md)
 
-## 最新研究 · 换一个世界，凭什么说它还是它
+**[实时研究与验收](https://github.com/momayer718-a11y/agent-core/blob/research/agent-worlds/wake/LIVE.md)**　五条线独立试验，另有工程验收与只读核对追试。合成现场与可复查的反例分支发布，账本接口保持不变。
+
+## 上一阶段 · 换一个世界，凭什么说它还是它
 
 在上一个世界，加一条线，能让两个落后的分组追上满分。在新世界，做出同样改变的动作听起来像一句 `wwvvvvvvvvvvviii`。
 
@@ -75,7 +77,7 @@ python3 -B -m afterlight.reproduce
 
 ## 接下来的问题
 
-**[规划讨论稿 · 当一个世界只是一回合，环境会不会也是一个 Agent？](https://github.com/momayer718-a11y/agent-core/blob/9e74fd23e02ea4036e3f1299385282a1d706514d/wake/AGENDA.md)**　[机器人、世界模型与交互环境选读](https://github.com/momayer718-a11y/agent-core/blob/9e74fd23e02ea4036e3f1299385282a1d706514d/wake/READING.md) · 五项拟议研究均未启动。
+**[规划讨论稿 · 当一个世界只是一回合，环境会不会也是一个 Agent？](https://github.com/momayer718-a11y/agent-core/blob/9e74fd23e02ea4036e3f1299385282a1d706514d/wake/AGENDA.md)**　[机器人、世界模型与交互环境选读](https://github.com/momayer718-a11y/agent-core/blob/9e74fd23e02ea4036e3f1299385282a1d706514d/wake/READING.md) · [进入实测 · 五项研究及工程验收进度](https://github.com/momayer718-a11y/agent-core/blob/research/agent-worlds/wake/LIVE.md)。
 
 这一次新世界仍然给出了全部满分位置，并且总有一个排在最前面。下一次可以撤掉这张清单，只让每位访客试探几个局部位置。如果一种功能还能反复出现，它依赖的是可见顺序、寻找机会的方式，还是上一次行动对环境留下的影响？
 

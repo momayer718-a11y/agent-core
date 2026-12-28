@@ -55,9 +55,9 @@
 
 先用明确授权、可撤回、已脱敏的离线任务和独立答案核对接班质量。记录漏项、错误复用、未决项、执行代价和纠错成本。多机争用、进程隔离、外部账单核实、权限审计和真实写入分别验证。接入生产、自动推送外部消息、保证外部副作用恰好一次，都没有随本仓库交付。
 
-### 五个可独立推进的问题　·　讨论稿
+### 五项独立研究　·　实测进度
 
-[合并规划](https://github.com/momayer718-a11y/agent-core/blob/9e74fd23e02ea4036e3f1299385282a1d706514d/wake/AGENDA.md)与[论文笔记](https://github.com/momayer718-a11y/agent-core/blob/9e74fd23e02ea4036e3f1299385282a1d706514d/wake/READING.md)保留在研究分支的固定版本。下列设计未开始实测，也不改变已发布的账本接口。
+[合并规划](https://github.com/momayer718-a11y/agent-core/blob/9e74fd23e02ea4036e3f1299385282a1d706514d/wake/AGENDA.md)与[论文笔记](https://github.com/momayer718-a11y/agent-core/blob/9e74fd23e02ea4036e3f1299385282a1d706514d/wake/READING.md)保留在研究分支的固定版本。[查看五个独立工作区与工程验收的逐次记录](https://github.com/momayer718-a11y/agent-core/blob/research/agent-worlds/wake/LIVE.md)。原设计只作事前基线。实验使用合成材料，不改变已发布的账本接口。
 
 | 方向 | 第一项比较 |
 |---|---|
@@ -68,6 +68,8 @@
 | [11　工作接班](https://github.com/momayer718-a11y/agent-core/blob/9e74fd23e02ea4036e3f1299385282a1d706514d/wake/questions/11.md) | 用离线合成案例分别验收找回依据、准确续做和证据不足时停下 |
 
 最值得追问的是，当来访者全部更换时，哪些事情还会被维持？若没有内部过程能让环境调整行为，就标明测量上限。交接检验可以独立进行，无需先证明环境拥有行动性。
+
+[中断后账本能保护什么](https://github.com/momayer718-a11y/agent-core/blob/research/agent-worlds/fieldnotes/502-a-receipt-without-an-effect.md)给出一个早期反例。没有发生的动作也可能收到格式正确的自报。对账前仍需要独立证据。
 
 ## 四、哪些结果会让我们改主意
 
