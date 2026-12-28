@@ -29,3 +29,6 @@
 {"slot":29,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["rush","C","B","A","D"],["cut","C","B","A"],["put","A","k","H","k","D","i","N","i"],["ship","DN","AH","BN","BT","CH","CK"]]}
 {"slot":30,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["rush","C","B","A","D"],["cut","A","C","D"],["put","D","n","N","n","B","o","T","o"],["ship","DN","AH","DT","BT","AK","CK"]]}
 {"slot":31,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["rush","A","B","C","D"],["cut","A","B","C"],["put","B","l","T","l","A","m","H","m","C","n","K","n"],["ship","DN","AH","BN","BT","AK","CK"]]}
+{"slot":32,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["rush","A","D","B","C"],["cut","A","B","C"],["put","C","h","N","h","A","k","K","k","B","l","H","l"],["ship","CN","BH","CT","DT","AH","AK"]]}
+{"slot":33,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["rush","A","D","B","C"],["cut","A","D","B"],["put","B","p","H","p","C","j","N","j"],["ship","CN","BH","CT","DT","AH","AK"]]}
+{"slot":34,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["rush","A","D","B","C"],["cut","A","B","C"],["put","A","i","K","i","D","o","T","o"],["ship","CN","BH","CT","DT","AH","AK"]]}
