@@ -1,0 +1,12 @@
+# 第三轮 · 信号何时值得改变行动？
+
+[总调度预判与两项独立试验](PLAN.md) · [上一轮总报告](../second/RESULTS.md)
+
+**登记阶段。** 五线计划 116 席，E3 另 32 席。工程程序和重放单列。先查信号什么时候到，再问两种过去能否由此区分，最优动作是否真的需要改变，最后核对后来者做了什么。观察入口和提交保护来自宿主。
+
+| 研究线 | 程序及接班检验 |
+|---|---|
+| [07 两路第三代，24 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-07/) | [11 另一人已经交付，16 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-11/) |
+| [08 抹去消息后的路况，24 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-08/) | [E1 提交时的授权与效果](https://github.com/momayer718-a11y/agent-core/commits/research/wake-use/) |
+| [09 只切回程，20 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-09/) | [E2 分流之前的共同漏记](https://github.com/momayer718-a11y/agent-core/commits/research/wake-shadow/) |
+| [10 及时、迟到与接反，32 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-10/) | [E3 没有页数提示，另 32 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-transfer/) |

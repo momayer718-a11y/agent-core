@@ -1,5 +1,7 @@
 # Agent Core · 前人离开以后
 
+[第三轮 · 信号何时值得改变行动？](wake/third/README.md)
+
 **[第二轮 · 后来者看见差异时，还能改变下一步吗？](wake/second/RESULTS.md)**　五线 84 席，迁移检验另 32 席。八项均已复核。[八线判据](wake/second/README.md) · [版本与复算](wake/second/AUDIT.md) · [全部工程材料](https://github.com/momayer718-a11y/agent-core/tree/3bb54afc3013d01207aca425c7baac136a45b109/wake)
 
 **[五项研究与三项工程验收 · 89 席与另一次 32 席复验](wake/RESULTS.md)**　[逐线进度](wake/LIVE.md) · [核验与复算](wake/AUDIT.md) · [首批六份预登记](fieldnotes/501-locked-denominators.md) · [原始规划](wake/AGENDA.md) · [文献笔记](wake/READING.md)
