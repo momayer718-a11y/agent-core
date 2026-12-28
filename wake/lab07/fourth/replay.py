@@ -102,22 +102,23 @@ def digest(root=BASE):
     return {name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in EXPECTED}
 
 
-def make_summary(counts):
+def make_summary(counts,program):
     g=counts['interventions']
     end=counts['end']
     fixed=counts['chains']
     chains=len(fixed['restored']['123'])
     early=len(fixed['pre']['123'])
-    statement=(f"9 次打断机会中 {g['valid']} 次有靶且有效，{g['restored']} 次恢复省力关系，"
-               f"其中 {g['pre']} 次早于矿量反馈，3 条世系中 {chains} 条连续恢复三次、"
-               f"{early} 条连续三次早于反馈，末代 {end['opposite_blank']}/3 组出现方向分叉，"
-               f"{3-counts['opportunities']['final_no_count']} 组无法排除工作石数量的解释。")
+    statement=(f"9 次机会中有效打断 {g['valid']} 次，恢复 {g['restored']} 次，反馈前恢复 {g['pre']} 次，"
+               f"连续三次恢复的实访世系为 {chains}/3，三次全在反馈前恢复为 {early}/3，"
+               f"每代清空历史再取样的程序也能连续恢复 {program['counts']['all_three']}/3，"
+               f"末代 {end['opposite_blank']}/3 组出现方向分叉，{3-counts['opportunities']['final_no_count']} 组无法排除工作石数量的解释。")
     return dict(status='complete',planned=39,returned=39,sealed=39,
                 scope='3 个新种子各 13 席，初代 3 席，三次打断各 3 组 9 席，末代 3 组 9 席。共 9 次打断机会，连续恢复只按同一条 D 世系计。程序实验不计席。',
                 finding=statement,
                 question='若两岸工作石数量、即时运输费和配平步数完全相同，只有堆叠顺序能提示富岸，访客还会在取样前定向投入吗？',
                 replay='python3.14 -B wake/lab07/fourth/replay.py',
                 eligible=counts['opportunities'],interventions=g,chains=fixed,
+                offline_control={k:program[k] for k in ('planned','returned','sealed','counts')},
                 final=end,totals=counts['totals'])
 
 
@@ -135,10 +136,11 @@ def validate(root=BASE,deep=True):
     require(__debug__,'run without optimization to retain all checks')
     same(digest(root),FROZEN,'frozen inputs')
     counts=details(root)
-    same(make_summary(counts),load((root/'summary.json').read_text()),'summary')
+    program=load((root/'fresh.json').read_text())
+    same(make_summary(counts,program),load((root/'summary.json').read_text()),'summary')
     if deep:
-        same(fresh_control(rows(root,'records.jsonl')),load((root/'fresh.json').read_text()),'no history control')
-        require(check_fresh(load((root/'fresh.json').read_text()))==25,'shadow paths')
+        same(fresh_control(rows(root,'records.jsonl')),program,'no history control')
+        require(check_fresh(program)==25,'shadow paths')
         computed=calibrated()
         same(computed,load((root/'calibration.json').read_text()),'calibration')
         require(price_check(computed)==39,'independent allocation')
@@ -155,4 +157,4 @@ if __name__=='__main__':
     from damage_tests import test
     checks=test(BASE,validate)
     print('39 / 39 confirmed. Two implementations. Rejected corrupt copies:',len(checks))
-    print(make_summary(counts)['finding'])
+    print(make_summary(counts,load((BASE/'fresh.json').read_text()))['finding'])
