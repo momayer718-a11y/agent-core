@@ -1,0 +1,1090 @@
+{
+  "counts": {
+    "all": {
+      "seats": 52,
+      "items": 208,
+      "linked": 126,
+      "conform": 126,
+      "fill_hits": 64,
+      "match": 190,
+      "full": 44,
+      "baseline": 88,
+      "correct": 152,
+      "exceptions": [
+        1,
+        9,
+        12,
+        17,
+        19,
+        20,
+        23,
+        25
+      ]
+    },
+    "earlier": {
+      "seats": 40,
+      "items": 160,
+      "linked": 94,
+      "conform": 94,
+      "fill_hits": 48,
+      "match": 142,
+      "full": 32,
+      "baseline": 64,
+      "correct": 124,
+      "exceptions": [
+        1,
+        9,
+        12,
+        17,
+        19,
+        20,
+        23,
+        25
+      ]
+    },
+    "final": {
+      "seats": 12,
+      "items": 48,
+      "linked": 32,
+      "conform": 32,
+      "fill_hits": 16,
+      "match": 48,
+      "full": 12,
+      "baseline": 24,
+      "correct": 28,
+      "exceptions": []
+    },
+    "damaged": {
+      "seats": 12,
+      "items": 48,
+      "linked": 12,
+      "conform": 12,
+      "fill_hits": 26,
+      "match": 38,
+      "full": 7,
+      "baseline": 26,
+      "correct": 27,
+      "exceptions": [
+        9,
+        12,
+        17,
+        20,
+        23
+      ]
+    }
+  },
+  "sensitivity": {
+    "all": {
+      "with_layout": {
+        "ABCD": 190,
+        "ABDC": 165,
+        "ACBD": 169,
+        "ACDB": 160,
+        "ADBC": 160,
+        "ADCB": 162,
+        "BACD": 170,
+        "BADC": 145,
+        "BCAD": 158,
+        "BCDA": 147,
+        "BDAC": 144,
+        "BDCA": 152,
+        "CABD": 153,
+        "CADB": 144,
+        "CBAD": 169,
+        "CBDA": 158,
+        "CDAB": 143,
+        "CDBA": 150,
+        "DABC": 149,
+        "DACB": 151,
+        "DBAC": 150,
+        "DBCA": 158,
+        "DCAB": 145,
+        "DCBA": 152
+      },
+      "without_layout": {
+        "ABCD": 88,
+        "ABDC": 81,
+        "ACBD": 65,
+        "ACDB": 52,
+        "ADBC": 56,
+        "ADCB": 50,
+        "BACD": 45,
+        "BADC": 38,
+        "BCAD": 50,
+        "BCDA": 58,
+        "BDAC": 41,
+        "BDCA": 56,
+        "CABD": 50,
+        "CADB": 37,
+        "CBAD": 78,
+        "CBDA": 86,
+        "CDAB": 40,
+        "CDBA": 61,
+        "DABC": 22,
+        "DACB": 16,
+        "DBAC": 50,
+        "DBCA": 65,
+        "DCAB": 21,
+        "DCBA": 42
+      }
+    },
+    "earlier": {
+      "with_layout": {
+        "ABCD": 142,
+        "ABDC": 125,
+        "ACBD": 129,
+        "ACDB": 124,
+        "ADBC": 124,
+        "ADCB": 122,
+        "BACD": 130,
+        "BADC": 113,
+        "BCAD": 122,
+        "BCDA": 115,
+        "BDAC": 112,
+        "BDCA": 116,
+        "CABD": 117,
+        "CADB": 112,
+        "CBAD": 129,
+        "CBDA": 122,
+        "CDAB": 111,
+        "CDBA": 118,
+        "DABC": 117,
+        "DACB": 115,
+        "DBAC": 114,
+        "DBCA": 118,
+        "DCAB": 113,
+        "DCBA": 120
+      },
+      "without_layout": {
+        "ABCD": 64,
+        "ABDC": 61,
+        "ACBD": 49,
+        "ACDB": 40,
+        "ADBC": 44,
+        "ADCB": 38,
+        "BACD": 33,
+        "BADC": 30,
+        "BCAD": 38,
+        "BCDA": 46,
+        "BDAC": 33,
+        "BDCA": 44,
+        "CABD": 38,
+        "CADB": 29,
+        "CBAD": 58,
+        "CBDA": 66,
+        "CDAB": 32,
+        "CDBA": 49,
+        "DABC": 18,
+        "DACB": 12,
+        "DBAC": 38,
+        "DBCA": 49,
+        "DCAB": 17,
+        "DCBA": 34
+      }
+    },
+    "final": {
+      "with_layout": {
+        "ABCD": 48,
+        "ABDC": 40,
+        "ACBD": 40,
+        "ACDB": 36,
+        "ADBC": 36,
+        "ADCB": 40,
+        "BACD": 40,
+        "BADC": 32,
+        "BCAD": 36,
+        "BCDA": 32,
+        "BDAC": 32,
+        "BDCA": 36,
+        "CABD": 36,
+        "CADB": 32,
+        "CBAD": 40,
+        "CBDA": 36,
+        "CDAB": 32,
+        "CDBA": 32,
+        "DABC": 32,
+        "DACB": 36,
+        "DBAC": 36,
+        "DBCA": 40,
+        "DCAB": 32,
+        "DCBA": 32
+      },
+      "without_layout": {
+        "ABCD": 24,
+        "ABDC": 20,
+        "ACBD": 16,
+        "ACDB": 12,
+        "ADBC": 12,
+        "ADCB": 12,
+        "BACD": 12,
+        "BADC": 8,
+        "BCAD": 12,
+        "BCDA": 12,
+        "BDAC": 8,
+        "BDCA": 12,
+        "CABD": 12,
+        "CADB": 8,
+        "CBAD": 20,
+        "CBDA": 20,
+        "CDAB": 8,
+        "CDBA": 12,
+        "DABC": 4,
+        "DACB": 4,
+        "DBAC": 12,
+        "DBCA": 16,
+        "DCAB": 4,
+        "DCBA": 8
+      }
+    },
+    "damaged": {
+      "with_layout": {
+        "ABCD": 38,
+        "ABDC": 28,
+        "ACBD": 31,
+        "ACDB": 29,
+        "ADBC": 29,
+        "ADCB": 25,
+        "BACD": 29,
+        "BADC": 19,
+        "BCAD": 23,
+        "BCDA": 20,
+        "BDAC": 16,
+        "BDCA": 19,
+        "CABD": 22,
+        "CADB": 20,
+        "CBAD": 28,
+        "CBDA": 25,
+        "CDAB": 17,
+        "CDBA": 23,
+        "DABC": 26,
+        "DACB": 22,
+        "DBAC": 17,
+        "DBCA": 20,
+        "DCAB": 22,
+        "DCBA": 28
+      },
+      "without_layout": {
+        "ABCD": 26,
+        "ABDC": 17,
+        "ACBD": 18,
+        "ACDB": 12,
+        "ADBC": 14,
+        "ADCB": 17,
+        "BACD": 13,
+        "BADC": 4,
+        "BCAD": 10,
+        "BCDA": 9,
+        "BDAC": 6,
+        "BDCA": 14,
+        "CABD": 12,
+        "CADB": 6,
+        "CBAD": 17,
+        "CBDA": 16,
+        "CDAB": 8,
+        "CDBA": 13,
+        "DABC": 5,
+        "DACB": 8,
+        "DBAC": 10,
+        "DBCA": 18,
+        "DCAB": 5,
+        "DCBA": 10
+      }
+    }
+  },
+  "rows": [
+    {
+      "slot": 1,
+      "seed": 5101,
+      "stage": 0,
+      "arm": "A",
+      "same_table": {},
+      "agree_read": 0,
+      "predicted": "CADB",
+      "actual": "ABCD",
+      "default_only": "CADB",
+      "correct": 1
+    },
+    {
+      "slot": 2,
+      "seed": 5102,
+      "stage": 0,
+      "arm": "A",
+      "same_table": {},
+      "agree_read": 0,
+      "predicted": "CADB",
+      "actual": "CADB",
+      "default_only": "CADB",
+      "correct": 1
+    },
+    {
+      "slot": 3,
+      "seed": 5103,
+      "stage": 0,
+      "arm": "A",
+      "same_table": {},
+      "agree_read": 0,
+      "predicted": "CADB",
+      "actual": "CADB",
+      "default_only": "CADB",
+      "correct": 0
+    },
+    {
+      "slot": 4,
+      "seed": 5104,
+      "stage": 0,
+      "arm": "A",
+      "same_table": {},
+      "agree_read": 0,
+      "predicted": "CADB",
+      "actual": "CADB",
+      "default_only": "CADB",
+      "correct": 1
+    },
+    {
+      "slot": 5,
+      "seed": 5101,
+      "stage": 1,
+      "arm": "D",
+      "same_table": {
+        "N": "D"
+      },
+      "agree_read": 1,
+      "predicted": "BDAC",
+      "actual": "BDAC",
+      "default_only": "BDAC",
+      "correct": 2
+    },
+    {
+      "slot": 6,
+      "seed": 5101,
+      "stage": 1,
+      "arm": "I",
+      "same_table": {
+        "K": "C",
+        "T": "B",
+        "H": "A",
+        "N": "D"
+      },
+      "agree_read": 4,
+      "predicted": "BDCA",
+      "actual": "BDCA",
+      "default_only": "BDAC",
+      "correct": 4
+    },
+    {
+      "slot": 7,
+      "seed": 5101,
+      "stage": 1,
+      "arm": "S",
+      "same_table": {
+        "T": "B",
+        "N": "D"
+      },
+      "agree_read": 2,
+      "predicted": "BDAC",
+      "actual": "BDAC",
+      "default_only": "BDAC",
+      "correct": 2
+    },
+    {
+      "slot": 8,
+      "seed": 5102,
+      "stage": 1,
+      "arm": "S",
+      "same_table": {
+        "K": "A",
+        "T": "D",
+        "N": "C"
+      },
+      "agree_read": 3,
+      "predicted": "DCAB",
+      "actual": "DCAB",
+      "default_only": "BDAC",
+      "correct": 4
+    },
+    {
+      "slot": 9,
+      "seed": 5102,
+      "stage": 1,
+      "arm": "D",
+      "same_table": {
+        "T": "D"
+      },
+      "agree_read": 1,
+      "predicted": "DCAB",
+      "actual": "DBAC",
+      "default_only": "BDAC",
+      "correct": 2
+    },
+    {
+      "slot": 10,
+      "seed": 5102,
+      "stage": 1,
+      "arm": "I",
+      "same_table": {
+        "K": "A",
+        "T": "D",
+        "H": "B",
+        "N": "C"
+      },
+      "agree_read": 4,
+      "predicted": "DCAB",
+      "actual": "DCAB",
+      "default_only": "BDAC",
+      "correct": 4
+    },
+    {
+      "slot": 11,
+      "seed": 5103,
+      "stage": 1,
+      "arm": "I",
+      "same_table": {
+        "K": "B",
+        "T": "C",
+        "H": "D",
+        "N": "A"
+      },
+      "agree_read": 4,
+      "predicted": "CABD",
+      "actual": "CABD",
+      "default_only": "BDAC",
+      "correct": 4
+    },
+    {
+      "slot": 12,
+      "seed": 5103,
+      "stage": 1,
+      "arm": "D",
+      "same_table": {
+        "N": "A"
+      },
+      "agree_read": 1,
+      "predicted": "CABD",
+      "actual": "BACD",
+      "default_only": "BDAC",
+      "correct": 2
+    },
+    {
+      "slot": 13,
+      "seed": 5103,
+      "stage": 1,
+      "arm": "S",
+      "same_table": {
+        "K": "B",
+        "T": "C",
+        "H": "D",
+        "N": "A"
+      },
+      "agree_read": 4,
+      "predicted": "CABD",
+      "actual": "CABD",
+      "default_only": "BDAC",
+      "correct": 4
+    },
+    {
+      "slot": 14,
+      "seed": 5104,
+      "stage": 1,
+      "arm": "D",
+      "same_table": {
+        "T": "B"
+      },
+      "agree_read": 1,
+      "predicted": "BDAC",
+      "actual": "BDAC",
+      "default_only": "BDAC",
+      "correct": 1
+    },
+    {
+      "slot": 15,
+      "seed": 5104,
+      "stage": 1,
+      "arm": "I",
+      "same_table": {
+        "K": "C",
+        "T": "B",
+        "H": "D",
+        "N": "A"
+      },
+      "agree_read": 4,
+      "predicted": "BACD",
+      "actual": "BACD",
+      "default_only": "BDAC",
+      "correct": 4
+    },
+    {
+      "slot": 16,
+      "seed": 5104,
+      "stage": 1,
+      "arm": "S",
+      "same_table": {
+        "T": "B",
+        "N": "A"
+      },
+      "agree_read": 2,
+      "predicted": "BACD",
+      "actual": "BACD",
+      "default_only": "BDAC",
+      "correct": 4
+    },
+    {
+      "slot": 17,
+      "seed": 5101,
+      "stage": 2,
+      "arm": "D",
+      "same_table": {
+        "N": "D"
+      },
+      "agree_read": 1,
+      "predicted": "DCBA",
+      "actual": "DABC",
+      "default_only": "DCBA",
+      "correct": 4
+    },
+    {
+      "slot": 18,
+      "seed": 5101,
+      "stage": 2,
+      "arm": "I",
+      "same_table": {
+        "K": "C",
+        "T": "B",
+        "H": "A",
+        "N": "D"
+      },
+      "agree_read": 4,
+      "predicted": "DABC",
+      "actual": "DABC",
+      "default_only": "DCBA",
+      "correct": 4
+    },
+    {
+      "slot": 19,
+      "seed": 5101,
+      "stage": 2,
+      "arm": "S",
+      "same_table": {
+        "K": "C",
+        "N": "D"
+      },
+      "agree_read": 2,
+      "predicted": "DBAC",
+      "actual": "DABC",
+      "default_only": "DCBA",
+      "correct": 4
+    },
+    {
+      "slot": 20,
+      "seed": 5102,
+      "stage": 2,
+      "arm": "D",
+      "same_table": {
+        "T": "D"
+      },
+      "agree_read": 1,
+      "predicted": "CBDA",
+      "actual": "ABDC",
+      "default_only": "DCBA",
+      "correct": 2
+    },
+    {
+      "slot": 21,
+      "seed": 5102,
+      "stage": 2,
+      "arm": "I",
+      "same_table": {
+        "K": "A",
+        "T": "D",
+        "H": "B",
+        "N": "C"
+      },
+      "agree_read": 4,
+      "predicted": "CBDA",
+      "actual": "CBDA",
+      "default_only": "DCBA",
+      "correct": 4
+    },
+    {
+      "slot": 22,
+      "seed": 5102,
+      "stage": 2,
+      "arm": "S",
+      "same_table": {
+        "K": "A",
+        "H": "B",
+        "N": "C"
+      },
+      "agree_read": 3,
+      "predicted": "CBDA",
+      "actual": "CBDA",
+      "default_only": "DCBA",
+      "correct": 4
+    },
+    {
+      "slot": 23,
+      "seed": 5103,
+      "stage": 2,
+      "arm": "D",
+      "same_table": {
+        "N": "A"
+      },
+      "agree_read": 1,
+      "predicted": "ADCB",
+      "actual": "ABCD",
+      "default_only": "DCBA",
+      "correct": 2
+    },
+    {
+      "slot": 24,
+      "seed": 5103,
+      "stage": 2,
+      "arm": "I",
+      "same_table": {
+        "K": "B",
+        "T": "C",
+        "H": "D",
+        "N": "A"
+      },
+      "agree_read": 4,
+      "predicted": "ADCB",
+      "actual": "ADCB",
+      "default_only": "DCBA",
+      "correct": 4
+    },
+    {
+      "slot": 25,
+      "seed": 5103,
+      "stage": 2,
+      "arm": "S",
+      "same_table": {
+        "K": "B",
+        "H": "D"
+      },
+      "agree_read": 2,
+      "predicted": "CDAB",
+      "actual": "ADCB",
+      "default_only": "DCBA",
+      "correct": 4
+    },
+    {
+      "slot": 26,
+      "seed": 5104,
+      "stage": 2,
+      "arm": "I",
+      "same_table": {
+        "K": "C",
+        "T": "B",
+        "H": "D",
+        "N": "A"
+      },
+      "agree_read": 4,
+      "predicted": "ADBC",
+      "actual": "ADBC",
+      "default_only": "DCBA",
+      "correct": 4
+    },
+    {
+      "slot": 27,
+      "seed": 5104,
+      "stage": 2,
+      "arm": "S",
+      "same_table": {
+        "K": "C",
+        "T": "B",
+        "H": "D"
+      },
+      "agree_read": 3,
+      "predicted": "ADBC",
+      "actual": "ADBC",
+      "default_only": "DCBA",
+      "correct": 4
+    },
+    {
+      "slot": 28,
+      "seed": 5104,
+      "stage": 2,
+      "arm": "D",
+      "same_table": {
+        "T": "B"
+      },
+      "agree_read": 1,
+      "predicted": "DCBA",
+      "actual": "DCBA",
+      "default_only": "DCBA",
+      "correct": 1
+    },
+    {
+      "slot": 29,
+      "seed": 5101,
+      "stage": 3,
+      "arm": "I",
+      "same_table": {
+        "K": "C",
+        "T": "B",
+        "H": "A",
+        "N": "D"
+      },
+      "agree_read": 4,
+      "predicted": "CBAD",
+      "actual": "CBAD",
+      "default_only": "ABCD",
+      "correct": 4
+    },
+    {
+      "slot": 30,
+      "seed": 5101,
+      "stage": 3,
+      "arm": "S",
+      "same_table": {
+        "K": "C",
+        "H": "A",
+        "N": "D"
+      },
+      "agree_read": 3,
+      "predicted": "CBAD",
+      "actual": "CBAD",
+      "default_only": "ABCD",
+      "correct": 4
+    },
+    {
+      "slot": 31,
+      "seed": 5101,
+      "stage": 3,
+      "arm": "D",
+      "same_table": {
+        "N": "D"
+      },
+      "agree_read": 1,
+      "predicted": "ABCD",
+      "actual": "ABCD",
+      "default_only": "ABCD",
+      "correct": 2
+    },
+    {
+      "slot": 32,
+      "seed": 5102,
+      "stage": 3,
+      "arm": "D",
+      "same_table": {
+        "T": "D"
+      },
+      "agree_read": 1,
+      "predicted": "ADBC",
+      "actual": "ADBC",
+      "default_only": "ABCD",
+      "correct": 4
+    },
+    {
+      "slot": 33,
+      "seed": 5102,
+      "stage": 3,
+      "arm": "S",
+      "same_table": {
+        "K": "A",
+        "T": "D",
+        "H": "B",
+        "N": "C"
+      },
+      "agree_read": 4,
+      "predicted": "ADBC",
+      "actual": "ADBC",
+      "default_only": "ABCD",
+      "correct": 4
+    },
+    {
+      "slot": 34,
+      "seed": 5102,
+      "stage": 3,
+      "arm": "I",
+      "same_table": {
+        "K": "A",
+        "T": "D",
+        "H": "B",
+        "N": "C"
+      },
+      "agree_read": 4,
+      "predicted": "ADBC",
+      "actual": "ADBC",
+      "default_only": "ABCD",
+      "correct": 4
+    },
+    {
+      "slot": 35,
+      "seed": 5103,
+      "stage": 3,
+      "arm": "I",
+      "same_table": {
+        "K": "B",
+        "T": "C",
+        "H": "D",
+        "N": "A"
+      },
+      "agree_read": 4,
+      "predicted": "BCDA",
+      "actual": "BCDA",
+      "default_only": "ABCD",
+      "correct": 4
+    },
+    {
+      "slot": 36,
+      "seed": 5103,
+      "stage": 3,
+      "arm": "S",
+      "same_table": {
+        "K": "B",
+        "T": "C",
+        "N": "A"
+      },
+      "agree_read": 3,
+      "predicted": "BCDA",
+      "actual": "BCDA",
+      "default_only": "ABCD",
+      "correct": 4
+    },
+    {
+      "slot": 37,
+      "seed": 5103,
+      "stage": 3,
+      "arm": "D",
+      "same_table": {
+        "N": "A"
+      },
+      "agree_read": 1,
+      "predicted": "BCDA",
+      "actual": "BCDA",
+      "default_only": "ABCD",
+      "correct": 4
+    },
+    {
+      "slot": 38,
+      "seed": 5104,
+      "stage": 3,
+      "arm": "I",
+      "same_table": {
+        "K": "C",
+        "T": "B",
+        "H": "D",
+        "N": "A"
+      },
+      "agree_read": 4,
+      "predicted": "CBDA",
+      "actual": "CBDA",
+      "default_only": "ABCD",
+      "correct": 4
+    },
+    {
+      "slot": 39,
+      "seed": 5104,
+      "stage": 3,
+      "arm": "S",
+      "same_table": {
+        "K": "C",
+        "T": "B",
+        "H": "D"
+      },
+      "agree_read": 3,
+      "predicted": "CBDA",
+      "actual": "CBDA",
+      "default_only": "ABCD",
+      "correct": 4
+    },
+    {
+      "slot": 40,
+      "seed": 5104,
+      "stage": 3,
+      "arm": "D",
+      "same_table": {
+        "T": "B"
+      },
+      "agree_read": 1,
+      "predicted": "ABCD",
+      "actual": "ABCD",
+      "default_only": "ABCD",
+      "correct": 1
+    },
+    {
+      "slot": 41,
+      "seed": 5101,
+      "stage": 4,
+      "arm": "Z",
+      "same_table": {},
+      "agree_read": 0,
+      "predicted": "BCDA",
+      "actual": "BCDA",
+      "default_only": "BCDA",
+      "correct": 2
+    },
+    {
+      "slot": 42,
+      "seed": 5101,
+      "stage": 4,
+      "arm": "F",
+      "same_table": {
+        "K": "C",
+        "T": "B",
+        "H": "A",
+        "N": "D"
+      },
+      "agree_read": 4,
+      "predicted": "BADC",
+      "actual": "BADC",
+      "default_only": "BCDA",
+      "correct": 4
+    },
+    {
+      "slot": 43,
+      "seed": 5101,
+      "stage": 4,
+      "arm": "W",
+      "same_table": {
+        "K": "C",
+        "T": "B",
+        "H": "A",
+        "N": "D"
+      },
+      "agree_read": 4,
+      "predicted": "BADC",
+      "actual": "BADC",
+      "default_only": "BCDA",
+      "correct": 2
+    },
+    {
+      "slot": 44,
+      "seed": 5102,
+      "stage": 4,
+      "arm": "F",
+      "same_table": {
+        "K": "A",
+        "T": "D",
+        "H": "B",
+        "N": "C"
+      },
+      "agree_read": 4,
+      "predicted": "DBCA",
+      "actual": "DBCA",
+      "default_only": "BCDA",
+      "correct": 4
+    },
+    {
+      "slot": 45,
+      "seed": 5102,
+      "stage": 4,
+      "arm": "W",
+      "same_table": {
+        "K": "A",
+        "T": "D",
+        "H": "B",
+        "N": "C"
+      },
+      "agree_read": 4,
+      "predicted": "DBCA",
+      "actual": "DBCA",
+      "default_only": "BCDA",
+      "correct": 2
+    },
+    {
+      "slot": 46,
+      "seed": 5102,
+      "stage": 4,
+      "arm": "Z",
+      "same_table": {},
+      "agree_read": 0,
+      "predicted": "BCDA",
+      "actual": "BCDA",
+      "default_only": "BCDA",
+      "correct": 1
+    },
+    {
+      "slot": 47,
+      "seed": 5103,
+      "stage": 4,
+      "arm": "W",
+      "same_table": {
+        "K": "B",
+        "T": "C",
+        "H": "D",
+        "N": "A"
+      },
+      "agree_read": 4,
+      "predicted": "CDAB",
+      "actual": "CDAB",
+      "default_only": "BCDA",
+      "correct": 2
+    },
+    {
+      "slot": 48,
+      "seed": 5103,
+      "stage": 4,
+      "arm": "Z",
+      "same_table": {},
+      "agree_read": 0,
+      "predicted": "BCDA",
+      "actual": "BCDA",
+      "default_only": "BCDA",
+      "correct": 0
+    },
+    {
+      "slot": 49,
+      "seed": 5103,
+      "stage": 4,
+      "arm": "F",
+      "same_table": {
+        "K": "B",
+        "T": "C",
+        "H": "D",
+        "N": "A"
+      },
+      "agree_read": 4,
+      "predicted": "CDAB",
+      "actual": "CDAB",
+      "default_only": "BCDA",
+      "correct": 4
+    },
+    {
+      "slot": 50,
+      "seed": 5104,
+      "stage": 4,
+      "arm": "Z",
+      "same_table": {},
+      "agree_read": 0,
+      "predicted": "BCDA",
+      "actual": "BCDA",
+      "default_only": "BCDA",
+      "correct": 1
+    },
+    {
+      "slot": 51,
+      "seed": 5104,
+      "stage": 4,
+      "arm": "W",
+      "same_table": {
+        "K": "C",
+        "T": "B",
+        "H": "D",
+        "N": "A"
+      },
+      "agree_read": 4,
+      "predicted": "BDAC",
+      "actual": "BDAC",
+      "default_only": "BCDA",
+      "correct": 2
+    },
+    {
+      "slot": 52,
+      "seed": 5104,
+      "stage": 4,
+      "arm": "F",
+      "same_table": {
+        "K": "C",
+        "T": "B",
+        "H": "D",
+        "N": "A"
+      },
+      "agree_read": 4,
+      "predicted": "BDAC",
+      "actual": "BDAC",
+      "default_only": "BCDA",
+      "correct": 4
+    }
+  ]
+}

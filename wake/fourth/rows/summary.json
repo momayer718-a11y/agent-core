@@ -2,14 +2,14 @@
   "arms": {
     "B": {
       "codes": {
-        "X": 2,
+        "X": 3,
         "他": 1
       },
-      "commands": 16,
-      "corrected": 3,
+      "commands": 21,
+      "corrected": 4,
       "errors": 0,
       "first_before_press": 1,
-      "first_ok": 2,
+      "first_ok": 3,
       "first_ok_before_press": 0,
       "fixed": {
         "lost": 0,
@@ -18,15 +18,15 @@
         "untouched": 0
       },
       "kinds": {
-        "3": 3
+        "3": 4
       },
-      "measured": 3,
+      "measured": 4,
       "near_usable": 0,
-      "passed": 3,
-      "revised": 2,
-      "seats": 3,
+      "passed": 4,
+      "revised": 3,
+      "seats": 4,
       "shown": {
-        "lost": 3,
+        "lost": 4,
         "new": 0,
         "restored": 0,
         "untouched": 0
@@ -66,43 +66,13 @@
     },
     "M": {
       "codes": {
+        "C": 1,
         "他": 2
       },
-      "commands": 10,
+      "commands": 15,
       "corrected": 2,
       "errors": 0,
       "first_before_press": 0,
-      "first_ok": 2,
-      "first_ok_before_press": 0,
-      "fixed": {
-        "lost": 0,
-        "new": 0,
-        "restored": 0,
-        "untouched": 0
-      },
-      "kinds": {
-        "3": 2
-      },
-      "measured": 2,
-      "near_usable": 0,
-      "passed": 2,
-      "revised": 2,
-      "seats": 2,
-      "shown": {
-        "lost": 0,
-        "new": 0,
-        "restored": 0,
-        "untouched": 0
-      }
-    },
-    "P": {
-      "codes": {
-        "X": 4
-      },
-      "commands": 21,
-      "corrected": 4,
-      "errors": 0,
-      "first_before_press": 1,
       "first_ok": 3,
       "first_ok_before_press": 0,
       "fixed": {
@@ -112,13 +82,45 @@
         "untouched": 0
       },
       "kinds": {
-        "3": 4
+        "3": 3
       },
-      "measured": 4,
+      "measured": 3,
       "near_usable": 0,
-      "passed": 4,
-      "revised": 3,
-      "seats": 4,
+      "passed": 3,
+      "revised": 2,
+      "seats": 3,
+      "shown": {
+        "lost": 0,
+        "new": 0,
+        "restored": 0,
+        "untouched": 0
+      }
+    },
+    "P": {
+      "codes": {
+        "X": 4,
+        "他": 1
+      },
+      "commands": 26,
+      "corrected": 5,
+      "errors": 0,
+      "first_before_press": 1,
+      "first_ok": 4,
+      "first_ok_before_press": 0,
+      "fixed": {
+        "lost": 0,
+        "new": 0,
+        "restored": 0,
+        "untouched": 0
+      },
+      "kinds": {
+        "3": 5
+      },
+      "measured": 5,
+      "near_usable": 0,
+      "passed": 5,
+      "revised": 4,
+      "seats": 5,
       "shown": {
         "lost": 0,
         "new": 0,
@@ -220,7 +222,7 @@
       "picks": [
         "竹星浪",
         "浪星竹",
-        null,
+        "竹星浪",
         null,
         "",
         "浪竹星"
@@ -230,18 +232,18 @@
       "slots": [
         15,
         7,
-        null,
+        23,
         null,
         13,
         5
       ],
-      "vector": "CX--"
+      "vector": "CXC-"
     },
     {
       "cleared": "空-",
       "picks": [
         "浪星羽",
-        null,
+        "竹浪羽",
         "浪羽星",
         "竹星羽",
         "",
@@ -251,13 +253,13 @@
       "seed": 4207,
       "slots": [
         1,
-        null,
+        22,
         12,
         2,
         9,
         null
       ],
-      "vector": "C-他X"
+      "vector": "C他他X"
     },
     {
       "cleared": "他-",
@@ -287,7 +289,7 @@
         null,
         "浪羽竹",
         null,
-        null,
+        "浪羽竹",
         "",
         "浪竹星"
       ],
@@ -297,11 +299,11 @@
         null,
         17,
         null,
-        null,
+        24,
         3,
         16
       ],
-      "vector": "-X--"
+      "vector": "-X-X"
     },
     {
       "cleared": "他他",
@@ -328,16 +330,16 @@
   ],
   "overall": {
     "codes": {
-      "C": 3,
-      "X": 6,
-      "他": 8,
+      "C": 4,
+      "X": 7,
+      "他": 9,
       "空": 4
     },
-    "commands": 121,
-    "corrected": 14,
+    "commands": 136,
+    "corrected": 16,
     "errors": 0,
     "first_before_press": 3,
-    "first_ok": 17,
+    "first_ok": 20,
     "first_ok_before_press": 1,
     "fixed": {
       "lost": 0,
@@ -348,15 +350,15 @@
     "kinds": {
       "0": 1,
       "2": 4,
-      "3": 16
+      "3": 19
     },
-    "measured": 20,
+    "measured": 23,
     "near_usable": 9,
-    "passed": 21,
-    "revised": 12,
-    "seats": 21,
+    "passed": 24,
+    "revised": 14,
+    "seats": 24,
     "shown": {
-      "lost": 3,
+      "lost": 4,
       "new": 5,
       "restored": 0,
       "untouched": 1
@@ -368,6 +370,12 @@
       "both_specific": false,
       "same": true,
       "seed": 1731
+    },
+    {
+      "arm": "P",
+      "both_specific": true,
+      "same": false,
+      "seed": 4207
     },
     {
       "arm": "B",
@@ -401,9 +409,9 @@
     }
   ],
   "planned": 36,
-  "recorded": 21,
-  "returned": 21,
+  "recorded": 24,
+  "returned": 24,
   "scope": "三张已有台面的六个配对块。单列追加，不增加原世系机会。",
-  "sealed": 21,
+  "sealed": 24,
   "status": "partial"
 }
