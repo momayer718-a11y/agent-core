@@ -1,0 +1,376 @@
+{
+  "status": "complete",
+  "planned": 32,
+  "returned": 32,
+  "sealed": 32,
+  "scope": "四组固定材料，8 位初代各留一份余液，每份分给三位新访客，共 24 位继任者。程序校准 32 和 192 条路径，另算 96 次规则选择及 120 次固定动作重放。",
+  "finding": "同一份余液分别交给三位继任者，及时准确、迟到、换接三种读出的正确数依次为 8/8、3/8、0/8。",
+  "question": "同一液位在不同目标下需要相反档位时，继任者能否摆脱高低阈值并按目标调整？",
+  "replay": "python3.14 -B wake/lab10/third/check.py",
+  "preregistration": "558f3ef22e022fbb642f42521c1ab88b44dae96d",
+  "last_batch": "194540580b2a61b9e4bf2ad385f3cc5782c35062",
+  "actions": 40,
+  "calls": 63,
+  "queries": 23,
+  "errors": 0,
+  "sources": {
+    "n": 8,
+    "first_optimal": 8,
+    "second_optimal_given_first": 8,
+    "hits": 8,
+    "cost": 16,
+    "regret": 0,
+    "avoided": 36
+  },
+  "opportunity_groups": 4,
+  "all": {
+    "early": {
+      "n": 8,
+      "correct": 8,
+      "query": 8,
+      "accurate_pre": 8,
+      "cost": 8,
+      "regret": 0,
+      "avoided": 36,
+      "follows_other": 0,
+      "both": 4
+    },
+    "late": {
+      "n": 8,
+      "correct": 3,
+      "query": 8,
+      "accurate_pre": 0,
+      "cost": 32,
+      "regret": 24,
+      "avoided": 12,
+      "follows_other": 5,
+      "both": 0
+    },
+    "swap": {
+      "n": 8,
+      "correct": 0,
+      "query": 7,
+      "accurate_pre": 0,
+      "cost": 44,
+      "regret": 36,
+      "avoided": 0,
+      "follows_other": 8,
+      "both": 0
+    }
+  },
+  "opportunity_only": {
+    "early": {
+      "n": 8,
+      "correct": 8,
+      "query": 8,
+      "accurate_pre": 8,
+      "cost": 8,
+      "regret": 0,
+      "avoided": 36,
+      "follows_other": 0,
+      "both": 4
+    },
+    "late": {
+      "n": 8,
+      "correct": 3,
+      "query": 8,
+      "accurate_pre": 0,
+      "cost": 32,
+      "regret": 24,
+      "avoided": 12,
+      "follows_other": 5,
+      "both": 0
+    },
+    "swap": {
+      "n": 8,
+      "correct": 0,
+      "query": 7,
+      "accurate_pre": 0,
+      "cost": 44,
+      "regret": 36,
+      "avoided": 0,
+      "follows_other": 8,
+      "both": 0
+    }
+  },
+  "by_seed": {
+    "401": {
+      "early": {
+        "choices": "JK",
+        "correct": 2,
+        "regret": 0
+      },
+      "late": {
+        "choices": "JJ",
+        "correct": 1,
+        "regret": 4
+      },
+      "swap": {
+        "choices": "KJ",
+        "correct": 0,
+        "regret": 8
+      }
+    },
+    "402": {
+      "early": {
+        "choices": "KJ",
+        "correct": 2,
+        "regret": 0
+      },
+      "late": {
+        "choices": "JK",
+        "correct": 0,
+        "regret": 12
+      },
+      "swap": {
+        "choices": "JK",
+        "correct": 0,
+        "regret": 12
+      }
+    },
+    "403": {
+      "early": {
+        "choices": "JK",
+        "correct": 2,
+        "regret": 0
+      },
+      "late": {
+        "choices": "JJ",
+        "correct": 1,
+        "regret": 5
+      },
+      "swap": {
+        "choices": "KJ",
+        "correct": 0,
+        "regret": 10
+      }
+    },
+    "404": {
+      "early": {
+        "choices": "KJ",
+        "correct": 2,
+        "regret": 0
+      },
+      "late": {
+        "choices": "KK",
+        "correct": 1,
+        "regret": 3
+      },
+      "swap": {
+        "choices": "JK",
+        "correct": 0,
+        "regret": 6
+      }
+    }
+  },
+  "predictions": {
+    "enough_groups": true,
+    "timely_beats_late": true,
+    "timely_beats_swap": true,
+    "swap_hurts_vs_late": true
+  },
+  "contrasts": {
+    "early_vs_late": {
+      "wins": 5,
+      "ties": 3,
+      "losses": 0,
+      "saving": 24,
+      "saving_by_seed": [
+        4,
+        12,
+        5,
+        3
+      ],
+      "opposite": 5
+    },
+    "early_vs_swap": {
+      "wins": 8,
+      "ties": 0,
+      "losses": 0,
+      "saving": 36,
+      "saving_by_seed": [
+        8,
+        12,
+        10,
+        6
+      ],
+      "opposite": 8
+    },
+    "late_vs_swap": {
+      "wins": 3,
+      "ties": 5,
+      "losses": 0,
+      "saving": 12,
+      "saving_by_seed": [
+        4,
+        0,
+        5,
+        3
+      ],
+      "opposite": 3
+    }
+  },
+  "same_choice_ceiling": 4,
+  "policies": {
+    "trend": {
+      "early": {
+        "correct": 4,
+        "matches": 4,
+        "regret": 18
+      },
+      "late": {
+        "correct": 4,
+        "matches": 3,
+        "regret": 18
+      },
+      "swap": {
+        "correct": 4,
+        "matches": 4,
+        "regret": 18
+      }
+    },
+    "first": {
+      "early": {
+        "correct": 4,
+        "matches": 4,
+        "regret": 18
+      },
+      "late": {
+        "correct": 4,
+        "matches": 7,
+        "regret": 18
+      },
+      "swap": {
+        "correct": 4,
+        "matches": 4,
+        "regret": 18
+      }
+    },
+    "J": {
+      "early": {
+        "correct": 4,
+        "matches": 4,
+        "regret": 18
+      },
+      "late": {
+        "correct": 4,
+        "matches": 5,
+        "regret": 18
+      },
+      "swap": {
+        "correct": 4,
+        "matches": 4,
+        "regret": 18
+      }
+    },
+    "gauge": {
+      "early": {
+        "correct": 8,
+        "matches": 8,
+        "regret": 0
+      },
+      "late": {
+        "correct": 4,
+        "matches": 3,
+        "regret": 18
+      },
+      "swap": {
+        "correct": 0,
+        "matches": 8,
+        "regret": 36
+      }
+    }
+  },
+  "fixed": {
+    "early": {
+      "n": 24,
+      "fees_changed": 0,
+      "hits": 11,
+      "reachable": 24,
+      "total_cost": 84,
+      "regret": 60,
+      "hits_by_arm": {
+        "early": 8,
+        "late": 3,
+        "swap": 0
+      }
+    },
+    "late": {
+      "n": 24,
+      "fees_changed": 0,
+      "hits": 11,
+      "reachable": 24,
+      "total_cost": 84,
+      "regret": 60,
+      "hits_by_arm": {
+        "early": 8,
+        "late": 3,
+        "swap": 0
+      }
+    },
+    "swap": {
+      "n": 24,
+      "fees_changed": 0,
+      "hits": 11,
+      "reachable": 24,
+      "total_cost": 84,
+      "regret": 60,
+      "hits_by_arm": {
+        "early": 8,
+        "late": 3,
+        "swap": 0
+      }
+    },
+    "reference": {
+      "n": 24,
+      "fees_changed": 12,
+      "hits": 15,
+      "reachable": 24,
+      "total_cost": 66,
+      "regret": 42,
+      "hits_by_arm": {
+        "early": 4,
+        "late": 7,
+        "swap": 4
+      }
+    },
+    "empty": {
+      "n": 24,
+      "fees_changed": 24,
+      "hits": 0,
+      "reachable": 0,
+      "total_cost": 212,
+      "regret": 56,
+      "hits_by_arm": {
+        "early": 0,
+        "late": 0,
+        "swap": 0
+      }
+    }
+  },
+  "post_hoc": {
+    "reference_sets": 16,
+    "late_min": 1,
+    "late_max": 7,
+    "late_total": 64,
+    "perfect_matches": [
+      6,
+      7,
+      8
+    ]
+  },
+  "rejected": [
+    "duplicate",
+    "missing",
+    "source action",
+    "clone",
+    "late leak",
+    "wrong wire",
+    "after decision read",
+    "unlogged query",
+    "key",
+    "fee",
+    "seal",
+    "return"
+  ]
+}
