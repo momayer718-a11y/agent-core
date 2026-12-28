@@ -23,6 +23,10 @@ def tables(upto=4):
         pub=f['publication']
         checks=f['cumulative']
         models.update(r['model_counts'])
+        # 'closed' is accounted for by the frozen reader, outside the command errors.
+        post=act.get('closed',0)
+        require(post==int(i==2),'check any additional post-seal request')
+        calls+=post
         tech=f['technical']
         technical.extend(tech)
         for item in tech:
@@ -99,6 +103,9 @@ def render():
          '操作系统在进入仪器前拒绝。原访客随后在同一入口完成。'
          '[原命令检查](audit.py)未通过这一例。另用[独立复核](review.py)核对该失败没有产生动作、'
          '重试没有改用其他入口。见[原始异议](../fieldnotes/427-one-extra-path-component.md)。',
+         '- [07-20-S](second/07-20-S.md) 先提交 wiahve 得 32 粒，随后用同一个词请求预演。'
+         '后一次只得到“已封存”，没有返回试算值。冻结的核验按一次已封存后的命令计算，没有增加有效预演。'
+         '两份回执另按[原机检查](evidence.py)核对。见[结算顺序](../fieldnotes/472-too-late.md)。',
          '- 主持报告 [04-13-E](first/04-13-E.md) 的派发少一处空格。'
          '没有可读的逐字副本支持独立确认。实际命令核对通过。'
          '[探索组收尾](../fieldnotes/445-close-discovery.md)另列整钟排除的结果。',

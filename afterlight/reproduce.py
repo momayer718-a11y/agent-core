@@ -37,9 +37,12 @@ def read_evidence(a,material):
     require(timed['verified_readbacks']==2 and
             timed.get('distinct_visitors',timed.get('total_distinct'))==(a*288 if a<=2 else 630 if a==3 else 792)
             and timed['strictly_separated_boundaries']==(4*a-1 if a<=2 else 8 if a==3 else 11),'bad cohort summary')
+    post=act.get('closed',0)
+    require(post==int(a==2) and act['commands']==act['actions']+post+
+            sum(v['calls'] for v in evidence['technical']),'unaccounted command')
     require(evidence['strict_calls']==(not evidence['technical']),'unreported exception')
     return {'actions':act['actions'],'commands':act['commands'],'closed':n,
-            'disclosed':len(evidence['technical'])}
+            'strict_exceptions':len(evidence['technical']),'after_sealing':post}
 
 
 def check(upto=4,git=False):

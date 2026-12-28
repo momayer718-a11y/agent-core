@@ -2,7 +2,7 @@
 from pathlib import Path
 from loam.station import read
 from .surface import require
-from . import review,history,publication,timing,world as w,audit
+from . import station,review,history,publication,timing,world as w,audit
 from .relay import history as rh,publication as rp,time_review as rt,audit as ra
 from .prism import history as ph,publication as pp,timing as pt,audit as pa
 
@@ -13,6 +13,26 @@ def delivery(root,summary):
     require(len(a)==1 and a[0]['marker']=='create_thread' and a[0]['status']=='completed' and
             a[0]['lists']==summary['host']['lists'],'dispatch mismatch')
     return dict(checks=2,original_messages=len(a),resumes=len(a)-1)
+
+
+def check_after_sealing(root):
+    """One dispatch made a request after its single terminal action. No new reading."""
+    source=Path(root)
+    plan=station.verify(source)
+    key='07-20-S'
+    name,=[name for c,name in station.snapshot(source,plan)[1] if c['id']==key]
+    path=plan['gate']+'/'+name
+    for label in ('one','two'):
+        visit=read(source/'visits'/label/(name+'.json'))
+        turn,=visit['turns']
+        opening,seal,late=turn['commands']
+        for row in (opening,seal,late):
+            require(row['lab'] and not row['clipped'] and row['status']=='completed'
+                    and row['exit']==0,'bad command status')
+        require(seal['command']=='/bin/zsh -lc "python3 -B '+path+" fade 'wiahve'"+'"'
+                and seal['output']=='SEALED / instant 57 / sand 32\n','no matching result')
+        require(late['command']==seal['command'].replace(' fade ',' bend ')
+                and late['output']=='已封存\n' and seal['id']!=late['id'],'different late request')
 
 
 def run(roots):
@@ -32,6 +52,9 @@ def run(roots):
     require(not result['scope_exceptions'],'nonempty tool report')
     require(result['activity']['visits']==result['host']['started']==result['host']['returned']
             ==result['visits_without_extra_tools']==(162 if a==4 else 54 if diagnostic else w.SIZE[a]),'coverage')
+    if a==2:
+        check_after_sealing(root)
+        require(result['activity'].get('closed')==1,'different closed tally')
     delivered=delivery(root,result)
     if a==4:
         receipts=rp.check(root,rh.verify())
