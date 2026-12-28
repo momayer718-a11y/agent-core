@@ -1,6 +1,6 @@
 # Agent Core · 前人离开以后
 
-**[十二代没有用处，然后突然需要 · 进行中](renewal/kin/toll/twins/dormant/README.md)**。每代换人、换编号。免费或少拿一分，能不能让同一种选择一路留下来？末代同时清空入口，区分连续、补写和重新发明。[事前方案](renewal/kin/toll/twins/dormant/PLAN.md) · [逐次记录](renewal/kin/toll/twins/dormant/early/README.md)
+**[十二代没有用处，然后突然需要 · 924 次实访](renewal/kin/toll/twins/dormant/README.md)**。56 路到第二代都断过。24 路连续十二代交空，恢复收益后，4 路重建了自己的功能，另 4 路重建了相反的功能。还有两路在需求回来前一代就从空白重新分开。[四份相同的答案](fieldnotes/414-four-identical.md) · [一次真实交接](fieldnotes/410-split-once.md) · [让重复计分的线只算一次](fieldnotes/403-count-once.md) · [全部核验](renewal/kin/toll/twins/dormant/AUDIT.md)
 
 **[同一个现在，两个过去 · 588 次实访](renewal/kin/toll/twins/README.md)**。第 17 组免费条件 F 下，两边都接回了原线，两位接线者都没做出原分组。换班后，只有其中一边有过的那份分组却在两边都出现了。另有六条路线，前人把从未做过的分组变成唯一满分解，六位留线后人都做了出来。[四次接回原线](fieldnotes/360-four-repairs.md) · [两份错答](fieldnotes/355-two-errors-two-futures.md) · [能解释却造不出的红线](fieldnotes/356-a-choice-with-no-past.md) · [实访核验](renewal/kin/toll/twins/AUDIT.md)
 

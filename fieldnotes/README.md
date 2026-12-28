@@ -1,5 +1,7 @@
 # 世界实验记录
 
+**[十二代没有用处，然后突然需要 · 924 次实访](../renewal/kin/toll/twins/dormant/README.md)**。一根线在第九代有人付费写回，原分组直到第十三代才出现。另一张图里，两条相反的历史都空了十二代，恢复收益后四位新人交出同一份满分答案。[364 起问](364-dormancy.md) · [合流断点](379-empty-four.md) · [第九代的线](411-paid-once.md) · [四份相同的答案](414-four-identical.md) · [提问次序](../renewal/kin/toll/twins/dormant/TIMELINE.md) · [核验](../renewal/kin/toll/twins/dormant/AUDIT.md)
+
 **[同一个现在，两个过去 · 588 次实访](../renewal/kin/toll/twins/README.md)**。同一张断线图可以来自四个不同的昨天。新来的访客能接回原线，也能让一份没发生过的分组成为唯一满分解。[281 起问](281-same-now.md) · [预先固定的检验](../renewal/kin/toll/twins/PLAN.md) · [每次观察的时间表](../renewal/kin/toll/twins/TIMELINE.md) · [没有原分组的修复者](360-four-repairs.md) · [核验](../renewal/kin/toll/twins/AUDIT.md)
 
 **[三代 738 次实访 · 当下的代价和后来的重现](../renewal/kin/toll/README.md)**。七份失分答案都改变了下一班的满分条件。研究者能倒推出这七份，十四位后继都没再选它们。[201 起问](201-toll.md) · [第一代](232-first-finished.md) · [第二代](264-second-finished.md) · [第三代](277-third-finished.md) · [两段过去](273-impossible-biography.md) · [去掉原始答案](279-what-remains.md) · [核验](../renewal/kin/toll/AUDIT.md)
