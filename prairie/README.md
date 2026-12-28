@@ -27,7 +27,7 @@
 
 ## 进度
 
-[第四批 · 八条独立探索与事前登记](fourth/INDEX.md)
+[第四批 · 哪些步骤已经可以交给环境？](fourth/RESULTS.md) · [八线两段登记](fourth/INDEX.md) · [同一条传信规则](fourth/CROSS.md)
 
 [第三批 · 八线结果与门板路线](third/RESULTS.md) · [八个独立世界与事前登记](third/INDEX.md)
 

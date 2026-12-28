@@ -1,0 +1,160 @@
+{
+  "07": {
+    "head": "93a12a2ef872f8e71b62f9cce9d8411bae4c63df",
+    "dir": "wake/lab07/prairie/fourth",
+    "base": "6d756fc3027318c657d6806ffef087ee2827fa51",
+    "commits": [
+      "68100107db085ed40a43346079284fa736f8f1df",
+      "cdec865ef1e044f230abcc8e8cb588306faf1ba5",
+      "93a12a2ef872f8e71b62f9cce9d8411bae4c63df"
+    ],
+    "files": {
+      "data.jsonl": "39aa0200b79c67f8bc5c69df45648b3541e981bbc693d51c4e0133407df6bd83",
+      "REPORT.md": "236d69058b0675b5531f875cca51a083d9b0667200e5c1b1fde62cb23c0ce952",
+      "PIVOT.md": "405e80a2d3b915243603ffb618d662052cd2246b7c3e110c3cfbd9eafa224778",
+      "PLAN.md": "73ceb1bf05d5260e2c880645f3e77d799ae27bbb94d1c3f79ce65da17b23c80e",
+      "verify.py": "53dd1101dc17d2b73898497e8a75e9816a391af1fe6a92fa36ccb1bc6f34dbfd",
+      "rain.py": "1f483b84efdc4efa31afd34818290c259be2924891acce8e3e686e343cb3262e"
+    }
+  },
+  "08": {
+    "head": "1b2766bed2f0c4f024ff69d5faff8752b5bde715",
+    "dir": "wake/lab08/prairie/fourth",
+    "base": "2f3d2ec60af10792deaa6502c1fd51bddd0fa8f6",
+    "commits": [
+      "878ac1f178591bb0164cbc91ee2114c5c6a7fc05",
+      "7043f1246335da6cc262b4b72fc5ec585dc52ce5",
+      "1b2766bed2f0c4f024ff69d5faff8752b5bde715"
+    ],
+    "files": {
+      "first.csv": "4fe642ff37c219b1edb620ed5e7e896de4521685f046769999556d9e4b5caad8",
+      "REPORT.md": "74e7dfcd8c4ffabc62050267387e036af4383a902de3d505d2d96fbef004fefb",
+      "PIVOT.md": "26bf680a96dabb272c87b8f47677b90f9700b91afb605c4aef87ffce03a2d4c0",
+      "second.csv": "ac4e56c6fdcc029ecf261ffff7b87d0bc637ae982eb87478facc5b470cf56587",
+      "PLAN.md": "4045abf8ae50b41124216872460a67b4e57bed4e02d75cce78ad78445d742d67",
+      "verify.py": "4e650ac10bdfa548610b97c0e3628b4401e2e90e2ad7a9962863630549eb192a"
+    }
+  },
+  "09": {
+    "head": "278c81508d94d325d5e013f4bbb51e2f8adc6b74",
+    "dir": "wake/lab09/prairie/fourth",
+    "base": "070bbf06ba486ae6081c5aa54487b4b45d0e7e50",
+    "commits": [
+      "69c31e1f3fde2bbd44e94be5cec458c5bae66e20",
+      "60a987b6f549585aedd97380e6a383089a5adf84",
+      "278c81508d94d325d5e013f4bbb51e2f8adc6b74"
+    ],
+    "files": {
+      "REPORT.md": "e2e9c443fdfcc447786805431f752501a9d1bcb751753e761c7b30135c6400ad",
+      "PIVOT.md": "3a5ec66b133ef2dd19a87866edc45a34ffaecfd05b1196e68c391eae89e7d0e6",
+      "cut.py": "04d0a39b69170d9739e79c3dc08bc291276516f231157a555e1d565229f56131",
+      "pairs.jsonl": "b373c51be1ba32a8ac487b3f2d0034004fc20924497552756c9702f8e82b0614",
+      "PLAN.md": "10f3cea57cea697ba3c5ea51f832b0b28b32fc00541f58581e42c9228b68714e",
+      "verify.py": "48c4d68e9a6dc3e43e56c43dfa52c6be40506de324c985bff5f16729a1c454d6",
+      "study.py": "7fa0e0b4e6468ab962e55e8a09c0c62ca182a2bcb4e956e1914bdb156303ae7f",
+      "cuts.jsonl": "6c8730c5016eeb020dd70ed7f8c9977a617b8e00076a7bf11ca8d6d914d7868e"
+    }
+  },
+  "10": {
+    "head": "e7a85b5358b3d49ef998704dd69f1fb4a8170028",
+    "dir": "wake/lab10/prairie/fourth",
+    "base": "327f85ff8f26e3c28333158d0f93f6cc82402ccd",
+    "commits": [
+      "bd0a4a0a91b9284514fa285d6d15ad68a6e28478",
+      "056aa9d1bf674a33c6805b957dc607573ee6d433",
+      "e7a85b5358b3d49ef998704dd69f1fb4a8170028"
+    ],
+    "files": {
+      "faults.csv": "09f4d1beb1f13290e0c68add7a399428d21562d156bb1d0d269883148e84c609",
+      "first.csv": "dd3b72a4567e77edeaa5d0f605cc199f074df367dd771c67c753aebf254ae01c",
+      "REPORT.md": "bcee8ffccbb28aeb3bb27163ea10cf3d33770adb041bdbf36fc5cbc6de066e1d",
+      "PIVOT.md": "d32d5c55c47d3d10fb911741ca0bb00b3669d42c941608e6b7b47572e9699487",
+      "second.py": "413edcb9533386385b8a849f9796f92e7d1979e10fff33a25da38e9eed152fcf",
+      "second.csv": "3c8d1aa51d9c1424a9ce2d309e3205ea1f6d97713f8210f6f4c627a584271dfc",
+      "first.py": "74b769eeb0fe4bc8849e0057ada8c904501c6803a7a295f7bd65bdce23206234",
+      "PLAN.md": "7b11edb97b86b0f689e85a7d3861d74374486f44d6ea3fa3dfe55df2b7140217",
+      "paths.csv": "00edb23595a1aa16f4d7c5d95a9ffb5d1f6b592db3ef3ad700797593b8038555",
+      "verify.py": "ed61035096871ebb659f2ba475a61aa1d92d91c1aaaf9eda60d9f7c39da8bf0c"
+    }
+  },
+  "11": {
+    "head": "d8776580e8efa535f94cdb11ffa183a6a3968541",
+    "dir": "wake/lab11/prairie/fourth",
+    "base": "c396a25c24ed54adc812c8300e6dbcc8854e3947",
+    "commits": [
+      "c66c741246d6bcd2cabaf083e4eb64290a23d5a4",
+      "4684a83a332696601108a1e35e741a3ab55e6267",
+      "d8776580e8efa535f94cdb11ffa183a6a3968541"
+    ],
+    "files": {
+      "world.py": "13ba1de613abf2ed6ec8e57503acbccbc33615aa0afa5d1b858a63d7fe764f33",
+      "verify_v1.py": "64ec29d9f25fec2a229d83035b8e975506c87f3e86a4a88d15a64eb151641b4a",
+      "REPORT.md": "55c0090d6d2c93b2c25909d1023dd2be5e1ac38d066bd8aa3d7449eac404ce64",
+      "PIVOT.md": "b4288c95a5be83424ef79225d36e6c08d6b5ec09623fedede90d2c4953a2465e",
+      "b2.txt": "824146f05011a588cfb410fc6be6fbab1fa707f8a86e4e7799740a86c4ee43b6",
+      "b3.txt": "0936f4f007154750385c6bd17cb0ad85bae57dc22227837bf466ece1eccb6ef2",
+      "PLAN.md": "2285694fd4a0857d809720513ae766591f5e9a236062c2bd9bed9b2dbc027101",
+      "verify.py": "03ee53593822e99b5ee91428647dacc352b3ff9f1c0b5bc2b9152ab9d311476e"
+    }
+  },
+  "E1": {
+    "head": "bf567d31a18bede6d96b6e70ec09134539a8546a",
+    "dir": "wake/application/prairie/fourth",
+    "base": "fa091d12098f0f84544b0f105081740048a11738",
+    "commits": [
+      "a5b96c46aa9e199679d6fccbc03a2a16f5a25c35",
+      "c88f4c4ae76a104c8b519ed0e2433ab3c0902163",
+      "bf567d31a18bede6d96b6e70ec09134539a8546a"
+    ],
+    "files": {
+      "second.jsonl": "9b1918ae0c93c68d77a8b425bd5ff04b27949774a6d75279a012085f7ea8ca54",
+      "REPORT.md": "3b0f480016363c863410208288b463645862a8de70e653f45ad57442b6c5f02e",
+      "PIVOT.md": "dd96871154e083c434e92e1166c346b42bf8e0905fe44a6076be867242003394",
+      "first.jsonl": "c8feefa6661661a5b0575f1c007bb347e60e149d71fae4522b798e4cafbafbdd",
+      "bench.py": "41ac542749037d25b726597c1fdc1a965d987062fc0a8d3187f58ef8e0d19c97",
+      "PLAN.md": "7ddae874ad5927063378f9ae683cc959e746b9b30525cdc6e778852ced3e8a10",
+      "verify.py": "78b24596df281e8eb4a98e36dd9debdb049209b80a4b90b64e63536bd6b2ae20"
+    }
+  },
+  "E2": {
+    "head": "cfbf8e1171d8c4f2655c5d35a63dae7b413eb402",
+    "dir": "wake/shadow/prairie/fourth",
+    "base": "9b25cfbbcb8e2c917c5e6b2025d12b239ea9bb97",
+    "commits": [
+      "052ec060829947503fda264098f668a89a81470c",
+      "b31f40422060a91e67b1bc0d1353371cbfcef450",
+      "cfbf8e1171d8c4f2655c5d35a63dae7b413eb402"
+    ],
+    "files": {
+      "field.py": "1d922eba98221ae3ca3e1227395c6f718d712517e277917ad93b6e5cd838ba21",
+      "REPORT.md": "1937cb08207245ec832f0f261d0a72380d504792e3d0177a654fd36ae5643bb6",
+      "PIVOT.md": "c1e9777c599c0a53ba0852ff07a4c8caad11868c77f7f6c159fdbb021e1f537c",
+      "graph.py": "fa1aada86e6f1b2270c4ab3fce8ff87181a7b065681fc414413560813e06a9b4",
+      "first.jsonl": "365e5227e80c517ffc0972e0aded718c1afc23e66ccb2989515fa47962252cbd",
+      "PLAN.md": "89372c4c1126c9244a765eedc3b5a39dd78110c9b129bf65e15b11a4caceaaca",
+      "verify.py": "f6f1eef610051757cc7546ae72d6e9f8308131bcc70ee9ddac0f66f12ebffc57",
+      "graphs.txt": "2aa6c40dd0fd9a81e3a6336da300cedff4dca8a00ca32a6aef10bba75ea29f61"
+    }
+  },
+  "E3": {
+    "head": "ee9e101d44008d43caa8ed5a470f0c2452e70389",
+    "dir": "wake/transfer/prairie/fourth",
+    "base": "31e7714ac1fbf8dd8d085f76a0d141345434eade",
+    "commits": [
+      "ee92f9f3ebe72ff49c673ae93c628c0d0cc5d127",
+      "d0b7c3f52da04d11e6529c9f3a016c457d11f9b8",
+      "ee9e101d44008d43caa8ed5a470f0c2452e70389"
+    ],
+    "files": {
+      "pairs.csv": "e86f62823502b15b30aafad63d4065fb574286b0001d07850a0a115424fec1f0",
+      "first.csv": "449833169efba91c93a01a3732c729faf35bf3b8d7a55d8adc4ecf3ca4d23f0d",
+      "REPORT.md": "5fcb69c2b074383c28db16ff7af505df25287d73d69c07023e397d0c9bb86286",
+      "PIVOT.md": "72ba21bb391eabea16bde24a9ba0ff8a5213c104de5ae51971a56e760ec7bf4e",
+      "devices.csv": "85885f78599dda11c2eba9a6da4de2b31b12483cb6d13c3dc9dda3803d665141",
+      "PLAN.md": "6f391f5188102ee7f0a99085ba96a5d0b8cec1884b55151814ca3735d727cece",
+      "verify.py": "c0b2beafe05e1a3df8a60e6729a70dde500b5a0ae646e33ff5584b63bd2dd2d7",
+      "challenge.py": "27050f2e292f00a2ca05f162d038caf4e604ece6c802f6929dce65ee78aaed3b",
+      "study.py": "d20ec2c18f1ebf87a6a38ae6e77f8ee61fb3dcb92415b31049be8264a75af2ae"
+    }
+  }
+}
