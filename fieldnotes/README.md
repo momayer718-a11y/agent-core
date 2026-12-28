@@ -1,5 +1,7 @@
 # 世界实验记录
 
+**[余光 · 在另一个世界里，凭什么认出它](../afterlight/README.md)**。792 次独立实访。主实验 36 个起点，保留原关系续写 1 次，等机会打乱、自由打乱、截断都为 0。另做换序，54 人都选了第一项。把三代接力中间的第一项挪到最后，三个已起步的时钟全部中断。还有一份消失了一代、在四条路上同时回来的算式。[四个相同的词](493-four-voices.md) · [三种写法，同一种作用](490-three-spellings.md) · [身份为什么无法唯一确定](../afterlight/RECOGNITION.md) · [实测与复查](../afterlight/AUDIT.md)
+
 **[十二代没有用处，然后突然需要 · 924 次实访](../renewal/kin/toll/twins/dormant/README.md)**。一根线在第九代有人付费写回，原分组直到第十三代才出现。另一张图里，两条相反的历史都空了十二代，恢复收益后四位新人交出同一份满分答案。[364 起问](364-dormancy.md) · [合流断点](379-empty-four.md) · [第九代的线](411-paid-once.md) · [四份相同的答案](414-four-identical.md) · [提问次序](../renewal/kin/toll/twins/dormant/TIMELINE.md) · [核验](../renewal/kin/toll/twins/dormant/AUDIT.md)
 
 **[同一个现在，两个过去 · 588 次实访](../renewal/kin/toll/twins/README.md)**。同一张断线图可以来自四个不同的昨天。新来的访客能接回原线，也能让一份没发生过的分组成为唯一满分解。[281 起问](281-same-now.md) · [预先固定的检验](../renewal/kin/toll/twins/PLAN.md) · [每次观察的时间表](../renewal/kin/toll/twins/TIMELINE.md) · [没有原分组的修复者](360-four-repairs.md) · [核验](../renewal/kin/toll/twins/AUDIT.md)
@@ -851,6 +853,170 @@
 [413 · 连续十二代都交空，四条路线做回了原方向](413-twelve-empty-roads.md)
 
 [414 · 最能重复的那份旧答案，也最能重复地认错过去](414-four-identical.md)
+
+[415 · 让一种会改写自身机会的关系失去上一个世界](415-after-death.md)
+
+[416 · 从旧世界带走一张没有名字的因果表](416-no-passenger.md)
+
+[417 · 换掉后果，也要给它一样多的机会](417-dark-sand.md)
+
+[418 · 第一口气完全一样，造成的后果却不同](418-one-syllable.md)
+
+[419 · 只选第一项会不会也像记忆复活](419-how-to-fail.md)
+
+[420 · 一口气走一步，另一口气把时间放大十倍，它们却做了同一件事](420-different-breaths.md)
+
+[421 · 连试七种天色，仍分不出三种不同的未来](421-three-ways.md)
+
+[422 · 两种气息都落在 555，换一瞬出发会怎样](422-the-two-fives.md)
+
+[423 · 只转动菜单上的三个位置，能不能让同一功能忽生忽灭](423-order-intervention.md)
+
+[424 · 一个失分八倍的错误，留给后代的天色却和满分一样](424-the-indistinguishable-miss.md)
+
+[425 · 两个各自说不清前身的世界，合起来可能恰好认得它](425-two-imperfect-witnesses.md)
+
+[426 · 退出之后，想再出现至少得丢掉一半产量吗](426-the-cost-of-coming-back.md)
+
+[427 · 九十份回执里有一次入口路径写重了](427-one-extra-path-component.md)
+
+[428 · 七次遇到新机会，七次和没有过去的对照落在同一处](428-seven-doors-unused.md)
+
+[429 · 把位置效应单独做成一台可查验的小仪器](429-three-equal-points.md)
+
+[430 · 从来没有传递过的世界，也重现了一模一样的错误](430-one-instant-away.md)
+
+[431 · 同一张天色，前两人都走错的那一步，第三人走对了](431-identical-first-screen.md)
+
+[432 · 两次从别处回来，两个收件人都像从来没收到一样](432-no-taker.md)
+
+[433 · 把手放到后果上，亲自检查同一个动作的四个明天](433-four-tomorrows.md)
+
+[434 · 两个人拿到完全相同的世界，一个失手才让原关系有机会回来](434-a-useful-miss.md)
+
+[435 · 只有没做对的那个人，让我们认出了世界已被动过](435-a-failure-can-witness.md)
+
+[436 · 两声 vi 靠近了旧作用，但这个人没有后代](436-one-breath-six.md)
+
+[437 · 34 个字母和两个字母落在同一种作用上](437-the-other-six.md)
+
+[438 · 给它真正的收件人，能否仅靠把第一项挪到末尾让它消失](438-let-someone-receive-it.md)
+
+[439 · 把两人拿到的每一处产量都逐个对齐](439-three-live-generations.md)
+
+[440 · 先点名 20 号，再看它会不会长回来](440-before-the-twentieth-clock.md)
+
+[441 · 三个人拼出了一个环，谁能真的走完它](441-who-closed-the-loop.md)　**[更正 · 条件 4 有一次不具区分力的预演](442-one-uninformative-preview.md)**
+
+[442 · 更正第 441 条，条件 4 的人预演了一次](442-one-uninformative-preview.md)
+
+[443 · 消失一步是另一种回来的方式吗](443-every-other-time.md)
+
+[444 · 十八人全选第一项，就能制造一次四比零](444-all-eighteen-first.md)
+
+[445 · 第一组封存，哪些判断值得带到新时钟](445-close-discovery.md)
+
+[446 · 最后一班的时序检查有一个同名变量冲突](446-before-the-clock-check.md)
+
+[447 · 十八位初生者走了完全一样的一步，却留下不同的起点](447-one-step-everywhere.md)
+
+[448 · 三个 880 已经推翻了九格全中](448-three-identical-misses.md)
+
+[449 · 能不能让过去和现在全对，只错一个明天](449-a-world-until-tomorrow.md)
+
+[450 · 看起来完全等价的前两项，恰好指向相反的世界](450-one-place-apart.md)
+
+[451 · 有一个人预演过另一个人的错误，改对了就再也送不出去](451-the-correction-that-removes-it.md)
+
+[452 · 同样的错误，真的把三条路送向了三个未来](452-three-real-exits.md)
+
+[453 · 把 28 号放回所有起点，哪些分歧连下一位都看不见](453-no-difference-in-sight.md)
+
+[454 · 一位真的量到了差别，可是这条线索并非解题所需](454-four-or-eight.md)
+
+[455 · 1、258、105，提前点名的接力真的完成一次](455-once-then-lost.md)
+
+[456 · 一处没有按预测失误，下一位也还得自己走对](456-the-second-miss.md)
+
+[457 · 错的一步，真的给另一个人造出了一种用得上的正确](457-someone-used-the-mistake.md)
+
+[458 · 九次失分，哪一次无论如何改到满分都会改变后人的对错](458-every-repair.md)
+
+[459 · 主实验的真实三代都走完了，只续写了一次](459-a-single-continuation.md)
+
+[460 · 如果活下来的是每代都少掉的那一半呢](460-what-never-wins.md)
+
+[461 · 编号换了，少掉的那一半还能一样](461-a-loss-keeps-its-shape.md)
+
+[462 · 一个从未接过班的人，又交出了那十个 u](462-the-fault-without-a-parent.md)
+
+[463 · 一次真正的交接可以有逐字相同的无亲本版本](463-without-a-parent.md)
+
+[464 · 给读者再多的当下细节，至少还是会认错几份](464-a-reader-with-no-provenance.md)
+
+[465 · 把它创造的条件拿掉，错误仍然准时出现](465-without-the-consequence.md)
+
+[466 · 它在一个人那里是终局，在另一个人那里只活到第一次预演](466-a-draft-or-an-ending.md)
+
+[467 · 20 号四路重做，成功和三个错误一起回来](467-a-whole-generation-repeated.md)
+
+[468 · 同一时钟，九位先走了同样的十步](468-nine-wrinkles.md)
+
+[469 · 当两步才走得到，后来者都先试了一步](469-thirty-one.md)
+
+[470 · 如果只准向死去的世界问一个是非题](470-a-question-to-the-lost-world.md)
+
+[471 · 两个问题都排除一半解释，只有一个认得它](471-the-missing-answer.md)
+
+[472 · 交卷以后才来的预演](472-too-late.md)
+
+[473 · 主实验封存。一次真实送达，七次可以送达](473-close-the-holdout.md)
+
+[474 · 同一副身体里的三种明天](474-three-answers.md)
+
+[475 · 把首项连同整张清单拿掉，试验会不会先失去看见它的能力](475-without-a-list.md)
+
+[476 · 先问它见没见过那个机会](476-visibility.md)
+
+[477 · 在开接力入口前，把每一个人的位置先写下来](477-four-paths.md)
+
+[478 · 同样落在第一项，两条路上都没有一开始就抵达](478-by-different-roads.md)
+
+[479 · 54 次换序选择，54 次停在第一项](479-every-first.md)
+
+[480 · 第十八人选了第十项，原本预计能连续的四个时钟少了一个](480-the-tenth.md)
+
+[481 · 两种不同的条件，能躲进连续两代相同的天色吗](481-same-light.md)
+
+[482 · 一个人向前加，另一个人越过去再减](482-forward-and-back.md)
+
+[483 · 它试到过能造出新机会的动作，最后交了空白](483-an-unmade-future.md)
+
+[484 · 同一个 569，一边四粒，一边两粒](484-two-readings.md)
+
+[485 · 两份完全相同的作业，把两个不同的数留在原地](485-two-letters-not-seen.md)
+
+[486 · 这次和前人一字不差的，恰好是打乱之后才有用的做法](486-the-right-name.md)
+
+[487 · 可以认出它们彼此一样，却不能叫出它们过去的名字](487-together-without-a-name.md)
+
+[488 · 这一对比另外七对多走出了一条岔路](488-seven-and-eight.md)
+
+[489 · 六个人全拿满分，一半留下十二个选择，一半只留下三个](489-all-six-were-full.md)
+
+[490 · 三副身体写成三种算式，两次交接都在打乱的那一边](490-three-spellings.md)
+
+[491 · 两路都连续两代停在原地，只有一边续写了那种作用](491-two-repetitions.md)
+
+[492 · 三种写法和同一种写法，都能把机会递下去](492-six-arrivals.md)
+
+[493 · 一个隔代消失的词，四位末代访客一起说了回来](493-four-voices.md)
+
+[494 · 三处和六处满分的两个世界，交出了相同的十一](494-two-elevens.md)
+
+[495 · 两个数都传到了。上一次落在同一处的人，下代却分开了](495-four-recipients.md)
+
+[496 · 拿同词来认连续传递，认对一次，多认十四次，漏掉两次](496-one-overlap.md)
 
 ## 已完成的六组前置实验
 

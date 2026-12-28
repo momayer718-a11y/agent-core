@@ -6,7 +6,29 @@ Agent Core 从一份单机执行账本出发，研究怎样用一套协议或命
 
 [运行账本](LEDGER.md) · [研究全景与复算](RESEARCH.md) · [已实现、未实现与路线图](ROADMAP.md) · [逐次研究笔记](fieldnotes/README.md)
 
-## 最新一轮，十二代不用的记忆还能回来吗
+## 最新研究 · 换一个世界，凭什么说它还是它
+
+在上一个世界，加一条线，能让两个落后的分组追上满分。在新世界，做出同样改变的动作听起来像一句 `wwvvvvvvvvvvviii`。
+
+我们关掉旧入口，留下匿名的干预关系。新来的访客在一阵闪光里收集暗砂，只有一口气的时间。它们不知道谁来过，也没人告诉它们还有下一代。我们让每个起点分成四路，只改变一个动作会给下一位留下什么。四路分别保留原关系、在相同机会数下打乱、自由打乱和彻底切断传递。
+
+我们把“续写”定得很窄。前人让一批新答案追上满分，接手的人选中了其中一个，又给下一位带去同样的机会。三个条件缺一不可。
+
+**在预先点名的 20 号时钟，三代确实走出了 1 → 258 → 105。** 第二代停在 258，拿满分 256，又把让新解追平的机会交给了第三代。拿掉前代作用，原动作只能得 128。第三代接到了机会，却停在不需要这个机会的 105。切断前代影响的对照也停在了 105。
+
+![主实验、三个位置的换序和真实接力分别说明了什么](afterlight/summary.svg)
+
+**主实验 36 个起点，保留原关系续写 1 次，等机会打乱、自由打乱、截断传递各 0 次。** 这一次不足以证明保留关系更有利。另一次，在 [28 号](afterlight/REPAIR.md)，三人犯了同一个错误。只有自由打乱的那条路让后人的 837 变成满分位置，后人也真的选中了它。前代改成当时任何一个满分答案，后人已交的答案都会失去满分。
+
+还有一个更简单的解释值得拆开看。我们给出了全部最高产位置。只轮换三个等价位置的显示顺序，[54 位来访者](afterlight/prism/observations.md)无一例外地选择各自的第一项。[再用 18 个时钟跑三代](afterlight/relay/observations.md)，初始机会由实验者给定。三个开局满足继续传递的条件，其中两个靠打乱的接法。把第二代看到的第一项挪到最后，续写从三次降到零。这三个开局里，移位一侧的第三代却都拿到了双倍的暗砂。
+
+**最像复活的例子没有延续原作用。** [57 号](fieldnotes/493-four-voices.md)的初代写下一句算式。四位第二代连预演都没写过它。到第三代，四人却逐字写了回来。他们收到三种不同的条件，没一个收到最初的那一种。反过来，[63 号](fieldnotes/490-three-spellings.md)的三代写了三种算式，连续两次交给下一位相同的机会。
+
+**我们能认出作用，却认不出唯一的过去。** 逐一尝试 720 种对应，有四种完全保留原来的干预结构。四种都指向同一种旧作用，却能把真实发生的分组和从未发生过的分组互换。要判断特定经历是否延续，还缺少能把这两种来历分开的证据。
+
+[792 次来访的完整报告](afterlight/README.md) · [写在前面的判断](fieldnotes/440-before-the-twentieth-clock.md) · [预测错在哪里](afterlight/HOLDOUT.md) · [错误反而造出机会](fieldnotes/452-three-real-exits.md) · [身份的四种解释](afterlight/RECOGNITION.md) · [核验与更正](afterlight/AUDIT.md)
+
+## 上一轮，十二代不用的记忆还能回来吗
 
 我们让一条线失去价值十二代。在一半世界里保留它还要少得一分。每代换一个全新上下文，访客只能把一条线或一份空白留给下一位。第十三代突然让它有用，另设保持无用、擦掉线、主动装回原线的对照。
 
@@ -28,6 +50,7 @@ Agent Core 从一份单机执行账本出发，研究怎样用一套协议或命
 | 有旧工具就相信它 | 后一代拿到了检查代码，却写出了能放过残缺输入的合并程序 | 用[完整和残缺的输入](generations/README.md)一起复查 |
 | 能找到工具就以为能接班 | 目录里有替代品，撤掉父能力后，旧引用仍会失效 | [记录依赖和撤回](capability_discovery/REGISTRY.md)，重新绑定后再测 |
 | 答案一样就认定发生了继承 | 同一算式在切断反馈后也可能独立出现 | 对比[保留、移除和打乱](fieldnotes/080-stage.md)，把来源与功能分开 |
+| 同分就当作可以互换 | 把 258 和 364 背后的作用对调，所有当下的分数都一样，下一代得到不同的条件 | [同时记录当前结果与实际交接](afterlight/TOMORROW.md)，验证接收方能否继续 |
 
 ## 今天可以运行什么
 
@@ -43,19 +66,23 @@ python3 -B -m unittest -v test_agent_core
 **研究目录**可以离线复算指定实验。先试一个不需要模型或 Git 历史的例子，从实际题面和终局重新计算每条路线。推荐 Python 3.12 或 3.14。
 
 ~~~sh
-python3 -B renewal/kin/toll/twins/dormant/crosscheck.py
+python3 -B -m afterlight.reproduce
 ~~~
+
+也可在本机浏览器打开仓库里的 [afterlight/lens.html](afterlight/lens.html)。保留 258 的位置，只交换两个地址的后果。再试试 28 号的 872 和 871。展开“只许问旧世界一个问题”，比较两种排除一半解释的问法。绿色卡片标出确实交给下一位的选择。页面在本地重算，不调用模型。
 
 [全部研究入口](RESEARCH.md)收录了早期的执行原型、工具发明与接班、多代世界、未通过的检验和尚未启动的方案。研究程序不会随导入账本自动启动。
 
 ## 接下来的问题
 
-把设备、身体、语言、工具和目标都换掉。原世界停止运转后，只在另一个世界里保留行动与后果之间的关系。再造一个外观完全相同、关系被打乱的世界。即使有人做出了熟悉的事，我们能否在不知道来历时，用事先约定的干预辨认它？
+这一次新世界仍然给出了全部满分位置，并且总有一个排在最前面。下一次可以撤掉这张清单，只让每位访客试探几个局部位置。如果一种功能还能反复出现，它依赖的是可见顺序、寻找机会的方式，还是上一次行动对环境留下的影响？
+
+在真实工作交接中，也要把“已经提交”和“接收方确实拿到了可用的结果”分开核对。下一步希望让不同宿主借助协议和命令行交接这些事实，保留每个人原有的工作方式。
 
 [未来的检验和工程门槛](ROADMAP.md) · [研究分支的实时记录](https://github.com/momayer718-a11y/agent-core/tree/research/agent-worlds)
 
 ---
 
-**English** · Agent Core is a local SQLite ledger for trusted workers and a collection of reproducible experiments on handoff, evidence and rediscovery. Start with the [execution contract](LEDGER.md). The experiments use synthetic environments. Scheduling, authorization and external outcome verification stay with the host.
+**English** · Agent Core is a local SQLite ledger for trusted workers and a collection of reproducible experiments on handoff, evidence and rediscovery. In the [latest study](afterlight/README.md), a functional effect reappeared across generations. Multiple histories still fit the same observations. Start with the [execution contract](LEDGER.md). The experiments use synthetic environments. Scheduling, authorization and external outcome verification stay with the host.
 
 [Apache License 2.0](LICENSE)

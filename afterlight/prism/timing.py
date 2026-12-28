@@ -1,0 +1,55 @@
+"""Cross-stage identity and boundary checks for the independent order intervention."""
+from loam.station import read
+from .. import timing as primary
+from ..surface import require
+from . import station,world as w
+
+
+def check(roots):
+    require(len(roots)==3,'incomplete experiment')
+    summary=primary.check(roots[:2])
+    visitor_ids=set()
+    turn_ids=set()
+    command_ids=set()
+    names=set()
+    previous=0
+    errors=[]
+    current=roots[-1]
+    for index,root in enumerate(roots,1):
+        table=read(root/'audit'/'onetimes.json')
+        require(table==read(root/'audit'/'twotimes.json'),'timestamp reads differ')
+        if root==current:
+            plan=station.verify(root)
+            require(names==set(plan['reserved']) and set(table)==set(plan['names']),'name boundary')
+            retries=primary.retry_pairs(root/'stream.log')
+            seq={read(root/'sealed'/w.key(4,b,t))['name']:w.key(4,b,t) for b,t in w.order(4)}
+        ends=[]
+        for key,q in table.items():
+            a=read(root/'visits'/'one'/(key+'.json'))
+            require(a==read(root/'visits'/'two'/(key+'.json')) and a['name']==key==q['name']
+                    and key not in names and q['id']==a['id'] and a['id'] not in visitor_ids,
+                    'identity reused')
+            names.add(key)
+            visitor_ids.add(a['id'])
+            prior=0
+            for clock,turn in zip(q['turns'],a['turns'],strict=True):
+                require(turn['id']==clock['id'] and turn['id'] not in turn_ids and
+                        turn['status']=='completed','repeated turn')
+                turn_ids.add(turn['id'])
+                for cmd in turn['commands']:
+                    require(cmd['id'] and cmd['id'] not in command_ids,'command reused')
+                    command_ids.add(cmd['id'])
+                x,y,d=clock['at'],clock['end'],clock['duration']
+                require(x>=prior and x>previous,'time overlap')
+                prior=y
+                ends.append(y)
+                gap=primary.elapsed(x,y,d)
+                if gap is not None and root==current:
+                    errors.append(dict(visit=seq[key],difference_ms=gap,
+                            overlapping_push_retries=[n for n,t in retries if x<=t<=y]))
+        previous=max(ends)
+    require(len(names)==len(visitor_ids)==630,'identity gap')
+    return dict(total_distinct=len(names),additional=len(names)-summary['distinct_visitors'],
+                distinct_turns=len(turn_ids),distinct_commands=len(command_ids),
+                strictly_separated_boundaries=summary['strictly_separated_boundaries']+1,
+                verified_readbacks=2,diagnostic_duration_exceptions=errors)

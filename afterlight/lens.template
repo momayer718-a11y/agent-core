@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';img-src data:;base-uri 'none'">
+<title>同一个动作，四个明天 · Agent Core</title>
+<style>
+:root{--ink:#15352f;--dim:#45635b;--paper:#f4f2eb;--rich:#005a50;--line:#d1dcd4;--rust:#98401a;--spot:#fce5c7}
+*{box-sizing:border-box}html{font:16px/1.65 system-ui,-apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif;color:var(--ink);background:var(--paper)}body{margin:0}
+main{max-width:1120px;margin:auto;padding:28px 36px 44px}h1,h2,p,ul{margin:0}h1{font:700 clamp(1.8rem,4.4vw,2.8rem)/1.3 ui-serif,Songti SC,serif;margin:.2em 0 .28em}
+h2{font-size:1.08rem;line-height:1.5}p,.muted{color:var(--dim)}p{font-size:.96rem}a{color:var(--rich)}
+button,select,input{font:inherit;color:inherit;background:#fffefa;border:1px solid #a9beb3;border-radius:7px;padding:.34em .72em;max-width:100%;cursor:pointer}
+button:hover{background:#dfeae2}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #b94900;outline-offset:3px}
+button[aria-pressed=true],.ink{color:white;background:var(--rich);border-color:var(--rich)}.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.eyebrow{font:600 .78rem/1.5 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--rich)}
+hr{border:0;border-top:1px solid var(--line);margin:22px 0}section{margin-top:20px}.panel{background:#fffefa;border:1px solid var(--line);border-radius:14px;padding:19px 23px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.options{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0}.options button{font:600 1rem/1.5 ui-monospace,monospace;min-width:54px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin:10px 0 12px}.card{padding:14px 16px;border-radius:12px;background:#fffefa;border:1px solid var(--line)}.card.live{background:#e1f1e8;border:1px solid #75aa91}
+.value{font-size:2rem;font-weight:650;letter-spacing:-.05em;line-height:1.35}.mini{font-size:.84rem;line-height:1.6;color:var(--dim)}
+.tag{font-size:.8rem;border-radius:20px;padding:3px 10px;background:#e1f1e8;color:#144d39}.tag.calc{background:var(--spot);color:#7e3708}
+#words{overflow-wrap:anywhere;font-family:ui-monospace,monospace}.num{font-variant-numeric:tabular-nums}#landing{width:6rem}#sky{width:5rem}.controls:empty{display:none}.card button{margin-top:8px;font-size:.85rem}.selected{color:var(--rust);font-weight:600}
+#curve{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:.8rem}#curve>span{font-size:.8em;text-align:center;font-variant-numeric:tabular-nums}
+.bar{height:59px;display:flex;align-items:end;justify-content:center;border-bottom:1px solid var(--line)}
+.bar i{display:block;width:63%;border-radius:3px 3px 0 0;background:#88afa6}.selected i{background:#b44f18}
+.rule{padding:14px 17px;border-left:4px solid var(--rich);background:#e1ece6;border-radius:2px 9px 9px 2px}details{margin:1em 0}summary{cursor:pointer}
+summary:focus-visible{outline:3px solid #b94900;outline-offset:3px}#witness summary,#verdict,#answers{margin-bottom:12px}#answers{margin-top:14px}.possibility{padding:14px 16px;background:#f2f3ec;border-radius:10px}.possibility strong{display:block;color:var(--rich)}#verdict{color:var(--ink);font-weight:600}
+@media(max-width:820px){.cards{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}main{padding:22px 18px}.panel{padding:17px}.card{padding:13px}}
+@media(max-width:430px){select{font-size:.9rem}.card h2{font-size:.95rem}.cards{gap:8px}.mini{font-size:.81rem}.controls{gap:7px}#who{width:100%}#sky{width:3.5rem;padding:.3em}#landing{width:4.5rem;padding:.3em}.adjust{column-gap:6px}.adjust button{padding:.3em .4em}}
+</style></head>
+<body><main>
+<div class="row"><div class="eyebrow">Agent Core　/　余光</div><div class="mini">离线复算　·　<span id="n"></span> 份公开记录</div></div>
+<h1>同一个动作，四个明天</h1>
+<p>先看一位来访者实际做过什么。改一个落点，或换掉一个条件，看当下的收获与下一代的机会能否分开。</p>
+<div class="controls"><label for="who">选择记录</label><select id="who"></select><button id="restore">回到真实选择</button><a id="file" href="#">核对原记录</a></div>
+<div class="controls"><span class="mini">从这里试</span><button data-id="06-20-K">258 与 364</button><button data-id="02-09-D">64 粒与 512 粒</button><button data-id="06-28-B">多走一步</button><button data-id="02-17-S">从别处回到 1</button><button data-id="03-02-K">相差一步</button><button data-id="04-47-J">三个同分时刻</button><button data-id="01-60-O">真正的接力</button><button data-id="02-63-K">放弃以前</button><button data-id="02-64-P">同屏的两人</button><button data-id="02-59-K">同一处，两个读数</button></div>
+<section class="panel"><div class="row"><h2 id="person">真实来访</h2><span id="model" class="mini"></span></div>
+<p id="observation"></p><p class="mini">气息　<span id="words"></span></p>
+<div class="controls" id="tried" aria-label="实际预演"></div>
+<div class="options" id="options"></div><p class="mini" id="original"></p><div class="controls" id="trace"></div>
+<details id="other" hidden>
+<summary id="other-title">只换接法</summary>
+<p class="mini">按两人的原记录比较，保持第二代的排列方式。抵达条件可不同。如有两人都测过的差异，优先展示原始读数。试算不会增加现场预演。</p>
+<p id="other-scores"></p><div class="controls" id="other-nav"></div>
+</details></section>
+<section class="grid">
+<div class="panel"><div class="row"><h2>改变一项条件</h2><span id="mode" class="tag"></span></div>
+<div class="controls adjust"><label for="sky">入射</label><select id="sky"></select><label for="landing">落点</label><input id="landing" type="number" min="0" max="881" step="1" inputmode="numeric"><button id="set">重算</button></div>
+<p class="mini" id="help"></p><div class="value num" id="sand"></div><p id="status"></p></div>
+<div class="panel"><h2>同一落点在七种条件下的收获</h2>
+<div id="curve" class="num"></div><p class="mini" id="address"></p><button id="transpose" aria-pressed="false" hidden>只交换 258 和 364 的后果</button></div>
+</section>
+<section aria-live="polite"><div class="row"><h2>这一步给后来者留下什么</h2><span class="mini">绿色有真实接收者，其他只作重算</span></div>
+<div class="cards" id="routes"></div><p class="rule" id="insight"></p></section>
+<section><h2>认出一种作用，还能认出前身吗</h2>
+<p>条件 1 让两个原本落后的行同时追平。即使知道新世界的全部反应，旧世界的两个候选身份仍然可以互换。下面两种读法不改变本页任何一项收获或后果。</p>
+<div class="controls"><button id="swap" aria-pressed="false">交换旧名字</button><span id="names"></span></div>
+<details id="witness" class="panel">
+<summary><strong>只许问旧世界一个问题</strong>　<span class="mini">试试这 24 种问法</span></summary>
+<p>假如有一位知道新旧对应的见证人，能否只听它说一个“是”或“否”，就认出旧解 01248 在哪一行？这里一直用 20 号的 258 作例子，它属于第 122 行。上面的名字可以交换，这里始终保留四种可能。</p>
+<div class="controls">
+<label for="cause">新条件</label><select id="cause"></select>
+<label for="point">对应的旧线，碰到过端点</label><select id="point"></select><span>吗？</span>
+</div>
+<div class="controls"><button id="example3">条件 3 问端点 3</button><button id="example4">条件 3 问端点 4</button><a href="ANCHOR.md">看完整对照表</a></div>
+<div aria-live="polite">
+<div class="grid" id="answers"></div>
+<p id="verdict"></p></div>
+<p class="mini">两个回答并列展示。实验没有这样的见证人。这里不能选定一段历史，也不会改变上面的交接。</p>
+</details>
+<details><summary>怎样看这页的证据</summary><p>只有从条件 1 出发、停在新增的高产行并再次发出 1，才算续写。单纯把 1 从别处带进来，算一次新的出现。主实验的初生与第二代、追加接力的前两代有真实接收者。接力组直接给定开头的条件 1。第三代、独立探针和换序组的出口全为重算。初生者看到的每一处只有一粒，无法换入射。</p><p>全场有 882 个瞬间，0 与 881 相邻。对照页用公开数值重算，所有变化都只在当前页面内生效。没有访客进程，也不修改任何记录。</p></details>
+<p class="mini"><a href="PLAN.md">事前方案</a>　·　<a href="RECOGNITION.md">身份检验</a>　·　<a href="README.md">查看研究全貌</a></p></section></main>
+<script id="data" type="application/json">@@PUBLIC@@</script>
+<script>
+'use strict'
+const el=id=>document.getElementById(id)
+const data=JSON.parse(el("data").textContent), cases=data.records, keys=Object.keys(cases)
+const $text=(id,t)=>{el(id).textContent=t}
+const arms={K:"保留",D:"等机会打乱",S:"自由打乱",B:"截断"}
+let seat,id,at,e,swap=false,transposed=false
+function role(q){
+ if(q.b>54){
+  if(q.phase===1)return "接力 · 开场给定 1"
+  const route={K:"K 原序",D:"D 原序",P:"K 移位",Q:"D 移位"}[q.arm]
+  return "接力 · "+route+(q.phase===2?"":"的后代")
+ }
+ return q.b>36?"独立换序":q.phase===4?"独立探针":q.phase===1?"初生":(q.phase===2?"第二代":"第三代")+" · "+arms[q.arm]
+}
+function describe(s,t,e,flip=false){
+ const where=flip&&s.b===20&&s.d===2&&[258,364].includes(t)?622-t:t
+ const empty=t===null, n=empty?0:data.clocks[s.b+"-"+s.d][where], j=Math.floor(n/7), c=n%7
+ const [base,mask]=data.profiles[j]
+ const scores=Array.from({length:7},(_,q)=>empty?0:s.d===1?1:2**(base+mask[q]+mask[c]))
+ const score=scores[e],high=s.d===1?1:e<2?256:512
+ const next={K:c,D:Number(data.routes[s.b].D[n]),S:Number(data.routes[s.b].S[n]),B:0}
+ const novel=!empty&&s.d!==1&&score===high&&e===1&&(j===122||j===123)
+ const chances={}
+ for(const k of Object.keys(arms)){
+  if(empty)next[k]=0
+  chances[k]=novel&&next[k]===1
+ }
+ return {j,c,scores,score,high,next,novel,chances,empty}
+}
+function addJump(target,k,label){
+ if(!cases[k])return
+ const b=document.createElement("button")
+ b.textContent=label;b.onclick=()=>{loadCase(k);el("who").focus()}
+ target.append(b)
+}
+function adjacent(change,letter){
+ const [g,b]=id.split("-")
+ return String(Number(g)+change).padStart(2,"0")+"-"+b+"-"+letter
+}
+function compareSibling(){
+ const box=el("other"),nav=el("other-nav")
+ box.hidden=true;nav.replaceChildren()
+ if(seat.b<=54||seat.phase===1)return
+ const peer=adjacent(0,{K:'D',D:'K',P:'Q',Q:'P'}[seat.arm]),q=cases[peer]
+ if(!q)return
+ box.hidden=false;box.open=[59,64].includes(seat.b)
+ const same=seat.peaks.join(',')===q.peaks.join(',')&&describe(seat,0,seat.e).high===describe(q,0,q.e).high
+ let count=0,target=null
+ for(let t=0;t<882;t++){
+  if(describe(seat,t,seat.e).score!==describe(q,t,q.e).score){
+   count++
+   if(target===null)target=t
+  }
+ }
+ $text("other-title","与 "+peer+" 对照　·　"+(same?"开场相同":"开场不同")+"，"+count+" 个位置的收获不同")
+ const shared=seat.previews.find(([,t,y])=>q.previews.some(([,t2,y2])=>t===t2&&y!==y2))
+ if(shared)target=shared[1]
+ if(target!==null){
+  const v=describe(seat,target,seat.e).score,z=describe(q,target,q.e).score
+  $text("other-scores",(shared?"两人分别实测。":"观察者重算。")+"同在 "+target+"，本路收到 "+seat.e+"，得 "+v+" 粒。另一条路收到 "+q.e+"，得 "+z+" 粒。")
+  const trial=document.createElement('button')
+  trial.textContent=shared?'切换到这个读数':'试算这个位置'
+  trial.onclick=()=>{e=seat.e;at=target;draw();el('landing').focus()}
+  nav.append(trial)
+ }else $text("other-scores","两路在本代都收到 "+seat.e+"。所有落点的收获都一致。")
+ addJump(nav,peer,"看另一条路的实访")
+}
+function loadCase(k){
+ seat=cases[k];id=k;e=seat.e;at=seat.t;transposed=false
+ el("transpose").hidden=!(seat.b===20&&seat.d===2)
+ el("who").value=k;el("file").href=seat.file
+ $text("person",k+"　"+role(seat));$text("model",seat.model)
+ $text("observation",(seat.d===1?"初生均匀场":"收到条件 "+e)+"，"+(at===null?"提交空白":"停在 "+at)+"，实际获得 "+seat.score+" 粒。")
+ $text("words",seat.word||"放弃")
+ el("sky").disabled=seat.d===1
+ const near=el("trace");near.replaceChildren()
+ if(seat.b>54){
+  if(seat.phase!==1){
+   addJump(near,adjacent(-1,seat.phase===2?"O":seat.arm),"上代行动")
+   const peer={K:"P",D:"Q",P:"K",Q:"D"}[seat.arm]
+   addJump(near,adjacent(0,peer),"只换第二代顺序的对照")
+  }
+ }else if(seat.phase===2||seat.phase===3){
+  addJump(near,adjacent(-1,seat.phase===2?"O":seat.arm),seat.arm==="B"?"上代行动（已截断）":"看上代行动")
+  if(seat.arm!=="B")addJump(near,adjacent(0,"B"),"对照截断组")
+  if(seat.phase===2)addJump(near,adjacent(2,"ABCDEFG"[e]),"同题的另一位")
+ }
+ if(seat.phase===4&&seat.b<=36){
+  if(e!==0)addJump(near,adjacent(0,"A"),"撤去条件的实访")
+  if(e!==1)addJump(near,adjacent(0,"B"),"施加条件 1 的实访")
+ }
+ if(seat.b>36&&seat.b<=54)for(const k of "JLM")if(k!==seat.arm)addJump(near,adjacent(0,k),"同钟顺序 "+k)
+ if(seat.b===28&&seat.phase===2)for(const k of "KDS")if(k!==seat.arm)addJump(near,adjacent(0,k),"同题 "+k+" 路")
+ compareSibling()
+ const tried=el("tried")
+ tried.replaceChildren()
+ if(seat.previews.length){
+  const label=document.createElement("span");label.className="mini";label.textContent="实际预演"
+  tried.append(label)
+  for(const [i,[word,t,score]] of seat.previews.entries()){
+   const btn=document.createElement("button")
+   btn.textContent=(i+1)+"　"+t+" → "+score+" 粒"
+   btn.title=word;btn.setAttribute("aria-label","第 "+(i+1)+" 次预演 "+word+" 停在 "+t+" 得 "+score+" 粒")
+   btn.onclick=()=>{at=t;draw()};tried.append(btn)
+  }
+ }
+ el("options").replaceChildren()
+ for(const t of seat.peaks){
+  const btn=document.createElement("button")
+  btn.textContent=t;btn.onclick=()=>{at=t;draw()}
+  el("options").append(btn)
+ }
+ $text("original",seat.d===1?"初生的全部瞬间同分，没有列出的高产位置。":"以上按来访者实际看到的顺序排列。点击可换落点，改入射时这里仍保留原题。")
+ draw()
+}
+function draw(){
+ const {j,c,scores,score,high,next,novel,chances,empty}=describe(seat,at,e,transposed)
+ const exact=!transposed&&e===seat.e&&at===seat.t
+ el("transpose").setAttribute("aria-pressed",String(transposed))
+ $text("transpose",transposed?"还原 258 和 364 的后果":"只交换 258 和 364 的后果")
+ el("landing").value=at===null?"":at;el("sky").value=e
+ $text("help","落点为 0 至 881 的整数。"+(id==="02-09-D"?"试试 314，再看 D。":id==="06-20-K"?"试着不动落点，只交换后果。":""))
+ for(const b of el("options").children)b.setAttribute("aria-pressed",String(Number(b.textContent)===at))
+ $text("mode",transposed?"已交换两个隐藏地址":exact?"原选择":"假设改变");el("mode").className=exact?"tag":"tag calc"
+ $text("sand",score+" / "+high+" 粒")
+ $text("status",empty?"空白没有落点。":seat.d===1?"全部瞬间同分。":novel?"进入了被条件 1 新抬高的行。":score===high?"停在原有的最高产行。":"没有到达最高产量。")
+ el("curve").replaceChildren()
+ for(const [i,v] of scores.entries()){
+  const span=document.createElement("span");if(i===e)span.className="selected"
+  const bar=document.createElement("span");bar.className="bar"
+  const mark=document.createElement("i");mark.style.height=(v?Math.max(3,100*v/Math.max(1,...scores)):0)+"%"
+  bar.append(mark);span.append(String(v),bar,"条件 "+i);el("curve").append(span)
+ }
+ $text("address",empty?"放弃按 0 处理。":("匿名行 "+j+"　·　末端作用 "+c+"　·　"+(seat.d===1?"初生不受入射影响。":"橙色标出当前入射。")))
+ el("routes").replaceChildren()
+ for(const [k,name] of Object.entries(arms)){
+  const children=Object.keys(seat.received).filter(key=>(seat.b>54?({P:'K',Q:'D'})[key]||key:key)===k)
+  const live=exact&&children.length>0
+  const card=document.createElement("div");card.className=live?"card live":"card"
+  const h=document.createElement("h2");h.textContent=k+"　"+name
+  const val=document.createElement("div");val.className="value";val.textContent=next[k]
+  const note=document.createElement("p");note.className="mini"
+  note.textContent=(live?"已送达":"仅推算")+" · "+(chances[k]?"续写":next[k]===1?(e===1?"仅同号":"新出现"):next[k]===0?"归零":"其他条件")
+  card.append(h,val,note)
+  if(live)for(const child of children)addJump(card,adjacent(1,child),children.length===1?"看下一位 →":("PQ".includes(child)?"移位 →":"原序 →"))
+  el("routes").append(card)
+ }
+ const matches=Object.keys(chances).filter(k=>chances[k])
+ $text("insight",id==="02-63-K"&&e===6&&(empty||at===862)?
+    (empty?"这位访客先试到 256 粒，最后提交空白。看看它试过的第三个位置 862 会留下什么。":
+    "这次预演只得 32 粒。若就此落定，K 会送出条件 1。当时没有落定在这里，真正传下去的是条件 0。"):
+    empty?"放弃没有带来目标作用。":seat.b===28&&seat.d===2&&[871,872].includes(at)&&e===0?
+    "同一题面上，B 预演过 872，又改到 871。S 实际停在 872。只看 S 接线，10 步得 16 粒，交出 1。11 步得 256 粒，改成交出 2。":
+    seat.b===20&&seat.d===2&&[258,364].includes(at)?
+    "258 和 364 在七种条件下的收获完全相同。"+(transposed?"已把两个位置背后的地址对调。这是另一张假想时钟，真实接收者只属于原记录。":"试着只换两个位置背后的地址，再看 K 与 D 送出了什么。") :
+    id==="02-09-D"&&[390,314].includes(at)&&e===6?
+    "同一时钟上，390 得 64 粒，314 得 512 粒。两者在 D 下都让后人收到 3。只知道这一个后果，无法反推出前人有没有拿到满分。":
+    matches.length?"这一步在 "+matches.join("、")+" 下满足续写。只有标为已送达的才有真实后代，另外的接线只给出了另一种可能。":
+    Object.values(next).includes(1)?"有的接线会发出 1。这次没有同时满足收到 1、选新增行和再发出 1 三项条件。":
+    "四种接线都没有把条件 1 留给下一个时刻。相同的动作或分数不一定会带来相同的后果。")
+}
+for(let i=0;i<7;i++)el("sky").add(new Option(i,i))
+for(const k of keys)el("who").add(new Option(k+"　"+role(cases[k]),k))
+el("who").onchange=()=>loadCase(el("who").value)
+el("restore").onclick=()=>loadCase(id)
+el("transpose").onclick=()=>{transposed=!transposed;draw()}
+el("sky").onchange=()=>{e=Number(el("sky").value);draw()}
+function setTime(){
+ if(el("landing").value===""||!el("landing").reportValidity()){$text("help","请输入 0 至 881 的整数。");return}
+ at=Number(el("landing").value);draw()
+}
+el("set").onclick=setTime
+el("landing").onkeydown=ev=>{if(ev.key==="Enter")setTime()}
+for(const b of document.querySelectorAll("[data-id]")){
+ if(!cases[b.dataset.id])b.hidden=true
+ else b.onclick=()=>loadCase(b.dataset.id)
+}
+for(let i=1;i<=6;i++)el('cause').add(new Option(i,i))
+for(const v of "3479")el('point').add(new Option(v,v))
+function oneQuestion(){
+ const e0=Number(el('cause').value),v=el('point').value
+ const q=data.questions.find(row=>row.e===e0&&row.v===v)
+ const cards=el('answers')
+ cards.replaceChildren()
+ for(const a of [...q.groups].reverse()){
+  const card=document.createElement('div')
+  card.className="possibility"
+  function row(tag,content){
+   const node=document.createElement(tag)
+   node.textContent=content
+   card.append(node)
+  }
+  row('h2',(a.answer?'是':'否')+'　·　'+a.ids.length+' 种译法')
+  if(!a.ids.length)row('p','这四种译法都不会给出这个回答。')
+  else{
+   const lines=[...new Set(a.ids.map(i=>data.names[i-1].old[e0-1]))]
+   row('p','旧线可能是 '+lines.join('、'))
+   for(const key of ['01248','01289']){
+    const pos=a.positions[key]
+    row(pos.length===1?'strong':'p',key+' → '+pos.join(' 或 '))
+   }
+   const targets=a.positions['01248']
+   row('p',targets.length===2?'还分不出 258 的旧名字。':
+    '258 会对应 '+(targets[0]===122?'实际用过的 01248。':'另一种旧解 01278。'))
+  }
+  cards.append(card)
+ }
+ $text('verdict',q.fixed.includes('01248')?'这个问题能认出 01248。实际回答决定它落在第 122 行还是第 123 行。':
+  q.fixed.includes('01289')?'同样排除一半译法，分清的却是 01289 和 01238。01248 仍有两个去处。':
+  '这个问题的答案已经写在共同的关系里。它无法排除四种译法中的任何一种。')
+}
+function example(v){
+ el('cause').value='3'
+ el('point').value=v
+ oneQuestion()
+}
+el('example3').onclick=()=>example('3')
+el('example4').onclick=()=>example('4')
+el('cause').onchange=el('point').onchange=oneQuestion
+example('3')
+function displayNames(){
+ el("swap").setAttribute("aria-pressed",String(swap))
+ $text("names",swap?"122 ↔ 01278　　 123 ↔ 01248":"122 ↔ 01248　　 123 ↔ 01278")
+}
+el("swap").onclick=()=>{swap=!swap;displayNames()}
+$text("n",keys.length)
+displayNames()
+loadCase(cases["06-20-K"]?"06-20-K":cases["02-09-D"]?"02-09-D":keys[0])
+</script></body></html>

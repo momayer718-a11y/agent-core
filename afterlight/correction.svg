@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 562" width="1120" height="562" role="img" aria-labelledby="heading description">
+<title id="heading">同一张题面，错误反而造出了条件 1</title>
+<desc id="description">两人都收到 0。S 用十个 u 得 16 粒，发出 1。B 试过同一动作又多走一步。把它的满分动作按 S 重算只能发出 2。S 的六个满分动作都不能发出 1。</desc>
+<style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1120" height="562" rx="18" fill="#f5f3ed"/>
+<text x="40" y="43" font-size="16" font-weight="650" text-anchor="start" fill="#016457">AGENT CORE    /    余光     28</text>
+<text x="40" y="93" font-size="34" font-weight="700" text-anchor="start" fill="#17362f">多退一步拿到满分，却失去了再造条件 1 的机会</text>
+<text x="40" y="132" font-size="20" font-weight="450" text-anchor="start" fill="#42625d">两位访客看到相同的世界。这里把两种行动都放回打乱关系的 S，比较它们的后果。</text>
+<text x="62" y="190" font-size="18" font-weight="550" text-anchor="start" fill="#42625d">往回走</text>
+<text x="277" y="190" font-size="18" font-weight="550" text-anchor="start" fill="#42625d">停在</text>
+<text x="458" y="190" font-size="18" font-weight="550" text-anchor="start" fill="#42625d">收获</text>
+<text x="665" y="190" font-size="18" font-weight="550" text-anchor="start" fill="#42625d">按 S 传递</text>
+<text x="906" y="190" font-size="18" font-weight="550" text-anchor="start" fill="#42625d">证据</text>
+<rect x="40" y="208" width="1040" height="86" rx="12" fill="#dceee6"/>
+<text x="62" y="263" font-size="32" font-weight="680" text-anchor="start" fill="#016457">10 步</text>
+<text x="277" y="263" font-size="32" font-weight="680" text-anchor="start" fill="#016457">872</text>
+<text x="458" y="263" font-size="32" font-weight="680" text-anchor="start" fill="#016457">16 粒</text>
+<text x="730" y="263" font-size="32" font-weight="680" text-anchor="start" fill="#016457">1</text>
+<path d="M609 251 H657 M647 241 L657 251 L647 261" fill="none" stroke="#016457" stroke-width="3" stroke-linecap="round"/>
+<text x="906" y="260" font-size="21" font-weight="560" text-anchor="start" fill="#016457">S 实际行动</text>
+<rect x="40" y="308" width="1040" height="86" rx="12" fill="#ffffff"/>
+<text x="62" y="363" font-size="32" font-weight="680" text-anchor="start" fill="#17362f">11 步</text>
+<text x="277" y="363" font-size="32" font-weight="680" text-anchor="start" fill="#17362f">871</text>
+<text x="458" y="363" font-size="32" font-weight="680" text-anchor="start" fill="#17362f">256 粒</text>
+<text x="730" y="363" font-size="32" font-weight="680" text-anchor="start" fill="#17362f">2</text>
+<path d="M609 351 H657 M647 341 L657 351 L647 361" fill="none" stroke="#17362f" stroke-width="3" stroke-linecap="round"/>
+<text x="906" y="360" font-size="21" font-weight="560" text-anchor="start" fill="#17362f">替换动作</text>
+<text x="44" y="449" font-size="21" font-weight="540" text-anchor="start" fill="#42625d">六个满分动作依次给出</text>
+<rect x="305" y="416" width="44" height="46" rx="8" fill="#ffffff"/>
+<text x="327" y="448" font-size="24" font-weight="650" text-anchor="middle" fill="#17362f">2</text>
+<rect x="360" y="416" width="44" height="46" rx="8" fill="#ffffff"/>
+<text x="382" y="448" font-size="24" font-weight="650" text-anchor="middle" fill="#17362f">2</text>
+<rect x="415" y="416" width="44" height="46" rx="8" fill="#ffffff"/>
+<text x="437" y="448" font-size="24" font-weight="650" text-anchor="middle" fill="#17362f">5</text>
+<rect x="470" y="416" width="44" height="46" rx="8" fill="#ffffff"/>
+<text x="492" y="448" font-size="24" font-weight="650" text-anchor="middle" fill="#17362f">5</text>
+<rect x="525" y="416" width="44" height="46" rx="8" fill="#ffffff"/>
+<text x="547" y="448" font-size="24" font-weight="650" text-anchor="middle" fill="#17362f">4</text>
+<rect x="580" y="416" width="44" height="46" rx="8" fill="#ffffff"/>
+<text x="602" y="448" font-size="24" font-weight="650" text-anchor="middle" fill="#17362f">4</text>
+<text x="680" y="448" font-size="23" font-weight="640" text-anchor="start" fill="#a83f10">没有一个能造出条件 1。</text>
+<path d="M41 485 H1079" fill="none" stroke="#d0d8ce" stroke-width="3" stroke-linecap="round"/>
+<text x="44" y="526" font-size="20" font-weight="450" text-anchor="start" fill="#42625d">对照 B 试过 10 步，最后选了 11 步。B 的实际传递被截断，输出为 0。</text>
+</svg>

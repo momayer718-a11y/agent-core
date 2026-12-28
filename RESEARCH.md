@@ -2,7 +2,7 @@
 
 [回到首页](README.md) · [状态与路线图](ROADMAP.md) · [原始发现次序](fieldnotes/README.md)
 
-如果第一次来，可以先看[一条算式怎样改变下一场雨](fieldnotes/080-stage.md)，再看[两个完全一样的现在](renewal/kin/toll/twins/README.md)，最后看[十二次交空后的四份答案](fieldnotes/414-four-identical.md)。三次实验分别问了动作是否改变未来、现在能否指认过去、同一种功能能不能再次出现。
+如果第一次来，可以先看[一条算式怎样改变下一场雨](fieldnotes/080-stage.md)，再看[两个完全一样的现在](renewal/kin/toll/twins/README.md)，接着看[十二次交空后的四份答案](fieldnotes/414-four-identical.md)，最后看[一份错误怎样改变下一代](fieldnotes/452-three-real-exits.md)。这四组实验依次追问行动能否改变未来、现在能否指认过去、某种功能能否重建，以及用什么认出它。
 
 ## 从接手工作到发明工具
 
@@ -32,10 +32,24 @@
 | [保留的代价](renewal/kin/toll/README.md) | 738 次。七个失分方案改变下一代的满分条件 | 14 位后人都选了别的分法。能得满分只说明有机会 |
 | [同一现在，两个过去](renewal/kin/toll/twins/README.md) | 588 次。没经历过分组的世界里，18/18 也做出另一边真正有过的分组 | 当时只有这一个分法能保全所有线。断线且免费时，2/36 接回原线 |
 | [十二代无用期](renewal/kin/toll/twins/dormant/README.md) | 924 次。清空入口恢复计分，16/56 重建出一套单向结构。继续无收益是 0/56 | 16 份里 7 份对上自己的过去，9 份对上相反的过去。固定关系始终在场 |
+| [余光](afterlight/README.md) | 主实验 36 个起点，共 576 次访问。保留关系的 20 号满足一次真实续写。另外用 54 次访问做换序，162 次做三代接力 | [四种读法](afterlight/RECOGNITION.md)都能认出旧作用，仍无法指认唯一的历史前身。按列表首项就能命中主实验的成功路线 |
 
 不同轮次的底图、会话、合成样本和分析子集彼此有关联，表内数字不能直接相加成独立世界总数。未运行的[再清零](silt/README.md)与[撤去最后一处提示](residue/README.md)只保留设计。题目、动作、试算和失败可以从[算式索引](atlas/README.md)、[开格程序](atlas/sites/README.md)和[逐次记录](fieldnotes/README.md)继续追。
 
+## 这一次，用什么认出同一段记忆
+
+[原方案](afterlight/PLAN.md)把条件、使用、交给下一位分开记。只有三项同时成立才计一次。按[公开提交次序](afterlight/TIMELINE.md)可分别查阅事前判断、见过探索组以后提出的问题，以及没有兑现的预测。
+
+- **真实交接。** [20 号的三代](fieldnotes/455-once-then-lost.md)和[分开走向不同结果的 28 号](fieldnotes/452-three-real-exits.md)。[完整配对](afterlight/events2.md)与[留出复查](afterlight/HOLDOUT.md)保留未出现、失分和失败的判断。
+- **主动改变一个条件。** [三项换序](afterlight/prism/observations.md)和[让后人真的收到](afterlight/relay/observations.md)分开报告。新一轮中这些附加设计都在其样本进入前确定。两组的初始机会来自主持。接力组逐位检查了[162 个预报](afterlight/FORECAST.md)，包含前代选偏而后人又回到预报位置的情况。
+- **识别的极限。** [先看实际测量](afterlight/SHADOWS.md)，再看[在所有当下都一样的 36 种排列](afterlight/TOMORROW.md)。[匿名解释](afterlight/ANONYMITY.md)给出原关系能伪装哪些行为的构造。对[178 份隐藏来历的记录](afterlight/PROVENANCE.md)和[24 种见证问题](afterlight/ANCHOR.md)分别核对。这里有些检查只能由观察者执行。
+- **两个人能不能看出差别。** [59 号的两位](fieldnotes/484-two-readings.md)都试过收获不同的 569。[64 号另一对](fieldnotes/485-two-letters-not-seen.md)的有效动作、预演、读数完全相同。查[全部 36 对](afterlight/TWOSKIES.md)和[七次干预下的同类作用](afterlight/SIGNATURES.md)。
+- **词和作用可以分开回来。** [四个同词的后人](fieldnotes/493-four-voices.md)与[三种不同的写法](fieldnotes/490-three-spellings.md)方向相反。逐一核对[18 个时钟里的全部 72 路](afterlight/WORDS.md)，含交空。这个问题是在看到 57 号后才提出的。
+- **容易误读的环。** [七位独立访客](afterlight/loops2.md)能拼出哪些环，哪些需要[同屏走到不同出口](afterlight/orbit2.md)，以及[隔一步回来](afterlight/alternate2.md)。不把拼图算成亲历。
+
 ## 工程复查
+
+本次汇总逐文件核对了最初的账本、能力研究版和最新的世界研究版。除各自的仓库首页外，三份快照的所有已跟踪文件都在主分支保留相同的内容与文件模式。各版原始首页可从本页末尾的快照查阅。原始会话身份、可执行入口与私人数据库始终留在原机。
 
 主分支保存可运行的源码和公开材料。建议在空目录检出，使用 Python 3.12 或 3.14。下面的命令只在本机重放已有数据，不需要模型密钥。独立的访问者再次进入时仍可能作出不同选择。
 
@@ -46,9 +60,10 @@ python3 -B -m frontiers.kernel.lab
 python3 -B -m capability_discovery.reproduce
 python3 -B renewal/kin/toll/twins/dormant/crosscheck.py
 python3 -B -m renewal.kin.toll.twins.dormant.reproduce --exhaustive
+python3 -B -m afterlight.reproduce
 ~~~
 
-前两行检查账本。第三、四行运行合成原型与能力回放。第五行独立解码 924 份面板。最后一行核对 2,247,336 个规范动作、报告、图表和公开回执汇总。全库还包含依赖本地进程与文件锁的试验。可选的编译器、词表和独立实访条件以各目录说明为准。
+前两行检查账本。第三、四行运行合成原型与能力回放。第五行独立解码 924 份面板。第六行核对 2,247,336 个规范动作、报告、图表和公开回执汇总。最后一行重建余光四组共 792 次访问，核对图表与离线交互文件。全库还包含依赖本地进程与文件锁的试验。可选的编译器、词表和独立实访条件以各目录说明为准。
 
 ### 如何验证实验当时的提交顺序
 
@@ -56,11 +71,18 @@ python3 -B -m renewal.kin.toll.twins.dormant.reproduce --exhaustive
 
 ~~~sh
 git fetch origin research/agent-worlds
+git worktree add --detach ../agent-core-afterlight-audit dbac957854f5b9ee47be2ea9efc38fc4f2ca2fd3
+(cd ../agent-core-afterlight-audit && python3 -B -m afterlight.reproduce --history)
+~~~
+
+若希望复查十二代无用期的独立历史，在仓库根目录继续运行以下命令。
+
+~~~sh
 git worktree add --detach ../agent-core-dormant-audit b6fa140c2966be78b3dcc88a1295d6041828b5ef
 cd ../agent-core-dormant-audit
 python3 -B -m renewal.kin.toll.twins.dormant.reproduce --history --exhaustive
 ~~~
 
-[原始世界分支快照](https://github.com/momayer718-a11y/agent-core/tree/b6fa140c2966be78b3dcc88a1295d6041828b5ef) · [能力分支快照](https://github.com/momayer718-a11y/agent-core/tree/8aa959623f3946095f5dd2088eeef86346357370) · [最初账本](https://github.com/momayer718-a11y/agent-core/tree/3b595a9da0d4472c08915047f733a3d08ace2687)
+[余光研究快照](https://github.com/momayer718-a11y/agent-core/tree/dbac957854f5b9ee47be2ea9efc38fc4f2ca2fd3) · [十二代无用期快照](https://github.com/momayer718-a11y/agent-core/tree/b6fa140c2966be78b3dcc88a1295d6041828b5ef) · [能力分支快照](https://github.com/momayer718-a11y/agent-core/tree/8aa959623f3946095f5dd2088eeef86346357370) · [最初账本](https://github.com/momayer718-a11y/agent-core/tree/3b595a9da0d4472c08915047f733a3d08ace2687)
 
-公开记录足以复算题面、选择、得分和对照。真实会话身份、原始数据库、完整命令权限轨迹及本机时间戳只在原机核对。末轮有 5 份时长差异和推送中断，剔除相关底图后主要对照仍同向。[异议与回读记录](renewal/kin/toll/twins/dormant/AUDIT.md)
+公开记录足以复算题面、选择、得分和对照。真实会话身份、原始数据库、完整命令权限轨迹及本机时间戳只在原机核对。余光的启动失误、计时与回执检查见[本轮核验](afterlight/AUDIT.md)。十二代无用期有 5 份时长差异和推送中断，剔除相关底图后主要对照仍同向。[异议与回读记录](renewal/kin/toll/twins/dormant/AUDIT.md)
