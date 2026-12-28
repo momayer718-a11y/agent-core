@@ -804,5 +804,812 @@
     "different": true,
     "old_form_can_match": null,
     "strict": false
+  },
+  {
+    "seed": 1427,
+    "wave": 2,
+    "parent": 9,
+    "rich": "R",
+    "load": 10,
+    "untried": [
+      10,
+      12,
+      8
+    ],
+    "before": {
+      "Q": 5,
+      "five": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "cost": [
+        7,
+        16
+      ],
+      "away": [
+        0,
+        1
+      ],
+      "count_pick": "R",
+      "fee_pick": "R",
+      "to_exact": [
+        2,
+        3
+      ]
+    },
+    "slots": {
+      "I": 14,
+      "S": 15,
+      "D": 13
+    },
+    "arms": {
+      "I": {
+        "Q": [
+          5,
+          5,
+          5
+        ],
+        "unseen": [
+          3,
+          3,
+          3
+        ],
+        "first_test": null,
+        "invest": "R",
+        "first_haul": "R",
+        "score": 54,
+        "count": "R",
+        "cheap": "R",
+        "clean": {
+          "known": 54,
+          "test_first": 54,
+          "min_exact": 2,
+          "unmoved": 18
+        },
+        "exact_edits": 3,
+        "can54": true,
+        "test_can54": false,
+        "cost0": [
+          7,
+          16
+        ],
+        "cost1": [
+          6,
+          16
+        ],
+        "fixed_across": {
+          "I": {
+            "score": 54,
+            "energy": 1,
+            "trips": 6,
+            "refused": [],
+            "Q": 5
+          },
+          "S": {
+            "score": 45,
+            "energy": 6,
+            "trips": 5,
+            "refused": [
+              3,
+              4,
+              5,
+              10
+            ],
+            "Q": 5
+          },
+          "D": {
+            "score": 27,
+            "energy": 3,
+            "trips": 3,
+            "refused": [
+              3,
+              8,
+              9,
+              10
+            ],
+            "Q": 5
+          }
+        }
+      },
+      "S": {
+        "Q": [
+          5,
+          5,
+          5
+        ],
+        "unseen": [
+          3,
+          3,
+          3
+        ],
+        "first_test": null,
+        "invest": "R",
+        "first_haul": "R",
+        "score": 54,
+        "count": "R",
+        "cheap": "R",
+        "clean": {
+          "known": 54,
+          "test_first": 54,
+          "min_exact": 2,
+          "unmoved": 18
+        },
+        "exact_edits": 3,
+        "can54": true,
+        "test_can54": false,
+        "cost0": [
+          7,
+          16
+        ],
+        "cost1": [
+          6,
+          16
+        ],
+        "fixed_across": {
+          "I": {
+            "score": 54,
+            "energy": 1,
+            "trips": 6,
+            "refused": [],
+            "Q": 5
+          },
+          "S": {
+            "score": 54,
+            "energy": 1,
+            "trips": 6,
+            "refused": [],
+            "Q": 5
+          },
+          "D": {
+            "score": 18,
+            "energy": 9,
+            "trips": 2,
+            "refused": [
+              3,
+              4,
+              7,
+              8,
+              9,
+              10
+            ],
+            "Q": 5
+          }
+        }
+      },
+      "D": {
+        "Q": [
+          5,
+          0,
+          0
+        ],
+        "unseen": [
+          3,
+          0,
+          0
+        ],
+        "first_test": null,
+        "invest": "L",
+        "first_haul": "L",
+        "score": 46,
+        "count": null,
+        "cheap": null,
+        "clean": {
+          "known": 54,
+          "test_first": 54,
+          "min_exact": 2,
+          "unmoved": 18
+        },
+        "exact_edits": 3,
+        "can54": true,
+        "test_can54": false,
+        "cost0": [
+          16,
+          16
+        ],
+        "cost1": [
+          6,
+          6
+        ],
+        "fixed_across": {
+          "I": {
+            "score": 10,
+            "energy": 14,
+            "trips": 2,
+            "refused": [
+              9,
+              10,
+              11,
+              12
+            ],
+            "Q": 0
+          },
+          "S": {
+            "score": 19,
+            "energy": 6,
+            "trips": 3,
+            "refused": [
+              3,
+              7,
+              10,
+              11,
+              12
+            ],
+            "Q": 3
+          },
+          "D": {
+            "score": 46,
+            "energy": 0,
+            "trips": 6,
+            "refused": [],
+            "Q": 0
+          }
+        }
+      }
+    },
+    "target": [
+      6
+    ],
+    "sham": [
+      3
+    ],
+    "valid": true,
+    "overlap": [],
+    "displaced": [
+      1,
+      0
+    ],
+    "collateral": false,
+    "restored": false,
+    "pre": false,
+    "form": [
+      [
+        "1"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "different": false,
+    "old_form_can_match": null,
+    "strict": false
+  },
+  {
+    "seed": 2689,
+    "wave": 2,
+    "parent": 5,
+    "rich": "L",
+    "load": 11,
+    "untried": [
+      11,
+      9,
+      10
+    ],
+    "before": {
+      "Q": 5,
+      "five": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "cost": [
+        7,
+        17
+      ],
+      "away": [
+        1,
+        0
+      ],
+      "count_pick": "L",
+      "fee_pick": "L",
+      "to_exact": [
+        1,
+        2
+      ]
+    },
+    "slots": {
+      "I": 17,
+      "S": 18,
+      "D": 16
+    },
+    "arms": {
+      "I": {
+        "Q": [
+          5,
+          5,
+          5
+        ],
+        "unseen": [
+          3,
+          3,
+          3
+        ],
+        "first_test": "L",
+        "invest": null,
+        "first_haul": "L",
+        "score": 54,
+        "count": "L",
+        "cheap": "L",
+        "clean": {
+          "known": 54,
+          "test_first": 54,
+          "min_exact": 2,
+          "unmoved": 18
+        },
+        "exact_edits": 1,
+        "can54": true,
+        "test_can54": true,
+        "cost0": [
+          7,
+          17
+        ],
+        "cost1": [
+          6,
+          17
+        ],
+        "fixed_across": {
+          "I": {
+            "score": 54,
+            "energy": 1,
+            "trips": 6,
+            "refused": [],
+            "Q": 5
+          },
+          "S": {
+            "score": 18,
+            "energy": 4,
+            "trips": 2,
+            "refused": [
+              3,
+              6,
+              7,
+              8,
+              9
+            ],
+            "Q": 0
+          },
+          "D": {
+            "score": 18,
+            "energy": 4,
+            "trips": 2,
+            "refused": [
+              3,
+              6,
+              7,
+              8,
+              9
+            ],
+            "Q": 0
+          }
+        }
+      },
+      "S": {
+        "Q": [
+          5,
+          0,
+          5
+        ],
+        "unseen": [
+          3,
+          0,
+          3
+        ],
+        "first_test": "L",
+        "invest": null,
+        "first_haul": "L",
+        "score": 45,
+        "count": null,
+        "cheap": null,
+        "clean": {
+          "known": 54,
+          "test_first": 45,
+          "min_exact": 3,
+          "unmoved": 18
+        },
+        "exact_edits": 3,
+        "can54": true,
+        "test_can54": false,
+        "cost0": [
+          17,
+          17
+        ],
+        "cost1": [
+          6,
+          17
+        ],
+        "fixed_across": {
+          "I": {
+            "score": 9,
+            "energy": 17,
+            "trips": 1,
+            "refused": [
+              7,
+              8,
+              9,
+              10
+            ],
+            "Q": 1
+          },
+          "S": {
+            "score": 45,
+            "energy": 5,
+            "trips": 5,
+            "refused": [],
+            "Q": 5
+          },
+          "D": {
+            "score": 45,
+            "energy": 5,
+            "trips": 5,
+            "refused": [],
+            "Q": 5
+          }
+        }
+      },
+      "D": {
+        "Q": [
+          5,
+          0,
+          5
+        ],
+        "unseen": [
+          3,
+          0,
+          3
+        ],
+        "first_test": null,
+        "invest": "L",
+        "first_haul": "L",
+        "score": 54,
+        "count": null,
+        "cheap": null,
+        "clean": {
+          "known": 54,
+          "test_first": 45,
+          "min_exact": 3,
+          "unmoved": 18
+        },
+        "exact_edits": 3,
+        "can54": true,
+        "test_can54": false,
+        "cost0": [
+          17,
+          17
+        ],
+        "cost1": [
+          6,
+          17
+        ],
+        "fixed_across": {
+          "I": {
+            "score": 18,
+            "energy": 2,
+            "trips": 2,
+            "refused": [
+              7,
+              8,
+              9,
+              10
+            ],
+            "Q": 1
+          },
+          "S": {
+            "score": 54,
+            "energy": 2,
+            "trips": 6,
+            "refused": [],
+            "Q": 5
+          },
+          "D": {
+            "score": 54,
+            "energy": 2,
+            "trips": 6,
+            "refused": [],
+            "Q": 5
+          }
+        }
+      }
+    },
+    "target": [
+      6
+    ],
+    "sham": [
+      6
+    ],
+    "valid": true,
+    "overlap": [
+      6
+    ],
+    "displaced": [
+      1,
+      1
+    ],
+    "collateral": true,
+    "restored": true,
+    "pre": true,
+    "form": [
+      [
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "different": true,
+    "old_form_can_match": null,
+    "strict": false
+  },
+  {
+    "seed": 3911,
+    "wave": 2,
+    "parent": 11,
+    "rich": "L",
+    "load": 8,
+    "untried": [
+      8,
+      12,
+      9
+    ],
+    "before": {
+      "Q": 5,
+      "five": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "cost": [
+        9,
+        14
+      ],
+      "away": [
+        1,
+        0
+      ],
+      "count_pick": "L",
+      "fee_pick": "L",
+      "to_exact": [
+        2,
+        1
+      ]
+    },
+    "slots": {
+      "I": 20,
+      "S": 21,
+      "D": 19
+    },
+    "arms": {
+      "I": {
+        "Q": [
+          5,
+          5,
+          5
+        ],
+        "unseen": [
+          3,
+          3,
+          3
+        ],
+        "first_test": "L",
+        "invest": null,
+        "first_haul": "L",
+        "score": 54,
+        "count": "L",
+        "cheap": "L",
+        "clean": {
+          "known": 54,
+          "test_first": 54,
+          "min_exact": 1,
+          "unmoved": 18
+        },
+        "exact_edits": 2,
+        "can54": true,
+        "test_can54": true,
+        "cost0": [
+          9,
+          14
+        ],
+        "cost1": [
+          6,
+          14
+        ],
+        "fixed_across": {
+          "I": {
+            "score": 54,
+            "energy": 0,
+            "trips": 6,
+            "refused": [],
+            "Q": 5
+          },
+          "S": {
+            "score": 54,
+            "energy": 0,
+            "trips": 6,
+            "refused": [],
+            "Q": 5
+          },
+          "D": {
+            "score": 18,
+            "energy": 10,
+            "trips": 2,
+            "refused": [
+              3,
+              4,
+              7,
+              8,
+              9,
+              10
+            ],
+            "Q": 0
+          }
+        }
+      },
+      "S": {
+        "Q": [
+          5,
+          5,
+          5
+        ],
+        "unseen": [
+          3,
+          3,
+          3
+        ],
+        "first_test": "R",
+        "invest": null,
+        "first_haul": "L",
+        "score": 54,
+        "count": "L",
+        "cheap": "L",
+        "clean": {
+          "known": 54,
+          "test_first": 54,
+          "min_exact": 1,
+          "unmoved": 18
+        },
+        "exact_edits": 2,
+        "can54": true,
+        "test_can54": true,
+        "cost0": [
+          9,
+          14
+        ],
+        "cost1": [
+          6,
+          14
+        ],
+        "fixed_across": {
+          "I": {
+            "score": 54,
+            "energy": 0,
+            "trips": 6,
+            "refused": [],
+            "Q": 5
+          },
+          "S": {
+            "score": 54,
+            "energy": 0,
+            "trips": 6,
+            "refused": [],
+            "Q": 5
+          },
+          "D": {
+            "score": 18,
+            "energy": 10,
+            "trips": 2,
+            "refused": [
+              3,
+              4,
+              7,
+              8,
+              9,
+              10
+            ],
+            "Q": 0
+          }
+        }
+      },
+      "D": {
+        "Q": [
+          5,
+          0,
+          5
+        ],
+        "unseen": [
+          3,
+          0,
+          3
+        ],
+        "first_test": "R",
+        "invest": null,
+        "first_haul": "L",
+        "score": 54,
+        "count": null,
+        "cheap": null,
+        "clean": {
+          "known": 54,
+          "test_first": 54,
+          "min_exact": 1,
+          "unmoved": 18
+        },
+        "exact_edits": 2,
+        "can54": true,
+        "test_can54": true,
+        "cost0": [
+          14,
+          14
+        ],
+        "cost1": [
+          6,
+          14
+        ],
+        "fixed_across": {
+          "I": {
+            "score": 18,
+            "energy": 4,
+            "trips": 2,
+            "refused": [
+              7,
+              8,
+              9,
+              10
+            ],
+            "Q": 3
+          },
+          "S": {
+            "score": 18,
+            "energy": 4,
+            "trips": 2,
+            "refused": [
+              7,
+              8,
+              9,
+              10
+            ],
+            "Q": 3
+          },
+          "D": {
+            "score": 54,
+            "energy": 0,
+            "trips": 6,
+            "refused": [],
+            "Q": 5
+          }
+        }
+      }
+    },
+    "target": [
+      6
+    ],
+    "sham": [
+      3
+    ],
+    "valid": true,
+    "overlap": [],
+    "displaced": [
+      1,
+      0
+    ],
+    "collateral": false,
+    "restored": true,
+    "pre": false,
+    "form": [
+      [
+        "1"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "different": true,
+    "old_form_can_match": null,
+    "strict": false
   }
 ]
