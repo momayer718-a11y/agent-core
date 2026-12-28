@@ -4,7 +4,7 @@ import sys
 from collections import Counter
 from . import (world as w,extract,verify,report,history,recognition,reference,price,twoviews)
 from .surface import dump,require
-from . import equivalence,diagnosis,orbit,alternate,appendix,lens,holdout,figures,unseen,timeline
+from . import equivalence,diagnosis,orbit,alternate,appendix,lens,holdout,figures,unseen,timeline,shadows
 from .relay import verify as relay,history as rh
 from .prism import verify as diagnostic,history as ph
 
@@ -70,7 +70,7 @@ def check(upto=4,git=False):
         data['primary']=material['double_check']
     if upto>=2:
         compare('correction.svg',figures.correction())
-        for key,value in holdout.render().items():
+        for key,value in (holdout.render()|shadows.render()).items():
             compare(key,value)
     if upto>=3:
         d=diagnostic.check()
