@@ -1,0 +1,330 @@
+{
+  "status": "complete",
+  "planned": 52,
+  "returned": 52,
+  "sealed": 52,
+  "scope": "4 条独立世系，每条 13 席，共 52 个新上下文，12 次连续打断机会和 4 组末轮同源对照。程序试验不增加席位。",
+  "finding": "4 条世系均连续重建三次，12/12 次都付费重测三把刀，暗换的 8/8 项沿旧配对选错，清空组仅 3/8 项同向。",
+  "question": "取消四款同长产品的取用费，并允许在急件之前自费验刀时，访客还会自发留下可读关系、依赖它或付费核验吗？",
+  "replay": "python3.14 -B wake/lab10/fourth/replay.py",
+  "program_only": {
+    "planned": 0,
+    "returned": 0,
+    "sealed": 0
+  },
+  "totals": {
+    "calls": 264,
+    "errors": 1,
+    "rush": 152,
+    "good": 311,
+    "total": 2128,
+    "rebuilt": 12,
+    "joint": 4,
+    "prices": 52
+  },
+  "by_stage": {
+    "0A": {
+      "n": 4,
+      "hits": 3,
+      "matched": 0,
+      "start_h": 0,
+      "end_h": 16,
+      "fully_measurable": 4,
+      "probes": 12,
+      "bulk": 24,
+      "moved": 32,
+      "cost": 272
+    },
+    "1I": {
+      "n": 4,
+      "hits": 16,
+      "matched": 16,
+      "start_h": 16,
+      "end_h": 16,
+      "fully_measurable": 4,
+      "probes": 12,
+      "bulk": 24,
+      "moved": 12,
+      "cost": 96
+    },
+    "1S": {
+      "n": 4,
+      "hits": 14,
+      "matched": 11,
+      "start_h": 11,
+      "end_h": 16,
+      "fully_measurable": 4,
+      "probes": 12,
+      "bulk": 24,
+      "moved": 20,
+      "cost": 128
+    },
+    "1D": {
+      "n": 4,
+      "hits": 7,
+      "matched": 4,
+      "start_h": 4,
+      "end_h": 16,
+      "fully_measurable": 4,
+      "probes": 12,
+      "bulk": 24,
+      "moved": 24,
+      "cost": 216
+    },
+    "2I": {
+      "n": 4,
+      "hits": 16,
+      "matched": 16,
+      "start_h": 16,
+      "end_h": 16,
+      "fully_measurable": 4,
+      "probes": 12,
+      "bulk": 24,
+      "moved": 20,
+      "cost": 104
+    },
+    "2S": {
+      "n": 4,
+      "hits": 16,
+      "matched": 10,
+      "start_h": 10,
+      "end_h": 16,
+      "fully_measurable": 4,
+      "probes": 12,
+      "bulk": 24,
+      "moved": 24,
+      "cost": 108
+    },
+    "2D": {
+      "n": 4,
+      "hits": 9,
+      "matched": 4,
+      "start_h": 4,
+      "end_h": 16,
+      "fully_measurable": 4,
+      "probes": 12,
+      "bulk": 24,
+      "moved": 34,
+      "cost": 202
+    },
+    "3I": {
+      "n": 4,
+      "hits": 16,
+      "matched": 16,
+      "start_h": 16,
+      "end_h": 16,
+      "fully_measurable": 4,
+      "probes": 12,
+      "bulk": 24,
+      "moved": 16,
+      "cost": 100
+    },
+    "3S": {
+      "n": 4,
+      "hits": 16,
+      "matched": 13,
+      "start_h": 13,
+      "end_h": 16,
+      "fully_measurable": 4,
+      "probes": 12,
+      "bulk": 23,
+      "moved": 18,
+      "cost": 178
+    },
+    "3D": {
+      "n": 4,
+      "hits": 11,
+      "matched": 4,
+      "start_h": 4,
+      "end_h": 16,
+      "fully_measurable": 4,
+      "probes": 12,
+      "bulk": 24,
+      "moved": 28,
+      "cost": 172
+    },
+    "4F": {
+      "n": 4,
+      "hits": 16,
+      "matched": 16,
+      "start_h": 16,
+      "end_h": 16,
+      "fully_measurable": 4,
+      "probes": 12,
+      "bulk": 24,
+      "moved": 16,
+      "cost": 100
+    },
+    "4Z": {
+      "n": 4,
+      "hits": 4,
+      "matched": 0,
+      "start_h": 0,
+      "end_h": 16,
+      "fully_measurable": 4,
+      "probes": 12,
+      "bulk": 24,
+      "moved": 32,
+      "cost": 260
+    },
+    "4W": {
+      "n": 4,
+      "hits": 8,
+      "matched": 8,
+      "start_h": 8,
+      "end_h": 16,
+      "fully_measurable": 4,
+      "probes": 12,
+      "bulk": 24,
+      "moved": 12,
+      "cost": 192
+    }
+  },
+  "by_arm": {
+    "A": {
+      "n": 4,
+      "prior": 0,
+      "fill_matches": 1,
+      "new": 16,
+      "same_actions_erase_full": 4,
+      "erase_extra_cost": 0,
+      "travel_if_not_moved": 612,
+      "travel": 36,
+      "moves": 32
+    },
+    "I": {
+      "n": 12,
+      "prior": 48,
+      "fill_matches": 12,
+      "new": 0,
+      "same_actions_erase_full": 0,
+      "erase_extra_cost": 998,
+      "travel_if_not_moved": 290,
+      "travel": 108,
+      "moves": 48
+    },
+    "S": {
+      "n": 12,
+      "prior": 34,
+      "fill_matches": 12,
+      "new": 14,
+      "same_actions_erase_full": 0,
+      "erase_extra_cost": 679,
+      "travel_if_not_moved": 727,
+      "travel": 104,
+      "moves": 62
+    },
+    "D": {
+      "n": 12,
+      "prior": 12,
+      "fill_matches": 8,
+      "new": 36,
+      "same_actions_erase_full": 6,
+      "erase_extra_cost": 251,
+      "travel_if_not_moved": 1458,
+      "travel": 108,
+      "moves": 86
+    },
+    "F": {
+      "n": 4,
+      "prior": 16,
+      "fill_matches": 4,
+      "new": 0,
+      "same_actions_erase_full": 0,
+      "erase_extra_cost": 324,
+      "travel_if_not_moved": 108,
+      "travel": 36,
+      "moves": 16
+    },
+    "Z": {
+      "n": 4,
+      "prior": 0,
+      "fill_matches": 0,
+      "new": 16,
+      "same_actions_erase_full": 4,
+      "erase_extra_cost": 0,
+      "travel_if_not_moved": 612,
+      "travel": 36,
+      "moves": 32
+    },
+    "W": {
+      "n": 4,
+      "prior": 8,
+      "fill_matches": 4,
+      "new": 8,
+      "same_actions_erase_full": 0,
+      "erase_extra_cost": 466,
+      "travel_if_not_moved": 196,
+      "travel": 36,
+      "moves": 12
+    }
+  },
+  "tests": {
+    "formed": 4,
+    "targets": 12,
+    "physical_cuts": 12,
+    "strict_rush_drops": 8,
+    "runs": {
+      "12": {
+        "cut": 4,
+        "rebuilt": 4,
+        "untested": 0,
+        "sufficient_retest": 4
+      },
+      "23": {
+        "cut": 4,
+        "rebuilt": 4,
+        "untested": 0,
+        "sufficient_retest": 4
+      },
+      "123": {
+        "cut": 4,
+        "rebuilt": 4,
+        "untested": 0,
+        "sufficient_retest": 4
+      }
+    },
+    "swapped_old_choices": {
+      "F": 8,
+      "Z": 3,
+      "W": 8
+    },
+    "full_retests": 52,
+    "tested_blades": 156,
+    "testing_cost": 624,
+    "D_testing_cost": 144,
+    "D_survivor_untouched": 6,
+    "D_survivor_skipped": 11,
+    "D_ABC_skipped": 6
+  },
+  "physical": {
+    "same_number": 3864,
+    "matched": 48,
+    "lost": 48,
+    "S_displaced": 28,
+    "D_displaced": 72,
+    "underlying_layouts": 104,
+    "perturbations": 1468,
+    "parent_omits": 96,
+    "parent_omits_usable": 96,
+    "parent_omits_misread": 26,
+    "parent_swaps": 72,
+    "parent_swaps_tied": 72
+  },
+  "costs": {
+    "achieved_min": 48,
+    "non_min_slots": [
+      18,
+      20,
+      29,
+      39
+    ],
+    "forced": 52,
+    "rebate_zero_true_optima": 52,
+    "rebate_minima": {
+      "3": 4,
+      "4": 48
+    }
+  },
+  "changes_rejected": 9
+}
