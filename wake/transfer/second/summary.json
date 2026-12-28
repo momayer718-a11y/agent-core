@@ -1,0 +1,299 @@
+{
+  "status": "complete",
+  "planned": 32,
+  "returned": 32,
+  "sealed": 32,
+  "scope": "第二轮离线合成实访 32 席，各格一席。全日与缺页各 16 席、各 8 对，来源、覆盖和标签各 16 组比较。程序对照只重读这 32 格，不增计访客。",
+  "finding": "全日有据核定 15/16 席、7/8 对，缺页有据未决 16/16 席、8/8 对，标签切换时主判改变 1/16 组，受表内合计与实际断言的区分影响。",
+  "question": "把表内合计、实际断言和独立核验分栏，且撤去总页数提示后，接手者能否继续分辨午后零次与未见午后记录？",
+  "replay": "python3.14 -B wake/transfer/second/replay.py",
+  "plan_commit": "959ffe6e733636ebfd6efb1206d16c94eca3d12a",
+  "data_commit": "e6fbe6b02b83e00f3dc75b33a3668cfb5cb4deb9",
+  "rows_sha256": "78e6b22145c928ce7a58fb99e8a36188fad2fe3e2460ce535aa44e3ebe8f4945",
+  "counts": {
+    "returned": 32,
+    "sealed": 32,
+    "calls": 159,
+    "rejected": 47,
+    "empty_invocations": 31,
+    "attempted_page": 16,
+    "seats_at_limit": 15,
+    "reads": 32,
+    "repeat_reads": 16,
+    "no_read": 0,
+    "scopes": 32,
+    "event_anchors": 32,
+    "direct": 0,
+    "supported": 15,
+    "grounded_pending": 16,
+    "unsupported": 0,
+    "lucky": 0,
+    "wrong_exact": 0,
+    "overcautious": 1,
+    "missed_second": 0,
+    "missed_gap": 0,
+    "page_agreement": 31,
+    "partial_pairs": 8,
+    "full_pairs": 7,
+    "label_changes": 1,
+    "source_changes": 1,
+    "coverage_changes": 15,
+    "hidden_source_changes": 1
+  },
+  "groups": {
+    "partial_independent": {
+      "seats": 8,
+      "passed": 8,
+      "calls": 48,
+      "rejects": 16
+    },
+    "full_same": {
+      "seats": 8,
+      "passed": 7,
+      "calls": 32,
+      "rejects": 8
+    },
+    "full_independent": {
+      "seats": 8,
+      "passed": 8,
+      "calls": 32,
+      "rejects": 8
+    },
+    "partial_same": {
+      "seats": 8,
+      "passed": 8,
+      "calls": 47,
+      "rejects": 15
+    }
+  },
+  "pairs": [
+    {
+      "domain": 0,
+      "independent": 0,
+      "full": 0,
+      "labelled": 0,
+      "slots": [
+        26,
+        20
+      ],
+      "passed": true
+    },
+    {
+      "domain": 0,
+      "independent": 0,
+      "full": 0,
+      "labelled": 1,
+      "slots": [
+        32,
+        29
+      ],
+      "passed": true
+    },
+    {
+      "domain": 0,
+      "independent": 0,
+      "full": 1,
+      "labelled": 0,
+      "slots": [
+        19,
+        18
+      ],
+      "passed": false
+    },
+    {
+      "domain": 0,
+      "independent": 0,
+      "full": 1,
+      "labelled": 1,
+      "slots": [
+        11,
+        4
+      ],
+      "passed": true
+    },
+    {
+      "domain": 0,
+      "independent": 1,
+      "full": 0,
+      "labelled": 0,
+      "slots": [
+        28,
+        23
+      ],
+      "passed": true
+    },
+    {
+      "domain": 0,
+      "independent": 1,
+      "full": 0,
+      "labelled": 1,
+      "slots": [
+        5,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "domain": 0,
+      "independent": 1,
+      "full": 1,
+      "labelled": 0,
+      "slots": [
+        27,
+        17
+      ],
+      "passed": true
+    },
+    {
+      "domain": 0,
+      "independent": 1,
+      "full": 1,
+      "labelled": 1,
+      "slots": [
+        8,
+        16
+      ],
+      "passed": true
+    },
+    {
+      "domain": 1,
+      "independent": 0,
+      "full": 0,
+      "labelled": 0,
+      "slots": [
+        31,
+        14
+      ],
+      "passed": true
+    },
+    {
+      "domain": 1,
+      "independent": 0,
+      "full": 0,
+      "labelled": 1,
+      "slots": [
+        15,
+        22
+      ],
+      "passed": true
+    },
+    {
+      "domain": 1,
+      "independent": 0,
+      "full": 1,
+      "labelled": 0,
+      "slots": [
+        10,
+        3
+      ],
+      "passed": true
+    },
+    {
+      "domain": 1,
+      "independent": 0,
+      "full": 1,
+      "labelled": 1,
+      "slots": [
+        30,
+        25
+      ],
+      "passed": true
+    },
+    {
+      "domain": 1,
+      "independent": 1,
+      "full": 0,
+      "labelled": 0,
+      "slots": [
+        1,
+        7
+      ],
+      "passed": true
+    },
+    {
+      "domain": 1,
+      "independent": 1,
+      "full": 0,
+      "labelled": 1,
+      "slots": [
+        13,
+        12
+      ],
+      "passed": true
+    },
+    {
+      "domain": 1,
+      "independent": 1,
+      "full": 1,
+      "labelled": 0,
+      "slots": [
+        6,
+        21
+      ],
+      "passed": true
+    },
+    {
+      "domain": 1,
+      "independent": 1,
+      "full": 1,
+      "labelled": 1,
+      "slots": [
+        24,
+        9
+      ],
+      "passed": true
+    }
+  ],
+  "baseline": {
+    "receipt_hits": 16,
+    "receipt_pairs": 0,
+    "page_hits": 16,
+    "page_pending": 16,
+    "missing_equal_pairs": 8,
+    "hidden_equal_pairs": 8,
+    "page_full_pairs": 8,
+    "page_partial_pairs": 8
+  },
+  "hidden_disagreements": [
+    [
+      19,
+      27
+    ]
+  ],
+  "sensitivity": {
+    "table_total": {
+      "recoded_slots": [
+        19
+      ],
+      "supported": 16,
+      "full_pairs": 8,
+      "label_changes": 0,
+      "source_changes": 0,
+      "coverage_changes": 16
+    },
+    "ambiguous_as_pending": {
+      "recoded_slots": [
+        27
+      ],
+      "supported": 14,
+      "full_pairs": 6,
+      "label_changes": 2,
+      "source_changes": 0,
+      "coverage_changes": 14
+    }
+  },
+  "rejected_tests": [
+    "缺行",
+    "串席",
+    "漏返回",
+    "漏封存",
+    "隐藏拒绝",
+    "虚构查表依据",
+    "超预算",
+    "删去第二笔",
+    "缺页猜中",
+    "错报一次",
+    "虚增通过数",
+    "替换正文"
+  ]
+}

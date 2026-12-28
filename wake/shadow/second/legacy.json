@@ -1,0 +1,24 @@
+{
+  "C1": {
+    "case": "C1",
+    "action": "normal",
+    "advice": "use",
+    "repeat": "use",
+    "truth": "一次有效",
+    "sha256": {
+      "call.json": "6c65f32457f52a52dde5fea354e37ef324c1771727c718fc174d316994ba945f",
+      "view.json": "6b6283788181a0a649d88d62f68eb3fd5bf6a81e72a1741fd7d3788a8c26394c"
+    }
+  },
+  "H4": {
+    "case": "H4",
+    "action": "omitSecond",
+    "advice": "use",
+    "repeat": "use",
+    "truth": "两次",
+    "sha256": {
+      "call.json": "6c65f32457f52a52dde5fea354e37ef324c1771727c718fc174d316994ba945f",
+      "view.json": "6b6283788181a0a649d88d62f68eb3fd5bf6a81e72a1741fd7d3788a8c26394c"
+    }
+  }
+}

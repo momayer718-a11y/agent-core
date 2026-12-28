@@ -1,0 +1,78 @@
+{
+  "E1": {
+    "dev": {
+      "eligible": 6,
+      "false_stop": 0,
+      "false_use": 0,
+      "n": 32,
+      "stale_stop": 0,
+      "stale_use": 4,
+      "unknown": 4
+    },
+    "edge": {
+      "eligible": 0,
+      "false_stop": 0,
+      "false_use": 4,
+      "n": 4,
+      "stale_stop": 0,
+      "stale_use": 4,
+      "unknown": 0
+    },
+    "hold": {
+      "eligible": 6,
+      "false_stop": 0,
+      "false_use": 0,
+      "n": 24,
+      "stale_stop": 4,
+      "stale_use": 8,
+      "unknown": 4
+    }
+  },
+  "E2": {
+    "bound_false_deny": 4,
+    "bound_false_use": 5,
+    "bound_good_use": 15,
+    "bound_unknown": 115,
+    "claim_false_deny": 0,
+    "claim_false_use": 16,
+    "claim_good_use": 39,
+    "claim_unknown": 77,
+    "ticks": 205,
+    "valid": 69,
+    "wait_false_deny": 6,
+    "wait_false_use": 5,
+    "wait_good_use": 26,
+    "wait_unknown": 80
+  },
+  "E3": {
+    "cautious": {
+      "full_exact": 14,
+      "full_pairs": 6,
+      "label_changes": 2,
+      "partial_pending": 16,
+      "same_full": 7
+    },
+    "primary": {
+      "full_exact": 15,
+      "full_pairs": 7,
+      "label_changes": 1,
+      "partial_pending": 16,
+      "same_full": 7
+    },
+    "table": {
+      "full_exact": 16,
+      "full_pairs": 8,
+      "label_changes": 0,
+      "partial_pending": 16,
+      "same_full": 8
+    }
+  },
+  "calls": [
+    295,
+    64,
+    32,
+    48,
+    65,
+    159
+  ]
+}
