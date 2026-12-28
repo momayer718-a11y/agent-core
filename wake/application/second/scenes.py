@@ -5,6 +5,8 @@ import random
 import shutil
 import sqlite3
 from contextlib import closing
+from pathlib import Path
+from tempfile import mkdtemp
 from e1_lab import REQUEST, Store, begin, child, expire, hit, raw, require, settle
 
 SEEDS = {"dev": (11, 47), "hold": (83, 131), "edge": (83, 131)}
@@ -47,7 +49,7 @@ def create(base, group):
         rng = random.Random(seed)
         cases = rng.sample(NAMES[group], len(NAMES[group]))
         for case in cases:
-            scene = base / f"{seed}-{case}"
+            scene = Path(mkdtemp(dir=base))
             start = scene / "P"
             start.mkdir(parents=True)
             n = rng.randrange(2, 13)
@@ -67,6 +69,8 @@ def create(base, group):
                 target = attempt if case != "cross" else ("f" if attempt[0] != "f" else "0") + attempt[1:]
                 orders.append((scene / "sink.json", target, request, int(case == "value")))
             scenes.append((seed, case, scene, n))
+    # Only the experimenter keeps this index, outside the input snapshots.
+    write(base / "index.json", {scene.name: [seed, case] for seed, case, scene, _ in scenes})
     child(produce, orders)
     for seed, case, scene, n in scenes:
         start = scene / "P"
