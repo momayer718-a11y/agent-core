@@ -10,6 +10,7 @@ from cheapest import compare
 from all_min import tabulate
 from physical import physical,ambiguity
 from audit_free import assess
+from reprice import reprice
 
 INPUTS={
     'PLAN.md':'9b62871ca2931ba31f6a92bb0fdb4daf74e7ae14ecb3af4a7ffb341b9341899b',
@@ -39,6 +40,7 @@ def tables():
     tested=list(physical(states))
     decoding=list(ambiguity(states))
     outputs=dict(comparisons=groups,prices=seats,minima=reduced,tests=tested,ambiguity=decoding)
+    outputs['reprice']=list(reprice(openings,rows,states,seats))
     results=verdict(groups)
     checked,minimum=assess()
     first,second,third=results.values()
