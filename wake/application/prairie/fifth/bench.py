@@ -1,5 +1,6 @@
 """Exhaustive generator. Phase numbers 0,+,1,- run cyclically from 0 to 3."""
 from collections import deque
+from itertools import product
 from hashlib import sha256
 import json
 import sys
@@ -21,6 +22,26 @@ def edge(n, mask):
                     if other & 1 and mask >> bit & 1:
                         continue
             yield s ^ ((1 if not phase & 1 else 3) << k)
+    return moves
+
+
+def local(wire):
+    n = len(wire)
+    gates = []
+    for i in range(n):
+        l = 2*((i-1) % n)
+        r = 2*((i+1) % n)
+        lamps = (2 << l) | (2 << r)
+        watch = ((wire[i-1] in 'BL') << l) | ((wire[i] in 'BR') << r)
+        gates.append((2*i, lamps | watch, 2 << l))
+
+    def moves(s):
+        for k, blocked, left in gates:
+            phase = (s >> k) & 3
+            if phase & 1:
+                yield s ^ (3 << k)
+            elif (s & left if phase else not (s & blocked)):
+                yield s ^ (1 << k)
     return moves
 
 
@@ -112,6 +133,15 @@ def generate(section):
         for n in range(3, 9):
             for mask in range(16):
                 yield dict(n=n, mask=mask, **measure(n, edge(n, mask)))
+    elif section == 'wire':
+        for n in range(3, 9):
+            configs = (map(''.join, product('.RLB', repeat=n)) if n <= 5 else
+                       ['R'*n, 'L'*n, '.'*n, 'B'+'.'*(n-1)])
+            for wire in configs:
+                for dirty in (False, True):
+                    predict = 'B' in wire or (not dirty and wire == 'R'*n)
+                    yield dict(n=n, wire=wire, dirty=dirty, predict=predict,
+                               **measure(n, local(wire), dirty))
     else:
         raise ValueError(section)
 

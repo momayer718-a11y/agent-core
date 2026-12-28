@@ -25,6 +25,26 @@ def interlocked(n, mask):
     return children
 
 
+def visibility(wire):
+    n = len(wire)
+
+    def children(x):
+        for i, here in enumerate(x):
+            a, b = x[i-1], x[(i+1) % n]
+            if here == '0':
+                if a not in '0+' or b not in '0+':
+                    continue
+                if a == '+' and wire[i-1] in ('B', 'L'):
+                    continue
+                if b == '+' and wire[i] in ('R', 'B'):
+                    continue
+            if here == '1' and a not in '1-':
+                continue
+            successor = '+1-0'['0+1-'.index(here)]
+            yield i, x[:i] + successor + x[i+1:]
+    return children
+
+
 def replay(row, children, dirty=False):
     n = row['n']
     todo = [''.join(x) for x in product('0+1-' if dirty else '01', repeat=n)]
@@ -108,5 +128,26 @@ def audit_edge():
     summary('edge', rows)
 
 
+def audit_wire():
+    rows = read('wire')
+    expected = set()
+    for n in range(3, 9):
+        wires = (set(map(''.join, product('BLR.', repeat=n))) if n < 6 else
+                 {c*n for c in '.LR'} | {'B'+'.'*(n-1)})
+        expected.update(product([n], wires, [False, True]))
+    for r in rows:
+        n, w, dirty = r['n'], r['wire'], r['dirty']
+        expected.remove((n, w, dirty))
+        check(r['predict'] == (w.count('B') > 0 or (not dirty and set(w) == {'R'})), r)
+        replay(r, visibility(w), dirty)
+    check(not expected, 'wire domain')
+    for dirty in (False, True):
+        group = [r for r in rows if r['dirty'] == dirty]
+        summary('dirty' if dirty else 'clean', group)
+        print('prediction errors', [(r['wire'], r['predict']) for r in group
+                                    if r['predict'] != passed(r)])
+
+
 if __name__ == '__main__':
     audit_edge()
+    audit_wire()
