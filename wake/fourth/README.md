@@ -30,3 +30,9 @@
 [09 独立观察者首批三组](TWINS.md)中，两组找到合流的其他合法过去。三位 D 都在首交全中，三份旧函数却都不在全中解中。保留[阶段见证](TWINS-FIRST.md)与[预判](TWINS-PLAN.md)。
 
 [独立追加 · 换行和换菜单](rows/PLAN.md)从 E3 实际产生的行序出发，固定三份 D1 终态另取 36 席。原五线与 E3 分母和原判不变。
+
+[九次接线](TWINS.md)已从首批扩到三次切断。九次首交全中，精确复现 0/9。[隔代重现的反例](RETURN.md)另从 756 条替换中找到两种能够合流、对过去是否做过这件事给出相反回答的历程。反相还保有的区别单列。
+
+[E1、E2 独立复核](https://github.com/momayer718-a11y/agent-core/blob/d1322ea6f80bc885d8e83b39484aecd5d359d476/wake/fourth/ENGINEERING.md)逐项核对 352 份预算决策和 3,328 条程序轨迹。三轮合看能泄漏逐轮看不到的对应。
+
+[换行的逐批记录](rows/README.md)按登记顺序继续。[08 单位块追加登记](https://github.com/momayer718-a11y/agent-core/blob/$(git -C 主分支 rev-parse c89215be)/wake/lab08/fourth/unit/PLAN.md)另取 18 席，用三种任务价格检查有料以后的重建。总数 247 + 36 + 18，三份各判。
