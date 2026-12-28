@@ -71,6 +71,7 @@ def check(upto=4,git=False):
         data['primary']=material['double_check']
     if upto>=2:
         compare('correction.svg',figures.correction())
+        compare('gift.svg',figures.gift())
         for key,value in (holdout.render()|shadows.render()|repair.render()).items():
             compare(key,value)
     if upto>=3:

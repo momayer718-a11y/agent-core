@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 610" width="1120" height="610" role="img" aria-labelledby="heading description">
+<title id="heading">让上一代拿满分，后人实际用过的答案就不再满分</title>
+<desc id="description">28 号时钟在自由打乱的世界中，退十步得 16 粒，送出条件 1，下一代停在 837 拿到全部 256 粒。将前代替换成全部六种满分走法，同一处 837 只能收获 128 或 256，最高变成 512。</desc>
+<style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1120" height="610" rx="18" fill="#f5f3ed"/>
+<text x="40" y="43" font-size="16" font-weight="650" text-anchor="start" fill="#016457">AGENT CORE    /    余光     28 S</text>
+<text x="40" y="95" font-size="34" font-weight="700" text-anchor="start" fill="#17362f">让上一代拿满分，下一代的答案就失去了满分</text>
+<text x="40" y="137" font-size="21" font-weight="450" text-anchor="start" fill="#42625d">固定后人真正走过的 837。只修改前代的一步，沿同一套打乱的规则重新计算。</text>
+<text x="56" y="196" font-size="18" font-weight="600" text-anchor="start" fill="#42625d">前代</text>
+<text x="303" y="196" font-size="18" font-weight="600" text-anchor="start" fill="#42625d">前代收获</text>
+<text x="506" y="196" font-size="18" font-weight="600" text-anchor="start" fill="#42625d">送往后代的条件</text>
+<text x="772" y="196" font-size="18" font-weight="600" text-anchor="start" fill="#42625d">后代停在 837 的收获</text>
+<rect x="40" y="215" width="1040" height="88" rx="12" fill="#dceee6"/>
+<text x="58" y="253" font-size="21" font-weight="650" text-anchor="start" fill="#016457">实际退了 10 步</text>
+<text x="58" y="284" font-size="17" font-weight="450" text-anchor="start" fill="#42625d">停在 872</text>
+<text x="303" y="270" font-size="27" font-weight="660" text-anchor="start" fill="#016457">16 / 256</text>
+<text x="569" y="270" font-size="24" font-weight="650" text-anchor="middle" fill="#016457">1</text>
+<path d="M663 260 H726 M714 249 L726 260 L714 271" fill="none" stroke="#016457" stroke-width="3" stroke-linecap="round"/>
+<text x="772" y="269" font-size="24" font-weight="660" text-anchor="start" fill="#016457">256 / 256</text>
+<text x="1054" y="268" font-size="21" font-weight="650" text-anchor="end" fill="#016457">满分</text>
+<rect x="40" y="315" width="1040" height="88" rx="12" fill="#fff"/>
+<text x="58" y="353" font-size="21" font-weight="650" text-anchor="start" fill="#17362f">若多退一步</text>
+<text x="58" y="384" font-size="17" font-weight="450" text-anchor="start" fill="#42625d">停在 871</text>
+<text x="303" y="370" font-size="27" font-weight="660" text-anchor="start" fill="#17362f">256 / 256</text>
+<text x="569" y="370" font-size="24" font-weight="650" text-anchor="middle" fill="#17362f">2</text>
+<path d="M663 360 H726 M714 349 L726 360 L714 371" fill="none" stroke="#17362f" stroke-width="3" stroke-linecap="round"/>
+<text x="772" y="369" font-size="24" font-weight="660" text-anchor="start" fill="#17362f">128 / 512</text>
+<text x="1054" y="368" font-size="21" font-weight="650" text-anchor="end" fill="#a83f10">失分</text>
+<rect x="40" y="415" width="1040" height="88" rx="12" fill="#fff"/>
+<text x="58" y="453" font-size="21" font-weight="650" text-anchor="start" fill="#17362f">若换其余五种满分</text>
+<text x="58" y="484" font-size="17" font-weight="450" text-anchor="start" fill="#42625d">按每个落点分别计算</text>
+<text x="303" y="470" font-size="27" font-weight="660" text-anchor="start" fill="#17362f">256 / 256</text>
+<text x="569" y="470" font-size="24" font-weight="650" text-anchor="middle" fill="#17362f">2、4 或 5</text>
+<path d="M663 460 H726 M714 449 L726 460 L714 471" fill="none" stroke="#17362f" stroke-width="3" stroke-linecap="round"/>
+<text x="772" y="469" font-size="24" font-weight="660" text-anchor="start" fill="#17362f">128 或 256 / 512</text>
+<text x="1054" y="468" font-size="21" font-weight="650" text-anchor="end" fill="#a83f10">失分</text>
+<text x="42" y="562" font-size="20" font-weight="450" text-anchor="start" fill="#42625d">仅第一行有真实接收者。另两行共重算六种选择，没有要求后人在新题面上重选。</text>
+</svg>

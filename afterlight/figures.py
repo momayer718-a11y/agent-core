@@ -108,3 +108,43 @@ def correction(h=None):
     fig.line('M41 485 H1079','#d0d8ce')
     fig.text(44,526,'对照 B 试过 10 步，最后选了 11 步。B 的实际传递被截断，输出为 0。',20,mid)
     return fig.render()
+
+
+def gift(h=None):
+    from . import repair
+    h=pages.replay(2) if h is None else h
+    x,y=h['06-28-S'],h['07-28-S']
+    visit=repair.inspect(x,y)
+    variants=visit['repairs']
+    status=visit['base']
+    require(visit['needed'] and visit['miss']==[872] and visit['held']==[837],'case mismatch')
+    require(status==dict(output=1,score=256,high=256,peak=True) and x['answer']['score']==16,'wrong clocks')
+    require(max(x['view']['dust'])==256 and x['info']['end']=='u'*10,'wrong predecessor')
+    require([(v['output'],v['score'],v['high']) for v in variants]==
+            [(2,128,512),(2,128,512),(5,256,512),(5,256,512),(4,128,512),(4,128,512)],'repairs')
+    require(w.dose(w.action(y),0)==128,'wrong control')
+    fig=Chart(610,'让上一代拿满分，后人实际用过的答案就不再满分',
+              '28 号时钟在自由打乱的世界中，退十步得 16 粒，送出条件 1，'
+              '下一代停在 837 拿到全部 256 粒。将前代替换成全部六种满分走法，'
+              '同一处 837 只能收获 128 或 256，最高变成 512。')
+    fig.text(40,43,'AGENT CORE    /    余光     28 S',16,green,650)
+    fig.text(40,95,'让上一代拿满分，下一代的答案就失去了满分',34,ink,700)
+    fig.text(40,137,'固定后人真正走过的 837。只修改前代的一步，沿同一套打乱的规则重新计算。',21,mid)
+    for xx,label in [(56,'前代'),(303,'前代收获'),(506,'送往后代的条件'),(772,'后代停在 837 的收获')]:
+        fig.text(xx,196,label,18,mid,600)
+    for n,(label,detail,gain,condition,second,full) in enumerate([
+            ('实际退了 10 步','停在 872',16,'1','256 / 256','满分'),
+            ('若多退一步','停在 871',256,'2','128 / 512','失分'),
+            ('若换其余五种满分','按每个落点分别计算',256,'2、4 或 5','128 或 256 / 512','失分')]):
+        yy=215+n*100
+        c=green if n==0 else ink
+        fig.box(40,yy,1040,88,'#dceee6' if not n else '#fff')
+        fig.text(58,yy+38,label,21,c,650)
+        fig.text(58,yy+69,detail,17,mid)
+        fig.text(303,yy+55,str(gain)+' / 256',27,c,660)
+        fig.text(569,yy+55,condition,24,c,650,'middle')
+        fig.line(f'M663 {yy+45} H726 M714 {yy+34} L726 {yy+45} L714 {yy+56}',c)
+        fig.text(772,yy+54,second,24,c,660)
+        fig.text(1054,yy+53,full,21,green if not n else warm,650,'end')
+    fig.text(42,562,'仅第一行有真实接收者。另两行共重算六种选择，没有要求后人在新题面上重选。',20,mid)
+    return fig.render()
