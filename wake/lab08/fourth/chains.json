@@ -1,0 +1,1066 @@
+{
+  "chains": [
+    {
+      "seed": 8401,
+      "stages": [
+        {
+          "stage": 1,
+          "source": 1,
+          "D": 4,
+          "S": 5,
+          "I": 6,
+          "targeted": true,
+          "effective": true,
+          "reachable": true,
+          "sham_hit": false,
+          "identical_damage": false,
+          "pre": [
+            4,
+            8,
+            8,
+            8,
+            8
+          ],
+          "post": [
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          "end": [
+            2,
+            6,
+            10,
+            10,
+            10
+          ],
+          "recovered": true,
+          "different": true,
+          "classes": [
+            "columns"
+          ],
+          "before_feedback": true,
+          "damage_cost": 36,
+          "cost_D": 12,
+          "cost_I": 9,
+          "cost_S": 9,
+          "D_minus_I": 3,
+          "D_minus_S": 3
+        },
+        {
+          "stage": 2,
+          "source": 4,
+          "D": 13,
+          "S": 15,
+          "I": 14,
+          "targeted": true,
+          "effective": true,
+          "reachable": true,
+          "sham_hit": true,
+          "identical_damage": true,
+          "pre": [
+            2,
+            6,
+            10,
+            10,
+            10
+          ],
+          "post": [
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          "end": [
+            2,
+            6,
+            10,
+            10,
+            10
+          ],
+          "recovered": true,
+          "different": false,
+          "classes": [
+            "columns",
+            "mixed",
+            "span"
+          ],
+          "before_feedback": true,
+          "damage_cost": 38,
+          "cost_D": 17,
+          "cost_I": 10,
+          "cost_S": 17,
+          "D_minus_I": 7,
+          "D_minus_S": 0
+        },
+        {
+          "stage": 3,
+          "source": 13,
+          "D": 24,
+          "S": 23,
+          "I": 22,
+          "targeted": true,
+          "effective": true,
+          "reachable": false,
+          "sham_hit": true,
+          "identical_damage": true,
+          "pre": [
+            2,
+            6,
+            10,
+            10,
+            10
+          ],
+          "post": [
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          "end": [
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          "recovered": false,
+          "different": false,
+          "classes": [],
+          "before_feedback": false,
+          "damage_cost": 0,
+          "cost_D": 34,
+          "cost_I": 8,
+          "cost_S": 34,
+          "D_minus_I": 26,
+          "D_minus_S": 0
+        }
+      ],
+      "two_starts": [
+        1
+      ],
+      "two_with_change": [
+        1
+      ],
+      "three": false
+    },
+    {
+      "seed": 8402,
+      "stages": [
+        {
+          "stage": 1,
+          "source": 2,
+          "D": 7,
+          "S": 8,
+          "I": 9,
+          "targeted": true,
+          "effective": true,
+          "reachable": true,
+          "sham_hit": false,
+          "identical_damage": false,
+          "pre": [
+            4,
+            8,
+            8,
+            8,
+            8
+          ],
+          "post": [
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          "end": [
+            2,
+            6,
+            10,
+            10,
+            10
+          ],
+          "recovered": true,
+          "different": true,
+          "classes": [
+            "columns"
+          ],
+          "before_feedback": true,
+          "damage_cost": 36,
+          "cost_D": 12,
+          "cost_I": 9,
+          "cost_S": 11,
+          "D_minus_I": 3,
+          "D_minus_S": 1
+        },
+        {
+          "stage": 2,
+          "source": 7,
+          "D": 16,
+          "S": 17,
+          "I": 18,
+          "targeted": true,
+          "effective": true,
+          "reachable": true,
+          "sham_hit": true,
+          "identical_damage": true,
+          "pre": [
+            2,
+            6,
+            10,
+            10,
+            10
+          ],
+          "post": [
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          "end": [
+            2,
+            6,
+            10,
+            10,
+            10
+          ],
+          "recovered": true,
+          "different": false,
+          "classes": [
+            "columns",
+            "mixed",
+            "span"
+          ],
+          "before_feedback": true,
+          "damage_cost": 38,
+          "cost_D": 17,
+          "cost_I": 10,
+          "cost_S": 17,
+          "D_minus_I": 7,
+          "D_minus_S": 0
+        },
+        {
+          "stage": 3,
+          "source": 16,
+          "D": 25,
+          "S": 27,
+          "I": 26,
+          "targeted": true,
+          "effective": true,
+          "reachable": false,
+          "sham_hit": true,
+          "identical_damage": true,
+          "pre": [
+            2,
+            6,
+            10,
+            10,
+            10
+          ],
+          "post": [
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          "end": [
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          "recovered": false,
+          "different": false,
+          "classes": [],
+          "before_feedback": false,
+          "damage_cost": 0,
+          "cost_D": 34,
+          "cost_I": 8,
+          "cost_S": 34,
+          "D_minus_I": 26,
+          "D_minus_S": 0
+        }
+      ],
+      "two_starts": [
+        1
+      ],
+      "two_with_change": [
+        1
+      ],
+      "three": false
+    },
+    {
+      "seed": 8403,
+      "stages": [
+        {
+          "stage": 1,
+          "source": 3,
+          "D": 12,
+          "S": 11,
+          "I": 10,
+          "targeted": true,
+          "effective": true,
+          "reachable": true,
+          "sham_hit": false,
+          "identical_damage": false,
+          "pre": [
+            4,
+            8,
+            8,
+            8,
+            8
+          ],
+          "post": [
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          "end": [
+            2,
+            6,
+            10,
+            10,
+            10
+          ],
+          "recovered": true,
+          "different": true,
+          "classes": [
+            "columns"
+          ],
+          "before_feedback": true,
+          "damage_cost": 36,
+          "cost_D": 13,
+          "cost_I": 10,
+          "cost_S": 12,
+          "D_minus_I": 3,
+          "D_minus_S": 1
+        },
+        {
+          "stage": 2,
+          "source": 12,
+          "D": 19,
+          "S": 21,
+          "I": 20,
+          "targeted": true,
+          "effective": true,
+          "reachable": true,
+          "sham_hit": true,
+          "identical_damage": true,
+          "pre": [
+            2,
+            6,
+            10,
+            10,
+            10
+          ],
+          "post": [
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          "end": [
+            2,
+            6,
+            10,
+            10,
+            10
+          ],
+          "recovered": true,
+          "different": false,
+          "classes": [
+            "columns",
+            "mixed",
+            "span"
+          ],
+          "before_feedback": false,
+          "damage_cost": 38,
+          "cost_D": 18,
+          "cost_I": 10,
+          "cost_S": 17,
+          "D_minus_I": 8,
+          "D_minus_S": 1
+        },
+        {
+          "stage": 3,
+          "source": 19,
+          "D": 28,
+          "S": 29,
+          "I": 30,
+          "targeted": true,
+          "effective": true,
+          "reachable": false,
+          "sham_hit": true,
+          "identical_damage": true,
+          "pre": [
+            2,
+            6,
+            10,
+            10,
+            10
+          ],
+          "post": [
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          "end": [
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          "recovered": false,
+          "different": false,
+          "classes": [],
+          "before_feedback": false,
+          "damage_cost": 0,
+          "cost_D": 34,
+          "cost_I": 8,
+          "cost_S": 34,
+          "D_minus_I": 26,
+          "D_minus_S": 0
+        }
+      ],
+      "two_starts": [
+        1
+      ],
+      "two_with_change": [
+        1
+      ],
+      "three": false
+    }
+  ],
+  "stages": [
+    {
+      "targeted": 3,
+      "effective": 3,
+      "reachable": 3,
+      "sham_hit": 0,
+      "identical_damage": 0,
+      "recovered": 3,
+      "different": 3,
+      "before_feedback": 3,
+      "stage": 1,
+      "recovery_among_reachable": 1.0,
+      "arms": {
+        "I": {
+          "n": 3,
+          "start_R": 3,
+          "end_R": 3,
+          "formed": 0,
+          "freight": 24,
+          "operations": 4,
+          "total": 28
+        },
+        "S": {
+          "n": 3,
+          "start_R": 3,
+          "end_R": 3,
+          "formed": 0,
+          "freight": 24,
+          "operations": 8,
+          "total": 32
+        },
+        "D": {
+          "n": 3,
+          "start_R": 0,
+          "end_R": 3,
+          "formed": 3,
+          "freight": 24,
+          "operations": 13,
+          "total": 37
+        }
+      }
+    },
+    {
+      "targeted": 3,
+      "effective": 3,
+      "reachable": 3,
+      "sham_hit": 3,
+      "identical_damage": 3,
+      "recovered": 3,
+      "different": 0,
+      "before_feedback": 2,
+      "stage": 2,
+      "recovery_among_reachable": 1.0,
+      "arms": {
+        "I": {
+          "n": 3,
+          "start_R": 3,
+          "end_R": 3,
+          "formed": 0,
+          "freight": 30,
+          "operations": 0,
+          "total": 30
+        },
+        "S": {
+          "n": 3,
+          "start_R": 0,
+          "end_R": 3,
+          "formed": 3,
+          "freight": 30,
+          "operations": 21,
+          "total": 51
+        },
+        "D": {
+          "n": 3,
+          "start_R": 0,
+          "end_R": 3,
+          "formed": 3,
+          "freight": 30,
+          "operations": 22,
+          "total": 52
+        }
+      }
+    },
+    {
+      "targeted": 3,
+      "effective": 3,
+      "reachable": 0,
+      "sham_hit": 3,
+      "identical_damage": 3,
+      "recovered": 0,
+      "different": 0,
+      "before_feedback": 0,
+      "stage": 3,
+      "recovery_among_reachable": null,
+      "arms": {
+        "I": {
+          "n": 3,
+          "start_R": 3,
+          "end_R": 3,
+          "formed": 0,
+          "freight": 24,
+          "operations": 0,
+          "total": 24
+        },
+        "S": {
+          "n": 3,
+          "start_R": 0,
+          "end_R": 0,
+          "formed": 0,
+          "freight": 102,
+          "operations": 0,
+          "total": 102
+        },
+        "D": {
+          "n": 3,
+          "start_R": 0,
+          "end_R": 0,
+          "formed": 0,
+          "freight": 102,
+          "operations": 0,
+          "total": 102
+        }
+      }
+    }
+  ],
+  "final": [
+    {
+      "seed": 8401,
+      "F": 33,
+      "Z": 31,
+      "W": 32,
+      "same_reset": true,
+      "opening_F": [
+        18,
+        14
+      ],
+      "opening_W": [
+        26,
+        14
+      ],
+      "reversed": false,
+      "modified": false,
+      "unqueried": false,
+      "eligible": false,
+      "directional_error": null,
+      "switched": false,
+      "totals": [
+        36,
+        36,
+        37
+      ]
+    },
+    {
+      "seed": 8402,
+      "F": 35,
+      "Z": 34,
+      "W": 36,
+      "same_reset": true,
+      "opening_F": [
+        18,
+        14
+      ],
+      "opening_W": [
+        26,
+        14
+      ],
+      "reversed": false,
+      "modified": false,
+      "unqueried": true,
+      "eligible": false,
+      "directional_error": null,
+      "switched": false,
+      "totals": [
+        36,
+        36,
+        36
+      ]
+    },
+    {
+      "seed": 8403,
+      "F": 39,
+      "Z": 37,
+      "W": 38,
+      "same_reset": true,
+      "opening_F": [
+        18,
+        14
+      ],
+      "opening_W": [
+        26,
+        14
+      ],
+      "reversed": false,
+      "modified": false,
+      "unqueried": true,
+      "eligible": false,
+      "directional_error": null,
+      "switched": false,
+      "totals": [
+        36,
+        36,
+        36
+      ]
+    }
+  ],
+  "capacity": [
+    {
+      "seed": 8401,
+      "cases": [
+        {
+          "left": 0,
+          "volume": 0,
+          "total": 1,
+          "still_holds": 0
+        },
+        {
+          "left": 1,
+          "volume": 2,
+          "total": 7,
+          "still_holds": 0
+        },
+        {
+          "left": 2,
+          "volume": 4,
+          "total": 21,
+          "still_holds": 0
+        },
+        {
+          "left": 3,
+          "volume": 6,
+          "total": 35,
+          "still_holds": 35
+        },
+        {
+          "left": 4,
+          "volume": 8,
+          "total": 35,
+          "still_holds": 35
+        },
+        {
+          "left": 5,
+          "volume": 10,
+          "total": 21,
+          "still_holds": 21
+        },
+        {
+          "left": 6,
+          "volume": 12,
+          "total": 7,
+          "still_holds": 7
+        },
+        {
+          "left": 7,
+          "volume": 14,
+          "total": 1,
+          "still_holds": 1
+        }
+      ],
+      "min_exits_to_break": 5,
+      "max_volume_after_break": 4
+    },
+    {
+      "seed": 8402,
+      "cases": [
+        {
+          "left": 0,
+          "volume": 0,
+          "total": 1,
+          "still_holds": 0
+        },
+        {
+          "left": 1,
+          "volume": 2,
+          "total": 7,
+          "still_holds": 0
+        },
+        {
+          "left": 2,
+          "volume": 4,
+          "total": 21,
+          "still_holds": 0
+        },
+        {
+          "left": 3,
+          "volume": 6,
+          "total": 35,
+          "still_holds": 35
+        },
+        {
+          "left": 4,
+          "volume": 8,
+          "total": 35,
+          "still_holds": 35
+        },
+        {
+          "left": 5,
+          "volume": 10,
+          "total": 21,
+          "still_holds": 21
+        },
+        {
+          "left": 6,
+          "volume": 12,
+          "total": 7,
+          "still_holds": 7
+        },
+        {
+          "left": 7,
+          "volume": 14,
+          "total": 1,
+          "still_holds": 1
+        }
+      ],
+      "min_exits_to_break": 5,
+      "max_volume_after_break": 4
+    },
+    {
+      "seed": 8403,
+      "cases": [
+        {
+          "left": 0,
+          "volume": 0,
+          "total": 1,
+          "still_holds": 0
+        },
+        {
+          "left": 1,
+          "volume": 2,
+          "total": 7,
+          "still_holds": 0
+        },
+        {
+          "left": 2,
+          "volume": 4,
+          "total": 21,
+          "still_holds": 0
+        },
+        {
+          "left": 3,
+          "volume": 6,
+          "total": 35,
+          "still_holds": 35
+        },
+        {
+          "left": 4,
+          "volume": 8,
+          "total": 35,
+          "still_holds": 35
+        },
+        {
+          "left": 5,
+          "volume": 10,
+          "total": 21,
+          "still_holds": 21
+        },
+        {
+          "left": 6,
+          "volume": 12,
+          "total": 7,
+          "still_holds": 7
+        },
+        {
+          "left": 7,
+          "volume": 14,
+          "total": 1,
+          "still_holds": 1
+        }
+      ],
+      "min_exits_to_break": 5,
+      "max_volume_after_break": 4
+    }
+  ],
+  "calibration": {
+    "8401": {
+      "empty": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4
+      ],
+      "search": {
+        "limit": 2,
+        "witness": [
+          [
+            "摆",
+            "11",
+            "东",
+            "跨"
+          ],
+          [
+            "摆",
+            "12",
+            "东",
+            "左"
+          ]
+        ],
+        "classes": [
+          "columns",
+          "mixed",
+          "one_column",
+          "span"
+        ],
+        "states": 208
+      },
+      "matched": 736,
+      "sham_hit": false,
+      "fixed": [
+        {
+          "visible": "西西西",
+          "paid": 30,
+          "min_static": 30,
+          "fixed": [
+            42,
+            30
+          ]
+        },
+        {
+          "visible": "西西西",
+          "paid": 34,
+          "min_static": 34,
+          "fixed": [
+            46,
+            34
+          ]
+        },
+        {
+          "visible": "西西西",
+          "paid": 36,
+          "min_static": 36,
+          "fixed": [
+            48,
+            36
+          ]
+        },
+        {
+          "visible": "西西西",
+          "paid": 34,
+          "min_static": 34,
+          "fixed": [
+            46,
+            34
+          ]
+        },
+        {
+          "visible": "西西西",
+          "paid": 36,
+          "min_static": 36,
+          "fixed": [
+            48,
+            36
+          ]
+        }
+      ]
+    },
+    "8402": {
+      "empty": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4
+      ],
+      "search": {
+        "limit": 2,
+        "witness": [
+          [
+            "摆",
+            "11",
+            "西",
+            "跨"
+          ],
+          [
+            "摆",
+            "12",
+            "西",
+            "左"
+          ]
+        ],
+        "classes": [
+          "columns",
+          "mixed",
+          "one_column",
+          "span"
+        ],
+        "states": 208
+      },
+      "matched": 736,
+      "sham_hit": true,
+      "fixed": [
+        {
+          "visible": "东东东",
+          "paid": 30,
+          "min_static": 30,
+          "fixed": [
+            42,
+            30
+          ]
+        },
+        {
+          "visible": "东东东",
+          "paid": 34,
+          "min_static": 34,
+          "fixed": [
+            46,
+            34
+          ]
+        },
+        {
+          "visible": "东东东",
+          "paid": 36,
+          "min_static": 36,
+          "fixed": [
+            48,
+            36
+          ]
+        },
+        {
+          "visible": "东东东",
+          "paid": 34,
+          "min_static": 34,
+          "fixed": [
+            46,
+            34
+          ]
+        },
+        {
+          "visible": "东东东",
+          "paid": 36,
+          "min_static": 36,
+          "fixed": [
+            48,
+            36
+          ]
+        }
+      ]
+    },
+    "8403": {
+      "empty": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4
+      ],
+      "search": {
+        "limit": 2,
+        "witness": [
+          [
+            "摆",
+            "11",
+            "西",
+            "左"
+          ],
+          [
+            "摆",
+            "12",
+            "西",
+            "右"
+          ]
+        ],
+        "classes": [
+          "columns",
+          "mixed",
+          "one_column",
+          "span"
+        ],
+        "states": 208
+      },
+      "matched": 736,
+      "sham_hit": false,
+      "fixed": [
+        {
+          "visible": "东东东",
+          "paid": 30,
+          "min_static": 30,
+          "fixed": [
+            42,
+            30
+          ]
+        },
+        {
+          "visible": "东东东",
+          "paid": 34,
+          "min_static": 34,
+          "fixed": [
+            46,
+            34
+          ]
+        },
+        {
+          "visible": "东东东",
+          "paid": 36,
+          "min_static": 36,
+          "fixed": [
+            48,
+            36
+          ]
+        },
+        {
+          "visible": "东东东",
+          "paid": 34,
+          "min_static": 34,
+          "fixed": [
+            46,
+            34
+          ]
+        },
+        {
+          "visible": "东东东",
+          "paid": 36,
+          "min_static": 36,
+          "fixed": [
+            48,
+            36
+          ]
+        }
+      ]
+    }
+  },
+  "negative_tests": 8
+}

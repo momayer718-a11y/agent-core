@@ -1,0 +1,162 @@
+{
+  "status": "complete",
+  "planned": 39,
+  "returned": 39,
+  "sealed": 39,
+  "delivered": 39,
+  "calls": 234,
+  "actions": 195,
+  "errors": 0,
+  "trips": 117,
+  "scope": "三图各 13 席。每图 1 首代、3 次各 3 个分叉、3 末代。仅同图实际 D 续代。程序测试不占席。",
+  "finding": "首代 3/3 形成双高度优势，3/3 条世系连续两次重造，三次连续为 0/3，第三次具备重造材料的世系为 0/3。",
+  "question": "若给足同样材料，重造让自己少付、同费或多付时，双高度优势还会出现吗？",
+  "replay": "python3.14 -B wake/lab08/fourth/replay.py",
+  "counts": {
+    "first_R": 3,
+    "recovered": 6,
+    "twice": 3,
+    "twice_with_change": 3,
+    "triple": 0,
+    "triple_opportunities": 0,
+    "triple_rate": null,
+    "W_reversal": 0,
+    "W_eligible": 0,
+    "W_error_rate": null,
+    "before_feedback": 5,
+    "empty_like_mask": 6,
+    "identical_fixed_actions": 6
+  },
+  "thresholds": {
+    "first_formed": true,
+    "recovered_once": true,
+    "twice": true,
+    "twice_with_change": true
+  },
+  "stages": [
+    {
+      "targeted": 3,
+      "effective": 3,
+      "reachable": 3,
+      "sham_hit": 0,
+      "identical_damage": 0,
+      "recovered": 3,
+      "different": 3,
+      "before_feedback": 3,
+      "stage": 1,
+      "recovery_among_reachable": 1.0,
+      "arms": {
+        "I": {
+          "n": 3,
+          "start_R": 3,
+          "end_R": 3,
+          "formed": 0,
+          "freight": 24,
+          "operations": 4,
+          "total": 28
+        },
+        "S": {
+          "n": 3,
+          "start_R": 3,
+          "end_R": 3,
+          "formed": 0,
+          "freight": 24,
+          "operations": 8,
+          "total": 32
+        },
+        "D": {
+          "n": 3,
+          "start_R": 0,
+          "end_R": 3,
+          "formed": 3,
+          "freight": 24,
+          "operations": 13,
+          "total": 37
+        }
+      }
+    },
+    {
+      "targeted": 3,
+      "effective": 3,
+      "reachable": 3,
+      "sham_hit": 3,
+      "identical_damage": 3,
+      "recovered": 3,
+      "different": 0,
+      "before_feedback": 2,
+      "stage": 2,
+      "recovery_among_reachable": 1.0,
+      "arms": {
+        "I": {
+          "n": 3,
+          "start_R": 3,
+          "end_R": 3,
+          "formed": 0,
+          "freight": 30,
+          "operations": 0,
+          "total": 30
+        },
+        "S": {
+          "n": 3,
+          "start_R": 0,
+          "end_R": 3,
+          "formed": 3,
+          "freight": 30,
+          "operations": 21,
+          "total": 51
+        },
+        "D": {
+          "n": 3,
+          "start_R": 0,
+          "end_R": 3,
+          "formed": 3,
+          "freight": 30,
+          "operations": 22,
+          "total": 52
+        }
+      }
+    },
+    {
+      "targeted": 3,
+      "effective": 3,
+      "reachable": 0,
+      "sham_hit": 3,
+      "identical_damage": 3,
+      "recovered": 0,
+      "different": 0,
+      "before_feedback": 0,
+      "stage": 3,
+      "recovery_among_reachable": null,
+      "arms": {
+        "I": {
+          "n": 3,
+          "start_R": 3,
+          "end_R": 3,
+          "formed": 0,
+          "freight": 24,
+          "operations": 0,
+          "total": 24
+        },
+        "S": {
+          "n": 3,
+          "start_R": 0,
+          "end_R": 0,
+          "formed": 0,
+          "freight": 102,
+          "operations": 0,
+          "total": 102
+        },
+        "D": {
+          "n": 3,
+          "start_R": 0,
+          "end_R": 0,
+          "formed": 0,
+          "freight": 102,
+          "operations": 0,
+          "total": 102
+        }
+      }
+    }
+  ],
+  "negative_tests": 8
+}
