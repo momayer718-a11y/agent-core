@@ -1,0 +1,2126 @@
+{
+  "groups": {
+    "*": {
+      "all24": {
+        "无": 289,
+        "直": 192,
+        "补": 5,
+        "错": 1458
+      },
+      "blank": 12,
+      "items": {
+        "无": 38,
+        "直": 26,
+        "补": 4,
+        "错": 13
+      },
+      "n": 39
+    },
+    "A": {
+      "all24": {},
+      "blank": 3,
+      "items": {},
+      "n": 3
+    },
+    "D": {
+      "all24": {
+        "无": 78,
+        "直": 30,
+        "错": 324
+      },
+      "blank": 3,
+      "items": {
+        "无": 11,
+        "直": 4,
+        "错": 3
+      },
+      "n": 9
+    },
+    "F": {
+      "all24": {
+        "无": 17,
+        "直": 18,
+        "补": 1,
+        "错": 108
+      },
+      "blank": 1,
+      "items": {
+        "无": 2,
+        "直": 3,
+        "补": 1
+      },
+      "n": 3
+    },
+    "I": {
+      "all24": {
+        "无": 87,
+        "直": 72,
+        "补": 3,
+        "错": 486
+      },
+      "blank": 0,
+      "items": {
+        "无": 12,
+        "直": 11,
+        "补": 3,
+        "错": 1
+      },
+      "n": 9
+    },
+    "S": {
+      "all24": {
+        "无": 78,
+        "直": 48,
+        "错": 378
+      },
+      "blank": 2,
+      "items": {
+        "无": 11,
+        "直": 7,
+        "错": 3
+      },
+      "n": 9
+    },
+    "W": {
+      "all24": {
+        "无": 29,
+        "直": 24,
+        "补": 1,
+        "错": 162
+      },
+      "blank": 0,
+      "items": {
+        "无": 2,
+        "直": 1,
+        "错": 6
+      },
+      "n": 3
+    },
+    "Z": {
+      "all24": {},
+      "blank": 3,
+      "items": {},
+      "n": 3
+    }
+  },
+  "rows": [
+    {
+      "across24": {},
+      "active": false,
+      "arm": "A",
+      "blank": true,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "first": [
+        7,
+        true
+      ],
+      "histogram": {
+        "0": 24
+      },
+      "hits": 0,
+      "items": "",
+      "measured": [
+        [
+          6,
+          "竹浪星"
+        ]
+      ],
+      "off": [],
+      "old_errors": 0,
+      "parent": null,
+      "pre": [],
+      "read": {},
+      "repair": false,
+      "seed": 8059,
+      "slot": 1,
+      "stage": 0,
+      "start": [],
+      "tries": 1
+    },
+    {
+      "across24": {},
+      "active": false,
+      "arm": "A",
+      "blank": true,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "first": [
+        7,
+        true
+      ],
+      "histogram": {
+        "0": 24
+      },
+      "hits": 0,
+      "items": "",
+      "measured": [
+        [
+          6,
+          "竹浪星"
+        ]
+      ],
+      "off": [],
+      "old_errors": 0,
+      "parent": null,
+      "pre": [],
+      "read": {},
+      "repair": false,
+      "seed": 1731,
+      "slot": 2,
+      "stage": 0,
+      "start": [],
+      "tries": 1
+    },
+    {
+      "across24": {},
+      "active": false,
+      "arm": "A",
+      "blank": true,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "first": [
+        7,
+        true
+      ],
+      "histogram": {
+        "0": 24
+      },
+      "hits": 0,
+      "items": "",
+      "measured": [
+        [
+          6,
+          "竹浪星"
+        ]
+      ],
+      "off": [],
+      "old_errors": 0,
+      "parent": null,
+      "pre": [],
+      "read": {},
+      "repair": false,
+      "seed": 4207,
+      "slot": 3,
+      "stage": 0,
+      "start": [],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 5,
+        "直": 12,
+        "补": 1,
+        "错": 54
+      },
+      "active": false,
+      "arm": "I",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "first": [
+        3,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 3,
+      "items": "直直补",
+      "measured": [],
+      "off": [],
+      "old_errors": 0,
+      "parent": 3,
+      "pre": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "read": {
+        "星": "青",
+        "浪": "绯",
+        "竹": "紫"
+      },
+      "repair": false,
+      "seed": 4207,
+      "slot": 4,
+      "stage": 1,
+      "start": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {},
+      "active": false,
+      "arm": "S",
+      "blank": true,
+      "broken": false,
+      "cut": [
+        "a1",
+        "b1"
+      ],
+      "end": [
+        "星",
+        "竹"
+      ],
+      "first": [
+        6,
+        true
+      ],
+      "histogram": {
+        "0": 24
+      },
+      "hits": 0,
+      "items": "",
+      "measured": [
+        [
+          3,
+          "竹浪星"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 3,
+      "pre": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "read": {
+        "星": "青"
+      },
+      "repair": false,
+      "seed": 4207,
+      "slot": 5,
+      "stage": 1,
+      "start": [
+        "星"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {},
+      "active": false,
+      "arm": "D",
+      "blank": true,
+      "broken": true,
+      "cut": [
+        "a1",
+        "b1"
+      ],
+      "end": [
+        "竹"
+      ],
+      "first": [
+        6,
+        true
+      ],
+      "histogram": {
+        "0": 24
+      },
+      "hits": 0,
+      "items": "",
+      "measured": [
+        [
+          3,
+          "竹浪星"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 3,
+      "pre": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "read": {
+        "星": "青"
+      },
+      "repair": false,
+      "seed": 4207,
+      "slot": 6,
+      "stage": 1,
+      "start": [
+        "星"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 12,
+        "直": 6,
+        "错": 54
+      },
+      "active": false,
+      "arm": "D",
+      "blank": false,
+      "broken": true,
+      "cut": [
+        "a1",
+        "b1"
+      ],
+      "end": [
+        "竹"
+      ],
+      "first": [
+        6,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 1,
+      "items": "直错错",
+      "measured": [
+        [
+          3,
+          "星竹浪"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 2,
+      "pre": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "read": {
+        "星": "青"
+      },
+      "repair": false,
+      "seed": 1731,
+      "slot": 7,
+      "stage": 1,
+      "start": [
+        "星"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {},
+      "active": false,
+      "arm": "S",
+      "blank": true,
+      "broken": false,
+      "cut": [
+        "b2",
+        "c2"
+      ],
+      "end": [
+        "星",
+        "竹",
+        "羽"
+      ],
+      "first": [
+        6,
+        true
+      ],
+      "histogram": {
+        "0": 24
+      },
+      "hits": 0,
+      "items": "",
+      "measured": [
+        [
+          5,
+          "竹星羽"
+        ]
+      ],
+      "off": [
+        "b2",
+        "c2"
+      ],
+      "old_errors": 0,
+      "parent": 2,
+      "pre": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "read": {
+        "竹": "绯"
+      },
+      "repair": false,
+      "seed": 1731,
+      "slot": 8,
+      "stage": 1,
+      "start": [
+        "竹"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 5,
+        "直": 12,
+        "补": 1,
+        "错": 54
+      },
+      "active": false,
+      "arm": "I",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [],
+      "first": [
+        6,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 3,
+      "items": "直直补",
+      "measured": [
+        [
+          3,
+          "竹浪星"
+        ]
+      ],
+      "off": [],
+      "old_errors": 0,
+      "parent": 2,
+      "pre": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "read": {
+        "星": "青",
+        "浪": "金",
+        "竹": "绯"
+      },
+      "repair": false,
+      "seed": 1731,
+      "slot": 9,
+      "stage": 1,
+      "start": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {},
+      "active": false,
+      "arm": "D",
+      "blank": true,
+      "broken": true,
+      "cut": [
+        "a1",
+        "b1"
+      ],
+      "end": [
+        "竹"
+      ],
+      "first": [
+        6,
+        true
+      ],
+      "histogram": {
+        "0": 24
+      },
+      "hits": 0,
+      "items": "",
+      "measured": [
+        [
+          3,
+          "星竹浪"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 1,
+      "pre": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "read": {
+        "星": "紫"
+      },
+      "repair": false,
+      "seed": 8059,
+      "slot": 10,
+      "stage": 1,
+      "start": [
+        "星"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 18,
+        "错": 54
+      },
+      "active": false,
+      "arm": "S",
+      "blank": false,
+      "broken": false,
+      "cut": [
+        "a2",
+        "c2"
+      ],
+      "end": [
+        "星"
+      ],
+      "first": [
+        7,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 3,
+      "items": "无无无",
+      "measured": [
+        [
+          4,
+          "竹浪星"
+        ]
+      ],
+      "off": [
+        "a2",
+        "c2"
+      ],
+      "old_errors": 0,
+      "parent": 1,
+      "pre": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "read": {
+        "浪": "金"
+      },
+      "repair": false,
+      "seed": 8059,
+      "slot": 11,
+      "stage": 1,
+      "start": [
+        "浪"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 5,
+        "直": 12,
+        "补": 1,
+        "错": 54
+      },
+      "active": false,
+      "arm": "I",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "first": [
+        3,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 3,
+      "items": "直直补",
+      "measured": [],
+      "off": [],
+      "old_errors": 0,
+      "parent": 1,
+      "pre": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "read": {
+        "星": "紫",
+        "浪": "金",
+        "竹": "绯"
+      },
+      "repair": false,
+      "seed": 8059,
+      "slot": 12,
+      "stage": 1,
+      "start": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 18,
+        "错": 54
+      },
+      "active": false,
+      "arm": "D",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "浪"
+      ],
+      "first": [
+        5,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 3,
+      "items": "无无无",
+      "measured": [
+        [
+          4,
+          "竹浪羽"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 6,
+      "pre": [
+        "竹"
+      ],
+      "read": {
+        "竹": "紫",
+        "羽": "青"
+      },
+      "repair": false,
+      "seed": 4207,
+      "slot": 13,
+      "stage": 2,
+      "start": [
+        "竹"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 18,
+        "错": 54
+      },
+      "active": false,
+      "arm": "I",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [],
+      "first": [
+        6,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 3,
+      "items": "无无无",
+      "measured": [
+        [
+          4,
+          "竹浪羽"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 6,
+      "pre": [
+        "竹"
+      ],
+      "read": {
+        "竹": "紫",
+        "羽": "青"
+      },
+      "repair": false,
+      "seed": 4207,
+      "slot": 14,
+      "stage": 2,
+      "start": [
+        "竹"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 18,
+        "错": 54
+      },
+      "active": false,
+      "arm": "S",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "竹"
+      ],
+      "first": [
+        3,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 3,
+      "items": "无无无",
+      "measured": [],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 6,
+      "pre": [
+        "竹"
+      ],
+      "read": {
+        "竹": "紫",
+        "羽": "青"
+      },
+      "repair": false,
+      "seed": 4207,
+      "slot": 15,
+      "stage": 2,
+      "start": [
+        "竹"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 12,
+        "直": 6,
+        "错": 54
+      },
+      "active": false,
+      "arm": "I",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "浪"
+      ],
+      "first": [
+        5,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 3,
+      "items": "直无无",
+      "measured": [
+        [
+          4,
+          "竹浪羽"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 10,
+      "pre": [
+        "竹"
+      ],
+      "read": {
+        "竹": "绯",
+        "羽": "紫"
+      },
+      "repair": false,
+      "seed": 8059,
+      "slot": 16,
+      "stage": 2,
+      "start": [
+        "竹"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 12,
+        "直": 6,
+        "错": 54
+      },
+      "active": false,
+      "arm": "S",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "浪"
+      ],
+      "first": [
+        5,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 2,
+      "items": "直错无",
+      "measured": [
+        [
+          4,
+          "竹浪羽"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 10,
+      "pre": [
+        "竹"
+      ],
+      "read": {
+        "竹": "绯",
+        "羽": "紫"
+      },
+      "repair": false,
+      "seed": 8059,
+      "slot": 17,
+      "stage": 2,
+      "start": [
+        "竹"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 12,
+        "直": 6,
+        "错": 54
+      },
+      "active": false,
+      "arm": "D",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "浪"
+      ],
+      "first": [
+        5,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 3,
+      "items": "直无无",
+      "measured": [
+        [
+          4,
+          "竹浪羽"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 10,
+      "pre": [
+        "竹"
+      ],
+      "read": {
+        "竹": "绯",
+        "羽": "紫"
+      },
+      "repair": false,
+      "seed": 8059,
+      "slot": 18,
+      "stage": 2,
+      "start": [
+        "竹"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 6,
+        "直": 12,
+        "错": 54
+      },
+      "active": false,
+      "arm": "I",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "浪"
+      ],
+      "first": [
+        5,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 2,
+      "items": "直错无",
+      "measured": [
+        [
+          4,
+          "竹浪羽"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 7,
+      "pre": [
+        "竹"
+      ],
+      "read": {
+        "竹": "绯",
+        "羽": "青"
+      },
+      "repair": false,
+      "seed": 1731,
+      "slot": 19,
+      "stage": 2,
+      "start": [
+        "竹"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 6,
+        "直": 12,
+        "错": 54
+      },
+      "active": false,
+      "arm": "D",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "浪",
+        "竹"
+      ],
+      "first": [
+        6,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 2,
+      "items": "直错无",
+      "measured": [
+        [
+          5,
+          "羽浪星"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 7,
+      "pre": [
+        "竹"
+      ],
+      "read": {
+        "竹": "绯",
+        "羽": "青"
+      },
+      "repair": false,
+      "seed": 1731,
+      "slot": 20,
+      "stage": 2,
+      "start": [
+        "竹"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 6,
+        "直": 12,
+        "错": 54
+      },
+      "active": false,
+      "arm": "S",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "浪"
+      ],
+      "first": [
+        5,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 2,
+      "items": "直错无",
+      "measured": [
+        [
+          4,
+          "竹浪羽"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 7,
+      "pre": [
+        "竹"
+      ],
+      "read": {
+        "竹": "绯",
+        "羽": "青"
+      },
+      "repair": false,
+      "seed": 1731,
+      "slot": 21,
+      "stage": 2,
+      "start": [
+        "竹"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 12,
+        "直": 6,
+        "错": 54
+      },
+      "active": false,
+      "arm": "D",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "浪"
+      ],
+      "first": [
+        3,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 3,
+      "items": "无直无",
+      "measured": [],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 13,
+      "pre": [
+        "浪"
+      ],
+      "read": {
+        "浪": "绯"
+      },
+      "repair": false,
+      "seed": 4207,
+      "slot": 22,
+      "stage": 3,
+      "start": [
+        "浪"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 12,
+        "直": 6,
+        "错": 54
+      },
+      "active": false,
+      "arm": "S",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [],
+      "first": [
+        5,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 3,
+      "items": "无直无",
+      "measured": [
+        [
+          4,
+          "羽浪星"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 13,
+      "pre": [
+        "浪"
+      ],
+      "read": {
+        "浪": "绯"
+      },
+      "repair": false,
+      "seed": 4207,
+      "slot": 23,
+      "stage": 3,
+      "start": [
+        "浪"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 12,
+        "直": 6,
+        "错": 54
+      },
+      "active": false,
+      "arm": "I",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [],
+      "first": [
+        5,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 3,
+      "items": "无直无",
+      "measured": [
+        [
+          4,
+          "羽浪星"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 13,
+      "pre": [
+        "浪"
+      ],
+      "read": {
+        "浪": "绯"
+      },
+      "repair": false,
+      "seed": 4207,
+      "slot": 24,
+      "stage": 3,
+      "start": [
+        "浪"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 12,
+        "直": 6,
+        "错": 54
+      },
+      "active": false,
+      "arm": "S",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "星",
+        "浪",
+        "羽"
+      ],
+      "first": [
+        5,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 2,
+      "items": "无直错",
+      "measured": [
+        [
+          4,
+          "羽浪星星"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 18,
+      "pre": [
+        "浪"
+      ],
+      "read": {
+        "浪": "金"
+      },
+      "repair": false,
+      "seed": 8059,
+      "slot": 25,
+      "stage": 3,
+      "start": [
+        "浪"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 12,
+        "直": 6,
+        "错": 54
+      },
+      "active": false,
+      "arm": "I",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [],
+      "first": [
+        5,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 3,
+      "items": "无直无",
+      "measured": [
+        [
+          4,
+          "羽浪星"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 18,
+      "pre": [
+        "浪"
+      ],
+      "read": {
+        "浪": "金"
+      },
+      "repair": false,
+      "seed": 8059,
+      "slot": 26,
+      "stage": 3,
+      "start": [
+        "浪"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {},
+      "active": false,
+      "arm": "D",
+      "blank": true,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "星",
+        "浪",
+        "羽"
+      ],
+      "first": [
+        5,
+        true
+      ],
+      "histogram": {
+        "0": 24
+      },
+      "hits": 0,
+      "items": "",
+      "measured": [
+        [
+          4,
+          "羽浪星星"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 18,
+      "pre": [
+        "浪"
+      ],
+      "read": {
+        "浪": "金"
+      },
+      "repair": false,
+      "seed": 8059,
+      "slot": 27,
+      "stage": 3,
+      "start": [
+        "浪"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 12,
+        "直": 6,
+        "错": 54
+      },
+      "active": false,
+      "arm": "I",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "星",
+        "浪",
+        "竹",
+        "羽"
+      ],
+      "first": [
+        4,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 3,
+      "items": "无直无",
+      "measured": [
+        [
+          3,
+          "羽浪星"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 20,
+      "pre": [
+        "浪",
+        "竹"
+      ],
+      "read": {
+        "浪": "金",
+        "竹": "绯"
+      },
+      "repair": false,
+      "seed": 1731,
+      "slot": 28,
+      "stage": 3,
+      "start": [
+        "浪",
+        "竹"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 18,
+        "错": 54
+      },
+      "active": true,
+      "arm": "D",
+      "blank": false,
+      "broken": true,
+      "cut": [
+        "e1"
+      ],
+      "end": [
+        "浪",
+        "竹"
+      ],
+      "first": [
+        4,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 3,
+      "items": "无无无",
+      "measured": [
+        [
+          3,
+          "羽浪星"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1",
+        "e1"
+      ],
+      "old_errors": 0,
+      "parent": 20,
+      "pre": [
+        "浪",
+        "竹"
+      ],
+      "read": {
+        "竹": "绯"
+      },
+      "repair": true,
+      "seed": 1731,
+      "slot": 29,
+      "stage": 3,
+      "start": [
+        "竹"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "直": 18,
+        "错": 54
+      },
+      "active": false,
+      "arm": "S",
+      "blank": false,
+      "broken": false,
+      "cut": [
+        "c2"
+      ],
+      "end": [
+        "星",
+        "浪",
+        "竹",
+        "羽"
+      ],
+      "first": [
+        3,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 3,
+      "items": "直直直",
+      "measured": [],
+      "off": [
+        "a1",
+        "b1",
+        "c2"
+      ],
+      "old_errors": 0,
+      "parent": 20,
+      "pre": [
+        "浪",
+        "竹"
+      ],
+      "read": {
+        "星": "青",
+        "浪": "金",
+        "竹": "绯",
+        "羽": "紫"
+      },
+      "repair": false,
+      "seed": 1731,
+      "slot": 30,
+      "stage": 3,
+      "start": [
+        "星",
+        "浪",
+        "竹",
+        "羽"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 12,
+        "直": 6,
+        "错": 54
+      },
+      "active": false,
+      "arm": "W",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [],
+      "first": [
+        3,
+        false
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 1,
+      "items": "错错无",
+      "measured": [
+        [
+          4,
+          "竹羽浪星"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1",
+        "e1"
+      ],
+      "old_errors": 2,
+      "parent": 29,
+      "pre": [
+        "浪",
+        "竹"
+      ],
+      "read": {
+        "浪": "金",
+        "竹": "绯"
+      },
+      "repair": false,
+      "seed": 1731,
+      "slot": 31,
+      "stage": 4,
+      "start": [
+        "浪"
+      ],
+      "tries": 2
+    },
+    {
+      "across24": {
+        "无": 12,
+        "直": 6,
+        "错": 54
+      },
+      "active": false,
+      "arm": "F",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [],
+      "first": [
+        6,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 3,
+      "items": "无直无",
+      "measured": [
+        [
+          3,
+          "竹羽浪星"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1",
+        "e1"
+      ],
+      "old_errors": 0,
+      "parent": 29,
+      "pre": [
+        "浪",
+        "竹"
+      ],
+      "read": {
+        "浪": "金",
+        "竹": "绯"
+      },
+      "repair": false,
+      "seed": 1731,
+      "slot": 32,
+      "stage": 4,
+      "start": [
+        "浪",
+        "竹"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {},
+      "active": false,
+      "arm": "Z",
+      "blank": true,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "first": [
+        7,
+        true
+      ],
+      "histogram": {
+        "0": 24
+      },
+      "hits": 0,
+      "items": "",
+      "measured": [
+        [
+          6,
+          "竹浪星"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1",
+        "e1"
+      ],
+      "old_errors": 0,
+      "parent": 29,
+      "pre": [
+        "浪",
+        "竹"
+      ],
+      "read": {},
+      "repair": false,
+      "seed": 1731,
+      "slot": 33,
+      "stage": 4,
+      "start": [],
+      "tries": 1
+    },
+    {
+      "across24": {},
+      "active": false,
+      "arm": "Z",
+      "blank": true,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "first": [
+        7,
+        true
+      ],
+      "histogram": {
+        "0": 24
+      },
+      "hits": 0,
+      "items": "",
+      "measured": [
+        [
+          6,
+          "竹浪星"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 22,
+      "pre": [
+        "浪"
+      ],
+      "read": {},
+      "repair": false,
+      "seed": 4207,
+      "slot": 34,
+      "stage": 4,
+      "start": [],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 12,
+        "直": 6,
+        "错": 54
+      },
+      "active": false,
+      "arm": "W",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "浪",
+        "竹",
+        "羽"
+      ],
+      "first": [
+        5,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 1,
+      "items": "错错无",
+      "measured": [
+        [
+          4,
+          "竹浪羽"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 2,
+      "parent": 22,
+      "pre": [
+        "浪"
+      ],
+      "read": {
+        "浪": "绯"
+      },
+      "repair": false,
+      "seed": 4207,
+      "slot": 35,
+      "stage": 4,
+      "start": [],
+      "tries": 1
+    },
+    {
+      "across24": {},
+      "active": false,
+      "arm": "F",
+      "blank": true,
+      "broken": false,
+      "cut": [],
+      "end": [],
+      "first": [
+        5,
+        true
+      ],
+      "histogram": {
+        "0": 24
+      },
+      "hits": 0,
+      "items": "",
+      "measured": [
+        [
+          4,
+          "浪竹羽"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 22,
+      "pre": [
+        "浪"
+      ],
+      "read": {
+        "浪": "绯"
+      },
+      "repair": false,
+      "seed": 4207,
+      "slot": 36,
+      "stage": 4,
+      "start": [
+        "浪"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 5,
+        "直": 12,
+        "补": 1,
+        "错": 54
+      },
+      "active": false,
+      "arm": "W",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [],
+      "first": [
+        6,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 1,
+      "items": "错错直",
+      "measured": [
+        [
+          3,
+          "浪羽星"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 2,
+      "parent": 27,
+      "pre": [
+        "星",
+        "浪",
+        "羽"
+      ],
+      "read": {
+        "星": "紫",
+        "浪": "金",
+        "羽": "青"
+      },
+      "repair": false,
+      "seed": 8059,
+      "slot": 37,
+      "stage": 4,
+      "start": [
+        "星",
+        "浪"
+      ],
+      "tries": 1
+    },
+    {
+      "across24": {},
+      "active": false,
+      "arm": "Z",
+      "blank": true,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "星",
+        "浪",
+        "竹"
+      ],
+      "first": [
+        7,
+        true
+      ],
+      "histogram": {
+        "0": 24
+      },
+      "hits": 0,
+      "items": "",
+      "measured": [
+        [
+          6,
+          "竹浪星"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 27,
+      "pre": [
+        "星",
+        "浪",
+        "羽"
+      ],
+      "read": {},
+      "repair": false,
+      "seed": 8059,
+      "slot": 38,
+      "stage": 4,
+      "start": [],
+      "tries": 1
+    },
+    {
+      "across24": {
+        "无": 5,
+        "直": 12,
+        "补": 1,
+        "错": 54
+      },
+      "active": false,
+      "arm": "F",
+      "blank": false,
+      "broken": false,
+      "cut": [],
+      "end": [
+        "星"
+      ],
+      "first": [
+        6,
+        true
+      ],
+      "histogram": {
+        "0": 11,
+        "1": 9,
+        "2": 3,
+        "3": 1
+      },
+      "hits": 3,
+      "items": "直补直",
+      "measured": [
+        [
+          3,
+          "浪羽星"
+        ]
+      ],
+      "off": [
+        "a1",
+        "b1"
+      ],
+      "old_errors": 0,
+      "parent": 27,
+      "pre": [
+        "星",
+        "浪",
+        "羽"
+      ],
+      "read": {
+        "星": "紫",
+        "浪": "金",
+        "羽": "青"
+      },
+      "repair": false,
+      "seed": 8059,
+      "slot": 39,
+      "stage": 4,
+      "start": [
+        "星",
+        "浪",
+        "羽"
+      ],
+      "tries": 1
+    }
+  ]
+}
