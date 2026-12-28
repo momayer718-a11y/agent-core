@@ -12,7 +12,7 @@ def edges(h, w):
             yield i, i+w
 
 
-def trace(h, w, cuts, steps, port=0):
+def trace(h, w, cuts, steps, port=0, hole=None):
     links = list(set(edges(h,w)) - set(cuts))
     heat = [0]*(h*w)
     heat[port] = 1
@@ -23,6 +23,8 @@ def trace(h, w, cuts, steps, port=0):
             diff = heat[i]-heat[j]
             nxt[i] -= diff
             nxt[j] += diff
+        if hole is not None:
+            nxt[hole] -= heat[hole]
         heat = nxt
         out.append(heat[port])
     return tuple(out)
