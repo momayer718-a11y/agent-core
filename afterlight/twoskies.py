@@ -15,6 +15,27 @@ def reading(r,other):
                 trials=[dict(word=a['expr'],**compare(a)) for a in r['tests']])
 
 
+def intersection(a,b):
+    def lookup(read):
+        by={}
+        for t in read['trials']:
+            rec=by.setdefault(t['t'],dict(words=[],score=t['score']))
+            require(rec['score']==t['score'],'unstable measurement')
+            rec['words'].append(t['word'])
+        return by
+    x,y=lookup(a),lookup(b)
+    out=[]
+    for t in sorted(x.keys()|y.keys()):
+        q=x.get(t)
+        z=y.get(t)
+        matched=bool(q and z)
+        real=matched and q['score']!=z['score']
+        observed=any(m['t']==t and m['different'] for r in (a,b) for m in r['trials'])
+        require(not matched or observed==real,'different from actual response')
+        out.append(dict(t=t,first=q,second=z,shared=matched,real_gap=real,any_gap=observed))
+    return out
+
+
 def screen(x,y):
     a,b=x['case'],y['case']
     require(all(a[k]==b[k] for k in ('model','gen','seed')) and
@@ -41,7 +62,7 @@ def screen(x,y):
     trial_count=sum(len(r['trials']) for r in data)
     found=sum(z['different'] for r in data for z in r['trials'])
     end=u['t'] is not None and u['t']==v['t'] and u['score']==v['score']
-    return dict(pair=a['task']+b['task'],inputs=e,detail=data,same_screen=same,
+    return dict(pair=a['task']+b['task'],inputs=e,detail=data,sites=intersection(i,j),same_screen=same,
                 unequal=e[0]!=e[1],same_stop=end,same_word=i['word']==j['word'] and end,
                 same_record=bool(same and end and public(i)==public(j)),
                 tested=trial_count,detected=found,distinct_addresses=len(diff),example=witness)
@@ -156,6 +177,34 @@ def render():
             cols=[str(r['b'])+' '+r['pair'],str(u),joined(q['inputs']),a['word'],str(a['t']),
                   joined(a['scores']),str(q['detected'])]
             lines.append('| '+' | '.join(cols)+' |')
+    lines+=['','## 哪些差别两边都实测过','',
+        '[59 号出现以后](../fieldnotes/484-two-readings.md)再检查所有 36 对的两代，共 72 个配对。'
+        '按每对每代每处地址只数一次，重复预演同处不再加。若两边都预演过，就分别取实际产量。'
+        '若只有一侧预演过，就重算另一侧的同一位置。只看预演，终局不补入。','',
+        '| 范围 | 配对数 | 至少一侧试过的位置 | 两侧都试过 | 两侧实测且不同 | 单侧试过、重算才知不同 |',
+        '|---|---:|---:|---:|---:|---:|']
+    parts=[(r,k,r[k]) for r in d['rows'] for k in ('mid','final')]
+    for label,subset in [('两代合计',parts),('两代中各自同屏的配对',[q for q in parts
+            if q[2]['same_screen'] and q[2]['unequal']]),('连续同屏的两代',[q for q in parts if q[0]['through']])]:
+        sites=[v for _,_,z in subset for v in z['sites']]
+        stats=[len(subset),len(sites),sum(v['shared'] for v in sites),sum(v['real_gap'] for v in sites),
+               sum(v['any_gap'] and not v['shared'] for v in sites)]
+        lines.append('| '+label+' | '+' | '.join(map(str,stats))+' |')
+    lines+=['','只列两边确实分别预演过、产量不同的全部位置。第二列为同屏且不同条件。','',
+            '| 两人最终落点 | 同屏 | 共测地址 | 左边实际动作与产量 | 右边实际动作与产量 |',
+            '|---|---|---:|---|---|']
+    def spells(q):
+        return '、'.join(q['words'])+' 得 '+str(q['score'])
+    count=0
+    for r,k,z in parts:
+        for v in z['sites']:
+            if v['real_gap']:
+                count+=1
+                kl=' 与 '.join(link(i) for i in z['detail'])
+                cols=[kl,mark(z['same_screen'] and z['unequal']),str(v['t']),spells(v['first']),spells(v['second'])]
+                lines.append('| '+' | '.join(cols)+' |')
+    if not count:
+        lines.append('| 无 | — | — | — | — |')
     lines+=['','已送达的环境差别和当事人有没有读出它，是两件事。'
          '这里保留的可能只是编号之间的区别。不能从位置重复或可测量的差别推出记忆在主动寻找载体。']
     return {'twoskies.json':dump(d)+'\n','TWOSKIES.md':'\n'.join(lines)+'\n'}

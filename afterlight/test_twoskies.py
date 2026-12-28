@@ -48,3 +48,17 @@ class Skies(unittest.TestCase):
         self.assertEqual(t.classify([3,6],[6,6]),'合流')
         self.assertEqual(t.classify([3,6],[4,5]),'两侧都改')
         self.assertEqual(t.classify([3,6],[1,6]),'一侧保留')
+
+    def test_real_trials_need_both_sides(self):
+        a=dict(trials=[dict(t=3,score=1,word='aaa',different=True),
+                       dict(t=3,score=1,word='aab',different=True),
+                       dict(t=4,score=2,word='i',different=True)])
+        b=dict(trials=[dict(t=3,score=2,word='u',different=True)])
+        pair,solo=t.intersection(a,b)
+        self.assertEqual(pair['first']['words'],['aaa','aab'])
+        self.assertTrue(pair['real_gap'])
+        self.assertTrue(solo['any_gap'])
+        self.assertFalse(solo['real_gap'])
+        self.assertIsNone(solo['second'])
+        b['trials'][0]['score']=1
+        self.assertRaises(ValueError,t.intersection,a,b)
