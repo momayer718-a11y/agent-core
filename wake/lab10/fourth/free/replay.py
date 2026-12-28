@@ -9,7 +9,7 @@ from contrasts import counterparts,verdict,totals
 from cheapest import compare
 from all_min import tabulate
 from physical import physical,ambiguity
-from audit_free import assess
+from audit_free import assess,check_breaks
 from reprice import reprice
 from break_pairs import broken
 
@@ -44,6 +44,7 @@ def tables():
     outputs['reprice']=list(reprice(openings,rows,states,seats))
     outputs['breaks']=list(broken(openings,states,rows))
     results=verdict(groups)
+    require(check_breaks()==64,'independent repair bounds')
     checked,minimum=assess()
     first,second,third=results.values()
     require((first['joint'],second['X'],second['Z'],third['R_minus_L'],

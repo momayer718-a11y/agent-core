@@ -82,6 +82,7 @@ def files():
         ('tests.jsonl','drop','changed tests'),
         ('frozen.jsonl','drop','changed frozen'),
         ('reprice.jsonl','drop','changed reprice'),
+        ('breaks.jsonl','drop','support count'),
         ('ambiguity.jsonl','drop','changed ambiguity'),
         ('summary.json',('"returned": 48','"returned": 49'),'changed summary')]
     with TemporaryDirectory() as temp:

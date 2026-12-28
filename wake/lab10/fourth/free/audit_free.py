@@ -112,6 +112,40 @@ def assess():
     return (joint,x,z,full['R']-full['L'],full['Z']-full['B']),mins
 
 
+def check_breaks():
+    # Exhaust all endpoints reachable in zero or one move. A legal two-move
+    # witness then suffices to certify the minimum in the remaining cases.
+    states=read('states.jsonl')
+    checks=read('breaks.jsonl')
+    check(len(checks)==len({(t['slot'],t['site']) for t in checks})==32,'support count')
+    checked=0
+    for t in checks:
+        r=states[t['slot']-1]
+        p={k:'x' if v==t['site'] else v for k,v in r['world']['pos'].items()}
+        check(sum(loc==t['site'] for loc in r['world']['pos'].values())==2,'removed count')
+        free=[v for v in RING if v not in r['world']['closed']+t['site']]
+        m=dict(zip('ABCD',Random(r['seed']).sample([2,4,7,11],4)))
+        check(len(geometry(r['g'],p,m,True)[0])==t['left']==1,'surviving support')
+        for label in ('original','alternative'):
+            result=t[label]
+            k,j=result['pair']
+            check(m[k]+SIZES[j]==t['target'],'product identity')
+            def together(q):
+                return q[k]==q[j]!='x'
+            check(not together(p),'free alternative')
+            one=any(together(p|{tool:dest}) for tool in p for dest in free
+                    if list(p.values()).count(dest)<2)
+            check(result['minimum']==(1 if one else 2),'one-move search')
+            move=result['move']
+            target=p|dict(zip(move[::2],move[1::2],strict=True))
+            check(together(target) and len(move)==2*result['minimum'],'witness')
+            check(all(v=='x' or (v in free and n<=2) for v,n in Counter(target.values()).items()),
+                  'witness occupancy')
+            checked+=1
+    return checked
+
+
 if __name__=='__main__':
     result,mins=assess()
     print('K+R, X, Z, R-L, Z-B',result,'cost floors',dict(Counter(mins)))
+    print('repair checks',check_breaks())
