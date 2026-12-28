@@ -10,3 +10,4 @@
 - 补充校准 `python3.14 -B -m unittest -v frontiers.inference.test_inference frontiers.context_os.test_context capability_discovery.test_registry`，分别 9/9、10/10、7/7 通过，无跳过、失败或错误。仅覆盖列出模块。
 - [只读影子演示](shadow.py) 在仓库根运行 `python3.14 -B -m wake.application.shadow`。甲用 Store 生成单条合成记录后退出，乙用只读 SQLite 和正则计数。6 个独立库，完整例 agree，缺源 missing，同词数换文 binding，撤权 denied，未知 hold，错误输出 99 review。6/6 数据库字节未变。权限位由装置提供，乙依赖当前表结构和共用摘要函数，没有通用授权或互操作保证。
 - [复放](environment.py) `python3.14 -B -m wake.application.environment`。1 个 288 条的合成面板重建两次相同，机械最优 288/288。每次只改首个二阶段位置，删记录、改场值、改交接、改得分均拒绝。仅换动作日志，`verify.audit` 接受，`world.derive` 重算与记录不等。5 个扰动拦下 4 个。该反例只针对独立调用 audit，不能外推完整复算链。
+- [检查器](check.py) 已按[逐项期望](expected.json)复算 5/5 组，包括日志与派生记录不一致和自报 99 的反例。根目录执行 `python3.14 -B -m wake.application.check`。复现成功仅表示观察一致。
