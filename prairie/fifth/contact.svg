@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="572" viewBox="0 0 900 572" role="img" aria-labelledby="head desc">
+<title id="head">一辆车领先一格，其余六辆逐列进入</title>
+<desc id="desc">第 0 列一开始有车，其他列从第 2 轮到第 7 轮按列依次进入。翻灯当轮不能进车。</desc>
+<rect width="900" height="572" rx="16" fill="#f6f5ed"/>
+<g font-family="system-ui, sans-serif" fill="#142f31">
+<text x="36" y="44" font-size="27" font-weight="700" fill="#142f31" text-anchor="start">一辆车领先一格，后面的车逐列进入</text>
+<text x="862" y="42" font-size="15" font-weight="500" fill="#366467" text-anchor="end">七列车　/　共地回放</text>
+<text x="36" y="78" font-size="16" font-weight="500" fill="#142f31" text-anchor="start">同列的车只能向南走。每轮先翻灯，再动车。</text>
+<rect x="494" y="65" width="18" height="14" fill="#efc596" rx="3"/>
+<text x="521" y="78" font-size="14" font-weight="500" fill="#142f31" text-anchor="start">翻灯占地</text>
+<rect x="632" y="65" width="18" height="14" fill="#096c61" rx="3"/>
+<text x="659" y="78" font-size="14" font-weight="500" fill="#142f31" text-anchor="start">首次进场</text>
+<rect x="767" y="65" width="18" height="14" fill="#dce5df" rx="3"/>
+<text x="794" y="78" font-size="14" font-weight="500" fill="#142f31" text-anchor="start">其余</text>
+<text x="70" y="121" font-size="15" font-weight="500" fill="#142f31" text-anchor="middle">轮次</text>
+<text x="769" y="121" font-size="15" font-weight="500" fill="#142f31" text-anchor="middle">这一轮</text>
+<text x="171" y="121" font-size="15" font-weight="500" fill="#142f31" text-anchor="middle">列 0</text>
+<text x="244" y="121" font-size="15" font-weight="500" fill="#142f31" text-anchor="middle">列 1</text>
+<text x="317" y="121" font-size="15" font-weight="500" fill="#142f31" text-anchor="middle">列 2</text>
+<text x="390" y="121" font-size="15" font-weight="500" fill="#142f31" text-anchor="middle">列 3</text>
+<text x="463" y="121" font-size="15" font-weight="500" fill="#142f31" text-anchor="middle">列 4</text>
+<text x="536" y="121" font-size="15" font-weight="500" fill="#142f31" text-anchor="middle">列 5</text>
+<text x="609" y="121" font-size="15" font-weight="500" fill="#142f31" text-anchor="middle">列 6</text>
+<text x="70" y="157" font-size="18" font-weight="600" fill="#142f31" text-anchor="middle">起点</text>
+<rect x="138" y="132" width="66" height="40" fill="#096c61" rx="7"/>
+<text x="171" y="158" font-size="17" font-weight="640" fill="#ffffff" text-anchor="middle">进</text>
+<rect x="211" y="132" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="244" y="158" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<rect x="284" y="132" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="317" y="158" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<rect x="357" y="132" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="390" y="158" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<rect x="430" y="132" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="463" y="158" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<rect x="503" y="132" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="536" y="158" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<rect x="576" y="132" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="609" y="158" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<text x="769" y="157" font-size="16" font-weight="500" fill="#374949" text-anchor="middle">0 列已有车</text>
+<text x="70" y="205" font-size="18" font-weight="600" fill="#142f31" text-anchor="middle">1</text>
+<rect x="138" y="180" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="171" y="206" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<rect x="211" y="180" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="244" y="206" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">亮</text>
+<rect x="284" y="180" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="317" y="206" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">亮</text>
+<rect x="357" y="180" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="390" y="206" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">亮</text>
+<rect x="430" y="180" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="463" y="206" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">亮</text>
+<rect x="503" y="180" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="536" y="206" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">亮</text>
+<rect x="576" y="180" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="609" y="206" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">亮</text>
+<text x="769" y="205" font-size="16" font-weight="500" fill="#374949" text-anchor="middle">其余六列都被挡住</text>
+<text x="70" y="253" font-size="18" font-weight="600" fill="#142f31" text-anchor="middle">2</text>
+<rect x="138" y="228" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="171" y="254" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<rect x="211" y="228" width="66" height="40" fill="#096c61" rx="7"/>
+<text x="244" y="254" font-size="17" font-weight="640" fill="#ffffff" text-anchor="middle">进</text>
+<rect x="284" y="228" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="317" y="254" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">暗</text>
+<rect x="357" y="228" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="390" y="254" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">暗</text>
+<rect x="430" y="228" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="463" y="254" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">暗</text>
+<rect x="503" y="228" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="536" y="254" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">暗</text>
+<rect x="576" y="228" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="609" y="254" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">暗</text>
+<text x="769" y="253" font-size="16" font-weight="500" fill="#096c61" text-anchor="middle">1 列进入</text>
+<text x="70" y="301" font-size="18" font-weight="600" fill="#142f31" text-anchor="middle">3</text>
+<rect x="138" y="276" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="171" y="302" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<rect x="211" y="276" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="244" y="302" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">亮</text>
+<rect x="284" y="276" width="66" height="40" fill="#096c61" rx="7"/>
+<text x="317" y="302" font-size="17" font-weight="640" fill="#ffffff" text-anchor="middle">进</text>
+<rect x="357" y="276" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="390" y="302" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">亮</text>
+<rect x="430" y="276" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="463" y="302" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">亮</text>
+<rect x="503" y="276" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="536" y="302" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">亮</text>
+<rect x="576" y="276" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="609" y="302" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">亮</text>
+<text x="769" y="301" font-size="16" font-weight="500" fill="#096c61" text-anchor="middle">2 列进入</text>
+<text x="70" y="349" font-size="18" font-weight="600" fill="#142f31" text-anchor="middle">4</text>
+<rect x="138" y="324" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="171" y="350" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<rect x="211" y="324" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="244" y="350" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">亮</text>
+<rect x="284" y="324" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="317" y="350" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<rect x="357" y="324" width="66" height="40" fill="#096c61" rx="7"/>
+<text x="390" y="350" font-size="17" font-weight="640" fill="#ffffff" text-anchor="middle">进</text>
+<rect x="430" y="324" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="463" y="350" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">暗</text>
+<rect x="503" y="324" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="536" y="350" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">暗</text>
+<rect x="576" y="324" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="609" y="350" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">暗</text>
+<text x="769" y="349" font-size="16" font-weight="500" fill="#096c61" text-anchor="middle">3 列进入</text>
+<text x="70" y="397" font-size="18" font-weight="600" fill="#142f31" text-anchor="middle">5</text>
+<rect x="138" y="372" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="171" y="398" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<rect x="211" y="372" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="244" y="398" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">亮</text>
+<rect x="284" y="372" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="317" y="398" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<rect x="357" y="372" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="390" y="398" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">亮</text>
+<rect x="430" y="372" width="66" height="40" fill="#096c61" rx="7"/>
+<text x="463" y="398" font-size="17" font-weight="640" fill="#ffffff" text-anchor="middle">进</text>
+<rect x="503" y="372" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="536" y="398" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">亮</text>
+<rect x="576" y="372" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="609" y="398" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">亮</text>
+<text x="769" y="397" font-size="16" font-weight="500" fill="#096c61" text-anchor="middle">4 列进入</text>
+<text x="70" y="445" font-size="18" font-weight="600" fill="#142f31" text-anchor="middle">6</text>
+<rect x="138" y="420" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="171" y="446" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<rect x="211" y="420" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="244" y="446" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">亮</text>
+<rect x="284" y="420" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="317" y="446" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<rect x="357" y="420" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="390" y="446" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">亮</text>
+<rect x="430" y="420" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="463" y="446" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<rect x="503" y="420" width="66" height="40" fill="#096c61" rx="7"/>
+<text x="536" y="446" font-size="17" font-weight="640" fill="#ffffff" text-anchor="middle">进</text>
+<rect x="576" y="420" width="66" height="40" fill="#efc596" rx="7"/>
+<text x="609" y="446" font-size="17" font-weight="450" fill="#48331e" text-anchor="middle">暗</text>
+<text x="769" y="445" font-size="16" font-weight="500" fill="#096c61" text-anchor="middle">5 列进入，灯停稳</text>
+<text x="70" y="493" font-size="18" font-weight="600" fill="#142f31" text-anchor="middle">7</text>
+<rect x="138" y="468" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="171" y="494" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<rect x="211" y="468" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="244" y="494" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">亮</text>
+<rect x="284" y="468" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="317" y="494" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<rect x="357" y="468" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="390" y="494" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">亮</text>
+<rect x="430" y="468" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="463" y="494" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">暗</text>
+<rect x="503" y="468" width="66" height="40" fill="#dce5df" rx="7"/>
+<text x="536" y="494" font-size="17" font-weight="450" fill="#445c5c" text-anchor="middle">亮</text>
+<rect x="576" y="468" width="66" height="40" fill="#096c61" rx="7"/>
+<text x="609" y="494" font-size="17" font-weight="640" fill="#ffffff" text-anchor="middle">进</text>
+<text x="769" y="493" font-size="16" font-weight="500" fill="#096c61" text-anchor="middle">6 列进入，0 列绕回</text>
+<text x="36" y="548" font-size="15" font-weight="500" fill="#435b5b" text-anchor="start">格内标出灯色，首次进场时改标“进”。开放一列只代表能进，是否有车另计。</text>
+</g></svg>
