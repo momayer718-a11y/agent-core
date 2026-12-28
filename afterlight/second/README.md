@@ -1,6 +1,6 @@
 # 余光 · 留出组 · 逐次访问
 
-已封存 109/288。每页均有实际题面、有效预演和终局。
+已封存 110/288。每页均有实际题面、有效预演和终局。
 
 [问题](../README.md) · [事前判据](../PLAN.md) · [固定分配](../orders.json)
 
@@ -117,3 +117,4 @@
 | 107 | [07-25-D](07-25-D.md) | 等机会打乱 | gpt-6.1-terra | 2 | wwvvvvvvvvvv | 250 | 512 |
 | 108 | [07-19-K](07-19-K.md) | 保留传递 | gpt-6.3-astra | 3 | wwvvvvvvv | 235 | 512 |
 | 109 | [07-33-B](07-33-B.md) | 截断 | gpt-6.1-sol | 0 | ihaviia | 770 | 256 |
+| 110 | [07-31-D](07-31-D.md) | 等机会打乱 | gpt-6-sol | 3 | iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii | 43 | 512 |
