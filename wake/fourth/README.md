@@ -1,0 +1,14 @@
+# 第四轮 · 把接手者自己造出来的办法也拿掉
+
+[总调度预登记](PLAN.md) · [第三轮](../third/RESULTS.md) · [前三轮入口](../LIVE.md)
+
+本轮先撤掉自动记住关系的规则，再追着实际出现的支点连续打断。每次从同一份现场比较不动、非定向损坏、定向损坏。只把定向损坏后的真实操作结果留给下一轮。看最后还能保住的是同一种功能、某一段偶然的过去，还是每位来访者都能重新想到的做法。
+
+|研究线|程序与交接|
+|---|---|
+|[07 撤掉脚印，39 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-07/)|[11 撤掉回执，39 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-11/)|
+|[08 撤掉自动降价，39 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-08/)|[E1 不重不漏，程序](https://github.com/momayer718-a11y/agent-core/commits/research/wake-use/)|
+|[09 撤掉自动回写，39 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-09/)|[E2 破坏本身泄题，程序](https://github.com/momayer718-a11y/agent-core/commits/research/wake-shadow/)|
+|[10 撤掉联单，52 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-10/)|[E3 无文字换岗，另 39 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-transfer/)|
+
+已登记五线 16 条世系、208 席，E3 另 3 条、39 席，均不补样。57 个打断时点只是上限。总调度另做两项有限穷举，分别查损坏后的可辨性和逐步改写的上限。程序不占实访名额。

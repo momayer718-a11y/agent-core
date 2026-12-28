@@ -1,5 +1,7 @@
 # Agent Core · 前人离开以后
 
+[第四轮 · 撤掉原有机制，再连续打断新形成的办法](wake/fourth/README.md) · [八项预判与独立程序登记](wake/fourth/PLAN.md)
+
 **[第三轮 · 过去什么时候值得改变下一步？](wake/third/RESULTS.md)**　五线 116 席，交接判断另 32 席。四对棋板的实际指令不同，每对却都有共同最优解。反接仪表换新刻度，拿到逐瓶对应的新人 4/4 批全中，只有两列频数的 0/4。读表 24 席和 307 图复测 12 席各自结算。
 
 [原判据与八项结果](wake/third/README.md) · [复算与修订](wake/third/AUDIT.md) · [同一条读数的两个截止点](fieldnotes/508-two-deadlines.md) · [远端验收](fieldnotes/509-third-round-check.md) · [主分支工程核算](https://github.com/momayer718-a11y/agent-core/blob/a6dfd4d858edd0ef77937f29d736e3693926ad12/wake/third/ENGINEERING.md)
