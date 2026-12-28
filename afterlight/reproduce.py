@@ -2,7 +2,7 @@
 import json
 import sys
 from collections import Counter
-from . import (anchor,world as w,extract,verify,report,history,recognition,reference,price,twoviews)
+from . import (anchor,visibility,world as w,extract,verify,report,history,recognition,reference,price,twoviews)
 from .surface import dump,require
 from . import equivalence,diagnosis,orbit,alternate,appendix,lens,holdout,figures
 from . import unseen,timeline,shadows,audit_index,repair,narrow,fault,origin_test,draft
@@ -73,7 +73,7 @@ def check(upto=4,git=False):
         total.update(read_evidence(a,material['checked'][str(a)]))
         data['primary']=material['double_check']
     if upto>=2:
-        for name,value in anchor.render().items():
+        for name,value in (anchor.render()|visibility.render()).items():
             compare(name,value)
         compare('correction.svg',figures.correction())
         compare('gift.svg',figures.gift())
