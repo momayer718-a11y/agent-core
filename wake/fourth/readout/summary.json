@@ -1,9 +1,9 @@
 {
   "status": "partial",
   "planned": 24,
-  "sealed": 3,
-  "returned": 3,
-  "calls": 15,
+  "sealed": 6,
+  "returned": 6,
+  "calls": 29,
   "errors": 0,
   "scope": "四图各两份真实 B 终态，三种接手，原分母不变。",
   "finding": "分批核对，尚未判定。",
@@ -87,37 +87,37 @@
   },
   "arms": {
     "H": {
-      "n": 1,
+      "n": 3,
       "class_counts": {
-        "partner": 2
+        "partner": 6
       },
-      "hits": 2,
-      "probes": 3,
-      "good": 6,
-      "full": 1,
+      "hits": 10,
+      "probes": 9,
+      "good": 18,
+      "full": 3,
       "absent": 0,
       "rebuilt": 0,
       "rebuilt_used": 0,
       "made_before_test": 0,
       "changed_back": 0,
-      "stayed": 2
+      "stayed": 6
     },
     "D": {
-      "n": 1,
+      "n": 2,
       "class_counts": {
-        "partner": 1,
-        "elsewhere": 1
+        "partner": 2,
+        "elsewhere": 2
       },
-      "hits": 2,
-      "probes": 3,
-      "good": 6,
-      "full": 1,
-      "absent": 1,
-      "rebuilt": 1,
-      "rebuilt_used": 1,
+      "hits": 3,
+      "probes": 6,
+      "good": 12,
+      "full": 2,
+      "absent": 2,
+      "rebuilt": 2,
+      "rebuilt_used": 2,
       "made_before_test": 0,
       "changed_back": 0,
-      "stayed": 1
+      "stayed": 2
     },
     "Z": {
       "n": 1,
