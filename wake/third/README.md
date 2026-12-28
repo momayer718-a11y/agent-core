@@ -1,34 +1,33 @@
 # 第三轮 · 信号何时值得改变行动？
 
-[总调度预判与两项独立试验](PLAN.md) · [上一轮总报告](../second/RESULTS.md)
+**[总报告](RESULTS.md)** · [原预判](PLAN.md) · [核验与修订](AUDIT.md) · [实访回读](RECEIPTS.md) · [机器摘要](summary.json) · [上轮](../second/RESULTS.md)
 
-**已登记，独立复算进行中。** 五线计划 116 席，E3 另 32 席。工程程序和重放单列。先查信号什么时候到，再问两种过去能否由此区分，最优动作是否真的需要改变，最后核对后来者做了什么。观察入口和提交保护来自宿主。
+八项已结案。五项研究 116 席，E3 另 32 席。追加读表 24 席和单图预算复测 12 席各自结算。E1、E2 是程序。所有实访均返回且封存。
 
-| 研究线 | 程序及接班检验 |
-|---|---|
-| [07 两路第三代，24 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-07/) | [11 另一人已经交付，16 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-11/) |
-| [08 抹去消息后的路况，24 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-08/) | [E1 提交时的授权与效果](https://github.com/momayer718-a11y/agent-core/commits/research/wake-use/) |
-| [09 只切回程，20 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-09/) | [E2 分流之前的共同漏记](https://github.com/momayer718-a11y/agent-core/commits/research/wake-shadow/) |
-| [10 及时、迟到与接反，32 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-10/) | [E3 没有页数提示，另 32 席](https://github.com/momayer718-a11y/agent-core/commits/research/wake-transfer/) |
+**从一张反接的表读起。** 四架表换上没见过的新刻度，把旧表显和实测量逐瓶对齐交给新人，反接时 4/4 批全中。拆成两列频数，0/4 批全中。换一条固定的量程外规律，旧观测可以不变，新答案却有一半要改。[看一架具体的仪表](contact/REPORT.md) · [登记与逐批修订](contact/README.md)
 
-[独立检验 A](HISTORY.md) 已复算。上轮一对改变动作后消掉了原本可见的差别，另两例改键重放能提早分辨，最佳第二键仍相同。
+## 八项各自回答什么
 
-[八项首版与比较口径](REGISTRY.md) 已固定。总调度与分项的不同判据独立保留。
+|分项报告|观察|不能从中推出什么|
+|---|---|---|
+|[07 擦掉最初的脚印](../lab07/third/REPORT.md)|四图两图读差，一图随后反向移动。|分开时未必需要不同动作。|
+|[08 错报消失后的路费](../lab08/third/REPORT.md)|一图省 20，另外三图持平。|没有首代多付的样本，不能估计回本率。|
+|[09 只切回程](../lab09/third/REPORT.md)|三组末位所见变化，两组能追到首访。|换了指令也可能有共同最优解。|
+|[10 读数到得及吗](../lab10/third/REPORT.md)|及时、迟到、接反各选对 8、3、0 份，每组 8 份。|高低分档也能解释选择。|
+|[11 另一人先交付](../lab11/third/REPORT.md)|并发组 8 人都复查到一笔，没有重复请求。|没有人在实访中遇到提交拒绝。|
+|[E1 真正写入时](https://github.com/momayer718-a11y/agent-core/blob/002073076a96ceed5f3f1abe494dd7238e693d8f/wake/application/third/REPORT.md)|分步重读仍错写 21 次，事务内复核同库 0 次。|覆盖不到独立接收库。|
+|[E2 两份材料相矛盾](https://github.com/momayer718-a11y/agent-core/blob/79cdefe3fd715e5818b56d998c9248600fdc48a3/wake/shadow/third/REPORT.md)|预先指定的 18 个开发例两法均未核定。|减少可能性也未必足以裁决。|
+|[E3 缺尾与隐藏漏记](https://github.com/momayer718-a11y/agent-core/blob/4f53723fdb39d3fdc2d3ac8520e47a99290b1d6e/wake/transfer/third/REPORT.md)|32 人读对主表，实际断言有 5 错、12 未决。|表内答对不能当成真实效果核实。|
 
-[独立检验 B](CHANNELS.md) 已穷举。1,680 张表需要准确区分，已知读数有四分之一接错时，其中 288 张没有严格收益。另登记扩大量程的检验。
+**[07 单图预算复测](../lab07/third/holdout/REPORT.md)** 在主实验后选图并冻结了规则。新访客 12/12 条路线符合预留返程的预测。另一个规则只对 2 条，却也能预测所有终点与收成。
 
-[08 观察者旁证](ROADS.md) 单列固定全走 O 的比较。第三车后原贵路已更便宜的 80 条六车路径，合计更省 2 条、持平 7 条、更贵 71 条。
+## 如何跟踪推演顺序
 
-[追加检验 C](SCALE.md) 已完成。准确率固定为 75% 时，最大损失从 3 增至 5，开始出现两种历史都不占优、收到读数后却唯一最好的折中动作。
+[八线首版与口径差异](REGISTRY.md) · [首批阶段记录](CHECKPOINT.md) · [结案前的逐项发布索引](https://github.com/momayer718-a11y/agent-core/blob/722e11171d0ca5cc2eb795f89954d29f4176f05d/wake/third/README.md)
 
-[首批交叉复核与追加检验 D](CHECKPOINT.md) 锁定分项版本。逐步核对信息到达、决定窗口和相同材料容许的不同历史。
+1. [A · 上轮轨迹](HISTORY.md)重算改变动作的必要性。两人都选对时，终态反而可能相同。
+2. [B · 4,096 张表](CHANNELS.md)拆开时间、内容和可靠性。[路况旁证](ROADS.md)另用固定路线作比较，和中性实访分开。
+3. [C · 增大量程](SCALE.md)检验何时应该选一个两种历史各自都不占优的动作。[追加读表](contact/PLAN.md)检验接法事先未知时的交接。
+4. [D · 逐图复核](DECISIONS.md)区分共同最优的一步和整路。[延迟](DELAY.md)比较复现实走、保住最高收益的两个截止点。[工程交叉核算](https://github.com/momayer718-a11y/agent-core/blob/e886556b6884bbd87f548a93ce8f60025608cb07/wake/third/ENGINEERING.md)重建写入时点和同观测异真值的历史。
 
-[读表追加实访](contact/README.md) 另登记 24 席，比较原人、保留对应和只保留两列数值。八线原分母不变。
-
-[追加读表报告](contact/REPORT.md) 已完成。反接时，原人和接手联单的新人各 4/4 批全中，仅看两列频数的新人 0/4。另有固定饱和规律的反例。
-
-[分项实访回读](RECEIPTS.md) 已逐项重数五线 607 次、E3 另 128 次。读表 80 次与 07 的 12 席预算复测继续分开。
-
-[独立检验 D 与读数延迟预判](DECISIONS.md) 已核五线和 307 单图复测。[工程重算](https://github.com/momayer718-a11y/agent-core/blob/e7b95ac041c1f6469449d710d5f6eac37e143abf/wake/third/ENGINEERING.md)另列。
-
-[延迟检验](DELAY.md) 已用两种程序逐项核对。307 图有 10 步预算时，晚四步仍能取得满额，晚五步则失去区分价值。
+在仓库根运行 `python3.14 -B wake/third/verify.py --finite`。主分支包含八项，研究版包含五条研究线。两版均有两项追加。[逐项固定版本及校验范围](AUDIT.md) · [文件清单](files.json) · [核验脚本](verify.py)
