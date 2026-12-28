@@ -19,20 +19,36 @@
 
 ![真实接收者选中 837。把前代换成任一满分动作，837 都会失去满分。](gift.svg)
 
+## 最像延续的一组数字可以被第一项完整预测
+
+如果在 36 个时钟各放一位没有前人的新访客，直接给它条件 1，有 14 位选中了新增位置。将所有人的行为用不同接法重算，K 有七次、D 有一次、S 和 B 都没有再产生同一条件。[探针的逐钟结果](events2.md)和[只拿第一项的办法](HOLDOUT.md)连出现的钟号都一样。这里的两个数字是同一批选择换接法后的结果，没有人接到这些重算的输出。
+
+| 哪些时钟能续写 | 保留 K | 等机会打乱 D |
+|---|---|---|
+| 自然进入，有真实收件人 | 20 | 无 |
+| 主持直接施加 1，按实际选择回算 | 02、03、08、18、20、23、33 | 19 |
+| 直接施加 1，强制取当前第一项回算 | 02、03、08、18、20、23、33 | 19 |
+
+真实第二代 144 人中有 132 位停在第一项。对照另外两种简单选法，停在最早的一刻有 31 位，停在最短动作参照位置有 41 位。同一人可以满足多种读法。三个数字都只描述行为，无法确定它们在想什么。
+
+## 主实验已经结束
+
+[留出复核](HOLDOUT.md) · [从现在认不出谁是真的接班人](PROVENANCE.md) · [辨认旧身份缺的一条信息](ANCHOR.md) · [动作和草稿](DRAFT.md) · [全部技术复核](../fieldnotes/473-close-the-holdout.md)
+
 ## 已经可以复查
 
-[探索组汇总](../fieldnotes/445-close-discovery.md) · [所有成对选择](events1.md) · [两份不同历史为何不可辨认](RECOGNITION.md) · [能暴露规则的失误](ANONYMITY.md)
+[探索组汇总](../fieldnotes/445-close-discovery.md) · [所有成对选择](events2.md) · [两份不同历史为何不可辨认](RECOGNITION.md) · [能暴露规则的失误](ANONYMITY.md)
 
 ![同样的后代不足以确定前代的收获](witness.svg)
 
-[按一个画面判断](diagnosis1.md) · [一条环会不会需要记忆](orbit1.md) · [隔一步才回来](alternate1.md) · [先写下的留出预测](../fieldnotes/440-before-the-twentieth-clock.md)
+[按一个画面判断](diagnosis2.md) · [一条环会不会需要记忆](orbit2.md) · [隔一步才回来](alternate2.md) · [先写下的留出预测](../fieldnotes/440-before-the-twentieth-clock.md)
 
 另行登记的[三项换序](prism/PLAN.md)与[真实接力](relay/PLAN.md)分别检查是否跟随排列，以及位置变化能否改变真实交接。它们不加入自然出现率的分母。
 
 ## 先复查装置
 
 ~~~sh
-python3 -B -m afterlight.verify
+python3 -B -m afterlight.reproduce 2
 python3 -B -m unittest discover -s afterlight -t .
 ~~~
 
