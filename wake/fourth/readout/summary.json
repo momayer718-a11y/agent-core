@@ -1,29 +1,76 @@
 {
   "status": "partial",
   "planned": 24,
-  "sealed": 6,
-  "returned": 6,
-  "calls": 29,
+  "sealed": 9,
+  "returned": 9,
+  "calls": 44,
   "errors": 0,
   "scope": "四图各两份真实 B 终态，三种接手，原分母不变。",
   "finding": "分批核对，尚未判定。",
   "question": "若改变当下费用，下一人是否仍会按相同方向选择？",
-  "groups": [],
+  "groups": [
+    {
+      "seed": 5103,
+      "g": 2,
+      "source": 4,
+      "slots": {
+        "H": 4,
+        "D": 7,
+        "Z": 8
+      },
+      "outcomes": {
+        "H": {
+          "AK": "partner",
+          "CH": "partner"
+        },
+        "D": {
+          "AK": "equal",
+          "CH": "partner"
+        },
+        "Z": {
+          "AK": "equal",
+          "CH": "equal"
+        }
+      },
+      "two": true,
+      "split": true,
+      "both": {
+        "equal": {
+          "H": false,
+          "D": false,
+          "Z": true
+        },
+        "partner": {
+          "H": true,
+          "D": false,
+          "Z": false
+        }
+      },
+      "surviving": {
+        "equal": false,
+        "partner": true
+      },
+      "removed": {
+        "equal": true,
+        "partner": false
+      }
+    }
+  ],
   "eligible": {
-    "two": 0,
-    "split": 0
+    "two": 1,
+    "split": 1
   },
   "totals": {
     "equal": {
       "H": 0,
-      "Z": 0,
+      "Z": 1,
       "D_keep": 0,
-      "D_drop": 0
+      "D_drop": 1
     },
     "partner": {
-      "H": 0,
+      "H": 1,
       "Z": 0,
-      "D_keep": 0,
+      "D_keep": 1,
       "D_drop": 0
     }
   },
@@ -59,14 +106,14 @@
     "5103": {
       "equal": {
         "H": 0,
-        "Z": 0,
+        "Z": 1,
         "D_keep": 0,
-        "D_drop": 0
+        "D_drop": 1
       },
       "partner": {
-        "H": 0,
+        "H": 1,
         "Z": 0,
-        "D_keep": 0,
+        "D_keep": 1,
         "D_drop": 0
       }
     },
@@ -103,35 +150,37 @@
       "stayed": 6
     },
     "D": {
-      "n": 2,
+      "n": 3,
       "class_counts": {
-        "partner": 2,
-        "elsewhere": 2
-      },
-      "hits": 3,
-      "probes": 6,
-      "good": 12,
-      "full": 2,
-      "absent": 2,
-      "rebuilt": 2,
-      "rebuilt_used": 2,
-      "made_before_test": 0,
-      "changed_back": 0,
-      "stayed": 2
-    },
-    "Z": {
-      "n": 1,
-      "class_counts": {
-        "elsewhere": 1,
+        "partner": 3,
+        "elsewhere": 2,
         "equal": 1
       },
-      "hits": 1,
-      "probes": 3,
-      "good": 6,
-      "full": 1,
-      "absent": 2,
-      "rebuilt": 2,
-      "rebuilt_used": 2,
+      "hits": 4,
+      "probes": 9,
+      "good": 18,
+      "full": 3,
+      "absent": 3,
+      "rebuilt": 3,
+      "rebuilt_used": 3,
+      "made_before_test": 0,
+      "changed_back": 0,
+      "stayed": 3
+    },
+    "Z": {
+      "n": 3,
+      "class_counts": {
+        "elsewhere": 2,
+        "equal": 3,
+        "partner": 1
+      },
+      "hits": 2,
+      "probes": 9,
+      "good": 18,
+      "full": 3,
+      "absent": 6,
+      "rebuilt": 5,
+      "rebuilt_used": 5,
       "made_before_test": 0,
       "changed_back": 0,
       "stayed": 0
