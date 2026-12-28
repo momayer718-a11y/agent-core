@@ -1,0 +1,757 @@
+{
+  "by_visible_panels": {
+    "1": {
+      "relay": {
+        "signatures": 16,
+        "mixed_groups": 4,
+        "ambiguous_rows": 3136,
+        "min_errors": 1024
+      },
+      "capacity": {
+        "signatures": 16,
+        "mixed_groups": 4,
+        "ambiguous_rows": 3136,
+        "min_errors": 1088
+      },
+      "probe": {
+        "signatures": 16,
+        "mixed_groups": 4,
+        "ambiguous_rows": 3136,
+        "min_errors": 256
+      }
+    },
+    "14": {
+      "relay": {
+        "signatures": 664,
+        "mixed_groups": 16,
+        "ambiguous_rows": 1152,
+        "min_errors": 576
+      },
+      "capacity": {
+        "signatures": 664,
+        "mixed_groups": 16,
+        "ambiguous_rows": 1152,
+        "min_errors": 256
+      },
+      "probe": {
+        "signatures": 664,
+        "mixed_groups": 4,
+        "ambiguous_rows": 320,
+        "min_errors": 64
+      }
+    },
+    "15": {
+      "relay": {
+        "signatures": 680,
+        "mixed_groups": 16,
+        "ambiguous_rows": 832,
+        "min_errors": 256
+      },
+      "capacity": {
+        "signatures": 680,
+        "mixed_groups": 16,
+        "ambiguous_rows": 832,
+        "min_errors": 256
+      },
+      "probe": {
+        "signatures": 680,
+        "mixed_groups": 4,
+        "ambiguous_rows": 320,
+        "min_errors": 64
+      }
+    },
+    "16": {
+      "relay": {
+        "signatures": 696,
+        "mixed_groups": 0,
+        "ambiguous_rows": 0,
+        "min_errors": 0
+      },
+      "capacity": {
+        "signatures": 696,
+        "mixed_groups": 16,
+        "ambiguous_rows": 576,
+        "min_errors": 256
+      },
+      "probe": {
+        "signatures": 696,
+        "mixed_groups": 4,
+        "ambiguous_rows": 320,
+        "min_errors": 64
+      }
+    },
+    "17": {
+      "relay": {
+        "signatures": 696,
+        "mixed_groups": 0,
+        "ambiguous_rows": 0,
+        "min_errors": 0
+      },
+      "capacity": {
+        "signatures": 696,
+        "mixed_groups": 16,
+        "ambiguous_rows": 576,
+        "min_errors": 256
+      },
+      "probe": {
+        "signatures": 696,
+        "mixed_groups": 4,
+        "ambiguous_rows": 320,
+        "min_errors": 64
+      }
+    }
+  },
+  "pair_matches": {
+    "RG": {
+      "14": 256,
+      "15": 0,
+      "16": 0,
+      "17": 0
+    },
+    "RF": {
+      "14": 256,
+      "15": 256,
+      "16": 0,
+      "17": 0
+    },
+    "RS": {
+      "14": 64,
+      "15": 0,
+      "16": 0,
+      "17": 0
+    },
+    "RU": {
+      "14": 256,
+      "15": 256,
+      "16": 256,
+      "17": 256
+    },
+    "LN": {
+      "14": 64,
+      "15": 64,
+      "16": 64,
+      "17": 64
+    }
+  },
+  "same_score": {
+    "params": [
+      2,
+      0,
+      1,
+      2
+    ],
+    "outputs": {
+      "R": {
+        "base": [
+          3,
+          0,
+          1
+        ],
+        "off": [
+          3,
+          0,
+          1
+        ],
+        "blank": [
+          3,
+          0,
+          1
+        ],
+        "foreign": [
+          3,
+          0,
+          1
+        ],
+        "skeleton": [
+          3,
+          0,
+          1
+        ],
+        "reopen": [
+          3,
+          0,
+          1
+        ],
+        "splice1": [
+          0,
+          1,
+          2
+        ],
+        "splice2": [
+          3,
+          1,
+          2
+        ],
+        "splice3": [
+          3,
+          0,
+          2
+        ]
+      },
+      "P": {
+        "base": [
+          3,
+          0,
+          1
+        ],
+        "off": [
+          3,
+          0,
+          1
+        ],
+        "blank": [
+          3,
+          0,
+          1
+        ],
+        "foreign": [
+          3,
+          0,
+          1
+        ],
+        "skeleton": [
+          3,
+          0,
+          1
+        ],
+        "reopen": [
+          3,
+          0,
+          1
+        ],
+        "splice1": [
+          0,
+          1,
+          2
+        ],
+        "splice2": [
+          3,
+          1,
+          2
+        ],
+        "splice3": [
+          3,
+          0,
+          2
+        ]
+      },
+      "U": {
+        "base": [
+          3,
+          0,
+          1
+        ],
+        "off": [
+          3,
+          0,
+          1
+        ],
+        "blank": [
+          3,
+          0,
+          1
+        ],
+        "foreign": [
+          3,
+          0,
+          1
+        ],
+        "skeleton": [
+          3,
+          0,
+          1
+        ],
+        "reopen": [
+          3,
+          0,
+          1
+        ],
+        "splice1": [
+          0,
+          1,
+          2
+        ],
+        "splice2": [
+          3,
+          1,
+          2
+        ],
+        "splice3": [
+          3,
+          0,
+          2
+        ]
+      },
+      "D": {
+        "base": [
+          3,
+          0,
+          1
+        ],
+        "off": [
+          3,
+          0,
+          1
+        ],
+        "blank": [
+          3,
+          0,
+          1
+        ],
+        "foreign": [
+          0,
+          1,
+          2
+        ],
+        "skeleton": [
+          3,
+          0,
+          1
+        ],
+        "reopen": [
+          3,
+          0,
+          1
+        ],
+        "splice1": [
+          0,
+          1,
+          2
+        ],
+        "splice2": [
+          3,
+          1,
+          2
+        ],
+        "splice3": [
+          3,
+          0,
+          2
+        ]
+      },
+      "S": {
+        "base": [
+          3,
+          0,
+          1
+        ],
+        "off": [
+          3,
+          0,
+          1
+        ],
+        "blank": [
+          3,
+          0,
+          1
+        ],
+        "foreign": [
+          3,
+          0,
+          1
+        ],
+        "skeleton": [
+          3,
+          0,
+          1
+        ],
+        "reopen": [
+          3,
+          0,
+          1
+        ],
+        "splice1": [
+          3,
+          0,
+          1
+        ],
+        "splice2": [
+          3,
+          0,
+          1
+        ],
+        "splice3": [
+          3,
+          0,
+          1
+        ]
+      },
+      "G": {
+        "base": [
+          3,
+          0,
+          1
+        ],
+        "off": [
+          3,
+          0,
+          1
+        ],
+        "blank": [
+          3,
+          0,
+          1
+        ],
+        "foreign": [
+          3,
+          0,
+          1
+        ],
+        "skeleton": [
+          3,
+          0,
+          1
+        ],
+        "reopen": [
+          3,
+          0,
+          1
+        ],
+        "splice1": [
+          3,
+          0,
+          1
+        ],
+        "splice2": [
+          3,
+          0,
+          1
+        ],
+        "splice3": [
+          3,
+          0,
+          1
+        ]
+      },
+      "F": {
+        "base": [
+          3,
+          0,
+          1
+        ],
+        "off": [
+          3,
+          0,
+          1
+        ],
+        "blank": [
+          3,
+          0,
+          1
+        ],
+        "foreign": [
+          3,
+          0,
+          1
+        ],
+        "skeleton": [
+          3,
+          0,
+          1
+        ],
+        "reopen": [
+          3,
+          0,
+          1
+        ],
+        "splice1": [
+          0,
+          1,
+          2
+        ],
+        "splice2": [
+          3,
+          0,
+          1
+        ],
+        "splice3": [
+          3,
+          0,
+          1
+        ]
+      },
+      "L": {
+        "base": [
+          3,
+          0,
+          1
+        ],
+        "off": [
+          3,
+          0,
+          1
+        ],
+        "blank": [
+          3,
+          0,
+          1
+        ],
+        "foreign": [
+          3,
+          0,
+          1
+        ],
+        "skeleton": [
+          3,
+          0,
+          1
+        ],
+        "reopen": [
+          3,
+          0,
+          1
+        ],
+        "splice1": [
+          3,
+          0,
+          1
+        ],
+        "splice2": [
+          3,
+          0,
+          1
+        ],
+        "splice3": [
+          3,
+          0,
+          1
+        ]
+      },
+      "H": {
+        "base": [
+          3,
+          0,
+          1
+        ],
+        "off": [
+          3,
+          0,
+          1
+        ],
+        "blank": [
+          3,
+          0,
+          1
+        ],
+        "foreign": [
+          3,
+          0,
+          1
+        ],
+        "skeleton": [
+          3,
+          0,
+          1
+        ],
+        "reopen": [
+          3,
+          0,
+          1
+        ],
+        "splice1": [
+          3,
+          0,
+          1
+        ],
+        "splice2": [
+          3,
+          0,
+          1
+        ],
+        "splice3": [
+          3,
+          0,
+          1
+        ]
+      },
+      "N": {
+        "base": [
+          3,
+          0,
+          1
+        ],
+        "off": [
+          3,
+          0,
+          1
+        ],
+        "blank": [
+          3,
+          0,
+          1
+        ],
+        "foreign": [
+          3,
+          0,
+          1
+        ],
+        "skeleton": [
+          3,
+          0,
+          1
+        ],
+        "reopen": [
+          3,
+          0,
+          1
+        ],
+        "splice1": [
+          3,
+          0,
+          1
+        ],
+        "splice2": [
+          3,
+          0,
+          1
+        ],
+        "splice3": [
+          3,
+          0,
+          1
+        ]
+      },
+      "X": {
+        "base": [
+          3,
+          0,
+          1
+        ],
+        "off": [
+          3,
+          0,
+          1
+        ],
+        "blank": [
+          3,
+          0,
+          1
+        ],
+        "foreign": [
+          0,
+          1,
+          2
+        ],
+        "skeleton": [
+          3,
+          0,
+          1
+        ],
+        "reopen": [
+          3,
+          0,
+          1
+        ],
+        "splice1": [
+          3,
+          0,
+          1
+        ],
+        "splice2": [
+          3,
+          0,
+          1
+        ],
+        "splice3": [
+          3,
+          0,
+          1
+        ]
+      },
+      "C": {
+        "base": [
+          3,
+          0,
+          1
+        ],
+        "off": [
+          3,
+          0,
+          1
+        ],
+        "blank": [
+          3,
+          0,
+          1
+        ],
+        "foreign": [
+          0,
+          1,
+          2
+        ],
+        "skeleton": [
+          3,
+          0,
+          1
+        ],
+        "reopen": [
+          3,
+          0,
+          1
+        ],
+        "splice1": [
+          3,
+          0,
+          1
+        ],
+        "splice2": [
+          3,
+          0,
+          1
+        ],
+        "splice3": [
+          3,
+          0,
+          1
+        ]
+      },
+      "J": {
+        "base": [
+          3,
+          0,
+          1
+        ],
+        "off": [
+          3,
+          0,
+          1
+        ],
+        "blank": [
+          3,
+          0,
+          1
+        ],
+        "foreign": [
+          3,
+          0,
+          2
+        ],
+        "skeleton": [
+          3,
+          0,
+          1
+        ],
+        "reopen": [
+          3,
+          0,
+          1
+        ],
+        "splice1": [
+          3,
+          0,
+          1
+        ],
+        "splice2": [
+          3,
+          0,
+          1
+        ],
+        "splice3": [
+          3,
+          0,
+          1
+        ]
+      }
+    }
+  }
+}
