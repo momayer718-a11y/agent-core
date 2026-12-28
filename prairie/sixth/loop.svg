@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="638" viewBox="0 0 1250 638" role="img" aria-labelledby="title desc">
+<title id="title">一滴水与一次火花，失去它们的后果不同</title>
+<desc id="desc">每格为左中右三块砖。三行分别是原样、早少一滴、晚断一次发送。中砖原样在第48拍起火。早少一滴的中砖已经干了，只断火的中砖仍湿，在第50拍从上方接到火花。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1250" height="638" rx="0" fill="#fcfdfd"/>
+<text x="36" y="53" font-size="34" text-anchor="start" font-weight="600" fill="#132f3c">少一滴水与断一次火，何时分出差别？</text>
+<text x="37" y="92" font-size="21" text-anchor="start" font-weight="400" fill="#455e69">每组三块砖依次为  X  ·  Y  ·  Z，数字是剩余水量。只画相邻三块，其余砖照常运转。</text>
+<rect x="857" y="35" width="31" height="31" rx="5" fill="#c9e9f1"/>
+<text x="872.5" y="58" font-size="20" text-anchor="middle" font-weight="400" fill="#166b87">2</text>
+<text x="897" y="59" font-size="20" text-anchor="start" font-weight="400" fill="#166b87">湿</text>
+<rect x="980" y="35" width="31" height="31" rx="5" fill="#eaeef0"/>
+<text x="995.5" y="58" font-size="20" text-anchor="middle" font-weight="400" fill="#455e69">–</text>
+<text x="1020" y="59" font-size="20" text-anchor="start" font-weight="400" fill="#455e69">干</text>
+<rect x="1100" y="35" width="31" height="31" rx="5" fill="#ffdfc1"/>
+<text x="1115.5" y="58" font-size="20" text-anchor="middle" font-weight="400" fill="#aa3917">●</text>
+<text x="1140" y="59" font-size="20" text-anchor="start" font-weight="400" fill="#aa3917">起火</text>
+<rect x="32" y="117" width="1186" height="1" rx="0" fill="#c8d6db"/>
+<text x="278" y="157" font-size="20" text-anchor="middle" font-weight="600" fill="#132f3c">第 20 拍</text>
+<text x="278" y="186" font-size="18" text-anchor="middle" font-weight="400" fill="#455e69">移水</text>
+<text x="396" y="157" font-size="20" text-anchor="middle" font-weight="600" fill="#132f3c">第 21 拍</text>
+<text x="396" y="186" font-size="18" text-anchor="middle" font-weight="400" fill="#455e69">蒸发后</text>
+<text x="549" y="157" font-size="20" text-anchor="middle" font-weight="600" fill="#132f3c">第 47 拍</text>
+<text x="549" y="186" font-size="18" text-anchor="middle" font-weight="400" fill="#455e69">相撞</text>
+<text x="670" y="157" font-size="20" text-anchor="middle" font-weight="600" fill="#132f3c">第 48 拍</text>
+<text x="670" y="186" font-size="18" text-anchor="middle" font-weight="400" fill="#455e69">抵达 Y</text>
+<text x="791" y="157" font-size="20" text-anchor="middle" font-weight="600" fill="#132f3c">第 49 拍</text>
+<text x="791" y="186" font-size="18" text-anchor="middle" font-weight="400" fill="#455e69">看 Z</text>
+<text x="912" y="157" font-size="20" text-anchor="middle" font-weight="600" fill="#132f3c">第 50 拍</text>
+<text x="912" y="186" font-size="18" text-anchor="middle" font-weight="400" fill="#455e69">再看 Y</text>
+<text x="1033" y="157" font-size="20" text-anchor="middle" font-weight="600" fill="#132f3c">第 51 拍</text>
+<text x="1033" y="186" font-size="18" text-anchor="middle" font-weight="400" fill="#455e69">回到 X</text>
+<text x="1154" y="157" font-size="20" text-anchor="middle" font-weight="600" fill="#132f3c">第 52 拍</text>
+<text x="1154" y="186" font-size="18" text-anchor="middle" font-weight="400" fill="#455e69">继续</text>
+<text x="32" y="157" font-size="20" text-anchor="start" font-weight="600" fill="#132f3c">干预</text>
+<text x="472" y="156" font-size="27" text-anchor="middle" font-weight="400" fill="#455e69">…</text>
+<text x="35" y="241" font-size="23" text-anchor="start" font-weight="600" fill="#132f3c">原样</text>
+<text x="35" y="272" font-size="18" text-anchor="start" font-weight="400" fill="#455e69">两种传递都保留</text>
+<rect x="225" y="210" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="242" y="234" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">X</text>
+<text x="242" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">9</text>
+<rect x="261" y="210" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="278" y="234" font-size="15" text-anchor="middle" font-weight="600" fill="#166b87">Y</text>
+<text x="278" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">2</text>
+<rect x="297" y="210" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="314" y="234" font-size="15" text-anchor="middle" font-weight="400" fill="#455e69">Z</text>
+<text x="314" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="343" y="210" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="360" y="234" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">X</text>
+<text x="360" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">11</text>
+<rect x="379" y="210" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="396" y="234" font-size="15" text-anchor="middle" font-weight="600" fill="#166b87">Y</text>
+<text x="396" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">2</text>
+<rect x="415" y="210" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="432" y="234" font-size="15" text-anchor="middle" font-weight="400" fill="#455e69">Z</text>
+<text x="432" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="496" y="210" width="34" height="72" rx="5" fill="#ffdfc1"/>
+<text x="513" y="234" font-size="15" text-anchor="middle" font-weight="400" fill="#aa3917">X</text>
+<text x="513" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#aa3917">12</text>
+<circle cx="513" cy="273" r="3.8" fill="#aa3917"/>
+<rect x="532" y="210" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="549" y="234" font-size="15" text-anchor="middle" font-weight="600" fill="#166b87">Y</text>
+<text x="549" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">3</text>
+<rect x="568" y="210" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="585" y="234" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">Z</text>
+<text x="585" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">3</text>
+<rect x="617" y="210" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="634" y="234" font-size="15" text-anchor="middle" font-weight="400" fill="#455e69">X</text>
+<text x="634" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="653" y="210" width="34" height="72" rx="5" fill="#ffdfc1"/>
+<text x="670" y="234" font-size="15" text-anchor="middle" font-weight="600" fill="#aa3917">Y</text>
+<text x="670" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#aa3917">2</text>
+<circle cx="670" cy="273" r="3.8" fill="#aa3917"/>
+<rect x="689" y="210" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="706" y="234" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">Z</text>
+<text x="706" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">2</text>
+<rect x="738" y="210" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="755" y="234" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">X</text>
+<text x="755" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">6</text>
+<rect x="774" y="210" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="791" y="234" font-size="15" text-anchor="middle" font-weight="600" fill="#455e69">Y</text>
+<text x="791" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="810" y="210" width="34" height="72" rx="5" fill="#ffdfc1"/>
+<text x="827" y="234" font-size="15" text-anchor="middle" font-weight="400" fill="#aa3917">Z</text>
+<text x="827" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#aa3917">1</text>
+<circle cx="827" cy="273" r="3.8" fill="#aa3917"/>
+<rect x="859" y="210" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="876" y="234" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">X</text>
+<text x="876" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">5</text>
+<rect x="895" y="210" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="912" y="234" font-size="15" text-anchor="middle" font-weight="600" fill="#455e69">Y</text>
+<text x="912" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="931" y="210" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="948" y="234" font-size="15" text-anchor="middle" font-weight="400" fill="#455e69">Z</text>
+<text x="948" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="980" y="210" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="997" y="234" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">X</text>
+<text x="997" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">9</text>
+<rect x="1016" y="210" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="1033" y="234" font-size="15" text-anchor="middle" font-weight="600" fill="#455e69">Y</text>
+<text x="1033" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="1052" y="210" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="1069" y="234" font-size="15" text-anchor="middle" font-weight="400" fill="#455e69">Z</text>
+<text x="1069" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="1101" y="210" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="1118" y="234" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">X</text>
+<text x="1118" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">8</text>
+<rect x="1137" y="210" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="1154" y="234" font-size="15" text-anchor="middle" font-weight="600" fill="#455e69">Y</text>
+<text x="1154" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="1173" y="210" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="1190" y="234" font-size="15" text-anchor="middle" font-weight="400" fill="#455e69">Z</text>
+<text x="1190" y="262" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="24" y="301" width="1202" height="110" rx="6" fill="#f4f8f9"/>
+<text x="35" y="352" font-size="23" text-anchor="start" font-weight="600" fill="#132f3c">早扣一滴</text>
+<text x="35" y="383" font-size="18" text-anchor="start" font-weight="400" fill="#455e69">第 20 拍留在 X</text>
+<rect x="225" y="321" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="242" y="345" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">X</text>
+<text x="242" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">10</text>
+<rect x="261" y="321" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="278" y="345" font-size="15" text-anchor="middle" font-weight="600" fill="#166b87">Y</text>
+<text x="278" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">1</text>
+<rect x="297" y="321" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="314" y="345" font-size="15" text-anchor="middle" font-weight="400" fill="#455e69">Z</text>
+<text x="314" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="343" y="321" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="360" y="345" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">X</text>
+<text x="360" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">12</text>
+<rect x="379" y="321" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="396" y="345" font-size="15" text-anchor="middle" font-weight="600" fill="#455e69">Y</text>
+<text x="396" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="415" y="321" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="432" y="345" font-size="15" text-anchor="middle" font-weight="400" fill="#455e69">Z</text>
+<text x="432" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="496" y="321" width="34" height="72" rx="5" fill="#ffdfc1"/>
+<text x="513" y="345" font-size="15" text-anchor="middle" font-weight="400" fill="#aa3917">X</text>
+<text x="513" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#aa3917">12</text>
+<circle cx="513" cy="384" r="3.8" fill="#aa3917"/>
+<rect x="532" y="321" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="549" y="345" font-size="15" text-anchor="middle" font-weight="600" fill="#455e69">Y</text>
+<text x="549" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="568" y="321" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="585" y="345" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">Z</text>
+<text x="585" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">4</text>
+<rect x="617" y="321" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="634" y="345" font-size="15" text-anchor="middle" font-weight="400" fill="#455e69">X</text>
+<text x="634" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="653" y="321" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="670" y="345" font-size="15" text-anchor="middle" font-weight="600" fill="#455e69">Y</text>
+<text x="670" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="689" y="321" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="706" y="345" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">Z</text>
+<text x="706" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">3</text>
+<rect x="738" y="321" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="755" y="345" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">X</text>
+<text x="755" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">6</text>
+<rect x="774" y="321" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="791" y="345" font-size="15" text-anchor="middle" font-weight="600" fill="#455e69">Y</text>
+<text x="791" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="810" y="321" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="827" y="345" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">Z</text>
+<text x="827" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">2</text>
+<rect x="859" y="321" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="876" y="345" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">X</text>
+<text x="876" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">5</text>
+<rect x="895" y="321" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="912" y="345" font-size="15" text-anchor="middle" font-weight="600" fill="#455e69">Y</text>
+<text x="912" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="931" y="321" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="948" y="345" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">Z</text>
+<text x="948" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">1</text>
+<rect x="980" y="321" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="997" y="345" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">X</text>
+<text x="997" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">9</text>
+<rect x="1016" y="321" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="1033" y="345" font-size="15" text-anchor="middle" font-weight="600" fill="#455e69">Y</text>
+<text x="1033" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="1052" y="321" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="1069" y="345" font-size="15" text-anchor="middle" font-weight="400" fill="#455e69">Z</text>
+<text x="1069" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="1101" y="321" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="1118" y="345" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">X</text>
+<text x="1118" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">8</text>
+<rect x="1137" y="321" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="1154" y="345" font-size="15" text-anchor="middle" font-weight="600" fill="#455e69">Y</text>
+<text x="1154" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="1173" y="321" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="1190" y="345" font-size="15" text-anchor="middle" font-weight="400" fill="#455e69">Z</text>
+<text x="1190" y="373" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<text x="35" y="463" font-size="23" text-anchor="start" font-weight="600" fill="#132f3c">只断火花</text>
+<text x="35" y="494" font-size="18" text-anchor="start" font-weight="400" fill="#455e69">第 47 拍拦一次</text>
+<rect x="225" y="432" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="242" y="456" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">X</text>
+<text x="242" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">9</text>
+<rect x="261" y="432" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="278" y="456" font-size="15" text-anchor="middle" font-weight="600" fill="#166b87">Y</text>
+<text x="278" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">2</text>
+<rect x="297" y="432" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="314" y="456" font-size="15" text-anchor="middle" font-weight="400" fill="#455e69">Z</text>
+<text x="314" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="343" y="432" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="360" y="456" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">X</text>
+<text x="360" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">11</text>
+<rect x="379" y="432" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="396" y="456" font-size="15" text-anchor="middle" font-weight="600" fill="#166b87">Y</text>
+<text x="396" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">2</text>
+<rect x="415" y="432" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="432" y="456" font-size="15" text-anchor="middle" font-weight="400" fill="#455e69">Z</text>
+<text x="432" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="496" y="432" width="34" height="72" rx="5" fill="#ffdfc1"/>
+<text x="513" y="456" font-size="15" text-anchor="middle" font-weight="400" fill="#aa3917">X</text>
+<text x="513" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#aa3917">12</text>
+<circle cx="513" cy="495" r="3.8" fill="#aa3917"/>
+<rect x="532" y="432" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="549" y="456" font-size="15" text-anchor="middle" font-weight="600" fill="#166b87">Y</text>
+<text x="549" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">3</text>
+<rect x="568" y="432" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="585" y="456" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">Z</text>
+<text x="585" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">3</text>
+<rect x="617" y="432" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="634" y="456" font-size="15" text-anchor="middle" font-weight="400" fill="#455e69">X</text>
+<text x="634" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="653" y="432" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="670" y="456" font-size="15" text-anchor="middle" font-weight="600" fill="#166b87">Y</text>
+<text x="670" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">2</text>
+<rect x="689" y="432" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="706" y="456" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">Z</text>
+<text x="706" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">2</text>
+<rect x="738" y="432" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="755" y="456" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">X</text>
+<text x="755" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">5</text>
+<rect x="774" y="432" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="791" y="456" font-size="15" text-anchor="middle" font-weight="600" fill="#166b87">Y</text>
+<text x="791" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">2</text>
+<rect x="810" y="432" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="827" y="456" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">Z</text>
+<text x="827" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">1</text>
+<rect x="859" y="432" width="34" height="72" rx="5" fill="#c9e9f1"/>
+<text x="876" y="456" font-size="15" text-anchor="middle" font-weight="400" fill="#166b87">X</text>
+<text x="876" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#166b87">4</text>
+<rect x="895" y="432" width="34" height="72" rx="5" fill="#ffdfc1"/>
+<text x="912" y="456" font-size="15" text-anchor="middle" font-weight="600" fill="#aa3917">Y</text>
+<text x="912" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#aa3917">1</text>
+<circle cx="912" cy="495" r="3.8" fill="#aa3917"/>
+<rect x="931" y="432" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="948" y="456" font-size="15" text-anchor="middle" font-weight="400" fill="#455e69">Z</text>
+<text x="948" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="980" y="432" width="34" height="72" rx="5" fill="#ffdfc1"/>
+<text x="997" y="456" font-size="15" text-anchor="middle" font-weight="400" fill="#aa3917">X</text>
+<text x="997" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#aa3917">9</text>
+<circle cx="997" cy="495" r="3.8" fill="#aa3917"/>
+<rect x="1016" y="432" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="1033" y="456" font-size="15" text-anchor="middle" font-weight="600" fill="#455e69">Y</text>
+<text x="1033" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="1052" y="432" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="1069" y="456" font-size="15" text-anchor="middle" font-weight="400" fill="#455e69">Z</text>
+<text x="1069" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="1101" y="432" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="1118" y="456" font-size="15" text-anchor="middle" font-weight="400" fill="#455e69">X</text>
+<text x="1118" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="1137" y="432" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="1154" y="456" font-size="15" text-anchor="middle" font-weight="600" fill="#455e69">Y</text>
+<text x="1154" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="1173" y="432" width="34" height="72" rx="5" fill="#eaeef0"/>
+<text x="1190" y="456" font-size="15" text-anchor="middle" font-weight="400" fill="#455e69">Z</text>
+<text x="1190" y="484" font-size="20" text-anchor="middle" font-weight="600" fill="#455e69">–</text>
+<rect x="32" y="527" width="1186" height="1" rx="0" fill="#c8d6db"/>
+<text x="35" y="569" font-size="23" text-anchor="start" font-weight="600" fill="#132f3c">第 48 拍，两种干预下 Y 都没有起火。到第 50 拍，只断火花的 Y 又从上方接到了火。</text>
+<text x="35" y="607" font-size="19" text-anchor="start" font-weight="400" fill="#455e69">同一路线，三次复演。起点距离 3，水量上限 12，等待 16 次，向右在第 1 步，到 Z 后往返 1 次。</text>
+</g>
+</svg>
