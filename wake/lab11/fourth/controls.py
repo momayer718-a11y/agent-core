@@ -134,3 +134,34 @@ def collateral(rows,starts,results):
                             first_refusal=first,motion=ops[first-1] if first else None,
                             same_act=ops==rows[j-1]["calls"]))
     return out
+
+
+def switched_replay(rows,starts,ends,results):
+    """Keep F's actual requests on W, and W's on F. Only compare fresh deliveries."""
+    out=[]
+    for seed in m.SEEDS:
+        group={r["arm"]:i for i,r in results.items() if r["seed"]==seed and r["generation"]==5}
+        if not {"F","W"}<=set(group):
+            continue
+        f,w=group["F"],group["W"]
+        assert starts[f]["places"]==starts[w]["places"] and starts[f]["bins"]==starts[w]["bins"]
+        assert starts[f]["route"]!=starts[w]["route"]
+        fresh,_=m.goals(seed,5)
+        for src,dst in ((f,w),(w,f)):
+            ops=rows[src-1]["calls"]
+            cross,errors,closed=independent(starts[dst],ops)
+            first=None
+            for k,q in enumerate(ops,1):
+                if q in (["look"],["open"]):
+                    a=independent(starts[src],ops[:k])[0]["places"]
+                    b=independent(starts[dst],ops[:k])[0]["places"]
+                    if a!=b:
+                        first=k
+                        break
+            actual_wrong={t:m.where(ends[dst],t) for t,d in fresh.items() if m.where(ends[dst],t)!=d}
+            displaced={t:m.where(cross,t) for t,d in fresh.items() if m.where(cross,t)!=d}
+            out.append(dict(seed=seed,source=src,dest=dst,first_changed_view=first,
+                            fixed_wrong=displaced,actual_wrong=actual_wrong,
+                            follows_wrong=[t for t,d in displaced.items() if actual_wrong.get(t)==d],
+                            errors=errors))
+    return out
