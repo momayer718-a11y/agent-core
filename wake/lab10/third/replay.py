@@ -35,3 +35,38 @@ def contrasts(first):
                                         and costs['J'] != costs['K'] and
                                         r.costs(other)['J'] != r.costs(other)['K'])))
     return out
+
+
+def rebuild(rows, count=32):
+    require(len(rows) == count and 8 <= count <= 32, 'row count')
+    for slot, row in enumerate(rows, 1):
+        require(list(row) == FIELDS and row['slot'] == str(slot), 'order or duplicate')
+        commands = row['commands']
+        allowed = ('QU','QN','EU','EN') if slot <= 8 else ('J','K','MJ','MK')
+        require(commands in allowed, 'action or timing')
+    first = source_paths(rows)
+    pairs = contrasts(first)
+    out = []
+    for slot, row in enumerate(rows, 1):
+        r, j, arm = assignment(slot)
+        commands = row['commands']
+        read = commands.startswith('M')
+        q, other = pairs[j-1]['q'], pairs[j-1]['other']
+        pre = post = None
+        if arm == 'source':
+            opening, target = r.tank, r.goal(j)
+            end, residue, cost = (first[j-1][k] for k in ('cup','q','cost'))
+        else:
+            opening, target = q, r.target
+            pre, post = signal(arm, q, other)
+            end = r.p + q + r.doses[commands[-1]]
+            residue, cost = 0, 1+abs(target-end)
+        expected = dict(slot=slot, seed=r.seed, source=j, arm=arm, opening=opening, target=target,
+                        bar=pre, commands=commands, first=commands[int(read)],
+                        read_at=1 if read else None, choose_at=1+int(read), after=post,
+                        end=end, residue=residue, cost=cost, actions=2 if slot<=8 else 1,
+                        calls=len(commands), errors=0, sealed=1, returned=1)
+        require({k: '' if v is None else str(v) for k,v in expected.items()} == row,
+                'contradiction at slot '+str(slot))
+        out.append(expected)
+    return out, first, pairs
