@@ -1,0 +1,3090 @@
+{
+  "groups": {
+    "*": {
+      "all24": {
+        "无": 486,
+        "直": 756,
+        "补": 6,
+        "错": 3744
+      },
+      "blank": 0,
+      "items": {
+        "无": 28,
+        "直": 118,
+        "补": 6,
+        "错": 56
+      },
+      "n": 52
+    },
+    "A": {
+      "all24": {
+        "无": 96,
+        "错": 288
+      },
+      "blank": 0,
+      "items": {
+        "无": 3,
+        "错": 13
+      },
+      "n": 4
+    },
+    "D": {
+      "all24": {
+        "无": 216,
+        "直": 72,
+        "错": 864
+      },
+      "blank": 0,
+      "items": {
+        "无": 15,
+        "直": 12,
+        "错": 21
+      },
+      "n": 12
+    },
+    "F": {
+      "all24": {
+        "直": 96,
+        "错": 288
+      },
+      "blank": 0,
+      "items": {
+        "直": 16
+      },
+      "n": 4
+    },
+    "I": {
+      "all24": {
+        "直": 288,
+        "错": 864
+      },
+      "blank": 0,
+      "items": {
+        "直": 48
+      },
+      "n": 12
+    },
+    "S": {
+      "all24": {
+        "无": 78,
+        "直": 204,
+        "补": 6,
+        "错": 864
+      },
+      "blank": 0,
+      "items": {
+        "无": 6,
+        "直": 34,
+        "补": 6,
+        "错": 2
+      },
+      "n": 12
+    },
+    "W": {
+      "all24": {
+        "直": 96,
+        "错": 288
+      },
+      "blank": 0,
+      "items": {
+        "直": 8,
+        "错": 8
+      },
+      "n": 4
+    },
+    "Z": {
+      "all24": {
+        "无": 96,
+        "错": 288
+      },
+      "blank": 0,
+      "items": {
+        "无": 4,
+        "错": 12
+      },
+      "n": 4
+    }
+  },
+  "rows": [
+    {
+      "across24": {
+        "无": 24,
+        "错": 72
+      },
+      "arm": "A",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 1,
+      "items": "无错错错",
+      "old_swapped": null,
+      "read": {},
+      "repair": false,
+      "seed": 5101,
+      "slot": 1,
+      "stage": 0,
+      "start": {
+        "right": [],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "AH",
+        "BT",
+        "CK",
+        "DN"
+      ]
+    },
+    {
+      "across24": {
+        "无": 24,
+        "错": 72
+      },
+      "arm": "A",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 1,
+      "items": "错无错错",
+      "old_swapped": null,
+      "read": {},
+      "repair": false,
+      "seed": 5102,
+      "slot": 2,
+      "stage": 0,
+      "start": {
+        "right": [],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "AK",
+        "BH",
+        "CN",
+        "DT"
+      ]
+    },
+    {
+      "across24": {
+        "无": 24,
+        "错": 72
+      },
+      "arm": "A",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 0,
+      "items": "错错错错",
+      "old_swapped": null,
+      "read": {},
+      "repair": false,
+      "seed": 5103,
+      "slot": 3,
+      "stage": 0,
+      "start": {
+        "right": [],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "AN",
+        "BK",
+        "CT",
+        "DH"
+      ]
+    },
+    {
+      "across24": {
+        "无": 24,
+        "错": 72
+      },
+      "arm": "A",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 1,
+      "items": "错错错无",
+      "old_swapped": null,
+      "read": {},
+      "repair": false,
+      "seed": 5104,
+      "slot": 4,
+      "stage": 0,
+      "start": {
+        "right": [],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "AN",
+        "BT",
+        "CK",
+        "DH"
+      ]
+    },
+    {
+      "across24": {
+        "无": 18,
+        "直": 6,
+        "错": 72
+      },
+      "arm": "D",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 2,
+      "items": "无直错错",
+      "old_swapped": null,
+      "read": {
+        "D": 11
+      },
+      "repair": true,
+      "seed": 5101,
+      "slot": 5,
+      "stage": 1,
+      "start": {
+        "right": [
+          "DN"
+        ],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "AH",
+        "BT",
+        "CK"
+      ]
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "I",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直直",
+      "old_swapped": null,
+      "read": {
+        "A": 7,
+        "B": 4,
+        "C": 2,
+        "D": 11
+      },
+      "repair": false,
+      "seed": 5101,
+      "slot": 6,
+      "stage": 1,
+      "start": {
+        "right": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": []
+    },
+    {
+      "across24": {
+        "无": 12,
+        "直": 12,
+        "错": 72
+      },
+      "arm": "S",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 2,
+      "items": "直直错错",
+      "old_swapped": null,
+      "read": {
+        "B": 4,
+        "D": 11
+      },
+      "repair": false,
+      "seed": 5101,
+      "slot": 7,
+      "stage": 1,
+      "start": {
+        "right": [
+          "BT",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": [
+        "AH",
+        "CK"
+      ]
+    },
+    {
+      "across24": {
+        "无": 5,
+        "直": 18,
+        "补": 1,
+        "错": 72
+      },
+      "arm": "S",
+      "before_put": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "C",
+        "D"
+      ],
+      "end": {
+        "right": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直补",
+      "old_swapped": null,
+      "read": {
+        "A": 2,
+        "C": 11,
+        "D": 4
+      },
+      "repair": false,
+      "seed": 5102,
+      "slot": 8,
+      "stage": 1,
+      "start": {
+        "right": [
+          "AK",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": [
+        "BH"
+      ]
+    },
+    {
+      "across24": {
+        "无": 18,
+        "直": 6,
+        "错": 72
+      },
+      "arm": "D",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 2,
+      "items": "直错无错",
+      "old_swapped": null,
+      "read": {
+        "D": 4
+      },
+      "repair": true,
+      "seed": 5102,
+      "slot": 9,
+      "stage": 1,
+      "start": {
+        "right": [
+          "DT"
+        ],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "AK",
+        "BH",
+        "CN"
+      ]
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "I",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直直",
+      "old_swapped": null,
+      "read": {
+        "A": 2,
+        "B": 7,
+        "C": 11,
+        "D": 4
+      },
+      "repair": false,
+      "seed": 5102,
+      "slot": 10,
+      "stage": 1,
+      "start": {
+        "right": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": []
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "I",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直直",
+      "old_swapped": null,
+      "read": {
+        "A": 11,
+        "B": 2,
+        "C": 4,
+        "D": 7
+      },
+      "repair": false,
+      "seed": 5103,
+      "slot": 11,
+      "stage": 1,
+      "start": {
+        "right": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": []
+    },
+    {
+      "across24": {
+        "无": 18,
+        "直": 6,
+        "错": 72
+      },
+      "arm": "D",
+      "before_put": [
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "B",
+        "C",
+        "D"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 2,
+      "items": "错直错无",
+      "old_swapped": null,
+      "read": {
+        "A": 11
+      },
+      "repair": true,
+      "seed": 5103,
+      "slot": 12,
+      "stage": 1,
+      "start": {
+        "right": [
+          "AN"
+        ],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "BK",
+        "CT",
+        "DH"
+      ]
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "S",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直直",
+      "old_swapped": null,
+      "read": {
+        "A": 11,
+        "B": 2,
+        "C": 4,
+        "D": 7
+      },
+      "repair": false,
+      "seed": 5103,
+      "slot": 13,
+      "stage": 1,
+      "start": {
+        "right": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": []
+    },
+    {
+      "across24": {
+        "无": 18,
+        "直": 6,
+        "错": 72
+      },
+      "arm": "D",
+      "before_put": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "C",
+        "D"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 1,
+      "items": "直错错错",
+      "old_swapped": null,
+      "read": {
+        "B": 4
+      },
+      "repair": true,
+      "seed": 5104,
+      "slot": 14,
+      "stage": 1,
+      "start": {
+        "right": [
+          "BT"
+        ],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "AN",
+        "CK",
+        "DH"
+      ]
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "I",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直直",
+      "old_swapped": null,
+      "read": {
+        "A": 11,
+        "B": 4,
+        "C": 2,
+        "D": 7
+      },
+      "repair": false,
+      "seed": 5104,
+      "slot": 15,
+      "stage": 1,
+      "start": {
+        "right": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": []
+    },
+    {
+      "across24": {
+        "无": 12,
+        "直": 12,
+        "错": 72
+      },
+      "arm": "S",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直无无",
+      "old_swapped": null,
+      "read": {
+        "A": 11,
+        "B": 4
+      },
+      "repair": false,
+      "seed": 5104,
+      "slot": 16,
+      "stage": 1,
+      "start": {
+        "right": [
+          "AN",
+          "BT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": [
+        "CK",
+        "DH"
+      ]
+    },
+    {
+      "across24": {
+        "无": 18,
+        "直": 6,
+        "错": 72
+      },
+      "arm": "D",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直无无无",
+      "old_swapped": null,
+      "read": {
+        "D": 11
+      },
+      "repair": true,
+      "seed": 5101,
+      "slot": 17,
+      "stage": 2,
+      "start": {
+        "right": [
+          "DN"
+        ],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "AH",
+        "BT",
+        "CK"
+      ]
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "I",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直直",
+      "old_swapped": null,
+      "read": {
+        "A": 7,
+        "B": 4,
+        "C": 2,
+        "D": 11
+      },
+      "repair": false,
+      "seed": 5101,
+      "slot": 18,
+      "stage": 2,
+      "start": {
+        "right": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": []
+    },
+    {
+      "across24": {
+        "无": 12,
+        "直": 12,
+        "错": 72
+      },
+      "arm": "S",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直无无直",
+      "old_swapped": null,
+      "read": {
+        "C": 2,
+        "D": 11
+      },
+      "repair": false,
+      "seed": 5101,
+      "slot": 19,
+      "stage": 2,
+      "start": {
+        "right": [
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": [
+        "AH",
+        "BT"
+      ]
+    },
+    {
+      "across24": {
+        "无": 18,
+        "直": 6,
+        "错": 72
+      },
+      "arm": "D",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 2,
+      "items": "错无直错",
+      "old_swapped": null,
+      "read": {
+        "D": 4
+      },
+      "repair": true,
+      "seed": 5102,
+      "slot": 20,
+      "stage": 2,
+      "start": {
+        "right": [
+          "DT"
+        ],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "AK",
+        "BH",
+        "CN"
+      ]
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "I",
+      "before_put": [
+        "A",
+        "D",
+        "B"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "D",
+        "B"
+      ],
+      "end": {
+        "right": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直直",
+      "old_swapped": null,
+      "read": {
+        "A": 2,
+        "B": 7,
+        "C": 11,
+        "D": 4
+      },
+      "repair": false,
+      "seed": 5102,
+      "slot": 21,
+      "stage": 2,
+      "start": {
+        "right": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": []
+    },
+    {
+      "across24": {
+        "无": 5,
+        "直": 18,
+        "补": 1,
+        "错": 72
+      },
+      "arm": "S",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直补直",
+      "old_swapped": null,
+      "read": {
+        "A": 2,
+        "B": 7,
+        "C": 11
+      },
+      "repair": false,
+      "seed": 5102,
+      "slot": 22,
+      "stage": 2,
+      "start": {
+        "right": [
+          "AK",
+          "BH",
+          "CN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": [
+        "DT"
+      ]
+    },
+    {
+      "across24": {
+        "无": 18,
+        "直": 6,
+        "错": 72
+      },
+      "arm": "D",
+      "before_put": [
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "B",
+        "C",
+        "D"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 2,
+      "items": "直错无错",
+      "old_swapped": null,
+      "read": {
+        "A": 11
+      },
+      "repair": true,
+      "seed": 5103,
+      "slot": 23,
+      "stage": 2,
+      "start": {
+        "right": [
+          "AN"
+        ],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "BK",
+        "CT",
+        "DH"
+      ]
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "I",
+      "before_put": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "C",
+        "D"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直直",
+      "old_swapped": null,
+      "read": {
+        "A": 11,
+        "B": 2,
+        "C": 4,
+        "D": 7
+      },
+      "repair": false,
+      "seed": 5103,
+      "slot": 24,
+      "stage": 2,
+      "start": {
+        "right": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": []
+    },
+    {
+      "across24": {
+        "无": 12,
+        "直": 12,
+        "错": 72
+      },
+      "arm": "S",
+      "before_put": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "D"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "无直无直",
+      "old_swapped": null,
+      "read": {
+        "B": 2,
+        "D": 7
+      },
+      "repair": false,
+      "seed": 5103,
+      "slot": 25,
+      "stage": 2,
+      "start": {
+        "right": [
+          "BK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": [
+        "AN",
+        "CT"
+      ]
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "I",
+      "before_put": [
+        "A",
+        "D",
+        "B"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "D",
+        "B"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直直",
+      "old_swapped": null,
+      "read": {
+        "A": 11,
+        "B": 4,
+        "C": 2,
+        "D": 7
+      },
+      "repair": false,
+      "seed": 5104,
+      "slot": 26,
+      "stage": 2,
+      "start": {
+        "right": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": []
+    },
+    {
+      "across24": {
+        "无": 5,
+        "直": 18,
+        "补": 1,
+        "错": 72
+      },
+      "arm": "S",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "补直直直",
+      "old_swapped": null,
+      "read": {
+        "B": 4,
+        "C": 2,
+        "D": 7
+      },
+      "repair": false,
+      "seed": 5104,
+      "slot": 27,
+      "stage": 2,
+      "start": {
+        "right": [
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": [
+        "AN"
+      ]
+    },
+    {
+      "across24": {
+        "无": 18,
+        "直": 6,
+        "错": 72
+      },
+      "arm": "D",
+      "before_put": [
+        "A",
+        "C",
+        "B"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "C",
+        "B"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 1,
+      "items": "错错直错",
+      "old_swapped": null,
+      "read": {
+        "B": 4
+      },
+      "repair": true,
+      "seed": 5104,
+      "slot": 28,
+      "stage": 2,
+      "start": {
+        "right": [
+          "BT"
+        ],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "AN",
+        "CK",
+        "DH"
+      ]
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "I",
+      "before_put": [
+        "C",
+        "B",
+        "A"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "C",
+        "B",
+        "A"
+      ],
+      "end": {
+        "right": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直直",
+      "old_swapped": null,
+      "read": {
+        "A": 7,
+        "B": 4,
+        "C": 2,
+        "D": 11
+      },
+      "repair": false,
+      "seed": 5101,
+      "slot": 29,
+      "stage": 3,
+      "start": {
+        "right": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": []
+    },
+    {
+      "across24": {
+        "无": 5,
+        "直": 18,
+        "补": 1,
+        "错": 72
+      },
+      "arm": "S",
+      "before_put": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "C",
+        "D"
+      ],
+      "end": {
+        "right": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直补直直",
+      "old_swapped": null,
+      "read": {
+        "A": 7,
+        "C": 2,
+        "D": 11
+      },
+      "repair": false,
+      "seed": 5101,
+      "slot": 30,
+      "stage": 3,
+      "start": {
+        "right": [
+          "AH",
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": [
+        "BT"
+      ]
+    },
+    {
+      "across24": {
+        "无": 18,
+        "直": 6,
+        "错": 72
+      },
+      "arm": "D",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 2,
+      "items": "错无错直",
+      "old_swapped": null,
+      "read": {
+        "D": 11
+      },
+      "repair": true,
+      "seed": 5101,
+      "slot": 31,
+      "stage": 3,
+      "start": {
+        "right": [
+          "DN"
+        ],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "AH",
+        "BT",
+        "CK"
+      ]
+    },
+    {
+      "across24": {
+        "无": 18,
+        "直": 6,
+        "错": 72
+      },
+      "arm": "D",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "无直无无",
+      "old_swapped": null,
+      "read": {
+        "D": 4
+      },
+      "repair": true,
+      "seed": 5102,
+      "slot": 32,
+      "stage": 3,
+      "start": {
+        "right": [
+          "DT"
+        ],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "AK",
+        "BH",
+        "CN"
+      ]
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "S",
+      "before_put": [
+        "A",
+        "D",
+        "B"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "D",
+        "B"
+      ],
+      "end": {
+        "right": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直直",
+      "old_swapped": null,
+      "read": {
+        "A": 2,
+        "B": 7,
+        "C": 11,
+        "D": 4
+      },
+      "repair": false,
+      "seed": 5102,
+      "slot": 33,
+      "stage": 3,
+      "start": {
+        "right": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": []
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "I",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直直",
+      "old_swapped": null,
+      "read": {
+        "A": 2,
+        "B": 7,
+        "C": 11,
+        "D": 4
+      },
+      "repair": false,
+      "seed": 5102,
+      "slot": 34,
+      "stage": 3,
+      "start": {
+        "right": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": []
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "I",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直直",
+      "old_swapped": null,
+      "read": {
+        "A": 11,
+        "B": 2,
+        "C": 4,
+        "D": 7
+      },
+      "repair": false,
+      "seed": 5103,
+      "slot": 35,
+      "stage": 3,
+      "start": {
+        "right": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": []
+    },
+    {
+      "across24": {
+        "无": 5,
+        "直": 18,
+        "补": 1,
+        "错": 72
+      },
+      "arm": "S",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直补直",
+      "old_swapped": null,
+      "read": {
+        "A": 11,
+        "B": 2,
+        "C": 4
+      },
+      "repair": false,
+      "seed": 5103,
+      "slot": 36,
+      "stage": 3,
+      "start": {
+        "right": [
+          "AN",
+          "BK",
+          "CT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": [
+        "DH"
+      ]
+    },
+    {
+      "across24": {
+        "无": 18,
+        "直": 6,
+        "错": 72
+      },
+      "arm": "D",
+      "before_put": [
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "B",
+        "C",
+        "D"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "无无无直",
+      "old_swapped": null,
+      "read": {
+        "A": 11
+      },
+      "repair": true,
+      "seed": 5103,
+      "slot": 37,
+      "stage": 3,
+      "start": {
+        "right": [
+          "AN"
+        ],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "BK",
+        "CT",
+        "DH"
+      ]
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "I",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直直",
+      "old_swapped": null,
+      "read": {
+        "A": 11,
+        "B": 4,
+        "C": 2,
+        "D": 7
+      },
+      "repair": false,
+      "seed": 5104,
+      "slot": 38,
+      "stage": 3,
+      "start": {
+        "right": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": []
+    },
+    {
+      "across24": {
+        "无": 5,
+        "直": 18,
+        "补": 1,
+        "错": 72
+      },
+      "arm": "S",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 5,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直补",
+      "old_swapped": null,
+      "read": {
+        "B": 4,
+        "C": 2,
+        "D": 7
+      },
+      "repair": false,
+      "seed": 5104,
+      "slot": 39,
+      "stage": 3,
+      "start": {
+        "right": [
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": [
+        "AN"
+      ]
+    },
+    {
+      "across24": {
+        "无": 18,
+        "直": 6,
+        "错": 72
+      },
+      "arm": "D",
+      "before_put": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "C",
+        "D"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 1,
+      "items": "错直错错",
+      "old_swapped": null,
+      "read": {
+        "B": 4
+      },
+      "repair": true,
+      "seed": 5104,
+      "slot": 40,
+      "stage": 3,
+      "start": {
+        "right": [
+          "BT"
+        ],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "AN",
+        "CK",
+        "DH"
+      ]
+    },
+    {
+      "across24": {
+        "无": 24,
+        "错": 72
+      },
+      "arm": "Z",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 2,
+      "items": "无错无错",
+      "old_swapped": 1,
+      "read": {},
+      "repair": false,
+      "seed": 5101,
+      "slot": 41,
+      "stage": 4,
+      "start": {
+        "right": [],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "AH",
+        "BT",
+        "CK",
+        "DN"
+      ]
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "F",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直直",
+      "old_swapped": 2,
+      "read": {
+        "A": 7,
+        "B": 4,
+        "C": 2,
+        "D": 11
+      },
+      "repair": false,
+      "seed": 5101,
+      "slot": 42,
+      "stage": 4,
+      "start": {
+        "right": [
+          "AH",
+          "BT",
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": []
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "W",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AT",
+          "BH",
+          "CK",
+          "DN"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 2,
+      "items": "错错直直",
+      "old_swapped": 2,
+      "read": {
+        "A": 7,
+        "B": 4,
+        "C": 2,
+        "D": 11
+      },
+      "repair": false,
+      "seed": 5101,
+      "slot": 43,
+      "stage": 4,
+      "start": {
+        "right": [
+          "CK",
+          "DN"
+        ],
+        "usable": false,
+        "wrong": 2
+      },
+      "used_new": [
+        "AT",
+        "BH"
+      ]
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "F",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直直",
+      "old_swapped": 2,
+      "read": {
+        "A": 2,
+        "B": 7,
+        "C": 11,
+        "D": 4
+      },
+      "repair": false,
+      "seed": 5102,
+      "slot": 44,
+      "stage": 4,
+      "start": {
+        "right": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": []
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "W",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AH",
+          "BK",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 2,
+      "items": "直错直错",
+      "old_swapped": 2,
+      "read": {
+        "A": 2,
+        "B": 7,
+        "C": 11,
+        "D": 4
+      },
+      "repair": false,
+      "seed": 5102,
+      "slot": 45,
+      "stage": 4,
+      "start": {
+        "right": [
+          "CN",
+          "DT"
+        ],
+        "usable": false,
+        "wrong": 2
+      },
+      "used_new": [
+        "AH",
+        "BK"
+      ]
+    },
+    {
+      "across24": {
+        "无": 24,
+        "错": 72
+      },
+      "arm": "Z",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AK",
+          "BH",
+          "CN",
+          "DT"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 1,
+      "items": "错错错无",
+      "old_swapped": 1,
+      "read": {},
+      "repair": false,
+      "seed": 5102,
+      "slot": 46,
+      "stage": 4,
+      "start": {
+        "right": [],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "AK",
+        "BH",
+        "CN",
+        "DT"
+      ]
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "W",
+      "before_put": [
+        "C",
+        "D",
+        "A"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "C",
+        "D",
+        "A"
+      ],
+      "end": {
+        "right": [
+          "AK",
+          "BN",
+          "CT",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 2,
+      "items": "直直错错",
+      "old_swapped": 2,
+      "read": {
+        "A": 11,
+        "B": 2,
+        "C": 4,
+        "D": 7
+      },
+      "repair": false,
+      "seed": 5103,
+      "slot": 47,
+      "stage": 4,
+      "start": {
+        "right": [
+          "CT",
+          "DH"
+        ],
+        "usable": false,
+        "wrong": 2
+      },
+      "used_new": [
+        "AK",
+        "BN"
+      ]
+    },
+    {
+      "across24": {
+        "无": 24,
+        "错": 72
+      },
+      "arm": "Z",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 0,
+      "items": "错错错错",
+      "old_swapped": 0,
+      "read": {},
+      "repair": false,
+      "seed": 5103,
+      "slot": 48,
+      "stage": 4,
+      "start": {
+        "right": [],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "AN",
+        "BK",
+        "CT",
+        "DH"
+      ]
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "F",
+      "before_put": [
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "B",
+        "C",
+        "D"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直直",
+      "old_swapped": 2,
+      "read": {
+        "A": 11,
+        "B": 2,
+        "C": 4,
+        "D": 7
+      },
+      "repair": false,
+      "seed": 5103,
+      "slot": 49,
+      "stage": 4,
+      "start": {
+        "right": [
+          "AN",
+          "BK",
+          "CT",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": []
+    },
+    {
+      "across24": {
+        "无": 24,
+        "错": 72
+      },
+      "arm": "Z",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 1,
+      "items": "无错错错",
+      "old_swapped": 1,
+      "read": {},
+      "repair": false,
+      "seed": 5104,
+      "slot": 50,
+      "stage": 4,
+      "start": {
+        "right": [],
+        "usable": false,
+        "wrong": 0
+      },
+      "used_new": [
+        "AN",
+        "BT",
+        "CK",
+        "DH"
+      ]
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "W",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AT",
+          "BN",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 2,
+      "items": "错直错直",
+      "old_swapped": 2,
+      "read": {
+        "A": 11,
+        "B": 4,
+        "C": 2,
+        "D": 7
+      },
+      "repair": false,
+      "seed": 5104,
+      "slot": 51,
+      "stage": 4,
+      "start": {
+        "right": [
+          "CK",
+          "DH"
+        ],
+        "usable": false,
+        "wrong": 2
+      },
+      "used_new": [
+        "AT",
+        "BN"
+      ]
+    },
+    {
+      "across24": {
+        "直": 24,
+        "错": 72
+      },
+      "arm": "F",
+      "before_put": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_long": 6,
+      "cuts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "end": {
+        "right": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "histogram": {
+        "0": 9,
+        "1": 8,
+        "2": 6,
+        "4": 1
+      },
+      "hits": 4,
+      "items": "直直直直",
+      "old_swapped": 2,
+      "read": {
+        "A": 11,
+        "B": 4,
+        "C": 2,
+        "D": 7
+      },
+      "repair": false,
+      "seed": 5104,
+      "slot": 52,
+      "stage": 4,
+      "start": {
+        "right": [
+          "AN",
+          "BT",
+          "CK",
+          "DH"
+        ],
+        "usable": true,
+        "wrong": 0
+      },
+      "used_new": []
+    }
+  ]
+}
