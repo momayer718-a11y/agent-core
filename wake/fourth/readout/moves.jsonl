@@ -1,0 +1,3 @@
+{"slot":1,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["rush","C","A","B","D"],["cut","B","C","D"],["put","C","l","H","l"],["ship","AN","DH","AT","BT","CH","CK"]]}
+{"slot":2,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["rush","B","D","A","C"],["cut","A","B","C"],["put","A","d","T","d","C","k","H","k"],["ship","AN","DH","AT","BT","CH","CK"]]}
+{"slot":3,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["rush","C","D","A","B"],["cut","C"],["cut","A","B"],["ship","DT","BT","AK","AN","BH","CN"]]}
