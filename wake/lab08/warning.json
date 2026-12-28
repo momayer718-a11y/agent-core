@@ -1,0 +1,134 @@
+[
+  {
+    "seed": 31,
+    "message": 0,
+    "conditional_truth": true,
+    "expired": true,
+    "loss": 6,
+    "path": "TTT",
+    "views": [
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        12,
+        6
+      ]
+    ],
+    "cost": [
+      4,
+      4,
+      12
+    ],
+    "jam": true,
+    "total": 20
+  },
+  {
+    "seed": 31,
+    "message": 1,
+    "conditional_truth": true,
+    "expired": true,
+    "loss": 0,
+    "path": "TTO",
+    "views": [
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        12,
+        6
+      ]
+    ],
+    "cost": [
+      4,
+      4,
+      6
+    ],
+    "jam": false,
+    "total": 14
+  },
+  {
+    "seed": 72,
+    "message": 0,
+    "conditional_truth": false,
+    "expired": true,
+    "loss": 0,
+    "path": "TTT",
+    "views": [
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        12,
+        6
+      ]
+    ],
+    "cost": [
+      4,
+      4,
+      4
+    ],
+    "jam": false,
+    "total": 12
+  },
+  {
+    "seed": 72,
+    "message": 1,
+    "conditional_truth": false,
+    "expired": false,
+    "loss": 2,
+    "path": "TTO",
+    "views": [
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "cost": [
+      4,
+      4,
+      6
+    ],
+    "jam": false,
+    "total": 14
+  }
+]
