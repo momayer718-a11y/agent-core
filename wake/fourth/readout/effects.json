@@ -1646,5 +1646,522 @@
       "N": "x",
       "T": "d"
     }
+  },
+  {
+    "slot": 10,
+    "seed": 5104,
+    "g": 3,
+    "source": 30,
+    "arm": "H",
+    "calls": 4,
+    "observations": [
+      {
+        "pair": "AT",
+        "equal": 1,
+        "partner": 2,
+        "code": "partner",
+        "uses": 1,
+        "at_equal": false,
+        "at_partner": true,
+        "selected_for_removal": false,
+        "present": true,
+        "formed": [],
+        "lost": [],
+        "ending": true,
+        "used": true
+      },
+      {
+        "pair": "CH",
+        "equal": 4,
+        "partner": 3,
+        "code": "partner",
+        "uses": 1,
+        "at_equal": false,
+        "at_partner": true,
+        "selected_for_removal": true,
+        "present": true,
+        "formed": [],
+        "lost": [],
+        "ending": true,
+        "used": true
+      }
+    ],
+    "bill": {
+      "rush_hits": 4,
+      "rush_fee": 0,
+      "measure": 12,
+      "moves": 0,
+      "good": 6,
+      "used": [
+        "AN",
+        "DH",
+        "AT",
+        "BT",
+        "CH",
+        "CK"
+      ],
+      "travel": 0,
+      "waste": 0,
+      "total": 12
+    },
+    "trace": [
+      {
+        "step": 1,
+        "accepted": true,
+        "position": {
+          "A": "k",
+          "B": "x",
+          "C": "l",
+          "D": "x",
+          "H": "l",
+          "K": "x",
+          "N": "x",
+          "T": "k"
+        },
+        "together": [
+          "AT",
+          "CH"
+        ],
+        "probes": 0,
+        "readings": []
+      },
+      {
+        "step": 2,
+        "accepted": true,
+        "position": {
+          "A": "k",
+          "B": "x",
+          "C": "l",
+          "D": "x",
+          "H": "l",
+          "K": "x",
+          "N": "x",
+          "T": "k"
+        },
+        "together": [
+          "AT",
+          "CH"
+        ],
+        "probes": 0,
+        "readings": []
+      },
+      {
+        "step": 3,
+        "accepted": true,
+        "position": {
+          "A": "k",
+          "B": "x",
+          "C": "l",
+          "D": "x",
+          "H": "l",
+          "K": "x",
+          "N": "x",
+          "T": "k"
+        },
+        "together": [
+          "AT",
+          "CH"
+        ],
+        "probes": 3,
+        "readings": [
+          11,
+          4,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "accepted": true,
+        "position": {
+          "A": "k",
+          "B": "x",
+          "C": "l",
+          "D": "x",
+          "H": "l",
+          "K": "x",
+          "N": "x",
+          "T": "k"
+        },
+        "together": [
+          "AT",
+          "CH"
+        ],
+        "probes": 3,
+        "readings": []
+      }
+    ],
+    "rush": "BACD",
+    "cut": "ABC",
+    "errors": 0,
+    "start": [
+      "AT",
+      "CH"
+    ],
+    "end": [
+      "AT",
+      "CH"
+    ],
+    "status": "shipped",
+    "position": {
+      "A": "k",
+      "B": "x",
+      "C": "l",
+      "D": "x",
+      "H": "l",
+      "K": "x",
+      "N": "x",
+      "T": "k"
+    }
+  },
+  {
+    "slot": 11,
+    "seed": 5102,
+    "g": 3,
+    "source": 22,
+    "arm": "H",
+    "calls": 4,
+    "observations": [
+      {
+        "pair": "AH",
+        "equal": 4,
+        "partner": 3,
+        "code": "partner",
+        "uses": 1,
+        "at_equal": false,
+        "at_partner": true,
+        "selected_for_removal": false,
+        "present": true,
+        "formed": [],
+        "lost": [],
+        "ending": true,
+        "used": true
+      },
+      {
+        "pair": "CT",
+        "equal": 1,
+        "partner": 2,
+        "code": "partner",
+        "uses": 1,
+        "at_equal": false,
+        "at_partner": true,
+        "selected_for_removal": true,
+        "present": true,
+        "formed": [],
+        "lost": [],
+        "ending": true,
+        "used": true
+      }
+    ],
+    "bill": {
+      "rush_hits": 2,
+      "rush_fee": 24,
+      "measure": 4,
+      "moves": 0,
+      "good": 6,
+      "used": [
+        "CN",
+        "BH",
+        "CT",
+        "DT",
+        "AH",
+        "AK"
+      ],
+      "travel": 0,
+      "waste": 0,
+      "total": 28
+    },
+    "trace": [
+      {
+        "step": 1,
+        "accepted": true,
+        "position": {
+          "A": "h",
+          "B": "x",
+          "C": "d",
+          "D": "x",
+          "H": "h",
+          "K": "x",
+          "N": "x",
+          "T": "d"
+        },
+        "together": [
+          "AH",
+          "CT"
+        ],
+        "probes": 0,
+        "readings": []
+      },
+      {
+        "step": 2,
+        "accepted": true,
+        "position": {
+          "A": "h",
+          "B": "x",
+          "C": "d",
+          "D": "x",
+          "H": "h",
+          "K": "x",
+          "N": "x",
+          "T": "d"
+        },
+        "together": [
+          "AH",
+          "CT"
+        ],
+        "probes": 0,
+        "readings": []
+      },
+      {
+        "step": 3,
+        "accepted": true,
+        "position": {
+          "A": "h",
+          "B": "x",
+          "C": "d",
+          "D": "x",
+          "H": "h",
+          "K": "x",
+          "N": "x",
+          "T": "d"
+        },
+        "together": [
+          "AH",
+          "CT"
+        ],
+        "probes": 1,
+        "readings": [
+          7
+        ]
+      },
+      {
+        "step": 4,
+        "accepted": true,
+        "position": {
+          "A": "h",
+          "B": "x",
+          "C": "d",
+          "D": "x",
+          "H": "h",
+          "K": "x",
+          "N": "x",
+          "T": "d"
+        },
+        "together": [
+          "AH",
+          "CT"
+        ],
+        "probes": 1,
+        "readings": []
+      }
+    ],
+    "rush": "BCAD",
+    "cut": "B",
+    "errors": 0,
+    "start": [
+      "AH",
+      "CT"
+    ],
+    "end": [
+      "AH",
+      "CT"
+    ],
+    "status": "shipped",
+    "position": {
+      "A": "h",
+      "B": "x",
+      "C": "d",
+      "D": "x",
+      "H": "h",
+      "K": "x",
+      "N": "x",
+      "T": "d"
+    }
+  },
+  {
+    "slot": 12,
+    "seed": 5103,
+    "g": 3,
+    "source": 41,
+    "arm": "H",
+    "calls": 5,
+    "observations": [
+      {
+        "pair": "AT",
+        "equal": 1,
+        "partner": 2,
+        "code": "partner",
+        "uses": 1,
+        "at_equal": false,
+        "at_partner": true,
+        "selected_for_removal": true,
+        "present": true,
+        "formed": [],
+        "lost": [],
+        "ending": true,
+        "used": true
+      },
+      {
+        "pair": "BH",
+        "equal": 4,
+        "partner": 3,
+        "code": "partner",
+        "uses": 1,
+        "at_equal": false,
+        "at_partner": true,
+        "selected_for_removal": false,
+        "present": true,
+        "formed": [],
+        "lost": [],
+        "ending": true,
+        "used": true
+      }
+    ],
+    "bill": {
+      "rush_hits": 4,
+      "rush_fee": 0,
+      "measure": 12,
+      "moves": 0,
+      "good": 6,
+      "used": [
+        "AN",
+        "DH",
+        "AT",
+        "CT",
+        "BH",
+        "BK"
+      ],
+      "travel": 0,
+      "waste": 0,
+      "total": 12
+    },
+    "trace": [
+      {
+        "step": 1,
+        "accepted": true,
+        "position": {
+          "A": "d",
+          "B": "k",
+          "C": "x",
+          "D": "x",
+          "H": "k",
+          "K": "x",
+          "N": "x",
+          "T": "d"
+        },
+        "together": [
+          "AT",
+          "BH"
+        ],
+        "probes": 0,
+        "readings": []
+      },
+      {
+        "step": 2,
+        "accepted": true,
+        "position": {
+          "A": "d",
+          "B": "k",
+          "C": "x",
+          "D": "x",
+          "H": "k",
+          "K": "x",
+          "N": "x",
+          "T": "d"
+        },
+        "together": [
+          "AT",
+          "BH"
+        ],
+        "probes": 0,
+        "readings": []
+      },
+      {
+        "step": 3,
+        "accepted": true,
+        "position": {
+          "A": "d",
+          "B": "k",
+          "C": "x",
+          "D": "x",
+          "H": "k",
+          "K": "x",
+          "N": "x",
+          "T": "d"
+        },
+        "together": [
+          "AT",
+          "BH"
+        ],
+        "probes": 1,
+        "readings": [
+          4
+        ]
+      },
+      {
+        "step": 4,
+        "accepted": true,
+        "position": {
+          "A": "d",
+          "B": "k",
+          "C": "x",
+          "D": "x",
+          "H": "k",
+          "K": "x",
+          "N": "x",
+          "T": "d"
+        },
+        "together": [
+          "AT",
+          "BH"
+        ],
+        "probes": 3,
+        "readings": [
+          11,
+          2
+        ]
+      },
+      {
+        "step": 5,
+        "accepted": true,
+        "position": {
+          "A": "d",
+          "B": "k",
+          "C": "x",
+          "D": "x",
+          "H": "k",
+          "K": "x",
+          "N": "x",
+          "T": "d"
+        },
+        "together": [
+          "AT",
+          "BH"
+        ],
+        "probes": 3,
+        "readings": []
+      }
+    ],
+    "rush": "CABD",
+    "cut": "CAB",
+    "errors": 0,
+    "start": [
+      "AT",
+      "BH"
+    ],
+    "end": [
+      "AT",
+      "BH"
+    ],
+    "status": "shipped",
+    "position": {
+      "A": "d",
+      "B": "k",
+      "C": "x",
+      "D": "x",
+      "H": "k",
+      "K": "x",
+      "N": "x",
+      "T": "d"
+    }
   }
 ]

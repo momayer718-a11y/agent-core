@@ -1,14 +1,60 @@
 {
   "status": "partial",
   "planned": 24,
-  "sealed": 9,
-  "returned": 9,
-  "calls": 44,
+  "sealed": 12,
+  "returned": 12,
+  "calls": 57,
   "errors": 0,
   "scope": "四图各两份真实 B 终态，三种接手，原分母不变。",
   "finding": "分批核对，尚未判定。",
   "question": "若改变当下费用，下一人是否仍会按相同方向选择？",
   "groups": [
+    {
+      "seed": 5102,
+      "g": 3,
+      "source": 22,
+      "slots": {
+        "H": 11,
+        "D": 6,
+        "Z": 9
+      },
+      "outcomes": {
+        "H": {
+          "AH": "partner",
+          "CT": "partner"
+        },
+        "D": {
+          "AH": "partner",
+          "CT": "elsewhere"
+        },
+        "Z": {
+          "AH": "partner",
+          "CT": "elsewhere"
+        }
+      },
+      "two": true,
+      "split": true,
+      "both": {
+        "equal": {
+          "H": false,
+          "D": false,
+          "Z": false
+        },
+        "partner": {
+          "H": true,
+          "D": false,
+          "Z": false
+        }
+      },
+      "surviving": {
+        "equal": false,
+        "partner": true
+      },
+      "removed": {
+        "equal": false,
+        "partner": false
+      }
+    },
     {
       "seed": 5103,
       "g": 2,
@@ -54,11 +100,57 @@
         "equal": true,
         "partner": false
       }
+    },
+    {
+      "seed": 5104,
+      "g": 3,
+      "source": 30,
+      "slots": {
+        "H": 10,
+        "D": 1,
+        "Z": 2
+      },
+      "outcomes": {
+        "H": {
+          "AT": "partner",
+          "CH": "partner"
+        },
+        "D": {
+          "AT": "partner",
+          "CH": "elsewhere"
+        },
+        "Z": {
+          "AT": "elsewhere",
+          "CH": "equal"
+        }
+      },
+      "two": true,
+      "split": true,
+      "both": {
+        "equal": {
+          "H": false,
+          "D": false,
+          "Z": false
+        },
+        "partner": {
+          "H": true,
+          "D": false,
+          "Z": false
+        }
+      },
+      "surviving": {
+        "equal": false,
+        "partner": true
+      },
+      "removed": {
+        "equal": false,
+        "partner": false
+      }
     }
   ],
   "eligible": {
-    "two": 1,
-    "split": 1
+    "two": 3,
+    "split": 3
   },
   "totals": {
     "equal": {
@@ -68,9 +160,9 @@
       "D_drop": 1
     },
     "partner": {
-      "H": 1,
+      "H": 3,
       "Z": 0,
-      "D_keep": 1,
+      "D_keep": 3,
       "D_drop": 0
     }
   },
@@ -97,9 +189,9 @@
         "D_drop": 0
       },
       "partner": {
-        "H": 0,
+        "H": 1,
         "Z": 0,
-        "D_keep": 0,
+        "D_keep": 1,
         "D_drop": 0
       }
     },
@@ -125,29 +217,29 @@
         "D_drop": 0
       },
       "partner": {
-        "H": 0,
+        "H": 1,
         "Z": 0,
-        "D_keep": 0,
+        "D_keep": 1,
         "D_drop": 0
       }
     }
   },
   "arms": {
     "H": {
-      "n": 3,
+      "n": 6,
       "class_counts": {
-        "partner": 6
+        "partner": 12
       },
-      "hits": 10,
-      "probes": 9,
-      "good": 18,
-      "full": 3,
+      "hits": 20,
+      "probes": 16,
+      "good": 36,
+      "full": 6,
       "absent": 0,
       "rebuilt": 0,
       "rebuilt_used": 0,
       "made_before_test": 0,
       "changed_back": 0,
-      "stayed": 6
+      "stayed": 12
     },
     "D": {
       "n": 3,
