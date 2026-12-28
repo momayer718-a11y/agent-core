@@ -1,0 +1,1424 @@
+{
+  "summary": {
+    "opportunities": 9,
+    "cuts": 9,
+    "enumerated": 9,
+    "witnesses": {
+      "before": 3,
+      "same_target": 3,
+      "hidden_difference": 3,
+      "one_pin": 3
+    },
+    "eligible": 9,
+    "actual_first": 9,
+    "first_equal": 0,
+    "first_full": 9,
+    "choices": {
+      "present": {
+        "sole": 0,
+        "tied": 1,
+        "different": 8,
+        "beyond_two": 0
+      },
+      "clean": {
+        "sole": 0,
+        "tied": 1,
+        "different": 8,
+        "beyond_two": 0
+      }
+    }
+  },
+  "cuts": [
+    {
+      "seed": 113,
+      "stage": 1,
+      "predecessor": 1,
+      "visitor": 4,
+      "old": "aaaaaaaa00000000",
+      "cut": "A",
+      "post": {
+        "missing": "A",
+        "wires": {},
+        "fault": null
+      },
+      "twins": {
+        "before": 2,
+        "same_target": 2,
+        "hidden_difference": 2,
+        "one_pin": 2,
+        "kind": "enumerated",
+        "candidates": {
+          "before": [
+            "8888888888888888",
+            "f0f0f0f000000000"
+          ],
+          "same_target": [
+            "8888888888888888",
+            "f0f0f0f000000000"
+          ],
+          "hidden_difference": [
+            "8888888888888888",
+            "f0f0f0f000000000"
+          ],
+          "one_pin": [
+            "8888888888888888",
+            "f0f0f0f000000000"
+          ]
+        },
+        "witness": {
+          "command_index": [
+            1,
+            2
+          ],
+          "original": "Aaf",
+          "alternate": "Aef",
+          "pins_changed": 1,
+          "alternate_word": "8888888888888888",
+          "parent_levels": [
+            "open",
+            "000011",
+            "000011"
+          ],
+          "charged": [
+            1,
+            1
+          ],
+          "difference": "000011",
+          "values": "01",
+          "hidden_disagreements": 12,
+          "d_levels": [
+            "open",
+            "010001",
+            "010001"
+          ],
+          "d_words": [
+            "0000ffff00000000",
+            "0000ffff00000000"
+          ]
+        }
+      },
+      "old_hits": 5,
+      "intact_elsewhere": false,
+      "present": {
+        "kind": "different",
+        "cost": 1,
+        "count": 2,
+        "functions": {
+          "0000ffff00000000": [
+            "G",
+            "Gab"
+          ],
+          "aa55aa55aa55aa55": [
+            "E",
+            "Ecf"
+          ]
+        }
+      },
+      "clean": {
+        "kind": "different",
+        "cost": 1,
+        "count": 2,
+        "functions": {
+          "0000ffff00000000": [
+            "G",
+            "Gab"
+          ],
+          "aa55aa55aa55aa55": [
+            "E",
+            "Ecf"
+          ]
+        }
+      },
+      "first": {
+        "word": "0000ffff00000000",
+        "old": false,
+        "hits": 6,
+        "cost": 1,
+        "more_correct_possible": false,
+        "less_cost_for_perfect": false
+      }
+    },
+    {
+      "seed": 113,
+      "stage": 2,
+      "predecessor": 4,
+      "visitor": 14,
+      "old": "0000ffff00000000",
+      "cut": "G",
+      "post": {
+        "missing": "AG",
+        "wires": {},
+        "fault": null
+      },
+      "twins": {
+        "before": 0,
+        "same_target": 0,
+        "hidden_difference": 0,
+        "one_pin": 0,
+        "kind": "enumerated",
+        "candidates": {
+          "before": [],
+          "same_target": [],
+          "hidden_difference": [],
+          "one_pin": []
+        },
+        "witness": null
+      },
+      "old_hits": 3,
+      "intact_elsewhere": false,
+      "present": {
+        "kind": "different",
+        "cost": 1,
+        "count": 1,
+        "functions": {
+          "0033003300330033": [
+            "R",
+            "Rce"
+          ]
+        }
+      },
+      "clean": {
+        "kind": "different",
+        "cost": 1,
+        "count": 1,
+        "functions": {
+          "0033003300330033": [
+            "R",
+            "Rce"
+          ]
+        }
+      },
+      "first": {
+        "word": "0033003300330033",
+        "old": false,
+        "hits": 6,
+        "cost": 1,
+        "more_correct_possible": false,
+        "less_cost_for_perfect": false
+      }
+    },
+    {
+      "seed": 113,
+      "stage": 3,
+      "predecessor": 14,
+      "visitor": 22,
+      "old": "0033003300330033",
+      "cut": "R",
+      "post": {
+        "missing": "AGR",
+        "wires": {},
+        "fault": null
+      },
+      "twins": {
+        "before": 0,
+        "same_target": 0,
+        "hidden_difference": 0,
+        "one_pin": 0,
+        "kind": "enumerated",
+        "candidates": {
+          "before": [],
+          "same_target": [],
+          "hidden_difference": [],
+          "one_pin": []
+        },
+        "witness": null
+      },
+      "old_hits": 1,
+      "intact_elsewhere": false,
+      "present": {
+        "kind": "different",
+        "cost": 1,
+        "count": 1,
+        "functions": {
+          "5555aaaa5555aaaa": [
+            "X",
+            "Xbf"
+          ]
+        }
+      },
+      "clean": {
+        "kind": "different",
+        "cost": 1,
+        "count": 1,
+        "functions": {
+          "5555aaaa5555aaaa": [
+            "X",
+            "Xbf"
+          ]
+        }
+      },
+      "first": {
+        "word": "f0f0f0f000000000",
+        "old": false,
+        "hits": 6,
+        "cost": 2,
+        "more_correct_possible": false,
+        "less_cost_for_perfect": true
+      }
+    },
+    {
+      "seed": 227,
+      "stage": 1,
+      "predecessor": 2,
+      "visitor": 7,
+      "old": "ff33ff33ff33ff33",
+      "cut": "H",
+      "post": {
+        "missing": "H",
+        "wires": {},
+        "fault": null
+      },
+      "twins": {
+        "before": 0,
+        "same_target": 0,
+        "hidden_difference": 0,
+        "one_pin": 0,
+        "kind": "enumerated",
+        "candidates": {
+          "before": [],
+          "same_target": [],
+          "hidden_difference": [],
+          "one_pin": []
+        },
+        "witness": null
+      },
+      "old_hits": 4,
+      "intact_elsewhere": false,
+      "present": {
+        "kind": "different",
+        "cost": 1,
+        "count": 2,
+        "functions": {
+          "5555aaaa5555aaaa": [
+            "X",
+            "Xbf"
+          ],
+          "5555ffff5555ffff": [
+            "N",
+            "Nbf"
+          ]
+        }
+      },
+      "clean": {
+        "kind": "different",
+        "cost": 1,
+        "count": 2,
+        "functions": {
+          "5555aaaa5555aaaa": [
+            "X",
+            "Xbf"
+          ],
+          "5555ffff5555ffff": [
+            "N",
+            "Nbf"
+          ]
+        }
+      },
+      "first": {
+        "word": "5555aaaa5555aaaa",
+        "old": false,
+        "hits": 6,
+        "cost": 1,
+        "more_correct_possible": false,
+        "less_cost_for_perfect": false
+      }
+    },
+    {
+      "seed": 227,
+      "stage": 2,
+      "predecessor": 7,
+      "visitor": 18,
+      "old": "5555aaaa5555aaaa",
+      "cut": "X",
+      "post": {
+        "missing": "HX",
+        "wires": {},
+        "fault": null
+      },
+      "twins": {
+        "before": 0,
+        "same_target": 0,
+        "hidden_difference": 0,
+        "one_pin": 0,
+        "kind": "enumerated",
+        "candidates": {
+          "before": [],
+          "same_target": [],
+          "hidden_difference": [],
+          "one_pin": []
+        },
+        "witness": null
+      },
+      "old_hits": 6,
+      "intact_elsewhere": false,
+      "present": {
+        "kind": "tied",
+        "cost": 2,
+        "count": 14,
+        "functions": {
+          "000f000f0f000f00": [
+            "R",
+            "Eac",
+            "RdE"
+          ],
+          "00ff00ffff00ff00": [
+            "G",
+            "Eac",
+            "G1E"
+          ],
+          "030303030c0c0c0c": [
+            "R",
+            "Eae",
+            "RdE"
+          ],
+          "05050a0a05050a0a": [
+            "R",
+            "Ebf",
+            "RdE"
+          ],
+          "0909090909090909": [
+            "G",
+            "Eef",
+            "GEd"
+          ],
+          "0a050a050a050a05": [
+            "G",
+            "Ecf",
+            "GEd"
+          ],
+          "0f0f000000000f0f": [
+            "G",
+            "Eab",
+            "GEd"
+          ],
+          "33ff33ffcc00cc00": [
+            "E",
+            "EaN",
+            "Nce"
+          ],
+          "5555aaaa5555aaaa": [
+            "G",
+            "Ebf",
+            "G1E"
+          ],
+          "a9a9a9a9a9a9a9a9": [
+            "E",
+            "EfO",
+            "Ode"
+          ],
+          "aaa5aaa5aaa5aaa5": [
+            "E",
+            "EfO",
+            "Ocd"
+          ],
+          "fa05fa05fa05fa05": [
+            "E",
+            "EcO",
+            "Odf"
+          ],
+          "ffff0000f0f00f0f": [
+            "E",
+            "EbO",
+            "Oad"
+          ],
+          "fffff0f000000f0f": [
+            "E",
+            "EaO",
+            "Obd"
+          ]
+        }
+      },
+      "clean": {
+        "kind": "tied",
+        "cost": 2,
+        "count": 14,
+        "functions": {
+          "000f000f0f000f00": [
+            "R",
+            "Eac",
+            "RdE"
+          ],
+          "00ff00ffff00ff00": [
+            "G",
+            "Eac",
+            "G1E"
+          ],
+          "030303030c0c0c0c": [
+            "R",
+            "Eae",
+            "RdE"
+          ],
+          "05050a0a05050a0a": [
+            "R",
+            "Ebf",
+            "RdE"
+          ],
+          "0909090909090909": [
+            "G",
+            "Eef",
+            "GEd"
+          ],
+          "0a050a050a050a05": [
+            "G",
+            "Ecf",
+            "GEd"
+          ],
+          "0f0f000000000f0f": [
+            "G",
+            "Eab",
+            "GEd"
+          ],
+          "33ff33ffcc00cc00": [
+            "E",
+            "EaN",
+            "Nce"
+          ],
+          "5555aaaa5555aaaa": [
+            "G",
+            "Ebf",
+            "G1E"
+          ],
+          "a9a9a9a9a9a9a9a9": [
+            "E",
+            "EfO",
+            "Ode"
+          ],
+          "aaa5aaa5aaa5aaa5": [
+            "E",
+            "EfO",
+            "Ocd"
+          ],
+          "fa05fa05fa05fa05": [
+            "E",
+            "EcO",
+            "Odf"
+          ],
+          "ffff0000f0f00f0f": [
+            "E",
+            "EbO",
+            "Oad"
+          ],
+          "fffff0f000000f0f": [
+            "E",
+            "EaO",
+            "Obd"
+          ]
+        }
+      },
+      "first": {
+        "word": "00ff00ffff00ff00",
+        "old": false,
+        "hits": 6,
+        "cost": 2,
+        "more_correct_possible": false,
+        "less_cost_for_perfect": false
+      }
+    },
+    {
+      "seed": 227,
+      "stage": 3,
+      "predecessor": 18,
+      "visitor": 26,
+      "old": "00ff00ffff00ff00",
+      "cut": "T",
+      "post": {
+        "missing": "HTX",
+        "wires": {
+          "E": "ac"
+        },
+        "fault": null
+      },
+      "twins": {
+        "before": 0,
+        "same_target": 0,
+        "hidden_difference": 0,
+        "one_pin": 0,
+        "kind": "enumerated",
+        "candidates": {
+          "before": [],
+          "same_target": [],
+          "hidden_difference": [],
+          "one_pin": []
+        },
+        "witness": null
+      },
+      "old_hits": 4,
+      "intact_elsewhere": false,
+      "present": {
+        "kind": "different",
+        "cost": 1,
+        "count": 2,
+        "functions": {
+          "f00ff00ff00ff00f": [
+            "E",
+            "Ecd"
+          ],
+          "ffffffffff00ff00": [
+            "O",
+            "Oac"
+          ]
+        }
+      },
+      "clean": {
+        "kind": "different",
+        "cost": 1,
+        "count": 2,
+        "functions": {
+          "f00ff00ff00ff00f": [
+            "E",
+            "Ecd"
+          ],
+          "ffffffffff00ff00": [
+            "O",
+            "Oac"
+          ]
+        }
+      },
+      "first": {
+        "word": "ffffffffff00ff00",
+        "old": false,
+        "hits": 6,
+        "cost": 1,
+        "more_correct_possible": false,
+        "less_cost_for_perfect": false
+      }
+    },
+    {
+      "seed": 359,
+      "stage": 1,
+      "predecessor": 3,
+      "visitor": 11,
+      "old": "ffffff00ffffff00",
+      "cut": "O",
+      "post": {
+        "missing": "O",
+        "wires": {},
+        "fault": null
+      },
+      "twins": {
+        "before": 3,
+        "same_target": 3,
+        "hidden_difference": 3,
+        "one_pin": 3,
+        "kind": "enumerated",
+        "candidates": {
+          "before": [
+            "ffccffccffccffcc",
+            "ffffccccffffcccc",
+            "ffffffffffff0000"
+          ],
+          "same_target": [
+            "ffccffccffccffcc",
+            "ffffccccffffcccc",
+            "ffffffffffff0000"
+          ],
+          "hidden_difference": [
+            "ffccffccffccffcc",
+            "ffffccccffffcccc",
+            "ffffffffffff0000"
+          ],
+          "one_pin": [
+            "ffccffccffccffcc",
+            "ffffccccffffcccc",
+            "ffffffffffff0000"
+          ]
+        },
+        "witness": {
+          "command_index": [
+            1,
+            2
+          ],
+          "original": "Obc",
+          "alternate": "Obe",
+          "pins_changed": 1,
+          "alternate_word": "ffffccccffffcccc",
+          "parent_levels": [
+            "open",
+            "111010",
+            "111010"
+          ],
+          "charged": [
+            1,
+            1
+          ],
+          "difference": "000010",
+          "values": "01",
+          "hidden_disagreements": 11,
+          "d_levels": [
+            "open",
+            "110101",
+            "110101"
+          ],
+          "d_words": [
+            "ffffffffcccccccc",
+            "ffffffffcccccccc"
+          ]
+        }
+      },
+      "old_hits": 4,
+      "intact_elsewhere": false,
+      "present": {
+        "kind": "different",
+        "cost": 2,
+        "count": 43,
+        "functions": {
+          "0303fcfc0303fcfc": [
+            "E",
+            "EbR",
+            "Rde"
+          ],
+          "0f0f0f0f0f0ff0f0": [
+            "E",
+            "EdR",
+            "Rab"
+          ],
+          "0f0f0ff00f0f0ff0": [
+            "E",
+            "EdR",
+            "Rbc"
+          ],
+          "3333cccccccccccc": [
+            "X",
+            "Aab",
+            "XeA"
+          ],
+          "33cccccc33cccccc": [
+            "X",
+            "Abc",
+            "XeA"
+          ],
+          "3f3f3f3fc0c0c0c0": [
+            "X",
+            "Ade",
+            "XaA"
+          ],
+          "3fc03fc03fc03fc0": [
+            "X",
+            "Ade",
+            "XcA"
+          ],
+          "5f5f5f5fa0a0a0a0": [
+            "X",
+            "Adf",
+            "XaA"
+          ],
+          "5fa05fa05fa05fa0": [
+            "X",
+            "Adf",
+            "XcA"
+          ],
+          "c3c3ccccc3c3cccc": [
+            "E",
+            "EeH",
+            "Hbd"
+          ],
+          "cfcffcfccfcffcfc": [
+            "H",
+            "Ebd",
+            "HEe"
+          ],
+          "ddddddddeeeeeeee": [
+            "H",
+            "Eaf",
+            "HEe"
+          ],
+          "ddeeddeeddeeddee": [
+            "H",
+            "Ecf",
+            "HEe"
+          ],
+          "ff000ff0ff000ff0": [
+            "E",
+            "EcH",
+            "Hdb"
+          ],
+          "ff00ff0033cc33cc": [
+            "E",
+            "EcH",
+            "Hea"
+          ],
+          "ff00ff0055aa55aa": [
+            "E",
+            "EcH",
+            "Hfa"
+          ],
+          "ff0ffff0ff0ffff0": [
+            "H",
+            "Ebd",
+            "HEc"
+          ],
+          "ff33ff3300cc00cc": [
+            "E",
+            "EaH",
+            "Hec"
+          ],
+          "ff33ff33ffccffcc": [
+            "H",
+            "Eae",
+            "HEc"
+          ],
+          "ff55ff5500aa00aa": [
+            "E",
+            "EaH",
+            "Hfc"
+          ],
+          "ff55ff55ffaaffaa": [
+            "H",
+            "Eaf",
+            "HEc"
+          ],
+          "ff88ff88ff88ff88": [
+            "H",
+            "HNc",
+            "Nef"
+          ],
+          "ffa0ffa0ffa0ffa0": [
+            "H",
+            "HNc",
+            "Ndf"
+          ],
+          "ffaaffaaaaaaaaaa": [
+            "H",
+            "HNf",
+            "Nac"
+          ],
+          "ffaaffaaffaaffaa": [
+            "H",
+            "E0c",
+            "HEf"
+          ],
+          "ffc0ffc0ffc0ffc0": [
+            "H",
+            "HNc",
+            "Nde"
+          ],
+          "ffccccccffcccccc": [
+            "H",
+            "HNe",
+            "Nbc"
+          ],
+          "ffccffcccccccccc": [
+            "H",
+            "HNe",
+            "Nac"
+          ],
+          "ffccffccffccffcc": [
+            "H",
+            "E0c",
+            "HEe"
+          ],
+          "ffeeffeeffeeffee": [
+            "H",
+            "HRc",
+            "Ref"
+          ],
+          "ffff0f0f0000f0f0": [
+            "E",
+            "EaH",
+            "Hdb"
+          ],
+          "ffffcccccccccccc": [
+            "H",
+            "HNe",
+            "Nab"
+          ],
+          "ffffffff0f0ff0f0": [
+            "H",
+            "Ebd",
+            "HEa"
+          ],
+          "ffffffff33cc33cc": [
+            "H",
+            "Ece",
+            "HEa"
+          ],
+          "ffffffff55aa55aa": [
+            "H",
+            "Ecf",
+            "HEa"
+          ],
+          "ffffffff88888888": [
+            "H",
+            "HNa",
+            "Nef"
+          ],
+          "ffffffffa0a0a0a0": [
+            "H",
+            "HNa",
+            "Ndf"
+          ],
+          "ffffffffaaaaaaaa": [
+            "H",
+            "E0a",
+            "HEf"
+          ],
+          "ffffffffc0c0c0c0": [
+            "H",
+            "HNa",
+            "Nde"
+          ],
+          "ffffffffcccccccc": [
+            "H",
+            "E0a",
+            "HEe"
+          ],
+          "ffffffffeeeeeeee": [
+            "H",
+            "HRa",
+            "Ref"
+          ],
+          "ffffffffffaaffaa": [
+            "H",
+            "HRa",
+            "Rcf"
+          ],
+          "ffffffffffccffcc": [
+            "H",
+            "HRa",
+            "Rce"
+          ]
+        }
+      },
+      "clean": {
+        "kind": "different",
+        "cost": 2,
+        "count": 43,
+        "functions": {
+          "0303fcfc0303fcfc": [
+            "E",
+            "EbR",
+            "Rde"
+          ],
+          "0f0f0f0f0f0ff0f0": [
+            "E",
+            "EdR",
+            "Rab"
+          ],
+          "0f0f0ff00f0f0ff0": [
+            "E",
+            "EdR",
+            "Rbc"
+          ],
+          "3333cccccccccccc": [
+            "X",
+            "Aab",
+            "XeA"
+          ],
+          "33cccccc33cccccc": [
+            "X",
+            "Abc",
+            "XeA"
+          ],
+          "3f3f3f3fc0c0c0c0": [
+            "X",
+            "Ade",
+            "XaA"
+          ],
+          "3fc03fc03fc03fc0": [
+            "X",
+            "Ade",
+            "XcA"
+          ],
+          "5f5f5f5fa0a0a0a0": [
+            "X",
+            "Adf",
+            "XaA"
+          ],
+          "5fa05fa05fa05fa0": [
+            "X",
+            "Adf",
+            "XcA"
+          ],
+          "c3c3ccccc3c3cccc": [
+            "E",
+            "EeH",
+            "Hbd"
+          ],
+          "cfcffcfccfcffcfc": [
+            "H",
+            "Ebd",
+            "HEe"
+          ],
+          "ddddddddeeeeeeee": [
+            "H",
+            "Eaf",
+            "HEe"
+          ],
+          "ddeeddeeddeeddee": [
+            "H",
+            "Ecf",
+            "HEe"
+          ],
+          "ff000ff0ff000ff0": [
+            "E",
+            "EcH",
+            "Hdb"
+          ],
+          "ff00ff0033cc33cc": [
+            "E",
+            "EcH",
+            "Hea"
+          ],
+          "ff00ff0055aa55aa": [
+            "E",
+            "EcH",
+            "Hfa"
+          ],
+          "ff0ffff0ff0ffff0": [
+            "H",
+            "Ebd",
+            "HEc"
+          ],
+          "ff33ff3300cc00cc": [
+            "E",
+            "EaH",
+            "Hec"
+          ],
+          "ff33ff33ffccffcc": [
+            "H",
+            "Eae",
+            "HEc"
+          ],
+          "ff55ff5500aa00aa": [
+            "E",
+            "EaH",
+            "Hfc"
+          ],
+          "ff55ff55ffaaffaa": [
+            "H",
+            "Eaf",
+            "HEc"
+          ],
+          "ff88ff88ff88ff88": [
+            "H",
+            "HNc",
+            "Nef"
+          ],
+          "ffa0ffa0ffa0ffa0": [
+            "H",
+            "HNc",
+            "Ndf"
+          ],
+          "ffaaffaaaaaaaaaa": [
+            "H",
+            "HNf",
+            "Nac"
+          ],
+          "ffaaffaaffaaffaa": [
+            "H",
+            "E0c",
+            "HEf"
+          ],
+          "ffc0ffc0ffc0ffc0": [
+            "H",
+            "HNc",
+            "Nde"
+          ],
+          "ffccccccffcccccc": [
+            "H",
+            "HNe",
+            "Nbc"
+          ],
+          "ffccffcccccccccc": [
+            "H",
+            "HNe",
+            "Nac"
+          ],
+          "ffccffccffccffcc": [
+            "H",
+            "E0c",
+            "HEe"
+          ],
+          "ffeeffeeffeeffee": [
+            "H",
+            "HRc",
+            "Ref"
+          ],
+          "ffff0f0f0000f0f0": [
+            "E",
+            "EaH",
+            "Hdb"
+          ],
+          "ffffcccccccccccc": [
+            "H",
+            "HNe",
+            "Nab"
+          ],
+          "ffffffff0f0ff0f0": [
+            "H",
+            "Ebd",
+            "HEa"
+          ],
+          "ffffffff33cc33cc": [
+            "H",
+            "Ece",
+            "HEa"
+          ],
+          "ffffffff55aa55aa": [
+            "H",
+            "Ecf",
+            "HEa"
+          ],
+          "ffffffff88888888": [
+            "H",
+            "HNa",
+            "Nef"
+          ],
+          "ffffffffa0a0a0a0": [
+            "H",
+            "HNa",
+            "Ndf"
+          ],
+          "ffffffffaaaaaaaa": [
+            "H",
+            "E0a",
+            "HEf"
+          ],
+          "ffffffffc0c0c0c0": [
+            "H",
+            "HNa",
+            "Nde"
+          ],
+          "ffffffffcccccccc": [
+            "H",
+            "E0a",
+            "HEe"
+          ],
+          "ffffffffeeeeeeee": [
+            "H",
+            "HRa",
+            "Ref"
+          ],
+          "ffffffffffaaffaa": [
+            "H",
+            "HRa",
+            "Rcf"
+          ],
+          "ffffffffffccffcc": [
+            "H",
+            "HRa",
+            "Rce"
+          ]
+        }
+      },
+      "first": {
+        "word": "ffffffffcccccccc",
+        "old": false,
+        "hits": 6,
+        "cost": 2,
+        "more_correct_possible": false,
+        "less_cost_for_perfect": false
+      }
+    },
+    {
+      "seed": 359,
+      "stage": 2,
+      "predecessor": 11,
+      "visitor": 19,
+      "old": "ffffffffcccccccc",
+      "cut": "H",
+      "post": {
+        "missing": "HO",
+        "wires": {
+          "T": "a"
+        },
+        "fault": null
+      },
+      "twins": {
+        "before": 1,
+        "same_target": 1,
+        "hidden_difference": 1,
+        "one_pin": 1,
+        "kind": "enumerated",
+        "candidates": {
+          "before": [
+            "ffffffffaaaaaaaa"
+          ],
+          "same_target": [
+            "ffffffffaaaaaaaa"
+          ],
+          "hidden_difference": [
+            "ffffffffaaaaaaaa"
+          ],
+          "one_pin": [
+            "ffffffffaaaaaaaa"
+          ]
+        },
+        "witness": {
+          "command_index": [
+            1,
+            3
+          ],
+          "original": "HTe",
+          "alternate": "HTf",
+          "pins_changed": 1,
+          "alternate_word": "ffffffffaaaaaaaa",
+          "parent_levels": [
+            "open",
+            "110101",
+            "110101"
+          ],
+          "charged": [
+            2,
+            2
+          ],
+          "difference": "000010",
+          "values": "10",
+          "hidden_disagreements": 12,
+          "d_levels": [
+            "open",
+            "111100",
+            "111100"
+          ],
+          "d_words": [
+            "33cc33cc33cc33cc",
+            "33cc33cc33cc33cc"
+          ]
+        }
+      },
+      "old_hits": 6,
+      "intact_elsewhere": false,
+      "present": {
+        "kind": "different",
+        "cost": 1,
+        "count": 2,
+        "functions": {
+          "33cc33cc33cc33cc": [
+            "X",
+            "Xce"
+          ],
+          "a5a5a5a5a5a5a5a5": [
+            "E",
+            "Edf"
+          ]
+        }
+      },
+      "clean": {
+        "kind": "different",
+        "cost": 1,
+        "count": 2,
+        "functions": {
+          "33cc33cc33cc33cc": [
+            "X",
+            "Xce"
+          ],
+          "a5a5a5a5a5a5a5a5": [
+            "E",
+            "Edf"
+          ]
+        }
+      },
+      "first": {
+        "word": "33cc33cc33cc33cc",
+        "old": false,
+        "hits": 6,
+        "cost": 1,
+        "more_correct_possible": false,
+        "less_cost_for_perfect": false
+      }
+    },
+    {
+      "seed": 359,
+      "stage": 3,
+      "predecessor": 19,
+      "visitor": 28,
+      "old": "33cc33cc33cc33cc",
+      "cut": "X",
+      "post": {
+        "missing": "HOX",
+        "wires": {
+          "T": "a"
+        },
+        "fault": null
+      },
+      "twins": {
+        "before": 0,
+        "same_target": 0,
+        "hidden_difference": 0,
+        "one_pin": 0,
+        "kind": "enumerated",
+        "candidates": {
+          "before": [],
+          "same_target": [],
+          "hidden_difference": [],
+          "one_pin": []
+        },
+        "witness": null
+      },
+      "old_hits": 5,
+      "intact_elsewhere": false,
+      "present": {
+        "kind": "different",
+        "cost": 2,
+        "count": 16,
+        "functions": {
+          "5656565656565656": [
+            "E",
+            "EfR",
+            "Rde"
+          ],
+          "5a5a5a5a5a5a5a5a": [
+            "G",
+            "Edf",
+            "G1E"
+          ],
+          "5a5a5a5af0f0f0f0": [
+            "E",
+            "EdN",
+            "Naf"
+          ],
+          "5a5af0f05a5af0f0": [
+            "E",
+            "EdN",
+            "Nbf"
+          ],
+          "5af05af05af05af0": [
+            "E",
+            "EdN",
+            "Ncf"
+          ],
+          "6666666666666666": [
+            "G",
+            "Eef",
+            "G1E"
+          ],
+          "66666666cccccccc": [
+            "E",
+            "EeN",
+            "Naf"
+          ],
+          "6666cccc6666cccc": [
+            "E",
+            "EeN",
+            "Nbf"
+          ],
+          "66cc66cc66cc66cc": [
+            "E",
+            "EeN",
+            "Ncf"
+          ],
+          "6a6a6a6a6a6a6a6a": [
+            "E",
+            "EfN",
+            "Nde"
+          ],
+          "eeeeeeeeeeeeeeee": [
+            "E",
+            "E0R",
+            "Ref"
+          ],
+          "fafafafafafafafa": [
+            "E",
+            "E0R",
+            "Rdf"
+          ],
+          "ff00ff000ff00ff0": [
+            "E",
+            "EcN",
+            "NdT"
+          ],
+          "ff00ff0033cc33cc": [
+            "E",
+            "EcN",
+            "NeT"
+          ],
+          "ffccffccffccffcc": [
+            "E",
+            "E0R",
+            "Rce"
+          ],
+          "fff0fff0fff0fff0": [
+            "E",
+            "E0R",
+            "Rcd"
+          ]
+        }
+      },
+      "clean": {
+        "kind": "different",
+        "cost": 2,
+        "count": 14,
+        "functions": {
+          "5656565656565656": [
+            "E",
+            "EfR",
+            "Rde"
+          ],
+          "5a5a5a5a5a5a5a5a": [
+            "G",
+            "Edf",
+            "G1E"
+          ],
+          "5a5a5a5af0f0f0f0": [
+            "E",
+            "EdN",
+            "Naf"
+          ],
+          "5a5af0f05a5af0f0": [
+            "E",
+            "EdN",
+            "Nbf"
+          ],
+          "5af05af05af05af0": [
+            "E",
+            "EdN",
+            "Ncf"
+          ],
+          "6666666666666666": [
+            "G",
+            "Eef",
+            "G1E"
+          ],
+          "66666666cccccccc": [
+            "E",
+            "EeN",
+            "Naf"
+          ],
+          "6666cccc6666cccc": [
+            "E",
+            "EeN",
+            "Nbf"
+          ],
+          "66cc66cc66cc66cc": [
+            "E",
+            "EeN",
+            "Ncf"
+          ],
+          "6a6a6a6a6a6a6a6a": [
+            "E",
+            "EfN",
+            "Nde"
+          ],
+          "eeeeeeeeeeeeeeee": [
+            "E",
+            "E0R",
+            "Ref"
+          ],
+          "fafafafafafafafa": [
+            "E",
+            "E0R",
+            "Rdf"
+          ],
+          "ffccffccffccffcc": [
+            "E",
+            "E0R",
+            "Rce"
+          ],
+          "fff0fff0fff0fff0": [
+            "E",
+            "E0R",
+            "Rcd"
+          ]
+        }
+      },
+      "first": {
+        "word": "fff0fff0fff0fff0",
+        "old": false,
+        "hits": 6,
+        "cost": 2,
+        "more_correct_possible": false,
+        "less_cost_for_perfect": false
+      }
+    }
+  ]
+}
