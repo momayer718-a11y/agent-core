@@ -4,7 +4,7 @@ import sys
 from collections import Counter
 from . import (world as w,extract,verify,report,history,recognition,reference,price,twoviews)
 from .surface import dump,require
-from . import equivalence,diagnosis,orbit,alternate,appendix,lens,holdout,figures,unseen
+from . import equivalence,diagnosis,orbit,alternate,appendix,lens,holdout,figures,unseen,timeline
 from .relay import verify as relay,history as rh
 from .prism import verify as diagnostic,history as ph
 
@@ -69,6 +69,7 @@ def check(upto=4,git=False):
         total.update(read_evidence(a,material['checked'][str(a)]))
         data['primary']=material['double_check']
     if upto>=2:
+        compare('correction.svg',figures.correction())
         for key,value in holdout.render().items():
             compare(key,value)
     if upto>=3:
@@ -95,6 +96,8 @@ def check(upto=4,git=False):
             extra=ph.verify()[1]+(rh.verify()[1] if upto==4 else [])
         else:
             extra=[]
+        if upto==4:
+            compare('TIMELINE.md',timeline.report())
         data['separate_commits']=sum(len(history_data[i]) for i in range(1,n+1))+len(extra)
         require(data['separate_commits']==total['closed'],'missing public commit')
     return dict(instrument=design,local_summary_checked=dict(total),**data)

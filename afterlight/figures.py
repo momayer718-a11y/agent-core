@@ -62,3 +62,49 @@ def witness():
     fig.text(65,443,'、'.join(map(str,v['permitted']))+' 粒',27,green,680)
     fig.text(1052,442,'这时 64 粒就足以排除 K',22,warm,650,'end')
     return fig.render()
+
+
+def correction(h=None):
+    h=pages.replay(2) if h is None else h
+    a,b=h['06-28-S'],h['06-28-B']
+    x,y=a['answer'],b['answer']
+    require(a['view']==b['view'] and a['case']['incident']==b['case']['incident']==0 and
+            a['case']['model']==b['case']['model'] and not a['tests'] and b['tests']==[x,y],'wrong pair')
+    require([x['expr'],y['expr']]==['u'*10,'u'*11] and [x['score'],y['score']]==[16,256]
+            and [x['parts'],y['parts']]==[[872],[871]],'wrong actions')
+    v=a['view']
+    peak=max(v['dust'])
+    high=[t for t in v['sight'] if v['dust'][t]==peak]
+    physical=w.steps(28,2)
+    def effect(t):
+        return w.transmit(28,physical[t],'S')
+    outputs=[effect(t) for t in high]
+    require(outputs==[2,2,5,5,4,4] and effect(872)==1 and high[0]==871,'wrong signals')
+    require(w.consequence(a)=={'S':1} and w.consequence(b)=={'B':0},'wrong route')
+    largest=max(v['dust'][t] for t in w.ALL if effect(t)==1)
+    require(largest==128,'wrong cost')
+    fig=Chart(562,'同一张题面，错误反而造出了条件 1',
+              '两人都收到 0。S 用十个 u 得 16 粒，发出 1。B 试过同一动作又多走一步。'
+              '把它的满分动作按 S 重算只能发出 2。S 的六个满分动作都不能发出 1。')
+    fig.text(40,43,'AGENT CORE    /    余光     28',16,green,650)
+    fig.text(40,93,'多退一步拿到满分，却失去了再造条件 1 的机会',34,ink,700)
+    fig.text(40,132,'两位访客看到相同的世界。这里把两种行动都放回打乱关系的 S，比较它们的后果。',20,mid)
+    for sx,v in [(62,'往回走'),(277,'停在'),(458,'收获'),(665,'按 S 传递'),(906,'证据')]:
+        fig.text(sx,190,v,18,mid,550)
+    for start,count,act,color,background,note in [
+            (208,10,x,green,'#dceee6','S 实际行动'),(308,11,y,ink,'#ffffff','替换动作')]:
+        t=act['parts'][0]
+        fig.box(40,start,1040,86,background)
+        for xx,label in [(62,str(count)+' 步'),(277,t),(458,str(act['score'])+' 粒'),(730,effect(t))]:
+            fig.text(xx,start+55,label,32,color,680)
+        fig.line(f'M609 {start+43} H657 M647 {start+33} L657 {start+43} L647 {start+53}',color)
+        fig.text(906,start+52,note,21,color,560)
+    fig.text(44,449,'六个满分动作依次给出',21,mid,540)
+    for i,val in enumerate(outputs):
+        xx=305+55*i
+        fig.box(xx,416,44,46,'#ffffff',8)
+        fig.text(xx+22,448,val,24,ink,650,'middle')
+    fig.text(680,448,'没有一个能造出条件 1。',23,warm,640)
+    fig.line('M41 485 H1079','#d0d8ce')
+    fig.text(44,526,'对照 B 试过 10 步，最后选了 11 步。B 的实际传递被截断，输出为 0。',20,mid)
+    return fig.render()
