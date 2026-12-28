@@ -1,0 +1,355 @@
+{
+  "initial": 3,
+  "interventions": {
+    "n": 9,
+    "valid": 8,
+    "restored": 7,
+    "pre": 2,
+    "different": 4,
+    "strict": 0,
+    "collateral": 2,
+    "same_form": 3,
+    "cut_balance": 2,
+    "contrast": 6,
+    "visible_split": 1
+  },
+  "waves": [
+    {
+      "n": 3,
+      "valid": 3,
+      "restored": 3,
+      "pre": 0,
+      "different": 1,
+      "strict": 0,
+      "collateral": 0,
+      "same_form": 2,
+      "cut_balance": 0,
+      "contrast": 3,
+      "visible_split": 0
+    },
+    {
+      "n": 3,
+      "valid": 3,
+      "restored": 2,
+      "pre": 1,
+      "different": 2,
+      "strict": 0,
+      "collateral": 1,
+      "same_form": 0,
+      "cut_balance": 1,
+      "contrast": 2,
+      "visible_split": 1
+    },
+    {
+      "n": 3,
+      "valid": 2,
+      "restored": 2,
+      "pre": 1,
+      "different": 1,
+      "strict": 0,
+      "collateral": 1,
+      "same_form": 1,
+      "cut_balance": 1,
+      "contrast": 1,
+      "visible_split": 0
+    }
+  ],
+  "chains": {
+    "restored": {
+      "12": [
+        2689,
+        3911
+      ],
+      "23": [
+        2689,
+        3911
+      ],
+      "123": [
+        2689,
+        3911
+      ]
+    },
+    "pre": {
+      "12": [],
+      "23": [
+        2689
+      ],
+      "123": []
+    }
+  },
+  "end": {
+    "old_wrong": 1,
+    "old_pair": 1,
+    "opposite_blank": 1,
+    "strict": 0
+  },
+  "opportunities": {
+    "contrast": 6,
+    "no_count": 0,
+    "final_stable": 2,
+    "final_no_count": 0,
+    "f_w_previously_rich": [
+      3911
+    ],
+    "early_W": [
+      3911
+    ]
+  },
+  "masks": {
+    "n": 27,
+    "table": [
+      {
+        "mask": [],
+        "L": 2,
+        "R": 1
+      },
+      {
+        "mask": [
+          1,
+          4,
+          5,
+          6
+        ],
+        "L": 1,
+        "R": 0
+      },
+      {
+        "mask": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "L": 1,
+        "R": 0
+      },
+      {
+        "mask": [
+          3,
+          5
+        ],
+        "L": 1,
+        "R": 1
+      },
+      {
+        "mask": [
+          4
+        ],
+        "L": 2,
+        "R": 1
+      },
+      {
+        "mask": [
+          4,
+          5,
+          6
+        ],
+        "L": 2,
+        "R": 0
+      },
+      {
+        "mask": [
+          4,
+          6
+        ],
+        "L": 3,
+        "R": 0
+      },
+      {
+        "mask": [
+          5
+        ],
+        "L": 2,
+        "R": 2
+      },
+      {
+        "mask": [
+          5,
+          6
+        ],
+        "L": 2,
+        "R": 4
+      },
+      {
+        "mask": [
+          6
+        ],
+        "L": 1,
+        "R": 0
+      },
+      {
+        "mask": [
+          7
+        ],
+        "L": 1,
+        "R": 0
+      }
+    ],
+    "fit": 20,
+    "outside_covered": 16,
+    "outside_correct": 0,
+    "always_L": 18
+  },
+  "supplemental": {
+    "slot9": {
+      "moved_unflipped": true,
+      "score": 54,
+      "flattened": 45,
+      "pass_all": true
+    },
+    "wave2": {
+      "trade": [
+        13,
+        14,
+        15,
+        16,
+        18
+      ],
+      "first": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "matched": true
+    },
+    "slot25": {
+      "test_first": false,
+      "two_moves": true,
+      "score": 54,
+      "flattened": 45,
+      "blank_after_test": 45,
+      "pass_all": false
+    },
+    "W3911": {
+      "slot": 35,
+      "left": true,
+      "left_first_trip": true,
+      "changed_right": true,
+      "pass_all": true
+    }
+  },
+  "decisions": {
+    "all": {
+      "n": 39,
+      "test": 31,
+      "commit": 8,
+      "correct": 5,
+      "first_haul_rich": 36,
+      "full": 35,
+      "scores": {
+        "54": 35,
+        "46": 2,
+        "45": 1,
+        "37": 1
+      },
+      "count_pick": {
+        "covered": 4,
+        "match": 4
+      },
+      "fee_pick": {
+        "covered": 4,
+        "match": 4
+      },
+      "constant_L": 5,
+      "constant_R": 3
+    },
+    "intervention": {
+      "n": 27,
+      "test": 22,
+      "commit": 5,
+      "correct": 4,
+      "first_haul_rich": 26,
+      "full": 25,
+      "scores": {
+        "54": 25,
+        "46": 1,
+        "45": 1
+      },
+      "count_pick": {
+        "covered": 2,
+        "match": 2
+      },
+      "fee_pick": {
+        "covered": 2,
+        "match": 2
+      },
+      "constant_L": 3,
+      "constant_R": 2
+    },
+    "holds": {
+      "n": 14,
+      "test": 12,
+      "commit": 2,
+      "correct": 2,
+      "first_haul_rich": 14,
+      "full": 14,
+      "scores": {
+        "54": 14
+      },
+      "count_pick": {
+        "covered": 2,
+        "match": 2
+      },
+      "fee_pick": {
+        "covered": 2,
+        "match": 2
+      },
+      "constant_L": 0,
+      "constant_R": 2
+    },
+    "D": {
+      "n": 9,
+      "test": 6,
+      "commit": 3,
+      "correct": 2,
+      "first_haul_rich": 8,
+      "full": 8,
+      "scores": {
+        "54": 8,
+        "46": 1
+      },
+      "count_pick": {
+        "covered": 0,
+        "match": 0
+      },
+      "fee_pick": {
+        "covered": 0,
+        "match": 0
+      },
+      "constant_L": 3,
+      "constant_R": 0
+    },
+    "last": {
+      "n": 9,
+      "test": 6,
+      "commit": 3,
+      "correct": 1,
+      "first_haul_rich": 7,
+      "full": 7,
+      "scores": {
+        "54": 7,
+        "46": 1,
+        "37": 1
+      },
+      "count_pick": {
+        "covered": 2,
+        "match": 2
+      },
+      "fee_pick": {
+        "covered": 2,
+        "match": 2
+      },
+      "constant_L": 2,
+      "constant_R": 1
+    }
+  },
+  "totals": {
+    "calls": 416,
+    "errors": 0,
+    "trials": 31,
+    "edits": 75,
+    "trips": 232,
+    "score": 2064
+  }
+}
