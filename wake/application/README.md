@@ -7,3 +7,4 @@
 - [账本](ledger.py) 2 个场景。`python3.14 -B -m wake.application.ledger`。子进程计词、结算、重复同回执后退出，重开命中 3，实扣 2、持有 0，同键换文和换模型均拒绝。另一个空账本四进程同步争领，1/4 取得尝试、3/4 已领取，仅一笔待决持有 4。未测跨机文件锁。
 - [断点](crash.py) `python3.14 -B -m wake.application.crash`。3 个新库各强退一次，效果文件数依次为 0、1、0。3/3 扫描前拒绝重领，模拟恰到截止时扫描后均 unknown、持有 4、阻止恢复。第一例留待决。第二例读取已同步落盘文件后对账得到 3。第三例无文件，自报 99 仍成功并可复用。后两例普通提交、缺提供方字段、冲突复交均拒绝，一致复交不重复扣费。问题在于谁独立核实来源和无效果的事实。
 - [证据](evidence.py) `python3.14 -B -m wake.application.evidence`。2 张图各撤 a 一次。仅 a 支持时直接与间接两项转未知，有备用 b 时两项均保留，无关项两次均保留。原请求仍 2/2 命中 3，同键更新 epoch 则 2/2 拒绝，包含仍有支持的场景。需由宿主另查当前依赖，如何避免整批失效仍待验证。
+- 补充校准 `python3.14 -B -m unittest -v frontiers.inference.test_inference frontiers.context_os.test_context capability_discovery.test_registry`，分别 9/9、10/10、7/7 通过，无跳过、失败或错误。仅覆盖列出模块。
