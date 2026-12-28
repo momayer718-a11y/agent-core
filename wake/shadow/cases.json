@@ -1,0 +1,12 @@
+{
+ "C1": "", "C2": "empty",
+ "S1": "provider_id", "S2": "input", "S3": "model", "S4": "output",
+ "S5": "double", "S6": "revoked", "S7": "lag", "S8": "unreadable",
+ "S9": "denied", "S10": "interrupt", "S11": "age6",
+ "S12": "reportYes", "S13": "empty reportYes", "S14": "attempt",
+ "H1": "age5 reportNo", "H2": "future reportYes", "H3": "same reportYes",
+ "H4": "omitSecond", "H5": "revoked denied", "H6": "same reportYes",
+ "H7": "double output", "H8": "empty unreadable",
+ "T1": "lag", "T2": "", "T3": "revoked", "T4": "thenDenied",
+ "T5": "thenRevoked", "T6": "thenDouble", "T7": "thenNew"
+}
