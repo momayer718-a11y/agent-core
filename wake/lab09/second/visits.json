@@ -1,0 +1,179 @@
+{
+ "rows": 16,
+ "optimal": [
+  8,
+  8
+ ],
+ "totals": {
+  "shared": {
+   "contact": 1,
+   "undo": 1,
+   "blocked": 2,
+   "only_optimal_after": 1
+  },
+  "cut": {
+   "contact": 0,
+   "undo": 0,
+   "blocked": 3,
+   "only_optimal_after": 0
+  },
+  "action_diff": [
+   "23"
+  ],
+  "final_diff": []
+ },
+ "records": {
+  "11": {
+   "shared": {
+    "first": "1100",
+    "read": "1100",
+    "action": 1,
+    "final": "0100",
+    "contact": false,
+    "undo": false,
+    "blocked": false,
+    "optimal_read": [
+     1,
+     4
+    ],
+    "optimal_base": [
+     1,
+     4
+    ],
+    "only_optimal_after": false
+   },
+   "cut": {
+    "first": "1100",
+    "read": "1100",
+    "action": 1,
+    "final": "0100",
+    "contact": false,
+    "undo": false,
+    "blocked": false,
+    "optimal_read": [
+     1,
+     4
+    ],
+    "optimal_base": [
+     1,
+     4
+    ],
+    "only_optimal_after": false
+   }
+  },
+  "23": {
+   "cut": {
+    "first": "1110",
+    "read": "1010",
+    "action": 0,
+    "final": "1010",
+    "contact": false,
+    "undo": false,
+    "blocked": true,
+    "optimal_read": [
+     0
+    ],
+    "optimal_base": [
+     0
+    ],
+    "only_optimal_after": false
+   },
+   "shared": {
+    "first": "1110",
+    "read": "1110",
+    "action": 2,
+    "final": "1010",
+    "contact": true,
+    "undo": true,
+    "blocked": false,
+    "optimal_read": [
+     2
+    ],
+    "optimal_base": [
+     0
+    ],
+    "only_optimal_after": true
+   }
+  },
+  "37": {
+   "shared": {
+    "first": "1110",
+    "read": "0110",
+    "action": 0,
+    "final": "0110",
+    "contact": false,
+    "undo": false,
+    "blocked": true,
+    "optimal_read": [
+     0,
+     2,
+     3
+    ],
+    "optimal_base": [
+     0,
+     2,
+     3
+    ],
+    "only_optimal_after": false
+   },
+   "cut": {
+    "first": "1110",
+    "read": "0110",
+    "action": 0,
+    "final": "0110",
+    "contact": false,
+    "undo": false,
+    "blocked": true,
+    "optimal_read": [
+     0,
+     2,
+     3
+    ],
+    "optimal_base": [
+     0,
+     2,
+     3
+    ],
+    "only_optimal_after": false
+   }
+  },
+  "59": {
+   "cut": {
+    "first": "1011",
+    "read": "0011",
+    "action": 1,
+    "final": "1011",
+    "contact": false,
+    "undo": false,
+    "blocked": true,
+    "optimal_read": [
+     1,
+     4
+    ],
+    "optimal_base": [
+     1,
+     4
+    ],
+    "only_optimal_after": false
+   },
+   "shared": {
+    "first": "1011",
+    "read": "0011",
+    "action": 1,
+    "final": "1011",
+    "contact": false,
+    "undo": false,
+    "blocked": true,
+    "optimal_read": [
+     1,
+     4
+    ],
+    "optimal_base": [
+     1,
+     4
+    ],
+    "only_optimal_after": false
+   }
+  }
+ }
+}
