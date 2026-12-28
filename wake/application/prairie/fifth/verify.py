@@ -4,6 +4,8 @@ from itertools import product
 import json
 from pathlib import Path
 
+from cases import explain
+
 
 def check(ok, detail):
     if not ok:
@@ -121,7 +123,8 @@ def passed(r):
 
 def summary(label, rows):
     print(label, len(rows), 'graphs', sum(r['states'] for r in rows), 'states',
-          sum(r['edges'] for r in rows), 'edges', sum(map(passed, rows)), 'pass')
+          sum(r['edges'] for r in rows), 'edges', sum(map(passed, rows)), 'pass', sum(r['longest'] < 0 for r in rows), 'cyclic',
+          sum(r['bad'] > 0 for r in rows), 'with bad sinks')
 
 
 def audit_edge():
@@ -129,6 +132,7 @@ def audit_edge():
     check([(r['n'], r['mask']) for r in rows] == list(product(range(3, 9), range(16))), 'edge domain')
     for r in rows:
         replay(r, interlocked(r['n'], r['mask']))
+        check(passed(r) == bool(r['mask'] & 1), r)
     summary('edge', rows)
 
 
@@ -144,6 +148,7 @@ def audit_wire():
         expected.remove((n, w, dirty))
         check(r['predict'] == (w.count('B') > 0 or (not dirty and set(w) == {'R'})), r)
         replay(r, visibility(w), dirty)
+        check(passed(r) == (r['predict'] or w in ('LLL', 'RRR')), r)
     check(not expected, 'wire domain')
     for dirty in (False, True):
         group = [r for r in rows if r['dirty'] == dirty]
@@ -220,6 +225,12 @@ def audit_split(row, alphabets, children, lit='1-'):
         edges += len(adj)
         if not adj and not terminal_ok(x):
             bad += 1
+    if 'roles' in row:
+        # Post-hoc attribution only. Do not change the registered failure test.
+        for x, links in graph.items():
+            if not links and not terminal_ok(x):
+                check('b' in x and terminal_ok(x.replace('b', '0')), (row, x))
+        explain(row, graph, check)
     for x in clean:
         if terminal_ok(x):
             cache += bool(graph[x])
@@ -251,9 +262,74 @@ def audit_contacts():
         pred = {p[1], q[1]} == {'C', 'W'} and all(
             t[2] == 'C' and t[:2] != 'DC' for t in (p, q))
         check(r['predict'] == pred, r)
+        check(passed(r) == pred, r)
         audit_split(r, ['0au+yc1-']*2+['0au1-']*(n-2), lambda x: three_values(x, r['pair']))
     check(not cases, 'contact domain')
     summary('contact', rows)
+    print('prediction errors', sum(passed(r) != r['predict'] for r in rows))
+
+
+def binary_rules(config):
+    n = config['n']
+    roles, pre, post = config['roles'], config['pre'], config['post']
+    # Explicit pair (F,L) by public phase. The two outputs are never sampled together.
+    signal = {ch: pair for chars, pair in [('0abug', (0, 0)), ('+tyc', (1, 0)),
+                                         ('s', (1, 1)), ('1-', (0, 1))] for ch in chars}
+    programs = []
+    for i in range(n):
+        if i >= 2:
+            ops = {'0': (i-1, 'L', 'a', None), 'a': ((i+1) % n, 'L', 'u', None), 'u': '1'}
+        else:
+            lead = pre if roles[i] == 'C' else 'L'
+            ops = {'0': (n-1 if i == 0 else 2, 'L', 'a', None),
+                   'a': (1-i, lead[0], 'b' if lead in ('FL', 'LF') else 'u', None),
+                   'b': (1-i, lead[-1], 'u', None),
+                   'u': '+', 'c': '0', 'y': {'G': 'g', 'B': 's'}[config['bridges'][i]],
+                   's': '1', 'g': '1'}
+            for src, pin, dst in zip('+t', post[i], 'ty'):
+                on = None if (roles[i]+pin == 'WF') else 'c'
+                ops[src] = (1-i, pin, dst, on)
+        ops['1'] = (i-1, 'L', None, '-')
+        ops['-'] = '0'
+        for src, action in ops.items():
+            if isinstance(action, tuple):
+                check(all(v is None or signal[v] == signal[src] for v in action[2:]), action)
+            else:
+                check(sum(a != b for a, b in zip(signal[src], signal[action])) == 1, action)
+        programs.append(ops)
+
+    def children(x):
+        for i, c in enumerate(x):
+            action = programs[i][c]
+            if isinstance(action, tuple):
+                source, pin, zero, one = action
+                out = (zero, one)[signal[x[source]]['FL'.index(pin)]]
+            else:
+                out = action
+            if out:
+                yield i, x[:i]+out+x[i+1:]
+    return children
+
+
+def audit_bits():
+    rows = read('bits')
+    keys = set(product(range(3, 6), ['WC', 'CW'], ['L', 'F', 'LF', 'FL'],
+                       ['GG', 'GB', 'BG', 'BB'], ['LF', 'FL'], ['LF', 'FL'], [True, False]))
+    for r in rows:
+        n = r['n']
+        keys.remove((n, r['roles'], r['pre'], r['bridges'], *r['post'], r['dirty']))
+        pred = 'G' not in r['bridges'] and 'LF' not in r['post'] and set(r['pre']) == set('FL')
+        check(pred == r['predict'], r)
+        letters = []
+        for b, role in zip(r['bridges'], r['roles']):
+            abc = '0abu+tycs1-'
+            if role == 'W' or len(r['pre']) == 1:
+                abc = abc.replace('b', '')
+            letters.append(abc.replace('s', 'g') if b == 'G' else abc)
+        check(passed(r) == (pred and r['pre'] == 'LF'), r)
+        audit_split(r, letters+['0au1-']*(n-2), binary_rules(r), '1-s')
+    check(not keys, 'bits domain')
+    summary('bits', rows)
     print('prediction errors', sum(passed(r) != r['predict'] for r in rows))
 
 
@@ -261,3 +337,4 @@ if __name__ == '__main__':
     audit_edge()
     audit_wire()
     audit_contacts()
+    audit_bits()
