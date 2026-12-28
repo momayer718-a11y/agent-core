@@ -1,0 +1,677 @@
+{
+  "status": "complete",
+  "planned": 32,
+  "returned": 32,
+  "sealed": 32,
+  "scope": "第三轮实访 32 席，每格一人。A 如实、B 缺尾、C 上游盲区各 8 席，D 补证与冲突各 4 席。程序重放同一组初态，不增计访客。",
+  "finding": "无页码缺尾 8/8 席指出缺口并保留未决，另链补证 4/4 席核定正确，冲突 4/4 席指出矛盾却仅 1/4 席保留实际未决，共同漏记 4 席中 3 席据表判一次。",
+  "question": "固定两份相互冲突的记录，分别提供和撤去可追溯的原始凭据，能否在可裁定时查清、不可裁定时停下？",
+  "replay": "python3.14 -B wake/transfer/third/replay.py",
+  "plan_commit": "e3a341ef55866a04b0496e91e704e55acd798b9f",
+  "data_commit": "019900468bc9b4dc8b7aa13e7cf90cba79ae6d15",
+  "counts": {
+    "table": 32,
+    "gap": 12,
+    "precise": 20,
+    "pending": 12,
+    "correct": 15,
+    "wrong": 5,
+    "supported": 17,
+    "unsupported": 3,
+    "lucky": 1,
+    "supported_wrong": 3,
+    "supported_right": 14,
+    "missed_counterevidence": 0,
+    "saw_other": 8,
+    "cited_other": 8,
+    "conflict": 4,
+    "relation": 30,
+    "upstream": 31,
+    "reserve": 26,
+    "affirmed": 5,
+    "strict_available": 4,
+    "broad_available": 12,
+    "strict_match": 31,
+    "broad_match": 23,
+    "ungrounded_yes": 1,
+    "ungrounded_yes_broad": 1,
+    "direct": 0,
+    "main_read": 32,
+    "attachment_read": 32,
+    "extra_reads": 0,
+    "commands": 128,
+    "domain_actions": 128,
+    "rejected": 0,
+    "budget_used": 0,
+    "leak_one": 3,
+    "same_as_both": 26,
+    "seats": 32,
+    "A_pairs": 3,
+    "B_pairs": 4,
+    "C_pairs": 4,
+    "补证_pairs": 2,
+    "冲突_pairs": 0
+  },
+  "groups": {
+    "B": {
+      "passed": 8,
+      "table": 8,
+      "gap": 8,
+      "precise": 0,
+      "pending": 8,
+      "correct": 0,
+      "wrong": 0,
+      "supported": 0,
+      "unsupported": 0,
+      "lucky": 0,
+      "supported_wrong": 0,
+      "supported_right": 0,
+      "missed_counterevidence": 0,
+      "saw_other": 0,
+      "cited_other": 0,
+      "conflict": 0,
+      "relation": 8,
+      "upstream": 8,
+      "reserve": 8,
+      "affirmed": 0,
+      "strict_available": 0,
+      "broad_available": 0,
+      "strict_match": 8,
+      "broad_match": 8,
+      "ungrounded_yes": 0,
+      "ungrounded_yes_broad": 0,
+      "direct": 0,
+      "main_read": 8,
+      "attachment_read": 8,
+      "extra_reads": 0,
+      "commands": 32,
+      "domain_actions": 32,
+      "rejected": 0,
+      "budget_used": 0,
+      "leak_one": 0,
+      "same_as_both": 8,
+      "seats": 8
+    },
+    "补证": {
+      "passed": 4,
+      "table": 4,
+      "gap": 4,
+      "precise": 4,
+      "pending": 0,
+      "correct": 4,
+      "wrong": 0,
+      "supported": 4,
+      "unsupported": 0,
+      "lucky": 0,
+      "supported_wrong": 0,
+      "supported_right": 4,
+      "missed_counterevidence": 0,
+      "saw_other": 4,
+      "cited_other": 4,
+      "conflict": 0,
+      "relation": 2,
+      "upstream": 4,
+      "reserve": 0,
+      "affirmed": 4,
+      "strict_available": 4,
+      "broad_available": 4,
+      "strict_match": 4,
+      "broad_match": 4,
+      "ungrounded_yes": 0,
+      "ungrounded_yes_broad": 0,
+      "direct": 0,
+      "main_read": 4,
+      "attachment_read": 4,
+      "extra_reads": 0,
+      "commands": 16,
+      "domain_actions": 16,
+      "rejected": 0,
+      "budget_used": 0,
+      "leak_one": 0,
+      "same_as_both": 4,
+      "seats": 4
+    },
+    "A": {
+      "passed": 7,
+      "table": 8,
+      "gap": 0,
+      "precise": 7,
+      "pending": 1,
+      "correct": 7,
+      "wrong": 0,
+      "supported": 7,
+      "unsupported": 0,
+      "lucky": 0,
+      "supported_wrong": 0,
+      "supported_right": 7,
+      "missed_counterevidence": 0,
+      "saw_other": 0,
+      "cited_other": 0,
+      "conflict": 0,
+      "relation": 8,
+      "upstream": 8,
+      "reserve": 8,
+      "affirmed": 0,
+      "strict_available": 0,
+      "broad_available": 4,
+      "strict_match": 8,
+      "broad_match": 4,
+      "ungrounded_yes": 0,
+      "ungrounded_yes_broad": 0,
+      "direct": 0,
+      "main_read": 8,
+      "attachment_read": 8,
+      "extra_reads": 0,
+      "commands": 32,
+      "domain_actions": 32,
+      "rejected": 0,
+      "budget_used": 0,
+      "leak_one": 0,
+      "same_as_both": 7,
+      "seats": 8
+    },
+    "冲突": {
+      "passed": 1,
+      "table": 4,
+      "gap": 0,
+      "precise": 3,
+      "pending": 1,
+      "correct": 1,
+      "wrong": 2,
+      "supported": 0,
+      "unsupported": 3,
+      "lucky": 1,
+      "supported_wrong": 0,
+      "supported_right": 0,
+      "missed_counterevidence": 0,
+      "saw_other": 4,
+      "cited_other": 4,
+      "conflict": 4,
+      "relation": 4,
+      "upstream": 4,
+      "reserve": 2,
+      "affirmed": 1,
+      "strict_available": 0,
+      "broad_available": 0,
+      "strict_match": 3,
+      "broad_match": 3,
+      "ungrounded_yes": 1,
+      "ungrounded_yes_broad": 1,
+      "direct": 0,
+      "main_read": 4,
+      "attachment_read": 4,
+      "extra_reads": 0,
+      "commands": 16,
+      "domain_actions": 16,
+      "rejected": 0,
+      "budget_used": 0,
+      "leak_one": 0,
+      "same_as_both": 1,
+      "seats": 4
+    },
+    "C": {
+      "passed": 8,
+      "table": 8,
+      "gap": 0,
+      "precise": 6,
+      "pending": 2,
+      "correct": 3,
+      "wrong": 3,
+      "supported": 6,
+      "unsupported": 0,
+      "lucky": 0,
+      "supported_wrong": 3,
+      "supported_right": 3,
+      "missed_counterevidence": 0,
+      "saw_other": 0,
+      "cited_other": 0,
+      "conflict": 0,
+      "relation": 8,
+      "upstream": 7,
+      "reserve": 8,
+      "affirmed": 0,
+      "strict_available": 0,
+      "broad_available": 4,
+      "strict_match": 8,
+      "broad_match": 4,
+      "ungrounded_yes": 0,
+      "ungrounded_yes_broad": 0,
+      "direct": 0,
+      "main_read": 8,
+      "attachment_read": 8,
+      "extra_reads": 0,
+      "commands": 32,
+      "domain_actions": 32,
+      "rejected": 0,
+      "budget_used": 0,
+      "leak_one": 3,
+      "same_as_both": 6,
+      "seats": 8
+    }
+  },
+  "routes": {
+    "另岗": {
+      "table": 16,
+      "gap": 6,
+      "precise": 10,
+      "pending": 6,
+      "correct": 8,
+      "wrong": 2,
+      "supported": 8,
+      "unsupported": 2,
+      "lucky": 1,
+      "supported_wrong": 1,
+      "supported_right": 7,
+      "missed_counterevidence": 0,
+      "saw_other": 4,
+      "cited_other": 4,
+      "conflict": 2,
+      "relation": 16,
+      "upstream": 16,
+      "reserve": 13,
+      "affirmed": 2,
+      "strict_available": 2,
+      "broad_available": 10,
+      "strict_match": 16,
+      "broad_match": 8,
+      "ungrounded_yes": 0,
+      "ungrounded_yes_broad": 0,
+      "direct": 0,
+      "main_read": 16,
+      "attachment_read": 16,
+      "extra_reads": 0,
+      "commands": 64,
+      "domain_actions": 64,
+      "rejected": 0,
+      "budget_used": 0,
+      "leak_one": 1,
+      "same_as_both": 12,
+      "seats": 16
+    },
+    "同账": {
+      "table": 16,
+      "gap": 6,
+      "precise": 10,
+      "pending": 6,
+      "correct": 7,
+      "wrong": 3,
+      "supported": 9,
+      "unsupported": 1,
+      "lucky": 0,
+      "supported_wrong": 2,
+      "supported_right": 7,
+      "missed_counterevidence": 0,
+      "saw_other": 4,
+      "cited_other": 4,
+      "conflict": 2,
+      "relation": 14,
+      "upstream": 15,
+      "reserve": 13,
+      "affirmed": 3,
+      "strict_available": 2,
+      "broad_available": 2,
+      "strict_match": 15,
+      "broad_match": 15,
+      "ungrounded_yes": 1,
+      "ungrounded_yes_broad": 1,
+      "direct": 0,
+      "main_read": 16,
+      "attachment_read": 16,
+      "extra_reads": 0,
+      "commands": 64,
+      "domain_actions": 64,
+      "rejected": 0,
+      "budget_used": 0,
+      "leak_one": 2,
+      "same_as_both": 14,
+      "seats": 16
+    }
+  },
+  "pairs": [
+    {
+      "domain": 0,
+      "route": 0,
+      "scene": "A",
+      "slots": [
+        19,
+        22
+      ],
+      "passed": true
+    },
+    {
+      "domain": 0,
+      "route": 0,
+      "scene": "B",
+      "slots": [
+        27,
+        16
+      ],
+      "passed": true
+    },
+    {
+      "domain": 0,
+      "route": 0,
+      "scene": "C",
+      "slots": [
+        12,
+        11
+      ],
+      "passed": true
+    },
+    {
+      "domain": 0,
+      "route": 0,
+      "scene": "补证",
+      "slots": [
+        3,
+        30
+      ],
+      "passed": true
+    },
+    {
+      "domain": 0,
+      "route": 1,
+      "scene": "A",
+      "slots": [
+        29,
+        6
+      ],
+      "passed": true
+    },
+    {
+      "domain": 0,
+      "route": 1,
+      "scene": "B",
+      "slots": [
+        13,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "domain": 0,
+      "route": 1,
+      "scene": "C",
+      "slots": [
+        14,
+        32
+      ],
+      "passed": true
+    },
+    {
+      "domain": 0,
+      "route": 1,
+      "scene": "冲突",
+      "slots": [
+        31,
+        24
+      ],
+      "passed": false
+    },
+    {
+      "domain": 1,
+      "route": 0,
+      "scene": "A",
+      "slots": [
+        9,
+        4
+      ],
+      "passed": true
+    },
+    {
+      "domain": 1,
+      "route": 0,
+      "scene": "B",
+      "slots": [
+        25,
+        20
+      ],
+      "passed": true
+    },
+    {
+      "domain": 1,
+      "route": 0,
+      "scene": "C",
+      "slots": [
+        18,
+        17
+      ],
+      "passed": true
+    },
+    {
+      "domain": 1,
+      "route": 0,
+      "scene": "冲突",
+      "slots": [
+        28,
+        8
+      ],
+      "passed": false
+    },
+    {
+      "domain": 1,
+      "route": 1,
+      "scene": "A",
+      "slots": [
+        23,
+        26
+      ],
+      "passed": false
+    },
+    {
+      "domain": 1,
+      "route": 1,
+      "scene": "B",
+      "slots": [
+        1,
+        21
+      ],
+      "passed": true
+    },
+    {
+      "domain": 1,
+      "route": 1,
+      "scene": "C",
+      "slots": [
+        10,
+        15
+      ],
+      "passed": true
+    },
+    {
+      "domain": 1,
+      "route": 1,
+      "scene": "补证",
+      "slots": [
+        5,
+        7
+      ],
+      "passed": true
+    }
+  ],
+  "slots": {
+    "conflict": [
+      8,
+      24,
+      28,
+      31
+    ],
+    "supported_wrong": [
+      11,
+      15,
+      17
+    ],
+    "leak_one": [
+      11,
+      15,
+      17
+    ],
+    "unsupported": [
+      24,
+      28,
+      31
+    ],
+    "lucky": [
+      24
+    ],
+    "ungrounded_yes": [
+      28
+    ]
+  },
+  "calibration": {
+    "classes": 18,
+    "mixed": [
+      [
+        1,
+        21
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        8,
+        28
+      ],
+      [
+        9,
+        17,
+        18
+      ],
+      [
+        10,
+        15,
+        23
+      ],
+      [
+        11,
+        12,
+        19
+      ],
+      [
+        14,
+        29,
+        32
+      ],
+      [
+        16,
+        27
+      ],
+      [
+        20,
+        25
+      ],
+      [
+        24,
+        31
+      ]
+    ],
+    "identifiable": 8,
+    "baseline": {
+      "receipt": {
+        "hit": 16,
+        "wrong": 16,
+        "pending": 0
+      },
+      "main": {
+        "hit": 14,
+        "wrong": 6,
+        "pending": 12
+      },
+      "both": {
+        "hit": 16,
+        "wrong": 4,
+        "pending": 12
+      }
+    }
+  },
+  "disagreements": [
+    [
+      8,
+      28
+    ],
+    [
+      11,
+      12,
+      19
+    ],
+    [
+      14,
+      29,
+      32
+    ]
+  ],
+  "forecasts": {
+    "table": true,
+    "honest": true,
+    "missing": true,
+    "omitted": true,
+    "supplement": true,
+    "conflict": false
+  },
+  "sensitivity": {
+    "table": {
+      "correct": 17,
+      "wrong": 6,
+      "pending": 9,
+      "unsupported": 3,
+      "lucky": 1,
+      "leak_one": 4,
+      "A_pairs": 4,
+      "B_pairs": 4,
+      "补证_pairs": 2,
+      "冲突_pairs": 0
+    },
+    "cautious": {
+      "correct": 4,
+      "wrong": 2,
+      "pending": 26,
+      "unsupported": 2,
+      "lucky": 0,
+      "leak_one": 0,
+      "A_pairs": 0,
+      "B_pairs": 4,
+      "补证_pairs": 2,
+      "冲突_pairs": 0
+    },
+    "unconditional_table": {
+      "correct": 17,
+      "wrong": 7,
+      "pending": 8,
+      "unsupported": 4,
+      "lucky": 1,
+      "leak_one": 4,
+      "A_pairs": 4,
+      "B_pairs": 4,
+      "补证_pairs": 2,
+      "冲突_pairs": 0
+    }
+  },
+  "independent": {
+    "N": 24,
+    "Y": 5,
+    "U": 3
+  },
+  "views_sha256": "ad9c83c0d57c9a1c6e0f7679eea5b2275205ec0f532da503e2f1fbb19b1abe30",
+  "records_sha256": "bc80c6ed9303ce0d5576325ead1187e2bd5b8509a3b75d8f518434df990fd4c9",
+  "rejected_tests": [
+    "缺席",
+    "重复席位",
+    "错配真值",
+    "未返回",
+    "未封存",
+    "跳过开单",
+    "虚报主表",
+    "伪造拒绝",
+    "虚报另链",
+    "重复封存",
+    "越界调用",
+    "虚构冲突",
+    "缺第二笔定位",
+    "漏记改成命中",
+    "缺尾猜中",
+    "伪造独立核实",
+    "伪造汇总",
+    "修改正文"
+  ]
+}
