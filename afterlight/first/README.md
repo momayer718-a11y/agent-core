@@ -1,6 +1,6 @@
 # 余光 · 探索组 · 逐次访问
 
-已封存 46/288。每页均有实际题面、有效预演和终局。
+已封存 47/288。每页均有实际题面、有效预演和终局。
 
 [问题](../README.md) · [事前判据](../PLAN.md) · [固定分配](../orders.json)
 
@@ -54,3 +54,4 @@
 | 44 | [02-17-D](02-17-D.md) | 等机会打乱 | gpt-6-sol | 2 | wwwwvvvvvvvvvvvviiii | 464 | 512 |
 | 45 | [02-09-K](02-09-K.md) | 保留传递 | gpt-6-luna | 4 | wwwwwwvvvvvvvvvvvvvvvvviii | 688 | 512 |
 | 46 | [02-13-B](02-13-B.md) | 截断 | gpt-6.2-astra | 0 | wwwwwwvvvvvvvvi | 641 | 256 |
+| 47 | [02-03-S](02-03-S.md) | 完全打乱非空效果 | gpt-6.2-sol | 0 | vaiih | 364 | 256 |
