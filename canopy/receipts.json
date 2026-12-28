@@ -1,0 +1,87 @@
+{
+  "checked": 144,
+  "host": {
+    "assigned": 144,
+    "dispatch_order_mismatches": 0,
+    "peak": 3,
+    "resumes": 0,
+    "returned": 144,
+    "roster_reads": 27
+  },
+  "models": {
+    "gpt-5.6-luna": 36,
+    "gpt-6-astra": 36,
+    "gpt-6-luna": 36,
+    "gpt-6-sol": 36
+  },
+  "second": 144,
+  "study": "canopy",
+  "technical": {
+    "05-A": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "06-H": {
+      "errors": 1,
+      "failed_quote": 1,
+      "turns": 1
+    },
+    "06-S": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "14-A": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "14-H": {
+      "errors": 2,
+      "script_rejected": 2,
+      "turns": 1
+    },
+    "14-K": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "17-S": {
+      "errors": 1,
+      "failed_input_redirect": 1,
+      "turns": 1
+    },
+    "18-K": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "18-T": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    },
+    "22-A": {
+      "past_limit": 1,
+      "turns": 1
+    },
+    "22-S": {
+      "errors": 1,
+      "script_rejected": 1,
+      "turns": 1
+    }
+  },
+  "totals": {
+    "actions": 648,
+    "commands": 660,
+    "errors": 11,
+    "failed_input_redirect": 1,
+    "failed_quote": 1,
+    "matched": 648,
+    "past_limit": 1,
+    "reordered": 0,
+    "script_rejected": 9
+  },
+  "turn_overlap": []
+}

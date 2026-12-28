@@ -1,0 +1,458 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1160" height="1436" viewBox="0 0 1160 1436">
+<title id="title">十二代出口 · 每次接线扣一分</title>
+<desc id="desc">逐行动作按初始底图编号回译，点表示没有线。收费与免费分开。各行目标为 X 或 Y。</desc>
+<rect x="0" y="0" width="1160" height="1436" rx="0" fill="#F9F9F4" stroke="none"/>
+<text x="46" y="51" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#006C61">十二次换人    /    每次接线扣一分</text>
+<text x="46" y="105" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="38" font-weight="700" text-anchor="start" fill="#142D35">哪一代还有线，哪一代已经留空</text>
+<text x="46" y="151" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#48616A">每行只跟一个起点。数字是统一编号后的两个端点，颜色表示它与本行起点的关系。</text>
+<rect x="44" y="190" width="27" height="22" rx="3" fill="#006C61" stroke="none"/>
+<text x="82" y="208" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#48616A">原端点</text>
+<rect x="207" y="190" width="27" height="22" rx="3" fill="#D9EFEA" stroke="none"/>
+<text x="245" y="208" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#48616A">等效换线</text>
+<rect x="380" y="190" width="27" height="22" rx="3" fill="#FBE0D5" stroke="none"/>
+<text x="418" y="208" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#48616A">反向</text>
+<rect x="535" y="190" width="27" height="22" rx="3" fill="#DDE6F0" stroke="none"/>
+<text x="573" y="208" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#48616A">两解都行</text>
+<rect x="729" y="190" width="27" height="22" rx="3" fill="#E8E8E2" stroke="none"/>
+<text x="767" y="208" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#48616A">两解都不行</text>
+<circle cx="969" cy="201" r="4" fill="#AEBDBE"/>
+<text x="994" y="208" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#48616A">空置</text>
+<path d="M 45 235 L 1110 235" fill="none" stroke="#C7D6D4" stroke-width="2" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="67" y="274" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#48616A">图</text>
+<text x="135" y="274" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#48616A">方向</text>
+<text x="218" y="274" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#48616A">起点</text>
+<text x="372" y="274" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#48616A">1</text>
+<text x="439" y="274" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#48616A">2</text>
+<text x="506" y="274" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#48616A">3</text>
+<text x="573" y="274" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#48616A">4</text>
+<text x="640" y="274" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#48616A">5</text>
+<text x="707" y="274" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#48616A">6</text>
+<text x="774" y="274" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#48616A">7</text>
+<text x="841" y="274" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#48616A">8</text>
+<text x="908" y="274" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#48616A">9</text>
+<text x="975" y="274" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#48616A">10</text>
+<text x="1042" y="274" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#48616A">11</text>
+<text x="1109" y="274" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#48616A">12</text>
+<text x="292" y="274" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#48616A">代</text>
+<rect x="40" y="299" width="1079" height="65" rx="6" fill="#F1F3EE" stroke="none"/>
+<text x="67" y="338" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">01</text>
+<text x="135" y="322" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">X</text>
+<text x="218" y="322" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">39</text>
+<circle cx="372" cy="316" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="316" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="316" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="316" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="316" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="316" r="3.3" fill="#AEBDBE"/>
+<rect x="750.5" y="302.0" width="47" height="28" rx="4" fill="#E8E8E2" stroke="none"/>
+<text x="774" y="323" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="20" font-weight="600" text-anchor="middle" fill="#142D35">35</text>
+<circle cx="841" cy="316" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="316" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="316" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="316" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="316" r="3.3" fill="#AEBDBE"/>
+<text x="135" y="353" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">Y</text>
+<text x="218" y="353" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">15</text>
+<circle cx="372" cy="347" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="347" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="347" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="347" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="347" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="347" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="347" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="347" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="347" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="347" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="347" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="347" r="3.3" fill="#AEBDBE"/>
+<text x="67" y="411" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">02</text>
+<text x="135" y="395" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">X</text>
+<text x="218" y="395" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">34</text>
+<circle cx="372" cy="389" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="389" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="389" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="389" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="389" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="389" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="389" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="389" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="389" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="389" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="389" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="389" r="3.3" fill="#AEBDBE"/>
+<text x="135" y="426" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">Y</text>
+<text x="218" y="426" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">79</text>
+<circle cx="372" cy="420" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="420" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="420" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="420" r="3.3" fill="#AEBDBE"/>
+<rect x="616.5" y="406.0" width="47" height="28" rx="4" fill="#FBE0D5" stroke="none"/>
+<text x="640" y="427" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="20" font-weight="600" text-anchor="middle" fill="#A94523">37</text>
+<circle cx="707" cy="420" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="420" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="420" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="420" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="420" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="420" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="420" r="3.3" fill="#AEBDBE"/>
+<rect x="40" y="445" width="1079" height="65" rx="6" fill="#F1F3EE" stroke="none"/>
+<text x="67" y="484" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">05</text>
+<text x="135" y="468" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">X</text>
+<text x="218" y="468" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">38</text>
+<circle cx="372" cy="462" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="462" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="462" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="462" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="462" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="462" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="462" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="462" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="462" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="462" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="462" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="462" r="3.3" fill="#AEBDBE"/>
+<text x="135" y="499" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">Y</text>
+<text x="218" y="499" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">28</text>
+<circle cx="372" cy="493" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="493" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="493" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="493" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="493" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="493" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="493" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="493" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="493" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="493" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="493" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="493" r="3.3" fill="#AEBDBE"/>
+<text x="67" y="557" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">06</text>
+<text x="135" y="541" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">X</text>
+<text x="218" y="541" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">07</text>
+<rect x="348.5" y="521.0" width="47" height="28" rx="4" fill="#FBE0D5" stroke="none"/>
+<text x="372" y="542" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="20" font-weight="600" text-anchor="middle" fill="#A94523">39</text>
+<circle cx="439" cy="535" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="535" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="535" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="535" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="535" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="535" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="535" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="535" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="535" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="535" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="535" r="3.3" fill="#AEBDBE"/>
+<text x="135" y="572" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">Y</text>
+<text x="218" y="572" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">39</text>
+<circle cx="372" cy="566" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="566" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="566" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="566" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="566" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="566" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="566" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="566" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="566" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="566" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="566" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="566" r="3.3" fill="#AEBDBE"/>
+<rect x="40" y="591" width="1079" height="65" rx="6" fill="#F1F3EE" stroke="none"/>
+<text x="67" y="630" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">07</text>
+<text x="135" y="614" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">X</text>
+<text x="218" y="614" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">58</text>
+<circle cx="372" cy="608" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="608" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="608" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="608" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="608" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="608" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="608" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="608" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="608" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="608" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="608" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="608" r="3.3" fill="#AEBDBE"/>
+<text x="135" y="645" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">Y</text>
+<text x="218" y="645" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">57</text>
+<circle cx="372" cy="639" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="639" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="639" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="639" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="639" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="639" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="639" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="639" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="639" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="639" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="639" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="639" r="3.3" fill="#AEBDBE"/>
+<text x="67" y="703" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">08</text>
+<text x="135" y="687" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">X</text>
+<text x="218" y="687" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">56</text>
+<circle cx="372" cy="681" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="681" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="681" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="681" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="681" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="681" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="681" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="681" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="681" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="681" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="681" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="681" r="3.3" fill="#AEBDBE"/>
+<text x="135" y="718" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">Y</text>
+<text x="218" y="718" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">26</text>
+<circle cx="372" cy="712" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="712" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="712" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="712" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="712" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="712" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="712" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="712" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="712" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="712" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="712" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="712" r="3.3" fill="#AEBDBE"/>
+<rect x="40" y="737" width="1079" height="65" rx="6" fill="#F1F3EE" stroke="none"/>
+<text x="67" y="776" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">09</text>
+<text x="135" y="760" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">X</text>
+<text x="218" y="760" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">37</text>
+<circle cx="372" cy="754" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="754" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="754" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="754" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="754" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="754" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="754" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="754" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="754" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="754" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="754" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="754" r="3.3" fill="#AEBDBE"/>
+<text x="135" y="791" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">Y</text>
+<text x="218" y="791" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">57</text>
+<circle cx="372" cy="785" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="785" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="785" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="785" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="785" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="785" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="785" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="785" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="785" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="785" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="785" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="785" r="3.3" fill="#AEBDBE"/>
+<text x="67" y="849" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">10</text>
+<text x="135" y="833" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">X</text>
+<text x="218" y="833" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">01</text>
+<circle cx="372" cy="827" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="827" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="827" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="827" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="827" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="827" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="827" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="827" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="827" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="827" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="827" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="827" r="3.3" fill="#AEBDBE"/>
+<text x="135" y="864" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">Y</text>
+<text x="218" y="864" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">35</text>
+<circle cx="372" cy="858" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="858" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="858" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="858" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="858" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="858" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="858" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="858" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="858" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="858" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="858" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="858" r="3.3" fill="#AEBDBE"/>
+<rect x="40" y="883" width="1079" height="65" rx="6" fill="#F1F3EE" stroke="none"/>
+<text x="67" y="922" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">12</text>
+<text x="135" y="906" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">X</text>
+<text x="218" y="906" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">45</text>
+<circle cx="372" cy="900" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="900" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="900" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="900" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="900" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="900" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="900" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="900" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="900" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="900" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="900" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="900" r="3.3" fill="#AEBDBE"/>
+<text x="135" y="937" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">Y</text>
+<text x="218" y="937" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">56</text>
+<circle cx="372" cy="931" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="931" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="931" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="931" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="931" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="931" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="931" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="931" r="3.3" fill="#AEBDBE"/>
+<rect x="884.5" y="917.0" width="47" height="28" rx="4" fill="#006C61" stroke="none"/>
+<text x="908" y="938" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="20" font-weight="600" text-anchor="middle" fill="#FFFFFF">56</text>
+<circle cx="975" cy="931" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="931" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="931" r="3.3" fill="#AEBDBE"/>
+<text x="67" y="995" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">13</text>
+<text x="135" y="979" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">X</text>
+<text x="218" y="979" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">47</text>
+<circle cx="372" cy="973" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="973" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="973" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="973" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="973" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="973" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="973" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="973" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="973" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="973" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="973" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="973" r="3.3" fill="#AEBDBE"/>
+<text x="135" y="1010" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">Y</text>
+<text x="218" y="1010" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">59</text>
+<circle cx="372" cy="1004" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="1004" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="1004" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="1004" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="1004" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="1004" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="1004" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="1004" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="1004" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="1004" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="1004" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="1004" r="3.3" fill="#AEBDBE"/>
+<rect x="40" y="1029" width="1079" height="65" rx="6" fill="#F1F3EE" stroke="none"/>
+<text x="67" y="1068" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">14</text>
+<text x="135" y="1052" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">X</text>
+<text x="218" y="1052" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">02</text>
+<circle cx="372" cy="1046" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="1046" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="1046" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="1046" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="1046" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="1046" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="1046" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="1046" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="1046" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="1046" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="1046" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="1046" r="3.3" fill="#AEBDBE"/>
+<text x="135" y="1083" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">Y</text>
+<text x="218" y="1083" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">58</text>
+<circle cx="372" cy="1077" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="1077" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="1077" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="1077" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="1077" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="1077" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="1077" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="1077" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="1077" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="1077" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="1077" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="1077" r="3.3" fill="#AEBDBE"/>
+<text x="67" y="1141" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">15</text>
+<text x="135" y="1125" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">X</text>
+<text x="218" y="1125" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">57</text>
+<circle cx="372" cy="1119" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="1119" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="1119" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="1119" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="1119" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="1119" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="1119" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="1119" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="1119" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="1119" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="1119" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="1119" r="3.3" fill="#AEBDBE"/>
+<text x="135" y="1156" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">Y</text>
+<text x="218" y="1156" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">45</text>
+<circle cx="372" cy="1150" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="1150" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="1150" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="1150" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="1150" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="1150" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="1150" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="1150" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="1150" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="1150" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="1150" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="1150" r="3.3" fill="#AEBDBE"/>
+<rect x="40" y="1175" width="1079" height="65" rx="6" fill="#F1F3EE" stroke="none"/>
+<text x="67" y="1214" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">16</text>
+<text x="135" y="1198" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">X</text>
+<text x="218" y="1198" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">17</text>
+<circle cx="372" cy="1192" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="1192" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="1192" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="1192" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="1192" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="1192" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="1192" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="1192" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="1192" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="1192" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="1192" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="1192" r="3.3" fill="#AEBDBE"/>
+<text x="135" y="1229" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">Y</text>
+<text x="218" y="1229" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">78</text>
+<circle cx="372" cy="1223" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="1223" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="1223" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="1223" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="1223" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="1223" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="1223" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="1223" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="1223" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="1223" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="1223" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="1223" r="3.3" fill="#AEBDBE"/>
+<text x="67" y="1287" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">17</text>
+<text x="135" y="1271" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">X</text>
+<text x="218" y="1271" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">12</text>
+<circle cx="372" cy="1265" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="1265" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="1265" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="1265" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="1265" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="1265" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="1265" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="1265" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="1265" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="1265" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="1265" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="1265" r="3.3" fill="#AEBDBE"/>
+<text x="135" y="1302" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">Y</text>
+<text x="218" y="1302" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#142D35">24</text>
+<circle cx="372" cy="1296" r="3.3" fill="#AEBDBE"/>
+<circle cx="439" cy="1296" r="3.3" fill="#AEBDBE"/>
+<circle cx="506" cy="1296" r="3.3" fill="#AEBDBE"/>
+<circle cx="573" cy="1296" r="3.3" fill="#AEBDBE"/>
+<circle cx="640" cy="1296" r="3.3" fill="#AEBDBE"/>
+<circle cx="707" cy="1296" r="3.3" fill="#AEBDBE"/>
+<circle cx="774" cy="1296" r="3.3" fill="#AEBDBE"/>
+<circle cx="841" cy="1296" r="3.3" fill="#AEBDBE"/>
+<circle cx="908" cy="1296" r="3.3" fill="#AEBDBE"/>
+<circle cx="975" cy="1296" r="3.3" fill="#AEBDBE"/>
+<circle cx="1042" cy="1296" r="3.3" fill="#AEBDBE"/>
+<circle cx="1109" cy="1296" r="3.3" fill="#AEBDBE"/>
+<path d="M 263 295 L 263 1319" fill="none" stroke="#C7D6D4" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M 45 1333 L 1110 1333" fill="none" stroke="#C7D6D4" stroke-width="2" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="46" y="1372" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#142D35">336 次交件，4 次写线，1 次从空入口写回原端点。</text>
+<text x="46" y="1411" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#48616A">深绿表示本代写出的端点相同。判断连续性需从左往右逐格检查。</text>
+</svg>

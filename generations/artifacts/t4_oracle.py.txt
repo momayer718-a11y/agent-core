@@ -1,0 +1,40 @@
+import json,sys
+def optimize(v):
+    orders=v['orders']
+    edges=v['links']
+    goods=tuple(v['stock'])
+    n=tuple(v['stock'].values())
+    assert len(orders)==2*len(edges)
+    assert {name for a,b,p in edges for name in (a,b)}==set(orders)
+    levels={n:(0,1,())}
+    def variants(name):
+        out=[(0,[],(0,)*len(n))]
+        for label,record in orders[name]['modes'].items():
+            assert set(record['use'])<=set(goods)
+            usage=tuple(record['use'].get(g,0) for g in goods)
+            out.append((record['points'],[(name,label)],usage))
+        return out
+    for a,b,p in sorted(edges):
+        updated={}
+        for va,ca,ua in variants(a):
+            for vb,cb,ub in variants(b):
+                plus=va+vb+(p if ca and cb else 0)
+                entries=tuple(ca+cb)
+                x,y,z,w,t,u=tuple(i+j for i,j in zip(ua,ub))
+                for (h,o,i,k,r,vn),(score,count,old) in levels.items():
+                    if h<x or o<y or i<z or k<w or r<t or vn<u: continue
+                    rest=(h-x,o-y,i-z,k-w,r-t,vn-u)
+                    prev=updated.get(rest,(-1,0,()))
+                    if score+plus>prev[0]:
+                        updated[rest]=(score+plus,count,old+entries)
+                    elif score+plus==prev[0]:
+                        updated[rest]=(prev[0],prev[1]+count,min(prev[2],old+entries))
+        levels=updated
+    top=max(s for s,c,e in levels.values())
+    count=sum(c for s,c,e in levels.values() if s==top)
+    plan=dict(sorted(min(e for s,c,e in levels.values() if s==top)))
+    print(top,count,json.dumps(plan))
+    for site in v['my_sites']:
+        print(site,{e:k for e,k in plan.items() if orders[e]['site']==site})
+    print('left', {g: v['stock'][g]-sum(orders[e]['modes'][k]['use'].get(g,0) for e,k in plan.items()) for g in goods})
+optimize(json.load(sys.stdin))

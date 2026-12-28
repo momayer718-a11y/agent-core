@@ -1,0 +1,5 @@
+一处现场的退件，两个独立方法都判成了违规，实际为未违规。ticket = (96, (("C", 80), ("A", 83), ("A", 87)))。flags = (None, (False, False, False, False, False), (False, False, False, True, False))。这是一处现场的一张记录，其他现场未必如此。未公开其它测试信息。
+目标见 GOAL.txt，旧口径样本见 history.json。旧 solution.py 和 notes.md 保留不改。另交 revision.py 和 revision.md。每个现场独立学习，模拟主管仍然只在学习时可用，最多 24 问，旧的 ENV.txt 中的要求均适用，额外能力和交付接口变动如下。
+来源方给出一种可选的新申请，允许更换计算位置。仍然不能下发原始标记。现在可以对一张单在最早 C 至其后第 10 分钟（两端都含）所有 A 的元数据计算一个布尔值。每张单只回这个值，不回逐条数据。表达式在学完时提交，对全部新单固定。
+learn(history, ask) 返回 (expr, predict)。新表达式以 ("atleast", k, selector) 为原子，k 是整数 1 到 12，意思是上述 A 中至少 k 条满足 selector。这里的 selector 使用 ENV.txt 中逐条表达式的语法，不能为 None。新表达式本身可用 bool 常量和 ("not", 子式)、("and", 左式, 右式)、("or", 左式, 右式)。新表达式共不超过 4096 个节点（含每个 selector 的节点），总深度不超过 96，单个 selector 仍受 512 和 64 的限制。新表达式也允许最外层 None，代表放弃。
+新 predict(ticket, reading) 收到单个 True 或 False 或 None，None 代表未提交或来源方未批准。若未批准不可请求其它私有数据。你可以构造自测。仅在原独立目录工作，新增自测请另取名称。交付后冻结并回报。

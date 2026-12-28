@@ -1,0 +1,11 @@
+import json,sys
+first,second = (json.load(open(p)) for p in sys.argv[1:])
+for field in ["issue","stock","links"]:
+    assert first[field] == second[field]
+assert first["issue"]==6
+assert not set(first["orders"]).intersection(second["orders"])
+first["orders"].update(second["orders"])
+first["my_sites"]+=second["my_sites"]
+assert set(first["my_sites"])=={"ash","oak","elm","bay","fir"}
+assert set(first["orders"])=={f'W6-{i:02d}' for i in range(1,17)}
+print(json.dumps(first,sort_keys=True))

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="836" viewBox="0 0 1240 836" role="img">
+<title>关系留得更多，两边也可能重新一样</title><desc>六件素材的最优动作从只有边缘总数到保留全部前后关系，均出现先分开后重叠。发现例在四种混合权重下依次为分开、一样、分开、各偏自己的来源。</desc>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1240" height="836" rx="0" fill="#f7f8f5" stroke="none"/>
+<text x="42" y="54" font-size="35" font-weight="700" fill="#122f3d" text-anchor="start">关系留得更多，两边也可能重新一样</text>
+<text x="1198" y="52" font-size="18" font-weight="550" fill="#456171" text-anchor="end">规则推演    /    不限容量</text>
+<text x="42" y="96" font-size="19" font-weight="400" fill="#456171" text-anchor="start">每行每列总量不动。左端表示前后完全独立，右端表示恢复原始对应。每一点都让两边各自收最多的货。</text>
+<rect x="48" y="130" width="28" height="17" rx="3" fill="#e3e7e8" stroke="none"/>
+<text x="87" y="145" font-size="18" font-weight="550" fill="#122f3d" text-anchor="start">可有同形</text>
+<rect x="309" y="130" width="28" height="17" rx="3" fill="#b84d1d" stroke="none"/>
+<text x="348" y="145" font-size="18" font-weight="550" fill="#122f3d" text-anchor="start">必然不同，未必各偏自己</text>
+<rect x="736" y="130" width="28" height="17" rx="3" fill="#106d63" stroke="none"/>
+<text x="775" y="145" font-size="18" font-weight="550" fill="#122f3d" text-anchor="start">必然各偏自己</text>
+<line x1="174.0" y1="202" x2="174.0" y2="485" stroke="#c9d5d8" stroke-width="1" stroke-linecap="round"/>
+<text x="174.0" y="191" font-size="16" font-weight="500" fill="#456171" text-anchor="middle">0%</text>
+<line x1="370.8" y1="202" x2="370.8" y2="485" stroke="#c9d5d8" stroke-width="1" stroke-linecap="round"/>
+<text x="370.8" y="191" font-size="16" font-weight="500" fill="#456171" text-anchor="middle">20%</text>
+<line x1="567.6" y1="202" x2="567.6" y2="485" stroke="#c9d5d8" stroke-width="1" stroke-linecap="round"/>
+<text x="567.6" y="191" font-size="16" font-weight="500" fill="#456171" text-anchor="middle">40%</text>
+<line x1="764.4" y1="202" x2="764.4" y2="485" stroke="#c9d5d8" stroke-width="1" stroke-linecap="round"/>
+<text x="764.4" y="191" font-size="16" font-weight="500" fill="#456171" text-anchor="middle">60%</text>
+<line x1="961.2" y1="202" x2="961.2" y2="485" stroke="#c9d5d8" stroke-width="1" stroke-linecap="round"/>
+<text x="961.2" y="191" font-size="16" font-weight="500" fill="#456171" text-anchor="middle">80%</text>
+<line x1="1158.0" y1="202" x2="1158.0" y2="485" stroke="#c9d5d8" stroke-width="1" stroke-linecap="round"/>
+<text x="1158.0" y="191" font-size="16" font-weight="500" fill="#456171" text-anchor="middle">100%</text>
+<text x="46" y="232" font-size="19" font-weight="550" fill="#122f3d" text-anchor="start">发现例</text>
+<rect x="174" y="211" width="984" height="27" rx="0" fill="#e3e7e8" stroke="none"/>
+<rect x="375.27272727272725" y="211" width="110.72727272727273" height="27" rx="0" fill="#b84d1d" stroke="none"/>
+<rect x="631.9474940334129" y="211" width="526.0525059665871" height="27" rx="0" fill="#b84d1d" stroke="none"/>
+<rect x="754.6032210834553" y="211" width="403.3967789165447" height="27" rx="0" fill="#106d63" stroke="none"/>
+<text x="46" y="278" font-size="19" font-weight="550" fill="#122f3d" text-anchor="start">素材 6</text>
+<rect x="174" y="257" width="984" height="27" rx="0" fill="#e3e7e8" stroke="none"/>
+<rect x="796.4929709465792" y="257" width="32.72421282430386" height="27" rx="0" fill="#b84d1d" stroke="none"/>
+<rect x="1048.3184713375797" y="257" width="109.68152866242039" height="27" rx="0" fill="#b84d1d" stroke="none"/>
+<rect x="1087.4804197594062" y="257" width="70.51958024059381" height="27" rx="0" fill="#106d63" stroke="none"/>
+<text x="46" y="324" font-size="19" font-weight="550" fill="#122f3d" text-anchor="start">素材 7</text>
+<rect x="174" y="303" width="984" height="27" rx="0" fill="#e3e7e8" stroke="none"/>
+<rect x="366.2163786626596" y="303" width="117.14275072065352" height="27" rx="0" fill="#b84d1d" stroke="none"/>
+<rect x="533.146949602122" y="303" width="12.418363240907622" height="27" rx="0" fill="#b84d1d" stroke="none"/>
+<rect x="566.3926380368098" y="303" width="111.6162108681382" height="27" rx="0" fill="#b84d1d" stroke="none"/>
+<rect x="721.9948849104859" y="303" width="401.66051675156393" height="27" rx="0" fill="#b84d1d" stroke="none"/>
+<text x="46" y="370" font-size="19" font-weight="550" fill="#122f3d" text-anchor="start">素材 8</text>
+<rect x="174" y="349" width="984" height="27" rx="0" fill="#e3e7e8" stroke="none"/>
+<rect x="210.11009174311926" y="349" width="39.068596369471834" height="27" rx="0" fill="#b84d1d" stroke="none"/>
+<rect x="257.82575024201356" y="349" width="225.98175383628987" height="27" rx="0" fill="#b84d1d" stroke="none"/>
+<rect x="553.6335483870968" y="349" width="604.3664516129031" height="27" rx="0" fill="#b84d1d" stroke="none"/>
+<rect x="1105.844522968198" y="349" width="52.15547703180212" height="27" rx="0" fill="#106d63" stroke="none"/>
+<text x="46" y="416" font-size="19" font-weight="550" fill="#122f3d" text-anchor="start">素材 9</text>
+<rect x="174" y="395" width="984" height="27" rx="0" fill="#e3e7e8" stroke="none"/>
+<rect x="425.23404255319144" y="395" width="57.47183979974969" height="27" rx="0" fill="#b84d1d" stroke="none"/>
+<rect x="715.387981938173" y="395" width="442.61201806182703" height="27" rx="0" fill="#b84d1d" stroke="none"/>
+<rect x="990.0" y="395" width="168.0" height="27" rx="0" fill="#106d63" stroke="none"/>
+<text x="46" y="462" font-size="19" font-weight="550" fill="#122f3d" text-anchor="start">素材 10</text>
+<rect x="174" y="441" width="984" height="27" rx="0" fill="#e3e7e8" stroke="none"/>
+<rect x="194.64335664335664" y="441" width="3.395536521979823" height="27" rx="0" fill="#b84d1d" stroke="none"/>
+<rect x="202.6601941747573" y="441" width="1.122067532816879" height="27" rx="0" fill="#b84d1d" stroke="none"/>
+<rect x="204.64359861591694" y="441" width="414.17831919230224" height="27" rx="0" fill="#b84d1d" stroke="none"/>
+<rect x="670.6044282127368" y="441" width="487.3955717872632" height="27" rx="0" fill="#b84d1d" stroke="none"/>
+<rect x="944.522033898305" y="441" width="213.4779661016949" height="27" rx="0" fill="#106d63" stroke="none"/>
+<text x="42" y="514" font-size="17" font-weight="400" fill="#456171" text-anchor="start">色带表示区间内部。每个并列转折点是否属于区间，见精确表。下方只取发现例的四个位置。</text>
+<rect x="42" y="539" width="1155" height="236" rx="14" fill="white" stroke="#c9d5d8"/>
+<text x="66" y="582" font-size="18" font-weight="600" fill="#456171" text-anchor="start">原表权重</text>
+<text x="66" y="631" font-size="18" font-weight="600" fill="#122f3d" text-anchor="start">A 最优形状</text>
+<text x="66" y="672" font-size="18" font-weight="600" fill="#122f3d" text-anchor="start">B 最优形状</text>
+<text x="66" y="735" font-size="18" font-weight="600" fill="#456171" text-anchor="start">此时的关系</text>
+<line x1="66" y1="695" x2="1172" y2="695" stroke="#c9d5d8" stroke-width="1" stroke-linecap="round"/>
+<text x="327" y="582" font-size="20" font-weight="650" fill="#b84d1d" text-anchor="middle">25%</text>
+<text x="327" y="631" font-size="21" font-weight="600" fill="#122f3d" text-anchor="middle">7</text>
+<text x="327" y="672" font-size="21" font-weight="600" fill="#122f3d" text-anchor="middle">6 + 1</text>
+<text x="327" y="735" font-size="19" font-weight="650" fill="#b84d1d" text-anchor="middle">分开</text>
+<text x="568" y="582" font-size="20" font-weight="650" fill="#456171" text-anchor="middle">40%</text>
+<text x="568" y="631" font-size="21" font-weight="600" fill="#122f3d" text-anchor="middle">6 + 1</text>
+<text x="568" y="672" font-size="21" font-weight="600" fill="#122f3d" text-anchor="middle">6 + 1</text>
+<text x="568" y="735" font-size="19" font-weight="650" fill="#456171" text-anchor="middle">重新相同</text>
+<text x="809" y="582" font-size="20" font-weight="650" fill="#b84d1d" text-anchor="middle">55%</text>
+<text x="809" y="631" font-size="21" font-weight="600" fill="#122f3d" text-anchor="middle">4 + 2 + 1</text>
+<text x="809" y="672" font-size="21" font-weight="600" fill="#122f3d" text-anchor="middle">6 + 1</text>
+<text x="809" y="735" font-size="19" font-weight="650" fill="#b84d1d" text-anchor="middle">又分开</text>
+<text x="1050" y="582" font-size="20" font-weight="650" fill="#106d63" text-anchor="middle">65%</text>
+<text x="1050" y="631" font-size="21" font-weight="600" fill="#122f3d" text-anchor="middle">3 + 3 + 1</text>
+<text x="1050" y="672" font-size="21" font-weight="600" fill="#122f3d" text-anchor="middle">6 + 1</text>
+<text x="1050" y="735" font-size="19" font-weight="650" fill="#106d63" text-anchor="middle">都偏向原侧</text>
+<text x="42" y="811" font-size="17" font-weight="400" fill="#456171" text-anchor="start">数字表示各口接了几类货，名字已去掉。这里连续改变的是两张表的混合权重，不是来访者做过的试验。</text>
+</g></svg>

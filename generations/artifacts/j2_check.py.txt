@@ -1,0 +1,36 @@
+import json,sys
+views=[json.load(open(p)) for p in sys.argv[1:]]
+v=views[0]
+assert all(v['links']==w['links'] and v['stock']==w['stock'] and w['issue']==v['issue'] for w in views)
+allorders={k:x['modes'] for w in views for k,x in w['orders'].items()}
+names=[x for a,b,p in sorted(v['links'],key=lambda l:-l[2]) for x in [a,b]]
+assert set(names)==set(allorders) and len(names)==len(set(names))
+links={b:(a,p) for a,b,p in v['links']}
+left=v['stock'].copy()
+cap=[0]*(1+len(names))
+for i in reversed(range(len(names))):
+    name=names[i]
+    cap[i]=cap[i+1]+max(0,*(m['points'] for m in allorders[name].values()))+max(0,links.get(name,(None,0))[1])
+best=0
+plan={}
+winners=[]
+def visit(i,score):
+    global best,winners
+    if score+cap[i]<best:return
+    if i==len(names):
+        if {v["orders"][ev]["site"] for ev in plan} != set(v["my_sites"]): return
+        if score>best:best,winners=score,[]
+        winners.append((plan.copy(),left.copy()))
+        return
+    name=names[i]
+    partner,p=links.get(name,(None,0))
+    for mode,opt in allorders[name].items():
+        if any(q>left[r] for r,q in opt['use'].items()):continue
+        for r,q in opt['use'].items():left[r]-=q
+        plan[name]=mode
+        visit(i+1,score+opt['points']+(p if partner in plan else 0))
+        del plan[name]
+        for r,q in opt['use'].items():left[r]+=q
+    visit(i+1,score)
+visit(0,0)
+print(best,len(winners),json.dumps(winners[:4],sort_keys=True))

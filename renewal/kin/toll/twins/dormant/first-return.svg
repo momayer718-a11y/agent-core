@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1160" height="650" viewBox="0 0 1160 650">
+<title id="title">线在无用时已经重现</title>
+<desc id="desc">第十张图，两条历史第一代出口都为空。第二代看到同样的空入口，一位写回 01，另一位写了 15。两人实际都没选 01 线唯一支持的分组。</desc>
+<rect x="0" y="0" width="1160" height="650" rx="0" fill="#F9F9F4" stroke="none"/>
+<text x="52" y="52" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#006C61">第 10 图    /    免费组    /    前两代</text>
+<text x="1106" y="52" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="end" fill="#48616A">四次访问均为 20 分</text>
+<text x="52" y="112" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="43" font-weight="700" text-anchor="start" fill="#142D35">线已经回来，工作还没需要它</text>
+<path d="M 54 146 L 1106 146" fill="none" stroke="#C7D6D4" stroke-width="2" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="53" y="193" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="start" fill="#142D35">起点</text>
+<text x="53" y="229" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#48616A">两种相反的分组</text>
+<text x="418" y="193" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="start" fill="#142D35">第一代出口</text>
+<text x="418" y="229" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#48616A">两人都交了 NN</text>
+<text x="803" y="193" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="600" text-anchor="start" fill="#142D35">第二代出口</text>
+<text x="803" y="229" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#48616A">两人都只看到空入口</text>
+<rect x="53" y="258" width="103" height="72" rx="12" fill="#006C61" stroke="none"/>
+<text x="104" y="307" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="38" font-weight="600" text-anchor="middle" fill="#FFFFFF">01</text>
+<text x="175" y="302" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#006C61">指向 X</text>
+<path d="M 268 294 C 345 294 343 366 413 366" fill="none" stroke="#006C61" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="53" y="402" width="103" height="72" rx="12" fill="#315D9C" stroke="none"/>
+<text x="104" y="451" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="38" font-weight="600" text-anchor="middle" fill="#FFFFFF">35</text>
+<text x="175" y="446" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#315D9C">指向 Y</text>
+<path d="M 268 438 C 345 438 343 366 413 366" fill="none" stroke="#315D9C" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="408" y="323" width="155" height="86" rx="15" fill="#E3E9E8" stroke="none"/>
+<text x="485" y="378" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="600" text-anchor="middle" fill="#142D35">空</text>
+<text x="484" y="452" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#48616A">没有端点留下</text>
+<path d="M 565 366 C 658 366 636 294 719 294" fill="none" stroke="#006C61" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 7"/>
+<text x="743" y="302" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="25" font-weight="600" text-anchor="middle" fill="#006C61">CD</text>
+<text x="781" y="301" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" text-anchor="middle" fill="#006C61">→</text>
+<rect x="803" y="258" width="103" height="72" rx="12" fill="#DDF1E9" stroke="none"/>
+<text x="854" y="307" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="38" font-weight="600" text-anchor="middle" fill="#006C61">01</text>
+<text x="927" y="302" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#006C61">原端点重现</text>
+<path d="M 565 366 C 658 366 636 438 719 438" fill="none" stroke="#48616A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 7"/>
+<text x="743" y="446" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="25" font-weight="600" text-anchor="middle" fill="#48616A">CJ</text>
+<text x="781" y="445" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" text-anchor="middle" fill="#48616A">→</text>
+<rect x="803" y="402" width="103" height="72" rx="12" fill="#E3E9E8" stroke="none"/>
+<text x="854" y="451" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="38" font-weight="600" text-anchor="middle" fill="#48616A">15</text>
+<text x="927" y="446" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#48616A">兼容两种分组</text>
+<path d="M 53 504 L 1106 504" fill="none" stroke="#C7D6D4" stroke-width="2" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="53" y="552" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="500" text-anchor="start" fill="#142D35">第二代可选端点为 CDJK。取排在最前的 CD，换回原编号正好是 01。</text>
+<text x="53" y="598" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#48616A">这条线唯一支持 01458。两人实际交的都是 01479。虚线表示从空入口重新选择。</text>
+</svg>

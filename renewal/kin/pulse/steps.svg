@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="815" viewBox="0 0 1240 815" role="img">
+<title>同样的两个时刻，不同的前后对应</title><desc>两边各穷举四万零三百二十种安装。每个时刻的读数次数完全相同。只追踪原来得十四分的安装，交换后落到六分和八分的次数不同。</desc>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1240" height="815" rx="0" fill="#f7f8f5" stroke="none"/>
+<text x="42" y="55" font-size="36" font-weight="700" fill="#122f3d" text-anchor="start">同一批读数，有两种不同的过去</text>
+<text x="1198" y="50" font-size="18" font-weight="600" fill="#456171" text-anchor="end">配对试验    /    发现例</text>
+<text x="42" y="97" font-size="20" font-weight="400" fill="#456171" text-anchor="start">对两张不同的需求图，各做完 40,320 种安装。每次交换第 2 和第 5 号插口上的机器，再读一次分数。</text>
+<rect x="42" y="126" width="1156" height="237" rx="14" fill="white" stroke="#c9d5d8"/>
+<text x="66" y="165" font-size="21" font-weight="650" fill="#122f3d" text-anchor="start">单看交换前，或单看交换后，两个世界里每个分数出现的次数都相同。</text>
+<rect x="96" y="287.34090909090907" width="88" height="9.659090909090908" rx="2" fill="#106d63" stroke="none"/>
+<text x="140" y="275.34090909090907" font-size="18" font-weight="600" fill="#106d63" text-anchor="middle">1,440</text>
+<text x="140" y="332" font-size="18" font-weight="550" fill="#456171" text-anchor="middle">2 分</text>
+<rect x="256" y="267.0568181818182" width="88" height="29.943181818181817" rx="2" fill="#106d63" stroke="none"/>
+<text x="300" y="255.0568181818182" font-size="18" font-weight="600" fill="#106d63" text-anchor="middle">4,464</text>
+<text x="300" y="332" font-size="18" font-weight="550" fill="#456171" text-anchor="middle">4 分</text>
+<rect x="416" y="224.5568181818182" width="88" height="72.44318181818181" rx="2" fill="#106d63" stroke="none"/>
+<text x="460" y="212.5568181818182" font-size="18" font-weight="600" fill="#106d63" text-anchor="middle">10,800</text>
+<text x="460" y="332" font-size="18" font-weight="550" fill="#456171" text-anchor="middle">6 分</text>
+<rect x="576" y="212.0" width="88" height="85.0" rx="2" fill="#106d63" stroke="none"/>
+<text x="620" y="200.0" font-size="18" font-weight="600" fill="#106d63" text-anchor="middle">12,672</text>
+<text x="620" y="332" font-size="18" font-weight="550" fill="#456171" text-anchor="middle">8 分</text>
+<rect x="736" y="242.9090909090909" width="88" height="54.09090909090909" rx="2" fill="#106d63" stroke="none"/>
+<text x="780" y="230.9090909090909" font-size="18" font-weight="600" fill="#106d63" text-anchor="middle">8,064</text>
+<text x="780" y="332" font-size="18" font-weight="550" fill="#456171" text-anchor="middle">10 分</text>
+<rect x="896" y="278.64772727272725" width="88" height="18.352272727272727" rx="2" fill="#106d63" stroke="none"/>
+<text x="940" y="266.64772727272725" font-size="18" font-weight="600" fill="#106d63" text-anchor="middle">2,736</text>
+<text x="940" y="332" font-size="18" font-weight="550" fill="#456171" text-anchor="middle">12 分</text>
+<rect x="1056" y="295" width="88" height="2" rx="2" fill="#b84d1d" stroke="none"/>
+<text x="1100" y="283" font-size="18" font-weight="600" fill="#b84d1d" text-anchor="middle">144</text>
+<text x="1100" y="332" font-size="18" font-weight="550" fill="#456171" text-anchor="middle">14 分</text>
+<text x="44" y="415" font-size="26" font-weight="700" fill="#122f3d" text-anchor="start">只跟踪交换前得 14 分的 144 次安装</text>
+<text x="44" y="450" font-size="19" font-weight="400" fill="#456171" text-anchor="start">它们后来去了哪里？只画有记录的去向，每个圆点代表 16 次。</text>
+<text x="415" y="501" font-size="19" font-weight="600" fill="#456171" text-anchor="middle">变成 6 分</text>
+<text x="630" y="501" font-size="19" font-weight="600" fill="#456171" text-anchor="middle">变成 8 分</text>
+<text x="846" y="501" font-size="19" font-weight="600" fill="#456171" text-anchor="middle">变成 10 分</text>
+<text x="1062" y="501" font-size="19" font-weight="600" fill="#456171" text-anchor="middle">变成 12 分</text>
+<text x="68" y="559" font-size="23" font-weight="650" fill="#106d63" text-anchor="start">世界 A</text>
+<text x="205" y="559" font-size="18" font-weight="450" fill="#456171" text-anchor="start">144 次</text>
+<rect x="317" y="517" width="196" height="70" rx="8" fill="#faeee3" stroke="none"/>
+<text x="469" y="559" font-size="22" font-weight="700" fill="#b84d1d" text-anchor="middle">0</text>
+<rect x="532" y="517" width="196" height="70" rx="8" fill="#faeee3" stroke="none"/>
+<circle cx="593.0" cy="552" r="9" fill="#106d63" stroke="none" stroke-width="0"/>
+<circle cx="617.0" cy="552" r="9" fill="#106d63" stroke="none" stroke-width="0"/>
+<text x="684" y="559" font-size="22" font-weight="700" fill="#b84d1d" text-anchor="middle">32</text>
+<circle cx="797.0" cy="552" r="9" fill="#106d63" stroke="none" stroke-width="0"/>
+<circle cx="821.0" cy="552" r="9" fill="#106d63" stroke="none" stroke-width="0"/>
+<circle cx="845.0" cy="552" r="9" fill="#106d63" stroke="none" stroke-width="0"/>
+<text x="900" y="559" font-size="22" font-weight="700" fill="#122f3d" text-anchor="middle">48</text>
+<circle cx="1001.0" cy="552" r="9" fill="#106d63" stroke="none" stroke-width="0"/>
+<circle cx="1025.0" cy="552" r="9" fill="#106d63" stroke="none" stroke-width="0"/>
+<circle cx="1049.0" cy="552" r="9" fill="#106d63" stroke="none" stroke-width="0"/>
+<circle cx="1073.0" cy="552" r="9" fill="#106d63" stroke="none" stroke-width="0"/>
+<text x="1116" y="559" font-size="22" font-weight="700" fill="#122f3d" text-anchor="middle">64</text>
+<text x="68" y="645" font-size="23" font-weight="650" fill="#255b94" text-anchor="start">世界 B</text>
+<text x="205" y="645" font-size="18" font-weight="450" fill="#456171" text-anchor="start">144 次</text>
+<rect x="317" y="603" width="196" height="70" rx="8" fill="#faeee3" stroke="none"/>
+<circle cx="390.0" cy="638" r="9" fill="#255b94" stroke="none" stroke-width="0"/>
+<text x="469" y="645" font-size="22" font-weight="700" fill="#b84d1d" text-anchor="middle">16</text>
+<rect x="532" y="603" width="196" height="70" rx="8" fill="#faeee3" stroke="none"/>
+<text x="684" y="645" font-size="22" font-weight="700" fill="#b84d1d" text-anchor="middle">0</text>
+<circle cx="785.0" cy="638" r="9" fill="#255b94" stroke="none" stroke-width="0"/>
+<circle cx="809.0" cy="638" r="9" fill="#255b94" stroke="none" stroke-width="0"/>
+<circle cx="833.0" cy="638" r="9" fill="#255b94" stroke="none" stroke-width="0"/>
+<circle cx="857.0" cy="638" r="9" fill="#255b94" stroke="none" stroke-width="0"/>
+<text x="900" y="645" font-size="22" font-weight="700" fill="#122f3d" text-anchor="middle">64</text>
+<circle cx="1001.0" cy="638" r="9" fill="#255b94" stroke="none" stroke-width="0"/>
+<circle cx="1025.0" cy="638" r="9" fill="#255b94" stroke="none" stroke-width="0"/>
+<circle cx="1049.0" cy="638" r="9" fill="#255b94" stroke="none" stroke-width="0"/>
+<circle cx="1073.0" cy="638" r="9" fill="#255b94" stroke="none" stroke-width="0"/>
+<text x="1116" y="645" font-size="22" font-weight="700" fill="#122f3d" text-anchor="middle">64</text>
+<line x1="44" y1="702" x2="1196" y2="702" stroke="#c9d5d8" stroke-width="1" stroke-linecap="round"/>
+<text x="44" y="745" font-size="22" font-weight="650" fill="#122f3d" text-anchor="start">原来得 14 分，此后变成 8 分的只有 A。变成 6 分的只有 B。</text>
+<text x="44" y="783" font-size="19" font-weight="450" fill="#456171" text-anchor="start">这两个去向都很罕见。两边先验各半，单看任意一对前后读数，最佳辨别率也只有 52.90%。</text>
+</g></svg>

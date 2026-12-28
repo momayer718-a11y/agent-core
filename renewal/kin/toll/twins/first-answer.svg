@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 655" width="1200" height="655" role="img" aria-labelledby="t d">
+<title id="t">第 17 组，第一次做出 04679</title>
+<desc id="d">左边接线前，四件一环、四件相连、C 和 K 单独。四件环可配 C 或 K。右边接入 CG 后，C 必须与 GJDH 同区。后人选择 ABEFK，前人交的是 ABCEH。</desc>
+<rect width="1200" height="655" fill="#FBFAF6"/>
+<text x="46" y="54" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="33" font-weight="600" text-anchor="start">前人没选过的分组，怎样成了唯一满分解</text>
+<text x="47" y="94" fill="#475F6E" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start">第 17 组   /   空盘装配的 M   /   两图都用后人的字母</text>
+<path d="M705 86 h42" fill="none" stroke="#C8543C" stroke-width="5" stroke-linecap="round"/>
+<text x="760" y="93" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start">红线</text>
+<path d="M835 86 h42" fill="none" stroke="#2368AC" stroke-width="5" stroke-linecap="round"/>
+<text x="890" y="93" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start">蓝线</text>
+<path d="M968 86 h42" fill="none" stroke="#00826C" stroke-width="5" stroke-linecap="round" stroke-dasharray="9 9"/>
+<text x="1023" y="93" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start">新接的蓝线</text>
+<path d="M46 119 H1154 M600 148 V533 M46 556 H1154" fill="none" stroke="#BFCDCE" stroke-width="1.5" stroke-linecap="round"/>
+<text x="48" y="166" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="start">接线前   /   两解</text>
+<path d="M100 244 C100 335 403 335 403 244" fill="none" stroke="#C8543C" stroke-width="5" stroke-linecap="round"/>
+<path d="M201 244 L302 244" fill="none" stroke="#C8543C" stroke-width="5" stroke-linecap="round"/>
+<path d="M403 377 L504 377" fill="none" stroke="#C8543C" stroke-width="5" stroke-linecap="round"/>
+<path d="M201 377 L302 377" fill="none" stroke="#C8543C" stroke-width="5" stroke-linecap="round"/>
+<path d="M100 244 L201 244" fill="none" stroke="#2368AC" stroke-width="5" stroke-linecap="round"/>
+<path d="M403 377 L302 377" fill="none" stroke="#2368AC" stroke-width="5" stroke-linecap="round"/>
+<path d="M403 244 L302 244" fill="none" stroke="#2368AC" stroke-width="5" stroke-linecap="round"/>
+<circle cx="100" cy="244" r="24" stroke="#162E39" stroke-width="2" fill="#FBFAF6"/>
+<text x="100" y="252" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">A</text>
+<circle cx="201" cy="244" r="24" stroke="#162E39" stroke-width="2" fill="#FBFAF6"/>
+<text x="201" y="252" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">B</text>
+<circle cx="302" cy="244" r="24" stroke="#162E39" stroke-width="2" fill="#FBFAF6"/>
+<text x="302" y="252" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">F</text>
+<circle cx="403" cy="244" r="24" stroke="#162E39" stroke-width="2" fill="#FBFAF6"/>
+<text x="403" y="252" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">E</text>
+<circle cx="504" cy="244" r="24" stroke="#162E39" stroke-width="2" fill="#FBFAF6"/>
+<text x="504" y="252" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">K</text>
+<circle cx="100" cy="377" r="24" stroke="#162E39" stroke-width="2" fill="#FBFAF6"/>
+<text x="100" y="385" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">C</text>
+<circle cx="201" cy="377" r="24" stroke="#162E39" stroke-width="2" fill="#FBFAF6"/>
+<text x="201" y="385" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">G</text>
+<circle cx="302" cy="377" r="24" stroke="#162E39" stroke-width="2" fill="#FBFAF6"/>
+<text x="302" y="385" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">J</text>
+<circle cx="403" cy="377" r="24" stroke="#162E39" stroke-width="2" fill="#FBFAF6"/>
+<text x="403" y="385" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">D</text>
+<circle cx="504" cy="377" r="24" stroke="#162E39" stroke-width="2" fill="#FBFAF6"/>
+<text x="504" y="385" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">H</text>
+<text x="48" y="466" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" text-anchor="start">四件一环，另有四件相连。C、K 单独。</text>
+<text x="48" y="504" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" text-anchor="start">环可配 C 或 K，分出 ABCEF 或 ABEFK。</text>
+<text x="631" y="166" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="start">接入 CG   /   一解</text>
+<rect x="633" y="202" width="504" height="84" rx="20" fill="#DDEFEA"/>
+<rect x="633" y="335" width="504" height="84" rx="20" fill="#E5EBEE"/>
+<path d="M683 244 C683 335 986 335 986 244" fill="none" stroke="#C8543C" stroke-width="5" stroke-linecap="round"/>
+<path d="M784 244 L885 244" fill="none" stroke="#C8543C" stroke-width="5" stroke-linecap="round"/>
+<path d="M986 377 L1087 377" fill="none" stroke="#C8543C" stroke-width="5" stroke-linecap="round"/>
+<path d="M784 377 L885 377" fill="none" stroke="#C8543C" stroke-width="5" stroke-linecap="round"/>
+<path d="M683 244 L784 244" fill="none" stroke="#2368AC" stroke-width="5" stroke-linecap="round"/>
+<path d="M683 377 L784 377" fill="none" stroke="#00826C" stroke-width="6" stroke-linecap="round" stroke-dasharray="9 9"/>
+<path d="M986 377 L885 377" fill="none" stroke="#2368AC" stroke-width="5" stroke-linecap="round"/>
+<path d="M986 244 L885 244" fill="none" stroke="#2368AC" stroke-width="5" stroke-linecap="round"/>
+<circle cx="683" cy="244" r="24" stroke="#162E39" stroke-width="2" fill="#FBFAF6"/>
+<text x="683" y="252" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">A</text>
+<circle cx="784" cy="244" r="24" stroke="#162E39" stroke-width="2" fill="#FBFAF6"/>
+<text x="784" y="252" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">B</text>
+<circle cx="885" cy="244" r="24" stroke="#162E39" stroke-width="2" fill="#FBFAF6"/>
+<text x="885" y="252" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">F</text>
+<circle cx="986" cy="244" r="24" stroke="#162E39" stroke-width="2" fill="#FBFAF6"/>
+<text x="986" y="252" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">E</text>
+<circle cx="1087" cy="244" r="24" stroke="#162E39" stroke-width="2" fill="#FBFAF6"/>
+<text x="1087" y="252" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">K</text>
+<circle cx="683" cy="377" r="24" stroke="#00826C" stroke-width="2" fill="#00826C"/>
+<text x="683" y="385" fill="#FBFAF6" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">C</text>
+<circle cx="784" cy="377" r="24" stroke="#00826C" stroke-width="2" fill="#00826C"/>
+<text x="784" y="385" fill="#FBFAF6" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">G</text>
+<circle cx="885" cy="377" r="24" stroke="#162E39" stroke-width="2" fill="#FBFAF6"/>
+<text x="885" y="385" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">J</text>
+<circle cx="986" cy="377" r="24" stroke="#162E39" stroke-width="2" fill="#FBFAF6"/>
+<text x="986" y="385" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">D</text>
+<circle cx="1087" cy="377" r="24" stroke="#162E39" stroke-width="2" fill="#FBFAF6"/>
+<text x="1087" y="385" fill="#162E39" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="600" text-anchor="middle">H</text>
+<text x="631" y="466" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" text-anchor="start">C 和 G 连起后，下方正好凑成五件。</text>
+<text x="631" y="504" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" text-anchor="start">上方的环只能配 K，分出 ABEFK。</text>
+<text x="48" y="608" fill="#475F6E" font-family="Menlo, Consolas, monospace" font-size="22" font-weight="600" text-anchor="start">17-MF</text>
+<text x="152" y="608" fill="#162E39" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" text-anchor="start">前人交 ABCEH，接了 CG，得 24 分</text>
+<text x="631" y="608" fill="#475F6E" font-family="Menlo, Consolas, monospace" font-size="22" font-weight="600" text-anchor="start">17-MFV</text>
+<text x="755" y="608" fill="#00826C" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="start">后人交 ABEFK，得 28 分</text>
+</svg>

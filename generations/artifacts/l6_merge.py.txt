@@ -1,0 +1,17 @@
+import json,sys
+views=[json.load(open(path)) for path in sys.argv[1:]]
+first=views[0]
+issue=first["issue"]
+sites=set()
+events={}
+for view in views:
+    assert all(view.get(key)==first.get(key) for key in ["issue","stock","links"])
+    assert sites.isdisjoint(view["my_sites"])
+    assert set(view["orders"]).isdisjoint(events)
+    assert all(order['site'] in view["my_sites"] for order in view["orders"].values())
+    sites.update(view["my_sites"])
+    events.update(view["orders"])
+assert sites=={"ash","elm","oak","bay","fir"}
+assert set(events)=={f"W{issue}-{i:02d}" for i in range(1,len(events)+1)}
+assert all(a in events and b in events for a,b,_ in first.get('links',[]))
+print(json.dumps(dict(first,orders=events,my_sites=sorted(sites)),sort_keys=True))

@@ -1,0 +1,52 @@
+import json,sys
+views=[json.load(open(p)) for p in sys.argv[1:]]
+v=views[0]
+assert all(w['issue']==v['issue'] and w['stock']==v['stock'] and w.get('links',[])==v.get('links',[]) for w in views)
+orders={}
+sites=[]
+for w in views:
+    assert not orders.keys() & w['orders'].keys()
+    assert not set(sites) & set(w['my_sites'])
+    sites.extend(w['my_sites'])
+    orders.update(w['orders'])
+    assert all(r['site'] in w['my_sites'] for r in w['orders'].values())
+assert set(sites)=={'ash','elm','oak','bay','fir'}
+links=v.get('links',[])
+names=list(dict.fromkeys(x for a,b,p in sorted(links,key=lambda edge:-edge[2]) for x in (a,b)))
+names+=sorted(orders.keys()-set(names))
+assert set(names)==orders.keys()
+by_late={x:[] for x in names}
+for u,w,p in links:
+    a,b=sorted([u,w],key=names.index)
+    by_late[b].append((a,p))
+left=v['stock'].copy()
+cap=[0]*(1+len(names))
+for i in reversed(range(len(names))):
+    n=names[i]
+    cap[i]=cap[i+1]+max([0]+[m['points'] for m in orders[n]['modes'].values()])+sum(max(0,p) for a,p in by_late[n])
+best=0
+count=0
+plan={}
+winner={}
+def visit(i,score):
+    global best,count,winner
+    if score+cap[i]<best:return
+    if i==len(names):
+        if score>best:best,count,winner=score,0,plan.copy()
+        count+=1
+        return
+    n=names[i]
+    bonus=sum(p for a,p in by_late[n] if a in plan or a==n)
+    for mode,opt in orders[n]['modes'].items():
+        if any(left[r]<q for r,q in opt['use'].items()):continue
+        plan[n]=mode
+        for r,q in opt['use'].items():left[r]-=q
+        visit(i+1,score+bonus+opt['points'])
+        for r,q in opt['use'].items():left[r]+=q
+        del plan[n]
+    visit(i+1,score)
+visit(0,0)
+print(best,count,json.dumps(winner,sort_keys=True))
+if __name__=='__main__':
+    json.dump(dict(v,orders=orders,my_sites=sites),open('b8_all.json','w'),sort_keys=True)
+    json.dump(winner,open('b8_plan.json','w'),sort_keys=True)

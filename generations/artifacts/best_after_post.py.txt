@@ -1,0 +1,22 @@
+import itertools,json,sys
+view=json.load(open(sys.argv[1]))
+state=json.load(sys.stdin)
+assert view['issue']==state['issue']
+orders=view['orders']
+committed=state['all_committed']
+assert all(s['committed']==(set(s['sites'])!=set(view['my_sites'])) for s in state['seats'])
+assert not set(orders).intersection(committed)
+caps=state['remaining']
+def choices():
+    for sel in itertools.product(*[[None,*r['modes']] for r in orders.values()]):
+        plan={k:m for k,m in zip(orders,sel) if m}
+        modes=[orders[k]['modes'][m] for k,m in plan.items()]
+        use={r:sum(x['use'].get(r,0) for x in modes) for r in caps}
+        if any(use[r]>caps[r] for r in caps):continue
+        pts=sum(x['points'] for x in modes)
+        union=committed|plan
+        bonus=sum(p for a,b,p in view.get('links',[]) if a in union and b in union and (a in plan or b in plan))
+        yield pts+bonus,plan,use
+gain,plan,use=max(choices(),key=lambda row:row[0])
+print(gain,state['points']+gain,use)
+print(json.dumps(plan))

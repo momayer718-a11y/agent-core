@@ -1,0 +1,45 @@
+# Compute exact opportunity costs of each possible stock reservation for the as-yet undisclosed final event.
+from itertools import combinations,product
+from functools import lru_cache
+import json,sys
+D=json.load(open('n3_16_union.json'))
+R=list(D['stock'])
+P=tuple(D['stock'].values())
+L=D['links']
+assert len({i for a,b,s in L for i in (a,b)})==len(D['orders'])==len(L)*2
+mine=json.load(open('issue16_oak_bay_fir.json'))['orders']
+target=json.loads(open('n3_16_result.txt').readlines()[1])
+def pair(a,b,s):
+    A=D['orders'][a]['modes']; B=D['orders'][b]['modes']
+    for j,k in product([None,*A],[None,*B]):
+        sel=tuple((e,m) for e,m in ((a,j),(b,k)) if m)
+        modes=[A[j] for _ in range(bool(j))]+[B[k] for _ in range(bool(k))]
+        use=tuple(sum(m['use'].get(r,0) for m in modes) for r in R)
+        pts=sum(m['points'] for m in modes)+(s if j and k else 0)
+        yield pts,use,sel
+groups=[list(pair(*link)) for link in L]
+def solve(fixed):
+    inventory={P:(0,())}
+    for i,g in enumerate(groups):
+        fresh={}
+        if fixed:
+            g=[(v,u,z) for v,u,z in g if all(dict(z).get(x)==target.get(x) for x in L[i][:2] if x in mine)]
+        for p,(score,plan) in inventory.items():
+            for pts,use,sel in g:
+                r=tuple(a-b for a,b in zip(p,use))
+                if min(r)>=0 and (r not in fresh or fresh[r][0]<score+pts):
+                    fresh[r]=(score+pts,plan+sel)
+        inventory=fresh
+    return sorted(((v,k,s) for k,(v,s) in inventory.items()),reverse=True)
+def top(allplans,c):
+    for v,k,s in allplans:
+        if all(a>=b for a,b in zip(k,c)):return v,dict(s)
+    return -1,{}
+free=solve(False)
+locked=solve(True)
+print('both',free[0],locked[0])
+for key,qty in zip(R,P):
+    for q in range(1,min(3,qty)+1):
+        c=tuple(q if k==key else 0 for k in R)
+        v,p=top(free,c); w,t=top(locked,c)
+        print(key,q,'cost if free',326-v,'if locked',326-w if w>=0 else 'prohibited','mine',json.dumps({e:m for e,m in p.items() if e in mine},sort_keys=True))

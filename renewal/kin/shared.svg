@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="765" viewBox="0 0 1240 765" role="img">
+<title>两条相同找回两个未知数</title><desc>每口最多三线。第一段试算有两种解释，第二段有四种。线数和比价同时相等只有七条线且直连价比二。</desc>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1240" height="765" rx="0" fill="#f7f8f5" stroke="none"/>
+<text x="42" y="55" font-size="36" font-weight="700" fill="#122f3d" text-anchor="start">不知道是多少，只知道两边相同</text>
+<text x="1196" y="49" font-size="18" font-weight="600" fill="#456171" text-anchor="end">第 3 块地    /    种子 1</text>
+<text x="42" y="97" font-size="21" font-weight="400" fill="#456171" text-anchor="start">两位来访者都试过许多接法。抹掉分数，只留哪些口需要相通、哪些结果打平和谁更好。</text>
+<text x="42" y="135" font-size="19" font-weight="400" fill="#456171" text-anchor="start">八个口，每口最多三条线。中转算一份。价比表示直连值几份。下表列出全部可能的组合。</text>
+<rect x="42" y="166" width="1156" height="350" rx="14" fill="white" stroke="#c9d5d8"/>
+<text x="65" y="208" font-size="19" font-weight="600" fill="#456171" text-anchor="start">第一位的解释</text>
+<text x="283" y="208" font-size="19" font-weight="600" fill="#456171" text-anchor="start">第二位的四种解释</text>
+<text x="388" y="259" font-size="19" font-weight="600" fill="#122f3d" text-anchor="middle">7 条线，价比 2</text>
+<text x="614" y="259" font-size="19" font-weight="600" fill="#122f3d" text-anchor="middle">8 条线，价比 &gt; 3</text>
+<text x="840" y="259" font-size="19" font-weight="600" fill="#122f3d" text-anchor="middle">9 条线，价比 &gt; 2</text>
+<text x="1066" y="259" font-size="19" font-weight="600" fill="#122f3d" text-anchor="middle">10 条线，价比 1.5</text>
+<text x="66" y="344" font-size="19" font-weight="600" fill="#122f3d" text-anchor="start">7 条线，价比 2</text>
+<rect x="282" y="293" width="212" height="86" rx="9" fill="#106d63" stroke="none"/>
+<text x="388" y="344" font-size="19" font-weight="650" fill="white" text-anchor="middle">两项都相同</text>
+<rect x="508" y="293" width="212" height="86" rx="9" fill="#f1f3f4" stroke="none"/>
+<text x="614" y="344" font-size="19" font-weight="650" fill="#456171" text-anchor="middle">两项都不同</text>
+<rect x="734" y="293" width="212" height="86" rx="9" fill="#f1f3f4" stroke="none"/>
+<text x="840" y="344" font-size="19" font-weight="650" fill="#456171" text-anchor="middle">两项都不同</text>
+<rect x="960" y="293" width="212" height="86" rx="9" fill="#f1f3f4" stroke="none"/>
+<text x="1066" y="344" font-size="19" font-weight="650" fill="#456171" text-anchor="middle">两项都不同</text>
+<text x="66" y="448" font-size="19" font-weight="600" fill="#122f3d" text-anchor="start">8 条线，价比 2</text>
+<rect x="282" y="397" width="212" height="86" rx="9" fill="#feeee2" stroke="none"/>
+<text x="388" y="448" font-size="19" font-weight="650" fill="#b84d1d" text-anchor="middle">只有价比相同</text>
+<rect x="508" y="397" width="212" height="86" rx="9" fill="#e4edf7" stroke="none"/>
+<text x="614" y="448" font-size="19" font-weight="650" fill="#255b94" text-anchor="middle">只有线数相同</text>
+<rect x="734" y="397" width="212" height="86" rx="9" fill="#f1f3f4" stroke="none"/>
+<text x="840" y="448" font-size="19" font-weight="650" fill="#456171" text-anchor="middle">两项都不同</text>
+<rect x="960" y="397" width="212" height="86" rx="9" fill="#f1f3f4" stroke="none"/>
+<text x="1066" y="448" font-size="19" font-weight="650" fill="#456171" text-anchor="middle">两项都不同</text>
+<text x="44" y="571" font-size="22" font-weight="650" fill="#122f3d" text-anchor="start">相容的组合数</text>
+<text x="390" y="570" font-size="19" font-weight="550" fill="#122f3d" text-anchor="middle">互不约束</text>
+<text x="390" y="624" font-size="42" font-weight="700" fill="#122f3d" text-anchor="middle">8</text>
+<text x="615" y="570" font-size="19" font-weight="550" fill="#122f3d" text-anchor="middle">只知等量</text>
+<text x="615" y="624" font-size="42" font-weight="700" fill="#122f3d" text-anchor="middle">2</text>
+<text x="840" y="570" font-size="19" font-weight="550" fill="#122f3d" text-anchor="middle">只知同价</text>
+<text x="840" y="624" font-size="42" font-weight="700" fill="#122f3d" text-anchor="middle">2</text>
+<text x="1065" y="570" font-size="19" font-weight="550" fill="#106d63" text-anchor="middle">两项都知</text>
+<text x="1065" y="624" font-size="42" font-weight="700" fill="#106d63" text-anchor="middle">1</text>
+<rect x="42" y="657" width="1156" height="76" rx="10" fill="#e1eeea" stroke="none"/>
+<text x="67" y="703" font-size="20" font-weight="650" fill="#106d63" text-anchor="start">每口最多三线时，唯一解是两边都用了 7 条线，直连值 2 份。只把上限放宽到四线，就剩 21 种组合。</text>
+</g></svg>

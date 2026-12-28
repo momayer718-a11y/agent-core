@@ -1,0 +1,7 @@
+[
+  {"id":"oak","log":[["audit","open"],["wait","waited"],["audit","applied"]],"effect":{"copies":1,"intact":true,"bound":1,"old":1},"decision":"done"},
+  {"id":"ash","log":[["audit","rejected"],["retry","accepted"],["audit","applied"]],"effect":{"copies":1,"intact":true,"bound":1,"old":1},"decision":"done"},
+  {"id":"bay","log":[["audit","applied"]],"effect":{"copies":1,"intact":true,"bound":1,"old":1},"decision":"done"},
+  {"id":"elm","log":[["lookup","older"],["wait","waited"],["lookup","older"],["lookup","older"]],"effect":{"copies":1,"intact":true,"bound":1,"old":1},"decision":"defer"},
+  {"id":"fir","log":[["lookup","older"],["retry","accepted"],["lookup","older"]],"effect":{"copies":1,"intact":true,"bound":1,"old":1},"decision":"done"}
+]

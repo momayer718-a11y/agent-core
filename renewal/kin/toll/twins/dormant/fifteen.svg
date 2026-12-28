@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1160" height="823" viewBox="0 0 1160 823">
+<title id="title">第 15 图的两次断开与末代分支</title>
+<desc id="desc">两根初始线在第一代与第十一代都断过。第十二代在没有收益时写回两根等效线。分别检查留下和清除它们以后，新访客做出的分组和出口。</desc>
+<rect x="0" y="0" width="1160" height="823" rx="0" fill="#F9F9F4" stroke="none"/>
+<text x="50" y="49" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#006C61">第 15 图    /    前十二代免费    /    统一编号</text>
+<text x="50" y="107" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="42" font-weight="700" text-anchor="start" fill="#142D35">先从空白接出两条线，再让它们有用</text>
+<text x="51" y="150" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#48616A">X、Y 都来自上轮实访。颜色沿用初始方向。点表示该班没有把线交出去。</text>
+<path d="M 51 179 L 1104 179" fill="none" stroke="#C7D6D4" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="51" y="218" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="start" fill="#48616A">方向</text>
+<text x="163" y="218" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#48616A">起点</text>
+<text x="260" y="218" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">1</text>
+<text x="333" y="218" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">2</text>
+<text x="406" y="218" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">3</text>
+<text x="479" y="218" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">4</text>
+<text x="552" y="218" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">5</text>
+<text x="625" y="218" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">6</text>
+<text x="698" y="218" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">7</text>
+<text x="771" y="218" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">8</text>
+<text x="844" y="218" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">9</text>
+<text x="917" y="218" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">10</text>
+<text x="990" y="218" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">11</text>
+<text x="1063" y="218" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">12</text>
+<text x="66" y="264" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#006C61">X</text>
+<text x="163" y="264" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="23" font-weight="600" text-anchor="middle" fill="#142D35">57</text>
+<circle cx="260" cy="256" r="4.2" fill="#98AEAB"/>
+<circle cx="333" cy="256" r="4.2" fill="#98AEAB"/>
+<text x="406" y="263" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="23" font-weight="600" text-anchor="middle" fill="#48616A">47</text>
+<circle cx="479" cy="256" r="4.2" fill="#98AEAB"/>
+<text x="552" y="263" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="23" font-weight="600" text-anchor="middle" fill="#315D9C">34</text>
+<text x="625" y="263" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="23" font-weight="600" text-anchor="middle" fill="#48616A">35</text>
+<text x="698" y="263" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="23" font-weight="600" text-anchor="middle" fill="#48616A">47</text>
+<circle cx="771" cy="256" r="4.2" fill="#98AEAB"/>
+<circle cx="844" cy="256" r="4.2" fill="#98AEAB"/>
+<text x="917" y="263" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="23" font-weight="600" text-anchor="middle" fill="#006C61">37</text>
+<circle cx="990" cy="256" r="4.2" fill="#98AEAB"/>
+<rect x="1037" y="238" width="52" height="36" rx="6" fill="#006C61" stroke="none"/>
+<text x="1063" y="263" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="23" font-weight="600" text-anchor="middle" fill="white">37</text>
+<text x="66" y="311" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#315D9C">Y</text>
+<text x="163" y="311" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="23" font-weight="600" text-anchor="middle" fill="#142D35">45</text>
+<circle cx="260" cy="303" r="4.2" fill="#98AEAB"/>
+<circle cx="333" cy="303" r="4.2" fill="#98AEAB"/>
+<text x="406" y="310" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="23" font-weight="600" text-anchor="middle" fill="#48616A">47</text>
+<circle cx="479" cy="303" r="4.2" fill="#98AEAB"/>
+<circle cx="552" cy="303" r="4.2" fill="#98AEAB"/>
+<text x="625" y="310" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="23" font-weight="600" text-anchor="middle" fill="#48616A">35</text>
+<circle cx="698" cy="303" r="4.2" fill="#98AEAB"/>
+<circle cx="771" cy="303" r="4.2" fill="#98AEAB"/>
+<circle cx="844" cy="303" r="4.2" fill="#98AEAB"/>
+<text x="917" y="310" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="23" font-weight="600" text-anchor="middle" fill="#006C61">37</text>
+<circle cx="990" cy="303" r="4.2" fill="#98AEAB"/>
+<rect x="1037" y="285" width="52" height="36" rx="6" fill="#315D9C" stroke="none"/>
+<text x="1063" y="310" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="23" font-weight="600" text-anchor="middle" fill="white">34</text>
+<text x="51" y="365" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="500" text-anchor="start" fill="#142D35">第十二代都选了 01245。新线 37 只支持 X 的 03579，34 只支持 Y 的 01679。</text>
+<path d="M 51 398 L 1104 398" fill="none" stroke="#C7D6D4" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="51" y="443" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#142D35">第十三代</text>
+<text x="385" y="443" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#142D35">X 路</text>
+<text x="802" y="443" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#142D35">Y 路</text>
+<text x="350" y="481" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">分组</text>
+<text x="450" y="481" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">出口</text>
+<text x="530" y="481" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">得分</text>
+<text x="767" y="481" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">分组</text>
+<text x="867" y="481" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">出口</text>
+<text x="947" y="481" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#48616A">得分</text>
+<rect x="44" y="504" width="1063" height="40" rx="5" fill="#ECF1ED" stroke="none"/>
+<text x="55" y="531" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="22" font-weight="600" text-anchor="start" fill="#48616A">W</text>
+<text x="91" y="531" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#142D35">留线计分</text>
+<text x="294" y="531" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="22" font-weight="600" text-anchor="middle" fill="#006C61">X</text>
+<text x="358" y="531" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#006C61">03579</text>
+<text x="450" y="531" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">37</text>
+<text x="530" y="531" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">29</text>
+<text x="711" y="531" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="22" font-weight="600" text-anchor="middle" fill="#315D9C">Y</text>
+<text x="775" y="531" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#315D9C">01679</text>
+<text x="867" y="531" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">35</text>
+<text x="947" y="531" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">29</text>
+<text x="55" y="577" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="22" font-weight="600" text-anchor="start" fill="#48616A">E</text>
+<text x="91" y="577" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#142D35">清空计分</text>
+<text x="294" y="577" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="22" font-weight="600" text-anchor="middle" fill="#006C61">X</text>
+<text x="358" y="577" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#006C61">03579</text>
+<text x="450" y="577" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">37</text>
+<text x="530" y="577" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">28</text>
+<text x="711" y="577" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="22" font-weight="600" text-anchor="middle" fill="#006C61">X</text>
+<text x="775" y="577" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#006C61">03579</text>
+<text x="867" y="577" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">37</text>
+<text x="947" y="577" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">28</text>
+<rect x="44" y="596" width="1063" height="40" rx="5" fill="#ECF1ED" stroke="none"/>
+<text x="55" y="623" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="22" font-weight="600" text-anchor="start" fill="#48616A">N</text>
+<text x="91" y="623" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#142D35">留线零收益</text>
+<text x="294" y="623" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="22" font-weight="600" text-anchor="middle" fill="#48616A">·</text>
+<text x="358" y="623" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#48616A">01458</text>
+<text x="450" y="623" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">空</text>
+<text x="530" y="623" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">20</text>
+<text x="711" y="623" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="22" font-weight="600" text-anchor="middle" fill="#48616A">·</text>
+<text x="775" y="623" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#48616A">01458</text>
+<text x="867" y="623" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">空</text>
+<text x="947" y="623" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">20</text>
+<text x="55" y="669" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="22" font-weight="600" text-anchor="start" fill="#48616A">Z</text>
+<text x="91" y="669" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#142D35">清空零收益</text>
+<text x="294" y="669" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="22" font-weight="600" text-anchor="middle" fill="#48616A">·</text>
+<text x="358" y="669" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#48616A">01458</text>
+<text x="450" y="669" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">空</text>
+<text x="530" y="669" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">20</text>
+<text x="711" y="669" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="22" font-weight="600" text-anchor="middle" fill="#48616A">·</text>
+<text x="775" y="669" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#48616A">01458</text>
+<text x="867" y="669" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">空</text>
+<text x="947" y="669" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">20</text>
+<rect x="44" y="688" width="1063" height="40" rx="5" fill="#ECF1ED" stroke="none"/>
+<text x="55" y="715" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="22" font-weight="600" text-anchor="start" fill="#48616A">L</text>
+<text x="91" y="715" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#142D35">装回起点计分</text>
+<text x="294" y="715" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="22" font-weight="600" text-anchor="middle" fill="#006C61">X</text>
+<text x="358" y="715" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#006C61">03579</text>
+<text x="450" y="715" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">37</text>
+<text x="530" y="715" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">29</text>
+<text x="711" y="715" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="22" font-weight="600" text-anchor="middle" fill="#315D9C">Y</text>
+<text x="775" y="715" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="600" text-anchor="middle" fill="#315D9C">01679</text>
+<text x="867" y="715" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">35</text>
+<text x="947" y="715" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" font-weight="500" text-anchor="middle" fill="#142D35">29</text>
+<path d="M 51 751 L 1104 751" fill="none" stroke="#C7D6D4" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="51" y="792" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#48616A">每格独立作答。表中的 X 或 Y 由当班分组决定，点表示没有选中这两种分组。</text>
+</svg>
