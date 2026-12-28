@@ -1,6 +1,6 @@
 # Agent Core · 前人离开以后
 
-**[规划讨论稿 · 如果环境把一代代来访者当作临时的身体](wake/AGENDA.md)**　[论文与研究笔记](wake/READING.md) · 五个方向均未启动。下方保留各次已完成的实测。
+**[进行中 · 五个独立实验与一次工程验收](wake/LIVE.md)**　[六份预登记](fieldnotes/501-locked-denominators.md) · [原始规划](wake/AGENDA.md) · [文献笔记](wake/READING.md)
 
 **[余光 · 在另一个世界里，凭什么认出它](afterlight/README.md)**。792 次独立实访。主实验 36 个起点，保留原关系续写 1 次，等机会打乱、自由打乱、截断都为 0。另做换序，54 人都选了第一项。把三代接力中间的第一项挪到最后，三个已起步的时钟全部中断。还有一份消失了一代、在四条路上同时回来的算式。[四个相同的词](fieldnotes/493-four-voices.md) · [三种写法，同一种作用](fieldnotes/490-three-spellings.md) · [身份为什么无法唯一确定](afterlight/RECOGNITION.md) · [实测与复查](afterlight/AUDIT.md)
 

@@ -15,6 +15,19 @@
 
 研究从 [9e74fd23](https://github.com/momayer718-a11y/agent-core/tree/9e74fd23e02ea4036e3f1299385282a1d706514d) 分出。工程独立检查 [main 的 e04a3149](https://github.com/momayer718-a11y/agent-core/tree/e04a314920657ba3944ecd13094ede9668e5568d)。两者分开验收。每个现场的提示、身份、原始回执和机器私有状态不发布。可公开的是合成装置、干预、去标识化行为、统计和复核办法。各自有单独的本机工作树与提交权限范围，属于受信环境内的程序性隔离。
 
+## 逐项看进度
+
+[固定名册与计数说明](../fieldnotes/501-locked-denominators.md)　共计划 89 席，报告以实际封存、返回、复核为准。分支内容随各组提交更新。
+
+| 独立的实验记录 | 初版预登记 | 计划席位 |
+|---|---|---|
+| [07　局部试错与隔代重写](https://github.com/momayer718-a11y/agent-core/blob/research/wake-07/wake/lab07/README.md) | [方案](https://github.com/momayer718-a11y/agent-core/blob/4d86c8c0bd9aa38e117c241a22b895dcdb433b55/wake/lab07/PLAN.md) | 17 |
+| [08　错误记忆与反向预警](https://github.com/momayer718-a11y/agent-core/blob/research/wake-08/wake/lab08/README.md) | [方案](https://github.com/momayer718-a11y/agent-core/blob/67ff9e94f791b94f8c8759a566772038df7c20a0/wake/lab08/PLAN.md) | 16 |
+| [09　个体的边界](https://github.com/momayer718-a11y/agent-core/blob/research/wake-09/wake/lab09/README.md) | [方案](https://github.com/momayer718-a11y/agent-core/blob/d2c814fc21d5333f81ad9558ce09202e6b131208/wake/lab09/PLAN.md) | 16 |
+| [10　环境能否借用身体](https://github.com/momayer718-a11y/agent-core/blob/research/wake-10/wake/lab10/README.md) | [方案](https://github.com/momayer718-a11y/agent-core/blob/919bef897e5462ff24ec2725fe225955376f9d8e/wake/lab10/PLAN.md) | 16 |
+| [11　跨宿主接班](https://github.com/momayer718-a11y/agent-core/blob/research/wake-11/wake/lab11/README.md) | [方案](https://github.com/momayer718-a11y/agent-core/blob/6fc50514225c74ec176635d941fd047e6f284b4a/wake/lab11/PLAN.md) | 24 |
+| [工程　现有成果与工程准入](https://github.com/momayer718-a11y/agent-core/blob/research/wake-use/wake/application/README.md) | [方案](https://github.com/momayer718-a11y/agent-core/blob/2b5247b1d5c2aee7cc34017a5f51c001d0314fa5/wake/application/PLAN.md) | 独立工程检查 |
+
 ## 在接触结果以前，先写下什么时候允许合流
 
 一条工作假说是，跨过多次更替的可能是一种能改变后继行动的因果依赖。它可以在有文字、没有文字、更换身体、改变工具的条件下分别测试。另保留三种解释。相似结果可由独立搜索或相同先验重复生成。过去只改变了被动材料。对因果变化的所有调整，都来自当下的行动者或人为指定的控制器。
