@@ -88,6 +88,7 @@ def check(upto=4,git=False):
             compare(key,value)
         compare('lens.html',lens.render())
         compare('AUDIT.md',audit_index.render())
+        compare('summary.svg',figures.summary())
         total.update(read_evidence(4,r['records']))
         data['relay']=dict(comparison=r['eligible']['twice'],passes=r['prediction'])
     if git:

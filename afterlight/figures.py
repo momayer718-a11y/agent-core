@@ -148,3 +148,54 @@ def gift(h=None):
         fig.text(1054,yy+53,full,21,green if not n else warm,650,'end')
     fig.text(42,562,'仅第一行有真实接收者。另两行共重算六种选择，没有要求后人在新题面上重选。',20,mid)
     return fig.render()
+
+
+def summary():
+    import json
+    def read(f):
+        return json.loads((w.HERE/f).read_text())
+    p=read('counts2.json')['counts']['branches']
+    r=read('prism/counts.json')['summary']
+    q=read('relay/counts.json')['eligible']
+    require(p['S']['second']['from_outside']==3,'extra arrivals')
+    return panel(p,r,q)
+
+
+def panel(p,r,q):
+    x=q['twice']
+    require(q['n']==sum(x.values())<=18 and 0<=r['matched']<=54,'invalid groups')
+    names=['原关系 K','等机会打乱 D','自由打乱 S','截断 B']
+    rows=[p[k]['second'] for k in 'KDSB']
+    require(all(36>=d['received']>=d['picked_new']>=d['echo']>=0 for d in rows),'not nested')
+    fig=Chart(738,'哪一步留下了证据',
+              '主实验每一路 36 个起点。第二代收到、实际用到、再给下一代分开计。'
+              f"换序中 {r['matched']} 次选中首项。接力中第一步成功的时钟有 {q['n']} 个，"
+              f"只在原序成功 {x['keep']} 个，只在移位成功 {x['rotate']} 个。")
+    fig.text(40,43,'AGENT CORE    /    余光     792 次独立访问',16,green,650)
+    fig.text(40,96,'收到机会，用上机会，再交给下一位',36,ink,700)
+    fig.text(40,138,'主实验 576 次访问，其中三代共 324 次、252 次独立检查。每路各 36 个起点。',21,mid)
+    fig.box(40,167,1040,277,'#ffffff',16)
+    for u,label in zip([70,335,511,701,921],['真实路径','起点','收到','用上新增位置','用上并再送达'],strict=True):
+        fig.text(u,205,label,19,mid,600,'start' if u==70 else 'middle')
+    fig.line('M67 225 H1050','#e1ebe5')
+    for i,(n,d) in enumerate(zip(names,rows,strict=True)):
+        yy=266+50*i
+        fig.text(70,yy,n,21,ink,580)
+        for xx,v in zip([335,511,701,921],[36,d['received'],d['picked_new'],d['echo']],strict=True):
+            if xx==921 and v:
+                fig.box(888,yy-30,66,39,green,10)
+            fig.text(xx,yy,v,25,'#ffffff' if xx==921 and v else ink,650,'middle')
+        for xx in [420,605,811]:
+            fig.line(f'M{xx-11} {yy-8} h23 m-7 -6 l7 6 l-7 6','#b4c6be')
+    fig.text(43,482,'自由打乱的另外三位从别的条件造出机会，计入新出现。上表只追踪同一条件的连续传递。',19,mid)
+    fig.box(40,511,476,192,'#dceee6',15)
+    fig.text(66,552,'换序试验　54 次独立选择',21,green,660)
+    fig.text(66,612,f"{r['matched']} / 54",41,ink,680)
+    fig.text(260,611,'选中第一项',21,ink,550)
+    fig.text(66,661,'只换三个位置。没有实际接收者。',20,mid)
+    fig.box(535,511,545,192,ink,15)
+    fig.text(561,552,'三代接力　162 次来访，开场给定机会',21,'#d9f1e8',660)
+    fig.text(561,600,f"18 个时钟中，第一步成功 {q['n']} 个",22,'#ffffff',540)
+    fig.text(561,642,f"再走一步　仅原序 {x['keep']}　仅移位 {x['rotate']}",22,'#ffffff',640)
+    fig.text(561,677,f"　　　　　两边都成 {x['both']}　两边都断 {x['neither']}",20,'#d9f1e8',530)
+    return fig.render()
