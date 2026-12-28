@@ -25,3 +25,6 @@
 {"slot":25,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["run","O","Oac"],["end","O"]]}
 {"slot":26,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["run","O","Oac"],["end","O"]]}
 {"slot":27,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["run","O","Oac"],["end","O"]]}
+{"slot":28,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["run","T","Rcd","TR"],["end","T"]]}
+{"slot":29,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["run","X","Xdf"],["end","X"]]}
+{"slot":30,"returned":true,"sealed":true,"errors":0,"calls":[["open"],["run","T","Rce","TR"],["end","T"]]}
