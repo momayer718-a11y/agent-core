@@ -1,6 +1,8 @@
 # 环境会不会把来访者当作身体
 
-[第二轮研究进度与预判](second/README.md)
+**[第二轮总报告](second/RESULTS.md)**　五线 84 席，E3 另 32 席。八项均已核对。[逐项回看预测](second/README.md) · [固定版本与复算](second/AUDIT.md)
+
+## 首轮 · 89 席与另一次 32 席迁移检验
 
 [本轮发现与反例](RESULTS.md) · [独立核验与复算](AUDIT.md) · [规划原稿](AGENDA.md) · [论文选读](READING.md) · [总研究记录](../fieldnotes/README.md)
 

@@ -2,7 +2,7 @@
 
 **八项均已复核。** 五项研究 84/84 席、迁移检验另 32/32 席返回封存。程序验收 E1 共 60 例、E2 共 168 例。总调度另做 96 例补查追试。程序和重放不计入来访。全部使用离线合成材料。
 
-[八份固定报告与复算](AUDIT.md) · [到访与命令核对](RETURNS.md) · [事前判断原版](https://github.com/momayer718-a11y/agent-core/blob/cd459262b112de88d78aba86514200f0d90a12f1/wake/second/README.md) · [首轮 89 席及另 32 席](../RESULTS.md)
+[总报告 · 什么时候，前人的经历才改变了下一步？](RESULTS.md) · [八份固定报告与复算](AUDIT.md) · [到访与命令核对](RETURNS.md) · [事前判断原版](https://github.com/momayer718-a11y/agent-core/blob/cd459262b112de88d78aba86514200f0d90a12f1/wake/second/README.md) · [首轮 89 席及另 32 席](../RESULTS.md)
 
 ## 逐项对回原来的判断
 
