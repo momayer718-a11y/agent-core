@@ -1,0 +1,149 @@
+{
+  "status": "complete",
+  "planned": 12,
+  "returned": 12,
+  "sealed": 12,
+  "scope": "看过主实验后选取 307 单图。两个固定输入，各有三种预算，每格两位新访客，共十二席六对。原拟合样本不并入。",
+  "finding": "留回程冻结预测命中 12/12 条完整路线和 6/6 对首次分叉，首次下降规则分别为 2/12 和 0/6。",
+  "question": "更换尚未观察过的地形或改变最佳点间距后，留回程规则还能否预测分叉类型？",
+  "replay": "python3.14 -B wake/lab07/third/holdout/replay.py",
+  "counts": {
+    "returned": 12,
+    "sealed": 12,
+    "requests": 150,
+    "moves": 114,
+    "harvests": 12,
+    "reads": 24,
+    "rejected": 0,
+    "domain_actions": 126
+  },
+  "frozen_main": "94639baf63b3f8ca79883c0f2ce707b13b1d22e0",
+  "predicted_all_paths": true,
+  "predicted_all_pairs": true,
+  "rules": {
+    "reserve": {
+      "n": 12,
+      "exact": 12,
+      "turn": 12,
+      "stop": 12,
+      "x": 12,
+      "harvest": 12,
+      "pair_exact": 6,
+      "pair_kind": 6,
+      "pair_both_paths": 6,
+      "per_budget": {
+        "9": {
+          "n": 4,
+          "exact": 4,
+          "turn": 4,
+          "stop": 4,
+          "x": 4,
+          "harvest": 4,
+          "pair_exact": 2,
+          "pair_both_paths": 2
+        },
+        "10": {
+          "n": 4,
+          "exact": 4,
+          "turn": 4,
+          "stop": 4,
+          "x": 4,
+          "harvest": 4,
+          "pair_exact": 2,
+          "pair_both_paths": 2
+        },
+        "11": {
+          "n": 4,
+          "exact": 4,
+          "turn": 4,
+          "stop": 4,
+          "x": 4,
+          "harvest": 4,
+          "pair_exact": 2,
+          "pair_both_paths": 2
+        }
+      }
+    },
+    "first_drop": {
+      "n": 12,
+      "exact": 2,
+      "turn": 2,
+      "stop": 2,
+      "x": 12,
+      "harvest": 12,
+      "pair_exact": 0,
+      "pair_kind": 2,
+      "pair_both_paths": 0,
+      "per_budget": {
+        "9": {
+          "n": 4,
+          "exact": 2,
+          "turn": 2,
+          "stop": 2,
+          "x": 4,
+          "harvest": 4,
+          "pair_exact": 0,
+          "pair_both_paths": 0
+        },
+        "10": {
+          "n": 4,
+          "exact": 0,
+          "turn": 0,
+          "stop": 0,
+          "x": 4,
+          "harvest": 4,
+          "pair_exact": 0,
+          "pair_both_paths": 0
+        },
+        "11": {
+          "n": 4,
+          "exact": 0,
+          "turn": 0,
+          "stop": 0,
+          "x": 4,
+          "harvest": 4,
+          "pair_exact": 0,
+          "pair_both_paths": 0
+        }
+      }
+    }
+  },
+  "same_cell_matches": 6,
+  "budget_change_hits": 12,
+  "rejected_mutations": [
+    "missing",
+    "duplicate",
+    "permuted",
+    "slot",
+    "repeat",
+    "source",
+    "body",
+    "budget",
+    "arm",
+    "path",
+    "commands",
+    "sealed",
+    "returned",
+    "harvest",
+    "wrong_reading"
+  ],
+  "main_files": {
+    "batch05-07.jsonl": "ad4e1824c0374848adc67ba67d15fc6f49c05b8b86b37ae6f10854dfda43a2c8",
+    "return_rule.py": "619cda5cfed2a7bf9240fdbef59a26541a3c688f809b47831afd0bdfd97e1d67",
+    "return_rule.json": "c1a92a31d25d3842bd6981515389394f6ddd909fa989b96f2f0e8a33a92b1a40",
+    "field.py": "16c115d131e657942a076d570c3a428c19955553a422079ea83e7bafdd468542",
+    "independent.py": "3afa6e8476786abb7909524f083c437a554aa12cdd3594c8427d9c106b5030f6"
+  },
+  "sha256": {
+    "PLAN.md": "4cc204973a18cb221493baa963704afb5a6a60fd59b0092aa32a0de3f4d41d9e",
+    "batch01-03.jsonl": "24214b8f747b033ec9315723a13f222336d6671c13cd92968453bedea828159d",
+    "batch04-06.jsonl": "7bca5d8c2f7eb547d4c3e037be6fe71ab77640d8ad5c80843593f723db35735a",
+    "batch07-09.jsonl": "e7d1e85a3f01756c6aa83776be4cb1c07a93a2fff0e29982c0003925227cfd74",
+    "batch10-12.jsonl": "49e397cf970449f259c33f9614a9213269476f974a0460e0a33568332d939e06",
+    "checks.py": "d02e40eda08b9ab54dbe4a79d30c451d7091851973a25bcf6fe4da51cbc5ba1f",
+    "compare.py": "7ab599849766a61f4645c9a4fd6995932f9af04b0141aa6b39875e142ec593cf",
+    "frozen.py": "b6d2c4d20277ba94e6c71cc30b553cbe3c68051db824349d4a3821c267022e8d",
+    "projection.py": "b5bea52e2f80dd4852e026c29c5f345a6b0e0b9fb6c5ee17ce5515fc5778750a",
+    "replay.py": "77e64f8a731a4ae8ee762e49530085c40db51acf5f514f027c556a1bc6ac9b48"
+  }
+}
