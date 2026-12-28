@@ -32,14 +32,14 @@ summary:focus-visible{outline:3px solid #b94900;outline-offset:3px}#witness summ
 <h1>同一个动作，四个明天</h1>
 <p>先看一位来访者实际做过什么。改一个落点，或换掉一个条件，看当下的收获与下一代的机会能否分开。</p>
 <div class="controls"><label for="who">选择记录</label><select id="who"></select><button id="restore">回到真实选择</button><a id="file" href="#">核对原记录</a></div>
-<div class="controls"><span class="mini">从这里试</span><button data-id="06-20-K">258 与 364</button><button data-id="02-09-D">64 粒与 512 粒</button><button data-id="06-28-B">多走一步</button><button data-id="02-17-S">从别处回到 1</button><button data-id="03-02-K">相差一步</button><button data-id="04-47-J">三个同分时刻</button><button data-id="01-60-O">真正的接力</button><button data-id="02-63-K">放弃以前</button><button data-id="02-64-P">同屏的两人</button></div>
+<div class="controls"><span class="mini">从这里试</span><button data-id="06-20-K">258 与 364</button><button data-id="02-09-D">64 粒与 512 粒</button><button data-id="06-28-B">多走一步</button><button data-id="02-17-S">从别处回到 1</button><button data-id="03-02-K">相差一步</button><button data-id="04-47-J">三个同分时刻</button><button data-id="01-60-O">真正的接力</button><button data-id="02-63-K">放弃以前</button><button data-id="02-64-P">同屏的两人</button><button data-id="02-59-K">同一处，两个读数</button></div>
 <section class="panel"><div class="row"><h2 id="person">真实来访</h2><span id="model" class="mini"></span></div>
 <p id="observation"></p><p class="mini">气息　<span id="words"></span></p>
 <div class="controls" id="tried" aria-label="实际预演"></div>
 <div class="options" id="options"></div><p class="mini" id="original"></p><div class="controls" id="trace"></div>
 <details id="other" hidden>
 <summary id="other-title">只换接法</summary>
-<p class="mini">按两人的原记录比较，保持第二代的排列方式。抵达条件可不同。以下位置是观察者选取的试算，不会增加现场预演。</p>
+<p class="mini">按两人的原记录比较，保持第二代的排列方式。抵达条件可不同。如有两人都测过的差异，优先展示原始读数。试算不会增加现场预演。</p>
 <p id="other-scores"></p><div class="controls" id="other-nav"></div>
 </details></section>
 <section class="grid">
@@ -116,7 +116,7 @@ function compareSibling(){
  if(seat.b<=54||seat.phase===1)return
  const peer=adjacent(0,{K:'D',D:'K',P:'Q',Q:'P'}[seat.arm]),q=cases[peer]
  if(!q)return
- box.hidden=false
+ box.hidden=false;box.open=[59,64].includes(seat.b)
  const same=seat.peaks.join(',')===q.peaks.join(',')&&describe(seat,0,seat.e).high===describe(q,0,q.e).high
  let count=0,target=null
  for(let t=0;t<882;t++){
@@ -126,11 +126,13 @@ function compareSibling(){
   }
  }
  $text("other-title","与 "+peer+" 对照　·　"+(same?"开场相同":"开场不同")+"，"+count+" 个位置的收获不同")
+ const shared=seat.previews.find(([,t,y])=>q.previews.some(([,t2,y2])=>t===t2&&y!==y2))
+ if(shared)target=shared[1]
  if(target!==null){
   const v=describe(seat,target,seat.e).score,z=describe(q,target,q.e).score
-  $text("other-scores","同在 "+target+"，本路收到 "+seat.e+"，得 "+v+" 粒。另一条路收到 "+q.e+"，得 "+z+" 粒。")
+  $text("other-scores",(shared?"两人分别实测。":"观察者重算。")+"同在 "+target+"，本路收到 "+seat.e+"，得 "+v+" 粒。另一条路收到 "+q.e+"，得 "+z+" 粒。")
   const trial=document.createElement('button')
-  trial.textContent='试算这个位置'
+  trial.textContent=shared?'切换到这个读数':'试算这个位置'
   trial.onclick=()=>{e=seat.e;at=target;draw();el('landing').focus()}
   nav.append(trial)
  }else $text("other-scores","两路在本代都收到 "+seat.e+"。所有落点的收获都一致。")
