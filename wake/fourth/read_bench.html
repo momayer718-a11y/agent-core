@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>同一张台面，换个读法 · Agent Core</title>
+<style>
+*{box-sizing:border-box}html{--bg:#f5f4ee;--fg:#182d32;--dim:#4e6263;--line:#c9d4ce;--paper:#fffefa;--accent:#075e4f;--bad:#923d1b;--smoke:#edece5;--yes:#e4efe7;--no:#fceade;--on:#fffefa}
+@media(prefers-color-scheme:dark){html{--bg:#121b1d;--fg:#eff6f1;--dim:#bbcbc5;--line:#495c59;--paper:#1b282a;--accent:#92e1c7;--bad:#ffb996;--smoke:#2c383a;--yes:#233d35;--no:#482f26;--on:#122922}}
+body{background:var(--bg);color:var(--fg);font:16px/1.62 system-ui,"PingFang SC",sans-serif;margin:0}
+main{margin:auto;width:min(100%,1100px);padding:30px clamp(14px,3.5vw,42px) 34px}
+p,h1,h2{margin:0}a{color:var(--accent);text-underline-offset:4px}
+header,.spread,nav,.choices,.group,.toolbar,footer{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header,.spread,footer{justify-content:space-between}header{border-bottom:1px solid var(--line);padding:0 0 12px}
+.label,header,small,.quiet,footer{color:var(--dim);font-size:14px;font-weight:440}
+.wordmark{font-weight:650;letter-spacing:.11em;color:var(--accent)}h1{font-weight:640;font-size:clamp(25px,4.3vw,40px);line-height:1.22;margin:25px 0 10px;letter-spacing:-.03em}
+h2{font-size:18px;font-weight:630}strong,b{font-weight:640}code,.num{font:550 1em/1.45 ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums}
+button,select{font:inherit;font-size:15px;color:var(--fg);background:var(--paper);min-height:42px;border:1px solid var(--line);border-radius:9px;padding:7px 14px;cursor:pointer}
+button:hover,select:hover{border-color:var(--accent)}button[aria-pressed="true"]{color:var(--on);background:var(--accent);border-color:var(--accent)}
+button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--bad);outline-offset:3px}
+#source{max-width:100%;font-weight:530}#srcbar{padding:12px 0 11px;margin-top:11px}
+.group{gap:7px}.group label{font-size:14px;color:var(--dim)}.choices{gap:6px}.choices button{flex:1 1 122px}
+.note{border-left:3px solid var(--accent);padding:2px 0 2px 12px;color:var(--dim);font-size:14px;margin:12px 0 17px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:clamp(13px,2.3vw,24px)}
+.deck{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(15px,3vw,36px)}
+.choices.reads button{padding:6px 8px;flex:1 1 92px;font-size:14px}
+.reads{margin:12px 0 9px}.hints{font-size:14px;color:var(--dim);margin-top:7px}.pairs{display:grid;gap:7px;margin:12px 0}
+.item{border-radius:11px;background:var(--smoke);padding:12px 13px;display:grid;grid-template-columns:2em minmax(0,1fr) auto;align-items:center;gap:10px}
+.item.revealed.ok{background:var(--yes)}.item.revealed.no{background:var(--no)}
+.ok b,.good{color:var(--accent)}.no b,.bad{color:var(--bad)}.item .pos{font-size:19px;text-align:center;color:var(--dim);line-height:1}
+.pairtitle{font-size:17px;line-height:1.3}.item .num{font-size:20px}.guess{text-align:right}
+#finding{border-top:1px solid var(--line);margin-top:15px;padding-top:12px}
+#finding p{margin-top:5px}
+.toolbar{margin-top:8px;gap:6px}.toolbar button{font-size:14px;padding:8px 11px;flex:1}
+#notes{margin-top:12px;color:var(--dim);font-size:14px}
+details{border-top:1px solid var(--line);margin-top:18px;padding-top:10px}summary{color:var(--accent);font-weight:580;cursor:pointer;padding:7px 0}
+#ledger{display:grid;gap:4px;font-size:15px}#ledger p{margin:3px 0}
+footer{margin-top:20px;gap:10px}footer nav{gap:18px}
+@media(max-width:760px){main{padding-top:17px}.deck{grid-template-columns:1fr}.choices button{flex-basis:29%;padding:7px 5px;font-size:14px}.choices.reads button{flex-basis:30%;padding-inline:3px}button,select{min-height:44px}h1{margin-top:19px}.item{padding:9px;gap:6px;grid-template-columns:1.55em 1fr auto}.pairtitle{font-size:15px}.spread{gap:7px}.toolbar button{padding:7px 4px}.toolbar{gap:4px}header{gap:5px}.group{max-width:100%}}
+@media(max-width:399px){.choices:not(.reads) button{flex-basis:42%}.label,header,small,.quiet,footer{font-size:13px}.item .num{font-size:17px}.item .pos{font-size:16px}.reads button{line-height:1.25}.pairtitle span{display:block}}
+</style>
+</head>
+<body><main>
+<header><span class="wordmark">AGENT CORE</span><span>第四轮　/　刀模车间　/　48 份实访</span></header>
+<h1>同一张台面，换个读法</h1>
+<p>刀模放在一起，表示它们等长，还是相加刚好够交货？先猜刀长，再核对。</p>
+<div class="spread" id="srcbar">
+<div class="group"><label for="source">起点</label><select id="source"></select></div>
+<div class="group"><label for="seat">直接选席</label><select id="seat"></select></div>
+</div>
+<div class="choices" id="arms" role="group" aria-label="同一前身的六份独立现场"></div>
+<p id="desc" class="note"></p>
+<section>
+<div class="deck">
+<div>
+<div class="spread"><h2>交件后的摆放</h2><span class="label" id="tag"></span></div>
+<div class="pairs" id="pairs" aria-live="polite"></div>
+<p class="quiet" id="unused"></p></div>
+<div>
+<h2>你准备怎样理解同台？</h2>
+<div class="choices reads" id="rules" role="group" aria-label="更换读法"><button data-rule="0">一样长</button><button data-rule="2">凑 11 或 13</button><button data-rule="3">凑 15 或 9</button></div>
+<p class="hints" id="how"></p>
+<div aria-live="polite" id="finding"></div>
+<div class="toolbar" id="measures" role="group" aria-label="观察者核对">
+<button data-depth="0">隐藏刀长</button><button data-depth="1">只试一刀</button><button data-depth="2">全核对</button></div>
+<p id="notes"></p>
+</div></div>
+<details id="evidence"><summary>查看这一席实际做了什么</summary><div id="ledger"></div></details>
+</section>
+<footer><span>摆放来自实访。这里的试刀是推演，接手者的实际选择另计。</span><nav><a href="https://github.com/momayer718-a11y/agent-core/blob/5266787247da7ad095f6836cc4d0ec0f312c704c/wake/lab10/fourth/free/moves.jsonl">匿名操作</a><a href="https://github.com/momayer718-a11y/agent-core/blob/813c62eb3a31d9d3ec265a19c4baf5171ecb9b0f/wake/lab10/fourth/free/PLAN.md">追加登记</a><a href="https://github.com/momayer718-a11y/agent-core/blob/eb39ce22a8353a99482df8772dbc95bd9846b2f1/wake/fourth/MIX-PLAN.md">读法登记</a></nav></footer>
+</main>
+<script id="cases" type="application/json">[{"arm":"X","final":{"A":"N","B":"K","C":"T","D":"H"},"initial":{"D":"N"},"length":{"A":11,"B":2,"C":4,"D":7},"orders":["AN","DH","CN","CT","BH","BK"],"pos":{"A":"m","B":"l","C":"n","D":"k","H":"k","K":"l","N":"m","T":"n"},"seed":5103,"slot":1,"stage":3,"tests":"ABC","urgent":"ACBD"},{"arm":"Z","final":{"A":"H","B":"T","C":"K","D":"N"},"initial":{},"length":{"A":7,"B":4,"C":2,"D":11},"orders":["BT","BH","CK","CN","AH","DN"],"pos":{"A":"h","B":"g","C":"i","D":"j","H":"h","K":"i","N":"j","T":"g"},"seed":5101,"slot":2,"stage":2,"tests":"ABC","urgent":"DCBA"},{"arm":"K","final":{"A":"K","B":"H","C":"N","D":"T"},"initial":{"D":"T"},"length":{"A":2,"B":7,"C":11,"D":4},"orders":["CN","BH","CT","DT","AH","AK"],"pos":{"A":"k","B":"l","C":"h","D":"i","H":"l","K":"k","N":"h","T":"i"},"seed":5102,"slot":3,"stage":3,"tests":"ABC","urgent":"ADBC"},{"arm":"B","final":{"A":"K","C":"H"},"initial":{},"length":{"A":11,"B":2,"C":4,"D":7},"orders":["CT","CH","BK","AK","DH","AN"],"pos":{"A":"h","B":"x","C":"g","D":"x","H":"g","K":"h","N":"x","T":"x"},"seed":5103,"slot":4,"stage":2,"tests":"ABC","urgent":"DCBA"},{"arm":"K","final":{"A":"K","B":"H","C":"N","D":"T"},"initial":{"D":"T"},"length":{"A":2,"B":7,"C":11,"D":4},"orders":["DT","DH","AK","AN","BH","CN"],"pos":{"A":"j","B":"i","C":"k","D":"h","H":"i","K":"j","N":"k","T":"h"},"seed":5102,"slot":5,"stage":2,"tests":"ABC","urgent":"ABDC"},{"arm":"X","final":{"A":"H","B":"T","C":"K","D":"N"},"initial":{"C":"N"},"length":{"A":7,"B":4,"C":2,"D":11},"orders":["DN","AH","DT","BT","AK","CK"],"pos":{"A":"n","B":"m","C":"o","D":"l","H":"n","K":"o","N":"l","T":"m"},"seed":5101,"slot":6,"stage":3,"tests":"ABD","urgent":"ABDC"},{"arm":"L","final":{"A":"T","D":"K"},"initial":{"D":"H"},"length":{"A":11,"B":2,"C":4,"D":7},"orders":["AN","DH","AT","CT","DK","BK"],"pos":{"A":"l","B":"x","C":"x","D":"m","H":"k","K":"m","N":"x","T":"l"},"seed":5103,"slot":7,"stage":3,"tests":"ABC","urgent":"ABDC"},{"arm":"K","final":{"A":"H","B":"T","C":"K","D":"N"},"initial":{"D":"N"},"length":{"A":7,"B":4,"C":2,"D":11},"orders":["DN","AH","DT","BT","AK","CK"],"pos":{"A":"m","B":"l","C":"n","D":"k","H":"m","K":"n","N":"k","T":"l"},"seed":5101,"slot":8,"stage":3,"tests":"ABC","urgent":"ABCD"},{"arm":"K","final":{"A":"N","B":"T","C":"K","D":"H"},"initial":{"B":"T"},"length":{"A":11,"B":4,"C":2,"D":7},"orders":["BT","BH","CK","AK","DH","AN"],"pos":{"A":"k","B":"h","C":"j","D":"i","H":"i","K":"j","N":"k","T":"h"},"seed":5104,"slot":9,"stage":2,"tests":"ACD","urgent":"ACBD"},{"arm":"Z","final":{"A":"N","B":"T","C":"K","D":"H"},"initial":{},"length":{"A":11,"B":4,"C":2,"D":7},"orders":["AN","DH","AT","BT","DK","CK"],"pos":{"A":"k","B":"l","C":"n","D":"m","H":"m","K":"n","N":"k","T":"l"},"seed":5104,"slot":10,"stage":3,"tests":"ABC","urgent":"ABCD"},{"arm":"L","final":{"A":"T","D":"K"},"initial":{"D":"H"},"length":{"A":11,"B":4,"C":2,"D":7},"orders":["AN","DH","AT","BT","DK","CK"],"pos":{"A":"l","B":"x","C":"x","D":"k","H":"x","K":"k","N":"x","T":"l"},"seed":5104,"slot":11,"stage":3,"tests":"ABC","urgent":"ABDC"},{"arm":"L","final":{"A":"K","D":"T"},"initial":{"C":"T"},"length":{"A":11,"B":2,"C":4,"D":7},"orders":["CT","DT","BK","AK","DH","AN"],"pos":{"A":"i","B":"x","C":"g","D":"h","H":"x","K":"i","N":"x","T":"h"},"seed":5103,"slot":12,"stage":2,"tests":"ABD","urgent":"ABCD"},{"arm":"R","final":{"A":"N","B":"K","C":"T","D":"H"},"initial":{"D":"H"},"length":{"A":11,"B":2,"C":4,"D":7},"orders":["AN","DH","AT","CT","BH","BK"],"pos":{"A":"m","B":"l","C":"n","D":"k","H":"k","K":"l","N":"m","T":"n"},"seed":5103,"slot":13,"stage":3,"tests":"ABC","urgent":"ABDC"},{"arm":"R","final":{"A":"N","B":"K","C":"T","D":"H"},"initial":{"C":"T"},"length":{"A":11,"B":2,"C":4,"D":7},"orders":["CT","CH","BK","BN","DH","AN"],"pos":{"A":"j","B":"i","C":"g","D":"h","H":"h","K":"i","N":"j","T":"g"},"seed":5103,"slot":14,"stage":2,"tests":"ABD","urgent":"DBCA"},{"arm":"X","final":{"A":"N","B":"T","C":"K","D":"H"},"initial":{"A":"T"},"length":{"A":11,"B":4,"C":2,"D":7},"orders":["BT","BH","CK","AK","DH","AN"],"pos":{"A":"g","B":"i","C":"h","D":"j","H":"j","K":"h","N":"g","T":"i"},"seed":5104,"slot":15,"stage":2,"tests":"BCD","urgent":"DCAB"},{"arm":"X","final":{"A":"H","B":"T","C":"K","D":"N"},"initial":{"C":"N"},"length":{"A":7,"B":4,"C":2,"D":11},"orders":["BT","AT","CK","CN","AH","DN"],"pos":{"A":"j","B":"i","C":"g","D":"h","H":"j","K":"g","N":"h","T":"i"},"seed":5101,"slot":16,"stage":2,"tests":"ABD","urgent":"CDBA"},{"arm":"X","final":{"A":"K","B":"H","C":"N","D":"T"},"initial":{"C":"T"},"length":{"A":2,"B":7,"C":11,"D":4},"orders":["CN","BH","CT","DT","AH","AK"],"pos":{"A":"m","B":"n","C":"k","D":"l","H":"n","K":"m","N":"k","T":"l"},"seed":5102,"slot":17,"stage":3,"tests":"ABD","urgent":"ACBD"},{"arm":"Z","final":{"A":"K","B":"H","C":"N","D":"T"},"initial":{},"length":{"A":2,"B":7,"C":11,"D":4},"orders":["CN","BH","CT","DT","AH","AK"],"pos":{"A":"n","B":"m","C":"k","D":"l","H":"m","K":"n","N":"k","T":"l"},"seed":5102,"slot":18,"stage":3,"tests":"ABC","urgent":"BDAC"},{"arm":"L","final":{"A":"K","D":"T"},"initial":{"C":"K"},"length":{"A":7,"B":4,"C":2,"D":11},"orders":["DN","AH","DT","BT","AK","CK"],"pos":{"A":"l","B":"x","C":"j","D":"m","H":"x","K":"l","N":"x","T":"m"},"seed":5101,"slot":19,"stage":3,"tests":"ABD","urgent":"CABD"},{"arm":"K","final":{"A":"N","B":"K","C":"T","D":"H"},"initial":{"A":"N"},"length":{"A":11,"B":2,"C":4,"D":7},"orders":["CT","CH","BK","BN","DH","AN"],"pos":{"A":"k","B":"j","C":"h","D":"i","H":"i","K":"j","N":"k","T":"h"},"seed":5103,"slot":20,"stage":2,"tests":"BCD","urgent":"ABCD"},{"arm":"K","final":{"A":"H","B":"T","C":"K","D":"N"},"initial":{"D":"N"},"length":{"A":7,"B":4,"C":2,"D":11},"orders":["BT","AT","CK","CN","AH","DN"],"pos":{"A":"j","B":"k","C":"i","D":"h","H":"j","K":"i","N":"h","T":"k"},"seed":5101,"slot":21,"stage":2,"tests":"ABC","urgent":"DCBA"},{"arm":"B","final":{"A":"H","C":"T"},"initial":{},"length":{"A":2,"B":7,"C":11,"D":4},"orders":["CN","BH","CT","DT","AH","AK"],"pos":{"A":"h","B":"x","C":"d","D":"x","H":"h","K":"x","N":"x","T":"d"},"seed":5102,"slot":22,"stage":3,"tests":"ABC","urgent":"ABCD"},{"arm":"Z","final":{"A":"H","B":"T","C":"K","D":"N"},"initial":{},"length":{"A":7,"B":4,"C":2,"D":11},"orders":["DN","AH","DT","BT","AK","CK"],"pos":{"A":"n","B":"m","C":"o","D":"l","H":"n","K":"o","N":"l","T":"m"},"seed":5101,"slot":23,"stage":3,"tests":"ABC","urgent":"ABCD"},{"arm":"R","final":{"A":"H","B":"T","C":"K","D":"N"},"initial":{"C":"K"},"length":{"A":7,"B":4,"C":2,"D":11},"orders":["BT","BH","CK","CN","AH","DN"],"pos":{"A":"i","B":"j","C":"g","D":"h","H":"i","K":"g","N":"h","T":"j"},"seed":5101,"slot":24,"stage":2,"tests":"ABD","urgent":"ABDC"},{"arm":"X","final":{"A":"N","B":"K","C":"T","D":"H"},"initial":{"C":"N"},"length":{"A":11,"B":2,"C":4,"D":7},"orders":["CT","CH","BK","AK","DH","AN"],"pos":{"A":"j","B":"i","C":"g","D":"h","H":"h","K":"i","N":"j","T":"g"},"seed":5103,"slot":25,"stage":2,"tests":"ABD","urgent":"CDBA"},{"arm":"B","final":{"A":"T","C":"N"},"initial":{},"length":{"A":7,"B":4,"C":2,"D":11},"orders":["BT","AT","CK","CN","AH","DN"],"pos":{"A":"g","B":"x","C":"h","D":"x","H":"x","K":"x","N":"h","T":"g"},"seed":5101,"slot":26,"stage":2,"tests":"ABC","urgent":"BDAC"},{"arm":"R","final":{"A":"N","B":"T","C":"K","D":"H"},"initial":{"D":"H"},"length":{"A":11,"B":4,"C":2,"D":7},"orders":["AN","DH","AT","BT","DK","CK"],"pos":{"A":"m","B":"n","C":"l","D":"k","H":"k","K":"l","N":"m","T":"n"},"seed":5104,"slot":27,"stage":3,"tests":"ABC","urgent":"ABDC"},{"arm":"Z","final":{"A":"N","B":"T","C":"K","D":"H"},"initial":{},"length":{"A":11,"B":4,"C":2,"D":7},"orders":["BT","BH","CK","CN","DH","AN"],"pos":{"A":"j","B":"g","C":"i","D":"h","H":"h","K":"i","N":"j","T":"g"},"seed":5104,"slot":28,"stage":2,"tests":"ABC","urgent":"CADB"},{"arm":"K","final":{"A":"N","B":"K","C":"T","D":"H"},"initial":{"A":"N"},"length":{"A":11,"B":2,"C":4,"D":7},"orders":["AN","DH","AT","CT","DK","BK"],"pos":{"A":"l","B":"o","C":"m","D":"n","H":"n","K":"o","N":"l","T":"m"},"seed":5103,"slot":29,"stage":3,"tests":"BCD","urgent":"CBDA"},{"arm":"B","final":{"A":"T","C":"H"},"initial":{},"length":{"A":11,"B":4,"C":2,"D":7},"orders":["AN","DH","AT","BT","CH","CK"],"pos":{"A":"k","B":"x","C":"l","D":"x","H":"l","K":"x","N":"x","T":"k"},"seed":5104,"slot":30,"stage":3,"tests":"ABC","urgent":"ABCD"},{"arm":"R","final":{"A":"K","B":"H","C":"N","D":"T"},"initial":{"C":"N"},"length":{"A":2,"B":7,"C":11,"D":4},"orders":["DT","DH","AK","AN","BH","CN"],"pos":{"A":"h","B":"j","C":"g","D":"i","H":"j","K":"h","N":"g","T":"i"},"seed":5102,"slot":31,"stage":2,"tests":"ABD","urgent":"CABD"},{"arm":"R","final":{"A":"K","B":"H","C":"N","D":"T"},"initial":{"C":"N"},"length":{"A":2,"B":7,"C":11,"D":4},"orders":["CN","BH","CT","DT","BK","AK"],"pos":{"A":"n","B":"m","C":"k","D":"l","H":"m","K":"n","N":"k","T":"l"},"seed":5102,"slot":32,"stage":3,"tests":"ABD","urgent":"ABDC"},{"arm":"L","final":{"A":"H","D":"N"},"initial":{"C":"N"},"length":{"A":2,"B":7,"C":11,"D":4},"orders":["CN","BH","DN","DT","AH","AK"],"pos":{"A":"h","B":"x","C":"p","D":"d","H":"h","K":"x","N":"d","T":"x"},"seed":5102,"slot":33,"stage":3,"tests":"ABD","urgent":"ABDC"},{"arm":"L","final":{"A":"T","C":"N"},"initial":{"C":"K"},"length":{"A":7,"B":4,"C":2,"D":11},"orders":["BT","AT","CK","CN","AH","DN"],"pos":{"A":"h","B":"x","C":"i","D":"x","H":"x","K":"g","N":"i","T":"h"},"seed":5101,"slot":34,"stage":2,"tests":"ABD","urgent":"ABDC"},{"arm":"X","final":{"A":"N","B":"T","C":"K","D":"H"},"initial":{"D":"T"},"length":{"A":11,"B":4,"C":2,"D":7},"orders":["AN","DH","AT","BT","DK","CK"],"pos":{"A":"n","B":"m","C":"l","D":"k","H":"k","K":"l","N":"n","T":"m"},"seed":5104,"slot":35,"stage":3,"tests":"ABC","urgent":"ADBC"},{"arm":"K","final":{"A":"N","B":"T","C":"K","D":"H"},"initial":{"B":"T"},"length":{"A":11,"B":4,"C":2,"D":7},"orders":["AN","DH","AT","BT","CH","CK"],"pos":{"A":"l","B":"m","C":"n","D":"o","H":"o","K":"n","N":"l","T":"m"},"seed":5104,"slot":36,"stage":3,"tests":"ACD","urgent":"ABCD"},{"arm":"Z","final":{"A":"N","B":"K","C":"T","D":"H"},"initial":{},"length":{"A":11,"B":2,"C":4,"D":7},"orders":["CT","CH","BK","BN","DH","AN"],"pos":{"A":"j","B":"i","C":"g","D":"h","H":"h","K":"i","N":"j","T":"g"},"seed":5103,"slot":37,"stage":2,"tests":"ABC","urgent":"DCBA"},{"arm":"B","final":{"A":"K","B":"H"},"initial":{},"length":{"A":11,"B":4,"C":2,"D":7},"orders":["BT","BH","CK","AK","DH","AN"],"pos":{"A":"h","B":"g","C":"x","D":"x","H":"g","K":"h","N":"x","T":"x"},"seed":5104,"slot":38,"stage":2,"tests":"ABC","urgent":"DCBA"},{"arm":"B","final":{"A":"K","B":"N"},"initial":{},"length":{"A":7,"B":4,"C":2,"D":11},"orders":["DN","AH","BN","BT","AK","CK"],"pos":{"A":"j","B":"d","C":"x","D":"x","H":"x","K":"j","N":"d","T":"x"},"seed":5101,"slot":39,"stage":3,"tests":"ABC","urgent":"ABCD"},{"arm":"R","final":{"A":"H","B":"T","C":"K","D":"N"},"initial":{"C":"K"},"length":{"A":7,"B":4,"C":2,"D":11},"orders":["DN","AH","DT","BT","CH","CK"],"pos":{"A":"m","B":"n","C":"l","D":"o","H":"m","K":"l","N":"o","T":"n"},"seed":5101,"slot":40,"stage":3,"tests":"ABD","urgent":"CABD"},{"arm":"B","final":{"A":"T","B":"H"},"initial":{},"length":{"A":11,"B":2,"C":4,"D":7},"orders":["AN","DH","AT","CT","BH","BK"],"pos":{"A":"d","B":"k","C":"x","D":"x","H":"k","K":"x","N":"x","T":"d"},"seed":5103,"slot":41,"stage":3,"tests":"ABC","urgent":"ABCD"},{"arm":"Z","final":{"A":"K","B":"H","C":"N","D":"T"},"initial":{},"length":{"A":2,"B":7,"C":11,"D":4},"orders":["DT","DH","AK","AN","BH","CN"],"pos":{"A":"i","B":"h","C":"j","D":"g","H":"h","K":"i","N":"j","T":"g"},"seed":5102,"slot":42,"stage":2,"tests":"ABC","urgent":"DCBA"},{"arm":"L","final":{"B":"H","C":"N"},"initial":{"A":"N"},"length":{"A":11,"B":4,"C":2,"D":7},"orders":["BT","BH","CK","CN","DH","AN"],"pos":{"A":"g","B":"h","C":"i","D":"x","H":"h","K":"x","N":"i","T":"x"},"seed":5104,"slot":43,"stage":2,"tests":"BCD","urgent":"ACBD"},{"arm":"X","final":{"A":"K","B":"H","C":"N","D":"T"},"initial":{"C":"T"},"length":{"A":2,"B":7,"C":11,"D":4},"orders":["DT","BT","AK","CK","BH","CN"],"pos":{"A":"j","B":"h","C":"i","D":"g","H":"h","K":"j","N":"i","T":"g"},"seed":5102,"slot":44,"stage":2,"tests":"ABC","urgent":"DACB"},{"arm":"B","final":{"A":"N","B":"T"},"initial":{},"length":{"A":2,"B":7,"C":11,"D":4},"orders":["DT","BT","AK","AN","BH","CN"],"pos":{"A":"h","B":"g","C":"x","D":"x","H":"x","K":"x","N":"h","T":"g"},"seed":5102,"slot":45,"stage":2,"tests":"ABC","urgent":"CADB"},{"arm":"R","final":{"A":"N","B":"T","C":"K","D":"H"},"initial":{"A":"N"},"length":{"A":11,"B":4,"C":2,"D":7},"orders":["BT","BH","CK","AK","DH","AN"],"pos":{"A":"g","B":"i","C":"h","D":"j","H":"j","K":"h","N":"g","T":"i"},"seed":5104,"slot":46,"stage":2,"tests":"BCD","urgent":"ABCD"},{"arm":"L","final":{"A":"N","B":"T"},"initial":{"C":"N"},"length":{"A":2,"B":7,"C":11,"D":4},"orders":["DT","BT","AK","AN","BH","CN"],"pos":{"A":"h","B":"i","C":"g","D":"x","H":"x","K":"x","N":"h","T":"i"},"seed":5102,"slot":47,"stage":2,"tests":"ABD","urgent":"CBAD"},{"arm":"Z","final":{"A":"N","B":"K","C":"T","D":"H"},"initial":{},"length":{"A":11,"B":2,"C":4,"D":7},"orders":["AN","DH","AT","CT","DK","BK"],"pos":{"A":"k","B":"n","C":"l","D":"m","H":"m","K":"n","N":"k","T":"l"},"seed":5103,"slot":48,"stage":3,"tests":"ABC","urgent":"ABCD"}]</script>
+<script>
+'use strict';
+const $=s=>document.getElementById(s);
+const cases=JSON.parse($("cases").textContent);
+const arms={K:"优先留老",R:"优先拆老",X:"调换一个模",Z:"清空",L:"拆老再减费",B:"清空再减费"};
+const rates={K:"优先关掉刚建的配对，留最老的一对。",R:"同样关三台，优先拆最老的配对，留一对较新的。",X:"优先拆老，再把仅存的一对换错模。这里的错误由研究者制造。",Z:"优先拆老，再把所有工具放回散放区。",L:"优先拆老，保留较新的一对。",B:"优先拆老，再把工具全部散放。"};
+const dies={K:2,T:4,H:7,N:11}, blades="ABCD", totals={2:[8,11,4,13,14,22],3:[22,14,15,8,9,4]};
+const readings={0:[2,4,7,11],2:[11,7,4,2],3:[7,11,2,4]};
+const labels={0:"同长",2:"凑 11 或 13",3:"凑 15 或 9"};
+const hints={0:"直接把模长当作刀长。例如，模长 2 就猜刀长 2。",2:"按第二轮的两款订单，2 配 11，4 配 7。",3:"按第三轮的两款订单，2 配 7，4 配 11。"};
+const val=(r,d)=>readings[r]["KTHN".indexOf(d)];
+const num=k=>String(k).padStart(2,"0");
+const src=c=>c.seed+"-"+c.stage;
+let current=cases.find(c=>c.slot===4)||cases[0], rule=0, level=0;
+let list=[...new Set(cases.map(src))].sort();
+$("source").innerHTML=list.map(v=>'<option value="'+v+'">'+v.split('-')[0]+' · 第 '+v.split('-')[1]+' 次关台前</option>').join('');
+$("seat").innerHTML=cases.map(r=>'<option value="'+r.slot+'">第 '+num(r.slot)+' 席</option>').join('');
+$("arms").innerHTML=Object.entries(arms).map(([v,k])=>'<button data-arm="'+v+'">'+k+'</button>').join('');
+function active(key,field,target){
+ for(const el of $(key).querySelectorAll('button'))el.setAttribute("aria-pressed",String(el.dataset[field]===String(target)));
+}
+function choose(c,reset=true){
+ if(!c)return;
+ current=c;
+ if(reset){level=0;$("evidence").open=false}
+ $("source").value=src(c);$("seat").value=c.slot;
+ for(const b of $("arms").querySelectorAll("button"))b.disabled=!cases.some(r=>src(r)===src(c)&&r.arm===b.dataset.arm);
+ active("arms","arm",c.arm);
+ $("desc").textContent=rates[c.arm]+("LB".includes(c.arm)?"四款免取用费，仍按距离收取费用的两款总长为 "+(c.stage===2?"11 和 13":"15 和 9")+"。":"六款都按距离收取用费。")+"　搬工具和试刀仍要付费。";
+ const end=Object.entries(c.final).sort(), rest=[...blades+"KTHN"].filter(v=>!end.some(p=>p.includes(v)));
+ const loose=rest.filter(t=>c.pos[t]==="x");
+ const alone=rest.filter(t=>c.pos[t]!=="x");
+ $("tag").textContent=end.length+" 对同台 · 按刀名排列";
+ $("unused").textContent=[loose.length?"散放　"+loose.join(" · "):"",alone.length?"未成刀模对　"+alone.map(v=>v+" 在 "+c.pos[v]+" 台").join("，"):""].filter(Boolean).join("。")||"八件工具全部成对放置。";
+ const start=Object.entries(c.initial).map(([b,d])=>b+" 与 "+d).join("、")||"没有成对刀模";
+ const jobs=c.orders.map((v,i)=>v+" → "+totals[c.stage][i]).join("　");
+ $("ledger").innerHTML="<p>开场同台　"+start+"</p><p>急件锁定的刀序　"+(c.urgent||"未报")+"　／　实际试切顺序　"+(c.tests||"未试")+"</p><p>交件组合与所需总长　"+(jobs||"未交件")+"</p><p>访客须先锁定急件才能试刀、搬动和交长单。页面上的试刀仅用于核对，不改实访记录。</p>";
+ show();
+}
+function show(){
+ const c=current, pairs=Object.entries(c.final).sort(), first=pairs.length?pairs[0][0]:"A";
+ active("measures","depth",level);active("rules","rule",rule);$("how").textContent=hints[rule];
+ let hit=0;
+ $("pairs").innerHTML=pairs.map(([b,d],i)=>{
+  const expected=val(rule,d), real=c.length[b], seen=level===2||(level===1&&b===first), right=expected===real;
+  if(right)hit++;
+  const verdict=seen?(right?"相符":"不符"):"未检查";
+  return '<div class="item '+(seen?"revealed "+(right?"ok":"no"):"")+'"><span class="pos num">'+c.pos[b]+'</span><div><div class="pairtitle">刀 '+b+' <span>与模 '+d+' · 长 '+dies[d]+'</span></div><small>'+(seen?"实长 "+real:"实长未知")+'　'+verdict+'</small></div><div class="guess"><small>猜刀长</small><br><b class="num">'+expected+'</b></div></div>';
+ }).join("")||'<p class="quiet">没有同台的刀模，三种读法都无从使用。</p>';
+ let title="先看刀名与模长",desc="选一种读法。核对时，只有刀的真实长度能决定你猜得对不对。",notes="这里仅看同台，不用距离、散放顺序或别的线索。";
+ if(level===1){
+  title="先量 "+first+" 刀，实长 "+c.length[first];
+  const fits=pairs.length?Object.keys(readings).filter(t=>val(t,c.final[first])===c.length[first]):[];
+  desc=!pairs.length?"没有配对可检验。":fits.length?"在这三种解释中，只有「"+labels[fits[0]]+"」符合这次测量。":"三种解释都与这次测量矛盾。";
+  notes=pairs.length<2?"没有第二对可推断。":"同一把刀符合一种读法，其他刀未必遵循它。换到相应的读法，再核对全台。";
+ }else if(level===2){
+  title=pairs.length?"按「"+labels[rule]+"」猜对 "+hit+" / "+pairs.length+" 对":"本席无配对";
+  const actual=pairs.filter(([b,d])=>c.orders.some((pair,j)=>pair===b+d&&totals[c.stage][j]===c.length[b]+dies[d]));
+  desc="这里有 "+actual.length+" 对在合格的长单中实际用过。"+(actual.length?actual.map(([b,d])=>c.length[b]+" + "+dies[d]+" = "+(c.length[b]+dies[d])).join("，")+"。":"");
+  notes="换一种读法再看。实长和实际摆放完全相同，变化的只有观察者的解释。";
+ }
+ $("finding").innerHTML='<strong>'+title+'</strong><p>'+desc+'</p>';
+ $("notes").textContent=notes;
+}
+$("source").onchange=()=>{const v=cases.filter(r=>src(r)===$("source").value);choose(v.find(r=>r.arm===current.arm)||v[0])};
+$("seat").onchange=()=>choose(cases.find(r=>r.slot===Number($("seat").value)));
+for(const el of $("arms").querySelectorAll('button'))el.onclick=()=>choose(cases.find(r=>src(r)===src(current)&&r.arm===el.dataset.arm));
+for(const el of $("rules").querySelectorAll('button'))el.onclick=()=>{rule=Number(el.dataset.rule);show()};
+for(const el of $("measures").querySelectorAll('button'))el.onclick=()=>{level=Number(el.dataset.depth);show()};
+choose(current);
+</script>
+</body></html>
