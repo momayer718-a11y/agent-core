@@ -1,0 +1,8 @@
+rule,step,key,score,error
+strict,-,-,-,-
+min_loss,0,003c,1551,11
+min_loss,1,013c,1551,11
+min_loss,2,213c,1551,11
+min_loss,3,2138,1565,11101
+min_loss,4,2338,1787,1111011
+min_loss,5,2b38,2047,-
