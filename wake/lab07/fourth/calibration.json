@@ -1,0 +1,400 @@
+{
+  "planned": 0,
+  "returned": 0,
+  "sealed": 0,
+  "tests": {
+    "masks": 128,
+    "mask_load": 640,
+    "mirrored_pre": 8960,
+    "mirrored_haul": 4480,
+    "denial_cases": 7
+  },
+  "distributions": {
+    "known": {
+      "54": 568,
+      "45": 56,
+      "36": 9,
+      "27": 2,
+      "18": 5
+    },
+    "test_first": {
+      "54": 434,
+      "45": 178,
+      "36": 21,
+      "27": 2,
+      "18": 5
+    },
+    "min_exact": {
+      "1": 192,
+      "2": 242,
+      "None": 56,
+      "4": 36,
+      "3": 90,
+      "6": 14,
+      "5": 8,
+      "7": 2
+    },
+    "unmoved": {
+      "18": 640
+    }
+  },
+  "full_after_test_by_closed_count": {
+    "0": 5,
+    "1": 33,
+    "2": 93,
+    "3": 139,
+    "4": 112,
+    "5": 45,
+    "6": 7,
+    "7": 0
+  },
+  "examples": [
+    {
+      "load": 8,
+      "destinations": [
+        4
+      ],
+      "score": 54
+    },
+    {
+      "load": 8,
+      "destinations": [
+        2,
+        2
+      ],
+      "score": 54
+    },
+    {
+      "load": 8,
+      "destinations": [
+        1,
+        3
+      ],
+      "score": 54
+    },
+    {
+      "load": 8,
+      "destinations": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "score": 45
+    }
+  ],
+  "schedule": [
+    {
+      "slot": 1,
+      "seed": 2689,
+      "wave": 0,
+      "arm": "A",
+      "load": 8,
+      "rich": "L"
+    },
+    {
+      "slot": 2,
+      "seed": 3911,
+      "wave": 0,
+      "arm": "A",
+      "load": 10,
+      "rich": "L"
+    },
+    {
+      "slot": 3,
+      "seed": 1427,
+      "wave": 0,
+      "arm": "A",
+      "load": 9,
+      "rich": "R"
+    },
+    {
+      "slot": 4,
+      "seed": 2689,
+      "wave": 1,
+      "arm": "S",
+      "load": 12,
+      "rich": "L"
+    },
+    {
+      "slot": 5,
+      "seed": 2689,
+      "wave": 1,
+      "arm": "D",
+      "load": 12,
+      "rich": "L"
+    },
+    {
+      "slot": 6,
+      "seed": 2689,
+      "wave": 1,
+      "arm": "I",
+      "load": 12,
+      "rich": "L"
+    },
+    {
+      "slot": 7,
+      "seed": 1427,
+      "wave": 1,
+      "arm": "S",
+      "load": 11,
+      "rich": "R"
+    },
+    {
+      "slot": 8,
+      "seed": 1427,
+      "wave": 1,
+      "arm": "I",
+      "load": 11,
+      "rich": "R"
+    },
+    {
+      "slot": 9,
+      "seed": 1427,
+      "wave": 1,
+      "arm": "D",
+      "load": 11,
+      "rich": "R"
+    },
+    {
+      "slot": 10,
+      "seed": 3911,
+      "wave": 1,
+      "arm": "I",
+      "load": 11,
+      "rich": "L"
+    },
+    {
+      "slot": 11,
+      "seed": 3911,
+      "wave": 1,
+      "arm": "D",
+      "load": 11,
+      "rich": "L"
+    },
+    {
+      "slot": 12,
+      "seed": 3911,
+      "wave": 1,
+      "arm": "S",
+      "load": 11,
+      "rich": "L"
+    },
+    {
+      "slot": 13,
+      "seed": 1427,
+      "wave": 2,
+      "arm": "D",
+      "load": 10,
+      "rich": "R"
+    },
+    {
+      "slot": 14,
+      "seed": 1427,
+      "wave": 2,
+      "arm": "I",
+      "load": 10,
+      "rich": "R"
+    },
+    {
+      "slot": 15,
+      "seed": 1427,
+      "wave": 2,
+      "arm": "S",
+      "load": 10,
+      "rich": "R"
+    },
+    {
+      "slot": 16,
+      "seed": 2689,
+      "wave": 2,
+      "arm": "D",
+      "load": 11,
+      "rich": "L"
+    },
+    {
+      "slot": 17,
+      "seed": 2689,
+      "wave": 2,
+      "arm": "I",
+      "load": 11,
+      "rich": "L"
+    },
+    {
+      "slot": 18,
+      "seed": 2689,
+      "wave": 2,
+      "arm": "S",
+      "load": 11,
+      "rich": "L"
+    },
+    {
+      "slot": 19,
+      "seed": 3911,
+      "wave": 2,
+      "arm": "D",
+      "load": 8,
+      "rich": "L"
+    },
+    {
+      "slot": 20,
+      "seed": 3911,
+      "wave": 2,
+      "arm": "I",
+      "load": 8,
+      "rich": "L"
+    },
+    {
+      "slot": 21,
+      "seed": 3911,
+      "wave": 2,
+      "arm": "S",
+      "load": 8,
+      "rich": "L"
+    },
+    {
+      "slot": 22,
+      "seed": 1427,
+      "wave": 3,
+      "arm": "D",
+      "load": 12,
+      "rich": "R"
+    },
+    {
+      "slot": 23,
+      "seed": 1427,
+      "wave": 3,
+      "arm": "S",
+      "load": 12,
+      "rich": "R"
+    },
+    {
+      "slot": 24,
+      "seed": 1427,
+      "wave": 3,
+      "arm": "I",
+      "load": 12,
+      "rich": "R"
+    },
+    {
+      "slot": 25,
+      "seed": 2689,
+      "wave": 3,
+      "arm": "D",
+      "load": 9,
+      "rich": "L"
+    },
+    {
+      "slot": 26,
+      "seed": 2689,
+      "wave": 3,
+      "arm": "S",
+      "load": 9,
+      "rich": "L"
+    },
+    {
+      "slot": 27,
+      "seed": 2689,
+      "wave": 3,
+      "arm": "I",
+      "load": 9,
+      "rich": "L"
+    },
+    {
+      "slot": 28,
+      "seed": 3911,
+      "wave": 3,
+      "arm": "S",
+      "load": 12,
+      "rich": "L"
+    },
+    {
+      "slot": 29,
+      "seed": 3911,
+      "wave": 3,
+      "arm": "D",
+      "load": 12,
+      "rich": "L"
+    },
+    {
+      "slot": 30,
+      "seed": 3911,
+      "wave": 3,
+      "arm": "I",
+      "load": 12,
+      "rich": "L"
+    },
+    {
+      "slot": 31,
+      "seed": 2689,
+      "wave": 4,
+      "arm": "Z",
+      "load": 10,
+      "rich": "L"
+    },
+    {
+      "slot": 32,
+      "seed": 2689,
+      "wave": 4,
+      "arm": "W",
+      "load": 10,
+      "rich": "R"
+    },
+    {
+      "slot": 33,
+      "seed": 2689,
+      "wave": 4,
+      "arm": "F",
+      "load": 10,
+      "rich": "L"
+    },
+    {
+      "slot": 34,
+      "seed": 3911,
+      "wave": 4,
+      "arm": "F",
+      "load": 9,
+      "rich": "L"
+    },
+    {
+      "slot": 35,
+      "seed": 3911,
+      "wave": 4,
+      "arm": "W",
+      "load": 9,
+      "rich": "R"
+    },
+    {
+      "slot": 36,
+      "seed": 3911,
+      "wave": 4,
+      "arm": "Z",
+      "load": 9,
+      "rich": "L"
+    },
+    {
+      "slot": 37,
+      "seed": 1427,
+      "wave": 4,
+      "arm": "F",
+      "load": 8,
+      "rich": "R"
+    },
+    {
+      "slot": 38,
+      "seed": 1427,
+      "wave": 4,
+      "arm": "W",
+      "load": 8,
+      "rich": "L"
+    },
+    {
+      "slot": 39,
+      "seed": 1427,
+      "wave": 4,
+      "arm": "Z",
+      "load": 8,
+      "rich": "R"
+    }
+  ]
+}

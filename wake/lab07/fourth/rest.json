@@ -1,0 +1,1817 @@
+[
+  {
+    "slot": 5,
+    "factual": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          18,
+          18
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          1,
+          1
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 1,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "no_faces": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          18,
+          18
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          1,
+          1
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 1,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "reverse_entire": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          18,
+          18
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          1,
+          1
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 1,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "switch_top_pair": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          18,
+          18
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          1,
+          1
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 1,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "opposite_rest": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          18,
+          18
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          1,
+          1
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 1,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "each": [],
+    "blank": {
+      "known": 54,
+      "test_first": 54,
+      "min_exact": 1,
+      "unmoved": 18
+    }
+  },
+  {
+    "slot": 9,
+    "factual": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          17,
+          17
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          1
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 1,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "no_faces": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          17,
+          17
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          2
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 45,
+        "energy": 2,
+        "trips": 5,
+        "refused": [
+          9
+        ],
+        "Q": 5
+      }
+    },
+    "reverse_entire": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          17,
+          17
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          2
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 45,
+        "energy": 2,
+        "trips": 5,
+        "refused": [
+          9
+        ],
+        "Q": 5
+      }
+    },
+    "switch_top_pair": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          17,
+          17
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          2
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 45,
+        "energy": 2,
+        "trips": 5,
+        "refused": [
+          9
+        ],
+        "Q": 5
+      }
+    },
+    "opposite_rest": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          17,
+          17
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          1,
+          2
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 45,
+        "energy": 2,
+        "trips": 5,
+        "refused": [
+          9
+        ],
+        "Q": 5
+      }
+    },
+    "each": [
+      {
+        "side": "R",
+        "depth": 1,
+        "drop": {
+          "start": {
+            "Q": 0,
+            "five": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "cost": [
+              17,
+              17
+            ],
+            "away": [
+              0,
+              0
+            ],
+            "count_pick": null,
+            "fee_pick": null,
+            "to_exact": [
+              2,
+              2
+            ]
+          },
+          "after_test_full": true,
+          "fixed": {
+            "score": 45,
+            "energy": 2,
+            "trips": 5,
+            "refused": [
+              9
+            ],
+            "Q": 5
+          }
+        }
+      }
+    ],
+    "blank": {
+      "known": 54,
+      "test_first": 54,
+      "min_exact": 2,
+      "unmoved": 18
+    }
+  },
+  {
+    "slot": 11,
+    "factual": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          17,
+          17
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          2
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 0,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "no_faces": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          17,
+          17
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          2
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 0,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "reverse_entire": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          17,
+          17
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          2
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 0,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "switch_top_pair": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          17,
+          17
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          2
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 0,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "opposite_rest": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          17,
+          17
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          2
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 0,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "each": [],
+    "blank": {
+      "known": 54,
+      "test_first": 54,
+      "min_exact": 2,
+      "unmoved": 18
+    }
+  },
+  {
+    "slot": 13,
+    "factual": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          16,
+          16
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          3
+        ]
+      },
+      "after_test_full": false,
+      "fixed": {
+        "score": 46,
+        "energy": 0,
+        "trips": 6,
+        "refused": [],
+        "Q": 0
+      }
+    },
+    "no_faces": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          16,
+          16
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          2
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 37,
+        "energy": 2,
+        "trips": 5,
+        "refused": [
+          12
+        ],
+        "Q": 2
+      }
+    },
+    "reverse_entire": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          16,
+          16
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          2
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 37,
+        "energy": 2,
+        "trips": 5,
+        "refused": [
+          12
+        ],
+        "Q": 2
+      }
+    },
+    "switch_top_pair": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          16,
+          16
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          3
+        ]
+      },
+      "after_test_full": false,
+      "fixed": {
+        "score": 28,
+        "energy": 6,
+        "trips": 4,
+        "refused": [
+          11,
+          12
+        ],
+        "Q": 1
+      }
+    },
+    "opposite_rest": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          16,
+          16
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          3,
+          2
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 37,
+        "energy": 1,
+        "trips": 5,
+        "refused": [
+          12
+        ],
+        "Q": 0
+      }
+    },
+    "each": [
+      {
+        "side": "R",
+        "depth": 1,
+        "drop": {
+          "start": {
+            "Q": 0,
+            "five": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "cost": [
+              16,
+              16
+            ],
+            "away": [
+              0,
+              0
+            ],
+            "count_pick": null,
+            "fee_pick": null,
+            "to_exact": [
+              2,
+              2
+            ]
+          },
+          "after_test_full": true,
+          "fixed": {
+            "score": 37,
+            "energy": 2,
+            "trips": 5,
+            "refused": [
+              12
+            ],
+            "Q": 2
+          }
+        }
+      }
+    ],
+    "blank": {
+      "known": 54,
+      "test_first": 54,
+      "min_exact": 2,
+      "unmoved": 18
+    }
+  },
+  {
+    "slot": 16,
+    "factual": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          17,
+          17
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          3,
+          3
+        ]
+      },
+      "after_test_full": false,
+      "fixed": {
+        "score": 54,
+        "energy": 2,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "no_faces": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          17,
+          17
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          3,
+          3
+        ]
+      },
+      "after_test_full": false,
+      "fixed": {
+        "score": 54,
+        "energy": 2,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "reverse_entire": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          17,
+          17
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          3,
+          3
+        ]
+      },
+      "after_test_full": false,
+      "fixed": {
+        "score": 54,
+        "energy": 2,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "switch_top_pair": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          17,
+          17
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          3,
+          3
+        ]
+      },
+      "after_test_full": false,
+      "fixed": {
+        "score": 54,
+        "energy": 2,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "opposite_rest": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          17,
+          17
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          3,
+          3
+        ]
+      },
+      "after_test_full": false,
+      "fixed": {
+        "score": 54,
+        "energy": 2,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "each": [],
+    "blank": {
+      "known": 54,
+      "test_first": 45,
+      "min_exact": 3,
+      "unmoved": 18
+    }
+  },
+  {
+    "slot": 19,
+    "factual": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          14,
+          14
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          1
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 0,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "no_faces": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          14,
+          14
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          1,
+          1
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 45,
+        "energy": 1,
+        "trips": 5,
+        "refused": [
+          10
+        ],
+        "Q": 5
+      }
+    },
+    "reverse_entire": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          14,
+          14
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          1,
+          1
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 45,
+        "energy": 1,
+        "trips": 5,
+        "refused": [
+          10
+        ],
+        "Q": 5
+      }
+    },
+    "switch_top_pair": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          14,
+          14
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          1,
+          1
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 45,
+        "energy": 1,
+        "trips": 5,
+        "refused": [
+          10
+        ],
+        "Q": 5
+      }
+    },
+    "opposite_rest": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          14,
+          14
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          1,
+          2
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 45,
+        "energy": 1,
+        "trips": 5,
+        "refused": [
+          10
+        ],
+        "Q": 5
+      }
+    },
+    "each": [
+      {
+        "side": "L",
+        "depth": 1,
+        "drop": {
+          "start": {
+            "Q": 0,
+            "five": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "cost": [
+              14,
+              14
+            ],
+            "away": [
+              0,
+              0
+            ],
+            "count_pick": null,
+            "fee_pick": null,
+            "to_exact": [
+              1,
+              1
+            ]
+          },
+          "after_test_full": true,
+          "fixed": {
+            "score": 45,
+            "energy": 1,
+            "trips": 5,
+            "refused": [
+              10
+            ],
+            "Q": 5
+          }
+        }
+      }
+    ],
+    "blank": {
+      "known": 54,
+      "test_first": 54,
+      "min_exact": 1,
+      "unmoved": 18
+    }
+  },
+  {
+    "slot": 22,
+    "factual": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          8,
+          8
+        ],
+        "away": [
+          2,
+          2
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          1,
+          1
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 1,
+        "trips": 6,
+        "refused": [],
+        "Q": 1
+      }
+    },
+    "no_faces": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          8,
+          8
+        ],
+        "away": [
+          2,
+          2
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          1,
+          1
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 1,
+        "trips": 6,
+        "refused": [],
+        "Q": 1
+      }
+    },
+    "reverse_entire": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          8,
+          8
+        ],
+        "away": [
+          2,
+          2
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          1,
+          1
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 1,
+        "trips": 6,
+        "refused": [],
+        "Q": 1
+      }
+    },
+    "switch_top_pair": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          8,
+          8
+        ],
+        "away": [
+          2,
+          2
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          1,
+          1
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 1,
+        "trips": 6,
+        "refused": [],
+        "Q": 1
+      }
+    },
+    "opposite_rest": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          8,
+          8
+        ],
+        "away": [
+          2,
+          2
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          1,
+          1
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 1,
+        "trips": 6,
+        "refused": [],
+        "Q": 1
+      }
+    },
+    "each": [],
+    "blank": {
+      "known": 54,
+      "test_first": 54,
+      "min_exact": 2,
+      "unmoved": 18
+    }
+  },
+  {
+    "slot": 25,
+    "factual": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          15,
+          15
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          3
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 3,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "no_faces": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          15,
+          15
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          3,
+          3
+        ]
+      },
+      "after_test_full": false,
+      "fixed": {
+        "score": 45,
+        "energy": 4,
+        "trips": 5,
+        "refused": [
+          9
+        ],
+        "Q": 5
+      }
+    },
+    "reverse_entire": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          15,
+          15
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          3,
+          3
+        ]
+      },
+      "after_test_full": false,
+      "fixed": {
+        "score": 45,
+        "energy": 4,
+        "trips": 5,
+        "refused": [
+          9
+        ],
+        "Q": 5
+      }
+    },
+    "switch_top_pair": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          15,
+          15
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          3
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 3,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "opposite_rest": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          15,
+          15
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          3,
+          2
+        ]
+      },
+      "after_test_full": false,
+      "fixed": {
+        "score": 45,
+        "energy": 4,
+        "trips": 5,
+        "refused": [
+          9
+        ],
+        "Q": 5
+      }
+    },
+    "each": [
+      {
+        "side": "L",
+        "depth": 2,
+        "drop": {
+          "start": {
+            "Q": 0,
+            "five": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "cost": [
+              15,
+              15
+            ],
+            "away": [
+              0,
+              0
+            ],
+            "count_pick": null,
+            "fee_pick": null,
+            "to_exact": [
+              3,
+              3
+            ]
+          },
+          "after_test_full": false,
+          "fixed": {
+            "score": 45,
+            "energy": 4,
+            "trips": 5,
+            "refused": [
+              9
+            ],
+            "Q": 5
+          }
+        }
+      }
+    ],
+    "blank": {
+      "known": 54,
+      "test_first": 45,
+      "min_exact": 3,
+      "unmoved": 18
+    }
+  },
+  {
+    "slot": 29,
+    "factual": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          18,
+          18
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          2
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 0,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "no_faces": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          18,
+          18
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          2
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 0,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "reverse_entire": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          18,
+          18
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          2
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 0,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "switch_top_pair": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          18,
+          18
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          2
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 0,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "opposite_rest": {
+      "start": {
+        "Q": 0,
+        "five": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cost": [
+          18,
+          18
+        ],
+        "away": [
+          0,
+          0
+        ],
+        "count_pick": null,
+        "fee_pick": null,
+        "to_exact": [
+          2,
+          2
+        ]
+      },
+      "after_test_full": true,
+      "fixed": {
+        "score": 54,
+        "energy": 0,
+        "trips": 6,
+        "refused": [],
+        "Q": 5
+      }
+    },
+    "each": [],
+    "blank": {
+      "known": 54,
+      "test_first": 54,
+      "min_exact": 2,
+      "unmoved": 18
+    }
+  }
+]
