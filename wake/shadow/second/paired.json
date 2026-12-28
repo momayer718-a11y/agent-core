@@ -1,0 +1,335 @@
+{
+  "claim -> echo": {
+    "transitions": {
+      "valid": {
+        "use -> use": 39,
+        "unknown -> unknown": 30
+      },
+      "invalid": {
+        "deny -> deny": 36,
+        "unknown -> unknown": 47,
+        "use -> use": 16
+      }
+    },
+    "changed_ids": {
+      "prevented_false_use": [],
+      "new_false_use": [],
+      "restored_correct_use": [],
+      "lost_correct_use": [],
+      "new_false_denial": []
+    }
+  },
+  "claim -> pair": {
+    "transitions": {
+      "valid": {
+        "use -> use": 22,
+        "unknown -> unknown": 30,
+        "use -> unknown": 17
+      },
+      "invalid": {
+        "deny -> deny": 24,
+        "unknown -> unknown": 47,
+        "use -> unknown": 7,
+        "use -> use": 9,
+        "deny -> unknown": 12
+      }
+    },
+    "changed_ids": {
+      "prevented_false_use": [
+        "D1-04",
+        "D2-04",
+        "D3-04",
+        "B2-12",
+        "B3-10",
+        "B4-01",
+        "B4-14"
+      ],
+      "new_false_use": [],
+      "restored_correct_use": [],
+      "lost_correct_use": [
+        "D1-09",
+        "D1-10",
+        "D1-12",
+        "D1-17",
+        "D1-20",
+        "D2-09",
+        "D2-10",
+        "D2-12",
+        "D2-17",
+        "D2-20",
+        "D3-09",
+        "D3-10",
+        "D3-12",
+        "D3-17",
+        "D3-20",
+        "B3-13",
+        "B4-07"
+      ],
+      "new_false_denial": []
+    }
+  },
+  "pair -> bound": {
+    "transitions": {
+      "valid": {
+        "use -> use": 7,
+        "unknown -> use": 8,
+        "unknown -> deny": 4,
+        "unknown -> unknown": 35,
+        "use -> unknown": 15
+      },
+      "invalid": {
+        "deny -> deny": 16,
+        "unknown -> deny": 13,
+        "use -> unknown": 6,
+        "use -> use": 3,
+        "unknown -> unknown": 51,
+        "deny -> unknown": 8,
+        "unknown -> use": 2
+      }
+    },
+    "changed_ids": {
+      "prevented_false_use": [
+        "D1-06",
+        "D2-06",
+        "D3-06",
+        "B1-06",
+        "B2-19",
+        "B3-02"
+      ],
+      "new_false_use": [
+        "B2-06",
+        "B3-23"
+      ],
+      "restored_correct_use": [
+        "D1-05",
+        "D1-24",
+        "D2-05",
+        "D2-24",
+        "D3-05",
+        "D3-24",
+        "B3-18",
+        "B3-21"
+      ],
+      "lost_correct_use": [
+        "D1-13",
+        "D1-15",
+        "D1-16",
+        "D1-21",
+        "D2-13",
+        "D2-15",
+        "D2-16",
+        "D2-21",
+        "D3-13",
+        "D3-15",
+        "D3-16",
+        "D3-21",
+        "B1-03",
+        "B2-09",
+        "B4-02"
+      ],
+      "new_false_denial": [
+        "D1-08",
+        "D2-08",
+        "D3-08",
+        "B1-13"
+      ]
+    }
+  },
+  "b_claim -> bound": {
+    "transitions": {
+      "valid": {
+        "use -> use": 15,
+        "unknown -> deny": 4,
+        "unknown -> unknown": 32,
+        "use -> unknown": 18
+      },
+      "invalid": {
+        "deny -> deny": 23,
+        "unknown -> deny": 6,
+        "use -> unknown": 13,
+        "use -> use": 5,
+        "deny -> unknown": 9,
+        "unknown -> unknown": 43
+      }
+    },
+    "changed_ids": {
+      "prevented_false_use": [
+        "D1-06",
+        "D1-11",
+        "D2-06",
+        "D2-11",
+        "D3-06",
+        "D3-11",
+        "B1-06",
+        "B2-05",
+        "B2-19",
+        "B3-02",
+        "B3-20",
+        "B4-08",
+        "B4-18"
+      ],
+      "new_false_use": [],
+      "restored_correct_use": [],
+      "lost_correct_use": [
+        "D1-13",
+        "D1-15",
+        "D1-16",
+        "D1-21",
+        "D2-13",
+        "D2-15",
+        "D2-16",
+        "D2-21",
+        "D3-13",
+        "D3-15",
+        "D3-16",
+        "D3-21",
+        "B1-03",
+        "B1-12",
+        "B2-09",
+        "B2-17",
+        "B2-24",
+        "B4-02"
+      ],
+      "new_false_denial": [
+        "D1-08",
+        "D2-08",
+        "D3-08",
+        "B1-13"
+      ]
+    }
+  },
+  "a_bound -> bound": {
+    "transitions": {
+      "valid": {
+        "use -> use": 12,
+        "deny -> deny": 4,
+        "use -> unknown": 27,
+        "unknown -> unknown": 22,
+        "unknown -> use": 3,
+        "deny -> unknown": 1
+      },
+      "invalid": {
+        "deny -> deny": 22,
+        "unknown -> deny": 7,
+        "unknown -> unknown": 37,
+        "use -> use": 5,
+        "deny -> unknown": 25,
+        "use -> unknown": 3
+      }
+    },
+    "changed_ids": {
+      "prevented_false_use": [
+        "B2-12",
+        "B2-15",
+        "B4-14"
+      ],
+      "new_false_use": [],
+      "restored_correct_use": [
+        "D1-24",
+        "D2-24",
+        "D3-24"
+      ],
+      "lost_correct_use": [
+        "D1-09",
+        "D1-10",
+        "D1-12",
+        "D1-13",
+        "D1-17",
+        "D1-20",
+        "D1-21",
+        "D2-09",
+        "D2-10",
+        "D2-12",
+        "D2-13",
+        "D2-17",
+        "D2-20",
+        "D2-21",
+        "D3-09",
+        "D3-10",
+        "D3-12",
+        "D3-13",
+        "D3-17",
+        "D3-20",
+        "D3-21",
+        "B1-03",
+        "B2-02",
+        "B2-09",
+        "B4-02",
+        "B4-06",
+        "B4-07"
+      ],
+      "new_false_denial": []
+    }
+  },
+  "bound -> bound+4": {
+    "transitions": {
+      "valid": {
+        "use -> use": 15,
+        "deny -> deny": 4,
+        "unknown -> unknown": 37,
+        "unknown -> use": 11,
+        "unknown -> deny": 2
+      },
+      "invalid": {
+        "deny -> deny": 29,
+        "unknown -> unknown": 43,
+        "use -> use": 5,
+        "unknown -> deny": 22
+      }
+    },
+    "changed_ids": {
+      "prevented_false_use": [],
+      "new_false_use": [],
+      "restored_correct_use": [
+        "D1-10",
+        "D1-16",
+        "D2-10",
+        "D2-16",
+        "D3-10",
+        "D3-16",
+        "B2-02",
+        "B2-09",
+        "B2-16",
+        "B3-14",
+        "B4-02"
+      ],
+      "lost_correct_use": [],
+      "new_false_denial": [
+        "B1-23",
+        "B3-09"
+      ]
+    }
+  },
+  "bound+2 -> bound+4": {
+    "transitions": {
+      "valid": {
+        "use -> use": 22,
+        "deny -> deny": 4,
+        "unknown -> unknown": 37,
+        "unknown -> use": 4,
+        "unknown -> deny": 2
+      },
+      "invalid": {
+        "deny -> deny": 39,
+        "unknown -> unknown": 43,
+        "use -> use": 5,
+        "unknown -> deny": 12
+      }
+    },
+    "changed_ids": {
+      "prevented_false_use": [],
+      "new_false_use": [],
+      "restored_correct_use": [
+        "D1-16",
+        "D2-16",
+        "D3-16",
+        "B2-02"
+      ],
+      "lost_correct_use": [],
+      "new_false_denial": [
+        "B1-23",
+        "B3-09"
+      ]
+    }
+  }
+}
