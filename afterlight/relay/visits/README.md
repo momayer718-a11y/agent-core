@@ -1,6 +1,6 @@
 # 余光 · 三代接力 · 逐次访问
 
-已封存 67/162。每页均有实际题面、有效预演和终局。
+已封存 68/162。每页均有实际题面、有效预演和终局。
 
 [问题](../README.md) · [事前判据](../PLAN.md) · [固定分配](../orders.json)
 
@@ -75,3 +75,4 @@
 | 65 | [02-68-D](02-68-D.md) | D · 原序 | gpt-6.3-astra | 5 | wwwwwwwvvvvvvvvvvviii | 758 | 512 |
 | 66 | [02-72-P](02-72-P.md) | K · 首项移到末尾 | gpt-6-luna | 2 | wwwwwwwiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii | 739 | 512 |
 | 67 | [02-55-Q](02-55-Q.md) | D · 首项移到末尾 | gpt-6.1-sol | 2 | vaviiiav | 585 | 512 |
+| 68 | [02-66-Q](02-66-Q.md) | D · 首项移到末尾 | gpt-6.2-sol | 1 | vaviavii | 567 | 256 |
