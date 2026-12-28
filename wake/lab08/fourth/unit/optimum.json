@@ -1,0 +1,185 @@
+{
+  "4": {
+    "R": {
+      "best": 14,
+      "min_ops": 8,
+      "attainable": 40,
+      "winners": [
+        {
+          "state": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "min_ops": 8,
+          "witness": "aaaabbbbTTT"
+        }
+      ]
+    },
+    "not_R": {
+      "best": 18,
+      "min_ops": 0,
+      "attainable": 455,
+      "winners": [
+        {
+          "state": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "min_ops": 0,
+          "witness": "OOO"
+        }
+      ]
+    },
+    "predicted": [
+      14,
+      18
+    ],
+    "matches": true
+  },
+  "5": {
+    "R": {
+      "best": 20,
+      "min_ops": 8,
+      "attainable": 40,
+      "winners": [
+        {
+          "state": [
+            3,
+            5,
+            0,
+            0
+          ],
+          "min_ops": 8,
+          "witness": "aaabbbbbTTT"
+        },
+        {
+          "state": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "min_ops": 8,
+          "witness": "aaaabbbbTTT"
+        },
+        {
+          "state": [
+            5,
+            3,
+            0,
+            0
+          ],
+          "min_ops": 8,
+          "witness": "aaaaabbbTTT"
+        }
+      ]
+    },
+    "not_R": {
+      "best": 20,
+      "min_ops": 2,
+      "attainable": 455,
+      "winners": [
+        {
+          "state": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "min_ops": 2,
+          "witness": "cdOOO"
+        }
+      ]
+    },
+    "predicted": [
+      20,
+      20
+    ],
+    "matches": true
+  },
+  "6": {
+    "R": {
+      "best": 26,
+      "min_ops": 8,
+      "attainable": 40,
+      "winners": [
+        {
+          "state": [
+            2,
+            6,
+            0,
+            0
+          ],
+          "min_ops": 8,
+          "witness": "aabbbbbbTTT"
+        },
+        {
+          "state": [
+            3,
+            5,
+            0,
+            0
+          ],
+          "min_ops": 8,
+          "witness": "aaabbbbbTTT"
+        },
+        {
+          "state": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "min_ops": 8,
+          "witness": "aaaabbbbTTT"
+        },
+        {
+          "state": [
+            5,
+            3,
+            0,
+            0
+          ],
+          "min_ops": 8,
+          "witness": "aaaaabbbTTT"
+        },
+        {
+          "state": [
+            6,
+            2,
+            0,
+            0
+          ],
+          "min_ops": 8,
+          "witness": "aaaaaabbTTT"
+        }
+      ]
+    },
+    "not_R": {
+      "best": 22,
+      "min_ops": 4,
+      "attainable": 455,
+      "winners": [
+        {
+          "state": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "min_ops": 4,
+          "witness": "ccddOOO"
+        }
+      ]
+    },
+    "predicted": [
+      26,
+      22
+    ],
+    "matches": true
+  }
+}
