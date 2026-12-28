@@ -37,3 +37,5 @@
 * [E1 · 谁在替环境做决定](https://github.com/momayer718-a11y/agent-core/blob/e12721b4475a1b06af6f31e00dbec2be0b8b388c/wake/application/prairie/START.md)
 * [E2 · 简单物理能解释到哪里](https://github.com/momayer718-a11y/agent-core/blob/240e951f2bb5f655557bd088d88dffead0413197/wake/shadow/prairie/START.md)
 * [E3 · 换掉物理规律后还会出现吗](https://github.com/momayer718-a11y/agent-core/blob/ab643ff0f2496d56dcba3bc8a324434ad9abc16b/wake/transfer/prairie/START.md)
+
+[00 小试 02 登记](bridge.md) · [为什么连续输入会失败](bridge-results.md) · [全表](bridge.tsv)。研究者指定的角读法本身排除了动态成功，保留这次失败。
