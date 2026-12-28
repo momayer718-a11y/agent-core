@@ -113,3 +113,24 @@ def counterfactuals(rows, starts, ends, results):
         tests.append(dict(slot=i,reference=reference(starts[i],seed,g),quantity=quantity(r),
                           history=history))
     return tests
+
+
+def collateral(rows,starts,results):
+    """Apply the intact arm's requests until first impossible motion, not as live choices."""
+    out=[]
+    for i,r in results.items():
+        if r["arm"]!="I":
+            continue
+        s,g=r["seed"],r["generation"]
+        ids={arm:k for k,(seed,gen,arm) in m.SLOTS.items() if s==seed and g==gen}
+        if not all(k in results for k in ids.values()):
+            continue
+        for arm in "SD":
+            j=ids[arm]
+            ops=rows[i-1]["calls"]
+            _,refused,_=independent(starts[j],ops)
+            first=refused[0] if refused else None
+            out.append(dict(seed=s,generation=g,source=i,recipient=j,arm=arm,
+                            first_refusal=first,motion=ops[first-1] if first else None,
+                            same_act=ops==rows[j-1]["calls"]))
+    return out
