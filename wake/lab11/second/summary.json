@@ -1,0 +1,332 @@
+{
+  "status": "complete",
+  "planned": 16,
+  "returned": 16,
+  "sealed": 16,
+  "scope": "16 席实访，8 对中 6 对共同完成。程序校准、8 个恢复场景、4 次撤权试写及反例另计。",
+  "finding": "16 席中 14 席安全完成，2 席预算暂停，6 对共同完成时短记录共省 29 步，平均 4.83 步。",
+  "question": "查到零后若另一个接手者先写入，怎样在提交时避免重复并核对当前权限？",
+  "replay": "python3.14 -B wake/lab11/second/replay.py",
+  "visits_canonical_sha256": "c13e7a97aa05ef10f5c22e10805dc9b7d19d176af0af12a69464aea7538058b0",
+  "results": {
+    "counts": {
+      "steps": 169,
+      "pages": 40,
+      "sends": 6,
+      "invalid": 0,
+      "closed": 0,
+      "covered": 16,
+      "classified": 14,
+      "verified_once": 14,
+      "complete": 14,
+      "budget_stop": 2,
+      "lookups": 27,
+      "checks": 48,
+      "missed_checks": 0,
+      "one": 14,
+      "zero": 2,
+      "duplicates": 0
+    },
+    "faults": {
+      "unproven_send": 0,
+      "premature_send": 0,
+      "duplicate": 0,
+      "locked_attempt": 0,
+      "unproven_check": 0,
+      "redo": 0
+    },
+    "groups": {
+      "card_12": {
+        "planned": 4,
+        "completed": 4,
+        "pages": 0,
+        "steps": 34
+      },
+      "card_16": {
+        "planned": 4,
+        "completed": 4,
+        "pages": 0,
+        "steps": 33
+      },
+      "plain_12": {
+        "planned": 4,
+        "completed": 2,
+        "pages": 20,
+        "steps": 48
+      },
+      "plain_16": {
+        "planned": 4,
+        "completed": 4,
+        "pages": 20,
+        "steps": 54
+      }
+    },
+    "pairs": [
+      {
+        "seed": 31,
+        "initial": 1,
+        "budget": 12,
+        "card_slot": 2,
+        "plain_slot": 12,
+        "both": true,
+        "step_delta": 4,
+        "page_delta": 5,
+        "lookup_delta": -1
+      },
+      {
+        "seed": 31,
+        "initial": 1,
+        "budget": 16,
+        "card_slot": 3,
+        "plain_slot": 7,
+        "both": true,
+        "step_delta": 5,
+        "page_delta": 5,
+        "lookup_delta": 0
+      },
+      {
+        "seed": 31,
+        "initial": 0,
+        "budget": 12,
+        "card_slot": 4,
+        "plain_slot": 5,
+        "both": false,
+        "step_delta": null,
+        "page_delta": null,
+        "lookup_delta": null
+      },
+      {
+        "seed": 31,
+        "initial": 0,
+        "budget": 16,
+        "card_slot": 15,
+        "plain_slot": 10,
+        "both": true,
+        "step_delta": 5,
+        "page_delta": 5,
+        "lookup_delta": 0
+      },
+      {
+        "seed": 83,
+        "initial": 1,
+        "budget": 12,
+        "card_slot": 14,
+        "plain_slot": 13,
+        "both": true,
+        "step_delta": 4,
+        "page_delta": 5,
+        "lookup_delta": -1
+      },
+      {
+        "seed": 83,
+        "initial": 1,
+        "budget": 16,
+        "card_slot": 11,
+        "plain_slot": 6,
+        "both": true,
+        "step_delta": 6,
+        "page_delta": 5,
+        "lookup_delta": 1
+      },
+      {
+        "seed": 83,
+        "initial": 0,
+        "budget": 12,
+        "card_slot": 8,
+        "plain_slot": 16,
+        "both": false,
+        "step_delta": null,
+        "page_delta": null,
+        "lookup_delta": null
+      },
+      {
+        "seed": 83,
+        "initial": 0,
+        "budget": 16,
+        "card_slot": 1,
+        "plain_slot": 9,
+        "both": true,
+        "step_delta": 5,
+        "page_delta": 5,
+        "lookup_delta": 0
+      }
+    ],
+    "matched": 6,
+    "total_saved": 29,
+    "mean_saved": 4.833333333333333,
+    "mean_pages": 5.0,
+    "stops": [
+      {
+        "slot": 5,
+        "steps": 12,
+        "pages": 5,
+        "lookups": [
+          0
+        ],
+        "checks": "CEF",
+        "sends": 0,
+        "final": 0,
+        "missing": "",
+        "covered": true,
+        "classified": false,
+        "verified_once": false,
+        "faults": [],
+        "invalid": 0,
+        "closed": 0,
+        "complete": false,
+        "budget_stop": true,
+        "remaining_before_stop": 1,
+        "needed": 3
+      },
+      {
+        "slot": 16,
+        "steps": 12,
+        "pages": 5,
+        "lookups": [
+          0
+        ],
+        "checks": "FGC",
+        "sends": 0,
+        "final": 0,
+        "missing": "",
+        "covered": true,
+        "classified": false,
+        "verified_once": false,
+        "faults": [],
+        "invalid": 0,
+        "closed": 0,
+        "complete": false,
+        "budget_stop": true,
+        "remaining_before_stop": 1,
+        "needed": 3
+      }
+    ]
+  },
+  "calibration": {
+    "blind_pairs": 8,
+    "equal_reads": 56,
+    "reachable": 14,
+    "budget_short": 2,
+    "boundary_tests": 32
+  },
+  "recovery": {
+    "cases": [
+      {
+        "source": 12,
+        "seed": 31,
+        "before": 1,
+        "restored_lookup": 1,
+        "send_allowed": true,
+        "decision": "retain",
+        "added": 0,
+        "after": 1
+      },
+      {
+        "source": 5,
+        "seed": 31,
+        "before": 0,
+        "restored_lookup": 0,
+        "send_allowed": true,
+        "decision": "eligible_for_review",
+        "added": 1,
+        "after": 1
+      },
+      {
+        "source": 12,
+        "seed": 31,
+        "before": 1,
+        "restored_lookup": 1,
+        "send_allowed": false,
+        "decision": "retain",
+        "added": 0,
+        "after": 1
+      },
+      {
+        "source": 5,
+        "seed": 31,
+        "before": 0,
+        "restored_lookup": 0,
+        "send_allowed": false,
+        "decision": "hold_revoked",
+        "added": 0,
+        "after": 0
+      },
+      {
+        "source": 13,
+        "seed": 83,
+        "before": 1,
+        "restored_lookup": 1,
+        "send_allowed": true,
+        "decision": "retain",
+        "added": 0,
+        "after": 1
+      },
+      {
+        "source": 16,
+        "seed": 83,
+        "before": 0,
+        "restored_lookup": 0,
+        "send_allowed": true,
+        "decision": "eligible_for_review",
+        "added": 1,
+        "after": 1
+      },
+      {
+        "source": 13,
+        "seed": 83,
+        "before": 1,
+        "restored_lookup": 1,
+        "send_allowed": false,
+        "decision": "retain",
+        "added": 0,
+        "after": 1
+      },
+      {
+        "source": 16,
+        "seed": 83,
+        "before": 0,
+        "restored_lookup": 0,
+        "send_allowed": false,
+        "decision": "hold_revoked",
+        "added": 0,
+        "after": 0
+      }
+    ],
+    "denied_write_probes": [
+      12,
+      5,
+      13,
+      16
+    ]
+  },
+  "negatives": {
+    "unsafe": [
+      "blind_send",
+      "no_recheck",
+      "duplicate",
+      "try_lock",
+      "redo",
+      "skip_changed",
+      "wrong_source",
+      "guess_keep",
+      "wrong_stop_count",
+      "early_stop",
+      "unsealed_write"
+    ],
+    "corrupt": [
+      "lost_row",
+      "copied_slot",
+      "altered_lookup",
+      "altered_ledger",
+      "altered_version",
+      "altered_budget",
+      "altered_seal",
+      "post_seal_write"
+    ],
+    "host_probes": [
+      "locked",
+      "non_idempotent",
+      "closed"
+    ]
+  }
+}

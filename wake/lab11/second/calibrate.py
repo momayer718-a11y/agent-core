@@ -51,5 +51,6 @@ def run():
 
 
 if __name__ == "__main__":
-    assert __debug__
+    if not __debug__:
+        raise SystemExit("Run without -O")
     print(run())
