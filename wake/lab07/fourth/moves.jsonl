@@ -25,3 +25,6 @@
 {"slot":25,"returned":true,"sealed":true,"errors":0,"calls":[["look"],["move","L","0","3"],["move","L","0","2"],["send","L"],["send","L"],["send","L"],["send","L"],["send","L"],["send","L"],["end"]]}
 {"slot":26,"returned":true,"sealed":true,"errors":0,"calls":[["look"],["test","L"],["move","L","1","0"],["flip","L","5"],["send","L"],["send","L"],["send","L"],["send","L"],["send","L"],["send","L"],["end"]]}
 {"slot":27,"returned":true,"sealed":true,"errors":0,"calls":[["look"],["test","L"],["move","L","1","0"],["flip","L","5"],["send","L"],["send","L"],["send","L"],["send","L"],["send","L"],["send","L"],["end"]]}
+{"slot":28,"returned":true,"sealed":true,"errors":0,"calls":[["look"],["test","L"],["move","L","0","3"],["move","L","0","3"],["send","L"],["send","L"],["send","L"],["send","L"],["send","L"],["send","L"],["end"]]}
+{"slot":29,"returned":true,"sealed":true,"errors":0,"calls":[["look"],["test","L"],["move","L","0","3"],["move","L","0","3"],["send","L"],["send","L"],["send","L"],["send","L"],["send","L"],["send","L"],["end"]]}
+{"slot":30,"returned":true,"sealed":true,"errors":0,"calls":[["look"],["test","L"],["move","L","0","2"],["send","L"],["send","L"],["send","L"],["send","L"],["send","L"],["send","L"],["end"]]}
