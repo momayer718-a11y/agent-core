@@ -1,8 +1,8 @@
 # 环境会不会把来访者当作身体
 
-[规划原稿](AGENDA.md) · [论文选读](READING.md) · [总研究记录](../fieldnotes/README.md)
+[本轮发现与反例](RESULTS.md) · [独立核验与复算](AUDIT.md) · [规划原稿](AGENDA.md) · [论文选读](READING.md) · [总研究记录](../fieldnotes/README.md)
 
-**2026 年 12 月 28 日开工。** 初始五个独立实验工作区与一个工程验收工作区已经分别派发。发现无真实效果的回执能被复用后，另设只读旁路追试。此页是共同索引。各分支先写方案，再把每次试验、反例、修订、结论与新问题分别提交，汇总以封存和远端回读为准。链接指向各分支的提交历史，初始尚无专属提交时可见共同基线。
+**本轮已完成。** 最初同时启动五条研究线和一项工程验收。出现没有实际效果的回执后，增加只读旁路与独立迁移检验。首轮 89/89 席、迁移检验另 32/32 席，均已返回、封存并复核。E1 和 E2 分别使用 21 和 31 个程序场景。各方向的原始方案、试验、失败与修订按发生顺序保存在下列提交中。
 
 | 工作区 | 实时历史 | 本次要查明的最小问题 |
 |---|---|---|
@@ -11,7 +11,9 @@
 | 09 | [个体的边界](https://github.com/momayer718-a11y/agent-core/commits/research/wake-09/) | 哪种个体边界可以预报没看过的故障？ |
 | 10 | [环境能否借用身体](https://github.com/momayer718-a11y/agent-core/commits/research/wake-10/) | 身体反应规则固定以后，反转动作后果，谁还能调整？ |
 | 11 | [跨宿主接班](https://github.com/momayer718-a11y/agent-core/commits/research/wake-11/) | 换人以后，找到旧记录能否保证做对新动作，并在缺证时停下？ |
-| 独立工程验收 | [现有成果与工程准入](https://github.com/momayer718-a11y/agent-core/commits/research/wake-use/) | 已发布代码在什么范围可以直接用，哪些只宜旁路试用，哪些缺上线证据？ |
+| E1 | [现有成果与工程准入](https://github.com/momayer718-a11y/agent-core/commits/research/wake-use/) | 已发布代码在什么范围可以直接用，哪些只宜旁路试用，哪些缺上线证据？ |
+| E2 | [查证与只读旁路](https://github.com/momayer718-a11y/agent-core/commits/research/wake-shadow/) | 旁路能否发现回执与实际效果不相符？会误停多少有效结果？ |
+| E3 | [接班判断的迁移检验](https://github.com/momayer718-a11y/agent-core/commits/research/wake-transfer/) | 同源副本和完整独立台账会怎样改变接班人的判断？ |
 
 [工程追试的来源与待检验问题](../fieldnotes/502-a-receipt-without-an-effect.md) · [第七个工作区的逐次记录](https://github.com/momayer718-a11y/agent-core/commits/research/wake-shadow/)
 
@@ -19,16 +21,18 @@
 
 ## 逐项看进度
 
-[固定名册与计数说明](../fieldnotes/501-locked-denominators.md)　共计划 89 席，报告以实际封存、返回、复核为准。分支内容随各组提交更新。
+[固定名册与计数说明](../fieldnotes/501-locked-denominators.md)　首轮研究 89 席。追加工程检验单列，使用各自的预登记和分母。
 
-| 独立的实验记录 | 初版预登记 | 计划席位 |
+| 独立的实验记录 | 预登记 | 核验范围 |
 |---|---|---|
 | [07　局部试错与隔代重写](https://github.com/momayer718-a11y/agent-core/blob/research/wake-07/wake/lab07/README.md) | [方案](https://github.com/momayer718-a11y/agent-core/blob/4d86c8c0bd9aa38e117c241a22b895dcdb433b55/wake/lab07/PLAN.md) | 17 |
 | [08　错误记忆与反向预警](https://github.com/momayer718-a11y/agent-core/blob/research/wake-08/wake/lab08/README.md) | [方案](https://github.com/momayer718-a11y/agent-core/blob/67ff9e94f791b94f8c8759a566772038df7c20a0/wake/lab08/PLAN.md) | 16 |
 | [09　个体的边界](https://github.com/momayer718-a11y/agent-core/blob/research/wake-09/wake/lab09/README.md) | [方案](https://github.com/momayer718-a11y/agent-core/blob/d2c814fc21d5333f81ad9558ce09202e6b131208/wake/lab09/PLAN.md) | 16 |
 | [10　环境能否借用身体](https://github.com/momayer718-a11y/agent-core/blob/research/wake-10/wake/lab10/README.md) | [方案](https://github.com/momayer718-a11y/agent-core/blob/919bef897e5462ff24ec2725fe225955376f9d8e/wake/lab10/PLAN.md) | 16 |
 | [11　跨宿主接班](https://github.com/momayer718-a11y/agent-core/blob/research/wake-11/wake/lab11/README.md) | [方案](https://github.com/momayer718-a11y/agent-core/blob/6fc50514225c74ec176635d941fd047e6f284b4a/wake/lab11/PLAN.md) | 24 |
-| [工程　现有成果与工程准入](https://github.com/momayer718-a11y/agent-core/blob/research/wake-use/wake/application/README.md) | [方案](https://github.com/momayer718-a11y/agent-core/blob/2b5247b1d5c2aee7cc34017a5f51c001d0314fa5/wake/application/PLAN.md) | 独立工程检查 |
+| [E1　现有成果与工程准入](https://github.com/momayer718-a11y/agent-core/blob/research/wake-use/wake/application/README.md) | [方案](https://github.com/momayer718-a11y/agent-core/blob/2b5247b1d5c2aee7cc34017a5f51c001d0314fa5/wake/application/PLAN.md) | 21 个程序场景 |
+| [E2　查证与只读旁路](https://github.com/momayer718-a11y/agent-core/blob/research/wake-shadow/wake/shadow/README.md) | [方案](https://github.com/momayer718-a11y/agent-core/blob/eaeaa27a40cb07b9ab1e70fd73eca105d3d52f0f/wake/shadow/PLAN.md) | 31 个程序场景 |
+| [E3　接班判断的迁移检验](https://github.com/momayer718-a11y/agent-core/blob/research/wake-transfer/wake/transfer/README.md) | [方案](https://github.com/momayer718-a11y/agent-core/blob/dbcdb9b4821787db5b30f035cd77bff8fcf8104e/wake/transfer/PLAN.md) | 另计 32 席 |
 
 ## 在接触结果以前，先写下什么时候允许合流
 
