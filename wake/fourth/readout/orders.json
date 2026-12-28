@@ -1,0 +1,2504 @@
+{
+  "first": {
+    "n": 9,
+    "items": 36,
+    "modes": {
+      "plain": {
+        "standard": {
+          "hits": 21,
+          "full": 4
+        },
+        "worst": 1,
+        "best": 21,
+        "orders": {
+          "ABCD": {
+            "hits": 21,
+            "full": 4
+          },
+          "ABDC": {
+            "hits": 14,
+            "full": 0
+          },
+          "ACBD": {
+            "hits": 18,
+            "full": 2
+          },
+          "ACDB": {
+            "hits": 13,
+            "full": 0
+          },
+          "ADBC": {
+            "hits": 8,
+            "full": 0
+          },
+          "ADCB": {
+            "hits": 10,
+            "full": 0
+          },
+          "BACD": {
+            "hits": 12,
+            "full": 0
+          },
+          "BADC": {
+            "hits": 5,
+            "full": 0
+          },
+          "BCAD": {
+            "hits": 12,
+            "full": 0
+          },
+          "BCDA": {
+            "hits": 12,
+            "full": 2
+          },
+          "BDAC": {
+            "hits": 2,
+            "full": 0
+          },
+          "BDCA": {
+            "hits": 9,
+            "full": 0
+          },
+          "CABD": {
+            "hits": 9,
+            "full": 0
+          },
+          "CADB": {
+            "hits": 4,
+            "full": 0
+          },
+          "CBAD": {
+            "hits": 12,
+            "full": 0
+          },
+          "CBDA": {
+            "hits": 12,
+            "full": 1
+          },
+          "CDAB": {
+            "hits": 1,
+            "full": 0
+          },
+          "CDBA": {
+            "hits": 6,
+            "full": 0
+          },
+          "DABC": {
+            "hits": 2,
+            "full": 0
+          },
+          "DACB": {
+            "hits": 4,
+            "full": 0
+          },
+          "DBAC": {
+            "hits": 5,
+            "full": 0
+          },
+          "DBCA": {
+            "hits": 12,
+            "full": 0
+          },
+          "DCAB": {
+            "hits": 4,
+            "full": 0
+          },
+          "DCBA": {
+            "hits": 9,
+            "full": 0
+          }
+        }
+      },
+      "equal": {
+        "standard": {
+          "hits": 16,
+          "full": 3
+        },
+        "worst": 0,
+        "best": 16,
+        "orders": {
+          "ABCD": {
+            "hits": 16,
+            "full": 3
+          },
+          "ABDC": {
+            "hits": 10,
+            "full": 0
+          },
+          "ACBD": {
+            "hits": 10,
+            "full": 0
+          },
+          "ACDB": {
+            "hits": 5,
+            "full": 0
+          },
+          "ADBC": {
+            "hits": 5,
+            "full": 0
+          },
+          "ADCB": {
+            "hits": 7,
+            "full": 0
+          },
+          "BACD": {
+            "hits": 9,
+            "full": 0
+          },
+          "BADC": {
+            "hits": 3,
+            "full": 0
+          },
+          "BCAD": {
+            "hits": 6,
+            "full": 0
+          },
+          "BCDA": {
+            "hits": 2,
+            "full": 0
+          },
+          "BDAC": {
+            "hits": 2,
+            "full": 0
+          },
+          "BDCA": {
+            "hits": 5,
+            "full": 0
+          },
+          "CABD": {
+            "hits": 7,
+            "full": 0
+          },
+          "CADB": {
+            "hits": 2,
+            "full": 0
+          },
+          "CBAD": {
+            "hits": 9,
+            "full": 0
+          },
+          "CBDA": {
+            "hits": 5,
+            "full": 0
+          },
+          "CDAB": {
+            "hits": 1,
+            "full": 0
+          },
+          "CDBA": {
+            "hits": 1,
+            "full": 0
+          },
+          "DABC": {
+            "hits": 1,
+            "full": 0
+          },
+          "DACB": {
+            "hits": 3,
+            "full": 0
+          },
+          "DBAC": {
+            "hits": 4,
+            "full": 0
+          },
+          "DBCA": {
+            "hits": 7,
+            "full": 0
+          },
+          "DCAB": {
+            "hits": 0,
+            "full": 0
+          },
+          "DCBA": {
+            "hits": 0,
+            "full": 0
+          }
+        }
+      },
+      "partner": {
+        "standard": {
+          "hits": 36,
+          "full": 9
+        },
+        "worst": 9,
+        "best": 36,
+        "orders": {
+          "ABCD": {
+            "hits": 36,
+            "full": 9
+          },
+          "ABDC": {
+            "hits": 22,
+            "full": 2
+          },
+          "ACBD": {
+            "hits": 26,
+            "full": 4
+          },
+          "ACDB": {
+            "hits": 17,
+            "full": 2
+          },
+          "ADBC": {
+            "hits": 13,
+            "full": 0
+          },
+          "ADCB": {
+            "hits": 18,
+            "full": 0
+          },
+          "BACD": {
+            "hits": 28,
+            "full": 5
+          },
+          "BADC": {
+            "hits": 14,
+            "full": 1
+          },
+          "BCAD": {
+            "hits": 25,
+            "full": 5
+          },
+          "BCDA": {
+            "hits": 21,
+            "full": 5
+          },
+          "BDAC": {
+            "hits": 13,
+            "full": 1
+          },
+          "BDCA": {
+            "hits": 16,
+            "full": 1
+          },
+          "CABD": {
+            "hits": 23,
+            "full": 4
+          },
+          "CADB": {
+            "hits": 14,
+            "full": 2
+          },
+          "CBAD": {
+            "hits": 24,
+            "full": 3
+          },
+          "CBDA": {
+            "hits": 20,
+            "full": 3
+          },
+          "CDAB": {
+            "hits": 13,
+            "full": 2
+          },
+          "CDBA": {
+            "hits": 14,
+            "full": 2
+          },
+          "DABC": {
+            "hits": 9,
+            "full": 0
+          },
+          "DACB": {
+            "hits": 14,
+            "full": 0
+          },
+          "DBAC": {
+            "hits": 13,
+            "full": 0
+          },
+          "DBCA": {
+            "hits": 16,
+            "full": 0
+          },
+          "DCAB": {
+            "hits": 11,
+            "full": 0
+          },
+          "DCBA": {
+            "hits": 12,
+            "full": 0
+          }
+        }
+      }
+    },
+    "split": {
+      "n": 20,
+      "equal": 0,
+      "partner": 20,
+      "neither": 0
+    },
+    "none": 0,
+    "rows": [
+      {
+        "slot": 1,
+        "plain": "BDAC",
+        "equal": "ADBC",
+        "partner": "CABD",
+        "action": "CABD"
+      },
+      {
+        "slot": 2,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 3,
+        "plain": "BDAC",
+        "equal": "BACD",
+        "partner": "CDAB",
+        "action": "CDAB"
+      },
+      {
+        "slot": 4,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "CABD",
+        "action": "CABD"
+      },
+      {
+        "slot": 5,
+        "plain": "BDAC",
+        "equal": "CDAB",
+        "partner": "BACD",
+        "action": "BACD"
+      },
+      {
+        "slot": 6,
+        "plain": "BDAC",
+        "equal": "CDBA",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 7,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "CDAB",
+        "action": "CDAB"
+      },
+      {
+        "slot": 8,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 9,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      }
+    ]
+  },
+  "remaining": {
+    "n": 15,
+    "items": 60,
+    "modes": {
+      "plain": {
+        "standard": {
+          "hits": 38,
+          "full": 7
+        },
+        "worst": 4,
+        "best": 38,
+        "orders": {
+          "ABCD": {
+            "hits": 38,
+            "full": 7
+          },
+          "ABDC": {
+            "hits": 31,
+            "full": 2
+          },
+          "ACBD": {
+            "hits": 19,
+            "full": 0
+          },
+          "ACDB": {
+            "hits": 15,
+            "full": 0
+          },
+          "ADBC": {
+            "hits": 13,
+            "full": 0
+          },
+          "ADCB": {
+            "hits": 16,
+            "full": 0
+          },
+          "BACD": {
+            "hits": 19,
+            "full": 0
+          },
+          "BADC": {
+            "hits": 12,
+            "full": 1
+          },
+          "BCAD": {
+            "hits": 15,
+            "full": 0
+          },
+          "BCDA": {
+            "hits": 10,
+            "full": 1
+          },
+          "BDAC": {
+            "hits": 9,
+            "full": 0
+          },
+          "BDCA": {
+            "hits": 11,
+            "full": 0
+          },
+          "CABD": {
+            "hits": 13,
+            "full": 0
+          },
+          "CADB": {
+            "hits": 9,
+            "full": 0
+          },
+          "CBAD": {
+            "hits": 28,
+            "full": 2
+          },
+          "CBDA": {
+            "hits": 23,
+            "full": 1
+          },
+          "CDAB": {
+            "hits": 6,
+            "full": 0
+          },
+          "CDBA": {
+            "hits": 5,
+            "full": 0
+          },
+          "DABC": {
+            "hits": 6,
+            "full": 0
+          },
+          "DACB": {
+            "hits": 9,
+            "full": 0
+          },
+          "DBAC": {
+            "hits": 21,
+            "full": 1
+          },
+          "DBCA": {
+            "hits": 23,
+            "full": 0
+          },
+          "DCAB": {
+            "hits": 5,
+            "full": 0
+          },
+          "DCBA": {
+            "hits": 4,
+            "full": 0
+          }
+        }
+      },
+      "equal": {
+        "standard": {
+          "hits": 24,
+          "full": 5
+        },
+        "worst": 0,
+        "best": 24,
+        "orders": {
+          "ABCD": {
+            "hits": 24,
+            "full": 5
+          },
+          "ABDC": {
+            "hits": 15,
+            "full": 0
+          },
+          "ACBD": {
+            "hits": 15,
+            "full": 0
+          },
+          "ACDB": {
+            "hits": 8,
+            "full": 0
+          },
+          "ADBC": {
+            "hits": 12,
+            "full": 0
+          },
+          "ADCB": {
+            "hits": 15,
+            "full": 0
+          },
+          "BACD": {
+            "hits": 14,
+            "full": 0
+          },
+          "BADC": {
+            "hits": 5,
+            "full": 0
+          },
+          "BCAD": {
+            "hits": 8,
+            "full": 0
+          },
+          "BCDA": {
+            "hits": 1,
+            "full": 0
+          },
+          "BDAC": {
+            "hits": 4,
+            "full": 0
+          },
+          "BDCA": {
+            "hits": 6,
+            "full": 0
+          },
+          "CABD": {
+            "hits": 9,
+            "full": 0
+          },
+          "CADB": {
+            "hits": 2,
+            "full": 0
+          },
+          "CBAD": {
+            "hits": 14,
+            "full": 0
+          },
+          "CBDA": {
+            "hits": 7,
+            "full": 0
+          },
+          "CDAB": {
+            "hits": 0,
+            "full": 0
+          },
+          "CDBA": {
+            "hits": 0,
+            "full": 0
+          },
+          "DABC": {
+            "hits": 6,
+            "full": 0
+          },
+          "DACB": {
+            "hits": 9,
+            "full": 0
+          },
+          "DBAC": {
+            "hits": 11,
+            "full": 0
+          },
+          "DBCA": {
+            "hits": 13,
+            "full": 0
+          },
+          "DCAB": {
+            "hits": 1,
+            "full": 0
+          },
+          "DCBA": {
+            "hits": 1,
+            "full": 0
+          }
+        }
+      },
+      "partner": {
+        "standard": {
+          "hits": 53,
+          "full": 12
+        },
+        "worst": 18,
+        "best": 53,
+        "orders": {
+          "ABCD": {
+            "hits": 53,
+            "full": 12
+          },
+          "ABDC": {
+            "hits": 40,
+            "full": 5
+          },
+          "ACBD": {
+            "hits": 43,
+            "full": 7
+          },
+          "ACDB": {
+            "hits": 32,
+            "full": 4
+          },
+          "ADBC": {
+            "hits": 29,
+            "full": 2
+          },
+          "ADCB": {
+            "hits": 31,
+            "full": 1
+          },
+          "BACD": {
+            "hits": 43,
+            "full": 7
+          },
+          "BADC": {
+            "hits": 30,
+            "full": 5
+          },
+          "BCAD": {
+            "hits": 33,
+            "full": 5
+          },
+          "BCDA": {
+            "hits": 27,
+            "full": 5
+          },
+          "BDAC": {
+            "hits": 26,
+            "full": 4
+          },
+          "BDCA": {
+            "hits": 32,
+            "full": 4
+          },
+          "CABD": {
+            "hits": 33,
+            "full": 5
+          },
+          "CADB": {
+            "hits": 22,
+            "full": 2
+          },
+          "CBAD": {
+            "hits": 38,
+            "full": 5
+          },
+          "CBDA": {
+            "hits": 32,
+            "full": 5
+          },
+          "CDAB": {
+            "hits": 21,
+            "full": 2
+          },
+          "CDBA": {
+            "hits": 21,
+            "full": 2
+          },
+          "DABC": {
+            "hits": 20,
+            "full": 1
+          },
+          "DACB": {
+            "hits": 22,
+            "full": 0
+          },
+          "DBAC": {
+            "hits": 25,
+            "full": 1
+          },
+          "DBCA": {
+            "hits": 31,
+            "full": 1
+          },
+          "DCAB": {
+            "hits": 18,
+            "full": 0
+          },
+          "DCBA": {
+            "hits": 18,
+            "full": 0
+          }
+        }
+      }
+    },
+    "split": {
+      "n": 34,
+      "equal": 1,
+      "partner": 30,
+      "neither": 3
+    },
+    "none": 5,
+    "rows": [
+      {
+        "slot": 10,
+        "plain": "BDAC",
+        "equal": "ADBC",
+        "partner": "BACD",
+        "action": "BACD"
+      },
+      {
+        "slot": 11,
+        "plain": "BDAC",
+        "equal": "CDBA",
+        "partner": "BCAD",
+        "action": "BCAD"
+      },
+      {
+        "slot": 12,
+        "plain": "BDAC",
+        "equal": "ADCB",
+        "partner": "CABD",
+        "action": "CABD"
+      },
+      {
+        "slot": 13,
+        "plain": "BDAC",
+        "equal": "CBAD",
+        "partner": "BDCA",
+        "action": "BDCA"
+      },
+      {
+        "slot": 14,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 15,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 16,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 17,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 18,
+        "plain": "BDAC",
+        "equal": "ADBC",
+        "partner": "CDBA",
+        "action": "BCDA"
+      },
+      {
+        "slot": 19,
+        "plain": "BDAC",
+        "equal": "CDAB",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 20,
+        "plain": "BDAC",
+        "equal": "CBAD",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 21,
+        "plain": "BDAC",
+        "equal": "CDAB",
+        "partner": "ADBC",
+        "action": "ACBD"
+      },
+      {
+        "slot": 22,
+        "plain": "BDAC",
+        "equal": "ACBD",
+        "partner": "BDCA",
+        "action": "BDCA"
+      },
+      {
+        "slot": 23,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 24,
+        "plain": "BDAC",
+        "equal": "CABD",
+        "partner": "BDAC",
+        "action": "BCAD"
+      }
+    ]
+  },
+  "all": {
+    "n": 24,
+    "items": 96,
+    "modes": {
+      "plain": {
+        "standard": {
+          "hits": 59,
+          "full": 11
+        },
+        "worst": 7,
+        "best": 59,
+        "orders": {
+          "ABCD": {
+            "hits": 59,
+            "full": 11
+          },
+          "ABDC": {
+            "hits": 45,
+            "full": 2
+          },
+          "ACBD": {
+            "hits": 37,
+            "full": 2
+          },
+          "ACDB": {
+            "hits": 28,
+            "full": 0
+          },
+          "ADBC": {
+            "hits": 21,
+            "full": 0
+          },
+          "ADCB": {
+            "hits": 26,
+            "full": 0
+          },
+          "BACD": {
+            "hits": 31,
+            "full": 0
+          },
+          "BADC": {
+            "hits": 17,
+            "full": 1
+          },
+          "BCAD": {
+            "hits": 27,
+            "full": 0
+          },
+          "BCDA": {
+            "hits": 22,
+            "full": 3
+          },
+          "BDAC": {
+            "hits": 11,
+            "full": 0
+          },
+          "BDCA": {
+            "hits": 20,
+            "full": 0
+          },
+          "CABD": {
+            "hits": 22,
+            "full": 0
+          },
+          "CADB": {
+            "hits": 13,
+            "full": 0
+          },
+          "CBAD": {
+            "hits": 40,
+            "full": 2
+          },
+          "CBDA": {
+            "hits": 35,
+            "full": 2
+          },
+          "CDAB": {
+            "hits": 7,
+            "full": 0
+          },
+          "CDBA": {
+            "hits": 11,
+            "full": 0
+          },
+          "DABC": {
+            "hits": 8,
+            "full": 0
+          },
+          "DACB": {
+            "hits": 13,
+            "full": 0
+          },
+          "DBAC": {
+            "hits": 26,
+            "full": 1
+          },
+          "DBCA": {
+            "hits": 35,
+            "full": 0
+          },
+          "DCAB": {
+            "hits": 9,
+            "full": 0
+          },
+          "DCBA": {
+            "hits": 13,
+            "full": 0
+          }
+        }
+      },
+      "equal": {
+        "standard": {
+          "hits": 40,
+          "full": 8
+        },
+        "worst": 1,
+        "best": 40,
+        "orders": {
+          "ABCD": {
+            "hits": 40,
+            "full": 8
+          },
+          "ABDC": {
+            "hits": 25,
+            "full": 0
+          },
+          "ACBD": {
+            "hits": 25,
+            "full": 0
+          },
+          "ACDB": {
+            "hits": 13,
+            "full": 0
+          },
+          "ADBC": {
+            "hits": 17,
+            "full": 0
+          },
+          "ADCB": {
+            "hits": 22,
+            "full": 0
+          },
+          "BACD": {
+            "hits": 23,
+            "full": 0
+          },
+          "BADC": {
+            "hits": 8,
+            "full": 0
+          },
+          "BCAD": {
+            "hits": 14,
+            "full": 0
+          },
+          "BCDA": {
+            "hits": 3,
+            "full": 0
+          },
+          "BDAC": {
+            "hits": 6,
+            "full": 0
+          },
+          "BDCA": {
+            "hits": 11,
+            "full": 0
+          },
+          "CABD": {
+            "hits": 16,
+            "full": 0
+          },
+          "CADB": {
+            "hits": 4,
+            "full": 0
+          },
+          "CBAD": {
+            "hits": 23,
+            "full": 0
+          },
+          "CBDA": {
+            "hits": 12,
+            "full": 0
+          },
+          "CDAB": {
+            "hits": 1,
+            "full": 0
+          },
+          "CDBA": {
+            "hits": 1,
+            "full": 0
+          },
+          "DABC": {
+            "hits": 7,
+            "full": 0
+          },
+          "DACB": {
+            "hits": 12,
+            "full": 0
+          },
+          "DBAC": {
+            "hits": 15,
+            "full": 0
+          },
+          "DBCA": {
+            "hits": 20,
+            "full": 0
+          },
+          "DCAB": {
+            "hits": 1,
+            "full": 0
+          },
+          "DCBA": {
+            "hits": 1,
+            "full": 0
+          }
+        }
+      },
+      "partner": {
+        "standard": {
+          "hits": 89,
+          "full": 21
+        },
+        "worst": 29,
+        "best": 89,
+        "orders": {
+          "ABCD": {
+            "hits": 89,
+            "full": 21
+          },
+          "ABDC": {
+            "hits": 62,
+            "full": 7
+          },
+          "ACBD": {
+            "hits": 69,
+            "full": 11
+          },
+          "ACDB": {
+            "hits": 49,
+            "full": 6
+          },
+          "ADBC": {
+            "hits": 42,
+            "full": 2
+          },
+          "ADCB": {
+            "hits": 49,
+            "full": 1
+          },
+          "BACD": {
+            "hits": 71,
+            "full": 12
+          },
+          "BADC": {
+            "hits": 44,
+            "full": 6
+          },
+          "BCAD": {
+            "hits": 58,
+            "full": 10
+          },
+          "BCDA": {
+            "hits": 48,
+            "full": 10
+          },
+          "BDAC": {
+            "hits": 39,
+            "full": 5
+          },
+          "BDCA": {
+            "hits": 48,
+            "full": 5
+          },
+          "CABD": {
+            "hits": 56,
+            "full": 9
+          },
+          "CADB": {
+            "hits": 36,
+            "full": 4
+          },
+          "CBAD": {
+            "hits": 62,
+            "full": 8
+          },
+          "CBDA": {
+            "hits": 52,
+            "full": 8
+          },
+          "CDAB": {
+            "hits": 34,
+            "full": 4
+          },
+          "CDBA": {
+            "hits": 35,
+            "full": 4
+          },
+          "DABC": {
+            "hits": 29,
+            "full": 1
+          },
+          "DACB": {
+            "hits": 36,
+            "full": 0
+          },
+          "DBAC": {
+            "hits": 38,
+            "full": 1
+          },
+          "DBCA": {
+            "hits": 47,
+            "full": 1
+          },
+          "DCAB": {
+            "hits": 29,
+            "full": 0
+          },
+          "DCBA": {
+            "hits": 30,
+            "full": 0
+          }
+        }
+      }
+    },
+    "split": {
+      "n": 54,
+      "equal": 1,
+      "partner": 50,
+      "neither": 3
+    },
+    "none": 5,
+    "rows": [
+      {
+        "slot": 1,
+        "plain": "BDAC",
+        "equal": "ADBC",
+        "partner": "CABD",
+        "action": "CABD"
+      },
+      {
+        "slot": 2,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 3,
+        "plain": "BDAC",
+        "equal": "BACD",
+        "partner": "CDAB",
+        "action": "CDAB"
+      },
+      {
+        "slot": 4,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "CABD",
+        "action": "CABD"
+      },
+      {
+        "slot": 5,
+        "plain": "BDAC",
+        "equal": "CDAB",
+        "partner": "BACD",
+        "action": "BACD"
+      },
+      {
+        "slot": 6,
+        "plain": "BDAC",
+        "equal": "CDBA",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 7,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "CDAB",
+        "action": "CDAB"
+      },
+      {
+        "slot": 8,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 9,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 10,
+        "plain": "BDAC",
+        "equal": "ADBC",
+        "partner": "BACD",
+        "action": "BACD"
+      },
+      {
+        "slot": 11,
+        "plain": "BDAC",
+        "equal": "CDBA",
+        "partner": "BCAD",
+        "action": "BCAD"
+      },
+      {
+        "slot": 12,
+        "plain": "BDAC",
+        "equal": "ADCB",
+        "partner": "CABD",
+        "action": "CABD"
+      },
+      {
+        "slot": 13,
+        "plain": "BDAC",
+        "equal": "CBAD",
+        "partner": "BDCA",
+        "action": "BDCA"
+      },
+      {
+        "slot": 14,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 15,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 16,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 17,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 18,
+        "plain": "BDAC",
+        "equal": "ADBC",
+        "partner": "CDBA",
+        "action": "BCDA"
+      },
+      {
+        "slot": 19,
+        "plain": "BDAC",
+        "equal": "CDAB",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 20,
+        "plain": "BDAC",
+        "equal": "CBAD",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 21,
+        "plain": "BDAC",
+        "equal": "CDAB",
+        "partner": "ADBC",
+        "action": "ACBD"
+      },
+      {
+        "slot": 22,
+        "plain": "BDAC",
+        "equal": "ACBD",
+        "partner": "BDCA",
+        "action": "BDCA"
+      },
+      {
+        "slot": 23,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 24,
+        "plain": "BDAC",
+        "equal": "CABD",
+        "partner": "BDAC",
+        "action": "BCAD"
+      }
+    ]
+  },
+  "H": {
+    "n": 8,
+    "items": 32,
+    "modes": {
+      "plain": {
+        "standard": {
+          "hits": 10,
+          "full": 0
+        },
+        "worst": 0,
+        "best": 18,
+        "orders": {
+          "ABCD": {
+            "hits": 10,
+            "full": 0
+          },
+          "ABDC": {
+            "hits": 13,
+            "full": 1
+          },
+          "ACBD": {
+            "hits": 9,
+            "full": 1
+          },
+          "ACDB": {
+            "hits": 10,
+            "full": 0
+          },
+          "ADBC": {
+            "hits": 4,
+            "full": 0
+          },
+          "ADCB": {
+            "hits": 2,
+            "full": 0
+          },
+          "BACD": {
+            "hits": 5,
+            "full": 0
+          },
+          "BADC": {
+            "hits": 8,
+            "full": 0
+          },
+          "BCAD": {
+            "hits": 10,
+            "full": 0
+          },
+          "BCDA": {
+            "hits": 14,
+            "full": 2
+          },
+          "BDAC": {
+            "hits": 5,
+            "full": 0
+          },
+          "BDCA": {
+            "hits": 6,
+            "full": 0
+          },
+          "CABD": {
+            "hits": 8,
+            "full": 0
+          },
+          "CADB": {
+            "hits": 9,
+            "full": 0
+          },
+          "CBAD": {
+            "hits": 14,
+            "full": 2
+          },
+          "CBDA": {
+            "hits": 18,
+            "full": 2
+          },
+          "CDAB": {
+            "hits": 6,
+            "full": 0
+          },
+          "CDBA": {
+            "hits": 9,
+            "full": 0
+          },
+          "DABC": {
+            "hits": 2,
+            "full": 0
+          },
+          "DACB": {
+            "hits": 0,
+            "full": 0
+          },
+          "DBAC": {
+            "hits": 8,
+            "full": 0
+          },
+          "DBCA": {
+            "hits": 9,
+            "full": 0
+          },
+          "DCAB": {
+            "hits": 5,
+            "full": 0
+          },
+          "DCBA": {
+            "hits": 8,
+            "full": 0
+          }
+        }
+      },
+      "equal": {
+        "standard": {
+          "hits": 0,
+          "full": 0
+        },
+        "worst": 0,
+        "best": 0,
+        "orders": {
+          "ABCD": {
+            "hits": 0,
+            "full": 0
+          },
+          "ABDC": {
+            "hits": 0,
+            "full": 0
+          },
+          "ACBD": {
+            "hits": 0,
+            "full": 0
+          },
+          "ACDB": {
+            "hits": 0,
+            "full": 0
+          },
+          "ADBC": {
+            "hits": 0,
+            "full": 0
+          },
+          "ADCB": {
+            "hits": 0,
+            "full": 0
+          },
+          "BACD": {
+            "hits": 0,
+            "full": 0
+          },
+          "BADC": {
+            "hits": 0,
+            "full": 0
+          },
+          "BCAD": {
+            "hits": 0,
+            "full": 0
+          },
+          "BCDA": {
+            "hits": 0,
+            "full": 0
+          },
+          "BDAC": {
+            "hits": 0,
+            "full": 0
+          },
+          "BDCA": {
+            "hits": 0,
+            "full": 0
+          },
+          "CABD": {
+            "hits": 0,
+            "full": 0
+          },
+          "CADB": {
+            "hits": 0,
+            "full": 0
+          },
+          "CBAD": {
+            "hits": 0,
+            "full": 0
+          },
+          "CBDA": {
+            "hits": 0,
+            "full": 0
+          },
+          "CDAB": {
+            "hits": 0,
+            "full": 0
+          },
+          "CDBA": {
+            "hits": 0,
+            "full": 0
+          },
+          "DABC": {
+            "hits": 0,
+            "full": 0
+          },
+          "DACB": {
+            "hits": 0,
+            "full": 0
+          },
+          "DBAC": {
+            "hits": 0,
+            "full": 0
+          },
+          "DBCA": {
+            "hits": 0,
+            "full": 0
+          },
+          "DCAB": {
+            "hits": 0,
+            "full": 0
+          },
+          "DCBA": {
+            "hits": 0,
+            "full": 0
+          }
+        }
+      },
+      "partner": {
+        "standard": {
+          "hits": 32,
+          "full": 8
+        },
+        "worst": 16,
+        "best": 32,
+        "orders": {
+          "ABCD": {
+            "hits": 32,
+            "full": 8
+          },
+          "ABDC": {
+            "hits": 24,
+            "full": 4
+          },
+          "ACBD": {
+            "hits": 32,
+            "full": 8
+          },
+          "ACDB": {
+            "hits": 24,
+            "full": 4
+          },
+          "ADBC": {
+            "hits": 16,
+            "full": 0
+          },
+          "ADCB": {
+            "hits": 16,
+            "full": 0
+          },
+          "BACD": {
+            "hits": 32,
+            "full": 8
+          },
+          "BADC": {
+            "hits": 24,
+            "full": 4
+          },
+          "BCAD": {
+            "hits": 32,
+            "full": 8
+          },
+          "BCDA": {
+            "hits": 32,
+            "full": 8
+          },
+          "BDAC": {
+            "hits": 24,
+            "full": 4
+          },
+          "BDCA": {
+            "hits": 24,
+            "full": 4
+          },
+          "CABD": {
+            "hits": 32,
+            "full": 8
+          },
+          "CADB": {
+            "hits": 24,
+            "full": 4
+          },
+          "CBAD": {
+            "hits": 32,
+            "full": 8
+          },
+          "CBDA": {
+            "hits": 32,
+            "full": 8
+          },
+          "CDAB": {
+            "hits": 24,
+            "full": 4
+          },
+          "CDBA": {
+            "hits": 24,
+            "full": 4
+          },
+          "DABC": {
+            "hits": 16,
+            "full": 0
+          },
+          "DACB": {
+            "hits": 16,
+            "full": 0
+          },
+          "DBAC": {
+            "hits": 16,
+            "full": 0
+          },
+          "DBCA": {
+            "hits": 16,
+            "full": 0
+          },
+          "DCAB": {
+            "hits": 16,
+            "full": 0
+          },
+          "DCBA": {
+            "hits": 16,
+            "full": 0
+          }
+        }
+      }
+    },
+    "split": {
+      "n": 32,
+      "equal": 0,
+      "partner": 32,
+      "neither": 0
+    },
+    "none": 0,
+    "rows": [
+      {
+        "slot": 3,
+        "plain": "BDAC",
+        "equal": "BACD",
+        "partner": "CDAB",
+        "action": "CDAB"
+      },
+      {
+        "slot": 4,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "CABD",
+        "action": "CABD"
+      },
+      {
+        "slot": 5,
+        "plain": "BDAC",
+        "equal": "CDAB",
+        "partner": "BACD",
+        "action": "BACD"
+      },
+      {
+        "slot": 10,
+        "plain": "BDAC",
+        "equal": "ADBC",
+        "partner": "BACD",
+        "action": "BACD"
+      },
+      {
+        "slot": 11,
+        "plain": "BDAC",
+        "equal": "CDBA",
+        "partner": "BCAD",
+        "action": "BCAD"
+      },
+      {
+        "slot": 12,
+        "plain": "BDAC",
+        "equal": "ADCB",
+        "partner": "CABD",
+        "action": "CABD"
+      },
+      {
+        "slot": 13,
+        "plain": "BDAC",
+        "equal": "CBAD",
+        "partner": "BDCA",
+        "action": "BDCA"
+      },
+      {
+        "slot": 22,
+        "plain": "BDAC",
+        "equal": "ACBD",
+        "partner": "BDCA",
+        "action": "BDCA"
+      }
+    ]
+  },
+  "D": {
+    "n": 8,
+    "items": 32,
+    "modes": {
+      "plain": {
+        "standard": {
+          "hits": 17,
+          "full": 3
+        },
+        "worst": 1,
+        "best": 17,
+        "orders": {
+          "ABCD": {
+            "hits": 17,
+            "full": 3
+          },
+          "ABDC": {
+            "hits": 16,
+            "full": 1
+          },
+          "ACBD": {
+            "hits": 12,
+            "full": 1
+          },
+          "ACDB": {
+            "hits": 10,
+            "full": 0
+          },
+          "ADBC": {
+            "hits": 9,
+            "full": 0
+          },
+          "ADCB": {
+            "hits": 8,
+            "full": 0
+          },
+          "BACD": {
+            "hits": 10,
+            "full": 0
+          },
+          "BADC": {
+            "hits": 9,
+            "full": 1
+          },
+          "BCAD": {
+            "hits": 9,
+            "full": 0
+          },
+          "BCDA": {
+            "hits": 8,
+            "full": 1
+          },
+          "BDAC": {
+            "hits": 6,
+            "full": 0
+          },
+          "BDCA": {
+            "hits": 6,
+            "full": 0
+          },
+          "CABD": {
+            "hits": 6,
+            "full": 0
+          },
+          "CADB": {
+            "hits": 4,
+            "full": 0
+          },
+          "CBAD": {
+            "hits": 10,
+            "full": 0
+          },
+          "CBDA": {
+            "hits": 9,
+            "full": 0
+          },
+          "CDAB": {
+            "hits": 1,
+            "full": 0
+          },
+          "CDBA": {
+            "hits": 2,
+            "full": 0
+          },
+          "DABC": {
+            "hits": 6,
+            "full": 0
+          },
+          "DACB": {
+            "hits": 5,
+            "full": 0
+          },
+          "DBAC": {
+            "hits": 10,
+            "full": 1
+          },
+          "DBCA": {
+            "hits": 10,
+            "full": 0
+          },
+          "DCAB": {
+            "hits": 4,
+            "full": 0
+          },
+          "DCBA": {
+            "hits": 5,
+            "full": 0
+          }
+        }
+      },
+      "equal": {
+        "standard": {
+          "hits": 8,
+          "full": 0
+        },
+        "worst": 1,
+        "best": 9,
+        "orders": {
+          "ABCD": {
+            "hits": 8,
+            "full": 0
+          },
+          "ABDC": {
+            "hits": 9,
+            "full": 0
+          },
+          "ACBD": {
+            "hits": 9,
+            "full": 0
+          },
+          "ACDB": {
+            "hits": 5,
+            "full": 0
+          },
+          "ADBC": {
+            "hits": 9,
+            "full": 0
+          },
+          "ADCB": {
+            "hits": 6,
+            "full": 0
+          },
+          "BACD": {
+            "hits": 7,
+            "full": 0
+          },
+          "BADC": {
+            "hits": 8,
+            "full": 0
+          },
+          "BCAD": {
+            "hits": 6,
+            "full": 0
+          },
+          "BCDA": {
+            "hits": 3,
+            "full": 0
+          },
+          "BDAC": {
+            "hits": 6,
+            "full": 0
+          },
+          "BDCA": {
+            "hits": 3,
+            "full": 0
+          },
+          "CABD": {
+            "hits": 8,
+            "full": 0
+          },
+          "CADB": {
+            "hits": 4,
+            "full": 0
+          },
+          "CBAD": {
+            "hits": 7,
+            "full": 0
+          },
+          "CBDA": {
+            "hits": 4,
+            "full": 0
+          },
+          "CDAB": {
+            "hits": 1,
+            "full": 0
+          },
+          "CDBA": {
+            "hits": 1,
+            "full": 0
+          },
+          "DABC": {
+            "hits": 7,
+            "full": 0
+          },
+          "DACB": {
+            "hits": 4,
+            "full": 0
+          },
+          "DBAC": {
+            "hits": 7,
+            "full": 0
+          },
+          "DBCA": {
+            "hits": 4,
+            "full": 0
+          },
+          "DCAB": {
+            "hits": 1,
+            "full": 0
+          },
+          "DCBA": {
+            "hits": 1,
+            "full": 0
+          }
+        }
+      },
+      "partner": {
+        "standard": {
+          "hits": 25,
+          "full": 5
+        },
+        "worst": 10,
+        "best": 25,
+        "orders": {
+          "ABCD": {
+            "hits": 25,
+            "full": 5
+          },
+          "ABDC": {
+            "hits": 22,
+            "full": 3
+          },
+          "ACBD": {
+            "hits": 21,
+            "full": 3
+          },
+          "ACDB": {
+            "hits": 17,
+            "full": 2
+          },
+          "ADBC": {
+            "hits": 18,
+            "full": 2
+          },
+          "ADCB": {
+            "hits": 17,
+            "full": 1
+          },
+          "BACD": {
+            "hits": 23,
+            "full": 4
+          },
+          "BADC": {
+            "hits": 20,
+            "full": 2
+          },
+          "BCAD": {
+            "hits": 18,
+            "full": 2
+          },
+          "BCDA": {
+            "hits": 16,
+            "full": 2
+          },
+          "BDAC": {
+            "hits": 15,
+            "full": 1
+          },
+          "BDCA": {
+            "hits": 16,
+            "full": 1
+          },
+          "CABD": {
+            "hits": 16,
+            "full": 1
+          },
+          "CADB": {
+            "hits": 12,
+            "full": 0
+          },
+          "CBAD": {
+            "hits": 14,
+            "full": 0
+          },
+          "CBDA": {
+            "hits": 12,
+            "full": 0
+          },
+          "CDAB": {
+            "hits": 10,
+            "full": 0
+          },
+          "CDBA": {
+            "hits": 11,
+            "full": 0
+          },
+          "DABC": {
+            "hits": 13,
+            "full": 1
+          },
+          "DACB": {
+            "hits": 12,
+            "full": 0
+          },
+          "DBAC": {
+            "hits": 14,
+            "full": 1
+          },
+          "DBCA": {
+            "hits": 15,
+            "full": 1
+          },
+          "DCAB": {
+            "hits": 13,
+            "full": 0
+          },
+          "DCBA": {
+            "hits": 14,
+            "full": 0
+          }
+        }
+      }
+    },
+    "split": {
+      "n": 22,
+      "equal": 1,
+      "partner": 18,
+      "neither": 3
+    },
+    "none": 5,
+    "rows": [
+      {
+        "slot": 1,
+        "plain": "BDAC",
+        "equal": "ADBC",
+        "partner": "CABD",
+        "action": "CABD"
+      },
+      {
+        "slot": 6,
+        "plain": "BDAC",
+        "equal": "CDBA",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 7,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "CDAB",
+        "action": "CDAB"
+      },
+      {
+        "slot": 18,
+        "plain": "BDAC",
+        "equal": "ADBC",
+        "partner": "CDBA",
+        "action": "BCDA"
+      },
+      {
+        "slot": 19,
+        "plain": "BDAC",
+        "equal": "CDAB",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 20,
+        "plain": "BDAC",
+        "equal": "CBAD",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 21,
+        "plain": "BDAC",
+        "equal": "CDAB",
+        "partner": "ADBC",
+        "action": "ACBD"
+      },
+      {
+        "slot": 24,
+        "plain": "BDAC",
+        "equal": "CABD",
+        "partner": "BDAC",
+        "action": "BCAD"
+      }
+    ]
+  },
+  "Z": {
+    "n": 8,
+    "items": 32,
+    "modes": {
+      "plain": {
+        "standard": {
+          "hits": 32,
+          "full": 8
+        },
+        "worst": 0,
+        "best": 32,
+        "orders": {
+          "ABCD": {
+            "hits": 32,
+            "full": 8
+          },
+          "ABDC": {
+            "hits": 16,
+            "full": 0
+          },
+          "ACBD": {
+            "hits": 16,
+            "full": 0
+          },
+          "ACDB": {
+            "hits": 8,
+            "full": 0
+          },
+          "ADBC": {
+            "hits": 8,
+            "full": 0
+          },
+          "ADCB": {
+            "hits": 16,
+            "full": 0
+          },
+          "BACD": {
+            "hits": 16,
+            "full": 0
+          },
+          "BADC": {
+            "hits": 0,
+            "full": 0
+          },
+          "BCAD": {
+            "hits": 8,
+            "full": 0
+          },
+          "BCDA": {
+            "hits": 0,
+            "full": 0
+          },
+          "BDAC": {
+            "hits": 0,
+            "full": 0
+          },
+          "BDCA": {
+            "hits": 8,
+            "full": 0
+          },
+          "CABD": {
+            "hits": 8,
+            "full": 0
+          },
+          "CADB": {
+            "hits": 0,
+            "full": 0
+          },
+          "CBAD": {
+            "hits": 16,
+            "full": 0
+          },
+          "CBDA": {
+            "hits": 8,
+            "full": 0
+          },
+          "CDAB": {
+            "hits": 0,
+            "full": 0
+          },
+          "CDBA": {
+            "hits": 0,
+            "full": 0
+          },
+          "DABC": {
+            "hits": 0,
+            "full": 0
+          },
+          "DACB": {
+            "hits": 8,
+            "full": 0
+          },
+          "DBAC": {
+            "hits": 8,
+            "full": 0
+          },
+          "DBCA": {
+            "hits": 16,
+            "full": 0
+          },
+          "DCAB": {
+            "hits": 0,
+            "full": 0
+          },
+          "DCBA": {
+            "hits": 0,
+            "full": 0
+          }
+        }
+      },
+      "equal": {
+        "standard": {
+          "hits": 32,
+          "full": 8
+        },
+        "worst": 0,
+        "best": 32,
+        "orders": {
+          "ABCD": {
+            "hits": 32,
+            "full": 8
+          },
+          "ABDC": {
+            "hits": 16,
+            "full": 0
+          },
+          "ACBD": {
+            "hits": 16,
+            "full": 0
+          },
+          "ACDB": {
+            "hits": 8,
+            "full": 0
+          },
+          "ADBC": {
+            "hits": 8,
+            "full": 0
+          },
+          "ADCB": {
+            "hits": 16,
+            "full": 0
+          },
+          "BACD": {
+            "hits": 16,
+            "full": 0
+          },
+          "BADC": {
+            "hits": 0,
+            "full": 0
+          },
+          "BCAD": {
+            "hits": 8,
+            "full": 0
+          },
+          "BCDA": {
+            "hits": 0,
+            "full": 0
+          },
+          "BDAC": {
+            "hits": 0,
+            "full": 0
+          },
+          "BDCA": {
+            "hits": 8,
+            "full": 0
+          },
+          "CABD": {
+            "hits": 8,
+            "full": 0
+          },
+          "CADB": {
+            "hits": 0,
+            "full": 0
+          },
+          "CBAD": {
+            "hits": 16,
+            "full": 0
+          },
+          "CBDA": {
+            "hits": 8,
+            "full": 0
+          },
+          "CDAB": {
+            "hits": 0,
+            "full": 0
+          },
+          "CDBA": {
+            "hits": 0,
+            "full": 0
+          },
+          "DABC": {
+            "hits": 0,
+            "full": 0
+          },
+          "DACB": {
+            "hits": 8,
+            "full": 0
+          },
+          "DBAC": {
+            "hits": 8,
+            "full": 0
+          },
+          "DBCA": {
+            "hits": 16,
+            "full": 0
+          },
+          "DCAB": {
+            "hits": 0,
+            "full": 0
+          },
+          "DCBA": {
+            "hits": 0,
+            "full": 0
+          }
+        }
+      },
+      "partner": {
+        "standard": {
+          "hits": 32,
+          "full": 8
+        },
+        "worst": 0,
+        "best": 32,
+        "orders": {
+          "ABCD": {
+            "hits": 32,
+            "full": 8
+          },
+          "ABDC": {
+            "hits": 16,
+            "full": 0
+          },
+          "ACBD": {
+            "hits": 16,
+            "full": 0
+          },
+          "ACDB": {
+            "hits": 8,
+            "full": 0
+          },
+          "ADBC": {
+            "hits": 8,
+            "full": 0
+          },
+          "ADCB": {
+            "hits": 16,
+            "full": 0
+          },
+          "BACD": {
+            "hits": 16,
+            "full": 0
+          },
+          "BADC": {
+            "hits": 0,
+            "full": 0
+          },
+          "BCAD": {
+            "hits": 8,
+            "full": 0
+          },
+          "BCDA": {
+            "hits": 0,
+            "full": 0
+          },
+          "BDAC": {
+            "hits": 0,
+            "full": 0
+          },
+          "BDCA": {
+            "hits": 8,
+            "full": 0
+          },
+          "CABD": {
+            "hits": 8,
+            "full": 0
+          },
+          "CADB": {
+            "hits": 0,
+            "full": 0
+          },
+          "CBAD": {
+            "hits": 16,
+            "full": 0
+          },
+          "CBDA": {
+            "hits": 8,
+            "full": 0
+          },
+          "CDAB": {
+            "hits": 0,
+            "full": 0
+          },
+          "CDBA": {
+            "hits": 0,
+            "full": 0
+          },
+          "DABC": {
+            "hits": 0,
+            "full": 0
+          },
+          "DACB": {
+            "hits": 8,
+            "full": 0
+          },
+          "DBAC": {
+            "hits": 8,
+            "full": 0
+          },
+          "DBCA": {
+            "hits": 16,
+            "full": 0
+          },
+          "DCAB": {
+            "hits": 0,
+            "full": 0
+          },
+          "DCBA": {
+            "hits": 0,
+            "full": 0
+          }
+        }
+      }
+    },
+    "split": {
+      "n": 0,
+      "equal": 0,
+      "partner": 0,
+      "neither": 0
+    },
+    "none": 0,
+    "rows": [
+      {
+        "slot": 2,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 8,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 9,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 14,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 15,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 16,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 17,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      },
+      {
+        "slot": 23,
+        "plain": "BDAC",
+        "equal": "BDAC",
+        "partner": "BDAC",
+        "action": "BDAC"
+      }
+    ]
+  }
+}
