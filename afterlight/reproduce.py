@@ -4,7 +4,8 @@ import sys
 from collections import Counter
 from . import (world as w,extract,verify,report,history,recognition,reference,price,twoviews)
 from .surface import dump,require
-from . import equivalence,diagnosis,orbit,alternate,appendix,lens,holdout,figures,unseen,timeline,shadows
+from . import equivalence,diagnosis,orbit,alternate,appendix,lens,holdout,figures
+from . import unseen,timeline,shadows,audit_index
 from .relay import verify as relay,history as rh
 from .prism import verify as diagnostic,history as ph
 
@@ -85,6 +86,7 @@ def check(upto=4,git=False):
         for key,value in unseen.render().items():
             compare(key,value)
         compare('lens.html',lens.render())
+        compare('AUDIT.md',audit_index.render())
         total.update(read_evidence(4,r['records']))
         data['relay']=dict(comparison=r['eligible']['twice'],passes=r['prediction'])
     if git:
