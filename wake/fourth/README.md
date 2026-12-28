@@ -1,5 +1,25 @@
 # 第四轮 · 把接手者自己造出来的办法也拿掉
 
+**[总报告 · 谁还在维持关系？](RESULTS.md)**　[逐代打断与恢复](CHAIN.md) · [逐笔版本](HISTORY.md) · [核验和修订](AUDIT.md) · [复算入口](verify.py) · [总摘要](summary.json)
+
+刀和模放在一起，原来是同样长，改费后却能合做一件收费产品。让下一位先选刀再试切，保留的 24 条互补对应都选对，拆掉的八条都没选对。等到交长单，三组却全都交对。把上游两处选择换成同样省钱的做法，接手现场和实际操作保持不变，重造原对的组间差额就翻转了。
+
+|要查什么|从哪里开始|
+|---|---|
+|原来谁在保护老对应？|[选靶优先级](KEEP.md) · [原刀模 52 席](../lab10/fourth/REPORT.md) · [改费 48 席](../lab10/fourth/free/REPORT.md) · [互补关系](MIX.md)|
+|后来的人真用了吗？|[接手 24 席](readout/REPORT.md) · [同费选向与反事实](CHOICE.md) · [换行 36 席](rows/REPORT.md)|
+|重新测还是沿用？|[07 配重](../lab07/fourth/REPORT.md) · [08 运费](../lab08/fourth/REPORT.md) · [单位块 18 席](../lab08/fourth/unit/REPORT.md) · [09 接线](../lab09/fourth/REPORT.md) · [11 分拣](../lab11/fourth/REPORT.md)|
+|工程分支如何验证？|[E1 交付](https://github.com/momayer718-a11y/agent-core/blob/ee5b6306cf8479eefb8e89ffc3459de86f646de2/wake/application/fourth/REPORT.md) · [E2 痕迹](https://github.com/momayer718-a11y/agent-core/blob/ee5b6306cf8479eefb8e89ffc3459de86f646de2/wake/shadow/fourth/REPORT.md) · [E3 换岗](https://github.com/momayer718-a11y/agent-core/blob/ee5b6306cf8479eefb8e89ffc3459de86f646de2/wake/transfer/fourth/REPORT.md) · [工程复算](https://github.com/momayer718-a11y/agent-core/blob/ee5b6306cf8479eefb8e89ffc3459de86f646de2/wake/fourth/ENGINEERING.md)|
+|不用访客能推到哪一步？|[材料上限](MATERIAL.md) · [平局顺序](TIES.md) · [逐步改写](REPLACE.md) · [个人费用](BENCH.md) · [最后两款也撤费](FADE.md)|
+
+三个单文件页面可下载后离线打开。[切换 32 套过去](change_past.html) · [看 48 单的三种刀模读法](read_bench.html) · [对照 359 图的两段接线史](return.html)
+
+原五线 208 席，工程换岗另 39 席。四项追加独立登记、分开计分，无人补样。373/373 席均返回并封存。原世系的 57 个时点中，五线 47/48 有靶，换岗 4/9 有靶。程序不占席。主分支可复算全部八项，研究分支含五线与四项追加，工程请看固定链接。详见[逐项清单](files.json)和[损坏测试](faults.py)。
+
+## 按当时的进度回看
+
+以下按登记、阶段观察、反例和修订的顺序保留各版说明。文中的待收录、尚未派发和人数均为当时状态。最终以[总报告](RESULTS.md)与[核验记录](AUDIT.md)为准。
+
 [总调度预登记](PLAN.md) · [第三轮](../third/RESULTS.md) · [前三轮入口](../LIVE.md)
 
 本轮先撤掉自动记住关系的规则，再追着实际出现的支点连续打断。每次从同一份现场比较不动、非定向损坏、定向损坏。只把定向损坏后的真实操作结果留给下一轮。看最后还能保住的是同一种功能、某一段偶然的过去，还是每位来访者都能重新想到的做法。
@@ -69,7 +89,7 @@
 
 [接手结果](readout/REPORT.md)已经封存，24 席 116 次调用。原样 8/8 两条都按互补方向选对，撤一对后留下的一条为 8/8，被拆的一条为 0/8。两项等长误读预判均失败。长单均合格。至此实际访客止于 373 席，分别见原 247、换行 36、单位块 18、改费 48 与接手 24 的判据。
 
-[原地恢复，还是首次出现？](CHOICE.md)独立核算 24 席，发现接手与清空看到的所有工具位置相同这一约束下，仍能给出 32 套上游历史。只换两份原本被撤的组合，实际接手动作一个都不改，重造旧对的差额便从多两份变成少两份。这里只比较 D、Z 在不同历史下各自开场不变，H 不在内。
+[原地恢复，还是首次出现？](CHOICE.md)独立核算 24 席，发现保持 D 每份开场不变且 Z 每份开场不变，仍能给出 32 套上游历史。只换两份原本被撤的组合，实际接手动作一个都不改，重造旧对的差额便从多两份变成少两份。这里只比较 D、Z 在不同历史下各自开场不变，H 不在内。
 
 [逐次版本记录](HISTORY.md)可按分项展开。八条线 226 笔，另列两版总调度至替代历史复算的提交。原始观察、后来发现的反例与改动分开追溯。
 
