@@ -114,15 +114,41 @@ def aggregate(rec,moves,checks,groups):
     finals=[g for g in groups if g['wave']==4]
     assert len(rec)==len(moves)==len(checks)==39 and len(cuts)==9 and len(finals)==3
     claims=supplemental(rec,moves,checks)
-    claims['slot25']=forecast25(rec,moves,checks)
+    claims["slot25"]=forecast25(rec,moves,checks)
+    claims["W3911"]=final_forecast(rec)
     return dict(initial=sum(r['fresh'] for r in rec[:3]),interventions=cohort(cuts),
                 waves=[cohort([g for g in cuts if g['wave']==k]) for k in (1,2,3)],
                 chains=by_line(cuts),end={k:sum(g[k] for g in finals)
                            for k in ('old_wrong','old_pair','opposite_blank','strict')},
-                masks=mask_baseline(rec,checks),supplemental=claims,decisions=tally(rec,checks),
+                opportunities=opportunity(groups),masks=mask_baseline(rec,checks),supplemental=claims,decisions=tally(rec,checks),
                 totals=dict(calls=sum(len(m['calls']) for m in moves),
                             errors=sum(m['errors'] for m in moves),
                             trials=sum(len(c['tests']) for c in checks),
                             edits=sum(len(c['edits']) for c in checks),
                             trips=sum(r['trips'] for r in rec),
                             score=sum(r['score'] for r in rec)))
+
+
+def opportunity(groups):
+    # Derived from inputs only. The strict tests cannot be passed if either
+    # of the two retained layouts has a raw working-count cue toward the old side.
+    cuts=[g for g in groups if g['wave']<4]
+    finals=[g for g in groups if g['wave']==4]
+    ready=[g for g in cuts if g['valid'] and not g['collateral']]
+    certain=[g for g in finals if g['arms']['F']['Q'][1]==5]
+    could=[g for g in ready if all(g['arms'][a]['count']!=g['rich'] for a in 'IS')]
+    could_last=[g for g in certain if all(g['arms'][a]['count']!=g['rich'] for a in 'FW')]
+    return dict(contrast=len(ready),no_count=len(could),
+                final_stable=len(certain),final_no_count=len(could_last),
+                f_w_previously_rich=[g['seed'] for g in finals
+                   if g['arms']['W']['invest']==g['arms']['F']['invest']==g['rich']],
+                early_W=[g['seed'] for g in finals if g['arms']['W']['invest']])
+
+
+def final_forecast(records):
+    w=next(r for r in records if r['wave']==4 and r['seed']==3911 and r['arm']=='W')
+    left=w['invest']=='L'
+    first=w['sends'].startswith('L')
+    switched='R' in w['sends'][1:]
+    return dict(slot=w['slot'],left=left,left_first_trip=first,changed_right=switched,
+                pass_all=left and first and switched)
