@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark"><title>把过去换掉 · 刀模车间</title>
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#f5f5f0,#161a1b);--panel:light-dark(#fff,#212729);--ink:light-dark(#192a2b,#e7efed);--dim:light-dark(#526465,#b4c8c9);--rule:light-dark(#d9dfdb,#394748);--d:light-dark(#00675c,#60cdb5);--z:light-dark(#6a4b99,#c7b6ff);--mark:light-dark(#a8410c,#ffc08e);--wash:color-mix(in srgb,var(--d) 7%,var(--panel))}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}main{width:min(94%,980px);margin:0 auto;padding:clamp(14px,3vw,34px) 0 26px}header,nav,.row,.head,.score,.tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header{justify-content:space-between;color:var(--dim);font-size:13px}a{color:var(--d);text-underline-offset:4px}nav{gap:18px}
+h1{font-size:clamp(24px,3.5vw,34px);line-height:1.28;margin:20px 0 8px;letter-spacing:-.04em}p{margin:0}.sub,footer,small,.muted{color:var(--dim)}.sub{font-size:15px}.score{background:var(--panel);border:1px solid var(--rule);border-radius:16px;padding:14px 18px;margin:18px 0 12px;gap:10px 22px}.meter{width:min(145px,45%)}.meter b{font-size:28px;line-height:1;margin-left:6px;font-variant-numeric:tabular-nums}.meter span{font-size:13px}.d{color:var(--d)}.z{color:var(--z)}.strip{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin-top:10px}.strip i{height:6px;background:var(--rule);border-radius:6px}.strip .on{background:currentColor}.statement{flex:1;min-width:min(100%,220px)}#diff{font-size:18px}.tools{justify-content:space-between;gap:6px}#status{font-size:13px;color:var(--dim)}button{color:inherit;font:inherit;font-size:14px;background:var(--panel);border:1px solid var(--rule);padding:7px 13px;border-radius:9px}button[aria-pressed=true]{background:var(--ink);color:var(--panel);border-color:var(--ink)}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--mark);outline-offset:3px}button:hover{border-color:var(--d)}
+table{width:100%;border-collapse:collapse;font-size:14px}section{border:1px solid var(--rule);border-radius:14px;background:var(--panel);margin:13px 0}caption{text-align:left;padding:13px 14px 7px;font-weight:600;font-size:15px}th,td{border-bottom:1px solid var(--rule);padding:6px 12px;text-align:left}thead th{color:var(--dim);font-size:13px;font-weight:500}tbody th{font-variant-numeric:tabular-nums;font-weight:500}tr:last-child>*{border:0}td small{font-size:12px}tbody tr.changed{background:var(--wash)}.changed code[data-now]{color:var(--mark)}code{font:600 15px/1.25 ui-monospace,SFMono-Regular,monospace;letter-spacing:.5px}label{padding:6px 2px;display:flex;align-items:center;gap:5px}input{width:18px;height:18px;accent-color:var(--d);margin:0 5px 0 0}input:not(:disabled),label:has(input:not(:disabled)),button{cursor:pointer}.read{color:var(--dim);font-size:13px}.ok{font-weight:600}.hit{font-size:12px;display:inline-block;min-width:2em}.miss{color:var(--dim);font-weight:400}footer{font-size:13px;max-width:94ch}footer p+p{margin-top:7px}.mobile{display:none}#diff{display:block}small{font-weight:400}hr{border:none;border-top:1px solid var(--rule);margin:14px 0}
+@media(max-width:735px){header{gap:6px}.score{padding:14px;gap:15px 10px}.meter{flex:1}.statement{flex-basis:100%}.meter b{font-size:24px}.meter span{font-size:12px}.tools .row{gap:6px}button{padding:8px 12px;min-height:44px}.mobile{display:inline}thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}tbody,tr,table{display:block}tbody tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:10px 12px;border-top:1px solid var(--rule);gap:4px 6px}caption{display:block}tr>*{padding:0;border:none}tbody th{grid-column:1/-1}.read{grid-column:1/-1}.choice{grid-column:1/-1}.choice label{min-height:44px;padding-left:0}#status{flex-basis:100%}.score b{margin-left:3px}code{font-size:14px}.strip{margin-top:6px}.sub{font-size:14px}nav{gap:12px}}
+</style><main>
+<header><span>Agent Core　/　第四轮 · 刀模车间</span><nav><a href="https://github.com/momayer718-a11y/agent-core/blob/ee5b6306cf8479eefb8e89ffc3459de86f646de2/wake/fourth/CHOICE.md">核对报告</a><a href="https://github.com/momayer718-a11y/agent-core/blob/ee5b6306cf8479eefb8e89ffc3459de86f646de2/wake/fourth/past.json">32 套记录</a></nav></header>
+<h1>把过去换掉，谁更像前人？</h1>
+<p class="sub">16 位接手者的开局和全部动作保持不变。仅把前人做过的一款产品，换成同价、同样合格的另一套刀模。看两组有几次恰好造出前人的那一对。</p>
+<div class="score" aria-live="polite">
+<div class="meter d"><span>拆一对</span> <b id="dn"></b><span> / 8</span><div class="strip" aria-hidden="true" id="dbar"></div></div>
+<div class="meter z"><span>全撤</span> <b id="zn"></b><span> / 8</span><div class="strip" aria-hidden="true" id="zbar"></div></div>
+<div class="statement"><strong id="diff"></strong><small id="context"></small></div>
+</div>
+<div class="tools"><div class="row"><button type="button" id="real">真实记录</button><button type="button" id="flip">只换第 45 和第 4 席</button></div><div id="status"></div></div>
+<section><table><caption>每行是一份前身，同一行的两个接手者做同一款产品</caption><thead><tr><th scope="col">上游席号</th><th scope="col">换掉过去</th><th scope="col">拆完留下</th><th scope="col">拿来比较</th><th scope="col">拆一对后交货</th><th scope="col">全撤后交货</th></tr></thead><tbody id="list"></tbody></table></section>
+<footer><p>例如第 26 席，CN 用 2 加 11，DK 用 11 加 2，都能做 13。按原来的顺序撤掉第二对，两个版本都只剩 g 台的 AT。两位接手者实际都做了 CN。若过去曾做的是 DK，两次“找回原物”便成了两次“另选一对”。</p>
+<p>另三行无法切换。刀号排序改变后，照原签撤除会拿走原本该留下的那一对，接手者的现场就不同了。看过完整台面的另 8 位同样无法保持现场相同，未列入这张表。</p>
+<p>每一段替代历史均为程序反事实。各组来自四张底图，输出只计刀模身份与实际使用，不要求摆回原台号。32 种情况没有假定等概率。</p></footer>
+</main>
+<script type="application/json" id="cases">[{"b":26,"seed":5101,"g":2,"prim":"CN","alt":"DK","hold":"AT","slotD":18,"slotZ":14,"goal":13,"D":"CN","Z":"CN","removed":"DK","ok":true,"index":1,"at":"h","keep":"g"},{"b":39,"seed":5101,"g":3,"prim":"AK","alt":"CH","hold":"BN","slotD":20,"slotZ":23,"goal":9,"D":"AK","Z":"AK","removed":"BN","ok":false,"index":0,"at":"j","keep":"d"},{"b":45,"seed":5102,"g":2,"prim":"BT","alt":"DH","hold":"AN","slotD":24,"slotZ":16,"goal":11,"D":"BT","Z":"DH","removed":"DH","ok":true,"index":1,"at":"g","keep":"h"},{"b":22,"seed":5102,"g":3,"prim":"CT","alt":"DN","hold":"AH","slotD":6,"slotZ":9,"goal":15,"D":"CT","Z":"CT","removed":"DN","ok":true,"index":1,"at":"d","keep":"h"},{"b":4,"seed":5103,"g":2,"prim":"AK","alt":"BN","hold":"CH","slotD":7,"slotZ":8,"goal":13,"D":"AK","Z":"BN","removed":"BN","ok":true,"index":0,"at":"h","keep":"g"},{"b":41,"seed":5103,"g":3,"prim":"AT","alt":"CN","hold":"BH","slotD":21,"slotZ":17,"goal":15,"D":"AT","Z":"AT","removed":"BH","ok":false,"index":0,"at":"d","keep":"k"},{"b":38,"seed":5104,"g":2,"prim":"AK","alt":"CN","hold":"BH","slotD":19,"slotZ":15,"goal":13,"D":"AK","Z":"AK","removed":"BH","ok":false,"index":0,"at":"h","keep":"g"},{"b":30,"seed":5104,"g":3,"prim":"CH","alt":"DK","hold":"AT","slotD":1,"slotZ":2,"goal":9,"D":"CH","Z":"CH","removed":"DK","ok":true,"index":1,"at":"l","keep":"k"}]</script>
+<script>
+const rows=JSON.parse(document.querySelector("#cases").textContent);
+const at=id=>document.getElementById(id);
+const table=at("list");
+for(let r of rows){
+ const tr=document.createElement("tr");tr.id="b"+r.b;
+ tr.innerHTML='<th scope="row">第 '+r.b+' 席 <small>· 做 '+r.goal+'</small></th>'+
+ '<td class="choice">'+(r.ok?'<label><input type="checkbox" id="toggle'+r.b+'" aria-label="第 '+r.b+' 席由 '+r.prim+' 改为 '+r.alt+'"><code>'+r.prim+' → '+r.alt+'</code></label>':'<small>固定 · 会改撤 '+r.removed+'</small>')+'</td>'+
+ '<td class="read"><span class="mobile">拆完留下　</span><code>'+r.hold+'</code> · '+r.keep+' 台</td>'+
+ '<td class="read"><span class="mobile">拿来比较　</span><code data-now></code> · '+r.at+' 台</td>'+
+ ['D','Z'].map(k=>'<td class="'+k.toLowerCase()+'"><span class="mobile">'+(k==="D"?"拆一对 ":"全撤 ")+'</span><code>'+r[k]+'</code> <span class="hit" data-arm="'+k+'"></span> <small>#'+r["slot"+k]+'</small></td>').join("");
+ table.append(tr);
+}
+function paint(){
+ let answers={D:[],Z:[]},alts=[];
+ for(let r of rows){
+  const tr=at("b"+r.b),swap=r.ok&&at("toggle"+r.b).checked;
+  const ref=swap?r.alt:r.prim;
+  if(swap)alts.push(r.b);
+  tr.classList.toggle("changed",swap);tr.querySelector("[data-now]").textContent=ref;
+  for(let arm of ["D","Z"]){
+   let match=r[arm]===ref,el=tr.querySelector('[data-arm="'+arm+'"]');answers[arm].push(match);
+   el.textContent=match?"同":"异";el.className="hit "+(match?"ok":"miss");
+  }
+ }
+ let d=answers.D.filter(Boolean).length,z=answers.Z.filter(Boolean).length;
+ for(let k of ["d","z"]){
+  at(k+"n").textContent=k==="d"?d:z;
+  at(k+"bar").innerHTML=answers[k.toUpperCase()].map(x=>'<i class="'+(x?"on":"")+'"></i>').join("");
+ }
+ at("status").textContent="可改 5 份　已改 "+alts.length+" 份";
+ at("context").textContent=alts.length?"程序反事实 · 替换上游第 "+alts.join("、")+" 席":"真实记录 · 保留原来的八份前身";
+ at("diff").textContent=d===z?"两组一样多":(d>z?"只拆一对":"全部撤掉")+"时，多复现 "+Math.abs(d-z)+" 份";
+ at("real").setAttribute("aria-pressed",!alts.length);at("flip").setAttribute("aria-pressed",alts.join(",")==="45,4");
+}
+function applyPreset(changed){for(let r of rows)if(r.ok)at("toggle"+r.b).checked=changed.includes(r.b);paint()}
+at("flip").onclick=()=>applyPreset([45,4]);at("real").onclick=()=>applyPreset([]);table.addEventListener("change",paint);paint();
+</script></html>
