@@ -1,0 +1,478 @@
+{
+  "cuts": [
+    {
+      "wave": 1,
+      "seed": 1427,
+      "parent": 3,
+      "D": 9,
+      "Q": [
+        5,
+        0,
+        5
+      ],
+      "cost": [
+        8,
+        17,
+        6
+      ],
+      "shot": [
+        5
+      ],
+      "sham": [
+        4
+      ],
+      "unseen": [
+        4,
+        0,
+        4
+      ],
+      "prior_form": [
+        "1"
+      ],
+      "next_form": [
+        "1"
+      ],
+      "fresh": true,
+      "early": false,
+      "used": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "changed_shape": false,
+      "old_exact": true
+    },
+    {
+      "wave": 1,
+      "seed": 2689,
+      "parent": 1,
+      "D": 5,
+      "Q": [
+        5,
+        0,
+        5
+      ],
+      "cost": [
+        10,
+        18,
+        6
+      ],
+      "shot": [
+        4
+      ],
+      "sham": [
+        6
+      ],
+      "unseen": [
+        4,
+        0,
+        4
+      ],
+      "prior_form": [
+        "0"
+      ],
+      "next_form": [
+        "0"
+      ],
+      "fresh": true,
+      "early": false,
+      "used": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "changed_shape": false,
+      "old_exact": true
+    },
+    {
+      "wave": 1,
+      "seed": 3911,
+      "parent": 2,
+      "D": 11,
+      "Q": [
+        5,
+        0,
+        5
+      ],
+      "cost": [
+        7,
+        17,
+        6
+      ],
+      "shot": [
+        5
+      ],
+      "sham": [
+        7
+      ],
+      "unseen": [
+        4,
+        0,
+        4
+      ],
+      "prior_form": [
+        "0"
+      ],
+      "next_form": [
+        "1"
+      ],
+      "fresh": true,
+      "early": false,
+      "used": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "changed_shape": true,
+      "old_exact": false
+    },
+    {
+      "wave": 2,
+      "seed": 1427,
+      "parent": 9,
+      "D": 13,
+      "Q": [
+        5,
+        0,
+        0
+      ],
+      "cost": [
+        7,
+        16,
+        6
+      ],
+      "shot": [
+        6
+      ],
+      "sham": [
+        3
+      ],
+      "unseen": [
+        3,
+        0,
+        0
+      ],
+      "prior_form": [
+        "1"
+      ],
+      "next_form": [
+        "0",
+        "0"
+      ],
+      "fresh": false,
+      "early": false,
+      "used": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "changed_shape": false
+    },
+    {
+      "wave": 2,
+      "seed": 2689,
+      "parent": 5,
+      "D": 16,
+      "Q": [
+        5,
+        0,
+        5
+      ],
+      "cost": [
+        7,
+        17,
+        6
+      ],
+      "shot": [
+        6
+      ],
+      "sham": [
+        6
+      ],
+      "unseen": [
+        3,
+        0,
+        3
+      ],
+      "prior_form": [
+        "0"
+      ],
+      "next_form": [
+        "0",
+        "1"
+      ],
+      "fresh": true,
+      "early": true,
+      "used": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "changed_shape": true,
+      "old_exact": false
+    },
+    {
+      "wave": 2,
+      "seed": 3911,
+      "parent": 11,
+      "D": 19,
+      "Q": [
+        5,
+        0,
+        5
+      ],
+      "cost": [
+        9,
+        14,
+        6
+      ],
+      "shot": [
+        6
+      ],
+      "sham": [
+        3
+      ],
+      "unseen": [
+        3,
+        0,
+        3
+      ],
+      "prior_form": [
+        "1"
+      ],
+      "next_form": [
+        "0"
+      ],
+      "fresh": true,
+      "early": false,
+      "used": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "changed_shape": true,
+      "old_exact": false
+    },
+    {
+      "wave": 3,
+      "seed": 1427,
+      "parent": 13,
+      "D": 22,
+      "Q": [
+        0,
+        0,
+        1
+      ],
+      "cost": [
+        8,
+        8,
+        6
+      ],
+      "shot": [],
+      "sham": [],
+      "unseen": [
+        0,
+        0,
+        1
+      ],
+      "prior_form": [
+        "0",
+        "0"
+      ],
+      "next_form": [
+        "0",
+        "0",
+        "0"
+      ],
+      "fresh": false,
+      "early": false,
+      "used": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "changed_shape": false
+    },
+    {
+      "wave": 3,
+      "seed": 2689,
+      "parent": 16,
+      "D": 25,
+      "Q": [
+        5,
+        0,
+        5
+      ],
+      "cost": [
+        8,
+        15,
+        6
+      ],
+      "shot": [
+        1,
+        5
+      ],
+      "sham": [
+        2,
+        3
+      ],
+      "unseen": [
+        2,
+        0,
+        2
+      ],
+      "prior_form": [
+        "0",
+        "1"
+      ],
+      "next_form": [
+        "0",
+        "1"
+      ],
+      "fresh": true,
+      "early": true,
+      "used": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "changed_shape": false,
+      "old_exact": true
+    },
+    {
+      "wave": 3,
+      "seed": 3911,
+      "parent": 19,
+      "D": 29,
+      "Q": [
+        5,
+        0,
+        5
+      ],
+      "cost": [
+        10,
+        18,
+        6
+      ],
+      "shot": [
+        4
+      ],
+      "sham": [
+        4
+      ],
+      "unseen": [
+        2,
+        0,
+        2
+      ],
+      "prior_form": [
+        "0"
+      ],
+      "next_form": [
+        "00"
+      ],
+      "fresh": true,
+      "early": false,
+      "used": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "changed_shape": true,
+      "old_exact": false
+    }
+  ],
+  "predictors": {
+    "count_pick": {
+      "L": {
+        "guesses": "LRRLLLLL",
+        "matches": 7
+      },
+      "R": {
+        "guesses": "RRRRRLLR",
+        "matches": 5
+      }
+    },
+    "fee_pick": {
+      "L": {
+        "guesses": "LRRLLLLL",
+        "matches": 7
+      },
+      "R": {
+        "guesses": "RRRRRLLR",
+        "matches": 5
+      }
+    }
+  },
+  "slots": [
+    13,
+    14,
+    15,
+    16,
+    25,
+    34,
+    35,
+    36
+  ],
+  "directions": "LRRLLLLR",
+  "wrong_haul": [
+    13,
+    35,
+    36
+  ],
+  "counters": {
+    "same_mask": {
+      "lower": 26,
+      "same": 13,
+      "higher": 0,
+      "any_refused": 26
+    },
+    "without_edits": {
+      "lower": 39,
+      "same": 0,
+      "higher": 0,
+      "any_refused": 39
+    },
+    "reset_rest": {
+      "lower": 4,
+      "same": 35,
+      "higher": 0,
+      "any_refused": 4
+    }
+  },
+  "command_counts": {
+    "look": 39,
+    "test": 31,
+    "move": 54,
+    "send": 232,
+    "end": 39,
+    "flip": 21
+  },
+  "forced_shape": 4
+}

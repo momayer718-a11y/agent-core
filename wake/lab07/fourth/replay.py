@@ -8,6 +8,7 @@ from basin import analyze, bare, schedule
 from calibration import run as calibrated
 from controls import trace_checks
 from independent import audit as crosscheck
+from findings import derive
 from locks import make_locks,note
 from logic import triplet
 from precheck import verify as price_check
@@ -93,6 +94,7 @@ def details(root=BASE):
     same(groups,load((root/'groups.json').read_text()),'group comparisons')
     same(rest,load((root/'rest.json').read_text()),'rest orientation')
     same(counts,load((root/'counts.json').read_text()),'denominators')
+    same(derive(rec,moves,checks,groups),load((root/'findings.json').read_text()),'descriptive comparisons')
     return counts
 
 
