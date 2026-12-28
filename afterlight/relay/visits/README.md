@@ -1,6 +1,6 @@
 # 余光 · 三代接力 · 逐次访问
 
-已封存 13/162。每页均有实际题面、有效预演和终局。
+已封存 14/162。每页均有实际题面、有效预演和终局。
 
 [问题](../README.md) · [事前判据](../PLAN.md) · [固定分配](../orders.json)
 
@@ -21,3 +21,4 @@
 | 11 | [01-60-O](01-60-O.md) | 初代，统一给定条件 1 | gpt-6.1-terra | 1 | wwvvvvvvvvvvvvvvvvviii | 288 | 256 |
 | 12 | [01-62-O](01-62-O.md) | 初代，统一给定条件 1 | gpt-6.2-astra | 1 | vvvvvaiii | 253 | 256 |
 | 13 | [01-56-O](01-56-O.md) | 初代，统一给定条件 1 | gpt-6-astra | 1 | wwwwwwwvvvvvvvvvvvvvv | 770 | 256 |
+| 14 | [01-67-O](01-67-O.md) | 初代，统一给定条件 1 | gpt-6-luna | 1 | wwwwwwwwuuuuuuuuuuuuuuuuuuuuuuu | 777 | 256 |
