@@ -2,7 +2,7 @@
 
 [规划原稿](AGENDA.md) · [论文选读](READING.md) · [总研究记录](../fieldnotes/README.md)
 
-**2026 年 12 月 28 日开工。** 五个独立实验工作区与一个工程验收工作区已经建立并分别派发。此页是共同索引。各分支先写方案，再把每次试验、反例、修订、结论与新问题分别提交，汇总以封存和远端回读为准。链接指向各分支的提交历史，初始尚无专属提交时可见共同基线。
+**2026 年 12 月 28 日开工。** 初始五个独立实验工作区与一个工程验收工作区已经分别派发。发现无真实效果的回执能被复用后，另设只读旁路追试。此页是共同索引。各分支先写方案，再把每次试验、反例、修订、结论与新问题分别提交，汇总以封存和远端回读为准。链接指向各分支的提交历史，初始尚无专属提交时可见共同基线。
 
 | 工作区 | 实时历史 | 本次要查明的最小问题 |
 |---|---|---|
@@ -12,6 +12,8 @@
 | 10 | [环境能否借用身体](https://github.com/momayer718-a11y/agent-core/commits/research/wake-10/) | 身体反应规则固定以后，反转动作后果，谁还能调整？ |
 | 11 | [跨宿主接班](https://github.com/momayer718-a11y/agent-core/commits/research/wake-11/) | 换人以后，找到旧记录能否保证做对新动作，并在缺证时停下？ |
 | 独立工程验收 | [现有成果与工程准入](https://github.com/momayer718-a11y/agent-core/commits/research/wake-use/) | 已发布代码在什么范围可以直接用，哪些只宜旁路试用，哪些缺上线证据？ |
+
+[工程追试的来源与待检验问题](../fieldnotes/502-a-receipt-without-an-effect.md) · [第七个工作区的逐次记录](https://github.com/momayer718-a11y/agent-core/commits/research/wake-shadow/)
 
 研究从 [9e74fd23](https://github.com/momayer718-a11y/agent-core/tree/9e74fd23e02ea4036e3f1299385282a1d706514d) 分出。工程独立检查 [main 的 e04a3149](https://github.com/momayer718-a11y/agent-core/tree/e04a314920657ba3944ecd13094ede9668e5568d)。两者分开验收。每个现场的提示、身份、原始回执和机器私有状态不发布。可公开的是合成装置、干预、去标识化行为、统计和复核办法。各自有单独的本机工作树与提交权限范围，属于受信环境内的程序性隔离。
 
