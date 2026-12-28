@@ -52,5 +52,28 @@ def first():
         print(json.dumps(out))
 
 
+def second():
+    for n in range(3, 8):
+        base = {k: graph(n,v)[0] for k,v in zip('ABC',(5,13,69))}
+        legal = graph(n,5)[1]
+        for names in product('ABC', repeat=n):
+            full, pair = {}, {}
+            for x in range(1 << n):
+                mask = sum(1 << i for i,r in enumerate(names)
+                           if x ^ (1 << i) in base[r][x])
+                full[x], pair[x] = [], []
+                m = mask
+                while m:
+                    full[x].append(x ^ m)
+                    if m.bit_count() <= 2:
+                        pair[x].append(x ^ m)
+                    m = (m-1) & mask
+            prediction = all((names[i-1] == 'B') != (names[i] == 'C')
+                             for i in range(n))
+            print(json.dumps([''.join(names),prediction,
+                              inspect(pair,legal)[0],inspect(full,legal)[0]]))
+
+
 if __name__ == '__main__':
-    first()
+    import sys
+    {'first':first,'second':second}[sys.argv[1]]()
