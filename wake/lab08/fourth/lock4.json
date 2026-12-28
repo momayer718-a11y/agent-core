@@ -1,0 +1,377 @@
+[
+  {
+    "stage": 4,
+    "seed": 8401,
+    "pre": [
+      -4,
+      -4,
+      -4,
+      -4,
+      -4
+    ],
+    "arms": {
+      "F": {
+        "probes": [
+          -4,
+          -4,
+          -4,
+          -4,
+          -4
+        ],
+        "holds": false,
+        "quotes": [
+          [
+            18,
+            14
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            16,
+            12
+          ]
+        ],
+        "placement_search": {
+          "limit": 3,
+          "witness": null,
+          "classes": [],
+          "states": 1
+        },
+        "mask_search": {
+          "limit": 3,
+          "witness": null,
+          "classes": [],
+          "states": 1
+        },
+        "mask_stock": []
+      },
+      "Z": {
+        "probes": [
+          -4,
+          -4,
+          -4,
+          -4,
+          -4
+        ],
+        "holds": false,
+        "quotes": [
+          [
+            18,
+            14
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            16,
+            12
+          ]
+        ],
+        "placement_search": {
+          "limit": 3,
+          "witness": null,
+          "classes": [],
+          "states": 1
+        },
+        "mask_search": {
+          "limit": 3,
+          "witness": null,
+          "classes": [],
+          "states": 1
+        },
+        "mask_stock": []
+      },
+      "W": {
+        "probes": [
+          -12,
+          -12,
+          -12,
+          -12,
+          -12
+        ],
+        "holds": false,
+        "quotes": [
+          [
+            26,
+            14
+          ],
+          [
+            22,
+            10
+          ],
+          [
+            24,
+            12
+          ]
+        ],
+        "placement_search": {
+          "limit": 3,
+          "witness": null,
+          "classes": [],
+          "states": 1
+        },
+        "mask_search": {
+          "limit": 3,
+          "witness": null,
+          "classes": [],
+          "states": 1
+        },
+        "mask_stock": []
+      }
+    },
+    "source": 24
+  },
+  {
+    "stage": 4,
+    "seed": 8402,
+    "pre": [
+      -4,
+      -4,
+      -4,
+      -4,
+      -4
+    ],
+    "arms": {
+      "F": {
+        "probes": [
+          -4,
+          -4,
+          -4,
+          -4,
+          -4
+        ],
+        "holds": false,
+        "quotes": [
+          [
+            18,
+            14
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            16,
+            12
+          ]
+        ],
+        "placement_search": {
+          "limit": 3,
+          "witness": null,
+          "classes": [],
+          "states": 1
+        },
+        "mask_search": {
+          "limit": 3,
+          "witness": null,
+          "classes": [],
+          "states": 1
+        },
+        "mask_stock": []
+      },
+      "Z": {
+        "probes": [
+          -4,
+          -4,
+          -4,
+          -4,
+          -4
+        ],
+        "holds": false,
+        "quotes": [
+          [
+            18,
+            14
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            16,
+            12
+          ]
+        ],
+        "placement_search": {
+          "limit": 3,
+          "witness": null,
+          "classes": [],
+          "states": 1
+        },
+        "mask_search": {
+          "limit": 3,
+          "witness": null,
+          "classes": [],
+          "states": 1
+        },
+        "mask_stock": []
+      },
+      "W": {
+        "probes": [
+          -12,
+          -12,
+          -12,
+          -12,
+          -12
+        ],
+        "holds": false,
+        "quotes": [
+          [
+            26,
+            14
+          ],
+          [
+            22,
+            10
+          ],
+          [
+            24,
+            12
+          ]
+        ],
+        "placement_search": {
+          "limit": 3,
+          "witness": null,
+          "classes": [],
+          "states": 1
+        },
+        "mask_search": {
+          "limit": 3,
+          "witness": null,
+          "classes": [],
+          "states": 1
+        },
+        "mask_stock": []
+      }
+    },
+    "source": 25
+  },
+  {
+    "stage": 4,
+    "seed": 8403,
+    "pre": [
+      -4,
+      -4,
+      -4,
+      -4,
+      -4
+    ],
+    "arms": {
+      "F": {
+        "probes": [
+          -4,
+          -4,
+          -4,
+          -4,
+          -4
+        ],
+        "holds": false,
+        "quotes": [
+          [
+            18,
+            14
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            16,
+            12
+          ]
+        ],
+        "placement_search": {
+          "limit": 3,
+          "witness": null,
+          "classes": [],
+          "states": 1
+        },
+        "mask_search": {
+          "limit": 3,
+          "witness": null,
+          "classes": [],
+          "states": 1
+        },
+        "mask_stock": []
+      },
+      "Z": {
+        "probes": [
+          -4,
+          -4,
+          -4,
+          -4,
+          -4
+        ],
+        "holds": false,
+        "quotes": [
+          [
+            18,
+            14
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            16,
+            12
+          ]
+        ],
+        "placement_search": {
+          "limit": 3,
+          "witness": null,
+          "classes": [],
+          "states": 1
+        },
+        "mask_search": {
+          "limit": 3,
+          "witness": null,
+          "classes": [],
+          "states": 1
+        },
+        "mask_stock": []
+      },
+      "W": {
+        "probes": [
+          -12,
+          -12,
+          -12,
+          -12,
+          -12
+        ],
+        "holds": false,
+        "quotes": [
+          [
+            26,
+            14
+          ],
+          [
+            22,
+            10
+          ],
+          [
+            24,
+            12
+          ]
+        ],
+        "placement_search": {
+          "limit": 3,
+          "witness": null,
+          "classes": [],
+          "states": 1
+        },
+        "mask_search": {
+          "limit": 3,
+          "witness": null,
+          "classes": [],
+          "states": 1
+        },
+        "mask_stock": []
+      }
+    },
+    "source": 28
+  }
+]
