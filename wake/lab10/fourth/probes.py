@@ -96,3 +96,25 @@ def transfer(w,m,g,rush):
                 fill_hits=sum(m[k]==v for k,v in zip(guess,demand)),
                 compatible_if_true=len(compatible),
                 exactly_supported=sum(rush[demand.index(SIZE[b])]==a for a,b in known) if rush else 0)
+
+
+def sample_summary(states,g):
+    from lineage import stage_locks
+    info=[]
+    for lock in stage_locks(states,g):
+        r=states[lock['parent']-1]
+        info.append(equal_mass(r['world'],lock))
+    return info
+
+
+def erase_replay(w,m,g,row):
+    """Same real operations with all old positions removed and all masks retained."""
+    from machine import begin,apply,score
+    d=begin(empty(w['closed']))
+    bad=[]
+    for t,args in enumerate(row['calls'],1):
+        if d['sealed'] or not apply(d,args):
+            bad.append(t)
+    marks=score(d,m,g)
+    return dict(bad=bad,end_h=links(d['world'],m)['h'],hit=marks['hit'],
+                good=marks['good'],total=marks['total'],travel=marks['travel'])
