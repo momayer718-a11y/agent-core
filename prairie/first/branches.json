@@ -1,0 +1,190 @@
+{
+  "07": {
+    "base": "fe989f3fbe9317e50c7107355bb96c39bda3379f",
+    "dir": "wake/lab07/prairie",
+    "commits": [
+      "e72dd8cdd0d09f93587d2412dfba849c3fdc5bb9",
+      "513cc14e32c9bd88f1dd4879ba76c126c683e734",
+      "c681ead53be9ce803cf48665485909052a807d67"
+    ],
+    "head": "c681ead53be9ce803cf48665485909052a807d67",
+    "commands": [
+      "sand.py check",
+      "audit.py"
+    ],
+    "files": {
+      "audit.py": "beceb5120af746489a9832eadebf802ef95d47bd3d47cccb17225037118a4501",
+      "discover.jsonl": "50aa78c7165b3d7d15b5bf2b57a0a91d74484eab959bf2399fa51e8fae3c202a",
+      "REPORT.md": "8cbb2271ed3e9d609d04fdc06fd12e200ab82b00637f4552480ae13523b12192",
+      "hold.jsonl": "c9b714fbd553bc3d92966a9c98fede8d6eefbf8cc051535f8640019ceaabd8c5",
+      "PLAN.md": "a1838a55a73e6783026b09c8ec7c92582d229a7eae3ab3b505c04a2624c8822e",
+      "sand.py": "1abe4fd7a0e7bf2dacd37d39a73e8df5e673a7de04c6709308d0e1ab4fa1aacb",
+      "START.md": "7fb28b2b62460b9b2a01dcd72c7cc9c95c95432eb22f46a8b12e798820910ff7"
+    }
+  },
+  "08": {
+    "base": "5b45582f5e17dba6fa6ae063e36bcfe82d2115bf",
+    "dir": "wake/lab08/prairie",
+    "commits": [
+      "034bed1b7f7acefb77bad95602b20906f16a27e6",
+      "304e4c6826d381a853b06a702989a1819c01f988"
+    ],
+    "head": "304e4c6826d381a853b06a702989a1819c01f988",
+    "commands": [
+      "run.py",
+      "audit.py"
+    ],
+    "files": {
+      "run.py": "d7f34c0342b238b227c3b5d5efd7a24bd49d12835418a078c9864764104d2d1f",
+      "audit.py": "3b3bd47287aaba2d3792cfa28bc9a270a8eed953df28b351670766b9a872e999",
+      "REPORT.md": "1eb7ba8d19d6adf403969286ab6d7ed442bbf8edf10e51283faafcbcd5d2c546",
+      "discovery.csv": "c148cd113b08c83e3457e82ed42cbec084e5726af6e5632ff34183dcd3d71980",
+      "holdout.csv": "b6f5ddac129957290c38626b2608d36709b985a413aacd0fad0732a2116df9fe",
+      "PLAN.md": "c2ad6877d4387e457491ad92ffab696964e8b4d706c052688a114020f283b139",
+      "START.md": "4151254a1fafd13ba367ac3b92eb6c85ba92394ed25fb50abc32eb33de285cd4"
+    }
+  },
+  "09": {
+    "base": "2afcf0fdc0f9f3a8b4342163b2f1150af553de0e",
+    "dir": "wake/lab09/prairie",
+    "commits": [
+      "243039fe06217b8d2c618521fdbd24191629346b",
+      "fc9bb3d8f0e4a154cefa3b979edab32c7ec0be40",
+      "8bacde3c249296308c5a0f5e8a1953c4a3fe5b3a"
+    ],
+    "head": "8bacde3c249296308c5a0f5e8a1953c4a3fe5b3a",
+    "commands": [
+      "score.py verify",
+      "audit.py"
+    ],
+    "files": {
+      "field.py": "c9f8ede85e325973bdcdb447f9c384505cb4257ff3cc262b7f4081d9beb68fc0",
+      "summary.json": "a984e376a784bf2ba3de8cfad8e23a80b9f50187aa78cf75e83b11f6578ef204",
+      "audit.py": "61f5c91f9255cc83df6ee8045c5ee8a9f4803b7dab986adfe75d4d3b5664fdf8",
+      "predictions.jsonl": "602258405716278758e29b8c6ac9c3ece8bef2908dc9bd671213c584704d6315",
+      "REPORT.md": "f14f4e5ec31c9c7700fb96d3388e0a5f8b23036c48e374116ce694320d32bae5",
+      "PLAN.md": "500cab5ff6c20dcf34512279a98ce5e078ef88e3cb2c7481f3520293f1c2bbdc",
+      "START.md": "6d2c87861f2282ca64d5961440c694d0226cbacb56cb39b1a8959b9813956ba1",
+      "holdout.jsonl": "49fa4db881091db9c350b8f65b342b8daf7eb85fa9e824de2812ddfd68a07426",
+      "score.py": "fe207fa4ddf224bbe02dc07b7281a1c73b97b2a723ccaf888f8e9e791bce429b"
+    }
+  },
+  "10": {
+    "base": "0809e4efb936914a78c8e22d23b18e60e1fd6365",
+    "dir": "wake/lab10/prairie",
+    "commits": [
+      "907a2b2488bd4a114d52658b3e53ed68ddd5cb27",
+      "3c2fd980a02611ad6e204073d3f84773be8b26c7",
+      "f0cef53a5b952605b772ca9542acbbd30c381ce3"
+    ],
+    "head": "f0cef53a5b952605b772ca9542acbbd30c381ce3",
+    "commands": [
+      "run.py A",
+      "hold.py",
+      "check.py"
+    ],
+    "files": {
+      "hold.py": "7327ffd637f71a7f0bd000b479759fb58843d8b1b6f6c67475d4a4327f2c580c",
+      "run.py": "f0eaa22b3b060d6de0fb2b2824cd6f862f3c80c77d88b8354a5c7f01b0daf742",
+      "check.py": "1746ecba2006ff12182b11f1f503591a8d890c8070ed2d3a9fd0b6f61ca65c9e",
+      "REPORT.md": "ca520cbe29dcf276d5a27db0eacff4d1364564c2e754e35417b01dd42daf3ba5",
+      "hold.csv": "140fd0e004515c3de90fd5375a234cfe3c7bc40030d06f4360563ce55d88c2d5",
+      "PLAN.md": "b7324ed18ed8064cae2f6712fcf67c9f07db4babc1e3c98d3849e23c975d3050",
+      "START.md": "96cb918b5f1b330245c2154ca22a491ff2208fa7b6cea202d489fb71cf206cfc",
+      "steps.csv": "99928c0bf29581299b02aff5465e30d3be82f18f00e4b1619e4dbe945c89d561",
+      "freeze.json": "42746b82bb5f4f867ce16db48009e9ac8714c5c680110f52d9b1a0d680420eb4"
+    }
+  },
+  "11": {
+    "base": "cf1a0b96438f669edb26d1dd8206493464a945d4",
+    "dir": "wake/lab11/prairie",
+    "commits": [
+      "91f38f994107362ec1ed3420d59acc6bf5120616",
+      "8aec07e3f72607f12816e3720c4756c398394b0e",
+      "a3a2ddbf8e35113fc26f909ffe25cbe5b1032638"
+    ],
+    "head": "a3a2ddbf8e35113fc26f909ffe25cbe5b1032638",
+    "commands": [
+      "run.py",
+      "audit.py"
+    ],
+    "files": {
+      "run.py": "1b4d3ab93ce031a3be6411c4eb09dfa310653391d029de95d7d4c256b3a66cad",
+      "test.jsonl": "0330878276cae7ea628eb54f0e8888eac7f893501f2ad75b7b12649e11881b07",
+      "audit.py": "7cadbf62f0b0265659e555228949fab11acd0eb232682280b10e6b1264249212",
+      "REPORT.md": "aa8317b3f23d20b4295190afa02d532f8763c06fd477c434213976fb77597539",
+      "pilot.sha256.txt": "f2772aaaf73d10ce5756b875c069cdb8eb3028257a13949c27ce95720b6e46a1",
+      "test.json": "2d6cb507f116265e28c4ed9561c4cd240b4f91484aa946d9fb9876e1148d971c",
+      "pilot.jsonl": "1735fb60d9ba4d6110f52e95f9c71231564d85cbfc4b804c82a65a9f9c0b7518",
+      "pilot.json": "b7c341406c23cfdfb78fbbe42822c18e303030419e3c52665452011a8691b784",
+      "PLAN.md": "bdac556d705a50638fbc1ccbe3b722f3f524eedaa0d3b04952a689d4a8531075",
+      "START.md": "85900c0f9d7a7abf9518980e3e3de8d63a8683717bd2f98ac0fceb848efea490"
+    }
+  },
+  "E1": {
+    "base": "e12721b4475a1b06af6f31e00dbec2be0b8b388c",
+    "dir": "wake/application/prairie",
+    "commits": [
+      "a7fcdbe38d5d0087be704f4a9c327b4e94e0dcb6",
+      "3b95802588d13168e1a1ea5fbe636155badf4353"
+    ],
+    "head": "3b95802588d13168e1a1ea5fbe636155badf4353",
+    "commands": [
+      "audit.py"
+    ],
+    "files": {
+      "audit.py": "ae4dd76d4e7ba76f4ad32c901136144895cba0983b7111f35f0ed1acf8e94a25",
+      "REPORT.md": "a209c54a62934d699e12c0679d54ae0f5ae218f1b3c270e6900f54e62e0fa92a",
+      "bench.py": "94c497be5b943e520e47b6753ff925301d622ac12012eff438ec9b3398c6dfa9",
+      "discovery.jsonl": "6d3e8dc1ae864364a6b6b78bb8a1571aa8d3f529d91eab1c7e7c66198e40afc2",
+      "PLAN.md": "09ec42af50efebe095b0d568e230a9a6942ac01baed71f1e6d378ecbf3f8fe6e",
+      "START.md": "859942b60b3e00c509a3fb2d1f7fde92f4ff6569c83e9693eb68e12b2ee3a28f",
+      "holdout.jsonl": "f52d2e28711ee669ba7f1f62c140c0aad10d5a8cdacdeffd2ff3048150c149b5"
+    }
+  },
+  "E2": {
+    "base": "240e951f2bb5f655557bd088d88dffead0413197",
+    "dir": "wake/shadow/prairie",
+    "commits": [
+      "7153313752227dfea0b8e921f08acdfcfa4b2f68",
+      "b2731d77013887f755fd847269d8095cc6ee4b6e"
+    ],
+    "head": "b2731d77013887f755fd847269d8095cc6ee4b6e",
+    "commands": [
+      "channels.py short",
+      "channels.py long"
+    ],
+    "files": {
+      "long.jsonl": "119434906499caca77a8b426e5023a06519b4d45a7c8a49bcf094e14cadc0f35",
+      "check.py": "6a7f335dbc2f96a3797a82c462e840d226167013d34351955d9435376a2a15f6",
+      "REPORT.md": "305ea87f222af1d49abc6ddeffbc3e32fb1d06b6c2430be1a57c63e7c0b32c7c",
+      "PLAN.md": "a321e79bf6cefcd24e8324b98720679a4a5e9ddc3505de2fdfd66ee33ac80b6c",
+      "channels.py": "ea159dfecec2551d2194605adca70e41f3fa90d3c6682afa24c5f08a7bb5439a",
+      "START.md": "d726cc4b9541af94706192092ff3564f7d6921a08df20ceec82fd512a757c0d5",
+      "short.jsonl": "d134e95fadf7e9a291d7cb4c39d1c150580c5d53eb81604d63dcb455dc620295"
+    }
+  },
+  "E3": {
+    "base": "ab643ff0f2496d56dcba3bc8a324434ad9abc16b",
+    "dir": "wake/transfer/prairie",
+    "commits": [
+      "c85bdafa9d99f5299f275ac38bc26c2e1ade8c05",
+      "03035857cadd8aadc2ad7c01dd2e11f3528290b5"
+    ],
+    "head": "03035857cadd8aadc2ad7c01dd2e11f3528290b5",
+    "commands": [
+      "flow.py pilot series fork",
+      "check.py"
+    ],
+    "files": {
+      "check.py": "3e56d77215d0aa714240d1dac91107d8bd2033c37e805a307970f63be53fe4ce",
+      "REPORT.md": "4dc37a559faaece41bbe13b4c09831aa583943b397d7775f40c41b96dcfbf817",
+      "flow.py": "6df4040e7531b86c214a6f2e24c8d5132415c04ab3847d57883b067dda6d4cb6",
+      "series.jsonl": "39d9b3783cf500e742bf9733e04d47708b8c54cf835f20b281a16902cf2f79c2",
+      "pilot.jsonl": "87c346aa364d3ecb5c2a0e19c7fbc6443945cccf7eb081fe1e95bfa960b1374c",
+      "fork.jsonl": "e17ea278ef5400fad93f2ba3a8ec9612adde02af32dd3823f774baeabf107988",
+      "PLAN.md": "a3198d85bcc74c0724797b1bb86923e1d3de504b512c4c28f0c0edd876a50207",
+      "START.md": "8419d8149cddb54562843b52b43b009cdabd29c91af99c0fd09eb76b4b821a44"
+    }
+  }
+}
