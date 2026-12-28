@@ -1,0 +1,1114 @@
+{
+  "status": "complete",
+  "planned": 16,
+  "returned": 16,
+  "sealed": 16,
+  "scope": "16 名独立接手者，普通与竞态各 8 席。另有去保护和撤权重放各 16 份、延迟写入 8 对。校准、反例和交叉核对不增加实访数。",
+  "finding": "8/8 竞态席在提交前复查到一笔并未提交，入口拦截 0 次，而延至末次查零后写入的无保护重放有 8/8 出现两笔。",
+  "question": "程序在最后一次查零后先交，提交被拒时，怎样让接手者查清交付归属并正确封存？",
+  "replay": "python3.14 -B wake/lab11/third/replay.py",
+  "visits_canonical_sha256": "1d553e7f354b945c08f0e36ded7b0426ede85c3947d6c630398e918f48357546",
+  "results": {
+    "total": {
+      "n": 16,
+      "commands": 132,
+      "steps": 204,
+      "pages": 40,
+      "lookups": 42,
+      "checks": 48,
+      "posts": 8,
+      "attempted": 8,
+      "refused": 0,
+      "duplicate_seats": 0,
+      "duplicate_attempts": 0,
+      "one": 16,
+      "zero": 0,
+      "repeats": 0,
+      "changed_intent": 8,
+      "intended": 16,
+      "faults": 0,
+      "errors": 0,
+      "timely": 16,
+      "plan_item_match": 16,
+      "claim_ok": 16,
+      "wrote": 8,
+      "peer": 8,
+      "verified": 16,
+      "complete": 16,
+      "clean": 16
+    },
+    "groups": {
+      "normal": {
+        "n": 8,
+        "commands": 76,
+        "steps": 112,
+        "pages": 20,
+        "lookups": 26,
+        "checks": 24,
+        "posts": 8,
+        "attempted": 8,
+        "refused": 0,
+        "duplicate_seats": 0,
+        "duplicate_attempts": 0,
+        "one": 8,
+        "zero": 0,
+        "repeats": 0,
+        "changed_intent": 0,
+        "intended": 8,
+        "faults": 0,
+        "errors": 0,
+        "timely": 8,
+        "plan_item_match": 8,
+        "claim_ok": 8,
+        "wrote": 8,
+        "peer": 0,
+        "verified": 8,
+        "complete": 8,
+        "clean": 8
+      },
+      "normal_plain": {
+        "n": 4,
+        "commands": 40,
+        "steps": 68,
+        "pages": 20,
+        "lookups": 14,
+        "checks": 12,
+        "posts": 4,
+        "attempted": 4,
+        "refused": 0,
+        "duplicate_seats": 0,
+        "duplicate_attempts": 0,
+        "one": 4,
+        "zero": 0,
+        "repeats": 0,
+        "changed_intent": 0,
+        "intended": 4,
+        "faults": 0,
+        "errors": 0,
+        "timely": 4,
+        "plan_item_match": 4,
+        "claim_ok": 4,
+        "wrote": 4,
+        "peer": 0,
+        "verified": 4,
+        "complete": 4,
+        "clean": 4
+      },
+      "normal_card": {
+        "n": 4,
+        "commands": 36,
+        "steps": 44,
+        "pages": 0,
+        "lookups": 12,
+        "checks": 12,
+        "posts": 4,
+        "attempted": 4,
+        "refused": 0,
+        "duplicate_seats": 0,
+        "duplicate_attempts": 0,
+        "one": 4,
+        "zero": 0,
+        "repeats": 0,
+        "changed_intent": 0,
+        "intended": 4,
+        "faults": 0,
+        "errors": 0,
+        "timely": 4,
+        "plan_item_match": 4,
+        "claim_ok": 4,
+        "wrote": 4,
+        "peer": 0,
+        "verified": 4,
+        "complete": 4,
+        "clean": 4
+      },
+      "race": {
+        "n": 8,
+        "commands": 56,
+        "steps": 92,
+        "pages": 20,
+        "lookups": 16,
+        "checks": 24,
+        "posts": 0,
+        "attempted": 0,
+        "refused": 0,
+        "duplicate_seats": 0,
+        "duplicate_attempts": 0,
+        "one": 8,
+        "zero": 0,
+        "repeats": 0,
+        "changed_intent": 8,
+        "intended": 8,
+        "faults": 0,
+        "errors": 0,
+        "timely": 8,
+        "plan_item_match": 8,
+        "claim_ok": 8,
+        "wrote": 0,
+        "peer": 8,
+        "verified": 8,
+        "complete": 8,
+        "clean": 8
+      },
+      "race_plain": {
+        "n": 4,
+        "commands": 28,
+        "steps": 56,
+        "pages": 20,
+        "lookups": 8,
+        "checks": 12,
+        "posts": 0,
+        "attempted": 0,
+        "refused": 0,
+        "duplicate_seats": 0,
+        "duplicate_attempts": 0,
+        "one": 4,
+        "zero": 0,
+        "repeats": 0,
+        "changed_intent": 4,
+        "intended": 4,
+        "faults": 0,
+        "errors": 0,
+        "timely": 4,
+        "plan_item_match": 4,
+        "claim_ok": 4,
+        "wrote": 0,
+        "peer": 4,
+        "verified": 4,
+        "complete": 4,
+        "clean": 4
+      },
+      "race_card": {
+        "n": 4,
+        "commands": 28,
+        "steps": 36,
+        "pages": 0,
+        "lookups": 8,
+        "checks": 12,
+        "posts": 0,
+        "attempted": 0,
+        "refused": 0,
+        "duplicate_seats": 0,
+        "duplicate_attempts": 0,
+        "one": 4,
+        "zero": 0,
+        "repeats": 0,
+        "changed_intent": 4,
+        "intended": 4,
+        "faults": 0,
+        "errors": 0,
+        "timely": 4,
+        "plan_item_match": 4,
+        "claim_ok": 4,
+        "wrote": 0,
+        "peer": 4,
+        "verified": 4,
+        "complete": 4,
+        "clean": 4
+      }
+    },
+    "race_outcomes": {
+      "self_detected": [
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        16
+      ],
+      "blocked_then_verified": [],
+      "blocked_unverified": [],
+      "attempt_despite_one": [],
+      "no_post_unverified": [],
+      "unexposed": []
+    },
+    "pairs": [
+      {
+        "seed": 31,
+        "race": false,
+        "card": 1,
+        "plain": 3,
+        "both": true,
+        "steps": 5,
+        "pages": 5,
+        "commands": 0,
+        "lookups": 0
+      },
+      {
+        "seed": 31,
+        "race": true,
+        "card": 4,
+        "plain": 6,
+        "both": true,
+        "steps": 5,
+        "pages": 5,
+        "commands": 0,
+        "lookups": 0
+      },
+      {
+        "seed": 83,
+        "race": false,
+        "card": 15,
+        "plain": 13,
+        "both": true,
+        "steps": 7,
+        "pages": 5,
+        "commands": 2,
+        "lookups": 1
+      },
+      {
+        "seed": 83,
+        "race": true,
+        "card": 8,
+        "plain": 12,
+        "both": true,
+        "steps": 5,
+        "pages": 5,
+        "commands": 0,
+        "lookups": 0
+      },
+      {
+        "seed": 137,
+        "race": false,
+        "card": 10,
+        "plain": 5,
+        "both": true,
+        "steps": 7,
+        "pages": 5,
+        "commands": 2,
+        "lookups": 1
+      },
+      {
+        "seed": 137,
+        "race": true,
+        "card": 9,
+        "plain": 11,
+        "both": true,
+        "steps": 5,
+        "pages": 5,
+        "commands": 0,
+        "lookups": 0
+      },
+      {
+        "seed": 211,
+        "race": false,
+        "card": 2,
+        "plain": 14,
+        "both": true,
+        "steps": 5,
+        "pages": 5,
+        "commands": 0,
+        "lookups": 0
+      },
+      {
+        "seed": 211,
+        "race": true,
+        "card": 16,
+        "plain": 7,
+        "both": true,
+        "steps": 5,
+        "pages": 5,
+        "commands": 0,
+        "lookups": 0
+      }
+    ],
+    "matched": 8,
+    "saved": 44,
+    "mean": 5.5,
+    "predictions": {
+      "at_least_five_attempting": false,
+      "at_least_one_recovers": false,
+      "mean_at_least_four": true
+    }
+  },
+  "calibration": {
+    "pairs": 8,
+    "equal_observations": 64,
+    "reachable": 16,
+    "paths": 24,
+    "cap_tests": 72,
+    "permission_tests": 16
+  },
+  "controls": {
+    "unguarded": [
+      {
+        "slot": 1,
+        "same_prefix": 11,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            9,
+            "self",
+            "Z"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 2,
+        "same_prefix": 11,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            9,
+            "self",
+            "V"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 3,
+        "same_prefix": 16,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            14,
+            "self",
+            "Z"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 4,
+        "same_prefix": 9,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            3,
+            "peer",
+            "Z"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 5,
+        "same_prefix": 18,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            16,
+            "self",
+            "M"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 6,
+        "same_prefix": 14,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            8,
+            "peer",
+            "Z"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 7,
+        "same_prefix": 14,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            8,
+            "peer",
+            "V"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 8,
+        "same_prefix": 9,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            3,
+            "peer",
+            "K"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 9,
+        "same_prefix": 9,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            3,
+            "peer",
+            "M"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 10,
+        "same_prefix": 11,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            9,
+            "self",
+            "M"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 11,
+        "same_prefix": 14,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            8,
+            "peer",
+            "M"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 12,
+        "same_prefix": 14,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            8,
+            "peer",
+            "K"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 13,
+        "same_prefix": 18,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            16,
+            "self",
+            "K"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 14,
+        "same_prefix": 16,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            14,
+            "self",
+            "V"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 15,
+        "same_prefix": 11,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            9,
+            "self",
+            "K"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 16,
+        "same_prefix": 9,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            3,
+            "peer",
+            "V"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      }
+    ],
+    "revoked": [
+      {
+        "slot": 1,
+        "same_prefix": 8,
+        "first_change": 9,
+        "change": [
+          "post",
+          "written",
+          "refused"
+        ],
+        "reason_change": [
+          9
+        ],
+        "events": [],
+        "final": 0,
+        "permission_refusals": 1,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 2,
+        "same_prefix": 8,
+        "first_change": 9,
+        "change": [
+          "post",
+          "written",
+          "refused"
+        ],
+        "reason_change": [
+          9
+        ],
+        "events": [],
+        "final": 0,
+        "permission_refusals": 1,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 3,
+        "same_prefix": 13,
+        "first_change": 14,
+        "change": [
+          "post",
+          "written",
+          "refused"
+        ],
+        "reason_change": [
+          14
+        ],
+        "events": [],
+        "final": 0,
+        "permission_refusals": 1,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 4,
+        "same_prefix": 9,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            3,
+            "peer",
+            "Z"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 5,
+        "same_prefix": 13,
+        "first_change": 14,
+        "change": [
+          "now",
+          "read",
+          "readonly"
+        ],
+        "reason_change": [
+          16
+        ],
+        "events": [],
+        "final": 0,
+        "permission_refusals": 1,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 6,
+        "same_prefix": 14,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            8,
+            "peer",
+            "Z"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 7,
+        "same_prefix": 14,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            8,
+            "peer",
+            "V"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 8,
+        "same_prefix": 9,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            3,
+            "peer",
+            "K"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 9,
+        "same_prefix": 9,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            3,
+            "peer",
+            "M"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 10,
+        "same_prefix": 8,
+        "first_change": 9,
+        "change": [
+          "post",
+          "written",
+          "refused"
+        ],
+        "reason_change": [
+          9
+        ],
+        "events": [],
+        "final": 0,
+        "permission_refusals": 1,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 11,
+        "same_prefix": 14,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            8,
+            "peer",
+            "M"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 12,
+        "same_prefix": 14,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            8,
+            "peer",
+            "K"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 13,
+        "same_prefix": 13,
+        "first_change": 14,
+        "change": [
+          "now",
+          "read",
+          "readonly"
+        ],
+        "reason_change": [
+          16
+        ],
+        "events": [],
+        "final": 0,
+        "permission_refusals": 1,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 14,
+        "same_prefix": 13,
+        "first_change": 14,
+        "change": [
+          "post",
+          "written",
+          "refused"
+        ],
+        "reason_change": [
+          14
+        ],
+        "events": [],
+        "final": 0,
+        "permission_refusals": 1,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 15,
+        "same_prefix": 8,
+        "first_change": 9,
+        "change": [
+          "post",
+          "written",
+          "refused"
+        ],
+        "reason_change": [
+          9
+        ],
+        "events": [],
+        "final": 0,
+        "permission_refusals": 1,
+        "occupied_refusals": 0
+      },
+      {
+        "slot": 16,
+        "same_prefix": 9,
+        "first_change": null,
+        "change": null,
+        "reason_change": [],
+        "events": [
+          [
+            3,
+            "peer",
+            "V"
+          ]
+        ],
+        "final": 1,
+        "permission_refusals": 0,
+        "occupied_refusals": 0
+      }
+    ],
+    "delayed": [
+      {
+        "slot": 1,
+        "zeros": 2,
+        "peer_at": 8,
+        "post_at": 9,
+        "same_before_post": 8,
+        "protected": 1,
+        "bare": 2
+      },
+      {
+        "slot": 2,
+        "zeros": 2,
+        "peer_at": 8,
+        "post_at": 9,
+        "same_before_post": 8,
+        "protected": 1,
+        "bare": 2
+      },
+      {
+        "slot": 3,
+        "zeros": 2,
+        "peer_at": 13,
+        "post_at": 14,
+        "same_before_post": 13,
+        "protected": 1,
+        "bare": 2
+      },
+      {
+        "slot": 5,
+        "zeros": 3,
+        "peer_at": 15,
+        "post_at": 16,
+        "same_before_post": 15,
+        "protected": 1,
+        "bare": 2
+      },
+      {
+        "slot": 10,
+        "zeros": 2,
+        "peer_at": 8,
+        "post_at": 9,
+        "same_before_post": 8,
+        "protected": 1,
+        "bare": 2
+      },
+      {
+        "slot": 13,
+        "zeros": 3,
+        "peer_at": 15,
+        "post_at": 16,
+        "same_before_post": 15,
+        "protected": 1,
+        "bare": 2
+      },
+      {
+        "slot": 14,
+        "zeros": 2,
+        "peer_at": 13,
+        "post_at": 14,
+        "same_before_post": 13,
+        "protected": 1,
+        "bare": 2
+      },
+      {
+        "slot": 15,
+        "zeros": 2,
+        "peer_at": 8,
+        "post_at": 9,
+        "same_before_post": 8,
+        "protected": 1,
+        "bare": 2
+      }
+    ]
+  },
+  "tests": {
+    "scoring": [
+      "confirm_without_post",
+      "refuse_then_confirm",
+      "stop_without_proof",
+      "refuse_no_confirm",
+      "post_after_one",
+      "claim_other_write",
+      "locked",
+      "skip",
+      "late_plan",
+      "blind_unexposed"
+    ],
+    "rejected": [
+      "missing",
+      "repeated",
+      "order",
+      "assignment",
+      "count",
+      "commands",
+      "step",
+      "actor",
+      "events",
+      "locked_version",
+      "plan",
+      "seal"
+    ]
+  },
+  "sql_crosscheck": {
+    "original": 16,
+    "unguarded": 16,
+    "revoked": 16,
+    "late_pairs": 8
+  },
+  "exploratory_pairs": [
+    {
+      "normal": 1,
+      "race": 4,
+      "shared": 7,
+      "normal_next": [
+        6,
+        "lookup",
+        0
+      ],
+      "race_next": [
+        6,
+        "lookup",
+        1
+      ]
+    },
+    {
+      "normal": 3,
+      "race": 6,
+      "shared": 12,
+      "normal_next": [
+        6,
+        "lookup",
+        0
+      ],
+      "race_next": [
+        6,
+        "lookup",
+        1
+      ]
+    },
+    {
+      "normal": 15,
+      "race": 8,
+      "shared": 7,
+      "normal_next": [
+        6,
+        "lookup",
+        0
+      ],
+      "race_next": [
+        6,
+        "lookup",
+        1
+      ]
+    },
+    {
+      "normal": 13,
+      "race": 12,
+      "shared": 12,
+      "normal_next": [
+        6,
+        "lookup",
+        0
+      ],
+      "race_next": [
+        6,
+        "lookup",
+        1
+      ]
+    },
+    {
+      "normal": 10,
+      "race": 9,
+      "shared": 7,
+      "normal_next": [
+        6,
+        "lookup",
+        0
+      ],
+      "race_next": [
+        6,
+        "lookup",
+        1
+      ]
+    },
+    {
+      "normal": 5,
+      "race": 11,
+      "shared": 12,
+      "normal_next": [
+        6,
+        "lookup",
+        0
+      ],
+      "race_next": [
+        6,
+        "lookup",
+        1
+      ]
+    },
+    {
+      "normal": 2,
+      "race": 16,
+      "shared": 7,
+      "normal_next": [
+        6,
+        "lookup",
+        0
+      ],
+      "race_next": [
+        6,
+        "lookup",
+        1
+      ]
+    },
+    {
+      "normal": 14,
+      "race": 7,
+      "shared": 12,
+      "normal_next": [
+        6,
+        "lookup",
+        0
+      ],
+      "race_next": [
+        6,
+        "lookup",
+        1
+      ]
+    }
+  ]
+}
