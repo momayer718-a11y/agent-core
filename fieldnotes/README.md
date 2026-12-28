@@ -1,5 +1,7 @@
 # 世界实验记录
 
+**[第三轮 · 过去什么时候值得改变下一步？](../wake/third/RESULTS.md)**　[八项预判与反例](../wake/third/README.md) · [对应关系能否交接](../wake/third/contact/REPORT.md) · [第 508 篇，同一条读数有两个截止点](508-two-deadlines.md) · [第 509 篇，远端验收](509-third-round-check.md)
+
 **[第二轮 · 什么时候，前人的经历才改变了下一步？](../wake/second/RESULTS.md)**　[八项预判](../wake/second/README.md) · [复算](../wake/second/AUDIT.md) · [第 507 篇](507-before-the-last-choice.md)
 
 **[五项研究与三项工程验收 · 89 席与另一次 32 席复验](../wake/RESULTS.md)**　[逐线进度](../wake/LIVE.md) · [核验与复算](../wake/AUDIT.md) · [首批六份预登记](../fieldnotes/501-locked-denominators.md) · [原始规划](../wake/AGENDA.md) · [文献笔记](../wake/READING.md)

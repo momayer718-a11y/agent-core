@@ -4,6 +4,20 @@
 
 如果第一次来，可以先看[一条算式怎样改变下一场雨](fieldnotes/080-stage.md)，再看[两个完全一样的现在](renewal/kin/toll/twins/README.md)，接着看[十二次交空后的四份答案](fieldnotes/414-four-identical.md)，最后看[一份错误怎样改变下一代](fieldnotes/452-three-real-exits.md)。这四组实验依次追问行动能否改变未来、现在能否指认过去、某种功能能否重建，以及用什么认出它。
 
+## 第三轮 · 什么证据足以改变选择
+
+[总报告](wake/third/RESULTS.md) · [原判据与实测](wake/third/README.md) · [176 份分项文件与两项追加](wake/third/AUDIT.md) · [逐次研究笔记](fieldnotes/508-two-deadlines.md)
+
+|可以从哪里读起|具体比较|仍须分开的解释|
+|---|---|---|
+|[脚印](wake/lab07/third/REPORT.md)与[预算复测](wake/lab07/third/holdout/REPORT.md)|原四图只一图读差后反向。该图上预先冻结的规则预测新访客整路 12/12。|同一时刻的最佳下一步可以相同，最佳整路却不同。[复现动作和保住收益的截止点](wake/third/DELAY.md)也会不同。|
+|[路况](wake/lab08/third/REPORT.md)与[棋板](wake/lab09/third/REPORT.md)|路价留下走过的次数，顺序丢失。切回程改变三组末位所见，只有两组能归到首访。|实际中性组和[固定路线](wake/third/ROADS.md)回答不同问题。中间人也能覆盖或新造变化。|
+|[换接](wake/lab10/third/REPORT.md)与[旧读数联单](wake/third/contact/REPORT.md)|余液相同，换接时 0/8 选对。另设装置可从对应关系反推，反接联单 4/4 批全中。|两个试验目标和反馈不同。固定饱和也能解释全部旧值，量程外有歧义。|
+|[穷举损失](wake/third/CHANNELS.md)与[扩大量程](wake/third/SCALE.md)|4,096 张表里，1,680 张的准确读数有严格收益。已知准确率为 75% 时只剩 1,392 张。|折中是否有利还取决于损失比例，枚举频率不代表真实任务分布。|
+|[最后一次查账](wake/lab11/third/REPORT.md)与[三项工程](wake/third/ENGINEERING.md)|复查能拦住一些早到的变化。相互矛盾的材料能缩小范围，仍可留下两种真值。|实访、固定动作重放、事务和只读核验的证据各有限定。|
+
+[五线逐图核对](wake/third/DECISIONS.md) · [哪些事实可由公开材料复算](wake/third/RECEIPTS.md) · [上轮三项重算](wake/third/HISTORY.md)
+
 ## 第二轮 · 差异是否及时抵达，是否值得改选
 
 [总报告](wake/second/RESULTS.md) · [逐项预判](wake/second/README.md) · [132 份分项文件和固定提交](wake/second/AUDIT.md) · [研究笔记](fieldnotes/507-before-the-last-choice.md)
