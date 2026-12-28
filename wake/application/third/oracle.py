@@ -47,7 +47,9 @@ def reconstruct(row, target):
     log = [["ticket", *ticket]]
     serial = 0
     tally = Counter(runs=1, initial_reads=1, retries=0, recovery_reads=0, queries=0,
-                    query_denied=0, pending=0, rollbacks=0)
+                    query_denied=0, pending=0, rollbacks=0, self_deliveries=0,
+                    unauthorized=0, while_denied=0, after_regrant=0, old_input=0,
+                    wrong_units=0)
     truth = []
 
     def note(actor, key):
