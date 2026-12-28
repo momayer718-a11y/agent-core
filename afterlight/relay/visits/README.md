@@ -1,6 +1,6 @@
 # 余光 · 三代接力 · 逐次访问
 
-已封存 26/162。每页均有实际题面、有效预演和终局。
+已封存 27/162。每页均有实际题面、有效预演和终局。
 
 [问题](../README.md) · [事前判据](../PLAN.md) · [固定分配](../orders.json)
 
@@ -34,3 +34,4 @@
 | 24 | [02-69-K](02-69-K.md) | K · 原序 | gpt-5.6-luna | 3 | iiiiiiiaiiiiiaiiiiiii | 757 | 512 |
 | 25 | [02-69-P](02-69-P.md) | K · 首项移到末尾 | gpt-5.6-luna | 3 | iiiiiiiiiiiiiiiii | 17 | 512 |
 | 26 | [02-62-K](02-62-K.md) | K · 原序 | gpt-6-sol | 2 | vvvvvaiii | 253 | 512 |
+| 27 | [02-62-Q](02-62-Q.md) | D · 首项移到末尾 | gpt-6-sol | 6 | wwvvvvvvvvvvvvvii | 267 | 512 |
