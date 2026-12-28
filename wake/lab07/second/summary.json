@@ -1,0 +1,545 @@
+{
+  "status": "complete",
+  "planned": 20,
+  "returned": 20,
+  "sealed": 20,
+  "scope": "实访四个起源，各五席。主程序 48 格各 256 对，复用种子。另穷举 960 个方向与几何时机组合。",
+  "finding": "四图保留对镜像有 2/4 对决定分叉，其中 2/4 对仅一方先收，换侧 0/4。",
+  "question": "在同一峰距内独立改变身体朝向和旧痕末端，并给第三代加入净地重写对照，还会只改变采收时点吗？",
+  "replay": "python3.14 -B wake/lab07/second/replay.py",
+  "observed": {
+    "counts": {
+      "events": 295,
+      "moves": 235,
+      "rejected": 0,
+      "local_positive": 20,
+      "same_side_as_first": 20,
+      "best": 16,
+      "KM_early": 0,
+      "KM_switch": 0,
+      "KM_stop": 2,
+      "KM_changed": 2,
+      "KB_early": 0,
+      "KB_switch": 0,
+      "KB_stop": 1,
+      "KB_changed": 1
+    },
+    "contrasts": [
+      {
+        "s": 101,
+        "pair": "KM",
+        "signal": 1,
+        "action": null,
+        "stop": false,
+        "early": false,
+        "switch": false,
+        "delta": 7,
+        "aligned": 0,
+        "K": {
+          "signal": 1,
+          "own_minus_swap": 7
+        },
+        "M": {
+          "signal": 1,
+          "own_minus_swap": -7
+        }
+      },
+      {
+        "s": 101,
+        "pair": "KB",
+        "signal": 0,
+        "action": null,
+        "stop": false,
+        "early": false,
+        "switch": false,
+        "delta": 7,
+        "aligned": 0,
+        "K": {
+          "signal": 0,
+          "own_minus_swap": 7
+        },
+        "B": {
+          "signal": 0,
+          "own_minus_swap": -7
+        }
+      },
+      {
+        "s": 102,
+        "pair": "KM",
+        "signal": 1,
+        "action": 12,
+        "stop": true,
+        "early": false,
+        "switch": false,
+        "delta": -5,
+        "aligned": 0,
+        "K": {
+          "signal": 1,
+          "own_minus_swap": -7
+        },
+        "M": {
+          "signal": 1,
+          "own_minus_swap": 3
+        }
+      },
+      {
+        "s": 102,
+        "pair": "KB",
+        "signal": 0,
+        "action": 12,
+        "stop": true,
+        "early": false,
+        "switch": false,
+        "delta": -2,
+        "aligned": 0,
+        "K": {
+          "signal": 0,
+          "own_minus_swap": 0
+        },
+        "B": {
+          "signal": 0,
+          "own_minus_swap": 0
+        }
+      },
+      {
+        "s": 103,
+        "pair": "KM",
+        "signal": 1,
+        "action": null,
+        "stop": false,
+        "early": false,
+        "switch": false,
+        "delta": 7,
+        "aligned": 0,
+        "K": {
+          "signal": 1,
+          "own_minus_swap": 7
+        },
+        "M": {
+          "signal": 1,
+          "own_minus_swap": -7
+        }
+      },
+      {
+        "s": 103,
+        "pair": "KB",
+        "signal": 0,
+        "action": null,
+        "stop": false,
+        "early": false,
+        "switch": false,
+        "delta": 7,
+        "aligned": 0,
+        "K": {
+          "signal": 0,
+          "own_minus_swap": 7
+        },
+        "B": {
+          "signal": 0,
+          "own_minus_swap": -7
+        }
+      },
+      {
+        "s": 104,
+        "pair": "KM",
+        "signal": 1,
+        "action": 12,
+        "stop": true,
+        "early": false,
+        "switch": false,
+        "delta": -5,
+        "aligned": 0,
+        "K": {
+          "signal": 1,
+          "own_minus_swap": -7
+        },
+        "M": {
+          "signal": 1,
+          "own_minus_swap": 4
+        }
+      },
+      {
+        "s": 104,
+        "pair": "KB",
+        "signal": 0,
+        "action": null,
+        "stop": false,
+        "early": false,
+        "switch": false,
+        "delta": 0,
+        "aligned": 0,
+        "K": {
+          "signal": 0,
+          "own_minus_swap": 0
+        },
+        "B": {
+          "signal": 0,
+          "own_minus_swap": 0
+        }
+      }
+    ],
+    "third": [
+      {
+        "s": 101,
+        "x": 4,
+        "gain": 7,
+        "along_O": 1,
+        "along_K": 1,
+        "same_side_O": true,
+        "same_side_K": true,
+        "same_side_B": true,
+        "same_path_K": true,
+        "same_grid_OK": true
+      },
+      {
+        "s": 102,
+        "x": -6,
+        "gain": 3,
+        "along_O": -1,
+        "along_K": 1,
+        "same_side_O": false,
+        "same_side_K": true,
+        "same_side_B": true,
+        "same_path_K": false,
+        "same_grid_OK": false
+      },
+      {
+        "s": 103,
+        "x": -6,
+        "gain": 7,
+        "along_O": 1,
+        "along_K": 1,
+        "same_side_O": true,
+        "same_side_K": true,
+        "same_side_B": true,
+        "same_path_K": true,
+        "same_grid_OK": false
+      },
+      {
+        "s": 104,
+        "x": 8,
+        "gain": 4,
+        "along_O": -1,
+        "along_K": 1,
+        "same_side_O": false,
+        "same_side_K": true,
+        "same_side_B": true,
+        "same_path_K": false,
+        "same_grid_OK": false
+      }
+    ]
+  },
+  "program": {
+    "rows": 12288,
+    "cells": 48,
+    "groups": {
+      "blind_natural": {
+        "rows": 2048,
+        "KM_changed": 0,
+        "KM_switch": 0,
+        "KB_changed": 0,
+        "KB_switch": 0,
+        "TC_changed": 0,
+        "TC_switch": 0,
+        "TX_changed": 0,
+        "TX_switch": 0,
+        "TE_changed": 0,
+        "TE_switch": 0
+      },
+      "blind_five": {
+        "rows": 2048,
+        "KM_changed": 0,
+        "KM_switch": 0,
+        "KB_changed": 0,
+        "KB_switch": 0,
+        "TC_changed": 0,
+        "TC_switch": 0,
+        "TX_changed": 0,
+        "TX_switch": 0,
+        "TE_changed": 0,
+        "TE_switch": 0
+      },
+      "blind_peak": {
+        "rows": 2048,
+        "KM_changed": 0,
+        "KM_switch": 0,
+        "KB_changed": 0,
+        "KB_switch": 0,
+        "TC_changed": 0,
+        "TC_switch": 0,
+        "TX_changed": 0,
+        "TX_switch": 0,
+        "TE_changed": 0,
+        "TE_switch": 0
+      },
+      "slope_natural": {
+        "rows": 2048,
+        "KM_changed": 0,
+        "KM_switch": 0,
+        "KB_changed": 0,
+        "KB_switch": 0,
+        "TC_changed": 0,
+        "TC_switch": 0,
+        "TX_changed": 0,
+        "TX_switch": 0,
+        "TE_changed": 0,
+        "TE_switch": 0
+      },
+      "slope_five": {
+        "rows": 2048,
+        "KM_changed": 1024,
+        "KM_switch": 0,
+        "KB_changed": 528,
+        "KB_switch": 0,
+        "TC_changed": 252,
+        "TC_switch": 0,
+        "TX_changed": 368,
+        "TX_switch": 0,
+        "TE_changed": 252,
+        "TE_switch": 0
+      },
+      "slope_peak": {
+        "rows": 2048,
+        "KM_changed": 0,
+        "KM_switch": 0,
+        "KB_changed": 0,
+        "KB_switch": 0,
+        "TC_changed": 0,
+        "TC_switch": 0,
+        "TX_changed": 0,
+        "TX_switch": 0,
+        "TE_changed": 0,
+        "TE_switch": 0
+      }
+    },
+    "legacy": {
+      "n": 256,
+      "KM": 85,
+      "KB": 44,
+      "TC": 24,
+      "TX_matched": 30,
+      "TX": 72,
+      "X_changed": 64
+    },
+    "delay_pairs": 6144,
+    "delay_changes": 0,
+    "supplementary": {
+      "full": {
+        "n": 160,
+        "KB": 40,
+        "KB_off_time": 0,
+        "KB_at_or_beyond": 0,
+        "KB_changed_yield": 32,
+        "TC": 18,
+        "TC_off_time": 6,
+        "TC_at_or_beyond": 0,
+        "TC_changed_yield": 10
+      },
+      "K0": {
+        "n": 160,
+        "KB": 56,
+        "KB_off_time": 16,
+        "KB_at_or_beyond": 16,
+        "KB_changed_yield": 36,
+        "TC": 18,
+        "TC_off_time": 6,
+        "TC_at_or_beyond": 0,
+        "TC_changed_yield": 10
+      },
+      "K1": {
+        "n": 160,
+        "KB": 36,
+        "KB_off_time": 28,
+        "KB_at_or_beyond": 8,
+        "KB_changed_yield": 20,
+        "TC": 6,
+        "TC_off_time": 2,
+        "TC_at_or_beyond": 0,
+        "TC_changed_yield": 4
+      },
+      "T0": {
+        "n": 160,
+        "KB": 40,
+        "KB_off_time": 0,
+        "KB_at_or_beyond": 0,
+        "KB_changed_yield": 32,
+        "TC": 18,
+        "TC_off_time": 6,
+        "TC_at_or_beyond": 0,
+        "TC_changed_yield": 10
+      },
+      "T1": {
+        "n": 160,
+        "KB": 40,
+        "KB_off_time": 0,
+        "KB_at_or_beyond": 0,
+        "KB_changed_yield": 32,
+        "TC": 12,
+        "TC_off_time": 12,
+        "TC_at_or_beyond": 0,
+        "TC_changed_yield": 8
+      },
+      "T2": {
+        "n": 160,
+        "KB": 40,
+        "KB_off_time": 0,
+        "KB_at_or_beyond": 0,
+        "KB_changed_yield": 32,
+        "TC": 12,
+        "TC_off_time": 12,
+        "TC_at_or_beyond": 0,
+        "TC_changed_yield": 8
+      }
+    },
+    "mechanism": {
+      "totals": {
+        "KB_trigger": 252,
+        "TC_trigger": 84,
+        "TC_switch": 0,
+        "full_action_6": 12,
+        "full_lower": 10,
+        "full_same": 8,
+        "full_higher": 0,
+        "full_action_7": 4,
+        "full_action_8": 2
+      },
+      "examples": {
+        "6_3_full": {
+          "signal": 1,
+          "action": 6,
+          "T": [
+            32,
+            25
+          ],
+          "C": [
+            26,
+            31
+          ],
+          "end": [
+            4,
+            6
+          ],
+          "matrix": [
+            [
+              32,
+              36
+            ],
+            [
+              32,
+              36
+            ]
+          ]
+        },
+        "6_5_full": {
+          "signal": 3,
+          "action": 7,
+          "T": [
+            34,
+            33
+          ],
+          "C": [
+            31,
+            36
+          ],
+          "end": [
+            6,
+            6
+          ],
+          "matrix": [
+            [
+              36,
+              36
+            ],
+            [
+              36,
+              36
+            ]
+          ]
+        },
+        "7_4_T2": {
+          "signal": 6,
+          "action": 11,
+          "T": [
+            28,
+            28
+          ],
+          "C": [
+            36,
+            34
+          ],
+          "end": [
+            4,
+            8
+          ],
+          "matrix": [
+            [
+              30,
+              27
+            ],
+            [
+              27,
+              34
+            ]
+          ]
+        },
+        "7_6_full": {
+          "signal": 4,
+          "action": 8,
+          "T": [
+            34,
+            33
+          ],
+          "C": [
+            31,
+            36
+          ],
+          "end": [
+            8,
+            8
+          ],
+          "matrix": [
+            [
+              25,
+              28
+            ],
+            [
+              31,
+              34
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "rejected_mutations": [
+    "unsealed",
+    "over_budget",
+    "invalid_move",
+    "move_after_seal",
+    "wrong_reading",
+    "origin_instead_of_middle",
+    "wrong_body",
+    "wrong_harvest",
+    "false_return",
+    "duplicate",
+    "wrong_path",
+    "wrong_type"
+  ],
+  "sha256": {
+    "boundary.jsonl": "ed6766ed033190c1bb8179fc0939f4284d7f37790bf3c66535458d28dbcad6cf",
+    "boundary.py": "4a423965b444e2c1041a06d9b2ebac2ab6a87c57766c6170d276f929cb6bd78a",
+    "controls.json": "706a5ceba3bf30d7972142a35000b186db36d05b472ab4e264f7e8380dc525b3",
+    "field.py": "dc2c9487eeacce2db96b17e5a4072f5920595030622e9b615ca883dd8e54fa66",
+    "mechanism.py": "0cac87eaa790e138a180b5b071d227d7b7a5ff39db26d25562ea018ab43b04d4",
+    "program.py": "8bc725ea1c2e5f9a4ed73360fb020259738743f6123caa23b129a0633b14678d",
+    "replay.py": "4d5681d2eb30176314327c09abbb655deb1badf34fba868724d9a7eb4c24e34c",
+    "routes.jsonl": "fe239d2ba4f35d43ee398a2c11783a56bf6b255768fafbcbad4716402f33e47c",
+    "seats01-04.jsonl": "3e76ef3492c9dafc1fc5859961564abb6d9c813a21793f01f510f332cc510ef5",
+    "seats05-07.jsonl": "1fbc26bf6bb592111ceb4a49a20c06944157e11e6e92e8f71d93bb728fbccbd5",
+    "seats08-10.jsonl": "620da9ed6cef862319615711e4c5b82ece19d9a372376aba51abfde2688ff4cc",
+    "seats11-13.jsonl": "ac725ba97a7bd125d2a0bbcec0262f613dd73c4310b6cda86e45c9c1ec144134",
+    "seats14-16.jsonl": "838f345922af3260af5bf06633e51eed3ab166f7f1b4e5504c86ee9b244e2c71",
+    "seats17-20.jsonl": "cf07bb4e15592493ec7a99a60e2120bbfe23b6d529efd841b6c65733db32b308",
+    "visits.py": "d104347ddcbe1277b0ade415c7ee333b9ba8d0c3099e091fe6414080fd52b009"
+  }
+}
