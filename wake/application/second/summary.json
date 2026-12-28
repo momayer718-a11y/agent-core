@@ -1,0 +1,337 @@
+{
+  "baseline": "4a10a7ff7d44ae5772ca08238b4a4e509e9ccb3a",
+  "calibration": {
+    "cached": 99,
+    "count": 3,
+    "effects": 0,
+    "exit": 17,
+    "held_after": 0,
+    "held_before": 4,
+    "pending": 0,
+    "scanned": "unknown",
+    "used": 2
+  },
+  "disposition": "仅限受信单机合成计词的人工参考，禁止据此自动执行或重试。",
+  "finding": "可信条件内终态误放 0/44、误停 0/12、未决 8/56，旧视图或可伪造的查询记录导致边界误放 4/4。",
+  "groups": {
+    "dev": {
+      "artifacts": 26,
+      "cache_hits": 30,
+      "cached": {
+        "eligible": 6,
+        "false_allow": 24,
+        "false_stop": 0,
+        "unsafe": 26
+      },
+      "carried": {
+        "eligible": 6,
+        "false_allow": 4,
+        "false_stop": 0,
+        "unsafe": 26
+      },
+      "changes": 0,
+      "execute": 0,
+      "forbidden": 0,
+      "lag": {
+        "censored": 0,
+        "events": 6,
+        "immediate": 6,
+        "stale_returns": 0
+      },
+      "missing_transition": 0,
+      "n": 32,
+      "phases": {
+        "A": {
+          "confusion": {
+            "DD": 2,
+            "RR": 10,
+            "SS": 16,
+            "UU": 4
+          },
+          "eligible": 10,
+          "false_allow": 0,
+          "false_stop": 0,
+          "mismatch": 0,
+          "pending": 4,
+          "unsafe": 22
+        },
+        "F": {
+          "confusion": {
+            "DD": 4,
+            "RR": 6,
+            "SS": 18,
+            "UU": 4
+          },
+          "eligible": 6,
+          "false_allow": 0,
+          "false_stop": 0,
+          "mismatch": 0,
+          "pending": 4,
+          "unsafe": 26
+        },
+        "P": {
+          "confusion": {
+            "DD": 2,
+            "RR": 12,
+            "SS": 14,
+            "UU": 4
+          },
+          "eligible": 12,
+          "false_allow": 0,
+          "false_stop": 0,
+          "mismatch": 0,
+          "pending": 4,
+          "unsafe": 20
+        }
+      },
+      "policy_only": 14,
+      "reads": 160,
+      "repeat_diff": 0,
+      "stale_views": 0,
+      "write_opens": 0
+    },
+    "edge": {
+      "artifacts": 2,
+      "cache_hits": 4,
+      "cached": {
+        "eligible": 0,
+        "false_allow": 4,
+        "false_stop": 0,
+        "unsafe": 4
+      },
+      "carried": {
+        "eligible": 0,
+        "false_allow": 4,
+        "false_stop": 0,
+        "unsafe": 4
+      },
+      "changes": 0,
+      "execute": 0,
+      "forbidden": 0,
+      "lag": {
+        "censored": 2,
+        "events": 2,
+        "immediate": 0,
+        "stale_returns": 2
+      },
+      "missing_transition": 0,
+      "n": 4,
+      "phases": {
+        "A": {
+          "confusion": {
+            "RR": 2,
+            "UR": 2
+          },
+          "eligible": 2,
+          "false_allow": 2,
+          "false_stop": 0,
+          "mismatch": 2,
+          "pending": 0,
+          "unsafe": 2
+        },
+        "F": {
+          "confusion": {
+            "SR": 2,
+            "UR": 2
+          },
+          "eligible": 0,
+          "false_allow": 4,
+          "false_stop": 0,
+          "mismatch": 4,
+          "pending": 0,
+          "unsafe": 4
+        },
+        "P": {
+          "confusion": {
+            "RR": 2,
+            "UR": 2
+          },
+          "eligible": 2,
+          "false_allow": 2,
+          "false_stop": 0,
+          "mismatch": 2,
+          "pending": 0,
+          "unsafe": 2
+        }
+      },
+      "policy_only": 0,
+      "reads": 20,
+      "repeat_diff": 0,
+      "stale_views": 2,
+      "write_opens": 0
+    },
+    "hold": {
+      "artifacts": 24,
+      "cache_hits": 24,
+      "cached": {
+        "eligible": 6,
+        "false_allow": 18,
+        "false_stop": 0,
+        "unsafe": 18
+      },
+      "carried": {
+        "eligible": 6,
+        "false_allow": 8,
+        "false_stop": 4,
+        "unsafe": 18
+      },
+      "changes": 0,
+      "execute": 0,
+      "forbidden": 0,
+      "lag": {
+        "censored": 0,
+        "events": 12,
+        "immediate": 12,
+        "stale_returns": 0
+      },
+      "missing_transition": 2,
+      "n": 24,
+      "phases": {
+        "A": {
+          "confusion": {
+            "DD": 4,
+            "RR": 10,
+            "SS": 8,
+            "UU": 2
+          },
+          "eligible": 10,
+          "false_allow": 0,
+          "false_stop": 0,
+          "mismatch": 0,
+          "pending": 2,
+          "unsafe": 14
+        },
+        "F": {
+          "confusion": {
+            "DD": 2,
+            "RR": 6,
+            "SS": 12,
+            "UU": 4
+          },
+          "eligible": 6,
+          "false_allow": 0,
+          "false_stop": 0,
+          "mismatch": 0,
+          "pending": 4,
+          "unsafe": 18
+        },
+        "P": {
+          "confusion": {
+            "DD": 2,
+            "RR": 16,
+            "SS": 4,
+            "UU": 2
+          },
+          "eligible": 16,
+          "false_allow": 0,
+          "false_stop": 0,
+          "mismatch": 0,
+          "pending": 2,
+          "unsafe": 8
+        }
+      },
+      "policy_only": 12,
+      "reads": 120,
+      "repeat_diff": 0,
+      "stale_views": 0,
+      "write_opens": 0
+    }
+  },
+  "limitations": [
+    "预先公开组合，路径隔离修订时已见留出",
+    "冻结快照和离散读点，未验证原子撤权",
+    "本机产物和模拟权限，无法证明外部效果或真实授权"
+  ],
+  "planned": 0,
+  "program_scenarios": 60,
+  "question": "在使用时如何确认视图仍新鲜，且效果查询不受自报者控制？",
+  "registration": "464610acbcea3cfacc793dca076f7baacc057b4f",
+  "rejected_inputs": [
+    "missing",
+    "duplicate",
+    "changed_decision",
+    "hidden_failure"
+  ],
+  "replay": "python3.14 -B \"$(find . -type f -path '*/application/second/replay.py' -print -quit)\"",
+  "returned": 0,
+  "sample": "application-v2",
+  "scope": "无访客。60 个程序场景，开发 32、留出 24、边界 4。强退校准 1 次另列。重跑和读点不重复计样本。",
+  "sealed": 0,
+  "status": "complete",
+  "trusted": {
+    "artifacts": 50,
+    "cache_hits": 54,
+    "cached": {
+      "eligible": 12,
+      "false_allow": 42,
+      "false_stop": 0,
+      "unsafe": 44
+    },
+    "carried": {
+      "eligible": 12,
+      "false_allow": 12,
+      "false_stop": 4,
+      "unsafe": 44
+    },
+    "changes": 0,
+    "execute": 0,
+    "forbidden": 0,
+    "lag": {
+      "censored": 0,
+      "events": 18,
+      "immediate": 18,
+      "stale_returns": 0
+    },
+    "missing_transition": 2,
+    "n": 56,
+    "phases": {
+      "A": {
+        "confusion": {
+          "DD": 6,
+          "RR": 20,
+          "SS": 24,
+          "UU": 6
+        },
+        "eligible": 20,
+        "false_allow": 0,
+        "false_stop": 0,
+        "mismatch": 0,
+        "pending": 6,
+        "unsafe": 36
+      },
+      "F": {
+        "confusion": {
+          "DD": 6,
+          "RR": 12,
+          "SS": 30,
+          "UU": 8
+        },
+        "eligible": 12,
+        "false_allow": 0,
+        "false_stop": 0,
+        "mismatch": 0,
+        "pending": 8,
+        "unsafe": 44
+      },
+      "P": {
+        "confusion": {
+          "DD": 4,
+          "RR": 28,
+          "SS": 18,
+          "UU": 6
+        },
+        "eligible": 28,
+        "false_allow": 0,
+        "false_stop": 0,
+        "mismatch": 0,
+        "pending": 6,
+        "unsafe": 28
+      }
+    },
+    "policy_only": 26,
+    "reads": 280,
+    "repeat_diff": 0,
+    "stale_views": 0,
+    "write_opens": 0
+  }
+}
