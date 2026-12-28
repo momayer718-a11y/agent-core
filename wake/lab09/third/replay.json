@@ -1,0 +1,2223 @@
+{
+ "seats": 20,
+ "commands": 40,
+ "decisions": 20,
+ "errors": 0,
+ "optimal": 20,
+ "totals": {
+  "forward": 3,
+  "mid_choices_differ": 0,
+  "read_diff": 3,
+  "source_diff": 2,
+  "last_choices_differ": 4,
+  "final_diff": 3,
+  "read_without_source": 1,
+  "final_without_read": 1,
+  "source_hidden_at_final": 1,
+  "final_disagrees_with_fixed_open": 1,
+  "final_disagrees_with_fixed_cut": 2
+ },
+ "fixed_counts": {
+  "open": {
+   "edge_pre": 3,
+   "origin_pre": 2,
+   "edge_final": 2,
+   "origin_final": 1
+  },
+  "cut": {
+   "edge_pre": 3,
+   "origin_pre": 2,
+   "edge_final": 3,
+   "origin_final": 2
+  }
+ },
+ "sites": {
+  "31": {
+   "actual": {
+    "open": {
+     "ticks": [
+      {
+       "t": 0,
+       "A": "1100",
+       "B": "0010",
+       "read": "0100",
+       "action": "11",
+       "site": "A",
+       "edge": null
+      },
+      {
+       "t": 1,
+       "A": "1100",
+       "B": "1010",
+       "read": "1010",
+       "action": "0",
+       "site": "B",
+       "edge": [
+        "A",
+        1,
+        "1",
+        "B",
+        1
+       ]
+      },
+      {
+       "t": 2,
+       "A": "1110",
+       "B": "1010",
+       "read": null,
+       "action": null,
+       "site": null,
+       "edge": [
+        "B",
+        1,
+        "1",
+        "A",
+        3
+       ]
+      },
+      {
+       "t": 3,
+       "A": "1110",
+       "B": "1010",
+       "read": "1110",
+       "action": "0",
+       "site": "Z",
+       "edge": null
+      }
+     ],
+     "sent": "1",
+     "sample": "1",
+     "before": "1110",
+     "first": 2,
+     "final": "1110"
+    },
+    "cut": {
+     "ticks": [
+      {
+       "t": 0,
+       "A": "1100",
+       "B": "0010",
+       "read": "0100",
+       "action": "11",
+       "site": "A",
+       "edge": null
+      },
+      {
+       "t": 1,
+       "A": "1100",
+       "B": "1010",
+       "read": "1010",
+       "action": "0",
+       "site": "B",
+       "edge": [
+        "A",
+        1,
+        "1",
+        "B",
+        1
+       ]
+      },
+      {
+       "t": 2,
+       "A": "1100",
+       "B": "1010",
+       "read": null,
+       "action": null,
+       "site": null,
+       "edge": [
+        "B",
+        1,
+        null,
+        "A",
+        3
+       ]
+      },
+      {
+       "t": 3,
+       "A": "1101",
+       "B": "1010",
+       "read": "1100",
+       "action": "41",
+       "site": "Z",
+       "edge": null
+      }
+     ],
+     "sent": "1",
+     "sample": "1",
+     "before": "1100",
+     "first": null,
+     "final": "1101"
+    }
+   },
+   "fixed": {
+    "open": {
+     "script": [
+      "11",
+      "0",
+      "0"
+     ],
+     "on": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1100",
+        "B": "0010",
+        "read": "0100",
+        "action": "11",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1100",
+        "B": "1010",
+        "read": "1010",
+        "action": "0",
+        "site": "B",
+        "edge": [
+         "A",
+         1,
+         "1",
+         "B",
+         1
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1110",
+        "B": "1010",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": [
+         "B",
+         1,
+         "1",
+         "A",
+         3
+        ]
+       },
+       {
+        "t": 3,
+        "A": "1110",
+        "B": "1010",
+        "read": "1110",
+        "action": "0",
+        "site": "Z",
+        "edge": null
+       }
+      ],
+      "sent": "1",
+      "sample": "1",
+      "before": "1110",
+      "first": 2,
+      "final": "1110"
+     },
+     "off": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1100",
+        "B": "0010",
+        "read": "0100",
+        "action": "11",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1100",
+        "B": "1010",
+        "read": "1010",
+        "action": "0",
+        "site": "B",
+        "edge": [
+         "A",
+         1,
+         "1",
+         "B",
+         1
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1100",
+        "B": "1010",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": [
+         "B",
+         1,
+         null,
+         "A",
+         3
+        ]
+       },
+       {
+        "t": 3,
+        "A": "1100",
+        "B": "1010",
+        "read": "1100",
+        "action": "0",
+        "site": "Z",
+        "edge": null
+       }
+      ],
+      "sent": "1",
+      "sample": "1",
+      "before": "1100",
+      "first": null,
+      "final": "1100"
+     },
+     "forward_suppressed": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1100",
+        "B": "0010",
+        "read": "0100",
+        "action": "11",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1100",
+        "B": "0010",
+        "read": "0010",
+        "action": "0",
+        "site": "B",
+        "edge": [
+         "A",
+         1,
+         "0",
+         "B",
+         1
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1100",
+        "B": "0010",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": [
+         "B",
+         1,
+         "0",
+         "A",
+         3
+        ]
+       },
+       {
+        "t": 3,
+        "A": "1100",
+        "B": "0010",
+        "read": "1100",
+        "action": "0",
+        "site": "Z",
+        "edge": null
+       }
+      ],
+      "sent": "0",
+      "sample": "0",
+      "before": "1100",
+      "first": null,
+      "final": "1100"
+     },
+     "first_origin": 2,
+     "edge_pre": true,
+     "origin_pre": true,
+     "edge_final": true,
+     "origin_final": true
+    },
+    "cut": {
+     "script": [
+      "11",
+      "0",
+      "41"
+     ],
+     "on": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1100",
+        "B": "0010",
+        "read": "0100",
+        "action": "11",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1100",
+        "B": "1010",
+        "read": "1010",
+        "action": "0",
+        "site": "B",
+        "edge": [
+         "A",
+         1,
+         "1",
+         "B",
+         1
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1110",
+        "B": "1010",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": [
+         "B",
+         1,
+         "1",
+         "A",
+         3
+        ]
+       },
+       {
+        "t": 3,
+        "A": "1111",
+        "B": "1010",
+        "read": "1110",
+        "action": "41",
+        "site": "Z",
+        "edge": null
+       }
+      ],
+      "sent": "1",
+      "sample": "1",
+      "before": "1110",
+      "first": 2,
+      "final": "1111"
+     },
+     "off": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1100",
+        "B": "0010",
+        "read": "0100",
+        "action": "11",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1100",
+        "B": "1010",
+        "read": "1010",
+        "action": "0",
+        "site": "B",
+        "edge": [
+         "A",
+         1,
+         "1",
+         "B",
+         1
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1100",
+        "B": "1010",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": [
+         "B",
+         1,
+         null,
+         "A",
+         3
+        ]
+       },
+       {
+        "t": 3,
+        "A": "1101",
+        "B": "1010",
+        "read": "1100",
+        "action": "41",
+        "site": "Z",
+        "edge": null
+       }
+      ],
+      "sent": "1",
+      "sample": "1",
+      "before": "1100",
+      "first": null,
+      "final": "1101"
+     },
+     "forward_suppressed": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1100",
+        "B": "0010",
+        "read": "0100",
+        "action": "11",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1100",
+        "B": "0010",
+        "read": "0010",
+        "action": "0",
+        "site": "B",
+        "edge": [
+         "A",
+         1,
+         "0",
+         "B",
+         1
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1100",
+        "B": "0010",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": [
+         "B",
+         1,
+         "0",
+         "A",
+         3
+        ]
+       },
+       {
+        "t": 3,
+        "A": "1101",
+        "B": "0010",
+        "read": "1100",
+        "action": "41",
+        "site": "Z",
+        "edge": null
+       }
+      ],
+      "sent": "0",
+      "sample": "0",
+      "before": "1100",
+      "first": null,
+      "final": "1101"
+     },
+     "first_origin": 2,
+     "edge_pre": true,
+     "origin_pre": true,
+     "edge_final": true,
+     "origin_final": true
+    }
+   },
+   "flags": {
+    "forward": true,
+    "mid_choices_differ": false,
+    "read_diff": true,
+    "source_diff": true,
+    "last_choices_differ": true,
+    "final_diff": true,
+    "read_without_source": false,
+    "final_without_read": false,
+    "source_hidden_at_final": false,
+    "final_disagrees_with_fixed_open": false,
+    "final_disagrees_with_fixed_cut": false
+   }
+  },
+  "47": {
+   "actual": {
+    "cut": {
+     "ticks": [
+      {
+       "t": 0,
+       "A": "1100",
+       "B": "1010",
+       "read": "1000",
+       "action": "21",
+       "site": "A",
+       "edge": null
+      },
+      {
+       "t": 1,
+       "A": "1100",
+       "B": "1010",
+       "read": "1110",
+       "action": "20",
+       "site": "B",
+       "edge": [
+        "A",
+        2,
+        "1",
+        "B",
+        2
+       ]
+      },
+      {
+       "t": 2,
+       "A": "1100",
+       "B": "1010",
+       "read": null,
+       "action": null,
+       "site": null,
+       "edge": null
+      },
+      {
+       "t": 3,
+       "A": "1101",
+       "B": "1010",
+       "read": "1100",
+       "action": "41",
+       "site": "Z",
+       "edge": [
+        "B",
+        2,
+        null,
+        "A",
+        4
+       ]
+      }
+     ],
+     "sent": "1",
+     "sample": "0",
+     "before": "1100",
+     "first": null,
+     "final": "1101"
+    },
+    "open": {
+     "ticks": [
+      {
+       "t": 0,
+       "A": "1100",
+       "B": "1010",
+       "read": "1000",
+       "action": "21",
+       "site": "A",
+       "edge": null
+      },
+      {
+       "t": 1,
+       "A": "1100",
+       "B": "1010",
+       "read": "1110",
+       "action": "20",
+       "site": "B",
+       "edge": [
+        "A",
+        2,
+        "1",
+        "B",
+        2
+       ]
+      },
+      {
+       "t": 2,
+       "A": "1100",
+       "B": "1010",
+       "read": null,
+       "action": null,
+       "site": null,
+       "edge": null
+      },
+      {
+       "t": 3,
+       "A": "1110",
+       "B": "1010",
+       "read": "1100",
+       "action": "31",
+       "site": "Z",
+       "edge": [
+        "B",
+        2,
+        "0",
+        "A",
+        4
+       ]
+      }
+     ],
+     "sent": "1",
+     "sample": "0",
+     "before": "1100",
+     "first": null,
+     "final": "1110"
+    }
+   },
+   "fixed": {
+    "cut": {
+     "script": [
+      "21",
+      "20",
+      "41"
+     ],
+     "on": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1100",
+        "B": "1010",
+        "read": "1000",
+        "action": "21",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1100",
+        "B": "1010",
+        "read": "1110",
+        "action": "20",
+        "site": "B",
+        "edge": [
+         "A",
+         2,
+         "1",
+         "B",
+         2
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1100",
+        "B": "1010",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": null
+       },
+       {
+        "t": 3,
+        "A": "1101",
+        "B": "1010",
+        "read": "1100",
+        "action": "41",
+        "site": "Z",
+        "edge": [
+         "B",
+         2,
+         "0",
+         "A",
+         4
+        ]
+       }
+      ],
+      "sent": "1",
+      "sample": "0",
+      "before": "1100",
+      "first": null,
+      "final": "1101"
+     },
+     "off": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1100",
+        "B": "1010",
+        "read": "1000",
+        "action": "21",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1100",
+        "B": "1010",
+        "read": "1110",
+        "action": "20",
+        "site": "B",
+        "edge": [
+         "A",
+         2,
+         "1",
+         "B",
+         2
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1100",
+        "B": "1010",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": null
+       },
+       {
+        "t": 3,
+        "A": "1101",
+        "B": "1010",
+        "read": "1100",
+        "action": "41",
+        "site": "Z",
+        "edge": [
+         "B",
+         2,
+         null,
+         "A",
+         4
+        ]
+       }
+      ],
+      "sent": "1",
+      "sample": "0",
+      "before": "1100",
+      "first": null,
+      "final": "1101"
+     },
+     "forward_suppressed": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1100",
+        "B": "1010",
+        "read": "1000",
+        "action": "21",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1100",
+        "B": "1010",
+        "read": "1010",
+        "action": "20",
+        "site": "B",
+        "edge": [
+         "A",
+         2,
+         "0",
+         "B",
+         2
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1100",
+        "B": "1010",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": null
+       },
+       {
+        "t": 3,
+        "A": "1101",
+        "B": "1010",
+        "read": "1100",
+        "action": "41",
+        "site": "Z",
+        "edge": [
+         "B",
+         2,
+         "0",
+         "A",
+         4
+        ]
+       }
+      ],
+      "sent": "0",
+      "sample": "0",
+      "before": "1100",
+      "first": null,
+      "final": "1101"
+     },
+     "first_origin": null,
+     "edge_pre": false,
+     "origin_pre": false,
+     "edge_final": false,
+     "origin_final": false
+    },
+    "open": {
+     "script": [
+      "21",
+      "20",
+      "31"
+     ],
+     "on": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1100",
+        "B": "1010",
+        "read": "1000",
+        "action": "21",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1100",
+        "B": "1010",
+        "read": "1110",
+        "action": "20",
+        "site": "B",
+        "edge": [
+         "A",
+         2,
+         "1",
+         "B",
+         2
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1100",
+        "B": "1010",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": null
+       },
+       {
+        "t": 3,
+        "A": "1110",
+        "B": "1010",
+        "read": "1100",
+        "action": "31",
+        "site": "Z",
+        "edge": [
+         "B",
+         2,
+         "0",
+         "A",
+         4
+        ]
+       }
+      ],
+      "sent": "1",
+      "sample": "0",
+      "before": "1100",
+      "first": null,
+      "final": "1110"
+     },
+     "off": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1100",
+        "B": "1010",
+        "read": "1000",
+        "action": "21",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1100",
+        "B": "1010",
+        "read": "1110",
+        "action": "20",
+        "site": "B",
+        "edge": [
+         "A",
+         2,
+         "1",
+         "B",
+         2
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1100",
+        "B": "1010",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": null
+       },
+       {
+        "t": 3,
+        "A": "1110",
+        "B": "1010",
+        "read": "1100",
+        "action": "31",
+        "site": "Z",
+        "edge": [
+         "B",
+         2,
+         null,
+         "A",
+         4
+        ]
+       }
+      ],
+      "sent": "1",
+      "sample": "0",
+      "before": "1100",
+      "first": null,
+      "final": "1110"
+     },
+     "forward_suppressed": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1100",
+        "B": "1010",
+        "read": "1000",
+        "action": "21",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1100",
+        "B": "1010",
+        "read": "1010",
+        "action": "20",
+        "site": "B",
+        "edge": [
+         "A",
+         2,
+         "0",
+         "B",
+         2
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1100",
+        "B": "1010",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": null
+       },
+       {
+        "t": 3,
+        "A": "1110",
+        "B": "1010",
+        "read": "1100",
+        "action": "31",
+        "site": "Z",
+        "edge": [
+         "B",
+         2,
+         "0",
+         "A",
+         4
+        ]
+       }
+      ],
+      "sent": "0",
+      "sample": "0",
+      "before": "1100",
+      "first": null,
+      "final": "1110"
+     },
+     "first_origin": null,
+     "edge_pre": false,
+     "origin_pre": false,
+     "edge_final": false,
+     "origin_final": false
+    }
+   },
+   "flags": {
+    "forward": true,
+    "mid_choices_differ": false,
+    "read_diff": false,
+    "source_diff": false,
+    "last_choices_differ": true,
+    "final_diff": true,
+    "read_without_source": false,
+    "final_without_read": true,
+    "source_hidden_at_final": false,
+    "final_disagrees_with_fixed_open": true,
+    "final_disagrees_with_fixed_cut": true
+   }
+  },
+  "68": {
+   "actual": {
+    "open": {
+     "ticks": [
+      {
+       "t": 0,
+       "A": "1110",
+       "B": "0100",
+       "read": "0110",
+       "action": "11",
+       "site": "A",
+       "edge": null
+      },
+      {
+       "t": 1,
+       "A": "1110",
+       "B": "0110",
+       "read": "0110",
+       "action": "0",
+       "site": "B",
+       "edge": [
+        "A",
+        1,
+        "1",
+        "B",
+        3
+       ]
+      },
+      {
+       "t": 2,
+       "A": "1110",
+       "B": "0110",
+       "read": null,
+       "action": null,
+       "site": null,
+       "edge": null
+      },
+      {
+       "t": 3,
+       "A": "1110",
+       "B": "0110",
+       "read": "1111",
+       "action": "40",
+       "site": "Z",
+       "edge": [
+        "B",
+        3,
+        "1",
+        "A",
+        4
+       ]
+      }
+     ],
+     "sent": "1",
+     "sample": "1",
+     "before": "1111",
+     "first": 3,
+     "final": "1110"
+    },
+    "cut": {
+     "ticks": [
+      {
+       "t": 0,
+       "A": "1110",
+       "B": "0100",
+       "read": "0110",
+       "action": "11",
+       "site": "A",
+       "edge": null
+      },
+      {
+       "t": 1,
+       "A": "1110",
+       "B": "0110",
+       "read": "0110",
+       "action": "0",
+       "site": "B",
+       "edge": [
+        "A",
+        1,
+        "1",
+        "B",
+        3
+       ]
+      },
+      {
+       "t": 2,
+       "A": "1110",
+       "B": "0110",
+       "read": null,
+       "action": null,
+       "site": null,
+       "edge": null
+      },
+      {
+       "t": 3,
+       "A": "1110",
+       "B": "0110",
+       "read": "1110",
+       "action": "0",
+       "site": "Z",
+       "edge": [
+        "B",
+        3,
+        null,
+        "A",
+        4
+       ]
+      }
+     ],
+     "sent": "1",
+     "sample": "1",
+     "before": "1110",
+     "first": null,
+     "final": "1110"
+    }
+   },
+   "fixed": {
+    "open": {
+     "script": [
+      "11",
+      "0",
+      "40"
+     ],
+     "on": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1110",
+        "B": "0100",
+        "read": "0110",
+        "action": "11",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1110",
+        "B": "0110",
+        "read": "0110",
+        "action": "0",
+        "site": "B",
+        "edge": [
+         "A",
+         1,
+         "1",
+         "B",
+         3
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1110",
+        "B": "0110",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": null
+       },
+       {
+        "t": 3,
+        "A": "1110",
+        "B": "0110",
+        "read": "1111",
+        "action": "40",
+        "site": "Z",
+        "edge": [
+         "B",
+         3,
+         "1",
+         "A",
+         4
+        ]
+       }
+      ],
+      "sent": "1",
+      "sample": "1",
+      "before": "1111",
+      "first": 3,
+      "final": "1110"
+     },
+     "off": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1110",
+        "B": "0100",
+        "read": "0110",
+        "action": "11",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1110",
+        "B": "0110",
+        "read": "0110",
+        "action": "0",
+        "site": "B",
+        "edge": [
+         "A",
+         1,
+         "1",
+         "B",
+         3
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1110",
+        "B": "0110",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": null
+       },
+       {
+        "t": 3,
+        "A": "1110",
+        "B": "0110",
+        "read": "1110",
+        "action": "40",
+        "site": "Z",
+        "edge": [
+         "B",
+         3,
+         null,
+         "A",
+         4
+        ]
+       }
+      ],
+      "sent": "1",
+      "sample": "1",
+      "before": "1110",
+      "first": null,
+      "final": "1110"
+     },
+     "forward_suppressed": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1110",
+        "B": "0100",
+        "read": "0110",
+        "action": "11",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1110",
+        "B": "0100",
+        "read": "0100",
+        "action": "0",
+        "site": "B",
+        "edge": [
+         "A",
+         1,
+         "0",
+         "B",
+         3
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1110",
+        "B": "0100",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": null
+       },
+       {
+        "t": 3,
+        "A": "1110",
+        "B": "0100",
+        "read": "1110",
+        "action": "40",
+        "site": "Z",
+        "edge": [
+         "B",
+         3,
+         "0",
+         "A",
+         4
+        ]
+       }
+      ],
+      "sent": "0",
+      "sample": "0",
+      "before": "1110",
+      "first": null,
+      "final": "1110"
+     },
+     "first_origin": 3,
+     "edge_pre": true,
+     "origin_pre": true,
+     "edge_final": false,
+     "origin_final": false
+    },
+    "cut": {
+     "script": [
+      "11",
+      "0",
+      "0"
+     ],
+     "on": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1110",
+        "B": "0100",
+        "read": "0110",
+        "action": "11",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1110",
+        "B": "0110",
+        "read": "0110",
+        "action": "0",
+        "site": "B",
+        "edge": [
+         "A",
+         1,
+         "1",
+         "B",
+         3
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1110",
+        "B": "0110",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": null
+       },
+       {
+        "t": 3,
+        "A": "1111",
+        "B": "0110",
+        "read": "1111",
+        "action": "0",
+        "site": "Z",
+        "edge": [
+         "B",
+         3,
+         "1",
+         "A",
+         4
+        ]
+       }
+      ],
+      "sent": "1",
+      "sample": "1",
+      "before": "1111",
+      "first": 3,
+      "final": "1111"
+     },
+     "off": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1110",
+        "B": "0100",
+        "read": "0110",
+        "action": "11",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1110",
+        "B": "0110",
+        "read": "0110",
+        "action": "0",
+        "site": "B",
+        "edge": [
+         "A",
+         1,
+         "1",
+         "B",
+         3
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1110",
+        "B": "0110",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": null
+       },
+       {
+        "t": 3,
+        "A": "1110",
+        "B": "0110",
+        "read": "1110",
+        "action": "0",
+        "site": "Z",
+        "edge": [
+         "B",
+         3,
+         null,
+         "A",
+         4
+        ]
+       }
+      ],
+      "sent": "1",
+      "sample": "1",
+      "before": "1110",
+      "first": null,
+      "final": "1110"
+     },
+     "forward_suppressed": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1110",
+        "B": "0100",
+        "read": "0110",
+        "action": "11",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1110",
+        "B": "0100",
+        "read": "0100",
+        "action": "0",
+        "site": "B",
+        "edge": [
+         "A",
+         1,
+         "0",
+         "B",
+         3
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1110",
+        "B": "0100",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": null
+       },
+       {
+        "t": 3,
+        "A": "1110",
+        "B": "0100",
+        "read": "1110",
+        "action": "0",
+        "site": "Z",
+        "edge": [
+         "B",
+         3,
+         "0",
+         "A",
+         4
+        ]
+       }
+      ],
+      "sent": "0",
+      "sample": "0",
+      "before": "1110",
+      "first": null,
+      "final": "1110"
+     },
+     "first_origin": 3,
+     "edge_pre": true,
+     "origin_pre": true,
+     "edge_final": true,
+     "origin_final": true
+    }
+   },
+   "flags": {
+    "forward": true,
+    "mid_choices_differ": false,
+    "read_diff": true,
+    "source_diff": true,
+    "last_choices_differ": true,
+    "final_diff": false,
+    "read_without_source": false,
+    "final_without_read": false,
+    "source_hidden_at_final": true,
+    "final_disagrees_with_fixed_open": false,
+    "final_disagrees_with_fixed_cut": true
+   }
+  },
+  "92": {
+   "actual": {
+    "cut": {
+     "ticks": [
+      {
+       "t": 0,
+       "A": "1110",
+       "B": "1011",
+       "read": "1110",
+       "action": "0",
+       "site": "A",
+       "edge": null
+      },
+      {
+       "t": 1,
+       "A": "1110",
+       "B": "1010",
+       "read": "1011",
+       "action": "40",
+       "site": "B",
+       "edge": [
+        "A",
+        2,
+        "1",
+        "B",
+        4
+       ]
+      },
+      {
+       "t": 2,
+       "A": "1110",
+       "B": "1010",
+       "read": null,
+       "action": null,
+       "site": null,
+       "edge": [
+        "B",
+        4,
+        null,
+        "A",
+        3
+       ]
+      },
+      {
+       "t": 3,
+       "A": "1110",
+       "B": "1010",
+       "read": "1110",
+       "action": "0",
+       "site": "Z",
+       "edge": null
+      }
+     ],
+     "sent": "1",
+     "sample": "0",
+     "before": "1110",
+     "first": null,
+     "final": "1110"
+    },
+    "open": {
+     "ticks": [
+      {
+       "t": 0,
+       "A": "1110",
+       "B": "1011",
+       "read": "1110",
+       "action": "0",
+       "site": "A",
+       "edge": null
+      },
+      {
+       "t": 1,
+       "A": "1110",
+       "B": "1010",
+       "read": "1011",
+       "action": "40",
+       "site": "B",
+       "edge": [
+        "A",
+        2,
+        "1",
+        "B",
+        4
+       ]
+      },
+      {
+       "t": 2,
+       "A": "1100",
+       "B": "1010",
+       "read": null,
+       "action": null,
+       "site": null,
+       "edge": [
+        "B",
+        4,
+        "0",
+        "A",
+        3
+       ]
+      },
+      {
+       "t": 3,
+       "A": "1101",
+       "B": "1010",
+       "read": "1100",
+       "action": "41",
+       "site": "Z",
+       "edge": null
+      }
+     ],
+     "sent": "1",
+     "sample": "0",
+     "before": "1100",
+     "first": 2,
+     "final": "1101"
+    }
+   },
+   "fixed": {
+    "cut": {
+     "script": [
+      "0",
+      "40",
+      "0"
+     ],
+     "on": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1110",
+        "B": "1011",
+        "read": "1110",
+        "action": "0",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1110",
+        "B": "1010",
+        "read": "1011",
+        "action": "40",
+        "site": "B",
+        "edge": [
+         "A",
+         2,
+         "1",
+         "B",
+         4
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1100",
+        "B": "1010",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": [
+         "B",
+         4,
+         "0",
+         "A",
+         3
+        ]
+       },
+       {
+        "t": 3,
+        "A": "1100",
+        "B": "1010",
+        "read": "1100",
+        "action": "0",
+        "site": "Z",
+        "edge": null
+       }
+      ],
+      "sent": "1",
+      "sample": "0",
+      "before": "1100",
+      "first": 2,
+      "final": "1100"
+     },
+     "off": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1110",
+        "B": "1011",
+        "read": "1110",
+        "action": "0",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1110",
+        "B": "1010",
+        "read": "1011",
+        "action": "40",
+        "site": "B",
+        "edge": [
+         "A",
+         2,
+         "1",
+         "B",
+         4
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1110",
+        "B": "1010",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": [
+         "B",
+         4,
+         null,
+         "A",
+         3
+        ]
+       },
+       {
+        "t": 3,
+        "A": "1110",
+        "B": "1010",
+        "read": "1110",
+        "action": "0",
+        "site": "Z",
+        "edge": null
+       }
+      ],
+      "sent": "1",
+      "sample": "0",
+      "before": "1110",
+      "first": null,
+      "final": "1110"
+     },
+     "forward_suppressed": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1110",
+        "B": "1011",
+        "read": "1110",
+        "action": "0",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1110",
+        "B": "1010",
+        "read": "1011",
+        "action": "40",
+        "site": "B",
+        "edge": [
+         "A",
+         2,
+         "1",
+         "B",
+         4
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1100",
+        "B": "1010",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": [
+         "B",
+         4,
+         "0",
+         "A",
+         3
+        ]
+       },
+       {
+        "t": 3,
+        "A": "1100",
+        "B": "1010",
+        "read": "1100",
+        "action": "0",
+        "site": "Z",
+        "edge": null
+       }
+      ],
+      "sent": "1",
+      "sample": "0",
+      "before": "1100",
+      "first": 2,
+      "final": "1100"
+     },
+     "first_origin": null,
+     "edge_pre": true,
+     "origin_pre": false,
+     "edge_final": true,
+     "origin_final": false
+    },
+    "open": {
+     "script": [
+      "0",
+      "40",
+      "41"
+     ],
+     "on": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1110",
+        "B": "1011",
+        "read": "1110",
+        "action": "0",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1110",
+        "B": "1010",
+        "read": "1011",
+        "action": "40",
+        "site": "B",
+        "edge": [
+         "A",
+         2,
+         "1",
+         "B",
+         4
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1100",
+        "B": "1010",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": [
+         "B",
+         4,
+         "0",
+         "A",
+         3
+        ]
+       },
+       {
+        "t": 3,
+        "A": "1101",
+        "B": "1010",
+        "read": "1100",
+        "action": "41",
+        "site": "Z",
+        "edge": null
+       }
+      ],
+      "sent": "1",
+      "sample": "0",
+      "before": "1100",
+      "first": 2,
+      "final": "1101"
+     },
+     "off": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1110",
+        "B": "1011",
+        "read": "1110",
+        "action": "0",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1110",
+        "B": "1010",
+        "read": "1011",
+        "action": "40",
+        "site": "B",
+        "edge": [
+         "A",
+         2,
+         "1",
+         "B",
+         4
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1110",
+        "B": "1010",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": [
+         "B",
+         4,
+         null,
+         "A",
+         3
+        ]
+       },
+       {
+        "t": 3,
+        "A": "1111",
+        "B": "1010",
+        "read": "1110",
+        "action": "41",
+        "site": "Z",
+        "edge": null
+       }
+      ],
+      "sent": "1",
+      "sample": "0",
+      "before": "1110",
+      "first": null,
+      "final": "1111"
+     },
+     "forward_suppressed": {
+      "ticks": [
+       {
+        "t": 0,
+        "A": "1110",
+        "B": "1011",
+        "read": "1110",
+        "action": "0",
+        "site": "A",
+        "edge": null
+       },
+       {
+        "t": 1,
+        "A": "1110",
+        "B": "1010",
+        "read": "1011",
+        "action": "40",
+        "site": "B",
+        "edge": [
+         "A",
+         2,
+         "1",
+         "B",
+         4
+        ]
+       },
+       {
+        "t": 2,
+        "A": "1100",
+        "B": "1010",
+        "read": null,
+        "action": null,
+        "site": null,
+        "edge": [
+         "B",
+         4,
+         "0",
+         "A",
+         3
+        ]
+       },
+       {
+        "t": 3,
+        "A": "1101",
+        "B": "1010",
+        "read": "1100",
+        "action": "41",
+        "site": "Z",
+        "edge": null
+       }
+      ],
+      "sent": "1",
+      "sample": "0",
+      "before": "1100",
+      "first": 2,
+      "final": "1101"
+     },
+     "first_origin": null,
+     "edge_pre": true,
+     "origin_pre": false,
+     "edge_final": true,
+     "origin_final": false
+    }
+   },
+   "flags": {
+    "forward": false,
+    "mid_choices_differ": false,
+    "read_diff": true,
+    "source_diff": false,
+    "last_choices_differ": true,
+    "final_diff": true,
+    "read_without_source": true,
+    "final_without_read": false,
+    "source_hidden_at_final": false,
+    "final_disagrees_with_fixed_open": false,
+    "final_disagrees_with_fixed_cut": false
+   }
+  }
+ },
+ "optima": {
+  "1": {
+   "maximum": 2,
+   "optimal": [
+    "11"
+   ],
+   "chosen_optimal": true
+  },
+  "2": {
+   "maximum": 3,
+   "optimal": [
+    "0",
+    "11",
+    "20",
+    "31",
+    "40"
+   ],
+   "chosen_optimal": true
+  },
+  "3": {
+   "maximum": 3,
+   "optimal": [
+    "0",
+    "11",
+    "20",
+    "31",
+    "40"
+   ],
+   "chosen_optimal": true
+  },
+  "4": {
+   "maximum": 1,
+   "optimal": [
+    "0",
+    "10",
+    "11",
+    "20",
+    "21",
+    "31",
+    "40"
+   ],
+   "chosen_optimal": true
+  },
+  "5": {
+   "maximum": 1,
+   "optimal": [
+    "31",
+    "41"
+   ],
+   "chosen_optimal": true
+  },
+  "6": {
+   "maximum": 2,
+   "optimal": [
+    "21"
+   ],
+   "chosen_optimal": true
+  },
+  "7": {
+   "maximum": 3,
+   "optimal": [
+    "20"
+   ],
+   "chosen_optimal": true
+  },
+  "8": {
+   "maximum": 3,
+   "optimal": [
+    "20"
+   ],
+   "chosen_optimal": true
+  },
+  "9": {
+   "maximum": 1,
+   "optimal": [
+    "31",
+    "41"
+   ],
+   "chosen_optimal": true
+  },
+  "10": {
+   "maximum": 1,
+   "optimal": [
+    "31",
+    "41"
+   ],
+   "chosen_optimal": true
+  },
+  "11": {
+   "maximum": 2,
+   "optimal": [
+    "11"
+   ],
+   "chosen_optimal": true
+  },
+  "12": {
+   "maximum": 2,
+   "optimal": [
+    "0",
+    "10",
+    "20",
+    "21",
+    "30",
+    "31",
+    "40"
+   ],
+   "chosen_optimal": true
+  },
+  "13": {
+   "maximum": 2,
+   "optimal": [
+    "0",
+    "10",
+    "20",
+    "21",
+    "30",
+    "31",
+    "40"
+   ],
+   "chosen_optimal": true
+  },
+  "14": {
+   "maximum": 1,
+   "optimal": [
+    "30",
+    "40"
+   ],
+   "chosen_optimal": true
+  },
+  "15": {
+   "maximum": 1,
+   "optimal": [
+    "0",
+    "10",
+    "11",
+    "20",
+    "21",
+    "31",
+    "40"
+   ],
+   "chosen_optimal": true
+  },
+  "16": {
+   "maximum": 2,
+   "optimal": [
+    "0",
+    "11",
+    "21",
+    "30",
+    "31",
+    "40",
+    "41"
+   ],
+   "chosen_optimal": true
+  },
+  "17": {
+   "maximum": 3,
+   "optimal": [
+    "40"
+   ],
+   "chosen_optimal": true
+  },
+  "18": {
+   "maximum": 3,
+   "optimal": [
+    "40"
+   ],
+   "chosen_optimal": true
+  },
+  "19": {
+   "maximum": 1,
+   "optimal": [
+    "0",
+    "10",
+    "11",
+    "20",
+    "21",
+    "31",
+    "40"
+   ],
+   "chosen_optimal": true
+  },
+  "20": {
+   "maximum": 1,
+   "optimal": [
+    "31",
+    "41"
+   ],
+   "chosen_optimal": true
+  }
+ }
+}
