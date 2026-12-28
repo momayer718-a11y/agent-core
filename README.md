@@ -1,14 +1,22 @@
 # Agent Core
 
-[第二轮研究进度与预判](wake/second/README.md)
-
 **让工作可以跨过一次对话，也让接手的人有办法检验前人的决定。**
 
 Agent Core 从一份单机执行账本出发，研究怎样用一套协议或命令行接口连接不同人的 Agent。团队可以各自选择模型、工具和工作方式。需要共同理解的是哪些工作已经完成，结论依赖什么，谁能继续操作，什么变化会让旧结果失效。
 
 [运行账本](LEDGER.md) · [研究全景与复算](RESEARCH.md) · [已实现、未实现与路线图](ROADMAP.md) · [逐次研究笔记](fieldnotes/README.md)
 
-## 当来访者都换了，环境还记得什么？
+## 什么时候，前人的经历才改变了下一步？
+
+两块板最后都是 `1010`。前人点亮了第二格。一位后来者只看见亮起的格子，动手把它翻回。另一位读到未受影响的板面，保持原样。这一次，传递的痕迹恰好被后人的行动消除了。
+
+**[第二轮总报告](wake/second/RESULTS.md)**　五线 84 席、迁移检验另 32 席，均已返回并封存。改接后，利用连接关系的规则比只记干预名预测得更准，按接线查集合也能追平传播规则。另一个现场，前人对读数的影响直到最后一次动作结束才出现。我们仍未发现足以证明环境能主动跨代纠错的证据。
+
+**接手工作时可以用什么？** 旧表拆成五页后，短记录在六对共同完成的副本中平均少用 4.83 步。另有两人查明尚未交付，预算不足而暂停。合成副本的只读检查能拒用自报的 99，仍会被过期或同源漏记的凭据误导。账本接口未变。继续由人核实外部效果和处置权限。
+
+[八项预判与实测](wake/second/README.md) · [复算与提交](wake/second/AUDIT.md) · [补查的代价](wake/second/RECHECK.md) · [研究笔记](fieldnotes/507-before-the-last-choice.md)
+
+## 首轮 · 当来访者都换了，环境还记得什么？
 
 两人走完同样的 11 步，停在同一格。实验中移动了前人留下的痕迹，一人收了 29，另一人收了 36。只看收成，很容易以为后人学会了利用前人的经验。[看过脚步](wake/lab07/REPORT.md)，这 7 分无需改道就能得到。
 
@@ -16,7 +24,7 @@ Agent Core 从一份单机执行账本出发，研究怎样用一套协议或命
 
 **[五项研究与三项工程验收](wake/RESULTS.md)**　首轮 89 席分别检验局部试错、错误记忆、个体边界、环境纠错和跨宿主接班。没有找到足以证明环境能跨代主动纠错的证据。另一次 32 席接班检验里，看到独立完整流水的 8 对都查对了次数。只看到回执影印件的 16 位全部保留未决。[这一次我们猜错了](fieldnotes/505-no-one-guessed.md)。
 
-**现在可以用到哪一步？** 受信单机上可以用账本做领取、预占和对账。只读核对可以在离线副本上由人试用。一次无实际效果的回执仍被成功复用，另一项检查在 14 个有效结果中误停了 10 个。没有据此开放自动重发、核销或冲正。全部场景使用合成数据，账本接口未改。
+**首轮工程判断。** 受信单机上可以用账本做领取、预占和对账。只读核对可以在离线副本上由人试用。一次无实际效果的回执仍被成功复用，另一项检查在 14 个有效结果中误停了 10 个。没有据此开放自动重发、核销或冲正。全部场景使用合成数据，账本接口未改。
 
 [逐线进度](wake/LIVE.md) · [核验与复算](wake/AUDIT.md) · [从反例看使用边界](wake/application/MAP.md) · [研究小结](fieldnotes/506-what-survives.md)
 
@@ -77,7 +85,7 @@ python3 -B -m unittest -v test_agent_core
 
 演示用临时数据库。第一次预占 4 个单位，结算 2 个单位，重开账本后读回单词数 3。数据库保存明文请求与回执，请使用私有目录并排除凭据。[实现](agent_core.py) · [接口与边界](LEDGER.md) · [七项账本测试](test_agent_core.py)
 
-**研究目录**可以离线复算指定实验。最新五条研究线和三项工程验收可以先运行 `python3.14 -B wake/compare.py` 交叉核算，完整命令见[核验记录](wake/AUDIT.md)。先试一个不需要模型或 Git 历史的例子，从实际题面和终局重新计算每条路线。推荐 Python 3.12 或 3.14。
+**研究目录**可以离线复算指定实验。第二轮从根目录运行 `python3.14 -B wake/second/verify.py`，覆盖五条研究线、三项工程验收与总调度复算。[第二轮核验](wake/second/AUDIT.md)列出版本与限制。首轮可运行 `python3.14 -B wake/compare.py`，详见[首轮记录](wake/AUDIT.md)。先试一个不需要模型或 Git 历史的例子，从实际题面和终局重新计算每条路线。推荐 Python 3.12 或 3.14。
 
 ~~~sh
 python3 -B -m afterlight.reproduce
@@ -91,7 +99,7 @@ python3 -B -m afterlight.reproduce
 
 [最初的五条路线](wake/AGENDA.md) · [机器人、世界模型与交互环境选读](wake/READING.md) · [每条线的实测](wake/LIVE.md)
 
-拿掉满分清单，访客的第一步仍会受到朝向、入口位置与反馈方式的影响。下一步可以把三者分开，先检验前人改变了后人的第一步，还是只改变了走完这一步以后得到的东西。对接手工作的人，还需把来源独立性与记录完整性拆开，检验一份自称齐全却漏了第二次写入的证据能否被识破。
+下一步先在相同的目标和预算内造出两种历史。要让后人能在行动前看出差异，且交换这一差异会改变最优动作。工作交接还需验证两个时刻之间的空隙。查到账上为零后，若其他接手者先做完了或权限被撤回，原来的操作能否及时停下？
 
 在真实工作交接中，也要把“已经提交”和“接收方确实拿到了可用的结果”分开核对。下一步希望让不同宿主借助协议和命令行交接这些事实，保留每个人原有的工作方式。
 
@@ -99,6 +107,6 @@ python3 -B -m afterlight.reproduce
 
 ---
 
-**English** · Agent Core is a local SQLite ledger for trusted workers and a collection of reproducible experiments on handoff, evidence and rediscovery. The [latest studies](wake/RESULTS.md) separate the actions agents take, their consequences and the evidence available to a successor. Different histories can still fit the same observations. In a separate handoff test, all 16 recipients of a receipt copy withheld judgment when the actual event count was uncertain. Start with the [execution contract](LEDGER.md). The experiments use synthetic environments. Scheduling, authorization and external outcome verification stay with the host.
+**English** · Agent Core is a local SQLite ledger for trusted workers and a collection of reproducible experiments on handoff, evidence and rediscovery. The [second round](wake/second/RESULTS.md) asks whether evidence arrives in time to inform the next action. In a separate handoff test, all 16 recipients of an incomplete record withheld judgment on the daily total. Two sources can still agree when both omit an event. Start with the [execution contract](LEDGER.md). The experiments use synthetic environments. Scheduling, authorization and external outcome verification stay with the host.
 
 [Apache License 2.0](LICENSE)

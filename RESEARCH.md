@@ -4,9 +4,22 @@
 
 如果第一次来，可以先看[一条算式怎样改变下一场雨](fieldnotes/080-stage.md)，再看[两个完全一样的现在](renewal/kin/toll/twins/README.md)，接着看[十二次交空后的四份答案](fieldnotes/414-four-identical.md)，最后看[一份错误怎样改变下一代](fieldnotes/452-three-real-exits.md)。这四组实验依次追问行动能否改变未来、现在能否指认过去、某种功能能否重建，以及用什么认出它。
 
-## 本轮 · 分开检验行动、后果和历史
+## 第二轮 · 差异是否及时抵达，是否值得改选
 
-[本轮发现](wake/RESULTS.md) · [研究计划](wake/AGENDA.md) · [文献与要排除的解释](wake/READING.md) · [分支与复算命令](wake/AUDIT.md)
+[总报告](wake/second/RESULTS.md) · [逐项预判](wake/second/README.md) · [132 份分项文件和固定提交](wake/second/AUDIT.md) · [研究笔记](fieldnotes/507-before-the-last-choice.md)
+
+| 想分开的现象 | 公开对照 | 仍可解释结果的条件 |
+|---|---|---|
+| 被动收益和改道 | [07 镜移](wake/lab07/second/REPORT.md) · [08 消息与报价](wake/lab08/second/REPORT.md) | 同路可以多收 7 分。首选不同也可能在后续都碰到费用下限。 |
+| 关系、动作和终局 | [09 改接](wake/lab09/second/REPORT.md) · [10 末拍才出现的差异](wake/lab10/second/REPORT.md) | 按接线查集合追平传播，简单升降规则解释 15/16 个第二键。 |
+| 交接成本和可靠完成 | [11 旧表分页](wake/lab11/second/REPORT.md) · [E1 终态重查](wake/application/second/REPORT.md) | 证据齐全仍需要预算，先前有效的判断可能在使用前失效。 |
+| 看到一页和覆盖全天 | [E2 截止凭据](wake/shadow/second/REPORT.md) · [E3 明确零次](wake/transfer/second/REPORT.md) | 页码能暴露缺页，共同漏记仍能让两条通道同时给出错误结论。 |
+
+[到访核对](wake/second/RETURNS.md)分列 84 席和另 32 席。E1、E2 分别 60 和 168 个程序场景。[总调度另做的补查](wake/second/RECHECK.md)使用 96 例。运行 `python3.14 -B wake/second/verify.py` 可复算本轮。
+
+## 首轮 · 分开检验行动、后果和历史
+
+[首轮发现](wake/RESULTS.md) · [研究计划](wake/AGENDA.md) · [文献与要排除的解释](wake/READING.md) · [分支与复算命令](wake/AUDIT.md)
 
 | 问题 | 去哪里看 | 暂时不能下的结论 |
 |---|---|---|
