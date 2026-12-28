@@ -1,0 +1,680 @@
+{
+  "status": "complete",
+  "planned": 24,
+  "returned": 24,
+  "sealed": 24,
+  "scope": "四张合成底图各六席，主比较四对第三代。另有 4096 行程序配对，复用 256 个种子。事后变更预算 20 对，不增加访客。",
+  "finding": "擦去初代后，2/4 对第三代在仍能移动时读到差异，其中 1 对随后反向移动，符合主判据的共 1/4 对。",
+  "question": "固定两份真实中间脚印并换新访客，预算在 9、10、11 步之间变化时，首次分叉是否从先停变成反向移动再变回先停？",
+  "replay": "python3.14 -B wake/lab07/third/replay.py",
+  "registered_predictions": {
+    "at_least_two_exposed": true,
+    "at_least_one_chain": true,
+    "short_more_than_long": true
+  },
+  "actual": {
+    "counts": {
+      "commands": 276,
+      "moves": 204,
+      "rejected": 0,
+      "harvests": 24,
+      "reads": 48,
+      "positive_first": 24,
+      "finished_at_best": 23,
+      "domain_actions": 228,
+      "KB_opposite": 2,
+      "KB_switch": 0,
+      "KB_early": 0,
+      "KB_signal": 4,
+      "KB_available": 4,
+      "KB_both_continue": 4,
+      "KB_distinct_raw": 4,
+      "KB_distinct_visible": 4,
+      "KM_opposite": 2,
+      "KM_switch": 0,
+      "KM_early": 0,
+      "KM_signal": 4,
+      "KM_available": 4,
+      "KM_both_continue": 4,
+      "KM_distinct_raw": 4,
+      "KM_distinct_visible": 4,
+      "TC_opposite": 1,
+      "TC_switch": 0,
+      "TC_early": 0,
+      "TC_signal": 2,
+      "TC_available": 2,
+      "TC_both_continue": 2,
+      "TC_distinct_raw": 2,
+      "TC_distinct_visible": 2,
+      "chain": 1,
+      "strict": 1,
+      "third_matches_parent": 7,
+      "third_gain": 8,
+      "third_body_like_clear": 8,
+      "KB_same": 2,
+      "KM_same": 2,
+      "TC_same": 3,
+      "KB_stop": 0,
+      "KM_stop": 0,
+      "TC_stop": 0
+    },
+    "by_map": {
+      "307": {
+        "KB": {
+          "signal": 1,
+          "earliest": 1,
+          "decision": 8,
+          "kind": "opposite",
+          "same_end": false,
+          "input_route_matrix": [
+            [
+              29,
+              33
+            ],
+            [
+              29,
+              33
+            ]
+          ],
+          "clear": [
+            29,
+            33
+          ],
+          "flip_body": [
+            29,
+            33
+          ]
+        },
+        "KM": {
+          "signal": 1,
+          "earliest": 1,
+          "decision": 8,
+          "kind": "opposite",
+          "same_end": false,
+          "input_route_matrix": [
+            [
+              29,
+              33
+            ],
+            [
+              29,
+              33
+            ]
+          ],
+          "clear": [
+            29,
+            33
+          ],
+          "flip_body": [
+            29,
+            33
+          ]
+        },
+        "TC": {
+          "signal": 5,
+          "earliest": 5,
+          "decision": 8,
+          "kind": "opposite",
+          "same_end": false,
+          "input_route_matrix": [
+            [
+              49,
+              43
+            ],
+            [
+              49,
+              53
+            ]
+          ],
+          "clear": [
+            29,
+            33
+          ],
+          "flip_body": [
+            29,
+            33
+          ]
+        },
+        "old_counts": {
+          "K": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 2,
+            "7": 2,
+            "8": 1
+          },
+          "B": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 2,
+            "6": 2,
+            "7": 1
+          }
+        },
+        "visible_changes": [
+          5,
+          7,
+          8
+        ],
+        "chain": true,
+        "strict": true
+      },
+      "419": {
+        "KB": {
+          "signal": 1,
+          "earliest": 1,
+          "decision": null,
+          "kind": "same",
+          "same_end": true,
+          "input_route_matrix": [
+            [
+              32,
+              32
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "clear": [
+            32,
+            32
+          ],
+          "flip_body": [
+            32,
+            32
+          ]
+        },
+        "KM": {
+          "signal": 1,
+          "earliest": 1,
+          "decision": null,
+          "kind": "same",
+          "same_end": true,
+          "input_route_matrix": [
+            [
+              32,
+              32
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "clear": [
+            32,
+            32
+          ],
+          "flip_body": [
+            32,
+            32
+          ]
+        },
+        "TC": {
+          "signal": null,
+          "earliest": null,
+          "decision": null,
+          "kind": "same",
+          "same_end": true,
+          "input_route_matrix": [
+            [
+              52,
+              52
+            ],
+            [
+              52,
+              52
+            ]
+          ],
+          "clear": [
+            32,
+            32
+          ],
+          "flip_body": [
+            32,
+            32
+          ]
+        },
+        "old_counts": {
+          "K": {
+            "-8": 1,
+            "-7": 2,
+            "-6": 2,
+            "-5": 1,
+            "-4": 1,
+            "-3": 1,
+            "-2": 1,
+            "-1": 1
+          },
+          "B": {
+            "-8": 1,
+            "-7": 2,
+            "-6": 2,
+            "-5": 1,
+            "-4": 1,
+            "-3": 1,
+            "-2": 1,
+            "-1": 1
+          }
+        },
+        "visible_changes": [],
+        "chain": false,
+        "strict": false
+      },
+      "523": {
+        "KB": {
+          "signal": 1,
+          "earliest": 1,
+          "decision": 7,
+          "kind": "opposite",
+          "same_end": false,
+          "input_route_matrix": [
+            [
+              37,
+              31
+            ],
+            [
+              27,
+              31
+            ]
+          ],
+          "clear": [
+            27,
+            31
+          ],
+          "flip_body": [
+            27,
+            31
+          ]
+        },
+        "KM": {
+          "signal": 1,
+          "earliest": 1,
+          "decision": 7,
+          "kind": "opposite",
+          "same_end": false,
+          "input_route_matrix": [
+            [
+              37,
+              31
+            ],
+            [
+              27,
+              31
+            ]
+          ],
+          "clear": [
+            27,
+            31
+          ],
+          "flip_body": [
+            27,
+            31
+          ]
+        },
+        "TC": {
+          "signal": 3,
+          "earliest": 3,
+          "decision": null,
+          "kind": "same",
+          "same_end": true,
+          "input_route_matrix": [
+            [
+              51,
+              51
+            ],
+            [
+              51,
+              51
+            ]
+          ],
+          "clear": [
+            31,
+            31
+          ],
+          "flip_body": [
+            31,
+            31
+          ]
+        },
+        "old_counts": {
+          "K": {
+            "-6": 1,
+            "-5": 2,
+            "-4": 2,
+            "-3": 2,
+            "-2": 1,
+            "-1": 1
+          },
+          "B": {
+            "-7": 1,
+            "-6": 2,
+            "-5": 2,
+            "-4": 1,
+            "-3": 1,
+            "-2": 1,
+            "-1": 1
+          }
+        },
+        "visible_changes": [
+          -7,
+          -6,
+          -4,
+          -3
+        ],
+        "chain": false,
+        "strict": false
+      },
+      "631": {
+        "KB": {
+          "signal": 1,
+          "earliest": 1,
+          "decision": null,
+          "kind": "same",
+          "same_end": true,
+          "input_route_matrix": [
+            [
+              33,
+              33
+            ],
+            [
+              33,
+              33
+            ]
+          ],
+          "clear": [
+            33,
+            33
+          ],
+          "flip_body": [
+            33,
+            33
+          ]
+        },
+        "KM": {
+          "signal": 1,
+          "earliest": 1,
+          "decision": null,
+          "kind": "same",
+          "same_end": true,
+          "input_route_matrix": [
+            [
+              33,
+              33
+            ],
+            [
+              33,
+              33
+            ]
+          ],
+          "clear": [
+            33,
+            33
+          ],
+          "flip_body": [
+            33,
+            33
+          ]
+        },
+        "TC": {
+          "signal": null,
+          "earliest": null,
+          "decision": null,
+          "kind": "same",
+          "same_end": true,
+          "input_route_matrix": [
+            [
+              53,
+              53
+            ],
+            [
+              53,
+              53
+            ]
+          ],
+          "clear": [
+            33,
+            33
+          ],
+          "flip_body": [
+            33,
+            33
+          ]
+        },
+        "old_counts": {
+          "K": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 2,
+            "7": 2,
+            "8": 1
+          },
+          "B": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 2,
+            "7": 2,
+            "8": 1
+          }
+        },
+        "visible_changes": [],
+        "chain": false,
+        "strict": false
+      }
+    }
+  },
+  "programs": {
+    "calibration_mirrors": 122820,
+    "cells": 16,
+    "paired_rows": 4096,
+    "routes_checked": 32768,
+    "by_rule_and_initial_budget": {
+      "blind_3": {
+        "pairs": 1024,
+        "KB_signal": 868,
+        "KB_changed": 0,
+        "KB_switch": 0,
+        "KB_yield_diff": 228,
+        "KB_changed_better": 0,
+        "KB_changed_worse": 0,
+        "KM_signal": 784,
+        "KM_changed": 0,
+        "KM_switch": 0,
+        "KM_yield_diff": 220,
+        "KM_changed_better": 0,
+        "KM_changed_worse": 0,
+        "TC_signal": 0,
+        "TC_changed": 0,
+        "TC_switch": 0,
+        "TC_yield_diff": 0,
+        "TC_changed_better": 0,
+        "TC_changed_worse": 0,
+        "erased_changed": 0,
+        "T_vs_clear": 0,
+        "C_vs_clear": 0
+      },
+      "blind_10": {
+        "pairs": 1024,
+        "KB_signal": 916,
+        "KB_changed": 0,
+        "KB_switch": 0,
+        "KB_yield_diff": 448,
+        "KB_changed_better": 0,
+        "KB_changed_worse": 0,
+        "KM_signal": 1020,
+        "KM_changed": 0,
+        "KM_switch": 0,
+        "KM_yield_diff": 496,
+        "KM_changed_better": 0,
+        "KM_changed_worse": 0,
+        "TC_signal": 0,
+        "TC_changed": 0,
+        "TC_switch": 0,
+        "TC_yield_diff": 0,
+        "TC_changed_better": 0,
+        "TC_changed_worse": 0,
+        "erased_changed": 0,
+        "T_vs_clear": 0,
+        "C_vs_clear": 0
+      },
+      "slope_3": {
+        "pairs": 1024,
+        "KB_signal": 532,
+        "KB_changed": 532,
+        "KB_switch": 0,
+        "KB_yield_diff": 498,
+        "KB_changed_better": 266,
+        "KB_changed_worse": 232,
+        "KM_signal": 1024,
+        "KM_changed": 1024,
+        "KM_switch": 0,
+        "KM_yield_diff": 966,
+        "KM_changed_better": 488,
+        "KM_changed_worse": 478,
+        "TC_signal": 248,
+        "TC_changed": 248,
+        "TC_switch": 0,
+        "TC_yield_diff": 248,
+        "TC_changed_better": 124,
+        "TC_changed_worse": 124,
+        "erased_changed": 0,
+        "T_vs_clear": 248,
+        "C_vs_clear": 0
+      },
+      "slope_10": {
+        "pairs": 1024,
+        "KB_signal": 532,
+        "KB_changed": 0,
+        "KB_switch": 0,
+        "KB_yield_diff": 532,
+        "KB_changed_better": 0,
+        "KB_changed_worse": 0,
+        "KM_signal": 1024,
+        "KM_changed": 0,
+        "KM_switch": 0,
+        "KM_yield_diff": 1024,
+        "KM_changed_better": 0,
+        "KM_changed_worse": 0,
+        "TC_signal": 0,
+        "TC_changed": 0,
+        "TC_switch": 0,
+        "TC_yield_diff": 0,
+        "TC_changed_better": 0,
+        "TC_changed_worse": 0,
+        "erased_changed": 0,
+        "T_vs_clear": 0,
+        "C_vs_clear": 0
+      }
+    },
+    "short_matched_seeds": 62
+  },
+  "post_hoc": {
+    "pairs": 20,
+    "fits": {
+      "O": {
+        "n": 4,
+        "reserve": 0,
+        "first_drop": 4,
+        "erased": 0,
+        "reserve_changes_on_clear": 0
+      },
+      "middle": {
+        "n": 12,
+        "reserve": 11,
+        "first_drop": 0,
+        "erased": 10,
+        "reserve_changes_on_clear": 2
+      },
+      "third": {
+        "n": 8,
+        "reserve": 8,
+        "first_drop": 0,
+        "erased": 7,
+        "reserve_changes_on_clear": 1
+      }
+    },
+    "map307": [
+      [
+        8,
+        "opposite",
+        7
+      ],
+      [
+        9,
+        "stop",
+        9
+      ],
+      [
+        10,
+        "opposite",
+        8
+      ],
+      [
+        11,
+        "stop",
+        11
+      ],
+      [
+        12,
+        "opposite",
+        9
+      ]
+    ]
+  },
+  "rejected_mutations": [
+    "missing",
+    "duplicate",
+    "out_of_order",
+    "wrong_source",
+    "wrong_arm",
+    "wrong_body",
+    "wrong_slot",
+    "wrong_budget",
+    "wrong_sealed",
+    "wrong_returned",
+    "wrong_harvest",
+    "wrong_rejected",
+    "wrong_path",
+    "wrong_commands",
+    "forged_reply",
+    "uncleared_origin"
+  ],
+  "sha256": {
+    "PLAN.md": "12eb11a360f05b6a189e812392f2c68d08aabf2cba2544ebb4aec963ef1c2d8e",
+    "RETURN.md": "2ee10a58da7ace5575582b28f81e4a0164c1e717b590fc100467050a3f151821",
+    "batch01-04.jsonl": "f1101dbe672074ae733e039f13660a71e6ae1136891a2c1e400d2dacf0de0b33",
+    "batch05-07.jsonl": "ad4e1824c0374848adc67ba67d15fc6f49c05b8b86b37ae6f10854dfda43a2c8",
+    "batch08-10.jsonl": "bd1450ee1d3365cecc57fa9d2e21995be65bd7d35135155435239109625821c8",
+    "batch11-13.jsonl": "7eee2616ab37cac135c8727831852cbd6386a946794a981b2ef8fdf8b533311a",
+    "batch14-16.jsonl": "7c0f191f222aff8271218d7b5451763b12bde4917e99c2e3db83d9fd6c1aba04",
+    "batch17-20.jsonl": "f825ec96d760f38b5b57f00686d607a0d508b8a20f5320734144c38d16aa7db8",
+    "batch21-24.jsonl": "76a75873a5613217ba67626c373f0b979505edf7579cfb8ccca4fb0699e3c181",
+    "calibrate.py": "04655b71bbc1c73ae5f890228908fb4b12d819d526524c7a1cfe6141e9f44451",
+    "calibration.json": "2fa1fd62d74659060fd0f7ec6fdcd5e8779c9d15f0a2e2b169a5ac1f218316ac",
+    "checks.py": "ac64ca86d07c3c39880b20b54b78d4420687316ce4d68856cde2e732f2683cab",
+    "field.py": "16c115d131e657942a076d570c3a428c19955553a422079ea83e7bafdd468542",
+    "findings.py": "a4198a8dc67fbe31b7b37ce719d453a067aa79b7b1df5d0013028025655b54f3",
+    "independent.py": "3afa6e8476786abb7909524f083c437a554aa12cdd3594c8427d9c106b5030f6",
+    "program.json": "7516e408cd03a5fe2a79ea358679fc5d0fbf64250f2884c671c1c315f7472800",
+    "program.jsonl": "346415923b6acff8c42ccc7f4c1e4cac37809aad6e37f722c919e79398a1414b",
+    "program.py": "3544a5d17d84355cb2204285a6187be625d030bccc967451e9a3340ba0b43600",
+    "replay.py": "a0c828e791c40851536d1058d205078e9de8082b4dd0af63e4e57c56ea5f9c4b",
+    "replays.json": "3e122d3157bfb7ea639e32b4fb9f674d42ab470e9f4b321f7679ad6de9ba5e62",
+    "return_rule.json": "c1a92a31d25d3842bd6981515389394f6ddd909fa989b96f2f0e8a33a92b1a40",
+    "return_rule.py": "619cda5cfed2a7bf9240fdbef59a26541a3c688f809b47831afd0bdfd97e1d67",
+    "seats.py": "ec55fe48ef41d6f90890ddb019cf182a6a098abfabdc0b854c70c70071cfe398",
+    "yield_check.json": "8f5c636568435d12c003af28e5feebfc1fcc25846233a43dab928b8d5029b725",
+    "yield_check.py": "7cd351ec90d159b8bad92dec33fc333bf705b7e19ee8e8e035587a116989d240"
+  }
+}
