@@ -1,0 +1,60 @@
+{
+  "tables": 4096,
+  "units_per_table": 8,
+  "must_switch": {
+    "n": 1680,
+    "first": "001110"
+  },
+  "first_differs": {
+    "n": 2600,
+    "first": "000100"
+  },
+  "false_split": {
+    "n": 920,
+    "first": "000100"
+  },
+  "misread_hurts": {
+    "n": 2600,
+    "first": "000100"
+  },
+  "misread_ties": {
+    "n": 1496,
+    "first": "000000"
+  },
+  "misread_helps": {
+    "n": 0,
+    "first": null
+  },
+  "misread_hurts_despite_overlap": {
+    "n": 920,
+    "first": "000100"
+  },
+  "gain75": {
+    "n": 1392,
+    "first": "001110"
+  },
+  "no_gain75_disjoint": {
+    "n": 288,
+    "first": "001330"
+  },
+  "compromise75": {
+    "n": 0,
+    "first": null
+  },
+  "prior_compromise": {
+    "n": 30,
+    "first": "012310"
+  },
+  "mean_regret": {
+    "blind": 0.26953125,
+    "early": 0.0,
+    "irrelevant": 0.26953125,
+    "late": 0.26953125,
+    "swap_literal": 0.9375,
+    "swap_known": 0.0,
+    "risk75": 0.17578125,
+    "next_same": 0.0,
+    "next_flip": 0.0,
+    "next_new": 0.26953125
+  }
+}
