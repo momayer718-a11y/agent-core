@@ -1,6 +1,6 @@
 # 余光 · 独立换序测试 · 逐次访问
 
-已封存 20/54。每页均有实际题面、有效预演和终局。
+已封存 21/54。每页均有实际题面、有效预演和终局。
 
 [问题](../README.md) · [事前判据](../PLAN.md) · [固定分配](../orders.json)
 
@@ -28,3 +28,4 @@
 | 18 | [04-51-L](04-51-L.md) | 顺序 L | gpt-5.6-luna | 1 | wwwwiiiiiiiiiiiiiiiiiii | 419 | 256 |
 | 19 | [04-40-L](04-40-L.md) | 顺序 L | gpt-6.2-astra | 1 | viavia | 660 | 256 |
 | 20 | [04-42-J](04-42-J.md) | 顺序 J | gpt-5.6-luna | 1 | wwwwwvvvvvvvvvvviiii | 559 | 256 |
+| 21 | [04-49-J](04-49-J.md) | 顺序 J | gpt-6.2-astra | 1 | vvvvvvvii | 37 | 256 |
