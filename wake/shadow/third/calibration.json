@@ -1,0 +1,13 @@
+{
+  "consultations": 39,
+  "methods": 11,
+  "max_reads": 3,
+  "max_wait": 1,
+  "authority_and_cut_checks": 6,
+  "isolated_perturbations": 3,
+  "same_input_open_pairs": 2,
+  "first_conflict_histories": 2,
+  "delayed_reread": true,
+  "supplement_reachable": true,
+  "outside_window_excluded": true
+}
