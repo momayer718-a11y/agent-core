@@ -9,6 +9,7 @@ from capacity import capacity
 from checks import subset_check, shock_check
 from independent import verify_link, verify_one
 from masks import analyze
+from pressure import pressure
 from measurements import BASE, readrows, canonical, reconstruct, inputs, observe
 from yard import SEEDS, sides, initial, need
 
@@ -76,6 +77,7 @@ def calculations():
             verify_link(parent,begin,r["arm"],lock)
             if r["arm"]=="D":
                 shock_check(lock,parent)
+    need(canonical(pressure(starts,results))==canonical(read("pressure.json")),"price counterfactual")
     masks=analyze(starts,rows,results)
     chains=tracked(results,masks,locks,ends)
     stages=stage_stats(chains,results)
