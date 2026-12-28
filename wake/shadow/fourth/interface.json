@@ -1,0 +1,16 @@
+{
+  "examples": 6,
+  "rejected": [
+    "missing-panel",
+    "unexpected-mechanism",
+    "unexpected-truth",
+    "unexpected-masks",
+    "wrong-length",
+    "out-of-range",
+    "invalid-type",
+    "partial-intervention",
+    "duplicate-key",
+    "truncated"
+  ],
+  "clean_repeats": 10
+}
