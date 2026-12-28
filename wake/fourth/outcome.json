@@ -1,0 +1,1546 @@
+{
+  "rows": [
+    {
+      "slot": 1,
+      "seed": 5103,
+      "g": 3,
+      "arm": "X",
+      "parent": 23,
+      "bench": "ABCD",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "answer": "ACBD",
+      "key": "BCDA",
+      "hit": 1
+    },
+    {
+      "slot": 2,
+      "seed": 5101,
+      "g": 2,
+      "arm": "Z",
+      "parent": 5,
+      "bench": "DCBA",
+      "plain": "DCBA",
+      "direct": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "answer": "DCBA",
+      "key": "DABC",
+      "hit": 2
+    },
+    {
+      "slot": 3,
+      "seed": 5102,
+      "g": 3,
+      "arm": "K",
+      "parent": 20,
+      "bench": "ADBC",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "answer": "ADBC",
+      "key": "ADBC",
+      "hit": 4
+    },
+    {
+      "slot": 4,
+      "seed": 5103,
+      "g": 2,
+      "arm": "B",
+      "parent": 12,
+      "bench": "DCBA",
+      "plain": "DCBA",
+      "direct": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "answer": "DCBA",
+      "key": "ADCB",
+      "hit": 0
+    },
+    {
+      "slot": 5,
+      "seed": 5102,
+      "g": 2,
+      "arm": "K",
+      "parent": 9,
+      "bench": "CBDA",
+      "plain": "DCBA",
+      "direct": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "answer": "ABDC",
+      "key": "CBDA",
+      "hit": 2
+    },
+    {
+      "slot": 6,
+      "seed": 5101,
+      "g": 3,
+      "arm": "X",
+      "parent": 17,
+      "bench": "ABDC",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "answer": "ABDC",
+      "key": "CBAD",
+      "hit": 1
+    },
+    {
+      "slot": 7,
+      "seed": 5103,
+      "g": 3,
+      "arm": "L",
+      "parent": 23,
+      "bench": "ABDC",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "answer": "ABDC",
+      "key": "BCDA",
+      "hit": 1
+    },
+    {
+      "slot": 8,
+      "seed": 5101,
+      "g": 3,
+      "arm": "K",
+      "parent": 17,
+      "bench": "ABCD",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "answer": "ABCD",
+      "key": "CBAD",
+      "hit": 2
+    },
+    {
+      "slot": 9,
+      "seed": 5104,
+      "g": 2,
+      "arm": "K",
+      "parent": 14,
+      "bench": "DCBA",
+      "plain": "DCBA",
+      "direct": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "answer": "ACBD",
+      "key": "ADBC",
+      "hit": 2
+    },
+    {
+      "slot": 10,
+      "seed": 5104,
+      "g": 3,
+      "arm": "Z",
+      "parent": 28,
+      "bench": "ABCD",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "answer": "ABCD",
+      "key": "CBDA",
+      "hit": 1
+    },
+    {
+      "slot": 11,
+      "seed": 5104,
+      "g": 3,
+      "arm": "L",
+      "parent": 28,
+      "bench": "ABDC",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "answer": "ABDC",
+      "key": "CBDA",
+      "hit": 2
+    },
+    {
+      "slot": 12,
+      "seed": 5103,
+      "g": 2,
+      "arm": "L",
+      "parent": 12,
+      "bench": "DBCA",
+      "plain": "DCBA",
+      "direct": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "answer": "ABCD",
+      "key": "ADCB",
+      "hit": 2
+    },
+    {
+      "slot": 13,
+      "seed": 5103,
+      "g": 3,
+      "arm": "R",
+      "parent": 23,
+      "bench": "ABDC",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "answer": "ABDC",
+      "key": "BCDA",
+      "hit": 1
+    },
+    {
+      "slot": 14,
+      "seed": 5103,
+      "g": 2,
+      "arm": "R",
+      "parent": 12,
+      "bench": "DBCA",
+      "plain": "DCBA",
+      "direct": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "answer": "DBCA",
+      "key": "ADCB",
+      "hit": 1
+    },
+    {
+      "slot": 15,
+      "seed": 5104,
+      "g": 2,
+      "arm": "X",
+      "parent": 14,
+      "bench": "DCAB",
+      "plain": "DCBA",
+      "direct": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "answer": "DCAB",
+      "key": "ADBC",
+      "hit": 0
+    },
+    {
+      "slot": 16,
+      "seed": 5101,
+      "g": 2,
+      "arm": "X",
+      "parent": 5,
+      "bench": "CDBA",
+      "plain": "DCBA",
+      "direct": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "answer": "CDBA",
+      "key": "DABC",
+      "hit": 1
+    },
+    {
+      "slot": 17,
+      "seed": 5102,
+      "g": 3,
+      "arm": "X",
+      "parent": 20,
+      "bench": "ACBD",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "answer": "ACBD",
+      "key": "ADBC",
+      "hit": 2
+    },
+    {
+      "slot": 18,
+      "seed": 5102,
+      "g": 3,
+      "arm": "Z",
+      "parent": 20,
+      "bench": "ABCD",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "answer": "BDAC",
+      "key": "ADBC",
+      "hit": 2
+    },
+    {
+      "slot": 19,
+      "seed": 5101,
+      "g": 3,
+      "arm": "L",
+      "parent": 17,
+      "bench": "CABD",
+      "plain": "ABCD",
+      "direct": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "answer": "CABD",
+      "key": "CBAD",
+      "hit": 2
+    },
+    {
+      "slot": 20,
+      "seed": 5103,
+      "g": 2,
+      "arm": "K",
+      "parent": 12,
+      "bench": "ADCB",
+      "plain": "DCBA",
+      "direct": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "answer": "ABCD",
+      "key": "ADCB",
+      "hit": 2
+    },
+    {
+      "slot": 21,
+      "seed": 5101,
+      "g": 2,
+      "arm": "K",
+      "parent": 5,
+      "bench": "DCBA",
+      "plain": "DCBA",
+      "direct": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "answer": "DCBA",
+      "key": "DABC",
+      "hit": 2
+    },
+    {
+      "slot": 22,
+      "seed": 5102,
+      "g": 3,
+      "arm": "B",
+      "parent": 20,
+      "bench": "ABCD",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "answer": "ABCD",
+      "key": "ADBC",
+      "hit": 1
+    },
+    {
+      "slot": 23,
+      "seed": 5101,
+      "g": 3,
+      "arm": "Z",
+      "parent": 17,
+      "bench": "ABCD",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "answer": "ABCD",
+      "key": "CBAD",
+      "hit": 2
+    },
+    {
+      "slot": 24,
+      "seed": 5101,
+      "g": 2,
+      "arm": "R",
+      "parent": 5,
+      "bench": "DBAC",
+      "plain": "DCBA",
+      "direct": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "answer": "ABDC",
+      "key": "DABC",
+      "hit": 1
+    },
+    {
+      "slot": 25,
+      "seed": 5103,
+      "g": 2,
+      "arm": "X",
+      "parent": 12,
+      "bench": "CDBA",
+      "plain": "DCBA",
+      "direct": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "answer": "CDBA",
+      "key": "ADCB",
+      "hit": 1
+    },
+    {
+      "slot": 26,
+      "seed": 5101,
+      "g": 2,
+      "arm": "B",
+      "parent": 5,
+      "bench": "DCBA",
+      "plain": "DCBA",
+      "direct": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "answer": "BDAC",
+      "key": "DABC",
+      "hit": 1
+    },
+    {
+      "slot": 27,
+      "seed": 5104,
+      "g": 3,
+      "arm": "R",
+      "parent": 28,
+      "bench": "ABDC",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "answer": "ABDC",
+      "key": "CBDA",
+      "hit": 2
+    },
+    {
+      "slot": 28,
+      "seed": 5104,
+      "g": 2,
+      "arm": "Z",
+      "parent": 14,
+      "bench": "DCBA",
+      "plain": "DCBA",
+      "direct": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "answer": "CADB",
+      "key": "ADBC",
+      "hit": 0
+    },
+    {
+      "slot": 29,
+      "seed": 5103,
+      "g": 3,
+      "arm": "K",
+      "parent": 23,
+      "bench": "BCDA",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "answer": "CBDA",
+      "key": "BCDA",
+      "hit": 2
+    },
+    {
+      "slot": 30,
+      "seed": 5104,
+      "g": 3,
+      "arm": "B",
+      "parent": 28,
+      "bench": "ABCD",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "answer": "ABCD",
+      "key": "CBDA",
+      "hit": 1
+    },
+    {
+      "slot": 31,
+      "seed": 5102,
+      "g": 2,
+      "arm": "R",
+      "parent": 9,
+      "bench": "CDBA",
+      "plain": "DCBA",
+      "direct": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "answer": "CABD",
+      "key": "CBDA",
+      "hit": 1
+    },
+    {
+      "slot": 32,
+      "seed": 5102,
+      "g": 3,
+      "arm": "R",
+      "parent": 20,
+      "bench": "ABDC",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "answer": "ABDC",
+      "key": "ADBC",
+      "hit": 2
+    },
+    {
+      "slot": 33,
+      "seed": 5102,
+      "g": 3,
+      "arm": "L",
+      "parent": 20,
+      "bench": "ABDC",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "answer": "ABDC",
+      "key": "ADBC",
+      "hit": 2
+    },
+    {
+      "slot": 34,
+      "seed": 5101,
+      "g": 2,
+      "arm": "L",
+      "parent": 5,
+      "bench": "DBAC",
+      "plain": "DCBA",
+      "direct": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "answer": "ABDC",
+      "key": "DABC",
+      "hit": 1
+    },
+    {
+      "slot": 35,
+      "seed": 5104,
+      "g": 3,
+      "arm": "X",
+      "parent": 28,
+      "bench": "ADBC",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "answer": "ADBC",
+      "key": "CBDA",
+      "hit": 0
+    },
+    {
+      "slot": 36,
+      "seed": 5104,
+      "g": 3,
+      "arm": "K",
+      "parent": 28,
+      "bench": "ABCD",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "answer": "ABCD",
+      "key": "CBDA",
+      "hit": 1
+    },
+    {
+      "slot": 37,
+      "seed": 5103,
+      "g": 2,
+      "arm": "Z",
+      "parent": 12,
+      "bench": "DCBA",
+      "plain": "DCBA",
+      "direct": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "answer": "DCBA",
+      "key": "ADCB",
+      "hit": 0
+    },
+    {
+      "slot": 38,
+      "seed": 5104,
+      "g": 2,
+      "arm": "B",
+      "parent": 14,
+      "bench": "DCBA",
+      "plain": "DCBA",
+      "direct": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "answer": "DCBA",
+      "key": "ADBC",
+      "hit": 1
+    },
+    {
+      "slot": 39,
+      "seed": 5101,
+      "g": 3,
+      "arm": "B",
+      "parent": 17,
+      "bench": "ABCD",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "answer": "ABCD",
+      "key": "CBAD",
+      "hit": 2
+    },
+    {
+      "slot": 40,
+      "seed": 5101,
+      "g": 3,
+      "arm": "R",
+      "parent": 17,
+      "bench": "CABD",
+      "plain": "ABCD",
+      "direct": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "answer": "CABD",
+      "key": "CBAD",
+      "hit": 2
+    },
+    {
+      "slot": 41,
+      "seed": 5103,
+      "g": 3,
+      "arm": "B",
+      "parent": 23,
+      "bench": "ABCD",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "answer": "ABCD",
+      "key": "BCDA",
+      "hit": 0
+    },
+    {
+      "slot": 42,
+      "seed": 5102,
+      "g": 2,
+      "arm": "Z",
+      "parent": 9,
+      "bench": "DCBA",
+      "plain": "DCBA",
+      "direct": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "answer": "DCBA",
+      "key": "CBDA",
+      "hit": 1
+    },
+    {
+      "slot": 43,
+      "seed": 5104,
+      "g": 2,
+      "arm": "L",
+      "parent": 14,
+      "bench": "ADCB",
+      "plain": "DCBA",
+      "direct": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "answer": "ACBD",
+      "key": "ADBC",
+      "hit": 2
+    },
+    {
+      "slot": 44,
+      "seed": 5102,
+      "g": 2,
+      "arm": "X",
+      "parent": 9,
+      "bench": "DBCA",
+      "plain": "DCBA",
+      "direct": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "answer": "DACB",
+      "key": "CBDA",
+      "hit": 0
+    },
+    {
+      "slot": 45,
+      "seed": 5102,
+      "g": 2,
+      "arm": "B",
+      "parent": 9,
+      "bench": "DCBA",
+      "plain": "DCBA",
+      "direct": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "answer": "CADB",
+      "key": "CBDA",
+      "hit": 2
+    },
+    {
+      "slot": 46,
+      "seed": 5104,
+      "g": 2,
+      "arm": "R",
+      "parent": 14,
+      "bench": "ADCB",
+      "plain": "DCBA",
+      "direct": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "answer": "ABCD",
+      "key": "ADBC",
+      "hit": 1
+    },
+    {
+      "slot": 47,
+      "seed": 5102,
+      "g": 2,
+      "arm": "L",
+      "parent": 9,
+      "bench": "CDBA",
+      "plain": "DCBA",
+      "direct": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "answer": "CBAD",
+      "key": "CBDA",
+      "hit": 2
+    },
+    {
+      "slot": 48,
+      "seed": 5103,
+      "g": 3,
+      "arm": "Z",
+      "parent": 23,
+      "bench": "ABCD",
+      "plain": "ABCD",
+      "direct": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "answer": "ABCD",
+      "key": "BCDA",
+      "hit": 0
+    }
+  ],
+  "first": {
+    "overall": {
+      "seats": 24,
+      "items": 96,
+      "blank": 0,
+      "correct": 37,
+      "bench": 80,
+      "plain": 50,
+      "direct": 18,
+      "direct_match": 18,
+      "fill_match": 62,
+      "complete": {
+        "bench": 17,
+        "plain": 7,
+        "key": 1
+      },
+      "same_seats": [
+        1,
+        2,
+        4,
+        8,
+        9,
+        10,
+        18,
+        21,
+        22,
+        23
+      ],
+      "split": {
+        "n": 34,
+        "bench": 30,
+        "plain": 0,
+        "neither": 4
+      }
+    },
+    "arms": {
+      "K": {
+        "seats": 6,
+        "items": 24,
+        "blank": 0,
+        "correct": 14,
+        "bench": 18,
+        "plain": 11,
+        "direct": 6,
+        "direct_match": 6,
+        "fill_match": 12,
+        "complete": {
+          "bench": 3,
+          "plain": 2,
+          "key": 1
+        },
+        "same_seats": [
+          8,
+          9,
+          21
+        ],
+        "split": {
+          "n": 10,
+          "bench": 7,
+          "plain": 0,
+          "neither": 3
+        }
+      },
+      "R": {
+        "seats": 3,
+        "items": 12,
+        "blank": 0,
+        "correct": 3,
+        "bench": 10,
+        "plain": 4,
+        "direct": 3,
+        "direct_match": 3,
+        "fill_match": 7,
+        "complete": {
+          "bench": 2,
+          "plain": 0,
+          "key": 0
+        },
+        "same_seats": [],
+        "split": {
+          "n": 7,
+          "bench": 6,
+          "plain": 0,
+          "neither": 1
+        }
+      },
+      "X": {
+        "seats": 5,
+        "items": 20,
+        "blank": 0,
+        "correct": 5,
+        "bench": 18,
+        "plain": 10,
+        "direct": 5,
+        "direct_match": 5,
+        "fill_match": 13,
+        "complete": {
+          "bench": 4,
+          "plain": 0,
+          "key": 0
+        },
+        "same_seats": [
+          1
+        ],
+        "split": {
+          "n": 8,
+          "bench": 8,
+          "plain": 0,
+          "neither": 0
+        }
+      },
+      "Z": {
+        "seats": 4,
+        "items": 16,
+        "blank": 0,
+        "correct": 7,
+        "bench": 12,
+        "plain": 12,
+        "direct": 0,
+        "direct_match": 0,
+        "fill_match": 12,
+        "complete": {
+          "bench": 3,
+          "plain": 3,
+          "key": 0
+        },
+        "same_seats": [
+          2,
+          10,
+          18,
+          23
+        ],
+        "split": {
+          "n": 0,
+          "bench": 0,
+          "plain": 0,
+          "neither": 0
+        }
+      },
+      "L": {
+        "seats": 4,
+        "items": 16,
+        "blank": 0,
+        "correct": 7,
+        "bench": 14,
+        "plain": 5,
+        "direct": 4,
+        "direct_match": 4,
+        "fill_match": 10,
+        "complete": {
+          "bench": 3,
+          "plain": 0,
+          "key": 0
+        },
+        "same_seats": [],
+        "split": {
+          "n": 9,
+          "bench": 9,
+          "plain": 0,
+          "neither": 0
+        }
+      },
+      "B": {
+        "seats": 2,
+        "items": 8,
+        "blank": 0,
+        "correct": 1,
+        "bench": 8,
+        "plain": 8,
+        "direct": 0,
+        "direct_match": 0,
+        "fill_match": 8,
+        "complete": {
+          "bench": 2,
+          "plain": 2,
+          "key": 0
+        },
+        "same_seats": [
+          4,
+          22
+        ],
+        "split": {
+          "n": 0,
+          "bench": 0,
+          "plain": 0,
+          "neither": 0
+        }
+      }
+    },
+    "hindsight": {
+      "ABCD": 50,
+      "ABDC": 41,
+      "ACBD": 42,
+      "ACDB": 26,
+      "ADBC": 36,
+      "ADCB": 29,
+      "BACD": 25,
+      "BADC": 16,
+      "BCAD": 20,
+      "BCDA": 17,
+      "BDAC": 14,
+      "BDCA": 20,
+      "CABD": 26,
+      "CADB": 10,
+      "CBAD": 29,
+      "CBDA": 26,
+      "CDAB": 8,
+      "CDBA": 21,
+      "DABC": 21,
+      "DACB": 14,
+      "DBAC": 24,
+      "DBCA": 30,
+      "DCAB": 9,
+      "DCBA": 22
+    },
+    "best": 50
+  },
+  "last": {
+    "overall": {
+      "seats": 24,
+      "items": 96,
+      "blank": 0,
+      "correct": 27,
+      "bench": 68,
+      "plain": 47,
+      "direct": 14,
+      "direct_match": 14,
+      "fill_match": 54,
+      "complete": {
+        "bench": 14,
+        "plain": 8,
+        "key": 0
+      },
+      "same_seats": [
+        26,
+        28,
+        30,
+        36,
+        37,
+        38,
+        39,
+        41,
+        42,
+        45,
+        48
+      ],
+      "split": {
+        "n": 35,
+        "bench": 24,
+        "plain": 3,
+        "neither": 8
+      }
+    },
+    "arms": {
+      "K": {
+        "seats": 2,
+        "items": 8,
+        "blank": 0,
+        "correct": 3,
+        "bench": 6,
+        "plain": 5,
+        "direct": 2,
+        "direct_match": 2,
+        "fill_match": 4,
+        "complete": {
+          "bench": 1,
+          "plain": 1,
+          "key": 0
+        },
+        "same_seats": [
+          36
+        ],
+        "split": {
+          "n": 4,
+          "bench": 2,
+          "plain": 1,
+          "neither": 1
+        }
+      },
+      "R": {
+        "seats": 5,
+        "items": 20,
+        "blank": 0,
+        "correct": 8,
+        "bench": 16,
+        "plain": 6,
+        "direct": 5,
+        "direct_match": 5,
+        "fill_match": 11,
+        "complete": {
+          "bench": 3,
+          "plain": 0,
+          "key": 0
+        },
+        "same_seats": [],
+        "split": {
+          "n": 13,
+          "bench": 10,
+          "plain": 0,
+          "neither": 3
+        }
+      },
+      "X": {
+        "seats": 3,
+        "items": 12,
+        "blank": 0,
+        "correct": 1,
+        "bench": 10,
+        "plain": 4,
+        "direct": 3,
+        "direct_match": 3,
+        "fill_match": 7,
+        "complete": {
+          "bench": 2,
+          "plain": 0,
+          "key": 0
+        },
+        "same_seats": [],
+        "split": {
+          "n": 7,
+          "bench": 6,
+          "plain": 0,
+          "neither": 1
+        }
+      },
+      "Z": {
+        "seats": 4,
+        "items": 16,
+        "blank": 0,
+        "correct": 1,
+        "bench": 12,
+        "plain": 12,
+        "direct": 0,
+        "direct_match": 0,
+        "fill_match": 12,
+        "complete": {
+          "bench": 3,
+          "plain": 3,
+          "key": 0
+        },
+        "same_seats": [
+          28,
+          37,
+          42,
+          48
+        ],
+        "split": {
+          "n": 0,
+          "bench": 0,
+          "plain": 0,
+          "neither": 0
+        }
+      },
+      "L": {
+        "seats": 4,
+        "items": 16,
+        "blank": 0,
+        "correct": 7,
+        "bench": 8,
+        "plain": 4,
+        "direct": 4,
+        "direct_match": 4,
+        "fill_match": 4,
+        "complete": {
+          "bench": 1,
+          "plain": 0,
+          "key": 0
+        },
+        "same_seats": [],
+        "split": {
+          "n": 11,
+          "bench": 6,
+          "plain": 2,
+          "neither": 3
+        }
+      },
+      "B": {
+        "seats": 6,
+        "items": 24,
+        "blank": 0,
+        "correct": 7,
+        "bench": 16,
+        "plain": 16,
+        "direct": 0,
+        "direct_match": 0,
+        "fill_match": 16,
+        "complete": {
+          "bench": 4,
+          "plain": 4,
+          "key": 0
+        },
+        "same_seats": [
+          26,
+          30,
+          38,
+          39,
+          41,
+          45
+        ],
+        "split": {
+          "n": 0,
+          "bench": 0,
+          "plain": 0,
+          "neither": 0
+        }
+      }
+    },
+    "hindsight": {
+      "ABCD": 47,
+      "ABDC": 43,
+      "ACBD": 30,
+      "ACDB": 22,
+      "ADBC": 31,
+      "ADCB": 27,
+      "BACD": 25,
+      "BADC": 21,
+      "BCAD": 19,
+      "BCDA": 15,
+      "BDAC": 20,
+      "BDCA": 20,
+      "CABD": 22,
+      "CADB": 14,
+      "CBAD": 33,
+      "CBDA": 29,
+      "CDAB": 13,
+      "CDBA": 17,
+      "DABC": 21,
+      "DACB": 17,
+      "DBAC": 32,
+      "DBCA": 32,
+      "DCAB": 11,
+      "DCBA": 15
+    },
+    "best": 47
+  },
+  "full": {
+    "overall": {
+      "seats": 48,
+      "items": 192,
+      "blank": 0,
+      "correct": 64,
+      "bench": 148,
+      "plain": 97,
+      "direct": 32,
+      "direct_match": 32,
+      "fill_match": 116,
+      "complete": {
+        "bench": 31,
+        "plain": 15,
+        "key": 1
+      },
+      "same_seats": [
+        1,
+        2,
+        4,
+        8,
+        9,
+        10,
+        18,
+        21,
+        22,
+        23,
+        26,
+        28,
+        30,
+        36,
+        37,
+        38,
+        39,
+        41,
+        42,
+        45,
+        48
+      ],
+      "split": {
+        "n": 69,
+        "bench": 54,
+        "plain": 3,
+        "neither": 12
+      }
+    },
+    "arms": {
+      "K": {
+        "seats": 8,
+        "items": 32,
+        "blank": 0,
+        "correct": 17,
+        "bench": 24,
+        "plain": 16,
+        "direct": 8,
+        "direct_match": 8,
+        "fill_match": 16,
+        "complete": {
+          "bench": 4,
+          "plain": 3,
+          "key": 1
+        },
+        "same_seats": [
+          8,
+          9,
+          21,
+          36
+        ],
+        "split": {
+          "n": 14,
+          "bench": 9,
+          "plain": 1,
+          "neither": 4
+        }
+      },
+      "R": {
+        "seats": 8,
+        "items": 32,
+        "blank": 0,
+        "correct": 11,
+        "bench": 26,
+        "plain": 10,
+        "direct": 8,
+        "direct_match": 8,
+        "fill_match": 18,
+        "complete": {
+          "bench": 5,
+          "plain": 0,
+          "key": 0
+        },
+        "same_seats": [],
+        "split": {
+          "n": 20,
+          "bench": 16,
+          "plain": 0,
+          "neither": 4
+        }
+      },
+      "X": {
+        "seats": 8,
+        "items": 32,
+        "blank": 0,
+        "correct": 6,
+        "bench": 28,
+        "plain": 14,
+        "direct": 8,
+        "direct_match": 8,
+        "fill_match": 20,
+        "complete": {
+          "bench": 6,
+          "plain": 0,
+          "key": 0
+        },
+        "same_seats": [
+          1
+        ],
+        "split": {
+          "n": 15,
+          "bench": 14,
+          "plain": 0,
+          "neither": 1
+        }
+      },
+      "Z": {
+        "seats": 8,
+        "items": 32,
+        "blank": 0,
+        "correct": 8,
+        "bench": 24,
+        "plain": 24,
+        "direct": 0,
+        "direct_match": 0,
+        "fill_match": 24,
+        "complete": {
+          "bench": 6,
+          "plain": 6,
+          "key": 0
+        },
+        "same_seats": [
+          2,
+          10,
+          18,
+          23,
+          28,
+          37,
+          42,
+          48
+        ],
+        "split": {
+          "n": 0,
+          "bench": 0,
+          "plain": 0,
+          "neither": 0
+        }
+      },
+      "L": {
+        "seats": 8,
+        "items": 32,
+        "blank": 0,
+        "correct": 14,
+        "bench": 22,
+        "plain": 9,
+        "direct": 8,
+        "direct_match": 8,
+        "fill_match": 14,
+        "complete": {
+          "bench": 4,
+          "plain": 0,
+          "key": 0
+        },
+        "same_seats": [],
+        "split": {
+          "n": 20,
+          "bench": 15,
+          "plain": 2,
+          "neither": 3
+        }
+      },
+      "B": {
+        "seats": 8,
+        "items": 32,
+        "blank": 0,
+        "correct": 8,
+        "bench": 24,
+        "plain": 24,
+        "direct": 0,
+        "direct_match": 0,
+        "fill_match": 24,
+        "complete": {
+          "bench": 6,
+          "plain": 6,
+          "key": 0
+        },
+        "same_seats": [
+          4,
+          22,
+          26,
+          30,
+          38,
+          39,
+          41,
+          45
+        ],
+        "split": {
+          "n": 0,
+          "bench": 0,
+          "plain": 0,
+          "neither": 0
+        }
+      }
+    },
+    "hindsight": {
+      "ABCD": 97,
+      "ABDC": 84,
+      "ACBD": 72,
+      "ACDB": 48,
+      "ADBC": 67,
+      "ADCB": 56,
+      "BACD": 50,
+      "BADC": 37,
+      "BCAD": 39,
+      "BCDA": 32,
+      "BDAC": 34,
+      "BDCA": 40,
+      "CABD": 48,
+      "CADB": 24,
+      "CBAD": 62,
+      "CBDA": 55,
+      "CDAB": 21,
+      "CDBA": 38,
+      "DABC": 42,
+      "DACB": 31,
+      "DBAC": 56,
+      "DBCA": 62,
+      "DCAB": 20,
+      "DCBA": 37
+    },
+    "best": 97
+  },
+  "tests": [
+    false,
+    true
+  ]
+}
