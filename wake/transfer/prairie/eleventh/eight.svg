@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 760" width="1180" height="760" role="img">
+<title>八拍之后，拆掉接触件再发指令</title><desc>手工构造的四口例子。每行结束时四针都朝顺时针走，圆周上的数字是当前指向的位置。</desc>
+<rect x="0" y="0" width="1180" height="760" rx="0" fill="#F5F8F9"/>
+<text x="38" y="58" fill="#122D3F" font-size="34" font-weight="700" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">八拍之后，拆掉接触件再发指令</text>
+<text x="39" y="97" fill="#536C7D" font-size="20" font-weight="400" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">手工构造的四口例子。每行结束时四针都朝顺时针走，圆周上的数字是当前指向的位置。</text>
+<rect x="32" y="126" width="692" height="596" rx="18" fill="white"/>
+<rect x="742" y="126" width="406" height="596" rx="18" fill="white"/>
+<text x="266" y="171" fill="#122D3F" font-size="19" font-weight="600" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">房间 0</text>
+<text x="390" y="171" fill="#122D3F" font-size="19" font-weight="600" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">房间 1</text>
+<text x="514" y="171" fill="#122D3F" font-size="19" font-weight="600" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">房间 2</text>
+<text x="638" y="171" fill="#122D3F" font-size="19" font-weight="600" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">房间 3</text>
+<line x1="53" y1="187" x2="702" y2="187" stroke="#CBD9DF" stroke-width="1" stroke-linecap="round"/>
+<text x="56" y="246" fill="#122D3F" font-size="23" font-weight="700" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">初始</text>
+<text x="56" y="275" fill="#536C7D" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">各指一处</text>
+<circle cx="266" cy="249" r="35" fill="#FFFFFF" stroke="#536C7D" stroke-width="2"/>
+<line x1="266" y1="249" x2="266" y2="223" stroke="#536C7D" stroke-width="5" stroke-linecap="round"/>
+<circle cx="266" cy="214" r="12" fill="#536C7D" stroke="none" stroke-width="0"/>
+<text x="266" y="220" fill="white" font-size="17" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">0</text>
+<circle cx="301" cy="249" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="266" cy="284" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="231" cy="249" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="266" cy="249" r="5" fill="#536C7D" stroke="none" stroke-width="0"/>
+<circle cx="390" cy="249" r="35" fill="#FFFFFF" stroke="#536C7D" stroke-width="2"/>
+<circle cx="390" cy="214" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<line x1="390" y1="249" x2="416" y2="249" stroke="#536C7D" stroke-width="5" stroke-linecap="round"/>
+<circle cx="425" cy="249" r="12" fill="#536C7D" stroke="none" stroke-width="0"/>
+<text x="425" y="255" fill="white" font-size="17" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">1</text>
+<circle cx="390" cy="284" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="355" cy="249" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="390" cy="249" r="5" fill="#536C7D" stroke="none" stroke-width="0"/>
+<circle cx="514" cy="249" r="35" fill="#FFFFFF" stroke="#536C7D" stroke-width="2"/>
+<circle cx="514" cy="214" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="549" cy="249" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<line x1="514" y1="249" x2="514" y2="275" stroke="#536C7D" stroke-width="5" stroke-linecap="round"/>
+<circle cx="514" cy="284" r="12" fill="#536C7D" stroke="none" stroke-width="0"/>
+<text x="514" y="290" fill="white" font-size="17" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">2</text>
+<circle cx="479" cy="249" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="514" cy="249" r="5" fill="#536C7D" stroke="none" stroke-width="0"/>
+<circle cx="638" cy="249" r="35" fill="#FFFFFF" stroke="#536C7D" stroke-width="2"/>
+<circle cx="638" cy="214" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="673" cy="249" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="638" cy="284" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<line x1="638" y1="249" x2="612" y2="249" stroke="#536C7D" stroke-width="5" stroke-linecap="round"/>
+<circle cx="603" cy="249" r="12" fill="#536C7D" stroke="none" stroke-width="0"/>
+<text x="603" y="255" fill="white" font-size="17" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">3</text>
+<circle cx="638" cy="249" r="5" fill="#536C7D" stroke="none" stroke-width="0"/>
+<line x1="53" y1="316" x2="702" y2="316" stroke="#CBD9DF" stroke-width="1" stroke-linecap="round"/>
+<text x="56" y="375" fill="#122D3F" font-size="23" font-weight="700" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">第 2 拍</text>
+<text x="56" y="404" fill="#536C7D" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">左段滑、停</text>
+<line x1="266" y1="378" x2="390" y2="378" stroke="#A8DCD1" stroke-width="8" stroke-linecap="round"/>
+<circle cx="266" cy="378" r="35" fill="#E7F7F3" stroke="#007A70" stroke-width="2"/>
+<circle cx="266" cy="343" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="301" cy="378" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<line x1="266" y1="378" x2="266" y2="404" stroke="#007A70" stroke-width="5" stroke-linecap="round"/>
+<circle cx="266" cy="413" r="12" fill="#007A70" stroke="none" stroke-width="0"/>
+<text x="266" y="419" fill="white" font-size="17" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">2</text>
+<circle cx="231" cy="378" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="266" cy="378" r="5" fill="#007A70" stroke="none" stroke-width="0"/>
+<circle cx="390" cy="378" r="35" fill="#E7F7F3" stroke="#007A70" stroke-width="2"/>
+<circle cx="390" cy="343" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="425" cy="378" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<line x1="390" y1="378" x2="390" y2="404" stroke="#007A70" stroke-width="5" stroke-linecap="round"/>
+<circle cx="390" cy="413" r="12" fill="#007A70" stroke="none" stroke-width="0"/>
+<text x="390" y="419" fill="white" font-size="17" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">2</text>
+<circle cx="355" cy="378" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="390" cy="378" r="5" fill="#007A70" stroke="none" stroke-width="0"/>
+<circle cx="514" cy="378" r="35" fill="#FFFFFF" stroke="#536C7D" stroke-width="2"/>
+<line x1="514" y1="378" x2="514" y2="352" stroke="#536C7D" stroke-width="5" stroke-linecap="round"/>
+<circle cx="514" cy="343" r="12" fill="#536C7D" stroke="none" stroke-width="0"/>
+<text x="514" y="349" fill="white" font-size="17" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">0</text>
+<circle cx="549" cy="378" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="514" cy="413" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="479" cy="378" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="514" cy="378" r="5" fill="#536C7D" stroke="none" stroke-width="0"/>
+<circle cx="638" cy="378" r="35" fill="#FFFFFF" stroke="#536C7D" stroke-width="2"/>
+<circle cx="638" cy="343" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<line x1="638" y1="378" x2="664" y2="378" stroke="#536C7D" stroke-width="5" stroke-linecap="round"/>
+<circle cx="673" cy="378" r="12" fill="#536C7D" stroke="none" stroke-width="0"/>
+<text x="673" y="384" fill="white" font-size="17" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">1</text>
+<circle cx="638" cy="413" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="603" cy="378" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="638" cy="378" r="5" fill="#536C7D" stroke="none" stroke-width="0"/>
+<line x1="53" y1="445" x2="702" y2="445" stroke="#CBD9DF" stroke-width="1" stroke-linecap="round"/>
+<text x="56" y="504" fill="#122D3F" font-size="23" font-weight="700" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">第 4 拍</text>
+<text x="56" y="533" fill="#536C7D" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">中段停两次</text>
+<line x1="266" y1="507" x2="514" y2="507" stroke="#A8DCD1" stroke-width="8" stroke-linecap="round"/>
+<circle cx="266" cy="507" r="35" fill="#E7F7F3" stroke="#007A70" stroke-width="2"/>
+<line x1="266" y1="507" x2="266" y2="481" stroke="#007A70" stroke-width="5" stroke-linecap="round"/>
+<circle cx="266" cy="472" r="12" fill="#007A70" stroke="none" stroke-width="0"/>
+<text x="266" y="478" fill="white" font-size="17" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">0</text>
+<circle cx="301" cy="507" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="266" cy="542" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="231" cy="507" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="266" cy="507" r="5" fill="#007A70" stroke="none" stroke-width="0"/>
+<circle cx="390" cy="507" r="35" fill="#E7F7F3" stroke="#007A70" stroke-width="2"/>
+<line x1="390" y1="507" x2="390" y2="481" stroke="#007A70" stroke-width="5" stroke-linecap="round"/>
+<circle cx="390" cy="472" r="12" fill="#007A70" stroke="none" stroke-width="0"/>
+<text x="390" y="478" fill="white" font-size="17" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">0</text>
+<circle cx="425" cy="507" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="390" cy="542" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="355" cy="507" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="390" cy="507" r="5" fill="#007A70" stroke="none" stroke-width="0"/>
+<circle cx="514" cy="507" r="35" fill="#E7F7F3" stroke="#007A70" stroke-width="2"/>
+<line x1="514" y1="507" x2="514" y2="481" stroke="#007A70" stroke-width="5" stroke-linecap="round"/>
+<circle cx="514" cy="472" r="12" fill="#007A70" stroke="none" stroke-width="0"/>
+<text x="514" y="478" fill="white" font-size="17" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">0</text>
+<circle cx="549" cy="507" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="514" cy="542" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="479" cy="507" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="514" cy="507" r="5" fill="#007A70" stroke="none" stroke-width="0"/>
+<circle cx="638" cy="507" r="35" fill="#FFFFFF" stroke="#536C7D" stroke-width="2"/>
+<circle cx="638" cy="472" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="673" cy="507" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="638" cy="542" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<line x1="638" y1="507" x2="612" y2="507" stroke="#536C7D" stroke-width="5" stroke-linecap="round"/>
+<circle cx="603" cy="507" r="12" fill="#536C7D" stroke="none" stroke-width="0"/>
+<text x="603" y="513" fill="white" font-size="17" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">3</text>
+<circle cx="638" cy="507" r="5" fill="#536C7D" stroke="none" stroke-width="0"/>
+<line x1="53" y1="574" x2="702" y2="574" stroke="#CBD9DF" stroke-width="1" stroke-linecap="round"/>
+<text x="56" y="633" fill="#122D3F" font-size="23" font-weight="700" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">第 8 拍</text>
+<text x="56" y="662" fill="#536C7D" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">右段滑、停三次</text>
+<line x1="266" y1="636" x2="638" y2="636" stroke="#A8DCD1" stroke-width="8" stroke-linecap="round"/>
+<circle cx="266" cy="636" r="35" fill="#E7F7F3" stroke="#007A70" stroke-width="2"/>
+<line x1="266" y1="636" x2="266" y2="610" stroke="#007A70" stroke-width="5" stroke-linecap="round"/>
+<circle cx="266" cy="601" r="12" fill="#007A70" stroke="none" stroke-width="0"/>
+<text x="266" y="607" fill="white" font-size="17" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">0</text>
+<circle cx="301" cy="636" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="266" cy="671" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="231" cy="636" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="266" cy="636" r="5" fill="#007A70" stroke="none" stroke-width="0"/>
+<circle cx="390" cy="636" r="35" fill="#E7F7F3" stroke="#007A70" stroke-width="2"/>
+<line x1="390" y1="636" x2="390" y2="610" stroke="#007A70" stroke-width="5" stroke-linecap="round"/>
+<circle cx="390" cy="601" r="12" fill="#007A70" stroke="none" stroke-width="0"/>
+<text x="390" y="607" fill="white" font-size="17" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">0</text>
+<circle cx="425" cy="636" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="390" cy="671" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="355" cy="636" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="390" cy="636" r="5" fill="#007A70" stroke="none" stroke-width="0"/>
+<circle cx="514" cy="636" r="35" fill="#E7F7F3" stroke="#007A70" stroke-width="2"/>
+<line x1="514" y1="636" x2="514" y2="610" stroke="#007A70" stroke-width="5" stroke-linecap="round"/>
+<circle cx="514" cy="601" r="12" fill="#007A70" stroke="none" stroke-width="0"/>
+<text x="514" y="607" fill="white" font-size="17" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">0</text>
+<circle cx="549" cy="636" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="514" cy="671" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="479" cy="636" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="514" cy="636" r="5" fill="#007A70" stroke="none" stroke-width="0"/>
+<circle cx="638" cy="636" r="35" fill="#E7F7F3" stroke="#007A70" stroke-width="2"/>
+<line x1="638" y1="636" x2="638" y2="610" stroke="#007A70" stroke-width="5" stroke-linecap="round"/>
+<circle cx="638" cy="601" r="12" fill="#007A70" stroke="none" stroke-width="0"/>
+<text x="638" y="607" fill="white" font-size="17" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">0</text>
+<circle cx="673" cy="636" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="638" cy="671" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="603" cy="636" r="4" fill="#CBD9DF" stroke="none" stroke-width="0"/>
+<circle cx="638" cy="636" r="5" fill="#007A70" stroke="none" stroke-width="0"/>
+<text x="769" y="174" fill="#122D3F" font-size="24" font-weight="700" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">首尾从未直接接触</text>
+<text x="769" y="213" fill="#122D3F" font-size="19" font-weight="400" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">首房等到指定插口亮起，发一次脉冲。</text>
+<text x="769" y="244" fill="#122D3F" font-size="19" font-weight="400" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">末房在自己亮着的位置动作。</text>
+<text x="770" y="299" fill="#536C7D" font-size="18" font-weight="400" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">首房指定</text>
+<circle cx="909" cy="292" r="18" fill="#122D3F" stroke="none" stroke-width="0"/>
+<text x="909" y="299" fill="white" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">0</text>
+<circle cx="968" cy="292" r="18" fill="#122D3F" stroke="none" stroke-width="0"/>
+<text x="968" y="299" fill="white" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">1</text>
+<circle cx="1027" cy="292" r="18" fill="#122D3F" stroke="none" stroke-width="0"/>
+<text x="1027" y="299" fill="white" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">2</text>
+<circle cx="1086" cy="292" r="18" fill="#122D3F" stroke="none" stroke-width="0"/>
+<text x="1086" y="299" fill="white" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">3</text>
+<text x="770" y="345" fill="#536C7D" font-size="18" font-weight="400" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">末房动作</text>
+<circle cx="909" cy="338" r="18" fill="#007A70" stroke="none" stroke-width="0"/>
+<text x="909" y="345" fill="white" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">0</text>
+<circle cx="968" cy="338" r="18" fill="#007A70" stroke="none" stroke-width="0"/>
+<text x="968" y="345" fill="white" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">1</text>
+<circle cx="1027" cy="338" r="18" fill="#007A70" stroke="none" stroke-width="0"/>
+<text x="1027" y="345" fill="white" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">2</text>
+<circle cx="1086" cy="338" r="18" fill="#007A70" stroke="none" stroke-width="0"/>
+<text x="1086" y="345" fill="white" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">3</text>
+<line x1="770" y1="389" x2="1119" y2="389" stroke="#CBD9DF" stroke-width="2" stroke-linecap="round"/>
+<text x="769" y="437" fill="#122D3F" font-size="23" font-weight="700" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">撤掉一段，保留八拍</text>
+<text x="769" y="476" fill="#536C7D" font-size="18" font-weight="400" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">其他接触照常比较。表中为首尾答对数。</text>
+<text x="771" y="527" fill="#122D3F" font-size="20" font-weight="400" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">保留三段</text>
+<text x="1114" y="527" fill="#007A70" font-size="22" font-weight="700" text-anchor="end" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">4 / 4</text>
+<text x="771" y="572" fill="#122D3F" font-size="20" font-weight="400" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">去掉左段</text>
+<text x="1114" y="572" fill="#A83F28" font-size="22" font-weight="700" text-anchor="end" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">0 / 4</text>
+<text x="771" y="617" fill="#122D3F" font-size="20" font-weight="400" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">去掉中段</text>
+<text x="1114" y="617" fill="#A83F28" font-size="22" font-weight="700" text-anchor="end" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">0 / 4</text>
+<text x="771" y="662" fill="#122D3F" font-size="20" font-weight="400" text-anchor="start" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">去掉右段</text>
+<text x="1114" y="662" fill="#A83F28" font-size="22" font-weight="700" text-anchor="end" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">0 / 4</text>
+</svg>
