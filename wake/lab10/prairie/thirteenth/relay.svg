@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="838" viewBox="0 0 1200 838">
+<title>近端卸货后，另外六台才陆续换接</title><desc>八台都在吊货。橙色时段为近端提货期。圆点是换接时刻，绿色条表示此后两端使用同一根轴。</desc>
+<g font-family="sans-serif">
+<rect x="0" y="0" width="1200" height="838" rx="0" fill="#fcfbf6"/>
+<rect x="44" y="35" width="7" height="39" rx="0" fill="#08695f"/>
+<text x="72" y="68" font-size="36" fill="#183349" font-weight="700" text-anchor="start">近端卸货后，另外六台才陆续换接</text>
+<text x="44" y="113" font-size="22" fill="#4a6072" font-weight="400" text-anchor="start">八台都在吊货。橙色时段为近端提货期。圆点是换接时刻，绿色条表示此后两端使用同一根轴。</text>
+<path d="M44 142 L1156 142" fill="none" stroke="#cad6d5" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="299.6" y="196" width="97.719" height="447" rx="0" fill="#f9e1ca"/>
+<path d="M218.0 198 L218.0 646" fill="none" stroke="#cad6d5" stroke-width="1.5" stroke-linecap="round"/>
+<text x="218.0" y="679" font-size="19" fill="#4a6072" font-weight="500" text-anchor="middle">0</text>
+<path d="M354.0 198 L354.0 646" fill="none" stroke="#cad6d5" stroke-width="1.5" stroke-linecap="round"/>
+<text x="354.0" y="679" font-size="19" fill="#4a6072" font-weight="500" text-anchor="middle">10</text>
+<path d="M490.0 198 L490.0 646" fill="none" stroke="#cad6d5" stroke-width="1.5" stroke-linecap="round"/>
+<text x="490.0" y="679" font-size="19" fill="#4a6072" font-weight="500" text-anchor="middle">20</text>
+<path d="M626.0 198 L626.0 646" fill="none" stroke="#cad6d5" stroke-width="1.5" stroke-linecap="round"/>
+<text x="626.0" y="679" font-size="19" fill="#4a6072" font-weight="500" text-anchor="middle">30</text>
+<path d="M762.0 198 L762.0 646" fill="none" stroke="#cad6d5" stroke-width="1.5" stroke-linecap="round"/>
+<text x="762.0" y="679" font-size="19" fill="#4a6072" font-weight="500" text-anchor="middle">40</text>
+<path d="M898.0 198 L898.0 646" fill="none" stroke="#cad6d5" stroke-width="1.5" stroke-linecap="round"/>
+<text x="898.0" y="679" font-size="19" fill="#4a6072" font-weight="500" text-anchor="middle">50</text>
+<path d="M1034.0 198 L1034.0 646" fill="none" stroke="#cad6d5" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1034.0" y="679" font-size="19" fill="#4a6072" font-weight="500" text-anchor="middle">60</text>
+<text x="44" y="178" font-size="20" fill="#4a6072" font-weight="400" text-anchor="start">卷扬机</text>
+<text x="299.6" y="178" font-size="19" fill="#a8461b" font-weight="650" text-anchor="middle">开始</text>
+<text x="397.319" y="178" font-size="19" fill="#a8461b" font-weight="650" text-anchor="middle">卸货</text>
+<path d="M299.6 196 L299.6 645" fill="none" stroke="#a8461b" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M397.319 196 L397.319 645" fill="none" stroke="#a8461b" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1146" y="679" font-size="19" fill="#4a6072" font-weight="500" text-anchor="end">时间</text>
+<text x="44" y="228" font-size="22" fill="#183349" font-weight="650" text-anchor="start">0 号</text>
+<text x="108" y="228" font-size="18" fill="#4a6072" font-weight="400" text-anchor="start">原取 1</text>
+<path d="M218.0 221 L377.17 221" fill="none" stroke="#4a6072" stroke-width="2" stroke-linecap="round"/>
+<rect x="377.17" y="209" width="752.03" height="24" rx="3" fill="#d9eee6"/>
+<circle cx="377.17" cy="221" r="10" fill="#08695f"/>
+<text x="395.17" y="228" font-size="19" fill="#08695f" font-weight="700" text-anchor="start">11.70</text>
+<text x="44" y="285" font-size="22" fill="#183349" font-weight="650" text-anchor="start">1 号</text>
+<text x="108" y="285" font-size="18" fill="#4a6072" font-weight="400" text-anchor="start">原取 2</text>
+<path d="M218.0 278 L581.17 278" fill="none" stroke="#4a6072" stroke-width="2" stroke-linecap="round"/>
+<rect x="581.17" y="266" width="548.0300000000001" height="24" rx="3" fill="#d9eee6"/>
+<circle cx="581.17" cy="278" r="10" fill="#08695f"/>
+<text x="599.17" y="285" font-size="19" fill="#08695f" font-weight="700" text-anchor="start">26.70</text>
+<text x="44" y="342" font-size="22" fill="#183349" font-weight="650" text-anchor="start">2 号</text>
+<text x="108" y="342" font-size="18" fill="#4a6072" font-weight="400" text-anchor="start">原取 3</text>
+<path d="M218.0 335 L785.17 335" fill="none" stroke="#4a6072" stroke-width="2" stroke-linecap="round"/>
+<rect x="785.17" y="323" width="344.0300000000001" height="24" rx="3" fill="#d9eee6"/>
+<circle cx="785.17" cy="335" r="10" fill="#08695f"/>
+<text x="803.17" y="342" font-size="19" fill="#08695f" font-weight="700" text-anchor="start">41.70</text>
+<text x="44" y="399" font-size="22" fill="#183349" font-weight="650" text-anchor="start">3 号</text>
+<text x="108" y="399" font-size="18" fill="#4a6072" font-weight="400" text-anchor="start">原取 4</text>
+<path d="M218.0 392 L989.17 392" fill="none" stroke="#4a6072" stroke-width="2" stroke-linecap="round"/>
+<rect x="989.17" y="380" width="140.0300000000001" height="24" rx="3" fill="#d9eee6"/>
+<circle cx="989.17" cy="392" r="10" fill="#08695f"/>
+<text x="1007.17" y="399" font-size="19" fill="#08695f" font-weight="700" text-anchor="start">56.70</text>
+<text x="44" y="456" font-size="22" fill="#183349" font-weight="650" text-anchor="start">4 号</text>
+<text x="108" y="456" font-size="18" fill="#4a6072" font-weight="400" text-anchor="start">原取 5</text>
+<path d="M218.0 449 L1091.17 449" fill="none" stroke="#4a6072" stroke-width="2" stroke-linecap="round"/>
+<rect x="1091.17" y="437" width="38.02999999999997" height="24" rx="3" fill="#d9eee6"/>
+<circle cx="1091.17" cy="449" r="10" fill="#08695f"/>
+<text x="1072.17" y="440" font-size="19" fill="#08695f" font-weight="700" text-anchor="end">64.20</text>
+<text x="44" y="513" font-size="22" fill="#183349" font-weight="650" text-anchor="start">5 号</text>
+<text x="108" y="513" font-size="18" fill="#4a6072" font-weight="400" text-anchor="start">原取 6</text>
+<path d="M218.0 506 L948.37 506" fill="none" stroke="#4a6072" stroke-width="2" stroke-linecap="round"/>
+<rect x="948.37" y="494" width="180.83000000000004" height="24" rx="3" fill="#d9eee6"/>
+<circle cx="948.37" cy="506" r="10" fill="#08695f"/>
+<text x="966.37" y="513" font-size="19" fill="#08695f" font-weight="700" text-anchor="start">53.70</text>
+<text x="44" y="570" font-size="22" fill="#183349" font-weight="650" text-anchor="start">6 号</text>
+<text x="108" y="570" font-size="18" fill="#4a6072" font-weight="400" text-anchor="start">原取 7</text>
+<path d="M218.0 563 L662.77 563" fill="none" stroke="#4a6072" stroke-width="2" stroke-linecap="round"/>
+<rect x="662.77" y="551" width="466.43000000000006" height="24" rx="3" fill="#d9eee6"/>
+<circle cx="662.77" cy="563" r="10" fill="#08695f"/>
+<text x="680.77" y="570" font-size="19" fill="#08695f" font-weight="700" text-anchor="start">32.70</text>
+<text x="44" y="627" font-size="22" fill="#183349" font-weight="650" text-anchor="start">7 号</text>
+<text x="108" y="627" font-size="18" fill="#4a6072" font-weight="400" text-anchor="start">原取 0</text>
+<path d="M218.0 620 L377.17 620" fill="none" stroke="#4a6072" stroke-width="2" stroke-linecap="round"/>
+<rect x="377.17" y="608" width="752.03" height="24" rx="3" fill="#d9eee6"/>
+<circle cx="377.17" cy="620" r="10" fill="#08695f"/>
+<text x="395.17" y="627" font-size="19" fill="#08695f" font-weight="700" text-anchor="start">11.70</text>
+<path d="M44 703 L1156 703" fill="none" stroke="#cad6d5" stroke-width="1.5" stroke-linecap="round"/>
+<text x="44" y="748" font-size="22" fill="#08695f" font-weight="700" text-anchor="start">负担随滑套转移</text>
+<text x="249" y="748" font-size="21" fill="#183349" font-weight="400" text-anchor="start">0 和 7 号先换。其余依次为 1、6、2、5、3、4 号。最后一台在约 64.20 时换接。</text>
+<text x="44" y="795" font-size="22" fill="#08695f" font-weight="700" text-anchor="start">货仍由原轴承担</text>
+<text x="249" y="795" font-size="21" fill="#183349" font-weight="400" text-anchor="start">同样提起近端货物，0 和 7 号的滑套也先换。剩下六只滑套始终没有跨齿。</text>
+</g></svg>
