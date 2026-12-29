@@ -1,0 +1,6 @@
+case,d,gains,K,W,B,prefix,loop,crew,reset,phase
+W2K1,3,00001212,1,2,1,,8 10 7,7 8,1,mixed
+W>B,3,00001212,1,2,1,,8 10 7,7 8,1,mixed
+W>K,3,00001212,1,2,1,,8 10 7,7 8,1,mixed
+reset0_phasemixed,3,00012121,1,2,1,8,9 6 7,6 7,0,mixed
+reset1_phasemixed,3,00001212,1,2,1,,8 10 7,7 8,1,mixed
