@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 683" width="1200" height="683" role="img">
+<title>乙从上往下，接回来的水从右往左</title><desc>橙色底线是乙走的路。蓝绿色箭头是回水，灰色实线仍有料但无回水，虚线是干段。字母旁为当晨库存。</desc>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="1200" height="683" rx="0" fill="white"/>
+<rect x="36" y="29" width="8" height="76" rx="3" fill="#006e78"/>
+<text x="62" y="48" font-size="18" text-anchor="start" font-weight="650" fill="#006e78">材料块 2660   /   t = 1   /   右侧高压</text>
+<text x="60" y="93" font-size="32" text-anchor="start" font-weight="700" fill="#132f40">乙从上往下，接回来的水从右往左</text>
+<text x="37" y="138" font-size="19" text-anchor="start" font-weight="450" fill="#435e6e">橙色底线是乙走的路。蓝绿色箭头是回水，灰色实线仍有料但无回水，虚线是干段。字母旁为当晨库存。</text>
+<path d="M37,161 L1163,161" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="174" y="202" font-size="23" text-anchor="middle" font-weight="650" fill="#132f40">断开</text>
+<path d="M174 252 L71 346" stroke="#bdcbd3" stroke-width="3" stroke-dasharray="5 5"/>
+<path d="M174,252 L277,346" stroke="#f6b978" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M174,252 L277,346" stroke="#435e6e" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M174 440 L71 346" stroke="#bdcbd3" stroke-width="3" stroke-dasharray="5 5"/>
+<path d="M174,440 L277,346" stroke="#f6b978" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M174,440 L277,346" stroke="#435e6e" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M174,252 L174,440" stroke="#435e6e" stroke-width="5" stroke-linecap="round" fill="none"/>
+<rect x="81.5" y="269.0" width="43" height="26" rx="8" fill="white"/>
+<text x="103" y="288" font-size="17" text-anchor="middle" font-weight="650" fill="#435e6e">a 0</text>
+<rect x="223.5" y="269.0" width="43" height="26" rx="8" fill="white"/>
+<text x="245" y="288" font-size="17" text-anchor="middle" font-weight="650" fill="#132f40">b 3</text>
+<rect x="81.5" y="397.0" width="43" height="26" rx="8" fill="white"/>
+<text x="103" y="416" font-size="17" text-anchor="middle" font-weight="650" fill="#435e6e">c 0</text>
+<rect x="223.5" y="397.0" width="43" height="26" rx="8" fill="white"/>
+<text x="245" y="416" font-size="17" text-anchor="middle" font-weight="650" fill="#132f40">d 3</text>
+<rect x="152.5" y="333.0" width="43" height="26" rx="8" fill="white"/>
+<text x="174" y="352" font-size="17" text-anchor="middle" font-weight="650" fill="#132f40">e 5</text>
+<rect x="54.0" y="330.0" width="34" height="32" rx="8" fill="#435e6e"/>
+<text x="71" y="352" font-size="16" text-anchor="middle" font-weight="650" fill="white">左</text>
+<rect x="157.0" y="236.0" width="34" height="32" rx="8" fill="#132f40"/>
+<text x="174" y="258" font-size="16" text-anchor="middle" font-weight="650" fill="white">上</text>
+<rect x="157.0" y="424.0" width="34" height="32" rx="8" fill="#132f40"/>
+<text x="174" y="446" font-size="16" text-anchor="middle" font-weight="650" fill="white">下</text>
+<rect x="260.0" y="330.0" width="34" height="32" rx="8" fill="#435e6e"/>
+<text x="277" y="352" font-size="16" text-anchor="middle" font-weight="650" fill="white">右</text>
+<text x="174" y="488" font-size="19" text-anchor="middle" font-weight="600" fill="#132f40">第 0 晨     乙走 bd</text>
+<text x="174" y="521" font-size="18" text-anchor="middle" font-weight="550" fill="#435e6e">水量 0    留料 00000</text>
+<path d="M316,186 L316,525" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="458" y="202" font-size="23" text-anchor="middle" font-weight="650" fill="#132f40">第一次接回</text>
+<path d="M458,252 L355,346" stroke="#006e78" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polygon fill="#006e78" points="375.68,327.13 381.50,308.28 394.98,323.05"/>
+<path d="M458,252 L561,346" stroke="#006e78" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polygon fill="#006e78" points="478.68,270.87 497.98,274.95 484.50,289.72"/>
+<path d="M458,440 L355,346" stroke="#006e78" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polygon fill="#006e78" points="375.68,364.87 394.98,368.95 381.50,383.72"/>
+<path d="M458,440 L561,346" stroke="#006e78" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polygon fill="#006e78" points="478.68,421.13 484.50,402.28 497.98,417.05"/>
+<path d="M458,252 L458,440" stroke="#f6b978" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M458,252 L458,440" stroke="#435e6e" stroke-width="5" stroke-linecap="round" fill="none"/>
+<rect x="365.5" y="269.0" width="43" height="26" rx="8" fill="white"/>
+<text x="387" y="288" font-size="17" text-anchor="middle" font-weight="650" fill="#132f40">a 3</text>
+<rect x="507.5" y="269.0" width="43" height="26" rx="8" fill="white"/>
+<text x="529" y="288" font-size="17" text-anchor="middle" font-weight="650" fill="#132f40">b 6</text>
+<rect x="365.5" y="397.0" width="43" height="26" rx="8" fill="white"/>
+<text x="387" y="416" font-size="17" text-anchor="middle" font-weight="650" fill="#132f40">c 6</text>
+<rect x="507.5" y="397.0" width="43" height="26" rx="8" fill="white"/>
+<text x="529" y="416" font-size="17" text-anchor="middle" font-weight="650" fill="#132f40">d 6</text>
+<rect x="436.5" y="333.0" width="43" height="26" rx="8" fill="white"/>
+<text x="458" y="352" font-size="17" text-anchor="middle" font-weight="650" fill="#132f40">e 6</text>
+<rect x="338.0" y="330.0" width="34" height="32" rx="8" fill="#006e78"/>
+<text x="355" y="352" font-size="16" text-anchor="middle" font-weight="650" fill="white">左</text>
+<rect x="441.0" y="236.0" width="34" height="32" rx="8" fill="#132f40"/>
+<text x="458" y="258" font-size="16" text-anchor="middle" font-weight="650" fill="white">上</text>
+<rect x="441.0" y="424.0" width="34" height="32" rx="8" fill="#132f40"/>
+<text x="458" y="446" font-size="16" text-anchor="middle" font-weight="650" fill="white">下</text>
+<rect x="544.0" y="330.0" width="34" height="32" rx="8" fill="#006e78"/>
+<text x="561" y="352" font-size="16" text-anchor="middle" font-weight="650" fill="white">右</text>
+<text x="458" y="488" font-size="19" text-anchor="middle" font-weight="600" fill="#132f40">第 1 晨     乙走 e</text>
+<text x="458" y="521" font-size="18" text-anchor="middle" font-weight="550" fill="#006e78">水量 1    留料 01010</text>
+<path d="M600,186 L600,525" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="742" y="202" font-size="23" text-anchor="middle" font-weight="650" fill="#132f40">左侧只靠 c</text>
+<path d="M742 252 L639 346" stroke="#bdcbd3" stroke-width="3" stroke-dasharray="5 5"/>
+<path d="M742,252 L845,346" stroke="#006e78" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polygon fill="#006e78" points="762.68,270.87 781.98,274.95 768.50,289.72"/>
+<path d="M742,440 L639,346" stroke="#006e78" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polygon fill="#006e78" points="659.68,364.87 678.98,368.95 665.50,383.72"/>
+<path d="M742,440 L845,346" stroke="#006e78" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polygon fill="#006e78" points="762.68,421.13 768.50,402.28 781.98,417.05"/>
+<path d="M742,252 L742,440" stroke="#f6b978" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M742,252 L742,440" stroke="#006e78" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polygon fill="#006e78" points="742.00,412.00 732.00,395.00 752.00,395.00"/>
+<rect x="649.5" y="269.0" width="43" height="26" rx="8" fill="white"/>
+<text x="671" y="288" font-size="17" text-anchor="middle" font-weight="650" fill="#435e6e">a 0</text>
+<rect x="791.5" y="269.0" width="43" height="26" rx="8" fill="white"/>
+<text x="813" y="288" font-size="17" text-anchor="middle" font-weight="650" fill="#132f40">b 4</text>
+<rect x="649.5" y="397.0" width="43" height="26" rx="8" fill="white"/>
+<text x="671" y="416" font-size="17" text-anchor="middle" font-weight="650" fill="#132f40">c 3</text>
+<rect x="791.5" y="397.0" width="43" height="26" rx="8" fill="white"/>
+<text x="813" y="416" font-size="17" text-anchor="middle" font-weight="650" fill="#132f40">d 6</text>
+<rect x="720.5" y="333.0" width="43" height="26" rx="8" fill="white"/>
+<text x="742" y="352" font-size="17" text-anchor="middle" font-weight="650" fill="#132f40">e 6</text>
+<rect x="622.0" y="330.0" width="34" height="32" rx="8" fill="#006e78"/>
+<text x="639" y="352" font-size="16" text-anchor="middle" font-weight="650" fill="white">左</text>
+<rect x="725.0" y="236.0" width="34" height="32" rx="8" fill="#132f40"/>
+<text x="742" y="258" font-size="16" text-anchor="middle" font-weight="650" fill="white">上</text>
+<rect x="725.0" y="424.0" width="34" height="32" rx="8" fill="#132f40"/>
+<text x="742" y="446" font-size="16" text-anchor="middle" font-weight="650" fill="white">下</text>
+<rect x="828.0" y="330.0" width="34" height="32" rx="8" fill="#006e78"/>
+<text x="845" y="352" font-size="16" text-anchor="middle" font-weight="650" fill="white">右</text>
+<text x="742" y="488" font-size="19" text-anchor="middle" font-weight="600" fill="#132f40">第 2 晨     乙走 e</text>
+<text x="742" y="521" font-size="18" text-anchor="middle" font-weight="550" fill="#006e78">水量 3/5    留料 00100</text>
+<path d="M884,186 L884,525" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="1026" y="202" font-size="23" text-anchor="middle" font-weight="650" fill="#132f40">乙再走 bd</text>
+<path d="M1026 252 L923 346" stroke="#bdcbd3" stroke-width="3" stroke-dasharray="5 5"/>
+<path d="M1026,252 L1129,346" stroke="#f6b978" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M1026,252 L1129,346" stroke="#006e78" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polygon fill="#006e78" points="1046.68,270.87 1065.98,274.95 1052.50,289.72"/>
+<path d="M1026,440 L923,346" stroke="#006e78" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polygon fill="#006e78" points="943.68,364.87 962.98,368.95 949.50,383.72"/>
+<path d="M1026,440 L1129,346" stroke="#f6b978" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M1026,440 L1129,346" stroke="#006e78" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polygon fill="#006e78" points="1046.68,421.13 1052.50,402.28 1065.98,417.05"/>
+<path d="M1026,252 L1026,440" stroke="#006e78" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polygon fill="#006e78" points="1026.00,412.00 1016.00,395.00 1036.00,395.00"/>
+<rect x="933.5" y="269.0" width="43" height="26" rx="8" fill="white"/>
+<text x="955" y="288" font-size="17" text-anchor="middle" font-weight="650" fill="#435e6e">a 0</text>
+<rect x="1075.5" y="269.0" width="43" height="26" rx="8" fill="white"/>
+<text x="1097" y="288" font-size="17" text-anchor="middle" font-weight="650" fill="#132f40">b 1</text>
+<rect x="933.5" y="397.0" width="43" height="26" rx="8" fill="white"/>
+<text x="955" y="416" font-size="17" text-anchor="middle" font-weight="650" fill="#132f40">c 1</text>
+<rect x="1075.5" y="397.0" width="43" height="26" rx="8" fill="white"/>
+<text x="1097" y="416" font-size="17" text-anchor="middle" font-weight="650" fill="#132f40">d 6</text>
+<rect x="1004.5" y="333.0" width="43" height="26" rx="8" fill="white"/>
+<text x="1026" y="352" font-size="17" text-anchor="middle" font-weight="650" fill="#132f40">e 6</text>
+<rect x="906.0" y="330.0" width="34" height="32" rx="8" fill="#006e78"/>
+<text x="923" y="352" font-size="16" text-anchor="middle" font-weight="650" fill="white">左</text>
+<rect x="1009.0" y="236.0" width="34" height="32" rx="8" fill="#132f40"/>
+<text x="1026" y="258" font-size="16" text-anchor="middle" font-weight="650" fill="white">上</text>
+<rect x="1009.0" y="424.0" width="34" height="32" rx="8" fill="#132f40"/>
+<text x="1026" y="446" font-size="16" text-anchor="middle" font-weight="650" fill="white">下</text>
+<rect x="1112.0" y="330.0" width="34" height="32" rx="8" fill="#006e78"/>
+<text x="1129" y="352" font-size="16" text-anchor="middle" font-weight="650" fill="white">右</text>
+<text x="1026" y="488" font-size="19" text-anchor="middle" font-weight="600" fill="#132f40">第 3 晨     乙走 bd</text>
+<text x="1026" y="521" font-size="18" text-anchor="middle" font-weight="550" fill="#006e78">水量 3/5    留料 00100</text>
+<rect x="36" y="553" width="1128" height="100" rx="9" fill="#f1f5f7"/>
+<text x="59" y="593" font-size="22" text-anchor="start" font-weight="650" fill="#132f40">后三晨循环</text>
+<text x="239" y="592" font-size="20" text-anchor="start" font-weight="500" fill="#132f40">先保住 b 的一份，再保住 c 的一份。乙回到 bd，溢料让两侧重新充足。</text>
+<text x="59" y="628" font-size="18" text-anchor="start" font-weight="500" fill="#435e6e">如果水照流、截留物全外排，库存依次为 03035、36666、03366、00066。最后只有 e 能走。</text>
+</g>
+</svg>
