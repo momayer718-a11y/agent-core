@@ -1,0 +1,205 @@
+F n rule second end cases
+F 3 010000 equal cycle 2
+F 3 010001 equal cycle 4
+F 3 010010 equal cycle 2
+F 3 010100 equal cycle 14
+F 3 010101 equal cycle 24
+F 3 010110 equal cycle 16
+F 3 010111 equal cycle 4
+F 3 011000 equal cycle 8
+F 3 011001 equal cycle 16
+F 3 011010 equal cycle 8
+F 3 011011 equal cycle 2
+F 3 011100 equal cycle 8
+F 3 011101 equal cycle 14
+F 3 011110 equal cycle 8
+F 3 011111 equal cycle 2
+F 4 000001 back back 26
+F 4 000001 equal back 2
+F 4 000101 back back 26
+F 4 000101 equal back 2
+F 4 001010 back back 6
+F 4 001010 slower visible 2
+F 4 001110 back back 8
+F 4 010001 equal cycle 24
+F 4 010100 equal cycle 24
+F 4 010101 equal cycle 80
+F 4 010110 equal cycle 20
+F 4 010111 equal cycle 24
+F 4 011000 equal cycle 8
+F 4 011001 equal cycle 20
+F 4 011100 equal cycle 16
+F 4 011101 equal cycle 24
+F 4 011110 equal cycle 8
+F 4 100101 back back 80
+F 4 100101 equal back 12
+F 4 100110 back back 8
+F 4 101001 back back 8
+F 4 101100 equal cycle 4
+F 4 110101 back back 26
+F 4 110101 equal back 2
+F 4 110111 back back 26
+F 4 110111 equal back 2
+F 4 111000 back back 8
+F 4 111010 back back 6
+F 4 111010 slower visible 2
+F 5 010000 equal cycle 8
+F 5 010001 equal cycle 16
+F 5 010010 equal cycle 8
+F 5 010100 equal cycle 128
+F 5 010101 equal cycle 192
+F 5 010110 equal cycle 112
+F 5 010111 equal cycle 16
+F 5 011000 equal cycle 56
+F 5 011001 equal cycle 112
+F 5 011010 equal cycle 32
+F 5 011011 equal cycle 8
+F 5 011100 equal cycle 80
+F 5 011101 equal cycle 128
+F 5 011110 equal cycle 56
+F 5 011111 equal cycle 8
+F 6 000001 back back 226
+F 6 000001 equal back 24
+F 6 000001 faster back 10
+F 6 000101 back back 226
+F 6 000101 equal back 24
+F 6 000101 faster back 10
+F 6 010001 equal cycle 192
+F 6 010100 equal cycle 384
+F 6 010101 equal cycle 896
+F 6 010110 equal cycle 304
+F 6 010111 equal cycle 192
+F 6 011000 equal cycle 128
+F 6 011001 equal cycle 304
+F 6 011100 equal cycle 256
+F 6 011101 equal cycle 384
+F 6 011110 equal cycle 128
+F 6 100101 back back 856
+F 6 100101 equal back 156
+F 6 100101 faster back 60
+F 6 100101 slower back 100
+F 6 100110 back back 64
+F 6 100110 slower visible 32
+F 6 101001 back back 64
+F 6 101001 slower visible 32
+F 6 101100 equal cycle 8
+F 6 110101 back back 226
+F 6 110101 equal back 24
+F 6 110101 faster back 10
+F 6 110111 back back 226
+F 6 110111 equal back 24
+F 6 110111 faster back 10
+D second end deliveries cycle_start cases
+D back back 1 -1 2116
+D equal back 2 -1 212
+D equal back 3 -1 48
+D equal back 4 -1 12
+D equal cycle 1 0 2582
+D equal cycle 2 0 1324
+D equal cycle 2 1 614
+D faster back 2 -1 88
+D faster back 3 -1 12
+D slower back 2 -1 88
+D slower back 3 -1 12
+D slower visible 2 -1 68
+A n rule x cut p normal a y end cycle_start lengths phases waits wait_start diff first_diff visited baseline ends smallest revoke faster inhibit
+A 6 000001 100 14 1 12 64 64 back -1 20,16 fast fast 0 36 36 4095 4095 48 32 fast 4,32,36 4=path,32=fast,36=path
+A 6 000001 608 13 1 12 512 512 back -1 20,16 fast fast 0 96 96 4095 4095 192 64 fast 32,64,96 32=path,64=fast,96=path
+A 6 000001 610 13 1 12 514 514 back -1 20,16 fast fast 0 96 96 4095 4095 192 64 fast 32,64,96 32=path,64=fast,96=path
+A 6 000001 612 13 1 12 512 512 back -1 24,16 fast fast 0 100 100 4095 4095 192 64 fast 4,32,36,64,68,96,100 4=path,32=path,36=path,64=fast,68=path,96=path,100=path
+A 6 000001 612 14 1 12 576 576 back -1 20,16 fast fast 0 36 36 4095 4095 48 32 fast 4,32,36 4=path,32=fast,36=path
+A 6 000001 1124 14 1 12 1088 1088 back -1 20,16 fast fast 0 36 36 4095 4095 48 32 fast 4,32,36 4=path,32=fast,36=path
+A 6 000001 1632 13 1 12 1536 1536 back -1 20,16 fast fast 0 96 96 4095 4095 192 64 fast 32,64,96 32=path,64=fast,96=path
+A 6 000001 1634 13 1 12 1538 1538 back -1 20,16 fast fast 0 96 96 4095 4095 192 64 fast 32,64,96 32=path,64=fast,96=path
+A 6 000001 1636 13 1 12 1536 1536 back -1 24,16 fast fast 0 100 100 4095 4095 192 64 fast 4,32,36,64,68,96,100 4=path,32=path,36=path,64=fast,68=path,96=path,100=path
+A 6 000001 1636 14 1 12 1600 1600 back -1 20,16 fast fast 0 36 36 4095 4095 48 32 fast 4,32,36 4=path,32=fast,36=path
+A 6 000101 100 14 1 12 64 64 back -1 20,16 fast fast 0 36 36 4095 4095 48 32 fast 4,32,36 4=path,32=fast,36=path
+A 6 000101 608 13 1 12 512 512 back -1 20,16 fast fast 0 96 96 4095 4095 192 64 fast 32,64,96 32=path,64=fast,96=path
+A 6 000101 610 13 1 12 514 514 back -1 20,16 fast fast 0 96 96 4095 4095 192 64 fast 32,64,96 32=path,64=fast,96=path
+A 6 000101 612 13 1 12 512 512 back -1 24,16 fast fast 0 100 100 4095 4095 192 64 fast 4,32,36,64,68,96,100 4=path,32=path,36=path,64=fast,68=path,96=path,100=path
+A 6 000101 612 14 1 12 576 576 back -1 20,16 fast fast 0 36 36 4095 4095 48 32 fast 4,32,36 4=path,32=fast,36=path
+A 6 000101 1124 14 1 12 1088 1088 back -1 20,16 fast fast 0 36 36 4095 4095 48 32 fast 4,32,36 4=path,32=fast,36=path
+A 6 000101 1632 13 1 12 1536 1536 back -1 20,16 fast fast 0 96 96 4095 4095 192 64 fast 32,64,96 32=path,64=fast,96=path
+A 6 000101 1634 13 1 12 1538 1538 back -1 20,16 fast fast 0 96 96 4095 4095 192 64 fast 32,64,96 32=path,64=fast,96=path
+A 6 000101 1636 13 1 12 1536 1536 back -1 24,16 fast fast 0 100 100 4095 4095 192 64 fast 4,32,36,64,68,96,100 4=path,32=path,36=path,64=fast,68=path,96=path,100=path
+A 6 000101 1636 14 1 12 1600 1600 back -1 20,16 fast fast 0 36 36 4095 4095 48 32 fast 4,32,36 4=path,32=fast,36=path
+A 6 100101 64 15 2 12 2461 4 back -1 20,16 fast,fast fast 0 68 68 4095 4095 12 4 back 4,68 4=back,64=fast,68=reset
+A 6 100101 100 14 2 12 2527 70 back -1 20,16 fast,fast fast 0 34 34 4095 4095 48 32 back 32,34 2=fast,32=back,34=reset
+A 6 100101 472 15 2 8 2452 412 back -1 16,12 fast,fast fast 0 68 68 3327 3087 12 4 back 4,68 4=back,64=fast,68=reset
+A 6 100101 512 14 2 12 2489 32 back -1 20,16 fast,fast fast 0 544 544 4095 4095 48 32 back 32,544 32=back,512=fast,544=reset
+A 6 100101 512 15 2 12 2461 4 back -1 24,16 fast,fast fast 0 516 516 4095 4095 12 4 back 4,516 4=back,512=fast,516=reset
+A 6 100101 514 14 2 12 2491 34 back -1 20,16 fast,fast fast 0 544 544 4095 4095 48 32 back 32,544 32=back,512=fast,544=reset
+A 6 100101 576 15 2 12 2973 516 back -1 20,16,24 fast,fast fast 0 68 68 4095 4095 12 4 slow 4,68 4=slow,64=fast,68=reset
+A 6 100101 608 13 2 12 3005 548 back -1 20,16,24 fast,fast fast 0 68 68 4095 4095 192 64 slow 64,68 4=fast,64=slow,68=reset
+A 6 100101 610 13 2 12 3007 550 back -1 20,16 fast,fast fast 0 68 68 4095 4095 192 64 back 64,68 4=fast,64=back,68=reset
+A 6 100101 612 13 2 12 3007 550 back -1 24,16 fast,fast fast 0 66 66 4095 4095 192 64 back 64,66 2=fast,64=back,66=reset
+A 6 100101 612 14 2 12 3039 582 back -1 20,16 fast,fast fast 0 34 34 4095 4095 48 32 back 32,34 2=fast,32=back,34=reset
+A 6 100101 912 14 2 12 2464 432 back -1 20,16 fast,fast fast 0 544 544 4095 3135 48 32 back 32,544 32=back,512=fast,544=reset
+A 6 100101 914 14 2 12 2466 434 back -1 20,16 fast,fast fast 0 544 544 4095 3135 48 32 back 32,544 32=back,512=fast,544=reset
+A 6 100101 920 15 2 8 2452 412 back -1 20,12 fast,fast fast 0 516 516 4095 3087 12 4 back 4,516 4=back,512=fast,516=reset
+A 6 100101 984 15 2 8 2964 924 back -1 16,12,20 fast,fast fast 0 68 68 3327 3087 12 4 slow 4,68 4=slow,64=fast,68=reset
+A 6 100101 1088 15 2 12 3485 1028 back -1 20,16 fast,fast fast 0 68 68 4095 4095 12 4 back 4,68 4=back,64=fast,68=reset
+A 6 100101 1124 14 2 12 3551 1094 back -1 20,16 fast,fast fast 0 34 34 4095 4095 48 32 back 32,34 2=fast,32=back,34=reset
+A 6 100101 1496 15 2 8 3476 1436 back -1 16,12 fast,fast fast 0 68 68 3327 3087 12 4 back 4,68 4=back,64=fast,68=reset
+A 6 100101 1536 14 2 12 3513 1056 back -1 20,16 fast,fast fast 0 544 544 4095 4095 48 32 back 32,544 32=back,512=fast,544=reset
+A 6 100101 1536 15 2 12 3485 1028 back -1 24,16 fast,fast fast 0 516 516 4095 4095 12 4 back 4,516 4=back,512=fast,516=reset
+A 6 100101 1538 14 2 12 3515 1058 back -1 20,16 fast,fast fast 0 544 544 4095 4095 48 32 back 32,544 32=back,512=fast,544=reset
+A 6 100101 1600 15 2 12 3997 1540 back -1 20,16,24 fast,fast fast 0 68 68 4095 4095 12 4 slow 4,68 4=slow,64=fast,68=reset
+A 6 100101 1632 13 2 12 4029 1572 back -1 20,16,24 fast,fast fast 0 68 68 4095 4095 192 64 slow 64,68 4=fast,64=slow,68=reset
+A 6 100101 1634 13 2 12 4031 1574 back -1 20,16 fast,fast fast 0 68 68 4095 4095 192 64 back 64,68 4=fast,64=back,68=reset
+A 6 100101 1636 13 2 12 4031 1574 back -1 24,16 fast,fast fast 0 66 66 4095 4095 192 64 back 64,66 2=fast,64=back,66=reset
+A 6 100101 1636 14 2 12 4063 1606 back -1 20,16 fast,fast fast 0 34 34 4095 4095 48 32 back 32,34 2=fast,32=back,34=reset
+A 6 100101 1936 14 2 12 3488 1456 back -1 20,16 fast,fast fast 0 544 544 4095 3135 48 32 back 32,544 32=back,512=fast,544=reset
+A 6 100101 1938 14 2 12 3490 1458 back -1 20,16 fast,fast fast 0 544 544 4095 3135 48 32 back 32,544 32=back,512=fast,544=reset
+A 6 100101 1944 15 2 8 3476 1436 back -1 20,12 fast,fast fast 0 516 516 4095 3087 12 4 back 4,516 4=back,512=fast,516=reset
+A 6 100101 2008 15 2 8 3988 1948 back -1 16,12,20 fast,fast fast 0 68 68 3327 3087 12 4 slow 4,68 4=slow,64=fast,68=reset
+A 6 100101 2521 15 2 12 4 2461 back -1 20,16 fast,fast fast 0 68 68 4095 4095 12 4 back 4,68 4=back,64=fast,68=reset
+A 6 100101 2532 14 2 12 470 2502 back -1 20,16 fast,fast fast 0 34 34 4095 4080 48 32 back 32,34 2=fast,32=back,34=reset
+A 6 100101 2557 14 2 12 70 2527 back -1 20,16 fast,fast fast 0 34 34 4095 4095 48 32 back 32,34 2=fast,32=back,34=reset
+A 6 100101 2912 13 2 8 932 2852 back -1 16,12,20 fast,fast fast 0 68 68 4092 4032 192 64 slow 64,68 4=fast,64=slow,68=reset
+A 6 100101 2914 13 2 8 934 2854 back -1 16,12 fast,fast fast 0 68 68 4092 4032 192 64 back 64,68 4=fast,64=back,68=reset
+A 6 100101 2916 13 2 8 934 2854 back -1 20,12 fast,fast fast 0 66 66 4095 4032 192 64 back 64,66 2=fast,64=back,66=reset
+A 6 100101 2969 14 2 12 32 2489 back -1 20,16 fast,fast fast 0 544 544 4095 4095 48 32 back 32,544 32=back,512=fast,544=reset
+A 6 100101 2969 15 2 12 4 2461 back -1 24,16 fast,fast fast 0 516 516 4095 4095 12 4 back 4,516 4=back,512=fast,516=reset
+A 6 100101 2971 14 2 12 34 2491 back -1 20,16 fast,fast fast 0 544 544 4095 4095 48 32 back 32,544 32=back,512=fast,544=reset
+A 6 100101 3033 15 2 12 516 2973 back -1 20,16,24 fast,fast fast 0 68 68 4095 4095 12 4 slow 4,68 4=slow,64=fast,68=reset
+A 6 100101 3044 14 2 12 982 3014 back -1 20,16 fast,fast fast 0 34 34 4095 4080 48 32 back 32,34 2=fast,32=back,34=reset
+A 6 100101 3065 13 2 12 548 3005 back -1 20,16,24 fast,fast fast 0 68 68 4095 4095 192 64 slow 64,68 4=fast,64=slow,68=reset
+A 6 100101 3067 13 2 12 550 3007 back -1 20,16 fast,fast fast 0 68 68 4095 4095 192 64 back 64,68 4=fast,64=back,68=reset
+A 6 100101 3069 13 2 12 550 3007 back -1 24,16 fast,fast fast 0 66 66 4095 4095 192 64 back 64,66 2=fast,64=back,66=reset
+A 6 100101 3069 14 2 12 582 3039 back -1 20,16 fast,fast fast 0 34 34 4095 4095 48 32 back 32,34 2=fast,32=back,34=reset
+A 6 100101 3545 15 2 12 1028 3485 back -1 20,16 fast,fast fast 0 68 68 4095 4095 12 4 back 4,68 4=back,64=fast,68=reset
+A 6 100101 3556 14 2 12 1494 3526 back -1 20,16 fast,fast fast 0 34 34 4095 4080 48 32 back 32,34 2=fast,32=back,34=reset
+A 6 100101 3581 14 2 12 1094 3551 back -1 20,16 fast,fast fast 0 34 34 4095 4095 48 32 back 32,34 2=fast,32=back,34=reset
+A 6 100101 3936 13 2 8 1956 3876 back -1 16,12,20 fast,fast fast 0 68 68 4092 4032 192 64 slow 64,68 4=fast,64=slow,68=reset
+A 6 100101 3938 13 2 8 1958 3878 back -1 16,12 fast,fast fast 0 68 68 4092 4032 192 64 back 64,68 4=fast,64=back,68=reset
+A 6 100101 3940 13 2 8 1958 3878 back -1 20,12 fast,fast fast 0 66 66 4095 4032 192 64 back 64,66 2=fast,64=back,66=reset
+A 6 100101 3993 14 2 12 1056 3513 back -1 20,16 fast,fast fast 0 544 544 4095 4095 48 32 back 32,544 32=back,512=fast,544=reset
+A 6 100101 3993 15 2 12 1028 3485 back -1 24,16 fast,fast fast 0 516 516 4095 4095 12 4 back 4,516 4=back,512=fast,516=reset
+A 6 100101 3995 14 2 12 1058 3515 back -1 20,16 fast,fast fast 0 544 544 4095 4095 48 32 back 32,544 32=back,512=fast,544=reset
+A 6 100101 4057 15 2 12 1540 3997 back -1 20,16,24 fast,fast fast 0 68 68 4095 4095 12 4 slow 4,68 4=slow,64=fast,68=reset
+A 6 100101 4068 14 2 12 2006 4038 back -1 20,16 fast,fast fast 0 34 34 4095 4080 48 32 back 32,34 2=fast,32=back,34=reset
+A 6 100101 4089 13 2 12 1572 4029 back -1 20,16,24 fast,fast fast 0 68 68 4095 4095 192 64 slow 64,68 4=fast,64=slow,68=reset
+A 6 100101 4091 13 2 12 1574 4031 back -1 20,16 fast,fast fast 0 68 68 4095 4095 192 64 back 64,68 4=fast,64=back,68=reset
+A 6 100101 4093 13 2 12 1574 4031 back -1 24,16 fast,fast fast 0 66 66 4095 4095 192 64 back 64,66 2=fast,64=back,66=reset
+A 6 100101 4093 14 2 12 1606 4063 back -1 20,16 fast,fast fast 0 34 34 4095 4095 48 32 back 32,34 2=fast,32=back,34=reset
+A 6 110101 2521 15 1 12 2557 2557 back -1 20,16 fast fast 0 36 36 4095 4095 12 4 fast 4,32,36 4=fast,32=path,36=path
+A 6 110101 2969 14 1 12 3065 3065 back -1 20,16 fast fast 0 96 96 4095 4095 48 32 fast 32,64,96 32=fast,64=path,96=path
+A 6 110101 2969 15 1 12 3069 3069 back -1 24,16 fast fast 0 100 100 4095 4095 12 4 fast 4,32,36,64,68,96,100 4=fast,32=path,36=path,64=path,68=path,96=path,100=path
+A 6 110101 2971 14 1 12 3067 3067 back -1 20,16 fast fast 0 96 96 4095 4095 48 32 fast 32,64,96 32=fast,64=path,96=path
+A 6 110101 3033 15 1 12 3069 3069 back -1 20,16 fast fast 0 36 36 4095 4095 12 4 fast 4,32,36 4=fast,32=path,36=path
+A 6 110101 3545 15 1 12 3581 3581 back -1 20,16 fast fast 0 36 36 4095 4095 12 4 fast 4,32,36 4=fast,32=path,36=path
+A 6 110101 3993 14 1 12 4089 4089 back -1 20,16 fast fast 0 96 96 4095 4095 48 32 fast 32,64,96 32=fast,64=path,96=path
+A 6 110101 3993 15 1 12 4093 4093 back -1 24,16 fast fast 0 100 100 4095 4095 12 4 fast 4,32,36,64,68,96,100 4=fast,32=path,36=path,64=path,68=path,96=path,100=path
+A 6 110101 3995 14 1 12 4091 4091 back -1 20,16 fast fast 0 96 96 4095 4095 48 32 fast 32,64,96 32=fast,64=path,96=path
+A 6 110101 4057 15 1 12 4093 4093 back -1 20,16 fast fast 0 36 36 4095 4095 12 4 fast 4,32,36 4=fast,32=path,36=path
+A 6 110111 2521 15 1 12 2557 2557 back -1 20,16 fast fast 0 36 36 4095 4095 12 4 fast 4,32,36 4=fast,32=path,36=path
+A 6 110111 2969 14 1 12 3065 3065 back -1 20,16 fast fast 0 96 96 4095 4095 48 32 fast 32,64,96 32=fast,64=path,96=path
+A 6 110111 2969 15 1 12 3069 3069 back -1 24,16 fast fast 0 100 100 4095 4095 12 4 fast 4,32,36,64,68,96,100 4=fast,32=path,36=path,64=path,68=path,96=path,100=path
+A 6 110111 2971 14 1 12 3067 3067 back -1 20,16 fast fast 0 96 96 4095 4095 48 32 fast 32,64,96 32=fast,64=path,96=path
+A 6 110111 3033 15 1 12 3069 3069 back -1 20,16 fast fast 0 36 36 4095 4095 12 4 fast 4,32,36 4=fast,32=path,36=path
+A 6 110111 3545 15 1 12 3581 3581 back -1 20,16 fast fast 0 36 36 4095 4095 12 4 fast 4,32,36 4=fast,32=path,36=path
+A 6 110111 3993 14 1 12 4089 4089 back -1 20,16 fast fast 0 96 96 4095 4095 48 32 fast 32,64,96 32=fast,64=path,96=path
+A 6 110111 3993 15 1 12 4093 4093 back -1 24,16 fast fast 0 100 100 4095 4095 12 4 fast 4,32,36,64,68,96,100 4=fast,32=path,36=path,64=path,68=path,96=path,100=path
+A 6 110111 3995 14 1 12 4091 4091 back -1 20,16 fast fast 0 96 96 4095 4095 48 32 fast 32,64,96 32=fast,64=path,96=path
+A 6 110111 4057 15 1 12 4093 4093 back -1 20,16 fast fast 0 36 36 4095 4095 12 4 fast 4,32,36 4=fast,32=path,36=path
