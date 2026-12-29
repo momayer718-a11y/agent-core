@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="838" viewBox="0 0 1160 838">
+<title>同一份到货记录，两个相反的答案</title>
+<desc>两处都是右口在第三拍缺货，第四拍补上。若只留左口，第一处只剩真路，第二处只剩副本。两股到货以后每圈完全重合。</desc>
+<rect x="0" y="0" width="1160" height="838" rx="0" fill="#f7f8f5"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="44" y="60" font-size="38" font-weight="700" fill="#152f42" text-anchor="start">同一份到货记录，两个相反的答案</text>
+<text x="1115" y="56" font-size="19" font-weight="500" fill="#466070" text-anchor="end">10 格环  /  偶数格各一车</text>
+<text x="45" y="109" font-size="22" font-weight="400" fill="#152f42" text-anchor="start">一件货在第 0 拍占 A 的 0 号口，第 1 拍占 B 的 3 号口。两处只有口对位置和接法不同。</text>
+<rect x="44" y="155" width="523" height="215" rx="14" fill="#ffffff"/>
+<text x="68" y="195" font-size="23" font-weight="700" fill="#152f42" text-anchor="start">第一处</text>
+<text x="196" y="195" font-size="22" font-weight="400" fill="#466070" text-anchor="start">发运口 4 → 收货口 5</text>
+<rect x="68" y="213" width="474" height="1" rx="0" fill="#cad5d4"/>
+<text x="69" y="264" font-size="23" font-weight="700" fill="#006e63" text-anchor="start">真路 A</text>
+<path d="M 179 256 C 269 256 287 256 377 256" fill="none" stroke="#ffffff" stroke-width="12"/>
+<path d="M 179 256 C 269 256 287 256 377 256" fill="none" stroke="#006e63" stroke-width="5"/>
+<path d="M 375 248 l 15 8 l -15 8 Z" fill="#006e63"/>
+<circle cx="414" cy="256" r="10" fill="#ffffff" stroke="#006e63" stroke-width="4"/>
+<text x="448" y="264" font-size="22" font-weight="600" fill="#152f42" text-anchor="start">左口</text>
+<text x="69" y="329" font-size="23" font-weight="700" fill="#a34526" text-anchor="start">副本 B</text>
+<path d="M 179 321 C 269 321 287 321 377 321" fill="none" stroke="#ffffff" stroke-width="12"/>
+<path d="M 179 321 C 269 321 287 321 377 321" fill="none" stroke="#a34526" stroke-width="5"/>
+<path d="M 375 313 l 15 8 l -15 8 Z" fill="#a34526"/>
+<circle cx="414" cy="321" r="10" fill="#ffffff" stroke="#a34526" stroke-width="4"/>
+<text x="448" y="329" font-size="22" font-weight="600" fill="#152f42" text-anchor="start">右口</text>
+<rect x="593" y="155" width="523" height="215" rx="14" fill="#ffffff"/>
+<text x="617" y="195" font-size="23" font-weight="700" fill="#152f42" text-anchor="start">第二处</text>
+<text x="745" y="195" font-size="22" font-weight="400" fill="#466070" text-anchor="start">发运口 6 → 收货口 7</text>
+<rect x="617" y="213" width="474" height="1" rx="0" fill="#cad5d4"/>
+<text x="618" y="264" font-size="23" font-weight="700" fill="#006e63" text-anchor="start">真路 A</text>
+<path d="M 728 256 C 818 256 836 321 926 321" fill="none" stroke="#ffffff" stroke-width="12"/>
+<path d="M 728 256 C 818 256 836 321 926 321" fill="none" stroke="#006e63" stroke-width="5"/>
+<path d="M 924 313 l 15 8 l -15 8 Z" fill="#006e63"/>
+<circle cx="963" cy="321" r="10" fill="#ffffff" stroke="#006e63" stroke-width="4"/>
+<text x="997" y="264" font-size="22" font-weight="600" fill="#152f42" text-anchor="start">左口</text>
+<text x="618" y="329" font-size="23" font-weight="700" fill="#a34526" text-anchor="start">副本 B</text>
+<path d="M 728 321 C 818 321 836 256 926 256" fill="none" stroke="#ffffff" stroke-width="12"/>
+<path d="M 728 321 C 818 321 836 256 926 256" fill="none" stroke="#a34526" stroke-width="5"/>
+<path d="M 924 248 l 15 8 l -15 8 Z" fill="#a34526"/>
+<circle cx="963" cy="256" r="10" fill="#ffffff" stroke="#a34526" stroke-width="4"/>
+<text x="997" y="329" font-size="22" font-weight="600" fill="#152f42" text-anchor="start">右口</text>
+<text x="45" y="425" font-size="26" font-weight="700" fill="#152f42" text-anchor="start">两处接货位看到的三股来流完全相同</text>
+<circle cx="929" cy="416" r="8" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<text x="950" y="423" font-size="19" font-weight="400" fill="#466070" text-anchor="start">到达</text>
+<circle cx="1035" cy="416" r="8" fill="#f7f8f5" stroke="#466070" stroke-width="2"/>
+<text x="1057" y="423" font-size="19" font-weight="400" fill="#466070" text-anchor="start">空拍</text>
+<rect x="44" y="453" width="1072" height="229" rx="14" fill="#ffffff"/>
+<rect x="505" y="464" width="124" height="205" rx="10" fill="#fce9ca"/>
+<text x="70" y="497" font-size="18" font-weight="400" fill="#466070" text-anchor="start">拍数</text>
+<text x="204" y="497" font-size="19" font-weight="600" fill="#466070" text-anchor="middle">−2</text>
+<text x="270" y="497" font-size="19" font-weight="600" fill="#466070" text-anchor="middle">−1</text>
+<text x="336" y="497" font-size="19" font-weight="600" fill="#466070" text-anchor="middle">0</text>
+<text x="402" y="497" font-size="19" font-weight="600" fill="#466070" text-anchor="middle">1</text>
+<text x="468" y="497" font-size="19" font-weight="600" fill="#466070" text-anchor="middle">2</text>
+<text x="534" y="497" font-size="19" font-weight="600" fill="#a34526" text-anchor="middle">3</text>
+<text x="600" y="497" font-size="19" font-weight="600" fill="#a34526" text-anchor="middle">4</text>
+<text x="666" y="497" font-size="19" font-weight="600" fill="#466070" text-anchor="middle">5</text>
+<text x="732" y="497" font-size="19" font-weight="600" fill="#466070" text-anchor="middle">6</text>
+<text x="798" y="497" font-size="19" font-weight="600" fill="#466070" text-anchor="middle">7</text>
+<text x="864" y="497" font-size="19" font-weight="600" fill="#466070" text-anchor="middle">8</text>
+<text x="930" y="497" font-size="19" font-weight="600" fill="#466070" text-anchor="middle">9</text>
+<text x="996" y="497" font-size="19" font-weight="600" fill="#466070" text-anchor="middle">10</text>
+<text x="1062" y="497" font-size="19" font-weight="600" fill="#466070" text-anchor="middle">11</text>
+<text x="70" y="547" font-size="20" font-weight="600" fill="#152f42" text-anchor="start">托架</text>
+<circle cx="204" cy="540" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="270" cy="540" r="11" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<circle cx="336" cy="540" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="402" cy="540" r="11" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<circle cx="468" cy="540" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="534" cy="540" r="11" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<circle cx="600" cy="540" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="666" cy="540" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="732" cy="540" r="11" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<circle cx="798" cy="540" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="864" cy="540" r="11" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<circle cx="930" cy="540" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="996" cy="540" r="11" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<circle cx="1062" cy="540" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<text x="70" y="600" font-size="20" font-weight="600" fill="#152f42" text-anchor="start">左口到货</text>
+<circle cx="204" cy="593" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="270" cy="593" r="11" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<circle cx="336" cy="593" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="402" cy="593" r="11" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<circle cx="468" cy="593" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="534" cy="593" r="11" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<circle cx="600" cy="593" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="666" cy="593" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="732" cy="593" r="11" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<circle cx="798" cy="593" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="864" cy="593" r="11" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<circle cx="930" cy="593" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="996" cy="593" r="11" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<circle cx="1062" cy="593" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<text x="70" y="653" font-size="20" font-weight="600" fill="#152f42" text-anchor="start">右口到货</text>
+<circle cx="204" cy="646" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="270" cy="646" r="11" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<circle cx="336" cy="646" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="402" cy="646" r="11" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<circle cx="468" cy="646" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="534" cy="646" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="600" cy="646" r="11" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<circle cx="666" cy="646" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="732" cy="646" r="11" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<circle cx="798" cy="646" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="864" cy="646" r="11" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<circle cx="930" cy="646" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<circle cx="996" cy="646" r="11" fill="#152f42" stroke="#152f42" stroke-width="2"/>
+<circle cx="1062" cy="646" r="11" fill="none" stroke="#839aa6" stroke-width="2"/>
+<text x="45" y="737" font-size="24" font-weight="700" fill="#152f42" text-anchor="start">第 3 拍只有右口缺货，第 4 拍补上。左口始终跟得上托架。</text>
+<text x="45" y="784" font-size="21" font-weight="400" fill="#466070" text-anchor="start">若完全不能等，两处都会只留左口。稳定后每圈卸下 5 件，第一处全是真货，第二处全是副本。</text>
+</g></svg>
