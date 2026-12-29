@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="789" viewBox="0 0 1200 789" role="img">
+<title>来货完全相同，谁先满斗会改变接板的去向</title><desc>外台阈值固定为 9。迟七天时，本台阈值 6、9、12 的正确率分别为 93.90%、50% 和 2.35%。只有同阈值时上界也只有一半。</desc>
+<g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1200" height="789" fill="#FBFAF6" rx="0"/>
+<text x="42" y="57" fill="#142F40" font-size="36" text-anchor="start" font-weight="650">来货完全相同，谁先满斗会改变接板的去向</text>
+<text x="44" y="100" fill="#465F6E" font-size="21" text-anchor="start" font-weight="400">外台阈值固定为 9。条长为接板最终选对本台传动槽的概率，黑线为知道两台换拍日的观察上限。</text>
+<rect x="42" y="124" width="1116" height="2" fill="#CED8D6" rx="0"/>
+<text x="100" y="171" fill="#142F40" font-size="20" text-anchor="middle" font-weight="650">本台阈值</text>
+<text x="198" y="171" fill="#142F40" font-size="24" text-anchor="start" font-weight="650">立即传到</text>
+<text x="198" y="206" fill="#465F6E" font-size="17" text-anchor="middle" font-weight="400">0</text>
+<text x="372" y="206" fill="#465F6E" font-size="17" text-anchor="middle" font-weight="400">50%</text>
+<text x="546" y="206" fill="#465F6E" font-size="17" text-anchor="middle" font-weight="400">100%</text>
+<text x="686" y="171" fill="#142F40" font-size="24" text-anchor="start" font-weight="650">迟 7 天传到</text>
+<text x="686" y="206" fill="#465F6E" font-size="17" text-anchor="middle" font-weight="400">0</text>
+<text x="860" y="206" fill="#465F6E" font-size="17" text-anchor="middle" font-weight="400">50%</text>
+<text x="1034" y="206" fill="#465F6E" font-size="17" text-anchor="middle" font-weight="400">100%</text>
+<text x="100" y="251" fill="#142F40" font-size="23" text-anchor="middle" font-weight="650">6</text>
+<rect x="198" y="233" width="348" height="22" fill="#E3E8E6" rx="3"/>
+<rect x="198" y="233" width="341.56" height="22" fill="#046752" rx="3"/>
+<rect x="544.0" y="227" width="4" height="34" fill="#142F40" rx="0"/>
+<text x="564" y="251" fill="#046752" font-size="20" text-anchor="start" font-weight="650">98.15%</text>
+<rect x="686" y="233" width="348" height="22" fill="#E3E8E6" rx="3"/>
+<rect x="686" y="233" width="326.76" height="22" fill="#046752" rx="3"/>
+<rect x="1031.49" y="227" width="4" height="34" fill="#142F40" rx="0"/>
+<text x="1052" y="251" fill="#046752" font-size="20" text-anchor="start" font-weight="650">93.90%</text>
+<text x="100" y="310" fill="#142F40" font-size="23" text-anchor="middle" font-weight="650">7</text>
+<rect x="198" y="292" width="348" height="22" fill="#E3E8E6" rx="3"/>
+<rect x="198" y="292" width="328.67" height="22" fill="#046752" rx="3"/>
+<rect x="544.0" y="286" width="4" height="34" fill="#142F40" rx="0"/>
+<text x="564" y="310" fill="#046752" font-size="20" text-anchor="start" font-weight="650">94.44%</text>
+<rect x="686" y="292" width="348" height="22" fill="#E3E8E6" rx="3"/>
+<rect x="686" y="292" width="304.68" height="22" fill="#046752" rx="3"/>
+<rect x="1028.45" y="286" width="4" height="34" fill="#142F40" rx="0"/>
+<text x="1052" y="310" fill="#046752" font-size="20" text-anchor="start" font-weight="650">87.55%</text>
+<text x="100" y="369" fill="#142F40" font-size="23" text-anchor="middle" font-weight="650">8</text>
+<rect x="198" y="351" width="348" height="22" fill="#E3E8E6" rx="3"/>
+<rect x="198" y="351" width="290.0" height="22" fill="#046752" rx="3"/>
+<rect x="544.0" y="345" width="4" height="34" fill="#142F40" rx="0"/>
+<text x="564" y="369" fill="#046752" font-size="20" text-anchor="start" font-weight="650">83.33%</text>
+<rect x="686" y="351" width="348" height="22" fill="#E3E8E6" rx="3"/>
+<rect x="686" y="351" width="258.06" height="22" fill="#046752" rx="3"/>
+<rect x="1007.14" y="345" width="4" height="34" fill="#142F40" rx="0"/>
+<text x="1052" y="369" fill="#046752" font-size="20" text-anchor="start" font-weight="650">74.15%</text>
+<rect x="38" y="395" width="1124" height="52" fill="#E4EAE9" rx="6"/>
+<text x="100" y="428" fill="#142F40" font-size="23" text-anchor="middle" font-weight="650">9</text>
+<rect x="198" y="410" width="348" height="22" fill="#FFFFFF" rx="3"/>
+<rect x="198" y="410" width="174.0" height="22" fill="#465F6E" rx="3"/>
+<rect x="370.0" y="404" width="4" height="34" fill="#142F40" rx="0"/>
+<text x="564" y="428" fill="#465F6E" font-size="20" text-anchor="start" font-weight="650">50.00%</text>
+<rect x="686" y="410" width="348" height="22" fill="#FFFFFF" rx="3"/>
+<rect x="686" y="410" width="174.0" height="22" fill="#465F6E" rx="3"/>
+<rect x="858.0" y="404" width="4" height="34" fill="#142F40" rx="0"/>
+<text x="1052" y="428" fill="#465F6E" font-size="20" text-anchor="start" font-weight="650">50.00%</text>
+<text x="100" y="487" fill="#142F40" font-size="23" text-anchor="middle" font-weight="650">10</text>
+<rect x="198" y="469" width="348" height="22" fill="#E3E8E6" rx="3"/>
+<rect x="198" y="469" width="290.0" height="22" fill="#046752" rx="3"/>
+<rect x="544.0" y="463" width="4" height="34" fill="#142F40" rx="0"/>
+<text x="564" y="487" fill="#046752" font-size="20" text-anchor="start" font-weight="650">83.33%</text>
+<rect x="686" y="469" width="348" height="22" fill="#E3E8E6" rx="3"/>
+<rect x="686" y="469" width="81.27" height="22" fill="#9A4018" rx="3"/>
+<rect x="1007.14" y="463" width="4" height="34" fill="#142F40" rx="0"/>
+<text x="1052" y="487" fill="#9A4018" font-size="20" text-anchor="start" font-weight="650">23.35%</text>
+<text x="100" y="546" fill="#142F40" font-size="23" text-anchor="middle" font-weight="650">11</text>
+<rect x="198" y="528" width="348" height="22" fill="#E3E8E6" rx="3"/>
+<rect x="198" y="528" width="328.67" height="22" fill="#046752" rx="3"/>
+<rect x="544.0" y="522" width="4" height="34" fill="#142F40" rx="0"/>
+<text x="564" y="546" fill="#046752" font-size="20" text-anchor="start" font-weight="650">94.44%</text>
+<rect x="686" y="528" width="348" height="22" fill="#E3E8E6" rx="3"/>
+<rect x="686" y="528" width="28.13" height="22" fill="#9A4018" rx="3"/>
+<rect x="1028.45" y="522" width="4" height="34" fill="#142F40" rx="0"/>
+<text x="1052" y="546" fill="#9A4018" font-size="20" text-anchor="start" font-weight="650">8.08%</text>
+<text x="100" y="605" fill="#142F40" font-size="23" text-anchor="middle" font-weight="650">12</text>
+<rect x="198" y="587" width="348" height="22" fill="#E3E8E6" rx="3"/>
+<rect x="198" y="587" width="341.56" height="22" fill="#046752" rx="3"/>
+<rect x="544.0" y="581" width="4" height="34" fill="#142F40" rx="0"/>
+<text x="564" y="605" fill="#046752" font-size="20" text-anchor="start" font-weight="650">98.15%</text>
+<rect x="686" y="587" width="348" height="22" fill="#E3E8E6" rx="3"/>
+<rect x="686" y="587" width="8.18" height="22" fill="#9A4018" rx="3"/>
+<rect x="1031.49" y="581" width="4" height="34" fill="#142F40" rx="0"/>
+<text x="1052" y="605" fill="#9A4018" font-size="20" text-anchor="start" font-weight="650">2.35%</text>
+<rect x="42" y="650" width="1116" height="2" fill="#CED8D6" rx="0"/>
+<text x="45" y="696" fill="#142F40" font-size="21" text-anchor="start" font-weight="650">阈值同为 9，两台总是同晚换拍。把轴对调，真因换了，能看到的记录却完全一样。</text>
+<text x="45" y="742" fill="#465F6E" font-size="21" text-anchor="start" font-weight="400">迟 7 天、阈值为 6 或 12 时，观察上限都是 99.85%。接板实际选对 93.90% 和 2.35%。</text>
+</g>
+</svg>
