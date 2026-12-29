@@ -1,0 +1,18 @@
+kind,drive,mount,orders,slip,origin,group,changed,live,clamp,gain_A,gain_B,loss_A,loss_B
+both_errors,0,1 1,0000000321,9,street,outside,1,street,street,0,0,0,0
+corrected_gain,0,1 1,0000320311,6,street,corrected,1,shaft,street,2,0,0,1
+corrected_loss,0,1 1,0000320003,6,street,corrected,1,shaft,street,0,0,0,1
+corrected_tie,0,1 1,0000320011,6,street,corrected,1,shaft,shaft,0,0,0,0
+fn,0,1 1,0000000321,9,street,outside,1,street,street,0,0,0,0
+fp,0,1 1,0000000001,0,none,outside,0,shaft,shaft,0,0,0,0
+last_trigger,0,1 1,0000000032,10,street,outside,0,street,street,0,0,0,0
+live_only,0,1 1,0000000323,9,street,outside,1,shaft,street,0,0,0,1
+no_exposure,0,1 1,0000000320,9,street,outside,0,street,street,0,0,0,0
+no_trigger,0,1 1,0000000000,0,none,outside,0,none,none,0,0,0,0
+outside_gain,0,1 1,0000003321,8,shaft,outside,1,shaft,street,1,0,0,0
+outside_loss,0,1 1,0000000322,9,street,outside,0,street,street,0,0,0,1
+outside_tie,0,1 1,0000000000,0,none,outside,0,none,none,0,0,0,0
+rest_gain,0,1 1,0000330021,6,shaft,rest,1,shaft,street,1,0,0,0
+rest_loss,0,1 1,0000320002,6,street,rest,0,street,street,0,0,0,1
+rest_tie,0,1 1,0000320000,6,street,rest,0,street,street,0,0,0,0
+tp,0,1 1,0000000323,9,street,outside,1,shaft,street,0,0,0,1
