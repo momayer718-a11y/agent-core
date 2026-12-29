@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="724" viewBox="0 0 1170 724">
+<title>同一条竖轨两次被封，第一次绕行写下第二次的选择</title>
+<desc>平日八步。第一次碰壁后在三号右转，共十一步，第二次三号左转，共八步。</desc>
+<rect width="1170" height="724" rx="18" fill="#EFF4F6"/>
+<g font-family="sans-serif">
+<text x="36" y="49" font-size="30" font-weight="700" text-anchor="start" fill="#173344">同一处碰壁，改变发生在 3 号</text>
+<text x="36" y="84" font-size="18" font-weight="400" text-anchor="start" fill="#506977">沿环轨展开。两端的 0 和 1 分别是同一入口和同一出口。箭头为本趟实际路线。</text>
+<rect x="20" y="111" width="1130" height="171" rx="12" fill="#FFFFFF"/>
+<text x="46" y="153" font-size="22" font-weight="700" text-anchor="start" fill="#173344">日常行程</text>
+<text x="46" y="201" font-size="32" font-weight="700" text-anchor="start" fill="#275E8B">8 步</text>
+<text x="46" y="243" font-size="17" font-weight="400" text-anchor="start" fill="#506977">不经过 3 号</text>
+<line x1="323" y1="154" x2="1078" y2="154" stroke="#C2D0D8" stroke-width="3" stroke-linecap="round"/>
+<line x1="323" y1="238" x2="1078" y2="238" stroke="#C2D0D8" stroke-width="3" stroke-linecap="round"/>
+<line x1="474" y1="154" x2="474" y2="238" stroke="#C2D0D8" stroke-width="3" stroke-linecap="round"/>
+<line x1="625" y1="154" x2="625" y2="238" stroke="#C2D0D8" stroke-width="3" stroke-linecap="round"/>
+<line x1="776" y1="154" x2="776" y2="238" stroke="#C2D0D8" stroke-width="3" stroke-linecap="round"/>
+<line x1="927" y1="154" x2="927" y2="238" stroke="#C2D0D8" stroke-width="3" stroke-linecap="round"/>
+<line x1="342.0" y1="154.0" x2="444.0" y2="154.0" stroke="#275E8B" stroke-width="5" stroke-linecap="round"/>
+<path d="M452.0 154.0 L439.0 161.0 L439.0 147.0 Z" fill="#275E8B"/>
+<line x1="493.0" y1="154.0" x2="595.0" y2="154.0" stroke="#275E8B" stroke-width="5" stroke-linecap="round"/>
+<path d="M603.0 154.0 L590.0 161.0 L590.0 147.0 Z" fill="#275E8B"/>
+<line x1="644.0" y1="154.0" x2="746.0" y2="154.0" stroke="#275E8B" stroke-width="5" stroke-linecap="round"/>
+<path d="M754.0 154.0 L741.0 161.0 L741.0 147.0 Z" fill="#275E8B"/>
+<line x1="776.0" y1="173.0" x2="776.0" y2="208.0" stroke="#275E8B" stroke-width="5" stroke-linecap="round"/>
+<path d="M776.0 216.0 L769.0 203.0 L783.0 203.0 Z" fill="#275E8B"/>
+<line x1="757.0" y1="238.0" x2="655.0" y2="238.0" stroke="#275E8B" stroke-width="5" stroke-linecap="round"/>
+<path d="M647.0 238.0 L660.0 231.0 L660.0 245.0 Z" fill="#275E8B"/>
+<line x1="606.0" y1="238.0" x2="504.0" y2="238.0" stroke="#275E8B" stroke-width="5" stroke-linecap="round"/>
+<path d="M496.0 238.0 L509.0 231.0 L509.0 245.0 Z" fill="#275E8B"/>
+<line x1="455.0" y1="238.0" x2="353.0" y2="238.0" stroke="#275E8B" stroke-width="5" stroke-linecap="round"/>
+<path d="M345.0 238.0 L358.0 231.0 L358.0 245.0 Z" fill="#275E8B"/>
+<circle cx="323" cy="154" r="18" fill="#FFFFFF" stroke="#275E8B" stroke-width="3"/>
+<text x="323" y="160" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">0</text>
+<circle cx="323" cy="238" r="18" fill="#FFFFFF" stroke="#275E8B" stroke-width="3"/>
+<text x="323" y="244" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">1</text>
+<circle cx="474" cy="154" r="18" fill="#FFFFFF" stroke="#275E8B" stroke-width="3"/>
+<text x="474" y="160" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">8</text>
+<circle cx="474" cy="238" r="18" fill="#FFFFFF" stroke="#275E8B" stroke-width="3"/>
+<text x="474" y="244" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">9</text>
+<circle cx="625" cy="154" r="18" fill="#FFFFFF" stroke="#275E8B" stroke-width="3"/>
+<text x="625" y="160" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">6</text>
+<circle cx="625" cy="238" r="18" fill="#FFFFFF" stroke="#275E8B" stroke-width="3"/>
+<text x="625" y="244" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">7</text>
+<circle cx="776" cy="154" r="18" fill="#FFFFFF" stroke="#275E8B" stroke-width="3"/>
+<text x="776" y="160" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">4</text>
+<circle cx="776" cy="238" r="18" fill="#FFFFFF" stroke="#275E8B" stroke-width="3"/>
+<text x="776" y="244" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">5</text>
+<circle cx="927" cy="154" r="18" fill="#FFFFFF" stroke="#C2D0D8" stroke-width="3"/>
+<text x="927" y="160" font-size="18" font-weight="700" text-anchor="middle" fill="#506977">2</text>
+<circle cx="927" cy="238" r="18" fill="#FFFFFF" stroke="#C2D0D8" stroke-width="3"/>
+<text x="927" y="244" font-size="18" font-weight="700" text-anchor="middle" fill="#506977">3</text>
+<circle cx="1078" cy="238" r="18" fill="#FFFFFF" stroke="#C2D0D8" stroke-width="3"/>
+<text x="1078" y="244" font-size="18" font-weight="700" text-anchor="middle" fill="#506977">1</text>
+<circle cx="1078" cy="154" r="18" fill="#FFFFFF" stroke="#C2D0D8" stroke-width="3"/>
+<text x="1078" y="160" font-size="18" font-weight="700" text-anchor="middle" fill="#506977">0</text>
+<text x="292" y="160" font-size="16" font-weight="700" text-anchor="end" fill="#275E8B">入</text>
+<text x="292" y="244" font-size="16" font-weight="700" text-anchor="end" fill="#275E8B">出</text>
+<rect x="20" y="295" width="1130" height="171" rx="12" fill="#FFFFFF"/>
+<text x="46" y="337" font-size="22" font-weight="700" text-anchor="start" fill="#173344">第一次封住 4 与 5</text>
+<text x="46" y="385" font-size="32" font-weight="700" text-anchor="start" fill="#BF510A">11 步</text>
+<text x="46" y="427" font-size="17" font-weight="400" text-anchor="start" fill="#506977">3 号向右，绕远送达</text>
+<line x1="323" y1="338" x2="1078" y2="338" stroke="#C2D0D8" stroke-width="3" stroke-linecap="round"/>
+<line x1="323" y1="422" x2="1078" y2="422" stroke="#C2D0D8" stroke-width="3" stroke-linecap="round"/>
+<line x1="474" y1="338" x2="474" y2="422" stroke="#C2D0D8" stroke-width="3" stroke-linecap="round"/>
+<line x1="625" y1="338" x2="625" y2="422" stroke="#C2D0D8" stroke-width="3" stroke-linecap="round"/>
+<line x1="776" y1="338" x2="776" y2="422" stroke="#C2D0D8" stroke-width="3" stroke-linecap="round"/>
+<line x1="927" y1="338" x2="927" y2="422" stroke="#C2D0D8" stroke-width="3" stroke-linecap="round"/>
+<line x1="342.0" y1="338.0" x2="444.0" y2="338.0" stroke="#BF510A" stroke-width="5" stroke-linecap="round"/>
+<path d="M452.0 338.0 L439.0 345.0 L439.0 331.0 Z" fill="#BF510A"/>
+<line x1="493.0" y1="338.0" x2="595.0" y2="338.0" stroke="#BF510A" stroke-width="5" stroke-linecap="round"/>
+<path d="M603.0 338.0 L590.0 345.0 L590.0 331.0 Z" fill="#BF510A"/>
+<line x1="644.0" y1="338.0" x2="746.0" y2="338.0" stroke="#BF510A" stroke-width="5" stroke-linecap="round"/>
+<path d="M754.0 338.0 L741.0 345.0 L741.0 331.0 Z" fill="#BF510A"/>
+<line x1="776" y1="356" x2="776" y2="368" stroke="#BA3439" stroke-width="5" stroke-linecap="round"/>
+<line x1="767" y1="389" x2="785" y2="371" stroke="#BA3439" stroke-width="4" stroke-linecap="round"/>
+<line x1="767" y1="371" x2="785" y2="389" stroke="#BA3439" stroke-width="4" stroke-linecap="round"/>
+<text x="756" y="385" font-size="16" font-weight="700" text-anchor="end" fill="#BA3439">断</text>
+<line x1="795.0" y1="338.0" x2="897.0" y2="338.0" stroke="#BF510A" stroke-width="5" stroke-linecap="round"/>
+<path d="M905.0 338.0 L892.0 345.0 L892.0 331.0 Z" fill="#BF510A"/>
+<line x1="927.0" y1="357.0" x2="927.0" y2="392.0" stroke="#BF510A" stroke-width="5" stroke-linecap="round"/>
+<path d="M927.0 400.0 L920.0 387.0 L934.0 387.0 Z" fill="#BF510A"/>
+<line x1="908.0" y1="422.0" x2="806.0" y2="422.0" stroke="#BF510A" stroke-width="5" stroke-linecap="round"/>
+<path d="M798.0 422.0 L811.0 415.0 L811.0 429.0 Z" fill="#BF510A"/>
+<line x1="757.0" y1="422.0" x2="655.0" y2="422.0" stroke="#BF510A" stroke-width="5" stroke-linecap="round"/>
+<path d="M647.0 422.0 L660.0 415.0 L660.0 429.0 Z" fill="#BF510A"/>
+<line x1="606.0" y1="422.0" x2="504.0" y2="422.0" stroke="#BF510A" stroke-width="5" stroke-linecap="round"/>
+<path d="M496.0 422.0 L509.0 415.0 L509.0 429.0 Z" fill="#BF510A"/>
+<line x1="455.0" y1="422.0" x2="353.0" y2="422.0" stroke="#BF510A" stroke-width="5" stroke-linecap="round"/>
+<path d="M345.0 422.0 L358.0 415.0 L358.0 429.0 Z" fill="#BF510A"/>
+<circle cx="323" cy="338" r="18" fill="#FFFFFF" stroke="#BF510A" stroke-width="3"/>
+<text x="323" y="344" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">0</text>
+<circle cx="323" cy="422" r="18" fill="#FFFFFF" stroke="#BF510A" stroke-width="3"/>
+<text x="323" y="428" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">1</text>
+<circle cx="474" cy="338" r="18" fill="#FFFFFF" stroke="#BF510A" stroke-width="3"/>
+<text x="474" y="344" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">8</text>
+<circle cx="474" cy="422" r="18" fill="#FFFFFF" stroke="#BF510A" stroke-width="3"/>
+<text x="474" y="428" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">9</text>
+<circle cx="625" cy="338" r="18" fill="#FFFFFF" stroke="#BF510A" stroke-width="3"/>
+<text x="625" y="344" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">6</text>
+<circle cx="625" cy="422" r="18" fill="#FFFFFF" stroke="#BF510A" stroke-width="3"/>
+<text x="625" y="428" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">7</text>
+<circle cx="776" cy="338" r="18" fill="#FFFFFF" stroke="#BF510A" stroke-width="3"/>
+<text x="776" y="344" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">4</text>
+<circle cx="776" cy="422" r="18" fill="#FFFFFF" stroke="#BF510A" stroke-width="3"/>
+<text x="776" y="428" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">5</text>
+<circle cx="927" cy="338" r="18" fill="#FFFFFF" stroke="#BF510A" stroke-width="3"/>
+<text x="927" y="344" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">2</text>
+<circle cx="927" cy="422" r="18" fill="#BF510A" stroke="#BF510A" stroke-width="3"/>
+<text x="927" y="428" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF">3</text>
+<circle cx="1078" cy="422" r="18" fill="#FFFFFF" stroke="#C2D0D8" stroke-width="3"/>
+<text x="1078" y="428" font-size="18" font-weight="700" text-anchor="middle" fill="#506977">1</text>
+<circle cx="1078" cy="338" r="18" fill="#FFFFFF" stroke="#C2D0D8" stroke-width="3"/>
+<text x="1078" y="344" font-size="18" font-weight="700" text-anchor="middle" fill="#506977">0</text>
+<text x="292" y="344" font-size="16" font-weight="700" text-anchor="end" fill="#BF510A">入</text>
+<text x="292" y="428" font-size="16" font-weight="700" text-anchor="end" fill="#BF510A">出</text>
+<text x="1002" y="383" font-size="17" font-weight="700" text-anchor="middle" fill="#BF510A">读 1，写 0</text>
+<rect x="20" y="479" width="1130" height="171" rx="12" fill="#FFFFFF"/>
+<text x="46" y="521" font-size="22" font-weight="700" text-anchor="start" fill="#173344">再次封住 4 与 5</text>
+<text x="46" y="569" font-size="32" font-weight="700" text-anchor="start" fill="#007762">8 步</text>
+<text x="46" y="611" font-size="17" font-weight="400" text-anchor="start" fill="#506977">3 号向左，直接到 1 号</text>
+<line x1="323" y1="522" x2="1078" y2="522" stroke="#C2D0D8" stroke-width="3" stroke-linecap="round"/>
+<line x1="323" y1="606" x2="1078" y2="606" stroke="#C2D0D8" stroke-width="3" stroke-linecap="round"/>
+<line x1="474" y1="522" x2="474" y2="606" stroke="#C2D0D8" stroke-width="3" stroke-linecap="round"/>
+<line x1="625" y1="522" x2="625" y2="606" stroke="#C2D0D8" stroke-width="3" stroke-linecap="round"/>
+<line x1="776" y1="522" x2="776" y2="606" stroke="#C2D0D8" stroke-width="3" stroke-linecap="round"/>
+<line x1="927" y1="522" x2="927" y2="606" stroke="#C2D0D8" stroke-width="3" stroke-linecap="round"/>
+<line x1="342.0" y1="522.0" x2="444.0" y2="522.0" stroke="#007762" stroke-width="5" stroke-linecap="round"/>
+<path d="M452.0 522.0 L439.0 529.0 L439.0 515.0 Z" fill="#007762"/>
+<line x1="493.0" y1="522.0" x2="595.0" y2="522.0" stroke="#007762" stroke-width="5" stroke-linecap="round"/>
+<path d="M603.0 522.0 L590.0 529.0 L590.0 515.0 Z" fill="#007762"/>
+<line x1="644.0" y1="522.0" x2="746.0" y2="522.0" stroke="#007762" stroke-width="5" stroke-linecap="round"/>
+<path d="M754.0 522.0 L741.0 529.0 L741.0 515.0 Z" fill="#007762"/>
+<line x1="776" y1="540" x2="776" y2="552" stroke="#BA3439" stroke-width="5" stroke-linecap="round"/>
+<line x1="767" y1="573" x2="785" y2="555" stroke="#BA3439" stroke-width="4" stroke-linecap="round"/>
+<line x1="767" y1="555" x2="785" y2="573" stroke="#BA3439" stroke-width="4" stroke-linecap="round"/>
+<text x="756" y="569" font-size="16" font-weight="700" text-anchor="end" fill="#BA3439">断</text>
+<line x1="795.0" y1="522.0" x2="897.0" y2="522.0" stroke="#007762" stroke-width="5" stroke-linecap="round"/>
+<path d="M905.0 522.0 L892.0 529.0 L892.0 515.0 Z" fill="#007762"/>
+<line x1="927.0" y1="541.0" x2="927.0" y2="576.0" stroke="#007762" stroke-width="5" stroke-linecap="round"/>
+<path d="M927.0 584.0 L920.0 571.0 L934.0 571.0 Z" fill="#007762"/>
+<line x1="946.0" y1="606.0" x2="1048.0" y2="606.0" stroke="#007762" stroke-width="5" stroke-linecap="round"/>
+<path d="M1056.0 606.0 L1043.0 613.0 L1043.0 599.0 Z" fill="#007762"/>
+<circle cx="323" cy="522" r="18" fill="#FFFFFF" stroke="#007762" stroke-width="3"/>
+<text x="323" y="528" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">0</text>
+<circle cx="323" cy="606" r="18" fill="#FFFFFF" stroke="#C2D0D8" stroke-width="3"/>
+<text x="323" y="612" font-size="18" font-weight="700" text-anchor="middle" fill="#506977">1</text>
+<circle cx="474" cy="522" r="18" fill="#FFFFFF" stroke="#007762" stroke-width="3"/>
+<text x="474" y="528" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">8</text>
+<circle cx="474" cy="606" r="18" fill="#FFFFFF" stroke="#C2D0D8" stroke-width="3"/>
+<text x="474" y="612" font-size="18" font-weight="700" text-anchor="middle" fill="#506977">9</text>
+<circle cx="625" cy="522" r="18" fill="#FFFFFF" stroke="#007762" stroke-width="3"/>
+<text x="625" y="528" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">6</text>
+<circle cx="625" cy="606" r="18" fill="#FFFFFF" stroke="#C2D0D8" stroke-width="3"/>
+<text x="625" y="612" font-size="18" font-weight="700" text-anchor="middle" fill="#506977">7</text>
+<circle cx="776" cy="522" r="18" fill="#FFFFFF" stroke="#007762" stroke-width="3"/>
+<text x="776" y="528" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">4</text>
+<circle cx="776" cy="606" r="18" fill="#FFFFFF" stroke="#C2D0D8" stroke-width="3"/>
+<text x="776" y="612" font-size="18" font-weight="700" text-anchor="middle" fill="#506977">5</text>
+<circle cx="927" cy="522" r="18" fill="#FFFFFF" stroke="#007762" stroke-width="3"/>
+<text x="927" y="528" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">2</text>
+<circle cx="927" cy="606" r="18" fill="#007762" stroke="#007762" stroke-width="3"/>
+<text x="927" y="612" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF">3</text>
+<circle cx="1078" cy="606" r="18" fill="#FFFFFF" stroke="#007762" stroke-width="3"/>
+<text x="1078" y="612" font-size="18" font-weight="700" text-anchor="middle" fill="#173344">1</text>
+<circle cx="1078" cy="522" r="18" fill="#FFFFFF" stroke="#C2D0D8" stroke-width="3"/>
+<text x="1078" y="528" font-size="18" font-weight="700" text-anchor="middle" fill="#506977">0</text>
+<text x="292" y="528" font-size="16" font-weight="700" text-anchor="end" fill="#007762">入</text>
+<text x="1109" y="612" font-size="16" font-weight="700" text-anchor="start" fill="#007762">出</text>
+<text x="1002" y="567" font-size="17" font-weight="700" text-anchor="middle" fill="#007762">读 0，写 0</text>
+<text x="36" y="694" font-size="18" font-weight="400" text-anchor="start" fill="#506977">每次选路算一步，含红叉处碰壁和从 1 号出站。两次断路都持续到整趟结束。</text>
+</g>
+</svg>
