@@ -1,0 +1,17 @@
+n,k,drive,orbits_each,first_difference,span_dimension_if_tied
+8,2,0,4,identical,4
+8,2,1,4,identical,4
+10,2,0,5,identical,5
+10,2,1,5,identical,5
+10,4,0,16,identical,16
+10,4,1,16,5,
+12,2,0,6,identical,6
+12,2,1,6,identical,6
+12,4,0,29,identical,29
+12,4,1,29,5,
+14,2,0,7,identical,7
+14,2,1,7,identical,7
+14,4,0,47,identical,47
+14,4,1,47,5,
+14,6,0,126,identical,126
+14,6,1,126,5,
