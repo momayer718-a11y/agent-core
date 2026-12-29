@@ -1,0 +1,482 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1008" viewBox="0 0 1200 1008" role="img">
+<title>工位逐拍开工与同时交回触发的等待</title>
+<rect x="0" y="0" width="1200" height="1008" rx="0" fill="#f5f8f9"/>
+<text x="40" y="57" font-family="sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#142e3b">两把手同时交回时，等一拍</text>
+<rect x="680" y="38" width="20" height="16" rx="4" fill="#036e72"/>
+<text x="713" y="53" font-family="sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#142e3b">开工</text>
+<path d="M813 35 l11 11 -11 11 -11 -11 Z" fill="#a24714"/>
+<text x="836" y="53" font-family="sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#142e3b">触发等待</text>
+<circle cx="998" cy="46" r="2.8" fill="#c6d5da"/>
+<text x="1021" y="53" font-family="sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#142e3b">其余时间</text>
+<text x="40" y="100" font-family="sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#455f6f">每行是一个工位，按从左到右的顺序读。浅蓝底从整圈开始循环的那一拍起。</text>
+<text x="45" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#455f6f">初始把手与机关位置</text>
+<text x="315" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">工位</text>
+<text x="379" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">0</text>
+<text x="423" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">1</text>
+<text x="467" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">2</text>
+<text x="511" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">3</text>
+<text x="555" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">4</text>
+<text x="599" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">5</text>
+<text x="643" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">6</text>
+<text x="687" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">7</text>
+<text x="731" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">8</text>
+<text x="775" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">9</text>
+<text x="819" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">10</text>
+<text x="863" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">11</text>
+<text x="907" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">12</text>
+<text x="951" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">13</text>
+<text x="995" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">14</text>
+<text x="1039" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">15</text>
+<text x="1083" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">16</text>
+<text x="1127" y="150" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#455f6f">17</text>
+<rect x="24" y="166" width="1152" height="188" rx="13" fill="#ffffff"/>
+<rect x="357" y="175" width="792" height="170" rx="6" fill="#e6f3f5"/>
+<text x="45" y="207" font-family="sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#142e3b">六站 · 无机关</text>
+<text x="45" y="239" font-family="sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#455f6f">000101</text>
+<text x="45" y="285" font-family="sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142e3b">间隔 2、4 交替</text>
+<text x="45" y="317" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#036e72">每站 6 拍做 2 件</text>
+<text x="315" y="196" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">0</text>
+<rect x="369" y="182" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="423" cy="190" r="2.8" fill="#c6d5da"/>
+<rect x="457" y="182" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="511" cy="190" r="2.8" fill="#c6d5da"/>
+<circle cx="555" cy="190" r="2.8" fill="#c6d5da"/>
+<circle cx="599" cy="190" r="2.8" fill="#c6d5da"/>
+<rect x="633" y="182" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="687" cy="190" r="2.8" fill="#c6d5da"/>
+<rect x="721" y="182" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="775" cy="190" r="2.8" fill="#c6d5da"/>
+<circle cx="819" cy="190" r="2.8" fill="#c6d5da"/>
+<circle cx="863" cy="190" r="2.8" fill="#c6d5da"/>
+<rect x="897" y="182" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="951" cy="190" r="2.8" fill="#c6d5da"/>
+<rect x="985" y="182" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1039" cy="190" r="2.8" fill="#c6d5da"/>
+<circle cx="1083" cy="190" r="2.8" fill="#c6d5da"/>
+<circle cx="1127" cy="190" r="2.8" fill="#c6d5da"/>
+<text x="315" y="224" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">1</text>
+<circle cx="379" cy="218" r="2.8" fill="#c6d5da"/>
+<rect x="413" y="210" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="467" cy="218" r="2.8" fill="#c6d5da"/>
+<rect x="501" y="210" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="555" cy="218" r="2.8" fill="#c6d5da"/>
+<circle cx="599" cy="218" r="2.8" fill="#c6d5da"/>
+<circle cx="643" cy="218" r="2.8" fill="#c6d5da"/>
+<rect x="677" y="210" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="731" cy="218" r="2.8" fill="#c6d5da"/>
+<rect x="765" y="210" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="819" cy="218" r="2.8" fill="#c6d5da"/>
+<circle cx="863" cy="218" r="2.8" fill="#c6d5da"/>
+<circle cx="907" cy="218" r="2.8" fill="#c6d5da"/>
+<rect x="941" y="210" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="995" cy="218" r="2.8" fill="#c6d5da"/>
+<rect x="1029" y="210" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1083" cy="218" r="2.8" fill="#c6d5da"/>
+<circle cx="1127" cy="218" r="2.8" fill="#c6d5da"/>
+<text x="315" y="252" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">2</text>
+<circle cx="379" cy="246" r="2.8" fill="#c6d5da"/>
+<circle cx="423" cy="246" r="2.8" fill="#c6d5da"/>
+<rect x="457" y="238" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="511" cy="246" r="2.8" fill="#c6d5da"/>
+<rect x="545" y="238" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="599" cy="246" r="2.8" fill="#c6d5da"/>
+<circle cx="643" cy="246" r="2.8" fill="#c6d5da"/>
+<circle cx="687" cy="246" r="2.8" fill="#c6d5da"/>
+<rect x="721" y="238" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="775" cy="246" r="2.8" fill="#c6d5da"/>
+<rect x="809" y="238" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="863" cy="246" r="2.8" fill="#c6d5da"/>
+<circle cx="907" cy="246" r="2.8" fill="#c6d5da"/>
+<circle cx="951" cy="246" r="2.8" fill="#c6d5da"/>
+<rect x="985" y="238" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1039" cy="246" r="2.8" fill="#c6d5da"/>
+<rect x="1073" y="238" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1127" cy="246" r="2.8" fill="#c6d5da"/>
+<text x="315" y="280" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">3</text>
+<circle cx="379" cy="274" r="2.8" fill="#c6d5da"/>
+<circle cx="423" cy="274" r="2.8" fill="#c6d5da"/>
+<circle cx="467" cy="274" r="2.8" fill="#c6d5da"/>
+<rect x="501" y="266" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="555" cy="274" r="2.8" fill="#c6d5da"/>
+<rect x="589" y="266" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="643" cy="274" r="2.8" fill="#c6d5da"/>
+<circle cx="687" cy="274" r="2.8" fill="#c6d5da"/>
+<circle cx="731" cy="274" r="2.8" fill="#c6d5da"/>
+<rect x="765" y="266" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="819" cy="274" r="2.8" fill="#c6d5da"/>
+<rect x="853" y="266" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="907" cy="274" r="2.8" fill="#c6d5da"/>
+<circle cx="951" cy="274" r="2.8" fill="#c6d5da"/>
+<circle cx="995" cy="274" r="2.8" fill="#c6d5da"/>
+<rect x="1029" y="266" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1083" cy="274" r="2.8" fill="#c6d5da"/>
+<rect x="1117" y="266" width="20" height="16" rx="4" fill="#036e72"/>
+<text x="315" y="308" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">4</text>
+<rect x="369" y="294" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="423" cy="302" r="2.8" fill="#c6d5da"/>
+<circle cx="467" cy="302" r="2.8" fill="#c6d5da"/>
+<circle cx="511" cy="302" r="2.8" fill="#c6d5da"/>
+<rect x="545" y="294" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="599" cy="302" r="2.8" fill="#c6d5da"/>
+<rect x="633" y="294" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="687" cy="302" r="2.8" fill="#c6d5da"/>
+<circle cx="731" cy="302" r="2.8" fill="#c6d5da"/>
+<circle cx="775" cy="302" r="2.8" fill="#c6d5da"/>
+<rect x="809" y="294" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="863" cy="302" r="2.8" fill="#c6d5da"/>
+<rect x="897" y="294" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="951" cy="302" r="2.8" fill="#c6d5da"/>
+<circle cx="995" cy="302" r="2.8" fill="#c6d5da"/>
+<circle cx="1039" cy="302" r="2.8" fill="#c6d5da"/>
+<rect x="1073" y="294" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1127" cy="302" r="2.8" fill="#c6d5da"/>
+<text x="315" y="336" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">5</text>
+<circle cx="379" cy="330" r="2.8" fill="#c6d5da"/>
+<rect x="413" y="322" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="467" cy="330" r="2.8" fill="#c6d5da"/>
+<circle cx="511" cy="330" r="2.8" fill="#c6d5da"/>
+<circle cx="555" cy="330" r="2.8" fill="#c6d5da"/>
+<rect x="589" y="322" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="643" cy="330" r="2.8" fill="#c6d5da"/>
+<rect x="677" y="322" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="731" cy="330" r="2.8" fill="#c6d5da"/>
+<circle cx="775" cy="330" r="2.8" fill="#c6d5da"/>
+<circle cx="819" cy="330" r="2.8" fill="#c6d5da"/>
+<rect x="853" y="322" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="907" cy="330" r="2.8" fill="#c6d5da"/>
+<rect x="941" y="322" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="995" cy="330" r="2.8" fill="#c6d5da"/>
+<circle cx="1039" cy="330" r="2.8" fill="#c6d5da"/>
+<circle cx="1083" cy="330" r="2.8" fill="#c6d5da"/>
+<rect x="1117" y="322" width="20" height="16" rx="4" fill="#036e72"/>
+<rect x="24" y="367" width="1152" height="188" rx="13" fill="#ffffff"/>
+<rect x="445" y="376" width="704" height="170" rx="6" fill="#e6f3f5"/>
+<text x="45" y="408" font-family="sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#142e3b">六站 · 只装在 5</text>
+<text x="45" y="440" font-family="sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#455f6f">000101</text>
+<text x="45" y="486" font-family="sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142e3b">只触发一次</text>
+<text x="45" y="518" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#036e72">此后每站 3 拍做 1 件</text>
+<text x="315" y="397" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">0</text>
+<rect x="369" y="383" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="423" cy="391" r="2.8" fill="#c6d5da"/>
+<circle cx="467" cy="391" r="2.8" fill="#c6d5da"/>
+<rect x="501" y="383" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="555" cy="391" r="2.8" fill="#c6d5da"/>
+<circle cx="599" cy="391" r="2.8" fill="#c6d5da"/>
+<rect x="633" y="383" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="687" cy="391" r="2.8" fill="#c6d5da"/>
+<circle cx="731" cy="391" r="2.8" fill="#c6d5da"/>
+<rect x="765" y="383" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="819" cy="391" r="2.8" fill="#c6d5da"/>
+<circle cx="863" cy="391" r="2.8" fill="#c6d5da"/>
+<rect x="897" y="383" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="951" cy="391" r="2.8" fill="#c6d5da"/>
+<circle cx="995" cy="391" r="2.8" fill="#c6d5da"/>
+<rect x="1029" y="383" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1083" cy="391" r="2.8" fill="#c6d5da"/>
+<circle cx="1127" cy="391" r="2.8" fill="#c6d5da"/>
+<text x="315" y="425" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">1</text>
+<circle cx="379" cy="419" r="2.8" fill="#c6d5da"/>
+<rect x="413" y="411" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="467" cy="419" r="2.8" fill="#c6d5da"/>
+<circle cx="511" cy="419" r="2.8" fill="#c6d5da"/>
+<rect x="545" y="411" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="599" cy="419" r="2.8" fill="#c6d5da"/>
+<circle cx="643" cy="419" r="2.8" fill="#c6d5da"/>
+<rect x="677" y="411" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="731" cy="419" r="2.8" fill="#c6d5da"/>
+<circle cx="775" cy="419" r="2.8" fill="#c6d5da"/>
+<rect x="809" y="411" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="863" cy="419" r="2.8" fill="#c6d5da"/>
+<circle cx="907" cy="419" r="2.8" fill="#c6d5da"/>
+<rect x="941" y="411" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="995" cy="419" r="2.8" fill="#c6d5da"/>
+<circle cx="1039" cy="419" r="2.8" fill="#c6d5da"/>
+<rect x="1073" y="411" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1127" cy="419" r="2.8" fill="#c6d5da"/>
+<text x="315" y="453" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">2</text>
+<circle cx="379" cy="447" r="2.8" fill="#c6d5da"/>
+<circle cx="423" cy="447" r="2.8" fill="#c6d5da"/>
+<rect x="457" y="439" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="511" cy="447" r="2.8" fill="#c6d5da"/>
+<circle cx="555" cy="447" r="2.8" fill="#c6d5da"/>
+<rect x="589" y="439" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="643" cy="447" r="2.8" fill="#c6d5da"/>
+<circle cx="687" cy="447" r="2.8" fill="#c6d5da"/>
+<rect x="721" y="439" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="775" cy="447" r="2.8" fill="#c6d5da"/>
+<circle cx="819" cy="447" r="2.8" fill="#c6d5da"/>
+<rect x="853" y="439" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="907" cy="447" r="2.8" fill="#c6d5da"/>
+<circle cx="951" cy="447" r="2.8" fill="#c6d5da"/>
+<rect x="985" y="439" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1039" cy="447" r="2.8" fill="#c6d5da"/>
+<circle cx="1083" cy="447" r="2.8" fill="#c6d5da"/>
+<rect x="1117" y="439" width="20" height="16" rx="4" fill="#036e72"/>
+<text x="315" y="481" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">3</text>
+<circle cx="379" cy="475" r="2.8" fill="#c6d5da"/>
+<circle cx="423" cy="475" r="2.8" fill="#c6d5da"/>
+<circle cx="467" cy="475" r="2.8" fill="#c6d5da"/>
+<rect x="501" y="467" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="555" cy="475" r="2.8" fill="#c6d5da"/>
+<circle cx="599" cy="475" r="2.8" fill="#c6d5da"/>
+<rect x="633" y="467" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="687" cy="475" r="2.8" fill="#c6d5da"/>
+<circle cx="731" cy="475" r="2.8" fill="#c6d5da"/>
+<rect x="765" y="467" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="819" cy="475" r="2.8" fill="#c6d5da"/>
+<circle cx="863" cy="475" r="2.8" fill="#c6d5da"/>
+<rect x="897" y="467" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="951" cy="475" r="2.8" fill="#c6d5da"/>
+<circle cx="995" cy="475" r="2.8" fill="#c6d5da"/>
+<rect x="1029" y="467" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1083" cy="475" r="2.8" fill="#c6d5da"/>
+<circle cx="1127" cy="475" r="2.8" fill="#c6d5da"/>
+<text x="315" y="509" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">4</text>
+<rect x="369" y="495" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="423" cy="503" r="2.8" fill="#c6d5da"/>
+<circle cx="467" cy="503" r="2.8" fill="#c6d5da"/>
+<circle cx="511" cy="503" r="2.8" fill="#c6d5da"/>
+<rect x="545" y="495" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="599" cy="503" r="2.8" fill="#c6d5da"/>
+<circle cx="643" cy="503" r="2.8" fill="#c6d5da"/>
+<rect x="677" y="495" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="731" cy="503" r="2.8" fill="#c6d5da"/>
+<circle cx="775" cy="503" r="2.8" fill="#c6d5da"/>
+<rect x="809" y="495" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="863" cy="503" r="2.8" fill="#c6d5da"/>
+<circle cx="907" cy="503" r="2.8" fill="#c6d5da"/>
+<rect x="941" y="495" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="995" cy="503" r="2.8" fill="#c6d5da"/>
+<circle cx="1039" cy="503" r="2.8" fill="#c6d5da"/>
+<rect x="1073" y="495" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1127" cy="503" r="2.8" fill="#c6d5da"/>
+<text x="315" y="537" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">5</text>
+<rect x="285" y="523" width="4" height="16" rx="2" fill="#a24714"/>
+<circle cx="379" cy="531" r="2.8" fill="#c6d5da"/>
+<path d="M423 520 l11 11 -11 11 -11 -11 Z" fill="#a24714"/>
+<rect x="457" y="523" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="511" cy="531" r="2.8" fill="#c6d5da"/>
+<circle cx="555" cy="531" r="2.8" fill="#c6d5da"/>
+<rect x="589" y="523" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="643" cy="531" r="2.8" fill="#c6d5da"/>
+<circle cx="687" cy="531" r="2.8" fill="#c6d5da"/>
+<rect x="721" y="523" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="775" cy="531" r="2.8" fill="#c6d5da"/>
+<circle cx="819" cy="531" r="2.8" fill="#c6d5da"/>
+<rect x="853" y="523" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="907" cy="531" r="2.8" fill="#c6d5da"/>
+<circle cx="951" cy="531" r="2.8" fill="#c6d5da"/>
+<rect x="985" y="523" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1039" cy="531" r="2.8" fill="#c6d5da"/>
+<circle cx="1083" cy="531" r="2.8" fill="#c6d5da"/>
+<rect x="1117" y="523" width="20" height="16" rx="4" fill="#036e72"/>
+<rect x="24" y="568" width="1152" height="188" rx="13" fill="#ffffff"/>
+<rect x="533" y="577" width="616" height="170" rx="6" fill="#e6f3f5"/>
+<text x="45" y="609" font-family="sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#142e3b">五站 · 只装在 4</text>
+<text x="45" y="641" font-family="sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#455f6f">00011</text>
+<text x="45" y="687" font-family="sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142e3b">持续局部等待</text>
+<text x="45" y="719" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#036e72">每站 3 拍做 1 件</text>
+<text x="315" y="612" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">0</text>
+<rect x="369" y="598" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="423" cy="606" r="2.8" fill="#c6d5da"/>
+<rect x="457" y="598" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="511" cy="606" r="2.8" fill="#c6d5da"/>
+<circle cx="555" cy="606" r="2.8" fill="#c6d5da"/>
+<rect x="589" y="598" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="643" cy="606" r="2.8" fill="#c6d5da"/>
+<circle cx="687" cy="606" r="2.8" fill="#c6d5da"/>
+<rect x="721" y="598" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="775" cy="606" r="2.8" fill="#c6d5da"/>
+<circle cx="819" cy="606" r="2.8" fill="#c6d5da"/>
+<rect x="853" y="598" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="907" cy="606" r="2.8" fill="#c6d5da"/>
+<circle cx="951" cy="606" r="2.8" fill="#c6d5da"/>
+<rect x="985" y="598" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1039" cy="606" r="2.8" fill="#c6d5da"/>
+<circle cx="1083" cy="606" r="2.8" fill="#c6d5da"/>
+<rect x="1117" y="598" width="20" height="16" rx="4" fill="#036e72"/>
+<text x="315" y="640" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">1</text>
+<circle cx="379" cy="634" r="2.8" fill="#c6d5da"/>
+<rect x="413" y="626" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="467" cy="634" r="2.8" fill="#c6d5da"/>
+<rect x="501" y="626" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="555" cy="634" r="2.8" fill="#c6d5da"/>
+<circle cx="599" cy="634" r="2.8" fill="#c6d5da"/>
+<rect x="633" y="626" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="687" cy="634" r="2.8" fill="#c6d5da"/>
+<circle cx="731" cy="634" r="2.8" fill="#c6d5da"/>
+<rect x="765" y="626" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="819" cy="634" r="2.8" fill="#c6d5da"/>
+<circle cx="863" cy="634" r="2.8" fill="#c6d5da"/>
+<rect x="897" y="626" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="951" cy="634" r="2.8" fill="#c6d5da"/>
+<circle cx="995" cy="634" r="2.8" fill="#c6d5da"/>
+<rect x="1029" y="626" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1083" cy="634" r="2.8" fill="#c6d5da"/>
+<circle cx="1127" cy="634" r="2.8" fill="#c6d5da"/>
+<text x="315" y="668" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">2</text>
+<circle cx="379" cy="662" r="2.8" fill="#c6d5da"/>
+<circle cx="423" cy="662" r="2.8" fill="#c6d5da"/>
+<rect x="457" y="654" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="511" cy="662" r="2.8" fill="#c6d5da"/>
+<rect x="545" y="654" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="599" cy="662" r="2.8" fill="#c6d5da"/>
+<circle cx="643" cy="662" r="2.8" fill="#c6d5da"/>
+<rect x="677" y="654" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="731" cy="662" r="2.8" fill="#c6d5da"/>
+<circle cx="775" cy="662" r="2.8" fill="#c6d5da"/>
+<rect x="809" y="654" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="863" cy="662" r="2.8" fill="#c6d5da"/>
+<circle cx="907" cy="662" r="2.8" fill="#c6d5da"/>
+<rect x="941" y="654" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="995" cy="662" r="2.8" fill="#c6d5da"/>
+<circle cx="1039" cy="662" r="2.8" fill="#c6d5da"/>
+<rect x="1073" y="654" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1127" cy="662" r="2.8" fill="#c6d5da"/>
+<text x="315" y="696" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">3</text>
+<circle cx="379" cy="690" r="2.8" fill="#c6d5da"/>
+<circle cx="423" cy="690" r="2.8" fill="#c6d5da"/>
+<circle cx="467" cy="690" r="2.8" fill="#c6d5da"/>
+<rect x="501" y="682" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="555" cy="690" r="2.8" fill="#c6d5da"/>
+<rect x="589" y="682" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="643" cy="690" r="2.8" fill="#c6d5da"/>
+<circle cx="687" cy="690" r="2.8" fill="#c6d5da"/>
+<rect x="721" y="682" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="775" cy="690" r="2.8" fill="#c6d5da"/>
+<circle cx="819" cy="690" r="2.8" fill="#c6d5da"/>
+<rect x="853" y="682" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="907" cy="690" r="2.8" fill="#c6d5da"/>
+<circle cx="951" cy="690" r="2.8" fill="#c6d5da"/>
+<rect x="985" y="682" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1039" cy="690" r="2.8" fill="#c6d5da"/>
+<circle cx="1083" cy="690" r="2.8" fill="#c6d5da"/>
+<rect x="1117" y="682" width="20" height="16" rx="4" fill="#036e72"/>
+<text x="315" y="724" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">4</text>
+<rect x="285" y="710" width="4" height="16" rx="2" fill="#a24714"/>
+<circle cx="379" cy="718" r="2.8" fill="#c6d5da"/>
+<rect x="413" y="710" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="467" cy="718" r="2.8" fill="#c6d5da"/>
+<circle cx="511" cy="718" r="2.8" fill="#c6d5da"/>
+<rect x="545" y="710" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="599" cy="718" r="2.8" fill="#c6d5da"/>
+<path d="M643 707 l11 11 -11 11 -11 -11 Z" fill="#a24714"/>
+<rect x="677" y="710" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="731" cy="718" r="2.8" fill="#c6d5da"/>
+<path d="M775 707 l11 11 -11 11 -11 -11 Z" fill="#a24714"/>
+<rect x="809" y="710" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="863" cy="718" r="2.8" fill="#c6d5da"/>
+<path d="M907 707 l11 11 -11 11 -11 -11 Z" fill="#a24714"/>
+<rect x="941" y="710" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="995" cy="718" r="2.8" fill="#c6d5da"/>
+<path d="M1039 707 l11 11 -11 11 -11 -11 Z" fill="#a24714"/>
+<rect x="1073" y="710" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1127" cy="718" r="2.8" fill="#c6d5da"/>
+<rect x="24" y="769" width="1152" height="188" rx="13" fill="#ffffff"/>
+<rect x="401" y="778" width="748" height="170" rx="6" fill="#e6f3f5"/>
+<text x="45" y="810" font-family="sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#142e3b">五站 · 全装</text>
+<text x="45" y="842" font-family="sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#455f6f">00011</text>
+<text x="45" y="888" font-family="sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142e3b">等待位置不断移动</text>
+<text x="45" y="920" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#036e72">每站 10 拍做 3 件</text>
+<text x="315" y="813" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">0</text>
+<rect x="285" y="799" width="4" height="16" rx="2" fill="#a24714"/>
+<rect x="369" y="799" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="423" cy="807" r="2.8" fill="#c6d5da"/>
+<path d="M467 796 l11 11 -11 11 -11 -11 Z" fill="#a24714"/>
+<rect x="501" y="799" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="555" cy="807" r="2.8" fill="#c6d5da"/>
+<circle cx="599" cy="807" r="2.8" fill="#c6d5da"/>
+<rect x="633" y="799" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="687" cy="807" r="2.8" fill="#c6d5da"/>
+<circle cx="731" cy="807" r="2.8" fill="#c6d5da"/>
+<rect x="765" y="799" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="819" cy="807" r="2.8" fill="#c6d5da"/>
+<circle cx="863" cy="807" r="2.8" fill="#c6d5da"/>
+<path d="M907 796 l11 11 -11 11 -11 -11 Z" fill="#a24714"/>
+<rect x="941" y="799" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="995" cy="807" r="2.8" fill="#c6d5da"/>
+<circle cx="1039" cy="807" r="2.8" fill="#c6d5da"/>
+<rect x="1073" y="799" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1127" cy="807" r="2.8" fill="#c6d5da"/>
+<text x="315" y="841" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">1</text>
+<rect x="285" y="827" width="4" height="16" rx="2" fill="#a24714"/>
+<circle cx="379" cy="835" r="2.8" fill="#c6d5da"/>
+<rect x="413" y="827" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="467" cy="835" r="2.8" fill="#c6d5da"/>
+<circle cx="511" cy="835" r="2.8" fill="#c6d5da"/>
+<rect x="545" y="827" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="599" cy="835" r="2.8" fill="#c6d5da"/>
+<circle cx="643" cy="835" r="2.8" fill="#c6d5da"/>
+<rect x="677" y="827" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="731" cy="835" r="2.8" fill="#c6d5da"/>
+<circle cx="775" cy="835" r="2.8" fill="#c6d5da"/>
+<path d="M819 824 l11 11 -11 11 -11 -11 Z" fill="#a24714"/>
+<rect x="853" y="827" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="907" cy="835" r="2.8" fill="#c6d5da"/>
+<circle cx="951" cy="835" r="2.8" fill="#c6d5da"/>
+<rect x="985" y="827" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1039" cy="835" r="2.8" fill="#c6d5da"/>
+<circle cx="1083" cy="835" r="2.8" fill="#c6d5da"/>
+<rect x="1117" y="827" width="20" height="16" rx="4" fill="#036e72"/>
+<text x="315" y="869" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">2</text>
+<rect x="285" y="855" width="4" height="16" rx="2" fill="#a24714"/>
+<circle cx="379" cy="863" r="2.8" fill="#c6d5da"/>
+<circle cx="423" cy="863" r="2.8" fill="#c6d5da"/>
+<rect x="457" y="855" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="511" cy="863" r="2.8" fill="#c6d5da"/>
+<circle cx="555" cy="863" r="2.8" fill="#c6d5da"/>
+<rect x="589" y="855" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="643" cy="863" r="2.8" fill="#c6d5da"/>
+<circle cx="687" cy="863" r="2.8" fill="#c6d5da"/>
+<path d="M731 852 l11 11 -11 11 -11 -11 Z" fill="#a24714"/>
+<rect x="765" y="855" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="819" cy="863" r="2.8" fill="#c6d5da"/>
+<circle cx="863" cy="863" r="2.8" fill="#c6d5da"/>
+<rect x="897" y="855" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="951" cy="863" r="2.8" fill="#c6d5da"/>
+<circle cx="995" cy="863" r="2.8" fill="#c6d5da"/>
+<rect x="1029" y="855" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1083" cy="863" r="2.8" fill="#c6d5da"/>
+<circle cx="1127" cy="863" r="2.8" fill="#c6d5da"/>
+<text x="315" y="897" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">3</text>
+<rect x="285" y="883" width="4" height="16" rx="2" fill="#a24714"/>
+<circle cx="379" cy="891" r="2.8" fill="#c6d5da"/>
+<circle cx="423" cy="891" r="2.8" fill="#c6d5da"/>
+<circle cx="467" cy="891" r="2.8" fill="#c6d5da"/>
+<rect x="501" y="883" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="555" cy="891" r="2.8" fill="#c6d5da"/>
+<circle cx="599" cy="891" r="2.8" fill="#c6d5da"/>
+<path d="M643 880 l11 11 -11 11 -11 -11 Z" fill="#a24714"/>
+<rect x="677" y="883" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="731" cy="891" r="2.8" fill="#c6d5da"/>
+<circle cx="775" cy="891" r="2.8" fill="#c6d5da"/>
+<rect x="809" y="883" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="863" cy="891" r="2.8" fill="#c6d5da"/>
+<circle cx="907" cy="891" r="2.8" fill="#c6d5da"/>
+<rect x="941" y="883" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="995" cy="891" r="2.8" fill="#c6d5da"/>
+<circle cx="1039" cy="891" r="2.8" fill="#c6d5da"/>
+<path d="M1083 880 l11 11 -11 11 -11 -11 Z" fill="#a24714"/>
+<rect x="1117" y="883" width="20" height="16" rx="4" fill="#036e72"/>
+<text x="315" y="925" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#455f6f">4</text>
+<rect x="285" y="911" width="4" height="16" rx="2" fill="#a24714"/>
+<circle cx="379" cy="919" r="2.8" fill="#c6d5da"/>
+<rect x="413" y="911" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="467" cy="919" r="2.8" fill="#c6d5da"/>
+<circle cx="511" cy="919" r="2.8" fill="#c6d5da"/>
+<path d="M555 908 l11 11 -11 11 -11 -11 Z" fill="#a24714"/>
+<rect x="589" y="911" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="643" cy="919" r="2.8" fill="#c6d5da"/>
+<circle cx="687" cy="919" r="2.8" fill="#c6d5da"/>
+<rect x="721" y="911" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="775" cy="919" r="2.8" fill="#c6d5da"/>
+<circle cx="819" cy="919" r="2.8" fill="#c6d5da"/>
+<rect x="853" y="911" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="907" cy="919" r="2.8" fill="#c6d5da"/>
+<circle cx="951" cy="919" r="2.8" fill="#c6d5da"/>
+<path d="M995 908 l11 11 -11 11 -11 -11 Z" fill="#a24714"/>
+<rect x="1029" y="911" width="20" height="16" rx="4" fill="#036e72"/>
+<circle cx="1083" cy="919" r="2.8" fill="#c6d5da"/>
+<circle cx="1127" cy="919" r="2.8" fill="#c6d5da"/>
+<text x="40" y="992" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#455f6f">橙色短线标出装有机关的工位。顶端数字为验收用的拍号，工位读不到它。</text>
+</svg>
