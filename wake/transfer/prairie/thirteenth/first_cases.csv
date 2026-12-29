@@ -1,0 +1,9 @@
+kind,frame,wiring,start,store,t,e,batch,u,f,receiver
+first_near,A,001010111,2,4,1,24,first,3,14,1
+first_reverse,A,001010111,2,2,1,24,first,-,-,-
+first_slow,B,010111110,2,5,1,25,first,4,34,4
+first_strict,A,001010111,2,4,1,24,first,3,05,0
+first_strong,A,001010111,2,4,1,24,first,3,05,0
+later_near,B,010111110,2,2,2,14,later,4,34,3
+later_reverse,A,001010111,3,2,2,24,later,-,-,-
+same,B,010111110,2,2,2,14,later,4,34,3

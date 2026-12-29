@@ -1,0 +1,5 @@
+frame,batch,denominator,events,nonzero,strict,strong,adjacent,adjacent_strong,later_gate_G,never_gate_G,never_flow_G,observer_first,resolved_only_F,resolved_only_G,more_locks_F,more_locks_G,more_used_F,more_used_G
+A,first,864,720,720,432,288,432,288,432,0,0,0,0,144,0,144,0,144
+A,later,864,576,576,0,0,0,0,0,0,0,0,0,144,0,144,0,144
+B,first,2016,2016,2016,12,0,492,120,12,0,0,0,0,168,0,120,0,0
+B,later,2016,1548,1548,0,0,12,0,0,0,0,0,0,600,0,360,0,0
