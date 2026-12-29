@@ -1,0 +1,4 @@
+n,all,unused,trapped,legal,order_sensitive,blind_known,blind_unknown,best_known,best_unknown,example_known,example_unknown
+3,4096,2464,240,1392,0,368,368,6,6,1A1B11,1A1B11
+5,46656,36936,520,9200,0,1604,1604,7,7,2A2B21,2A2B22
+7,262144,228992,896,32256,0,4556,4556,9,9,3A3B31,3A3B33
