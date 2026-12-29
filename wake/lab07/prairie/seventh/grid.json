@@ -1,0 +1,160 @@
+{
+  "all": {
+    "by_direction": {
+      "dry": {
+        "all": 96,
+        "short": 96
+      },
+      "new": {
+        "all": 544,
+        "long": 56,
+        "primary": 56,
+        "short": 488,
+        "underpaid": 488
+      },
+      "reversed": {
+        "all": 64,
+        "opposite": 16,
+        "short": 64,
+        "underpaid": 16
+      },
+      "same": {
+        "all": 11968,
+        "long": 2452,
+        "opposite": 8,
+        "primary": 2452,
+        "risk": 1752,
+        "risk_primary": 1752,
+        "same_primary": 2452,
+        "same_water_only": 8,
+        "short": 9516,
+        "underpaid": 7220,
+        "water_only": 8
+      }
+    },
+    "cases_any": {
+      "all": 5040,
+      "long": 1736,
+      "opposite": 24,
+      "primary": 1736,
+      "risk": 1536,
+      "risk_primary": 1536,
+      "same_primary": 1736,
+      "same_water_only": 8,
+      "short": 4736,
+      "underpaid": 4060,
+      "water_only": 8
+    },
+    "cases_every": {
+      "all": 5040,
+      "long": 304,
+      "primary": 304,
+      "risk": 156,
+      "risk_primary": 156,
+      "same_primary": 296,
+      "short": 3304,
+      "underpaid": 2340
+    },
+    "direction": {
+      "dry": 96,
+      "new": 544,
+      "reversed": 64,
+      "same": 11968
+    },
+    "edges": {
+      "all": 12672,
+      "long": 2508,
+      "opposite": 24,
+      "primary": 2508,
+      "risk": 1752,
+      "risk_primary": 1752,
+      "same_primary": 2452,
+      "same_water_only": 8,
+      "short": 10164,
+      "underpaid": 7724,
+      "water_only": 8
+    },
+    "flow_particle_life": {
+      "dry ==-": 96,
+      "new +++": 56,
+      "new ++-": 488,
+      "reversed -+-": 16,
+      "reversed ---": 48,
+      "same +++": 2452,
+      "same ++-": 7212,
+      "same +--": 8,
+      "same -+-": 8,
+      "same ---": 2176,
+      "same =--": 8,
+      "same ==-": 104
+    }
+  },
+  "no_grains_delta": -1,
+  "off": {
+    "by_direction": {
+      "dry": {
+        "all": 96,
+        "short": 96
+      },
+      "new": {
+        "all": 240,
+        "short": 240,
+        "underpaid": 240
+      },
+      "same": {
+        "all": 3504,
+        "long": 16,
+        "primary": 16,
+        "risk": 16,
+        "risk_primary": 16,
+        "same_primary": 16,
+        "short": 3488,
+        "underpaid": 3136
+      }
+    },
+    "cases_any": {
+      "all": 1788,
+      "long": 16,
+      "primary": 16,
+      "risk": 16,
+      "risk_primary": 16,
+      "same_primary": 16,
+      "short": 1788,
+      "underpaid": 1720
+    },
+    "cases_every": {
+      "all": 1788,
+      "short": 1772,
+      "underpaid": 1416
+    },
+    "direction": {
+      "dry": 96,
+      "new": 240,
+      "same": 3504
+    },
+    "edges": {
+      "all": 3840,
+      "long": 16,
+      "primary": 16,
+      "risk": 16,
+      "risk_primary": 16,
+      "same_primary": 16,
+      "short": 3824,
+      "underpaid": 3376
+    },
+    "flow_particle_life": {
+      "dry ==-": 96,
+      "new ++-": 240,
+      "same +++": 16,
+      "same ++-": 3136,
+      "same ---": 320,
+      "same ==-": 32
+    }
+  },
+  "wire_lengths": {
+    "1": 12,
+    "2": 22,
+    "3": 24,
+    "4": 12
+  }
+}
