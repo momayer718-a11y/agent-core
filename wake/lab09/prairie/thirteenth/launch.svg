@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="835" viewBox="0 0 1240 835">
+<title>六点圈要满速，两拍只需一次圈外推动</title><desc>数字为当前状态。前两幅的实线是当拍保留的接触，虚线暂时关掉。末幅恢复所有边。</desc>
+<rect width="1240" height="835" fill="#fbfbf8"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="46.00" y="56.00" font-size="34" fill="#182d38" font-weight="700" text-anchor="start">六点圈要满速，两拍只需一次圈外推动</text>
+<text x="47.00" y="95.00" font-size="20" fill="#435f6d" font-weight="400" text-anchor="start">数字为当前状态。前两幅的实线是当拍保留的接触，虚线暂时关掉。末幅恢复所有边。</text>
+<line x1="131.13" x2="216.00" y1="240.00" y2="197.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="216.00" x2="300.87" y1="197.00" y2="240.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="300.87" x2="300.87" y1="240.00" y2="326.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="7 7"/>
+<line x1="300.87" x2="216.00" y1="326.00" y2="369.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="7 7"/>
+<line x1="216.00" x2="131.13" y1="369.00" y2="326.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="7 7"/>
+<line x1="131.13" x2="131.13" y1="326.00" y2="240.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="7 7"/>
+<line x1="216.00" x2="216.00" y1="197.00" y2="137.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="7 7"/>
+<circle cx="131.13" cy="240.00" r="17" fill="#d6e8f7" stroke="#2f6095" stroke-width="2.8"/>
+<text x="131.13" y="247.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">0</text>
+<circle cx="216.00" cy="197.00" r="17" fill="#ceebe2" stroke="#006f68" stroke-width="2.8"/>
+<text x="216.00" y="204.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">2</text>
+<circle cx="300.87" cy="240.00" r="17" fill="#fae2c8" stroke="#9d501c" stroke-width="2.8"/>
+<text x="300.87" y="247.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">1</text>
+<circle cx="300.87" cy="326.00" r="17" fill="#d6e8f7" stroke="#2f6095" stroke-width="2.8"/>
+<text x="300.87" y="333.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">0</text>
+<circle cx="216.00" cy="369.00" r="17" fill="#fae2c8" stroke="#9d501c" stroke-width="2.8"/>
+<text x="216.00" y="376.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">1</text>
+<circle cx="131.13" cy="326.00" r="17" fill="#ceebe2" stroke="#006f68" stroke-width="2.8"/>
+<text x="131.13" y="333.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">2</text>
+<circle cx="216.00" cy="137.00" r="17" fill="#fae2c8" stroke="#9d501c" stroke-width="2.8"/>
+<text x="216.00" y="144.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">1</text>
+<text x="244.00" y="143.00" font-size="17" fill="#435f6d" font-weight="400" text-anchor="start">叶点</text>
+<text x="216.00" y="421.00" font-size="22" fill="#006f68" font-weight="600" text-anchor="middle">第一拍只靠圈内</text>
+<line x1="375.00" x2="457.00" y1="270.00" y2="270.00" stroke="#a7b8bd" stroke-linecap="round" stroke-width="2.5"/>
+<line x1="448.00" x2="457.00" y1="264.00" y2="270.00" stroke="#a7b8bd" stroke-linecap="round" stroke-width="2.5"/>
+<line x1="448.00" x2="457.00" y1="276.00" y2="270.00" stroke="#a7b8bd" stroke-linecap="round" stroke-width="2.5"/>
+<line x1="533.13" x2="618.00" y1="240.00" y2="197.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="7 7"/>
+<line x1="618.00" x2="702.87" y1="197.00" y2="240.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="7 7"/>
+<line x1="702.87" x2="702.87" y1="240.00" y2="326.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="7 7"/>
+<line x1="702.87" x2="618.00" y1="326.00" y2="369.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="7 7"/>
+<line x1="618.00" x2="533.13" y1="369.00" y2="326.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="7 7"/>
+<line x1="533.13" x2="533.13" y1="326.00" y2="240.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="7 7"/>
+<line x1="618.00" x2="618.00" y1="197.00" y2="137.00" stroke="#aa4027" stroke-linecap="round" stroke-width="4"/>
+<circle cx="533.13" cy="240.00" r="17" fill="#d6e8f7" stroke="#2f6095" stroke-width="2.8"/>
+<text x="533.13" y="247.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">0</text>
+<circle cx="618.00" cy="197.00" r="17" fill="#d6e8f7" stroke="#2f6095" stroke-width="2.8"/>
+<text x="618.00" y="204.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">0</text>
+<circle cx="702.87" cy="240.00" r="17" fill="#ceebe2" stroke="#006f68" stroke-width="2.8"/>
+<text x="702.87" y="247.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">2</text>
+<circle cx="702.87" cy="326.00" r="17" fill="#d6e8f7" stroke="#2f6095" stroke-width="2.8"/>
+<text x="702.87" y="333.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">0</text>
+<circle cx="618.00" cy="369.00" r="17" fill="#fae2c8" stroke="#9d501c" stroke-width="2.8"/>
+<text x="618.00" y="376.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">1</text>
+<circle cx="533.13" cy="326.00" r="17" fill="#ceebe2" stroke="#006f68" stroke-width="2.8"/>
+<text x="533.13" y="333.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">2</text>
+<circle cx="618.00" cy="137.00" r="17" fill="#fae2c8" stroke="#9d501c" stroke-width="2.8"/>
+<text x="618.00" y="144.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">1</text>
+<text x="646.00" y="143.00" font-size="17" fill="#435f6d" font-weight="400" text-anchor="start">叶点</text>
+<text x="618.00" y="421.00" font-size="22" fill="#aa4027" font-weight="600" text-anchor="middle">第二拍借叶点推动</text>
+<line x1="777.00" x2="859.00" y1="270.00" y2="270.00" stroke="#a7b8bd" stroke-linecap="round" stroke-width="2.5"/>
+<line x1="850.00" x2="859.00" y1="264.00" y2="270.00" stroke="#a7b8bd" stroke-linecap="round" stroke-width="2.5"/>
+<line x1="850.00" x2="859.00" y1="276.00" y2="270.00" stroke="#a7b8bd" stroke-linecap="round" stroke-width="2.5"/>
+<line x1="935.13" x2="1020.00" y1="240.00" y2="197.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="1020.00" x2="1104.87" y1="197.00" y2="240.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="1104.87" x2="1104.87" y1="240.00" y2="326.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="1104.87" x2="1020.00" y1="326.00" y2="369.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="1020.00" x2="935.13" y1="369.00" y2="326.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="935.13" x2="935.13" y1="326.00" y2="240.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="1020.00" x2="1020.00" y1="197.00" y2="137.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<circle cx="935.13" cy="240.00" r="17" fill="#d6e8f7" stroke="#2f6095" stroke-width="2.8"/>
+<text x="935.13" y="247.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">0</text>
+<circle cx="1020.00" cy="197.00" r="17" fill="#fae2c8" stroke="#9d501c" stroke-width="2.8"/>
+<text x="1020.00" y="204.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">1</text>
+<circle cx="1104.87" cy="240.00" r="17" fill="#ceebe2" stroke="#006f68" stroke-width="2.8"/>
+<text x="1104.87" y="247.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">2</text>
+<circle cx="1104.87" cy="326.00" r="17" fill="#d6e8f7" stroke="#2f6095" stroke-width="2.8"/>
+<text x="1104.87" y="333.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">0</text>
+<circle cx="1020.00" cy="369.00" r="17" fill="#fae2c8" stroke="#9d501c" stroke-width="2.8"/>
+<text x="1020.00" y="376.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">1</text>
+<circle cx="935.13" cy="326.00" r="17" fill="#ceebe2" stroke="#006f68" stroke-width="2.8"/>
+<text x="935.13" y="333.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">2</text>
+<circle cx="1020.00" cy="137.00" r="17" fill="#fae2c8" stroke="#9d501c" stroke-width="2.8"/>
+<text x="1020.00" y="144.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">1</text>
+<text x="1048.00" y="143.00" font-size="17" fill="#435f6d" font-weight="400" text-anchor="start">叶点</text>
+<text x="1020.00" y="421.00" font-size="22" fill="#006f68" font-weight="600" text-anchor="middle">此后全圈每拍前进</text>
+<line x1="46.00" x2="1194.00" y1="456.00" y2="456.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2"/>
+<text x="48.00" y="502.00" font-size="24" fill="#182d38" font-weight="600" text-anchor="start">满速所需的最少圈外推动次数</text>
+<text x="705.00" y="501.00" font-size="19" fill="#2f6095" font-weight="600" text-anchor="start">只准一拍</text>
+<text x="930.00" y="501.00" font-size="19" fill="#006f68" font-weight="600" text-anchor="start">允许两拍或更久</text>
+<line x1="651.00" x2="689.00" y1="494.00" y2="494.00" stroke="#2f6095" stroke-linecap="round" stroke-width="4"/>
+<line x1="876.00" x2="914.00" y1="494.00" y2="494.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="97.00" x2="1117.00" y1="724.00" y2="724.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="1.5"/>
+<text x="79.00" y="730.00" font-size="17" fill="#435f6d" font-weight="500" text-anchor="end">0</text>
+<line x1="97.00" x2="1117.00" y1="664.00" y2="664.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="1.5"/>
+<text x="79.00" y="670.00" font-size="17" fill="#435f6d" font-weight="500" text-anchor="end">10</text>
+<line x1="97.00" x2="1117.00" y1="604.00" y2="604.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="1.5"/>
+<text x="79.00" y="610.00" font-size="17" fill="#435f6d" font-weight="500" text-anchor="end">20</text>
+<line x1="97.00" x2="1117.00" y1="544.00" y2="544.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="1.5"/>
+<text x="79.00" y="550.00" font-size="17" fill="#435f6d" font-weight="500" text-anchor="end">30</text>
+<text x="97.00" y="757.00" font-size="17" fill="#435f6d" font-weight="400" text-anchor="middle">0</text>
+<text x="267.00" y="757.00" font-size="17" fill="#435f6d" font-weight="400" text-anchor="middle">15</text>
+<text x="437.00" y="757.00" font-size="17" fill="#435f6d" font-weight="400" text-anchor="middle">30</text>
+<text x="607.00" y="757.00" font-size="17" fill="#435f6d" font-weight="400" text-anchor="middle">45</text>
+<text x="777.00" y="757.00" font-size="17" fill="#435f6d" font-weight="400" text-anchor="middle">60</text>
+<text x="947.00" y="757.00" font-size="17" fill="#435f6d" font-weight="400" text-anchor="middle">75</text>
+<text x="1117.00" y="757.00" font-size="17" fill="#435f6d" font-weight="400" text-anchor="middle">90</text>
+<text x="1181.00" y="757.00" font-size="17" fill="#435f6d" font-weight="400" text-anchor="middle">点数</text>
+<line x1="131.00" x2="165.00" y1="718.00" y2="712.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="165.00" x2="199.00" y1="712.00" y2="706.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="199.00" x2="233.00" y1="706.00" y2="700.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="233.00" x2="267.00" y1="700.00" y2="694.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="267.00" x2="301.00" y1="694.00" y2="688.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="301.00" x2="335.00" y1="688.00" y2="682.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="335.00" x2="369.00" y1="682.00" y2="676.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="369.00" x2="403.00" y1="676.00" y2="670.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="403.00" x2="437.00" y1="670.00" y2="664.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="437.00" x2="471.00" y1="664.00" y2="658.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="471.00" x2="505.00" y1="658.00" y2="652.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="505.00" x2="539.00" y1="652.00" y2="646.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="539.00" x2="573.00" y1="646.00" y2="640.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="573.00" x2="607.00" y1="640.00" y2="634.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="607.00" x2="641.00" y1="634.00" y2="628.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="641.00" x2="675.00" y1="628.00" y2="622.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="675.00" x2="709.00" y1="622.00" y2="616.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="709.00" x2="743.00" y1="616.00" y2="610.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="743.00" x2="777.00" y1="610.00" y2="604.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="777.00" x2="811.00" y1="604.00" y2="598.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="811.00" x2="845.00" y1="598.00" y2="592.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="845.00" x2="879.00" y1="592.00" y2="586.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="879.00" x2="913.00" y1="586.00" y2="580.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="913.00" x2="947.00" y1="580.00" y2="574.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="947.00" x2="981.00" y1="574.00" y2="568.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="981.00" x2="1015.00" y1="568.00" y2="562.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="1015.00" x2="1049.00" y1="562.00" y2="556.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="1049.00" x2="1083.00" y1="556.00" y2="550.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="1083.00" x2="1117.00" y1="550.00" y2="544.00" stroke="#2f6095" stroke-linecap="round" stroke-width="3.5"/>
+<text x="1136.00" y="551.00" font-size="23" fill="#2f6095" font-weight="600" text-anchor="start">30</text>
+<line x1="131.00" x2="165.00" y1="718.00" y2="718.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="165.00" x2="199.00" y1="718.00" y2="712.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="199.00" x2="233.00" y1="712.00" y2="712.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="233.00" x2="267.00" y1="712.00" y2="706.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="267.00" x2="301.00" y1="706.00" y2="706.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="301.00" x2="335.00" y1="706.00" y2="700.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="335.00" x2="369.00" y1="700.00" y2="700.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="369.00" x2="403.00" y1="700.00" y2="694.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="403.00" x2="437.00" y1="694.00" y2="694.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="437.00" x2="471.00" y1="694.00" y2="688.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="471.00" x2="505.00" y1="688.00" y2="688.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="505.00" x2="539.00" y1="688.00" y2="682.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="539.00" x2="573.00" y1="682.00" y2="682.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="573.00" x2="607.00" y1="682.00" y2="676.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="607.00" x2="641.00" y1="676.00" y2="676.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="641.00" x2="675.00" y1="676.00" y2="670.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="675.00" x2="709.00" y1="670.00" y2="670.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="709.00" x2="743.00" y1="670.00" y2="664.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="743.00" x2="777.00" y1="664.00" y2="664.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="777.00" x2="811.00" y1="664.00" y2="658.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="811.00" x2="845.00" y1="658.00" y2="658.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="845.00" x2="879.00" y1="658.00" y2="652.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="879.00" x2="913.00" y1="652.00" y2="652.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="913.00" x2="947.00" y1="652.00" y2="646.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="947.00" x2="981.00" y1="646.00" y2="646.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="981.00" x2="1015.00" y1="646.00" y2="640.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="1015.00" x2="1049.00" y1="640.00" y2="640.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="1049.00" x2="1083.00" y1="640.00" y2="634.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<line x1="1083.00" x2="1117.00" y1="634.00" y2="634.00" stroke="#006f68" stroke-linecap="round" stroke-width="3.5"/>
+<text x="1136.00" y="641.00" font-size="23" fill="#006f68" font-weight="600" text-anchor="start">15</text>
+<text x="48.00" y="805.00" font-size="19" fill="#435f6d" font-weight="400" text-anchor="start">90 点圈的两套构造分别关掉 90 和 165 边拍。推动次数减半，关边总量却增加。</text>
+</g>
+</svg>

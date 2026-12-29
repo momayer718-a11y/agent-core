@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="566" viewBox="0 0 1240 566">
+<title>四个三角形都能单独走，却只能拆出一份</title><desc>四幅图是同一张六点网络。数字为点号，蓝、橙、绿代表三个状态，实线标出每次单独保留的部分。</desc>
+<rect width="1240" height="566" fill="#fbfbf8"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="46.00" y="56.00" font-size="34" fill="#182d38" font-weight="700" text-anchor="start">四个三角形都能单独走，却只能拆出一份</text>
+<text x="47.00" y="95.00" font-size="20" fill="#435f6d" font-weight="400" text-anchor="start">四幅图是同一张六点网络。数字为点号，蓝、橙、绿代表三个状态，实线标出每次单独保留的部分。</text>
+<line x1="46.00" x2="1194.00" y1="125.00" y2="125.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2"/>
+<polygon points="170.00,184.00 114.00,281.00 226.00,281.00" fill="#def2eb"/>
+<line x1="170.00" x2="114.00" y1="184.00" y2="281.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="114.00" x2="226.00" y1="281.00" y2="281.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="226.00" x2="170.00" y1="281.00" y2="184.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="170.00" x2="58.00" y1="184.00" y2="184.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="114.00" x2="58.00" y1="281.00" y2="184.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="114.00" x2="170.00" y1="281.00" y2="378.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="226.00" x2="170.00" y1="281.00" y2="378.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="226.00" x2="282.00" y1="281.00" y2="184.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="170.00" x2="282.00" y1="184.00" y2="184.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="170.00" cy="184.00" r="18" fill="#d6e8f7" stroke="#2f6095" stroke-width="2.8"/>
+<text x="170.00" y="191.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">0</text>
+<circle cx="114.00" cy="281.00" r="18" fill="#fae2c8" stroke="#9d501c" stroke-width="2.8"/>
+<text x="114.00" y="288.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">1</text>
+<circle cx="226.00" cy="281.00" r="18" fill="#ceebe2" stroke="#006f68" stroke-width="2.8"/>
+<text x="226.00" y="288.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">2</text>
+<circle cx="58.00" cy="184.00" r="18" fill="#fbfbf8" stroke="#a7b8bd" stroke-width="2.8"/>
+<text x="58.00" y="191.00" font-size="21" fill="#435f6d" font-weight="600" text-anchor="middle">3</text>
+<circle cx="170.00" cy="378.00" r="18" fill="#fbfbf8" stroke="#a7b8bd" stroke-width="2.8"/>
+<text x="170.00" y="385.00" font-size="21" fill="#435f6d" font-weight="600" text-anchor="middle">4</text>
+<circle cx="282.00" cy="184.00" r="18" fill="#fbfbf8" stroke="#a7b8bd" stroke-width="2.8"/>
+<text x="282.00" y="191.00" font-size="21" fill="#435f6d" font-weight="600" text-anchor="middle">5</text>
+<text x="170.00" y="154.00" font-size="20" fill="#006f68" font-weight="600" text-anchor="middle">0、1、2</text>
+<polygon points="470.00,184.00 414.00,281.00 358.00,184.00" fill="#def2eb"/>
+<line x1="470.00" x2="414.00" y1="184.00" y2="281.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="414.00" x2="526.00" y1="281.00" y2="281.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="526.00" x2="470.00" y1="281.00" y2="184.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="470.00" x2="358.00" y1="184.00" y2="184.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="414.00" x2="358.00" y1="281.00" y2="184.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="414.00" x2="470.00" y1="281.00" y2="378.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="526.00" x2="470.00" y1="281.00" y2="378.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="526.00" x2="582.00" y1="281.00" y2="184.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="470.00" x2="582.00" y1="184.00" y2="184.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="470.00" cy="184.00" r="18" fill="#d6e8f7" stroke="#2f6095" stroke-width="2.8"/>
+<text x="470.00" y="191.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">0</text>
+<circle cx="414.00" cy="281.00" r="18" fill="#fae2c8" stroke="#9d501c" stroke-width="2.8"/>
+<text x="414.00" y="288.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">1</text>
+<circle cx="526.00" cy="281.00" r="18" fill="#fbfbf8" stroke="#a7b8bd" stroke-width="2.8"/>
+<text x="526.00" y="288.00" font-size="21" fill="#435f6d" font-weight="600" text-anchor="middle">2</text>
+<circle cx="358.00" cy="184.00" r="18" fill="#ceebe2" stroke="#006f68" stroke-width="2.8"/>
+<text x="358.00" y="191.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">3</text>
+<circle cx="470.00" cy="378.00" r="18" fill="#fbfbf8" stroke="#a7b8bd" stroke-width="2.8"/>
+<text x="470.00" y="385.00" font-size="21" fill="#435f6d" font-weight="600" text-anchor="middle">4</text>
+<circle cx="582.00" cy="184.00" r="18" fill="#fbfbf8" stroke="#a7b8bd" stroke-width="2.8"/>
+<text x="582.00" y="191.00" font-size="21" fill="#435f6d" font-weight="600" text-anchor="middle">5</text>
+<text x="470.00" y="154.00" font-size="20" fill="#006f68" font-weight="600" text-anchor="middle">0、1、3</text>
+<polygon points="714.00,281.00 826.00,281.00 770.00,378.00" fill="#def2eb"/>
+<line x1="770.00" x2="714.00" y1="184.00" y2="281.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="714.00" x2="826.00" y1="281.00" y2="281.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="826.00" x2="770.00" y1="281.00" y2="184.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="770.00" x2="658.00" y1="184.00" y2="184.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="714.00" x2="658.00" y1="281.00" y2="184.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="714.00" x2="770.00" y1="281.00" y2="378.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="826.00" x2="770.00" y1="281.00" y2="378.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="826.00" x2="882.00" y1="281.00" y2="184.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="770.00" x2="882.00" y1="184.00" y2="184.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="770.00" cy="184.00" r="18" fill="#fbfbf8" stroke="#a7b8bd" stroke-width="2.8"/>
+<text x="770.00" y="191.00" font-size="21" fill="#435f6d" font-weight="600" text-anchor="middle">0</text>
+<circle cx="714.00" cy="281.00" r="18" fill="#fae2c8" stroke="#9d501c" stroke-width="2.8"/>
+<text x="714.00" y="288.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">1</text>
+<circle cx="826.00" cy="281.00" r="18" fill="#ceebe2" stroke="#006f68" stroke-width="2.8"/>
+<text x="826.00" y="288.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">2</text>
+<circle cx="658.00" cy="184.00" r="18" fill="#fbfbf8" stroke="#a7b8bd" stroke-width="2.8"/>
+<text x="658.00" y="191.00" font-size="21" fill="#435f6d" font-weight="600" text-anchor="middle">3</text>
+<circle cx="770.00" cy="378.00" r="18" fill="#d6e8f7" stroke="#2f6095" stroke-width="2.8"/>
+<text x="770.00" y="385.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">4</text>
+<circle cx="882.00" cy="184.00" r="18" fill="#fbfbf8" stroke="#a7b8bd" stroke-width="2.8"/>
+<text x="882.00" y="191.00" font-size="21" fill="#435f6d" font-weight="600" text-anchor="middle">5</text>
+<text x="770.00" y="154.00" font-size="20" fill="#006f68" font-weight="600" text-anchor="middle">1、2、4</text>
+<polygon points="1070.00,184.00 1126.00,281.00 1182.00,184.00" fill="#def2eb"/>
+<line x1="1070.00" x2="1014.00" y1="184.00" y2="281.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="1014.00" x2="1126.00" y1="281.00" y2="281.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="1126.00" x2="1070.00" y1="281.00" y2="184.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="1070.00" x2="958.00" y1="184.00" y2="184.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="1014.00" x2="958.00" y1="281.00" y2="184.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="1014.00" x2="1070.00" y1="281.00" y2="378.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="1126.00" x2="1070.00" y1="281.00" y2="378.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="1126.00" x2="1182.00" y1="281.00" y2="184.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<line x1="1070.00" x2="1182.00" y1="184.00" y2="184.00" stroke="#006f68" stroke-linecap="round" stroke-width="4"/>
+<circle cx="1070.00" cy="184.00" r="18" fill="#d6e8f7" stroke="#2f6095" stroke-width="2.8"/>
+<text x="1070.00" y="191.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">0</text>
+<circle cx="1014.00" cy="281.00" r="18" fill="#fbfbf8" stroke="#a7b8bd" stroke-width="2.8"/>
+<text x="1014.00" y="288.00" font-size="21" fill="#435f6d" font-weight="600" text-anchor="middle">1</text>
+<circle cx="1126.00" cy="281.00" r="18" fill="#ceebe2" stroke="#006f68" stroke-width="2.8"/>
+<text x="1126.00" y="288.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">2</text>
+<circle cx="958.00" cy="184.00" r="18" fill="#fbfbf8" stroke="#a7b8bd" stroke-width="2.8"/>
+<text x="958.00" y="191.00" font-size="21" fill="#435f6d" font-weight="600" text-anchor="middle">3</text>
+<circle cx="1070.00" cy="378.00" r="18" fill="#fbfbf8" stroke="#a7b8bd" stroke-width="2.8"/>
+<text x="1070.00" y="385.00" font-size="21" fill="#435f6d" font-weight="600" text-anchor="middle">4</text>
+<circle cx="1182.00" cy="184.00" r="18" fill="#fae2c8" stroke="#9d501c" stroke-width="2.8"/>
+<text x="1182.00" y="191.00" font-size="21" fill="#182d38" font-weight="600" text-anchor="middle">5</text>
+<text x="1070.00" y="154.00" font-size="20" fill="#006f68" font-weight="600" text-anchor="middle">0、2、5</text>
+<line x1="46.00" x2="1194.00" y1="426.00" y2="426.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2"/>
+<line x1="620.00" x2="620.00" y1="452.00" y2="536.00" stroke="#d0dcdf" stroke-linecap="round" stroke-width="2"/>
+<text x="52.00" y="474.00" font-size="25" fill="#2f6095" font-weight="600" text-anchor="start">可分份数 B = 1</text>
+<text x="52.00" y="514.00" font-size="20" fill="#435f6d" font-weight="400" text-anchor="start">任意两个三角形都会共用一个点或一条边。</text>
+<text x="658.00" y="474.00" font-size="25" fill="#aa4027" font-weight="600" text-anchor="start">最少移除 E = 2</text>
+<text x="658.00" y="514.00" font-size="20" fill="#435f6d" font-weight="400" text-anchor="start">移去任一点总有一份还在。移去 0 和 1 足够。</text>
+</g>
+</svg>
