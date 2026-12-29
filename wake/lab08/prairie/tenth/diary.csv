@@ -1,0 +1,289 @@
+sample,arm,day,job,route,cost,visible,connected,watch,numerator,denominator
+fading,experienced,-8,01,01,5,01,1,13,0,1
+fading,experienced,-7,,,0,01,1,13,0,2
+fading,experienced,-6,,,0,01,1,13,0,4
+fading,experienced,-5,,,0,01,1,13,0,8
+fading,experienced,-4,01,01,1,01,1,13,0,16
+fading,experienced,-3,02,02,5,01 02,1,13,0,32
+fading,experienced,-2,13,13,5,01 02 13,1,13,64,64
+fading,experienced,-1,04,04,5,01 02 04 13,1,13,64,128
+fading,experienced,0,,,0,02 04 13,0,13,64,256
+fading,experienced,1,24,02 04,2,02 04 13,0,13,64,512
+fading,experienced,2,23,23,5,02 04 23,0,13,64,1024
+fading,experienced,3,13,13,5,02 04 13 23,1,13,2112,2048
+fading,experienced,4,01,02 13 23,3,02 04 13 23,1,13,6208,4096
+fading,experienced,5,02,02,1,02 13 23,1,13,6208,8192
+fading,experienced,6,13,13,1,02 13 23,1,13,22592,16384
+fading,experienced,7,04,04,5,02 04 13 23,1,13,22592,32768
+fading,experienced,8,,,0,02 04 13,0,13,22592,65536
+fading,experienced,9,24,02 04,2,02 04 13,0,13,22592,131072
+fading,experienced,10,23,23,5,02 04 13 23,1,13,22592,262144
+fading,experienced,11,13,13,1,02 04 13 23,1,13,546880,524288
+fading,control,-8,01,01,5,01,1,13,0,1
+fading,control,-7,,,0,01,1,13,0,2
+fading,control,-6,,,0,01,1,13,0,4
+fading,control,-5,,,0,01,1,13,0,8
+fading,control,-4,01,01,1,01,1,13,0,16
+fading,control,-3,02,02,5,01 02,1,13,0,32
+fading,control,-2,13,13,5,01 02 13,1,13,64,64
+fading,control,-1,04,04,5,01 02 04 13,1,13,64,128
+fading,control,0,01,01,1,01 02 04 13,1,13,64,256
+fading,control,1,24,02 04,2,01 02 04 13,1,13,64,512
+fading,control,2,23,01 02 13,3,01 02 04 13,1,13,1088,1024
+fading,control,3,13,13,1,01 02 04 13,1,13,3136,2048
+fading,control,4,01,01,1,01 02 04 13,1,13,3136,4096
+fading,control,5,02,02,1,01 02 13,1,13,3136,8192
+fading,control,6,13,13,1,01 02 13,1,13,19520,16384
+fading,control,7,04,04,5,01 02 04 13,1,13,19520,32768
+fading,control,8,,,0,01 02 04 13,1,13,19520,65536
+fading,control,9,24,02 04,2,02 04 13,0,13,19520,131072
+fading,control,10,23,23,5,02 04 23,0,13,19520,262144
+fading,control,11,13,13,5,02 04 13 23,1,13,543808,524288
+earlier,experienced,-10,01,01,5,01,1,02,0,1
+earlier,experienced,-9,,,0,01,1,02,0,2
+earlier,experienced,-8,,,0,01,1,02,0,4
+earlier,experienced,-7,,,0,01,1,02,0,8
+earlier,experienced,-6,,,0,01,1,02,0,16
+earlier,experienced,-5,01,01,1,01,1,02,0,32
+earlier,experienced,-4,02,02,5,01 02,1,02,64,64
+earlier,experienced,-3,02,02,1,01 02,1,02,192,128
+earlier,experienced,-2,13,13,5,01 02 13,1,02,192,256
+earlier,experienced,-1,14,14,5,01 02 13 14,1,02,192,512
+earlier,experienced,0,,,0,02 13 14,0,02,192,1024
+earlier,experienced,1,23,23,5,02 13 14 23,1,02,192,2048
+earlier,experienced,2,24,13 14 23,3,13 14 23,0,02,192,4096
+earlier,experienced,3,02,02,5,02 13 14 23,1,02,8384,8192
+earlier,experienced,4,03,02 23,2,02 13 14 23,1,02,24768,16384
+earlier,experienced,5,,,0,02 13 14 23,1,02,24768,32768
+earlier,experienced,6,,,0,02 13 14 23,1,02,24768,65536
+earlier,experienced,7,,,0,02 23,0,02,24768,131072
+earlier,experienced,8,,,0,02 23,0,02,24768,262144
+earlier,experienced,9,,,0,02,0,02,24768,524288
+earlier,experienced,10,,,0,,0,02,24768,1048576
+earlier,experienced,11,01,01,5,01,1,02,24768,2097152
+earlier,experienced,12,02,02,5,01 02,1,02,4219072,4194304
+earlier,experienced,13,02,02,1,01 02,1,02,12607680,8388608
+earlier,experienced,14,13,13,5,01 02 13,1,02,12607680,16777216
+earlier,experienced,15,14,14,5,01 02 13 14,1,02,12607680,33554432
+earlier,experienced,16,,,0,02 13 14,0,02,12607680,67108864
+earlier,experienced,17,23,23,5,02 13 14 23,1,02,12607680,134217728
+earlier,experienced,18,24,13 14 23,3,02 13 14 23,1,02,12607680,268435456
+earlier,experienced,19,02,02,1,02 13 14 23,1,02,549478592,536870912
+earlier,experienced,20,03,02 23,2,02 13 14 23,1,02,1623220416,1073741824
+earlier,control,-10,01,01,5,01,1,02,0,1
+earlier,control,-9,,,0,01,1,02,0,2
+earlier,control,-8,,,0,01,1,02,0,4
+earlier,control,-7,,,0,01,1,02,0,8
+earlier,control,-6,,,0,01,1,02,0,16
+earlier,control,-5,01,01,1,01,1,02,0,32
+earlier,control,-4,02,02,5,01 02,1,02,64,64
+earlier,control,-3,02,02,1,01 02,1,02,192,128
+earlier,control,-2,13,13,5,01 02 13,1,02,192,256
+earlier,control,-1,14,14,5,01 02 13 14,1,02,192,512
+earlier,control,0,01,01,1,01 02 13 14,1,02,192,1024
+earlier,control,1,23,01 02 13,3,01 02 13 14,1,02,2240,2048
+earlier,control,2,24,01 02 14,3,01 02 13 14,1,02,6336,4096
+earlier,control,3,02,02,1,01 02 13 14,1,02,14528,8192
+earlier,control,4,03,01 13,2,01 02 13 14,1,02,14528,16384
+earlier,control,5,,,0,01 02 13 14,1,02,14528,32768
+earlier,control,6,,,0,01 02 13 14,1,02,14528,65536
+earlier,control,7,,,0,01 02 13,1,02,14528,131072
+earlier,control,8,,,0,01 02 13,1,02,14528,262144
+earlier,control,9,,,0,,0,02,14528,524288
+earlier,control,10,,,0,,0,02,14528,1048576
+earlier,control,11,01,01,5,01,1,02,14528,2097152
+earlier,control,12,02,02,5,01 02,1,02,4208832,4194304
+earlier,control,13,02,02,1,01 02,1,02,12597440,8388608
+earlier,control,14,13,13,5,01 02 13,1,02,12597440,16777216
+earlier,control,15,14,14,5,01 02 13 14,1,02,12597440,33554432
+earlier,control,16,,,0,02 13 14,0,02,12597440,67108864
+earlier,control,17,23,23,5,02 13 14 23,1,02,12597440,134217728
+earlier,control,18,24,13 14 23,3,13 14 23,0,02,12597440,268435456
+earlier,control,19,02,02,5,02 13 14 23,1,02,549468352,536870912
+earlier,control,20,03,02 23,2,02 13 14 23,1,02,1623210176,1073741824
+later,experienced,-10,01,01,5,01,1,02,0,1
+later,experienced,-9,,,0,01,1,02,0,2
+later,experienced,-8,,,0,01,1,02,0,4
+later,experienced,-7,,,0,01,1,02,0,8
+later,experienced,-6,,,0,01,1,02,0,16
+later,experienced,-5,01,01,1,01,1,02,0,32
+later,experienced,-4,02,02,5,01 02,1,02,64,64
+later,experienced,-3,02,02,1,01 02,1,02,192,128
+later,experienced,-2,03,03,5,01 02 03,1,02,192,256
+later,experienced,-1,04,04,5,01 02 03 04,1,02,192,512
+later,experienced,0,,,0,02 03 04,0,02,192,1024
+later,experienced,1,12,12,5,02 03 04 12,1,02,192,2048
+later,experienced,2,34,03 04,2,03 04 12,0,02,192,4096
+later,experienced,3,13,13,5,03 04 12 13,1,02,192,8192
+later,experienced,4,12,12,1,03 04 12 13,1,02,192,16384
+later,experienced,5,,,0,03 04 12 13,1,02,192,32768
+later,experienced,6,,,0,03 04 12 13,1,02,192,65536
+later,experienced,7,,,0,12 13,0,02,192,131072
+later,experienced,8,,,0,12,0,02,192,262144
+later,experienced,9,,,0,,0,02,192,524288
+later,experienced,10,,,0,,0,02,192,1048576
+later,experienced,11,01,01,5,01,1,02,192,2097152
+later,experienced,12,02,02,5,01 02,1,02,4194496,4194304
+later,experienced,13,02,02,1,01 02,1,02,12583104,8388608
+later,experienced,14,03,03,5,01 02 03,1,02,12583104,16777216
+later,experienced,15,04,04,5,01 02 03 04,1,02,12583104,33554432
+later,experienced,16,,,0,02 03 04,0,02,12583104,67108864
+later,experienced,17,12,12,5,02 03 04 12,1,02,12583104,134217728
+later,experienced,18,34,03 04,2,03 04 12,0,02,12583104,268435456
+later,experienced,19,13,13,5,03 04 12 13,1,02,12583104,536870912
+later,experienced,20,12,12,1,03 04 12 13,1,02,12583104,1073741824
+later,control,-10,01,01,5,01,1,02,0,1
+later,control,-9,,,0,01,1,02,0,2
+later,control,-8,,,0,01,1,02,0,4
+later,control,-7,,,0,01,1,02,0,8
+later,control,-6,,,0,01,1,02,0,16
+later,control,-5,01,01,1,01,1,02,0,32
+later,control,-4,02,02,5,01 02,1,02,64,64
+later,control,-3,02,02,1,01 02,1,02,192,128
+later,control,-2,03,03,5,01 02 03,1,02,192,256
+later,control,-1,04,04,5,01 02 03 04,1,02,192,512
+later,control,0,01,01,1,01 02 03 04,1,02,192,1024
+later,control,1,12,01 02,2,01 02 03 04,1,02,2240,2048
+later,control,2,34,03 04,2,01 02 03 04,1,02,2240,4096
+later,control,3,13,01 03,2,01 02 03 04,1,02,2240,8192
+later,control,4,12,01 02,2,01 02 03 04,1,02,18624,16384
+later,control,5,,,0,01 02 03 04,1,02,18624,32768
+later,control,6,,,0,01 02 03 04,1,02,18624,65536
+later,control,7,,,0,01 02 03,1,02,18624,131072
+later,control,8,,,0,01 02 03,1,02,18624,262144
+later,control,9,,,0,01,1,02,18624,524288
+later,control,10,,,0,,0,02,18624,1048576
+later,control,11,01,01,5,01,1,02,18624,2097152
+later,control,12,02,02,5,01 02,1,02,4212928,4194304
+later,control,13,02,02,1,01 02,1,02,12601536,8388608
+later,control,14,03,03,5,01 02 03,1,02,12601536,16777216
+later,control,15,04,04,5,01 02 03 04,1,02,12601536,33554432
+later,control,16,,,0,02 03 04,0,02,12601536,67108864
+later,control,17,12,12,5,02 03 04 12,1,02,12601536,134217728
+later,control,18,34,03 04,2,02 03 04 12,1,02,12601536,268435456
+later,control,19,13,02 03 12,3,02 03 04 12,1,02,549472448,536870912
+later,control,20,12,12,1,02 03 04 12,1,02,549472448,1073741824
+new,experienced,-10,01,01,5,01,1,02,0,1
+new,experienced,-9,,,0,01,1,02,0,2
+new,experienced,-8,,,0,01,1,02,0,4
+new,experienced,-7,,,0,01,1,02,0,8
+new,experienced,-6,,,0,01,1,02,0,16
+new,experienced,-5,01,01,1,01,1,02,0,32
+new,experienced,-4,02,02,5,01 02,1,02,64,64
+new,experienced,-3,02,02,1,01 02,1,02,192,128
+new,experienced,-2,13,13,5,01 02 13,1,02,192,256
+new,experienced,-1,14,14,5,01 02 13 14,1,02,192,512
+new,experienced,0,,,0,02 13 14,0,02,192,1024
+new,experienced,1,23,23,5,02 13 14 23,1,02,192,2048
+new,experienced,2,24,13 14 23,3,13 14 23,0,02,192,4096
+new,experienced,3,02,02,5,02 13 14 23,1,02,8384,8192
+new,experienced,4,03,02 23,2,02 13 14 23,1,02,24768,16384
+new,experienced,5,,,0,02 13 14 23,1,02,24768,32768
+new,experienced,6,,,0,02 13 14 23,1,02,24768,65536
+new,experienced,7,,,0,02 23,0,02,24768,131072
+new,experienced,8,,,0,02 23,0,02,24768,262144
+new,experienced,9,,,0,02,0,02,24768,524288
+new,experienced,10,,,0,,0,02,24768,1048576
+new,experienced,11,01,01,5,01,1,02,24768,2097152
+new,experienced,12,02,02,5,01 02,1,02,4219072,4194304
+new,experienced,13,02,02,1,01 02,1,02,12607680,8388608
+new,experienced,14,13,13,5,01 02 13,1,02,12607680,16777216
+new,experienced,15,14,14,5,01 02 13 14,1,02,12607680,33554432
+new,experienced,16,,,0,02 13 14,0,02,12607680,67108864
+new,experienced,17,04,04,5,02 04 13 14,1,02,12607680,134217728
+new,experienced,18,04,04,1,02 04 13 14,1,02,12607680,268435456
+new,experienced,19,12,02 04 14,3,02 04 14,1,02,549478592,536870912
+new,experienced,20,04,04,1,02 04 14,1,02,549478592,1073741824
+new,control,-10,01,01,5,01,1,02,0,1
+new,control,-9,,,0,01,1,02,0,2
+new,control,-8,,,0,01,1,02,0,4
+new,control,-7,,,0,01,1,02,0,8
+new,control,-6,,,0,01,1,02,0,16
+new,control,-5,01,01,1,01,1,02,0,32
+new,control,-4,02,02,5,01 02,1,02,64,64
+new,control,-3,02,02,1,01 02,1,02,192,128
+new,control,-2,13,13,5,01 02 13,1,02,192,256
+new,control,-1,14,14,5,01 02 13 14,1,02,192,512
+new,control,0,01,01,1,01 02 13 14,1,02,192,1024
+new,control,1,23,01 02 13,3,01 02 13 14,1,02,2240,2048
+new,control,2,24,01 02 14,3,01 02 13 14,1,02,6336,4096
+new,control,3,02,02,1,01 02 13 14,1,02,14528,8192
+new,control,4,03,01 13,2,01 02 13 14,1,02,14528,16384
+new,control,5,,,0,01 02 13 14,1,02,14528,32768
+new,control,6,,,0,01 02 13 14,1,02,14528,65536
+new,control,7,,,0,01 02 13,1,02,14528,131072
+new,control,8,,,0,01 02 13,1,02,14528,262144
+new,control,9,,,0,,0,02,14528,524288
+new,control,10,,,0,,0,02,14528,1048576
+new,control,11,01,01,5,01,1,02,14528,2097152
+new,control,12,02,02,5,01 02,1,02,4208832,4194304
+new,control,13,02,02,1,01 02,1,02,12597440,8388608
+new,control,14,13,13,5,01 02 13,1,02,12597440,16777216
+new,control,15,14,14,5,01 02 13 14,1,02,12597440,33554432
+new,control,16,,,0,02 13 14,0,02,12597440,67108864
+new,control,17,04,04,5,02 04 13 14,1,02,12597440,134217728
+new,control,18,04,04,1,04 13 14,1,02,12597440,268435456
+new,control,19,12,12,5,04 12 14,1,02,12597440,536870912
+new,control,20,04,04,1,04 12,0,02,12597440,1073741824
+payers,experienced,-10,01,01,5,01,1,02,0,1
+payers,experienced,-9,,,0,01,1,02,0,2
+payers,experienced,-8,,,0,01,1,02,0,4
+payers,experienced,-7,,,0,01,1,02,0,8
+payers,experienced,-6,,,0,01,1,02,0,16
+payers,experienced,-5,01,01,1,01,1,02,0,32
+payers,experienced,-4,02,02,5,01 02,1,02,64,64
+payers,experienced,-3,02,02,1,01 02,1,02,192,128
+payers,experienced,-2,03,03,5,01 02 03,1,02,192,256
+payers,experienced,-1,03,03,1,01 02 03,1,02,192,512
+payers,experienced,0,,,0,02 03,0,02,192,1024
+payers,experienced,1,04,04,5,02 03 04,0,02,192,2048
+payers,experienced,2,23,02 03,2,02 03 04,0,02,4288,4096
+payers,experienced,3,12,12,5,02 03 04 12,1,02,4288,8192
+payers,experienced,4,13,02 03 12,3,02 03 04 12,1,02,20672,16384
+payers,experienced,5,,,0,02 03 04 12,1,02,20672,32768
+payers,experienced,6,,,0,02 03 12,1,02,20672,65536
+payers,experienced,7,,,0,02 03 12,1,02,20672,131072
+payers,experienced,8,,,0,02 03 12,1,02,20672,262144
+payers,experienced,9,,,0,,0,02,20672,524288
+payers,experienced,10,,,0,,0,02,20672,1048576
+payers,experienced,11,01,01,5,01,1,02,20672,2097152
+payers,experienced,12,02,02,5,01 02,1,02,4214976,4194304
+payers,experienced,13,02,02,1,01 02,1,02,12603584,8388608
+payers,experienced,14,03,03,5,01 02 03,1,02,12603584,16777216
+payers,experienced,15,03,03,1,01 02 03,1,02,12603584,33554432
+payers,experienced,16,,,0,02 03,0,02,12603584,67108864
+payers,experienced,17,14,14,5,02 03 14,0,02,12603584,134217728
+payers,experienced,18,24,24,5,02 03 14 24,1,02,12603584,268435456
+payers,experienced,19,34,02 03 24,3,02 03 14 24,1,02,549474496,536870912
+payers,experienced,20,34,02 03 24,3,02 03 14 24,1,02,1623216320,1073741824
+payers,control,-10,01,01,5,01,1,02,0,1
+payers,control,-9,,,0,01,1,02,0,2
+payers,control,-8,,,0,01,1,02,0,4
+payers,control,-7,,,0,01,1,02,0,8
+payers,control,-6,,,0,01,1,02,0,16
+payers,control,-5,01,01,1,01,1,02,0,32
+payers,control,-4,02,02,5,01 02,1,02,64,64
+payers,control,-3,02,02,1,01 02,1,02,192,128
+payers,control,-2,03,03,5,01 02 03,1,02,192,256
+payers,control,-1,03,03,1,01 02 03,1,02,192,512
+payers,control,0,01,01,1,01 02 03,1,02,192,1024
+payers,control,1,04,04,5,01 02 03 04,1,02,192,2048
+payers,control,2,23,02 03,2,01 02 03 04,1,02,4288,4096
+payers,control,3,12,01 02,2,01 02 03 04,1,02,12480,8192
+payers,control,4,13,01 03,2,01 02 03 04,1,02,12480,16384
+payers,control,5,,,0,01 02 03 04,1,02,12480,32768
+payers,control,6,,,0,01 02 03,1,02,12480,65536
+payers,control,7,,,0,01 02 03,1,02,12480,131072
+payers,control,8,,,0,01 02 03,1,02,12480,262144
+payers,control,9,,,0,01,1,02,12480,524288
+payers,control,10,,,0,,0,02,12480,1048576
+payers,control,11,01,01,5,01,1,02,12480,2097152
+payers,control,12,02,02,5,01 02,1,02,4206784,4194304
+payers,control,13,02,02,1,01 02,1,02,12595392,8388608
+payers,control,14,03,03,5,01 02 03,1,02,12595392,16777216
+payers,control,15,03,03,1,01 02 03,1,02,12595392,33554432
+payers,control,16,,,0,02 03,0,02,12595392,67108864
+payers,control,17,14,14,5,02 03 14,0,02,12595392,134217728
+payers,control,18,24,24,5,03 14 24,0,02,12595392,268435456
+payers,control,19,34,34,5,03 14 24 34,1,02,12595392,536870912
+payers,control,20,34,34,1,14 24 34,0,02,12595392,1073741824
