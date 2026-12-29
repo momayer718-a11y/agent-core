@@ -27,6 +27,8 @@
 
 ## 进度
 
+[第十二阶段总报告 · 只靠自己的动作，能分清谁受它影响吗？](twelfth/RESULTS.md) · [两条路径的对照](twelfth/CROSS.md) · [八线复核](twelfth/AUDIT.md)
+
 [第十一阶段总报告 · 接通后的回流能养住救过它的路吗？](eleventh/RESULTS.md) · [两辆车的逐拍对照](eleventh/CROSS.md) · [八线复核](eleventh/AUDIT.md)
 
 [第十阶段总报告 · 第一次绕行后，下一次还会断吗？](tenth/RESULTS.md) · [补给没有增加，空档却短了](tenth/CROSS.md) · [八线复核](tenth/AUDIT.md)
