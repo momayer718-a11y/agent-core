@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="450" viewBox="0 0 1100 450" role="img">
+<title>两条水路分流。经 9 的水从一半升到三分之二。</title>
+<rect width="1100" height="450" fill="#FAFBF8"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<polyline points="550,26 550,424" fill="none" stroke="#CDD9D8" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<text x="34" y="46" text-anchor="start" font-size="26" font-weight="650" fill="#123950">B   没有拉线</text>
+<text x="514" y="45" text-anchor="end" font-size="20" font-weight="550" fill="#00786F">经 9 的支路</text>
+<polyline points="52,197 145,197" fill="none" stroke="#526C79" stroke-linecap="round" stroke-linejoin="round" stroke-width="12"/>
+<polygon points="113.15,197 95.15,188 95.15,206" fill="#526C79"/>
+<polyline points="405,197 498,197" fill="none" stroke="#526C79" stroke-linecap="round" stroke-linejoin="round" stroke-width="12"/>
+<polygon points="466.15,197 448.15,188 448.15,206" fill="#526C79"/>
+<polyline points="145,197 275,97" fill="none" stroke="#00786F" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+<polygon points="224.43,135.9 204.67,139.74 215.65,154.01" fill="#00786F"/>
+<polyline points="275,97 405,197" fill="none" stroke="#00786F" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+<polygon points="354.43,158.1 345.65,139.99 334.67,154.26" fill="#00786F"/>
+<polyline points="145,197 275,297" fill="none" stroke="#708794" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+<polygon points="224.43,258.1 215.65,239.99 204.67,254.26" fill="#708794"/>
+<polyline points="275,297 405,197" fill="none" stroke="#708794" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+<polygon points="354.43,235.9 334.67,239.74 345.65,254.01" fill="#708794"/>
+<circle cx="52" cy="197" r="21" fill="#FAFBF8" stroke="#526C79" stroke-width="2.5"/>
+<text x="52" y="204" text-anchor="middle" font-size="21" font-weight="650" fill="#526C79">4</text>
+<circle cx="145" cy="197" r="21" fill="#FAFBF8" stroke="#00786F" stroke-width="2.5"/>
+<text x="145" y="204" text-anchor="middle" font-size="21" font-weight="650" fill="#00786F">8</text>
+<circle cx="275" cy="97" r="21" fill="#FAFBF8" stroke="#00786F" stroke-width="2.5"/>
+<text x="275" y="104" text-anchor="middle" font-size="21" font-weight="650" fill="#00786F">9</text>
+<circle cx="275" cy="297" r="21" fill="#FAFBF8" stroke="#526C79" stroke-width="2.5"/>
+<text x="275" y="304" text-anchor="middle" font-size="21" font-weight="650" fill="#526C79">12</text>
+<circle cx="405" cy="197" r="21" fill="#FAFBF8" stroke="#00786F" stroke-width="2.5"/>
+<text x="405" y="204" text-anchor="middle" font-size="21" font-weight="650" fill="#00786F">13</text>
+<circle cx="498" cy="197" r="21" fill="#FAFBF8" stroke="#526C79" stroke-width="2.5"/>
+<text x="498" y="204" text-anchor="middle" font-size="21" font-weight="650" fill="#526C79">14</text>
+<text x="275" y="172" text-anchor="middle" font-size="28" font-weight="700" fill="#00786F">1/2</text>
+<text x="275" y="241" text-anchor="middle" font-size="25" font-weight="600" fill="#526C79">1/2</text>
+<polyline points="33,339 517,339" fill="none" stroke="#CDD9D8" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<text x="275" y="378" text-anchor="middle" font-size="22" font-weight="600" fill="#123950">平均首断时间    6.067 轮</text>
+<text x="275" y="419" text-anchor="middle" font-size="22" font-weight="600" fill="#B1461F">第 3 轮末原路已断    2.83%</text>
+<text x="584" y="46" text-anchor="start" font-size="26" font-weight="650" fill="#123950">A   拉线一次</text>
+<text x="1064" y="45" text-anchor="end" font-size="20" font-weight="550" fill="#00786F">经 9 的支路</text>
+<polyline points="602,197 695,197" fill="none" stroke="#526C79" stroke-linecap="round" stroke-linejoin="round" stroke-width="12"/>
+<polygon points="663.15,197 645.15,188 645.15,206" fill="#526C79"/>
+<polyline points="955,197 1048,197" fill="none" stroke="#526C79" stroke-linecap="round" stroke-linejoin="round" stroke-width="12"/>
+<polygon points="1016.15,197 998.15,188 998.15,206" fill="#526C79"/>
+<polyline points="695,197 825,97" fill="none" stroke="#00786F" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+<polygon points="774.43,135.9 754.67,139.74 765.65,154.01" fill="#00786F"/>
+<polyline points="825,97 955,197" fill="none" stroke="#00786F" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+<polygon points="904.43,158.1 895.65,139.99 884.67,154.26" fill="#00786F"/>
+<polyline points="695,197 825,297" fill="none" stroke="#708794" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+<polygon points="774.43,258.1 765.65,239.99 754.67,254.26" fill="#708794"/>
+<polyline points="825,297 955,197" fill="none" stroke="#708794" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+<polygon points="904.43,235.9 884.67,239.74 895.65,254.01" fill="#708794"/>
+<circle cx="602" cy="197" r="21" fill="#FAFBF8" stroke="#526C79" stroke-width="2.5"/>
+<text x="602" y="204" text-anchor="middle" font-size="21" font-weight="650" fill="#526C79">4</text>
+<circle cx="695" cy="197" r="21" fill="#FAFBF8" stroke="#00786F" stroke-width="2.5"/>
+<text x="695" y="204" text-anchor="middle" font-size="21" font-weight="650" fill="#00786F">8</text>
+<circle cx="825" cy="97" r="21" fill="#FAFBF8" stroke="#00786F" stroke-width="2.5"/>
+<text x="825" y="104" text-anchor="middle" font-size="21" font-weight="650" fill="#00786F">9</text>
+<circle cx="825" cy="297" r="21" fill="#FAFBF8" stroke="#526C79" stroke-width="2.5"/>
+<text x="825" y="304" text-anchor="middle" font-size="21" font-weight="650" fill="#526C79">12</text>
+<circle cx="955" cy="197" r="21" fill="#FAFBF8" stroke="#00786F" stroke-width="2.5"/>
+<text x="955" y="204" text-anchor="middle" font-size="21" font-weight="650" fill="#00786F">13</text>
+<circle cx="1048" cy="197" r="21" fill="#FAFBF8" stroke="#526C79" stroke-width="2.5"/>
+<text x="1048" y="204" text-anchor="middle" font-size="21" font-weight="650" fill="#526C79">14</text>
+<text x="825" y="172" text-anchor="middle" font-size="28" font-weight="700" fill="#00786F">2/3</text>
+<text x="825" y="241" text-anchor="middle" font-size="25" font-weight="600" fill="#526C79">1/3</text>
+<polyline points="583,339 1067,339" fill="none" stroke="#CDD9D8" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<text x="825" y="378" text-anchor="middle" font-size="22" font-weight="600" fill="#123950">平均首断时间    6.255 轮</text>
+<text x="825" y="419" text-anchor="middle" font-size="22" font-weight="600" fill="#B1461F">第 3 轮末原路已断    4.67%</text>
+</g>
+</svg>

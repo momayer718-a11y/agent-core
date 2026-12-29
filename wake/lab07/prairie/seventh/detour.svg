@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="390" viewBox="0 0 1080 390" role="img">
+<title>两束等阻长管。只刮 u 到 v，横管 w 到 a 反向。</title>
+<rect width="1080" height="390" fill="#FAFBF8"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<polyline points="74,192 315,76" fill="none" stroke="#526C79" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+<polygon points="215.56,123.86 195.44,123.56 203.24,139.78" fill="#526C79"/>
+<polyline points="315,307 665,76" fill="none" stroke="#526C79" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+<polygon points="515.85,174.44 495.87,176.85 505.78,191.87" fill="#526C79"/>
+<polyline points="315,307 665,307" fill="none" stroke="#526C79" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+<polygon points="517.5,307 499.5,298 499.5,316" fill="#526C79"/>
+<polyline points="665,307 922,307" fill="none" stroke="#526C79" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+<polygon points="816.35,307 798.35,298 798.35,316" fill="#526C79"/>
+<polyline points="74,192 315,307" fill="none" stroke="#708794" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+<polygon points="215.58,259.56 203.21,243.68 195.45,259.93" fill="#708794"/>
+<polyline points="315,76 665,76" fill="none" stroke="#708794" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+<polygon points="517.5,76 499.5,67 499.5,85" fill="#708794"/>
+<polyline points="665,76 665,307" fill="none" stroke="#00786F" stroke-linecap="round" stroke-linejoin="round" stroke-width="10"/>
+<polygon points="665,213.05 674,195.05 656,195.05" fill="#00786F"/>
+<polyline points="302,80 302,302" fill="none" stroke="#B1461F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+<polygon points="302,194.34 311,176.34 293,176.34" fill="#B1461F"/>
+<polyline points="328,302 328,80" fill="none" stroke="#B1461F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+<polygon points="328,187.66 319,205.66 337,205.66" fill="#B1461F"/>
+<text x="263" y="195" text-anchor="middle" font-size="22" font-weight="700" fill="#B1461F">B</text>
+<text x="366" y="201" text-anchor="middle" font-size="22" font-weight="700" fill="#B1461F">A</text>
+<circle cx="74" cy="192" r="21" fill="#FAFBF8" stroke="#123950" stroke-width="2.5"/>
+<text x="74" y="199" text-anchor="middle" font-size="21" font-weight="650" fill="#123950">s</text>
+<circle cx="315" cy="76" r="21" fill="#FAFBF8" stroke="#123950" stroke-width="2.5"/>
+<text x="315" y="83" text-anchor="middle" font-size="21" font-weight="650" fill="#123950">w</text>
+<circle cx="315" cy="307" r="21" fill="#FAFBF8" stroke="#123950" stroke-width="2.5"/>
+<text x="315" y="314" text-anchor="middle" font-size="21" font-weight="650" fill="#123950">a</text>
+<circle cx="665" cy="76" r="21" fill="#FAFBF8" stroke="#00786F" stroke-width="2.5"/>
+<text x="665" y="83" text-anchor="middle" font-size="21" font-weight="650" fill="#00786F">u</text>
+<circle cx="665" cy="307" r="21" fill="#FAFBF8" stroke="#00786F" stroke-width="2.5"/>
+<text x="665" y="314" text-anchor="middle" font-size="21" font-weight="650" fill="#00786F">v</text>
+<circle cx="922" cy="307" r="21" fill="#FAFBF8" stroke="#123950" stroke-width="2.5"/>
+<text x="922" y="314" text-anchor="middle" font-size="21" font-weight="650" fill="#123950">t</text>
+<text x="167" y="106" text-anchor="middle" font-size="19" font-weight="500" fill="#526C79">8 段</text>
+<text x="156" y="289" text-anchor="middle" font-size="19" font-weight="500" fill="#526C79">长管束</text>
+<text x="494" y="46" text-anchor="middle" font-size="19" font-weight="500" fill="#526C79">长管束</text>
+<text x="490" y="345" text-anchor="middle" font-size="19" font-weight="500" fill="#526C79">2 段</text>
+<text x="737" y="101" text-anchor="start" font-size="24" font-weight="650" fill="#00786F">只刮 u–v</text>
+<text x="737" y="156" text-anchor="start" font-size="21" font-weight="550" fill="#123950">B    88 / 161</text>
+<text x="737" y="197" text-anchor="start" font-size="21" font-weight="550" fill="#123950">A    176 / 279</text>
+</g>
+</svg>
