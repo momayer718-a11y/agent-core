@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 643" width="1200" height="643" role="img">
+<title>横管还干着，左右已经重新相通</title><desc>直槽 e 的余料开出 bd，乙第一次走 bd，余料又打开 a 和 c。只留 e 的一层也能重现。</desc>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="1200" height="643" rx="0" fill="white"/>
+<text x="35" y="46" font-size="32" text-anchor="start" font-weight="700" fill="#132f40">横管还干着，左右已经重新相通</text>
+<text x="1165" y="44" font-size="20" text-anchor="end" font-weight="500" fill="#435e6e">环 16   /   早晨读数   /   0 表示干槽</text>
+<path d="M35,68 L1165,68" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M400,94 L400,490" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M800,94 L800,490" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="200" y="110" font-size="24" text-anchor="middle" font-weight="700" fill="#006e78">日 1   ·   乙只能走 e</text>
+<path d="M166,165 L54,285" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M166,165 L278,285" stroke="#435e6e" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M54,285 L166,405" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M278,285 L166,405" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M54,285 L278,285" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M166,165 C412,165 412,405 166,405" stroke="#006e78" stroke-width="8" fill="none"/>
+<rect x="84" y="208" width="52" height="34" rx="6" fill="#f1f5f7"/>
+<text x="110" y="232" font-size="19" text-anchor="middle" font-weight="650" fill="#435e6e">a 0</text>
+<rect x="196" y="208" width="52" height="34" rx="6" fill="#f1f5f7"/>
+<text x="222" y="232" font-size="19" text-anchor="middle" font-weight="650" fill="#132f40">b 1</text>
+<rect x="84" y="328" width="52" height="34" rx="6" fill="#f1f5f7"/>
+<text x="110" y="352" font-size="19" text-anchor="middle" font-weight="650" fill="#435e6e">c 0</text>
+<rect x="196" y="328" width="52" height="34" rx="6" fill="#f1f5f7"/>
+<text x="222" y="352" font-size="19" text-anchor="middle" font-weight="650" fill="#435e6e">d 0</text>
+<rect x="140" y="268" width="52" height="34" rx="6" fill="#f1f5f7"/>
+<text x="166" y="292" font-size="19" text-anchor="middle" font-weight="650" fill="#435e6e">x 0</text>
+<rect x="324" y="268" width="52" height="34" rx="6" fill="#006e78"/>
+<text x="350" y="292" font-size="19" text-anchor="middle" font-weight="650" fill="white">e 1</text>
+<rect x="147" y="146" width="38" height="38" rx="19" fill="#132f40"/>
+<text x="166" y="172" font-size="20" text-anchor="middle" font-weight="700" fill="white">S</text>
+<rect x="147" y="386" width="38" height="38" rx="19" fill="#132f40"/>
+<text x="166" y="412" font-size="20" text-anchor="middle" font-weight="700" fill="white">T</text>
+<rect x="35" y="266" width="38" height="38" rx="19" fill="#132f40"/>
+<text x="54" y="292" font-size="20" text-anchor="middle" font-weight="700" fill="white">L</text>
+<rect x="259" y="266" width="38" height="38" rx="19" fill="#132f40"/>
+<text x="278" y="292" font-size="20" text-anchor="middle" font-weight="700" fill="white">R</text>
+<text x="200" y="464" font-size="20" text-anchor="middle" font-weight="550" fill="#132f40">直槽的余料分别流到 d 和 b</text>
+<text x="600" y="110" font-size="24" text-anchor="middle" font-weight="700" fill="#006e78">日 2   ·   乙首次改走 bd</text>
+<path d="M566,165 L454,285" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M566,165 L678,285" stroke="#006e78" stroke-width="8" stroke-linecap="round" fill="none"/>
+<path d="M454,285 L566,405" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M678,285 L566,405" stroke="#006e78" stroke-width="8" stroke-linecap="round" fill="none"/>
+<path d="M454,285 L678,285" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M566,165 C812,165 812,405 566,405" stroke="#435e6e" stroke-width="4" fill="none"/>
+<rect x="484" y="208" width="52" height="34" rx="6" fill="#f1f5f7"/>
+<text x="510" y="232" font-size="19" text-anchor="middle" font-weight="650" fill="#435e6e">a 0</text>
+<rect x="596" y="208" width="52" height="34" rx="6" fill="#006e78"/>
+<text x="622" y="232" font-size="19" text-anchor="middle" font-weight="650" fill="white">b 1</text>
+<rect x="484" y="328" width="52" height="34" rx="6" fill="#f1f5f7"/>
+<text x="510" y="352" font-size="19" text-anchor="middle" font-weight="650" fill="#435e6e">c 0</text>
+<rect x="596" y="328" width="52" height="34" rx="6" fill="#006e78"/>
+<text x="622" y="352" font-size="19" text-anchor="middle" font-weight="650" fill="white">d 1</text>
+<rect x="540" y="268" width="52" height="34" rx="6" fill="#f1f5f7"/>
+<text x="566" y="292" font-size="19" text-anchor="middle" font-weight="650" fill="#435e6e">x 0</text>
+<rect x="724" y="268" width="52" height="34" rx="6" fill="#f1f5f7"/>
+<text x="750" y="292" font-size="19" text-anchor="middle" font-weight="650" fill="#132f40">e 2</text>
+<rect x="547" y="146" width="38" height="38" rx="19" fill="#132f40"/>
+<text x="566" y="172" font-size="20" text-anchor="middle" font-weight="700" fill="white">S</text>
+<rect x="547" y="386" width="38" height="38" rx="19" fill="#132f40"/>
+<text x="566" y="412" font-size="20" text-anchor="middle" font-weight="700" fill="white">T</text>
+<rect x="435" y="266" width="38" height="38" rx="19" fill="#132f40"/>
+<text x="454" y="292" font-size="20" text-anchor="middle" font-weight="700" fill="white">L</text>
+<rect x="659" y="266" width="38" height="38" rx="19" fill="#132f40"/>
+<text x="678" y="292" font-size="20" text-anchor="middle" font-weight="700" fill="white">R</text>
+<text x="600" y="464" font-size="20" text-anchor="middle" font-weight="550" fill="#132f40">d 把料送到 a，b 把料送到 c</text>
+<text x="1000" y="110" font-size="24" text-anchor="middle" font-weight="700" fill="#a14309">日 3   ·   左右从此相通</text>
+<path d="M966,165 L854,285" stroke="#a14309" stroke-width="8" stroke-linecap="round" fill="none"/>
+<path d="M966,165 L1078,285" stroke="#a14309" stroke-width="8" stroke-linecap="round" fill="none"/>
+<path d="M854,285 L966,405" stroke="#a14309" stroke-width="8" stroke-linecap="round" fill="none"/>
+<path d="M1078,285 L966,405" stroke="#a14309" stroke-width="8" stroke-linecap="round" fill="none"/>
+<path d="M854,285 L1078,285" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M966,165 C1212,165 1212,405 966,405" stroke="#435e6e" stroke-width="4" fill="none"/>
+<rect x="884" y="208" width="52" height="34" rx="6" fill="#a14309"/>
+<text x="910" y="232" font-size="19" text-anchor="middle" font-weight="650" fill="white">a 1</text>
+<rect x="996" y="208" width="52" height="34" rx="6" fill="#a14309"/>
+<text x="1022" y="232" font-size="19" text-anchor="middle" font-weight="650" fill="white">b 2</text>
+<rect x="884" y="328" width="52" height="34" rx="6" fill="#a14309"/>
+<text x="910" y="352" font-size="19" text-anchor="middle" font-weight="650" fill="white">c 1</text>
+<rect x="996" y="328" width="52" height="34" rx="6" fill="#a14309"/>
+<text x="1022" y="352" font-size="19" text-anchor="middle" font-weight="650" fill="white">d 2</text>
+<rect x="940" y="268" width="52" height="34" rx="6" fill="#f1f5f7"/>
+<text x="966" y="292" font-size="19" text-anchor="middle" font-weight="650" fill="#435e6e">x 0</text>
+<rect x="1124" y="268" width="52" height="34" rx="6" fill="#f1f5f7"/>
+<text x="1150" y="292" font-size="19" text-anchor="middle" font-weight="650" fill="#132f40">e 2</text>
+<rect x="947" y="146" width="38" height="38" rx="19" fill="#132f40"/>
+<text x="966" y="172" font-size="20" text-anchor="middle" font-weight="700" fill="white">S</text>
+<rect x="947" y="386" width="38" height="38" rx="19" fill="#132f40"/>
+<text x="966" y="412" font-size="20" text-anchor="middle" font-weight="700" fill="white">T</text>
+<rect x="835" y="266" width="38" height="38" rx="19" fill="#132f40"/>
+<text x="854" y="292" font-size="20" text-anchor="middle" font-weight="700" fill="white">L</text>
+<rect x="1059" y="266" width="38" height="38" rx="19" fill="#132f40"/>
+<text x="1078" y="292" font-size="20" text-anchor="middle" font-weight="700" fill="white">R</text>
+<text x="1000" y="464" font-size="20" text-anchor="middle" font-weight="550" fill="#132f40">上路 ab 和下路 cd 同时恢复</text>
+<rect x="32" y="505" width="1136" height="108" rx="12" fill="#f1f5f7"/>
+<text x="52" y="545" font-size="21" text-anchor="start" font-weight="700" fill="#132f40">日 2 的选择</text>
+<text x="210" y="545" font-size="21" text-anchor="start" font-weight="600" fill="#006e78">照实读数，bd 要 8.7，e 要 9.5。把活槽都读作一层，e 只要 8.5，乙就一直走 e。</text>
+<text x="52" y="585" font-size="21" text-anchor="start" font-weight="700" fill="#132f40">反查旧料</text>
+<text x="210" y="585" font-size="21" text-anchor="start" font-weight="500" fill="#435e6e">抹去日 1 的 b，只留 e 一层，次晨完全一样。让水改道的厚薄差是重新造出的。</text>
+</g>
+</svg>
