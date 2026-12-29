@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="451" viewBox="0 0 1080 451" role="img">
+<title>单处缺针与两处相邻缺针</title>
+<rect x="0" y="0" width="1080" height="451" rx="0" fill="#f5f7f5"/>
+<text x="32" y="43" text-anchor="start" font-size="26" fill="#182d41" font-family="sans-serif" font-weight="700">单处缺针与两处相邻缺针</text>
+<text x="32" y="76" text-anchor="start" font-size="18" fill="#4d6371" font-family="sans-serif" font-weight="400">三个接触比例在完整盘上每次都给出相同结果。每行只缺一次，随后一直换新盘。</text>
+<text x="98" y="121" text-anchor="middle" font-size="17" fill="#4d6371" font-family="sans-serif" font-weight="600">作用表</text>
+<text x="244" y="121" text-anchor="middle" font-size="17" fill="#4d6371" font-family="sans-serif" font-weight="600">单缺复原</text>
+<text x="524" y="121" text-anchor="middle" font-size="17" fill="#4d6371" font-family="sans-serif" font-weight="600">双缺后的稳定盘面</text>
+<text x="889" y="121" text-anchor="middle" font-size="17" fill="#4d6371" font-family="sans-serif" font-weight="600">双缺结果</text>
+<rect x="25" y="141" width="1030" height="88" rx="10" fill="#ffffff"/>
+<text x="98" y="190" text-anchor="middle" font-size="24" fill="#182d41" font-family="sans-serif" font-weight="700">5</text>
+<text x="244" y="190" text-anchor="middle" font-size="19" fill="#182d41" font-family="sans-serif" font-weight="600">2 代</text>
+<rect x="342" y="155" width="42" height="38" rx="5" fill="#e2e9eb"/>
+<path d="M370.07 181.07 L355.93 166.93" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M355.93 166.93 L363.57 168.06" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M355.93 166.93 L357.06 174.57" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="363" y="215" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">7</text>
+<rect x="388" y="155" width="42" height="38" rx="5" fill="#e2e9eb"/>
+<path d="M399.00 174.00 L419.00 174.00" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M419.00 174.00 L412.80 178.60" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M419.00 174.00 L412.80 169.40" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="409" y="215" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">2</text>
+<rect x="434" y="155" width="42" height="38" rx="5" fill="#e2e9eb"/>
+<path d="M447.93 166.93 L462.07 181.07" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M462.07 181.07 L454.43 179.94" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M462.07 181.07 L460.94 173.43" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="455" y="215" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">3</text>
+<rect x="480" y="155" width="42" height="38" rx="5" fill="#e2e9eb"/>
+<path d="M493.93 166.93 L508.07 181.07" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M508.07 181.07 L500.43 179.94" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M508.07 181.07 L506.94 173.43" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="501" y="215" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">3</text>
+<rect x="526" y="155" width="42" height="38" rx="5" fill="#e2e9eb"/>
+<path d="M547.00 164.00 L547.00 184.00" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M547.00 184.00 L542.40 177.80" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M547.00 184.00 L551.60 177.80" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="547" y="215" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">4</text>
+<rect x="572" y="155" width="42" height="38" rx="5" fill="#e2e9eb"/>
+<path d="M600.07 166.93 L585.93 181.07" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M585.93 181.07 L587.06 173.43" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M585.93 181.07 L593.57 179.94" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="593" y="215" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">5</text>
+<rect x="618" y="155" width="42" height="38" rx="5" fill="#e2e9eb"/>
+<path d="M649.00 174.00 L629.00 174.00" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M629.00 174.00 L635.20 169.40" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M629.00 174.00 L635.20 178.60" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="639" y="215" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">6</text>
+<rect x="664" y="155" width="42" height="38" rx="5" fill="#e2e9eb"/>
+<path d="M695.00 174.00 L675.00 174.00" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M675.00 174.00 L681.20 169.40" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M675.00 174.00 L681.20 178.60" stroke="#182d41" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="685" y="215" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">6</text>
+<text x="890" y="179" text-anchor="middle" font-size="19" fill="#182d41" font-family="sans-serif" font-weight="600">正一圈，步长不齐</text>
+<text x="890" y="209" text-anchor="middle" font-size="16" fill="#4d6371" font-family="sans-serif" font-weight="400">第 1 代起稳定</text>
+<rect x="25" y="242" width="1030" height="88" rx="10" fill="#ffffff"/>
+<text x="98" y="291" text-anchor="middle" font-size="24" fill="#182d41" font-family="sans-serif" font-weight="700">6</text>
+<text x="244" y="291" text-anchor="middle" font-size="19" fill="#182d41" font-family="sans-serif" font-weight="600">4 代</text>
+<rect x="342" y="256" width="42" height="38" rx="5" fill="#fce8d9"/>
+<path d="M370.07 267.93 L355.93 282.07" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M355.93 282.07 L357.06 274.43" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M355.93 282.07 L363.57 280.94" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="363" y="316" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">5</text>
+<rect x="388" y="256" width="42" height="38" rx="5" fill="#fce8d9"/>
+<path d="M409.00 265.00 L409.00 285.00" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M409.00 285.00 L404.40 278.80" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M409.00 285.00 L413.60 278.80" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="409" y="316" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">4</text>
+<rect x="434" y="256" width="42" height="38" rx="5" fill="#fce8d9"/>
+<path d="M455.00 265.00 L455.00 285.00" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M455.00 285.00 L450.40 278.80" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M455.00 285.00 L459.60 278.80" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="455" y="316" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">4</text>
+<rect x="480" y="256" width="42" height="38" rx="5" fill="#fce8d9"/>
+<path d="M501.00 265.00 L501.00 285.00" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M501.00 285.00 L496.40 278.80" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M501.00 285.00 L505.60 278.80" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="501" y="316" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">4</text>
+<rect x="526" y="256" width="42" height="38" rx="5" fill="#fce8d9"/>
+<path d="M547.00 265.00 L547.00 285.00" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M547.00 285.00 L542.40 278.80" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M547.00 285.00 L551.60 278.80" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="547" y="316" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">4</text>
+<rect x="572" y="256" width="42" height="38" rx="5" fill="#fce8d9"/>
+<path d="M600.07 267.93 L585.93 282.07" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M585.93 282.07 L587.06 274.43" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M585.93 282.07 L593.57 280.94" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="593" y="316" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">5</text>
+<rect x="618" y="256" width="42" height="38" rx="5" fill="#fce8d9"/>
+<path d="M646.07 267.93 L631.93 282.07" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M631.93 282.07 L633.06 274.43" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M631.93 282.07 L639.57 280.94" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="639" y="316" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">5</text>
+<rect x="664" y="256" width="42" height="38" rx="5" fill="#fce8d9"/>
+<path d="M692.07 267.93 L677.93 282.07" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M677.93 282.07 L679.06 274.43" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M677.93 282.07 L685.57 280.94" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="685" y="316" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">5</text>
+<text x="890" y="280" text-anchor="middle" font-size="19" fill="#ad4119" font-family="sans-serif" font-weight="600">净零</text>
+<text x="890" y="310" text-anchor="middle" font-size="16" fill="#4d6371" font-family="sans-serif" font-weight="400">第 5 代起稳定</text>
+<rect x="25" y="343" width="1030" height="88" rx="10" fill="#ffffff"/>
+<text x="98" y="392" text-anchor="middle" font-size="24" fill="#182d41" font-family="sans-serif" font-weight="700">7</text>
+<text x="244" y="392" text-anchor="middle" font-size="19" fill="#182d41" font-family="sans-serif" font-weight="600">1 代</text>
+<rect x="342" y="357" width="42" height="38" rx="5" fill="#dcf1eb"/>
+<path d="M363.00 386.00 L363.00 366.00" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M363.00 366.00 L367.60 372.20" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M363.00 366.00 L358.40 372.20" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="363" y="417" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">0</text>
+<rect x="388" y="357" width="42" height="38" rx="5" fill="#dcf1eb"/>
+<path d="M401.93 383.07 L416.07 368.93" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M416.07 368.93 L414.94 376.57" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M416.07 368.93 L408.43 370.06" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="409" y="417" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">1</text>
+<rect x="434" y="357" width="42" height="38" rx="5" fill="#dcf1eb"/>
+<path d="M445.00 376.00 L465.00 376.00" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M465.00 376.00 L458.80 380.60" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M465.00 376.00 L458.80 371.40" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="455" y="417" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">2</text>
+<rect x="480" y="357" width="42" height="38" rx="5" fill="#dcf1eb"/>
+<path d="M493.93 368.93 L508.07 383.07" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M508.07 383.07 L500.43 381.94" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M508.07 383.07 L506.94 375.43" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="501" y="417" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">3</text>
+<rect x="526" y="357" width="42" height="38" rx="5" fill="#dcf1eb"/>
+<path d="M547.00 366.00 L547.00 386.00" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M547.00 386.00 L542.40 379.80" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M547.00 386.00 L551.60 379.80" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="547" y="417" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">4</text>
+<rect x="572" y="357" width="42" height="38" rx="5" fill="#dcf1eb"/>
+<path d="M600.07 368.93 L585.93 383.07" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M585.93 383.07 L587.06 375.43" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M585.93 383.07 L593.57 381.94" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="593" y="417" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">5</text>
+<rect x="618" y="357" width="42" height="38" rx="5" fill="#dcf1eb"/>
+<path d="M649.00 376.00 L629.00 376.00" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M629.00 376.00 L635.20 371.40" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M629.00 376.00 L635.20 380.60" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="639" y="417" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">6</text>
+<rect x="664" y="357" width="42" height="38" rx="5" fill="#dcf1eb"/>
+<path d="M692.07 383.07 L677.93 368.93" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M677.93 368.93 L685.57 370.06" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M677.93 368.93 L679.06 376.57" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="685" y="417" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">7</text>
+<text x="890" y="381" text-anchor="middle" font-size="19" fill="#00786b" font-family="sans-serif" font-weight="600">原盘完全恢复</text>
+<text x="890" y="411" text-anchor="middle" font-size="16" fill="#4d6371" font-family="sans-serif" font-weight="400">第 2 代起稳定</text>
+</svg>

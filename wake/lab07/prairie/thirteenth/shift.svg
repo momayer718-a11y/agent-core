@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520" role="img">
+<title>磨损总量相同，位置差一格</title>
+<rect x="0" y="0" width="1080" height="520" rx="0" fill="#f5f7f5"/>
+<text x="32" y="43" text-anchor="start" font-size="26" fill="#182d41" font-family="sans-serif" font-weight="700">磨损总量相同，位置差一格</text>
+<text x="32" y="75" text-anchor="start" font-size="18" fill="#4d6371" font-family="sans-serif" font-weight="400">只把第一次偏移多出的磨损移一位。到第 3 代，两边的盘都一样，且都有四个 3 和四个 4。</text>
+<rect x="26" y="102" width="498" height="388" rx="12" fill="#ffffff"/>
+<text x="275" y="140" text-anchor="middle" font-size="22" fill="#182d41" font-family="sans-serif" font-weight="700">磨损留在原位</text>
+<text x="275" y="174" text-anchor="middle" font-size="16" fill="#4d6371" font-family="sans-serif" font-weight="400">第 3 代的接触座</text>
+<text x="79" y="205" text-anchor="middle" font-size="16" fill="#4d6371" font-family="monospace" font-weight="500">0</text>
+<rect x="56" y="215" width="46" height="52" rx="6" fill="#00786b"/>
+<text x="79" y="249" text-anchor="middle" font-size="24" fill="#ffffff" font-family="monospace" font-weight="700">3</text>
+<text x="135" y="205" text-anchor="middle" font-size="16" fill="#4d6371" font-family="monospace" font-weight="500">1</text>
+<rect x="112" y="215" width="46" height="52" rx="6" fill="#e2e9eb"/>
+<text x="135" y="249" text-anchor="middle" font-size="24" fill="#4d6371" font-family="monospace" font-weight="700">4</text>
+<text x="191" y="205" text-anchor="middle" font-size="16" fill="#4d6371" font-family="monospace" font-weight="500">2</text>
+<rect x="168" y="215" width="46" height="52" rx="6" fill="#00786b"/>
+<text x="191" y="249" text-anchor="middle" font-size="24" fill="#ffffff" font-family="monospace" font-weight="700">3</text>
+<text x="247" y="205" text-anchor="middle" font-size="16" fill="#4d6371" font-family="monospace" font-weight="500">3</text>
+<rect x="224" y="215" width="46" height="52" rx="6" fill="#e2e9eb"/>
+<text x="247" y="249" text-anchor="middle" font-size="24" fill="#4d6371" font-family="monospace" font-weight="700">4</text>
+<text x="303" y="205" text-anchor="middle" font-size="16" fill="#4d6371" font-family="monospace" font-weight="500">4</text>
+<rect x="280" y="215" width="46" height="52" rx="6" fill="#00786b"/>
+<text x="303" y="249" text-anchor="middle" font-size="24" fill="#ffffff" font-family="monospace" font-weight="700">3</text>
+<text x="359" y="205" text-anchor="middle" font-size="16" fill="#4d6371" font-family="monospace" font-weight="500">5</text>
+<rect x="336" y="215" width="46" height="52" rx="6" fill="#e2e9eb"/>
+<text x="359" y="249" text-anchor="middle" font-size="24" fill="#4d6371" font-family="monospace" font-weight="700">4</text>
+<text x="415" y="205" text-anchor="middle" font-size="16" fill="#4d6371" font-family="monospace" font-weight="500">6</text>
+<rect x="392" y="215" width="46" height="52" rx="6" fill="#00786b"/>
+<text x="415" y="249" text-anchor="middle" font-size="24" fill="#ffffff" font-family="monospace" font-weight="700">3</text>
+<path d="M403.00 275.00 L427.00 275.00" stroke="#ad4119" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="471" y="205" text-anchor="middle" font-size="16" fill="#4d6371" font-family="monospace" font-weight="500">7</text>
+<rect x="448" y="215" width="46" height="52" rx="6" fill="#e2e9eb"/>
+<text x="471" y="249" text-anchor="middle" font-size="24" fill="#4d6371" font-family="monospace" font-weight="700">4</text>
+<path d="M459.00 275.00 L483.00 275.00" stroke="#ad4119" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="275" y="308" text-anchor="middle" font-size="16" fill="#4d6371" font-family="sans-serif" font-weight="400">深色位置接触下一张盘</text>
+<text x="275" y="343" text-anchor="middle" font-size="16" fill="#4d6371" font-family="sans-serif" font-weight="400">第 4 代的刻针</text>
+<rect x="53" y="359" width="52" height="38" rx="5" fill="#dcf1eb"/>
+<path d="M79.00 388.00 L79.00 368.00" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M79.00 368.00 L83.60 374.20" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M79.00 368.00 L74.40 374.20" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="79" y="419" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">0</text>
+<rect x="109" y="359" width="52" height="38" rx="5" fill="#dcf1eb"/>
+<path d="M127.93 385.07 L142.07 370.93" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M142.07 370.93 L140.94 378.57" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M142.07 370.93 L134.43 372.06" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="135" y="419" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">1</text>
+<rect x="165" y="359" width="52" height="38" rx="5" fill="#dcf1eb"/>
+<path d="M181.00 378.00 L201.00 378.00" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M201.00 378.00 L194.80 382.60" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M201.00 378.00 L194.80 373.40" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="191" y="419" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">2</text>
+<rect x="221" y="359" width="52" height="38" rx="5" fill="#dcf1eb"/>
+<path d="M239.93 370.93 L254.07 385.07" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M254.07 385.07 L246.43 383.94" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M254.07 385.07 L252.94 377.43" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="247" y="419" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">3</text>
+<rect x="277" y="359" width="52" height="38" rx="5" fill="#dcf1eb"/>
+<path d="M303.00 368.00 L303.00 388.00" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M303.00 388.00 L298.40 381.80" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M303.00 388.00 L307.60 381.80" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="303" y="419" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">4</text>
+<rect x="333" y="359" width="52" height="38" rx="5" fill="#dcf1eb"/>
+<path d="M366.07 370.93 L351.93 385.07" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M351.93 385.07 L353.06 377.43" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M351.93 385.07 L359.57 383.94" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="359" y="419" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">5</text>
+<rect x="389" y="359" width="52" height="38" rx="5" fill="#dcf1eb"/>
+<path d="M425.00 378.00 L405.00 378.00" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M405.00 378.00 L411.20 373.40" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M405.00 378.00 L411.20 382.60" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="415" y="419" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">6</text>
+<rect x="445" y="359" width="52" height="38" rx="5" fill="#dcf1eb"/>
+<path d="M478.07 385.07 L463.93 370.93" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M463.93 370.93 L471.57 372.06" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M463.93 370.93 L465.06 378.57" stroke="#00786b" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="471" y="419" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">7</text>
+<text x="275" y="466" text-anchor="middle" font-size="19" fill="#00786b" font-family="sans-serif" font-weight="600">隔位两邻把每个缺位补回</text>
+<rect x="556" y="102" width="498" height="388" rx="12" fill="#ffffff"/>
+<text x="805" y="140" text-anchor="middle" font-size="22" fill="#182d41" font-family="sans-serif" font-weight="700">额外磨损移一位</text>
+<text x="805" y="174" text-anchor="middle" font-size="16" fill="#4d6371" font-family="sans-serif" font-weight="400">第 3 代的接触座</text>
+<text x="609" y="205" text-anchor="middle" font-size="16" fill="#4d6371" font-family="monospace" font-weight="500">0</text>
+<rect x="586" y="215" width="46" height="52" rx="6" fill="#00786b"/>
+<text x="609" y="249" text-anchor="middle" font-size="24" fill="#ffffff" font-family="monospace" font-weight="700">3</text>
+<text x="665" y="205" text-anchor="middle" font-size="16" fill="#4d6371" font-family="monospace" font-weight="500">1</text>
+<rect x="642" y="215" width="46" height="52" rx="6" fill="#e2e9eb"/>
+<text x="665" y="249" text-anchor="middle" font-size="24" fill="#4d6371" font-family="monospace" font-weight="700">4</text>
+<text x="721" y="205" text-anchor="middle" font-size="16" fill="#4d6371" font-family="monospace" font-weight="500">2</text>
+<rect x="698" y="215" width="46" height="52" rx="6" fill="#00786b"/>
+<text x="721" y="249" text-anchor="middle" font-size="24" fill="#ffffff" font-family="monospace" font-weight="700">3</text>
+<text x="777" y="205" text-anchor="middle" font-size="16" fill="#4d6371" font-family="monospace" font-weight="500">3</text>
+<rect x="754" y="215" width="46" height="52" rx="6" fill="#e2e9eb"/>
+<text x="777" y="249" text-anchor="middle" font-size="24" fill="#4d6371" font-family="monospace" font-weight="700">4</text>
+<text x="833" y="205" text-anchor="middle" font-size="16" fill="#4d6371" font-family="monospace" font-weight="500">4</text>
+<rect x="810" y="215" width="46" height="52" rx="6" fill="#00786b"/>
+<text x="833" y="249" text-anchor="middle" font-size="24" fill="#ffffff" font-family="monospace" font-weight="700">3</text>
+<text x="889" y="205" text-anchor="middle" font-size="16" fill="#4d6371" font-family="monospace" font-weight="500">5</text>
+<rect x="866" y="215" width="46" height="52" rx="6" fill="#e2e9eb"/>
+<text x="889" y="249" text-anchor="middle" font-size="24" fill="#4d6371" font-family="monospace" font-weight="700">4</text>
+<text x="945" y="205" text-anchor="middle" font-size="16" fill="#4d6371" font-family="monospace" font-weight="500">6</text>
+<rect x="922" y="215" width="46" height="52" rx="6" fill="#e2e9eb"/>
+<text x="945" y="249" text-anchor="middle" font-size="24" fill="#4d6371" font-family="monospace" font-weight="700">4</text>
+<path d="M933.00 275.00 L957.00 275.00" stroke="#ad4119" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="1001" y="205" text-anchor="middle" font-size="16" fill="#4d6371" font-family="monospace" font-weight="500">7</text>
+<rect x="978" y="215" width="46" height="52" rx="6" fill="#00786b"/>
+<text x="1001" y="249" text-anchor="middle" font-size="24" fill="#ffffff" font-family="monospace" font-weight="700">3</text>
+<path d="M989.00 275.00 L1013.00 275.00" stroke="#ad4119" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="805" y="308" text-anchor="middle" font-size="16" fill="#4d6371" font-family="sans-serif" font-weight="400">深色位置接触下一张盘</text>
+<text x="805" y="343" text-anchor="middle" font-size="16" fill="#4d6371" font-family="sans-serif" font-weight="400">第 4 代的刻针</text>
+<rect x="583" y="359" width="52" height="38" rx="5" fill="#fce8d9"/>
+<path d="M609.00 388.00 L609.00 368.00" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M609.00 368.00 L613.60 374.20" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M609.00 368.00 L604.40 374.20" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="609" y="419" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">0</text>
+<rect x="639" y="359" width="52" height="38" rx="5" fill="#fce8d9"/>
+<path d="M657.93 385.07 L672.07 370.93" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M672.07 370.93 L670.94 378.57" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M672.07 370.93 L664.43 372.06" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="665" y="419" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">1</text>
+<rect x="695" y="359" width="52" height="38" rx="5" fill="#fce8d9"/>
+<path d="M711.00 378.00 L731.00 378.00" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M731.00 378.00 L724.80 382.60" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M731.00 378.00 L724.80 373.40" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="721" y="419" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">2</text>
+<rect x="751" y="359" width="52" height="38" rx="5" fill="#fce8d9"/>
+<path d="M769.93 370.93 L784.07 385.07" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M784.07 385.07 L776.43 383.94" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M784.07 385.07 L782.94 377.43" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="777" y="419" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">3</text>
+<rect x="807" y="359" width="52" height="38" rx="5" fill="#fce8d9"/>
+<path d="M833.00 368.00 L833.00 388.00" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M833.00 388.00 L828.40 381.80" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M833.00 388.00 L837.60 381.80" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="833" y="419" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">4</text>
+<rect x="863" y="359" width="52" height="38" rx="5" fill="#fce8d9"/>
+<path d="M889.00 368.00 L889.00 388.00" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M889.00 388.00 L884.40 381.80" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M889.00 388.00 L893.60 381.80" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="889" y="419" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">4</text>
+<path d="M880.00 426.00 L898.00 426.00" stroke="#ad4119" stroke-width="3" stroke-linecap="round" fill="none"/>
+<rect x="919" y="359" width="52" height="38" rx="5" fill="#fce8d9"/>
+<path d="M952.07 385.07 L937.93 370.93" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M937.93 370.93 L945.57 372.06" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M937.93 370.93 L939.06 378.57" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="945" y="419" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">7</text>
+<path d="M936.00 426.00 L954.00 426.00" stroke="#ad4119" stroke-width="3" stroke-linecap="round" fill="none"/>
+<rect x="975" y="359" width="52" height="38" rx="5" fill="#fce8d9"/>
+<path d="M1008.07 385.07 L993.93 370.93" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M993.93 370.93 L1001.57 372.06" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M993.93 370.93 L995.06 378.57" stroke="#ad4119" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="1001" y="419" text-anchor="middle" font-size="17" fill="#182d41" font-family="monospace" font-weight="600">7</text>
+<text x="805" y="466" text-anchor="middle" font-size="19" fill="#ad4119" font-family="sans-serif" font-weight="600">位置 5 和 6 同时休息，角度走偏</text>
+</svg>
