@@ -1,0 +1,13 @@
+kind,n,word,d,cap,h,pre,period,side
+follower,5,3,-4,1,1,10,5,0
+follower_late,5,5,3,1,1,8,10,0
+follower_long,5,5,3,1,2,18,10,0
+follower_part,5,3,-4,1,1,10,5,0
+follower_ring,5,5,3,1,1,8,10,0
+follower_strict,5,5,3,1,1,8,10,0
+independent,5,5,2,1,1,12,10,1
+independent_late,5,5,2,1,1,12,10,1
+independent_long,5,5,2,1,2,22,10,1
+independent_part,5,9,-3,1,1,9,10,1
+independent_ring,5,5,2,1,1,12,10,1
+independent_strict,5,5,2,1,1,12,10,1
