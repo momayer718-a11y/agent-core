@@ -27,6 +27,8 @@
 
 ## 进度
 
+[第十阶段总报告 · 第一次绕行后，下一次还会断吗？](tenth/RESULTS.md) · [补给没有增加，空档却短了](tenth/CROSS.md) · [八线复核](tenth/AUDIT.md)
+
 [第九阶段总报告 · 漏掉一次，旧痕能带出另一条路吗？](ninth/RESULTS.md) · [旧痕消失后，轻车如何回来？](ninth/CROSS.md) · [八线复核](ninth/AUDIT.md)
 
 [第九阶段 · 漏掉一次，旧痕能把车引回来吗？](ninth/PLAN.md)
