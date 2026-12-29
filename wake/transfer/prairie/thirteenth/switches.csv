@@ -1,0 +1,17 @@
+origin,tier,comparisons,old_only_full,both_full,new_only_full,neither_full,shared_doubt,lose_flow,gain_flow,same_flow,lose_and_gain
+A,ambiguous,288,0,0,72,216,0,0,0,0,0
+A,different,360,0,0,144,216,0,0,0,0,0
+A,original,144,0,0,0,144,144,0,0,144,0
+A,unique,72,0,0,72,0,0,0,0,0,0
+AB,ambiguous,672,36,24,96,516,174,12,12,150,0
+AB,different,870,36,24,294,516,174,12,12,150,0
+AB,exact,240,0,24,0,216,126,0,0,126,0
+AB,original,480,0,24,0,456,342,0,0,342,0
+AB,shared,336,24,24,24,264,174,12,12,150,0
+AB,unique,198,0,0,198,0,0,0,0,0,0
+B,ambiguous,384,36,24,24,300,174,12,12,150,0
+B,different,510,36,24,150,300,174,12,12,150,0
+B,exact,240,0,24,0,216,126,0,0,126,0
+B,original,336,0,24,0,312,198,0,0,198,0
+B,shared,336,24,24,24,264,174,12,12,150,0
+B,unique,126,0,0,126,0,0,0,0,0,0
