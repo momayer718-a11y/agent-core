@@ -1,0 +1,17 @@
+arm,started_wrong,outcome,count
+balance,0,held,8640
+balance,1,still,25920
+cargo,0,held,8640
+cargo,1,held,17426
+cargo,1,partial,6574
+cargo,1,still,1920
+empty,0,held,8640
+empty,1,still,25920
+fixed,0,held,8640
+fixed,1,still,25920
+friction,0,held,8640
+friction,1,held,17426
+friction,1,partial,6574
+friction,1,still,1920
+hook,0,held,8640
+hook,1,still,25920
