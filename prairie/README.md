@@ -27,6 +27,8 @@
 
 ## 进度
 
+[第九阶段 · 漏掉一次，旧痕能把车引回来吗？](ninth/PLAN.md)
+
 [第八阶段总报告 · 最初的帮手走了，谁会接上？](eighth/RESULTS.md) · [轻车怎样用上自己的旧痕？](eighth/CROSS.md) · [八线复核](eighth/AUDIT.md)
 
 [第八阶段 · 最先供料的车永远离开了](eighth/PLAN.md)
