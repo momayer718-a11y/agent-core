@@ -27,6 +27,8 @@
 
 ## 进度
 
+[第七阶段总报告 · 第一次使用，能让别的过程回来维持它吗？](seventh/RESULTS.md) · [为什么少涂一条边比全停更糟？](seventh/CROSS.md) · [八线复核](seventh/AUDIT.md)
+
 [第七阶段 · 第一次使用能否引来后续维护？](seventh/PLAN.md)
 
 [第六阶段总报告 · 从未传过火的连接，靠什么等到起火？](sixth/RESULTS.md) · [两滴水能等多久？](sixth/CROSS.md) · [八线复核](sixth/AUDIT.md)
