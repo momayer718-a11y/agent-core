@@ -1,0 +1,4 @@
+kind,frame,wiring,start,alternative,receiver,source1,source2,observed
+collision,A,001010111,2,-,4,1,2,2
+reach_hides_loss,A,011101111,2,-,-,-,-,-
+strained_twin,A,001010111,2,010001111,-,-,-,-
