@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="450" viewBox="0 0 1120 450" role="img">
+<title>同一刻看，两盘一直相同</title>
+<desc>第一次提议使两张盘会合，乙比甲多一次动作。乙在第八次提议时采样，甲在第九次。</desc>
+<rect x="0" y="0" width="1120" height="450" rx="0" fill="#faf9f5"/>
+<text x="36" y="46" text-anchor="start" fill="#152f40" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="29">第一次提议过后，两张盘一直相同</text>
+<line x1="36" y1="70" x2="1084" y2="70" stroke="#c5d0cd" stroke-width="2" stroke-linecap="round"/>
+<text x="36" y="117" text-anchor="start" fill="#435e6a" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="21">提议序号</text>
+<text x="36" y="194" text-anchor="start" fill="#006963" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="22">甲累计动作</text>
+<text x="36" y="262" text-anchor="start" fill="#a73f22" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="22">乙累计动作</text>
+<text x="220" y="117" text-anchor="middle" fill="#435e6a" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="22">1</text>
+<line x1="220" y1="135" x2="220" y2="283" stroke="#c5d0cd" stroke-width="1" stroke-linecap="round"/>
+<circle cx="220" cy="186" r="23" fill="#faf9f5" stroke="#c5d0cd" stroke-width="2"/>
+<text x="220" y="194" text-anchor="middle" fill="#152f40" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="24">0</text>
+<circle cx="220" cy="254" r="23" fill="#faf9f5" stroke="#c5d0cd" stroke-width="2"/>
+<text x="220" y="262" text-anchor="middle" fill="#152f40" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="24">1</text>
+<text x="322" y="117" text-anchor="middle" fill="#435e6a" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="22">2</text>
+<line x1="322" y1="135" x2="322" y2="283" stroke="#c5d0cd" stroke-width="1" stroke-linecap="round"/>
+<circle cx="322" cy="186" r="23" fill="#faf9f5" stroke="#c5d0cd" stroke-width="2"/>
+<text x="322" y="194" text-anchor="middle" fill="#152f40" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="24">1</text>
+<circle cx="322" cy="254" r="23" fill="#faf9f5" stroke="#c5d0cd" stroke-width="2"/>
+<text x="322" y="262" text-anchor="middle" fill="#152f40" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="24">2</text>
+<text x="424" y="117" text-anchor="middle" fill="#435e6a" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="22">3</text>
+<line x1="424" y1="135" x2="424" y2="283" stroke="#c5d0cd" stroke-width="1" stroke-linecap="round"/>
+<circle cx="424" cy="186" r="23" fill="#faf9f5" stroke="#c5d0cd" stroke-width="2"/>
+<text x="424" y="194" text-anchor="middle" fill="#152f40" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="24">2</text>
+<circle cx="424" cy="254" r="23" fill="#faf9f5" stroke="#c5d0cd" stroke-width="2"/>
+<text x="424" y="262" text-anchor="middle" fill="#152f40" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="24">3</text>
+<text x="526" y="117" text-anchor="middle" fill="#435e6a" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="22">4</text>
+<line x1="526" y1="135" x2="526" y2="283" stroke="#c5d0cd" stroke-width="1" stroke-linecap="round"/>
+<circle cx="526" cy="186" r="23" fill="#faf9f5" stroke="#c5d0cd" stroke-width="2"/>
+<text x="526" y="194" text-anchor="middle" fill="#152f40" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="24">3</text>
+<circle cx="526" cy="254" r="23" fill="#faf9f5" stroke="#c5d0cd" stroke-width="2"/>
+<text x="526" y="262" text-anchor="middle" fill="#152f40" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="24">4</text>
+<text x="628" y="117" text-anchor="middle" fill="#435e6a" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="22">5</text>
+<line x1="628" y1="135" x2="628" y2="283" stroke="#c5d0cd" stroke-width="1" stroke-linecap="round"/>
+<circle cx="628" cy="186" r="23" fill="#faf9f5" stroke="#c5d0cd" stroke-width="2"/>
+<text x="628" y="194" text-anchor="middle" fill="#152f40" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="24">4</text>
+<circle cx="628" cy="254" r="23" fill="#faf9f5" stroke="#c5d0cd" stroke-width="2"/>
+<text x="628" y="262" text-anchor="middle" fill="#152f40" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="24">5</text>
+<text x="730" y="117" text-anchor="middle" fill="#435e6a" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="22">6</text>
+<line x1="730" y1="135" x2="730" y2="283" stroke="#c5d0cd" stroke-width="1" stroke-linecap="round"/>
+<circle cx="730" cy="186" r="23" fill="#faf9f5" stroke="#c5d0cd" stroke-width="2"/>
+<text x="730" y="194" text-anchor="middle" fill="#152f40" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="24">5</text>
+<circle cx="730" cy="254" r="23" fill="#faf9f5" stroke="#c5d0cd" stroke-width="2"/>
+<text x="730" y="262" text-anchor="middle" fill="#152f40" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="24">6</text>
+<text x="832" y="117" text-anchor="middle" fill="#435e6a" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="22">7</text>
+<line x1="832" y1="135" x2="832" y2="283" stroke="#c5d0cd" stroke-width="1" stroke-linecap="round"/>
+<circle cx="832" cy="186" r="23" fill="#faf9f5" stroke="#c5d0cd" stroke-width="2"/>
+<text x="832" y="194" text-anchor="middle" fill="#152f40" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="24">6</text>
+<circle cx="832" cy="254" r="23" fill="#faf9f5" stroke="#c5d0cd" stroke-width="2"/>
+<text x="832" y="262" text-anchor="middle" fill="#152f40" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="24">7</text>
+<text x="934" y="117" text-anchor="middle" fill="#435e6a" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="22">8</text>
+<line x1="934" y1="135" x2="934" y2="283" stroke="#c5d0cd" stroke-width="1" stroke-linecap="round"/>
+<circle cx="934" cy="186" r="23" fill="#faf9f5" stroke="#c5d0cd" stroke-width="2"/>
+<text x="934" y="194" text-anchor="middle" fill="#152f40" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="24">7</text>
+<circle cx="934" cy="254" r="23" fill="#a73f22" stroke="#a73f22" stroke-width="2"/>
+<text x="934" y="262" text-anchor="middle" fill="#ffffff" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="24">8</text>
+<line x1="934" y1="278" x2="805" y2="328" stroke="#a73f22" stroke-width="3" stroke-linecap="round"/>
+<rect x="725" y="328" width="160" height="58" rx="8" fill="#f9e5d9"/>
+<text x="805" y="365" text-anchor="middle" fill="#a73f22" font-family="Menlo, Consolas, monospace" font-weight="700" font-size="23">0234561</text>
+<text x="805" y="419" text-anchor="middle" fill="#a73f22" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="20">乙的第八次</text>
+<text x="1036" y="117" text-anchor="middle" fill="#435e6a" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="22">9</text>
+<line x1="1036" y1="135" x2="1036" y2="283" stroke="#c5d0cd" stroke-width="1" stroke-linecap="round"/>
+<circle cx="1036" cy="186" r="23" fill="#006963" stroke="#006963" stroke-width="2"/>
+<text x="1036" y="194" text-anchor="middle" fill="#ffffff" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="24">8</text>
+<line x1="1036" y1="210" x2="1001" y2="231" stroke="#006963" stroke-width="3" stroke-linecap="round"/>
+<line x1="1001" y1="231" x2="1001" y2="304" stroke="#006963" stroke-width="3" stroke-linecap="round"/>
+<line x1="1001" y1="304" x2="1019" y2="328" stroke="#006963" stroke-width="3" stroke-linecap="round"/>
+<rect x="939" y="328" width="160" height="58" rx="8" fill="#d8eee8"/>
+<text x="1019" y="365" text-anchor="middle" fill="#006963" font-family="Menlo, Consolas, monospace" font-weight="700" font-size="23">2034561</text>
+<text x="1019" y="419" text-anchor="middle" fill="#006963" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="20">甲的第八次</text>
+<circle cx="1036" cy="254" r="23" fill="#faf9f5" stroke="#c5d0cd" stroke-width="2"/>
+<text x="1036" y="262" text-anchor="middle" fill="#152f40" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="24">9</text>
+<text x="36" y="348" text-anchor="start" fill="#152f40" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="23">若都等第八次动作才看，就读到了相邻两刻。</text>
+<text x="36" y="396" text-anchor="start" fill="#435e6a" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="19">右侧数字是黑头 0 至 6 各自接到的白头编号。</text>
+</svg>
