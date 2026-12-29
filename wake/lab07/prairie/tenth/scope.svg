@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 624" width="1100" height="624" role="img">
+<title>扛得住一次，不代表隔再久都能扛住下一次</title><desc>每个清晨都要过关。反复不断要求存在一个间隔下限，超过或达到它，任意有限次数的失约都能一直通。</desc>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="1100" height="624" rx="0" fill="white"/>
+<rect x="36" y="29" width="8" height="76" rx="3" fill="#006e78"/>
+<text x="62" y="48" font-size="18" text-anchor="start" font-weight="650" fill="#006e78">条件分母   /   只统计首次真断后稳住的历史</text>
+<text x="60" y="93" font-size="32" text-anchor="start" font-weight="700" fill="#132f40">扛得住一次，不代表隔再久都能扛住下一次</text>
+<text x="37" y="138" font-size="19" text-anchor="start" font-weight="450" fill="#435e6e">每个清晨都要过关。反复不断要求存在一个间隔下限，超过或达到它，任意有限次数的失约都能一直通。</text>
+<rect x="37" y="169" width="504" height="367" rx="9" fill="#f1f5f7"/>
+<text x="61" y="213" font-size="22" text-anchor="start" font-weight="700" fill="#132f40">全部历史</text>
+<text x="61" y="265" font-size="20" text-anchor="start" font-weight="500" fill="#132f40">全部获救历史</text>
+<text x="511" y="265" font-size="27" text-anchor="end" font-weight="700" fill="#132f40">48,555</text>
+<path d="M61,280 L511,280" stroke="#bdcbd3" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="61" y="321" font-size="20" text-anchor="start" font-weight="500" fill="#132f40">每个相位都能扛一次</text>
+<text x="511" y="321" font-size="27" text-anchor="end" font-weight="700" fill="#132f40">5,046</text>
+<path d="M61,336 L511,336" stroke="#bdcbd3" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="61" y="377" font-size="20" text-anchor="start" font-weight="500" fill="#132f40">可反复扛住</text>
+<text x="511" y="377" font-size="27" text-anchor="end" font-weight="700" fill="#132f40">4,890</text>
+<text x="61" y="498" font-size="19" text-anchor="start" font-weight="600" fill="#a14309">156 条在反复失约时失去保证</text>
+<rect x="559" y="169" width="504" height="367" rx="9" fill="#dcf4f0"/>
+<text x="583" y="213" font-size="22" text-anchor="start" font-weight="700" fill="#006e78">首次须另走新路且需保留路外物料</text>
+<text x="583" y="265" font-size="20" text-anchor="start" font-weight="500" fill="#132f40">满足这两项的历史</text>
+<text x="1033" y="265" font-size="27" text-anchor="end" font-weight="700" fill="#006e78">718</text>
+<path d="M583,280 L1033,280" stroke="#bdcbd3" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="583" y="321" font-size="20" text-anchor="start" font-weight="500" fill="#132f40">每个相位都能扛一次</text>
+<text x="1033" y="321" font-size="27" text-anchor="end" font-weight="700" fill="#006e78">46</text>
+<path d="M583,336 L1033,336" stroke="#bdcbd3" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="583" y="377" font-size="20" text-anchor="start" font-weight="500" fill="#132f40">可反复扛住</text>
+<text x="1033" y="377" font-size="27" text-anchor="end" font-weight="700" fill="#006e78">39</text>
+<path d="M583,392 L1033,392" stroke="#bdcbd3" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="583" y="433" font-size="20" text-anchor="start" font-weight="500" fill="#132f40">只用一次新路就够</text>
+<text x="1033" y="433" font-size="27" text-anchor="end" font-weight="700" fill="#006e78">8</text>
+<text x="583" y="498" font-size="19" text-anchor="start" font-weight="600" fill="#006e78">8 条对应 4 个不同装置与事故晨组合</text>
+<text x="37" y="574" font-size="18" text-anchor="start" font-weight="500" fill="#435e6e">右侧 718 条已经包含在左侧。最初五条又包含在这 718 条里，五条都没有通过单次全相位不断。</text>
+<text x="37" y="605" font-size="18" text-anchor="start" font-weight="500" fill="#435e6e">每个相位只是同一循环的一天。这里没有把不同天数当成独立起源，也没有假设天气概率。</text>
+</g>
+</svg>

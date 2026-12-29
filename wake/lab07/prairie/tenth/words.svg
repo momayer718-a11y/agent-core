@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" width="1100" height="640" role="img">
+<title>同一张供水表，22 个起点都能救回，另 4 个一个也救不回</title><desc>把两组各自的全部循环相位一同推进。数字表示当前还剩几种不同库存，重合的起点仍一起计入结局。</desc>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="1100" height="640" rx="0" fill="white"/>
+<rect x="36" y="29" width="8" height="76" rx="3" fill="#006e78"/>
+<text x="62" y="48" font-size="18" text-anchor="start" font-weight="650" fill="#006e78">连续失约   /   装置 A</text>
+<text x="60" y="93" font-size="32" text-anchor="start" font-weight="700" fill="#132f40">同一张供水表，22 个起点都能救回，另 4 个一个也救不回</text>
+<text x="37" y="138" font-size="19" text-anchor="start" font-weight="450" fill="#435e6e">把两组各自的全部循环相位一同推进。数字表示当前还剩几种不同库存，重合的起点仍一起计入结局。</text>
+<text x="39" y="199" font-size="18" text-anchor="start" font-weight="550" fill="#435e6e">当天乙有没有来</text>
+<rect x="233" y="168" width="58" height="43" rx="6" fill="#f1f5f7"/>
+<text x="262" y="196" font-size="18" text-anchor="middle" font-weight="650" fill="#435e6e">起点</text>
+<rect x="302" y="168" width="58" height="43" rx="6" fill="#ffead5"/>
+<text x="331" y="196" font-size="18" text-anchor="middle" font-weight="650" fill="#a14309">缺</text>
+<rect x="371" y="168" width="58" height="43" rx="6" fill="#dcf4f0"/>
+<text x="400" y="196" font-size="18" text-anchor="middle" font-weight="650" fill="#006e78">来</text>
+<rect x="440" y="168" width="58" height="43" rx="6" fill="#dcf4f0"/>
+<text x="469" y="196" font-size="18" text-anchor="middle" font-weight="650" fill="#006e78">来</text>
+<rect x="509" y="168" width="58" height="43" rx="6" fill="#ffead5"/>
+<text x="538" y="196" font-size="18" text-anchor="middle" font-weight="650" fill="#a14309">缺</text>
+<rect x="578" y="168" width="58" height="43" rx="6" fill="#dcf4f0"/>
+<text x="607" y="196" font-size="18" text-anchor="middle" font-weight="650" fill="#006e78">来</text>
+<rect x="647" y="168" width="58" height="43" rx="6" fill="#dcf4f0"/>
+<text x="676" y="196" font-size="18" text-anchor="middle" font-weight="650" fill="#006e78">来</text>
+<rect x="716" y="168" width="58" height="43" rx="6" fill="#dcf4f0"/>
+<text x="745" y="196" font-size="18" text-anchor="middle" font-weight="650" fill="#006e78">来</text>
+<rect x="785" y="168" width="58" height="43" rx="6" fill="#ffead5"/>
+<text x="814" y="196" font-size="18" text-anchor="middle" font-weight="650" fill="#a14309">缺</text>
+<rect x="854" y="168" width="58" height="43" rx="6" fill="#dcf4f0"/>
+<text x="883" y="196" font-size="18" text-anchor="middle" font-weight="650" fill="#006e78">来</text>
+<rect x="923" y="168" width="58" height="43" rx="6" fill="#ffead5"/>
+<text x="952" y="196" font-size="18" text-anchor="middle" font-weight="650" fill="#a14309">缺</text>
+<rect x="992" y="168" width="58" height="43" rx="6" fill="#ffead5"/>
+<text x="1021" y="196" font-size="18" text-anchor="middle" font-weight="650" fill="#a14309">缺</text>
+<text x="41" y="279" font-size="21" text-anchor="start" font-weight="650" fill="#006e78">经历组  W</text>
+<rect x="238" y="247" width="48" height="48" rx="12" fill="#006e78"/>
+<text x="262" y="279" font-size="22" text-anchor="middle" font-weight="650" fill="white">22</text>
+<path d="M287,271 L305,271" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="307" y="247" width="48" height="48" rx="12" fill="#006e78"/>
+<text x="331" y="279" font-size="22" text-anchor="middle" font-weight="650" fill="white">22</text>
+<path d="M356,271 L374,271" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="376" y="247" width="48" height="48" rx="12" fill="#006e78"/>
+<text x="400" y="279" font-size="22" text-anchor="middle" font-weight="650" fill="white">18</text>
+<path d="M425,271 L443,271" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="445" y="247" width="48" height="48" rx="12" fill="#006e78"/>
+<text x="469" y="279" font-size="22" text-anchor="middle" font-weight="650" fill="white">15</text>
+<path d="M494,271 L512,271" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="514" y="247" width="48" height="48" rx="12" fill="#006e78"/>
+<text x="538" y="279" font-size="22" text-anchor="middle" font-weight="650" fill="white">14</text>
+<path d="M563,271 L581,271" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="583" y="247" width="48" height="48" rx="12" fill="#006e78"/>
+<text x="607" y="279" font-size="22" text-anchor="middle" font-weight="650" fill="white">14</text>
+<path d="M632,271 L650,271" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="652" y="247" width="48" height="48" rx="12" fill="#006e78"/>
+<text x="676" y="279" font-size="22" text-anchor="middle" font-weight="650" fill="white">13</text>
+<path d="M701,271 L719,271" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="721" y="247" width="48" height="48" rx="12" fill="#006e78"/>
+<text x="745" y="279" font-size="22" text-anchor="middle" font-weight="650" fill="white">11</text>
+<path d="M770,271 L788,271" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="790" y="247" width="48" height="48" rx="12" fill="#006e78"/>
+<text x="814" y="279" font-size="22" text-anchor="middle" font-weight="650" fill="white">9</text>
+<path d="M839,271 L857,271" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="859" y="247" width="48" height="48" rx="12" fill="#006e78"/>
+<text x="883" y="279" font-size="22" text-anchor="middle" font-weight="650" fill="white">4</text>
+<path d="M908,271 L926,271" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="928" y="247" width="48" height="48" rx="12" fill="#006e78"/>
+<text x="952" y="279" font-size="22" text-anchor="middle" font-weight="650" fill="white">3</text>
+<path d="M977,271 L995,271" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="997" y="247" width="48" height="48" rx="12" fill="#006e78"/>
+<text x="1021" y="279" font-size="22" text-anchor="middle" font-weight="650" fill="white">2</text>
+<text x="41" y="358" font-size="21" text-anchor="start" font-weight="650" fill="#a14309">对照组  U</text>
+<rect x="238" y="326" width="48" height="48" rx="12" fill="#a14309"/>
+<text x="262" y="358" font-size="22" text-anchor="middle" font-weight="650" fill="white">4</text>
+<path d="M287,350 L305,350" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="307" y="326" width="48" height="48" rx="12" fill="#a14309"/>
+<text x="331" y="358" font-size="22" text-anchor="middle" font-weight="650" fill="white">4</text>
+<path d="M356,350 L374,350" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="376" y="326" width="48" height="48" rx="12" fill="#a14309"/>
+<text x="400" y="358" font-size="22" text-anchor="middle" font-weight="650" fill="white">4</text>
+<path d="M425,350 L443,350" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="445" y="326" width="48" height="48" rx="12" fill="#a14309"/>
+<text x="469" y="358" font-size="22" text-anchor="middle" font-weight="650" fill="white">4</text>
+<path d="M494,350 L512,350" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="514" y="326" width="48" height="48" rx="12" fill="#a14309"/>
+<text x="538" y="358" font-size="22" text-anchor="middle" font-weight="650" fill="white">4</text>
+<path d="M563,350 L581,350" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="583" y="326" width="48" height="48" rx="12" fill="#a14309"/>
+<text x="607" y="358" font-size="22" text-anchor="middle" font-weight="650" fill="white">4</text>
+<path d="M632,350 L650,350" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="652" y="326" width="48" height="48" rx="12" fill="#a14309"/>
+<text x="676" y="358" font-size="22" text-anchor="middle" font-weight="650" fill="white">4</text>
+<path d="M701,350 L719,350" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="721" y="326" width="48" height="48" rx="12" fill="#a14309"/>
+<text x="745" y="358" font-size="22" text-anchor="middle" font-weight="650" fill="white">4</text>
+<path d="M770,350 L788,350" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="790" y="326" width="48" height="48" rx="12" fill="#a14309"/>
+<text x="814" y="358" font-size="22" text-anchor="middle" font-weight="650" fill="white">4</text>
+<path d="M839,350 L857,350" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="859" y="326" width="48" height="48" rx="12" fill="#a14309"/>
+<text x="883" y="358" font-size="22" text-anchor="middle" font-weight="650" fill="white">4</text>
+<path d="M908,350 L926,350" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="928" y="326" width="48" height="48" rx="12" fill="#a14309"/>
+<text x="952" y="358" font-size="22" text-anchor="middle" font-weight="650" fill="white">4</text>
+<path d="M977,350 L995,350" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="997" y="326" width="48" height="48" rx="12" fill="#a14309"/>
+<text x="1021" y="358" font-size="22" text-anchor="middle" font-weight="650" fill="white">3</text>
+<path d="M37,404 L1062,404" stroke="#bdcbd3" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="37" y="425" width="501" height="129" rx="12" fill="#dcf4f0"/>
+<text x="58" y="460" font-size="24" text-anchor="start" font-weight="700" fill="#006e78">经历组    22 / 22   最终稳住</text>
+<text x="58" y="498" font-size="19" text-anchor="start" font-weight="500" fill="#132f40">e 干了，a 与 c 各剩两层，乙只能走 ac。</text>
+<text x="58" y="527" font-size="19" text-anchor="start" font-weight="500" fill="#132f40">末次失约后第 3 晨起，左右永久相通。</text>
+<rect x="562" y="425" width="501" height="129" rx="12" fill="#ffead5"/>
+<text x="583" y="460" font-size="24" text-anchor="start" font-weight="700" fill="#a14309">对照组    0 / 4   最终稳住</text>
+<text x="583" y="498" font-size="19" text-anchor="start" font-weight="500" fill="#132f40">只剩 b 和 e 有料，乙先走 e。</text>
+<text x="583" y="527" font-size="19" text-anchor="start" font-weight="500" fill="#132f40">此后照常来水，左右仍一直断开。</text>
+<text x="38" y="592" font-size="19" text-anchor="start" font-weight="500" fill="#435e6e">这张 11 天的表是搜索后选出的最短见证。经历组全都断过。</text>
+<text x="38" y="621" font-size="19" text-anchor="start" font-weight="500" fill="#435e6e">换成「缺 来 来 缺 缺 来 来 来 缺 缺」，装置 A 恰好反过来，只有对照组能稳住。</text>
+</g>
+</svg>
