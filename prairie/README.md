@@ -27,6 +27,8 @@
 
 ## 进度
 
+[第八阶段总报告 · 最初的帮手走了，谁会接上？](eighth/RESULTS.md) · [轻车怎样用上自己的旧痕？](eighth/CROSS.md) · [八线复核](eighth/AUDIT.md)
+
 [第八阶段 · 最先供料的车永远离开了](eighth/PLAN.md)
 
 [第七阶段总报告 · 第一次使用，能让别的过程回来维持它吗？](seventh/RESULTS.md) · [为什么少涂一条边比全停更糟？](seventh/CROSS.md) · [八线复核](seventh/AUDIT.md)
