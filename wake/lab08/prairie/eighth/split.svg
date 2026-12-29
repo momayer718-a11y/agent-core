@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="452" viewBox="0 0 1000 452" role="img">
+<title>同一项运输在水位 25 有单、24 缺单，才会露出分岔</title>
+<rect width="1000" height="452" fill="#f8faf9"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="38" y="47" font-size="26" fill="#132f42" text-anchor="start" font-weight="650">同一项运输在水位 25 有单、24 缺单，才会露出分岔</text>
+<circle cx="90" cy="109" r="24" stroke="#132f42" stroke-width="2" fill="white"/>
+<text x="90" y="117" font-size="23" fill="#132f42" text-anchor="middle" font-weight="650">27</text>
+<path d="M122 109 H221" stroke="#132f42" stroke-width="2"/>
+<path d="M215 104 l10 5 -10 5 Z" fill="#132f42"/>
+<circle cx="254" cy="109" r="24" stroke="#132f42" stroke-width="2" fill="white"/>
+<text x="254" y="117" font-size="23" fill="#132f42" text-anchor="middle" font-weight="650">29</text>
+<path d="M286 109 H385" stroke="#132f42" stroke-width="2"/>
+<path d="M379 104 l10 5 -10 5 Z" fill="#132f42"/>
+<circle cx="418" cy="109" r="24" stroke="#132f42" stroke-width="2" fill="white"/>
+<text x="418" y="117" font-size="23" fill="#132f42" text-anchor="middle" font-weight="650">25</text>
+<path d="M450 109 H549" stroke="#132f42" stroke-width="2"/>
+<path d="M543 104 l10 5 -10 5 Z" fill="#132f42"/>
+<circle cx="582" cy="109" r="24" stroke="#132f42" stroke-width="2" fill="white"/>
+<text x="582" y="117" font-size="23" fill="#132f42" text-anchor="middle" font-weight="650">28</text>
+<path d="M614 109 H713" stroke="#132f42" stroke-width="2"/>
+<path d="M707 104 l10 5 -10 5 Z" fill="#132f42"/>
+<circle cx="746" cy="109" r="24" stroke="#132f42" stroke-width="2" fill="white"/>
+<text x="746" y="117" font-size="23" fill="#132f42" text-anchor="middle" font-weight="650">24</text>
+<path d="M778 109 H877" stroke="#132f42" stroke-width="2"/>
+<path d="M871 104 l10 5 -10 5 Z" fill="#132f42"/>
+<circle cx="910" cy="109" r="24" stroke="#132f42" stroke-width="2" fill="white"/>
+<text x="910" y="117" font-size="23" fill="#132f42" text-anchor="middle" font-weight="650">20</text>
+<text x="90" y="164" font-size="19" fill="#475e69" text-anchor="middle" font-weight="400">顶层出发</text>
+<text x="254" y="164" font-size="19" fill="#475e69" text-anchor="middle" font-weight="400">自然回落</text>
+<text x="418" y="164" font-size="19" fill="#215da2" text-anchor="middle" font-weight="400">C 有单</text>
+<text x="582" y="164" font-size="19" fill="#475e69" text-anchor="middle" font-weight="400">自然回落</text>
+<text x="746" y="164" font-size="19" fill="#a83c25" text-anchor="middle" font-weight="400">C 缺单</text>
+<text x="910" y="164" font-size="19" fill="#475e69" text-anchor="middle" font-weight="400">到达分岔</text>
+<path d="M38 191 H962" stroke="#cad7db" stroke-width="2"/>
+<text x="38" y="228" font-size="20" fill="#475e69" text-anchor="start" font-weight="400">以下从 20 继续，假定之后所有运输都有单。</text>
+<text x="38" y="294" font-size="21" fill="#006e5d" text-anchor="start" font-weight="600">冲淤后升 1 格</text>
+<text x="38" y="382" font-size="21" fill="#a83c25" text-anchor="start" font-weight="600">冲淤后升 2 格</text>
+<circle cx="246" cy="287" r="24" stroke="#006e5d" stroke-width="2" fill="white"/>
+<text x="246" y="295" font-size="23" fill="#006e5d" text-anchor="middle" font-weight="650">20</text>
+<path d="M278 287 H309" stroke="#006e5d" stroke-width="2"/>
+<path d="M303 282 l10 5 -10 5 Z" fill="#006e5d"/>
+<circle cx="342" cy="287" r="24" stroke="#006e5d" stroke-width="2" fill="white"/>
+<text x="342" y="295" font-size="23" fill="#006e5d" text-anchor="middle" font-weight="650">21</text>
+<path d="M374 287 H405" stroke="#006e5d" stroke-width="2"/>
+<path d="M399 282 l10 5 -10 5 Z" fill="#006e5d"/>
+<circle cx="438" cy="287" r="24" stroke="#006e5d" stroke-width="2" fill="white"/>
+<text x="438" y="295" font-size="23" fill="#006e5d" text-anchor="middle" font-weight="650">23</text>
+<path d="M470 287 H501" stroke="#006e5d" stroke-width="2"/>
+<path d="M495 282 l10 5 -10 5 Z" fill="#006e5d"/>
+<circle cx="534" cy="287" r="24" stroke="#006e5d" stroke-width="2" fill="white"/>
+<text x="534" y="295" font-size="23" fill="#006e5d" text-anchor="middle" font-weight="650">25</text>
+<text x="592" y="294" font-size="20" fill="#006e5d" text-anchor="start" font-weight="400">回到上层，再次遇到 C</text>
+<circle cx="246" cy="375" r="24" stroke="#a83c25" stroke-width="2" fill="white"/>
+<text x="246" y="383" font-size="23" fill="#a83c25" text-anchor="middle" font-weight="650">20</text>
+<path d="M278 375 H309" stroke="#a83c25" stroke-width="2"/>
+<path d="M303 370 l10 5 -10 5 Z" fill="#a83c25"/>
+<circle cx="342" cy="375" r="24" stroke="#a83c25" stroke-width="2" fill="white"/>
+<text x="342" y="383" font-size="23" fill="#a83c25" text-anchor="middle" font-weight="650">22</text>
+<path d="M374 375 H405" stroke="#a83c25" stroke-width="2"/>
+<path d="M399 370 l10 5 -10 5 Z" fill="#a83c25"/>
+<circle cx="438" cy="375" r="24" stroke="#a83c25" stroke-width="2" fill="white"/>
+<text x="438" y="383" font-size="23" fill="#a83c25" text-anchor="middle" font-weight="650">18</text>
+<path d="M470 375 H501" stroke="#a83c25" stroke-width="2"/>
+<path d="M495 370 l10 5 -10 5 Z" fill="#a83c25"/>
+<circle cx="534" cy="375" r="24" stroke="#a83c25" stroke-width="2" fill="white"/>
+<text x="534" y="383" font-size="23" fill="#a83c25" text-anchor="middle" font-weight="650">14</text>
+<path d="M566 375 H597" stroke="#a83c25" stroke-width="2"/>
+<path d="M591 370 l10 5 -10 5 Z" fill="#a83c25"/>
+<circle cx="630" cy="375" r="24" stroke="#a83c25" stroke-width="2" fill="white"/>
+<text x="630" y="383" font-size="23" fill="#a83c25" text-anchor="middle" font-weight="650">10</text>
+<path d="M662 375 H693" stroke="#a83c25" stroke-width="2"/>
+<path d="M687 370 l10 5 -10 5 Z" fill="#a83c25"/>
+<circle cx="726" cy="375" r="24" stroke="#a83c25" stroke-width="2" fill="white"/>
+<text x="726" y="383" font-size="23" fill="#a83c25" text-anchor="middle" font-weight="650">6</text>
+<path d="M758 375 H789" stroke="#a83c25" stroke-width="2"/>
+<path d="M783 370 l10 5 -10 5 Z" fill="#a83c25"/>
+<circle cx="822" cy="375" r="24" stroke="#a83c25" stroke-width="2" fill="white"/>
+<text x="822" y="383" font-size="23" fill="#a83c25" text-anchor="middle" font-weight="650">2</text>
+<path d="M854 375 H885" stroke="#a83c25" stroke-width="2"/>
+<path d="M879 370 l10 5 -10 5 Z" fill="#a83c25"/>
+<circle cx="918" cy="375" r="24" stroke="#a83c25" stroke-width="2" fill="white"/>
+<text x="918" y="383" font-size="23" fill="#a83c25" text-anchor="middle" font-weight="650">0</text>
+<text x="38" y="430" font-size="18" fill="#132f42" text-anchor="start" font-weight="400">22、18、14、10、6、2 都没有合用的运输，水还在时接替就已经结束。</text>
+</g>
+</svg>

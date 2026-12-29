@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="403" viewBox="0 0 1000 403" role="img">
+<title>相邻两级的合用范围错开，同一种偏好仍能跨越奇偶</title>
+<rect width="1000" height="403" fill="#f8faf9"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="38" y="47" font-size="26" fill="#132f42" text-anchor="start" font-weight="650">相邻两级的合用范围错开，同一种偏好仍能跨越奇偶</text>
+<text x="38" y="85" font-size="19" fill="#475e69" text-anchor="start" font-weight="400">横轴为订单偏好，圆周从 0 剪开。色带长度都是 4/9。</text>
+<text x="39" y="164" font-size="21" fill="#215da2" text-anchor="start" font-weight="600">水位 1    第 1 级</text>
+<rect x="232" y="142" width="700" height="30" fill="#e1e8ec"/>
+<rect x="561.983" y="142" width="311.111" height="30" fill="#215da2"/>
+<text x="39" y="218" font-size="21" fill="#006e5d" text-anchor="start" font-weight="600">水位 3    第 2 级</text>
+<rect x="232" y="196" width="700" height="30" fill="#e1e8ec"/>
+<rect x="891.966" y="196" width="40.034" height="30" fill="#006e5d"/>
+<rect x="232.000" y="196" width="271.077" height="30" fill="#006e5d"/>
+<text x="39" y="272" font-size="21" fill="#215da2" text-anchor="start" font-weight="600">水位 5    第 3 级</text>
+<rect x="232" y="250" width="700" height="30" fill="#e1e8ec"/>
+<rect x="521.949" y="250" width="311.111" height="30" fill="#215da2"/>
+<text x="39" y="326" font-size="21" fill="#006e5d" text-anchor="start" font-weight="600">水位 7    第 4 级</text>
+<rect x="232" y="304" width="700" height="30" fill="#e1e8ec"/>
+<rect x="851.933" y="304" width="80.067" height="30" fill="#006e5d"/>
+<rect x="232.000" y="304" width="231.044" height="30" fill="#006e5d"/>
+<text x="232" y="129" font-size="17" fill="#475e69" text-anchor="middle" font-weight="400">0</text>
+<text x="407" y="129" font-size="17" fill="#475e69" text-anchor="middle" font-weight="400">0.25</text>
+<text x="582" y="129" font-size="17" fill="#475e69" text-anchor="middle" font-weight="400">0.50</text>
+<text x="757" y="129" font-size="17" fill="#475e69" text-anchor="middle" font-weight="400">0.75</text>
+<text x="932" y="129" font-size="17" fill="#475e69" text-anchor="middle" font-weight="400">1</text>
+<text x="862" y="91" font-size="20" fill="#a83c25" text-anchor="middle" font-weight="600">偏好 0.90</text>
+<path d="M862 103 V342" stroke="white" stroke-width="5"/>
+<path d="M862 103 V342" stroke="#a83c25" stroke-width="3" stroke-dasharray="7 4"/>
+<text x="38" y="377" font-size="18" fill="#132f42" text-anchor="start" font-weight="400">例如偏好为 0.90 的订单在第 1、4 级都合用。每单只来一天，图中对比的是同一偏好的可选水位。</text>
+</g>
+</svg>
