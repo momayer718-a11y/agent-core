@@ -1,0 +1,16 @@
+arm,friction,top,final,bearing,count
+empty,0,none,none,none,1680
+empty,1,none,none,none,8400
+moving,0,all,all,all,668
+moving,0,middle,all,all,508
+moving,0,none,none,none,182
+moving,0,two,all,all,322
+moving,1,all,all,all,378
+moving,1,middle,all,all,774
+moving,1,none,none,none,4245
+moving,1,two,all,all,954
+moving,1,two,two,two,2049
+parallel,0,none,none,none,182
+parallel,0,two,two,none,1498
+parallel,1,none,none,none,4245
+parallel,1,two,two,none,4155
