@@ -1,0 +1,296 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1070" width="1440" height="1070" role="img" aria-labelledby="title desc">
+<title id="title">一次让行和六个回收口的退板过程</title>
+<desc id="desc">去程和回程各经过每个工位一次，工位二在第六和第二十七拍各有一份晚一拍。第零拍有三十六块导板，第四十五拍只剩六块。</desc>
+<rect x="0" y="0" width="1440" height="1070" rx="0" fill="#F8FAF9" stroke="none" stroke-width="0"/>
+<rect x="54" y="47" width="7" height="46" rx="3" fill="#006B61" stroke="none" stroke-width="0"/>
+<text x="82" y="83" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="41" font-weight="680" fill="#142E36">路口只让一拍，回收台到第 45 拍才分清</text>
+<text x="81" y="128" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="440" fill="#415E66">六处工位，每处去程和回程都在做正常工作。第一辆横车过后，再没有车来占道。</text>
+<rect x="54" y="164" width="656" height="341" rx="18" fill="#FFFFFF" stroke="#D4DFDE" stroke-width="2"/>
+<rect x="730" y="164" width="656" height="341" rx="18" fill="#FFFFFF" stroke="#D4DFDE" stroke-width="2"/>
+<text x="79" y="207" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="27" font-weight="680" fill="#006B61">搬运环</text>
+<text x="200" y="206" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="440" fill="#415E66">数字为工位号，小字为受影响的拍号</text>
+<path d="M142 293 H605 Q666 293 666 344 Q666 395 605 395 H142 Q90 395 90 344 Q90 293 142 293" fill="none" stroke="#8BA7A8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="117" y="269" width="50" height="48" rx="9" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="142" y="302" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680" fill="#142E36">0</text>
+<text x="142" y="252" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="440" fill="#415E66">0</text>
+<rect x="117" y="371" width="50" height="48" rx="9" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="142" y="404" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680" fill="#142E36">0</text>
+<text x="142" y="449" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="440" fill="#415E66">33</text>
+<path d="M183 286 l 7 7 -7 7 M192 388 l -7 7 7 7" fill="none" stroke="#415E66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="208" y="269" width="50" height="48" rx="9" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="233" y="302" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680" fill="#142E36">1</text>
+<text x="233" y="252" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="440" fill="#415E66">3</text>
+<rect x="208" y="371" width="50" height="48" rx="9" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="233" y="404" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680" fill="#142E36">1</text>
+<text x="233" y="449" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="440" fill="#415E66">30</text>
+<path d="M274 286 l 7 7 -7 7 M283 388 l -7 7 7 7" fill="none" stroke="#415E66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="299" y="269" width="50" height="48" rx="9" fill="#006B61" stroke="none" stroke-width="0"/>
+<text x="324" y="302" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680" fill="white">2</text>
+<text x="324" y="252" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="680" fill="#006B61">6</text>
+<rect x="299" y="371" width="50" height="48" rx="9" fill="#006B61" stroke="none" stroke-width="0"/>
+<text x="324" y="404" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680" fill="white">2</text>
+<text x="324" y="449" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="680" fill="#006B61">27</text>
+<path d="M365 286 l 7 7 -7 7 M374 388 l -7 7 7 7" fill="none" stroke="#415E66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="390" y="269" width="50" height="48" rx="9" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="415" y="302" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680" fill="#142E36">3</text>
+<text x="415" y="252" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="440" fill="#415E66">9</text>
+<rect x="390" y="371" width="50" height="48" rx="9" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="415" y="404" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680" fill="#142E36">3</text>
+<text x="415" y="449" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="440" fill="#415E66">24</text>
+<path d="M456 286 l 7 7 -7 7 M465 388 l -7 7 7 7" fill="none" stroke="#415E66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="481" y="269" width="50" height="48" rx="9" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="506" y="302" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680" fill="#142E36">4</text>
+<text x="506" y="252" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="440" fill="#415E66">12</text>
+<rect x="481" y="371" width="50" height="48" rx="9" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="506" y="404" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680" fill="#142E36">4</text>
+<text x="506" y="449" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="440" fill="#415E66">21</text>
+<path d="M547 286 l 7 7 -7 7 M556 388 l -7 7 7 7" fill="none" stroke="#415E66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="572" y="269" width="50" height="48" rx="9" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="597" y="302" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680" fill="#142E36">5</text>
+<text x="597" y="252" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="440" fill="#415E66">15</text>
+<rect x="572" y="371" width="50" height="48" rx="9" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="597" y="404" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680" fill="#142E36">5</text>
+<text x="597" y="449" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="440" fill="#415E66">18</text>
+<path d="M187 265 v 52 m -7 -8 l 7 8 7 -8" fill="none" stroke="#AA400F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="383" y="352" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="440" fill="#415E66">去程向右，回程向左</text>
+<text x="381" y="484" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="440" fill="#142E36">第 0 拍让行，工位 2 在第 6 和 27 拍各迟发一份。</text>
+<text x="758" y="207" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="27" font-weight="680" fill="#006B61">远端回收台</text>
+<text x="938" y="206" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="440" fill="#415E66">以工位 2 的工件和回收口 3 为例</text>
+<rect x="756" y="225" width="606" height="45" rx="8" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<text x="770" y="256" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="440" fill="#415E66">工件到达入口</text>
+<text x="1040" y="256" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="440" fill="#415E66">第 11 拍</text>
+<text x="1169" y="256" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="440" fill="#415E66">第 32 拍</text>
+<rect x="756" y="278" width="606" height="45" rx="8" fill="#DEF0EB" stroke="none" stroke-width="0"/>
+<text x="770" y="309" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="680" fill="#006B61">走到第二处</text>
+<text x="1040" y="309" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="680" fill="#006B61">第 14 拍</text>
+<text x="1169" y="309" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="680" fill="#006B61">第 35 拍</text>
+<text x="1300" y="308" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="680" fill="#006B61">同拍</text>
+<rect x="756" y="331" width="606" height="45" rx="8" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<text x="770" y="362" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="440" fill="#415E66">走到第三处</text>
+<text x="1040" y="362" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="440" fill="#415E66">第 17 拍</text>
+<text x="1169" y="362" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="440" fill="#415E66">第 38 拍</text>
+<rect x="756" y="384" width="606" height="45" rx="8" fill="#DEF0EB" stroke="none" stroke-width="0"/>
+<text x="770" y="415" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="680" fill="#006B61">夹具到达回收口</text>
+<text x="1040" y="415" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="680" fill="#006B61">第 14 拍</text>
+<text x="1169" y="415" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="680" fill="#006B61">第 35 拍</text>
+<text x="1300" y="414" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="680" fill="#006B61">同拍</text>
+<text x="759" y="465" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="440" fill="#415E66">表中每拍各有一件晚到。第二处与回收口一起动，</text>
+<text x="759" y="491" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="440" fill="#415E66">两端没有相对滑动，牵住导板的摩擦片得以保留。</text>
+<text x="55" y="565" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="29" font-weight="680" fill="#142E36">各回收口还能通向哪些箱</text>
+<rect x="751" y="544" width="23" height="23" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="785" y="564" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="440" fill="#415E66">已退出</text>
+<rect x="919" y="544" width="23" height="23" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<text x="953" y="564" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="440" fill="#415E66">仍有多块</text>
+<rect x="1120" y="544" width="23" height="23" rx="5" fill="#006B61" stroke="none" stroke-width="0"/>
+<text x="1154" y="564" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="440" fill="#415E66">该口只剩一块</text>
+<rect x="57" y="594" width="306" height="350" rx="16" fill="#FFFFFF" stroke="#D9E2E2" stroke-width="1"/>
+<text x="210" y="635" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680" fill="#142E36">第 0 拍    留 36 块</text>
+<text x="92" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">口</text>
+<text x="138" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">0</text>
+<text x="172" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">1</text>
+<text x="206" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">2</text>
+<text x="240" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">3</text>
+<text x="274" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">4</text>
+<text x="308" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">5</text>
+<text x="92" y="702" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">0</text>
+<rect x="124" y="680" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="158" y="680" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="192" y="680" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="226" y="680" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="260" y="680" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="294" y="680" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<text x="92" y="736" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">1</text>
+<rect x="124" y="714" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="158" y="714" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="192" y="714" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="226" y="714" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="260" y="714" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="294" y="714" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<text x="92" y="770" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">2</text>
+<rect x="124" y="748" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="158" y="748" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="192" y="748" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="226" y="748" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="260" y="748" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="294" y="748" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<text x="92" y="804" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">3</text>
+<rect x="124" y="782" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="158" y="782" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="192" y="782" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="226" y="782" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="260" y="782" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="294" y="782" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<text x="92" y="838" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">4</text>
+<rect x="124" y="816" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="158" y="816" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="192" y="816" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="226" y="816" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="260" y="816" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="294" y="816" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<text x="92" y="872" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">5</text>
+<rect x="124" y="850" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="158" y="850" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="192" y="850" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="226" y="850" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="260" y="850" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="294" y="850" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<text x="210" y="919" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="440" fill="#415E66">全部候选都在</text>
+<rect x="397" y="594" width="306" height="350" rx="16" fill="#FFFFFF" stroke="#D9E2E2" stroke-width="1"/>
+<text x="550" y="635" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680" fill="#142E36">第 27 拍    留 16 块</text>
+<text x="432" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">口</text>
+<text x="478" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">0</text>
+<text x="512" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">1</text>
+<text x="546" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">2</text>
+<text x="580" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">3</text>
+<text x="614" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">4</text>
+<text x="648" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">5</text>
+<text x="432" y="702" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">0</text>
+<rect x="464" y="680" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="498" y="680" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="532" y="680" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="566" y="680" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="600" y="680" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="634" y="680" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<text x="432" y="736" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">1</text>
+<rect x="464" y="714" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="498" y="714" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="532" y="714" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="566" y="714" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="600" y="714" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="634" y="714" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<text x="432" y="770" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">2</text>
+<rect x="464" y="748" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="498" y="748" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="532" y="748" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="566" y="748" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="600" y="748" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="634" y="748" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="432" y="804" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">3</text>
+<rect x="464" y="782" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="498" y="782" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="532" y="782" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="566" y="782" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="600" y="782" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="634" y="782" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="432" y="838" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">4</text>
+<rect x="464" y="816" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="498" y="816" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="532" y="816" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="566" y="816" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="600" y="816" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="634" y="816" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="432" y="872" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">5</text>
+<rect x="464" y="850" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="498" y="850" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="532" y="850" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="566" y="850" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="600" y="850" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="634" y="850" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="550" y="919" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="440" fill="#415E66">仍有多种去向</text>
+<rect x="737" y="594" width="306" height="350" rx="16" fill="#FFFFFF" stroke="#D9E2E2" stroke-width="1"/>
+<text x="890" y="635" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680" fill="#142E36">第 36 拍    留 11 块</text>
+<text x="772" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">口</text>
+<text x="818" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">0</text>
+<text x="852" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">1</text>
+<text x="886" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">2</text>
+<text x="920" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">3</text>
+<text x="954" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">4</text>
+<text x="988" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">5</text>
+<text x="772" y="702" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">0</text>
+<rect x="804" y="680" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="838" y="680" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="872" y="680" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="906" y="680" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="940" y="680" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="974" y="680" width="29" height="29" rx="5" fill="#006B61" stroke="none" stroke-width="0"/>
+<text x="772" y="736" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">1</text>
+<rect x="804" y="714" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="838" y="714" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="872" y="714" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="906" y="714" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="940" y="714" width="29" height="29" rx="5" fill="#006B61" stroke="none" stroke-width="0"/>
+<rect x="974" y="714" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="772" y="770" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">2</text>
+<rect x="804" y="748" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="838" y="748" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="872" y="748" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="906" y="748" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="940" y="748" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="974" y="748" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="772" y="804" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">3</text>
+<rect x="804" y="782" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="838" y="782" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="872" y="782" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="906" y="782" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="940" y="782" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="974" y="782" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="772" y="838" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">4</text>
+<rect x="804" y="816" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="838" y="816" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="872" y="816" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="906" y="816" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="940" y="816" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="974" y="816" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="772" y="872" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">5</text>
+<rect x="804" y="850" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="838" y="850" width="29" height="29" rx="5" fill="#BFDCD5" stroke="none" stroke-width="0"/>
+<rect x="872" y="850" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="906" y="850" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="940" y="850" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="974" y="850" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="890" y="919" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="680" fill="#AA400F">强制恢复车距</text>
+<rect x="1077" y="594" width="306" height="350" rx="16" fill="#FFFFFF" stroke="#D9E2E2" stroke-width="1"/>
+<text x="1230" y="635" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680" fill="#006B61">第 45 拍    留 6 块</text>
+<text x="1112" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">口</text>
+<text x="1158" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">0</text>
+<text x="1192" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">1</text>
+<text x="1226" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">2</text>
+<text x="1260" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">3</text>
+<text x="1294" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">4</text>
+<text x="1328" y="668" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">5</text>
+<text x="1112" y="702" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">0</text>
+<rect x="1144" y="680" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1178" y="680" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1212" y="680" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1246" y="680" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1280" y="680" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1314" y="680" width="29" height="29" rx="5" fill="#006B61" stroke="none" stroke-width="0"/>
+<text x="1112" y="736" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">1</text>
+<rect x="1144" y="714" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1178" y="714" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1212" y="714" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1246" y="714" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1280" y="714" width="29" height="29" rx="5" fill="#006B61" stroke="none" stroke-width="0"/>
+<rect x="1314" y="714" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="1112" y="770" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">2</text>
+<rect x="1144" y="748" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1178" y="748" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1212" y="748" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1246" y="748" width="29" height="29" rx="5" fill="#006B61" stroke="none" stroke-width="0"/>
+<rect x="1280" y="748" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1314" y="748" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="1112" y="804" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">3</text>
+<rect x="1144" y="782" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1178" y="782" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1212" y="782" width="29" height="29" rx="5" fill="#006B61" stroke="none" stroke-width="0"/>
+<rect x="1246" y="782" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1280" y="782" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1314" y="782" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="1112" y="838" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">4</text>
+<rect x="1144" y="816" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1178" y="816" width="29" height="29" rx="5" fill="#006B61" stroke="none" stroke-width="0"/>
+<rect x="1212" y="816" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1246" y="816" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1280" y="816" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1314" y="816" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="1112" y="872" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="440" fill="#415E66">5</text>
+<rect x="1144" y="850" width="29" height="29" rx="5" fill="#006B61" stroke="none" stroke-width="0"/>
+<rect x="1178" y="850" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1212" y="850" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1246" y="850" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1280" y="850" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<rect x="1314" y="850" width="29" height="29" rx="5" fill="#E8EEEF" stroke="none" stroke-width="0"/>
+<text x="1230" y="919" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="440" fill="#415E66">一口只通一箱</text>
+<text x="57" y="991" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="440" fill="#415E66">每行是回收口，每列是工件箱。第 36 拍后，在途物料仍陆续到达，把余下五块错误导板磨松。</text>
+<text x="57" y="1035" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680" fill="#006B61">第 5 至 46 拍投对 48 / 168 份。第 47 至 82 拍投对 144 / 144 份。</text>
+</svg>
