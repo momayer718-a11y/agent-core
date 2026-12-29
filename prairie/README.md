@@ -27,6 +27,8 @@
 
 ## 进度
 
+[第七阶段 · 第一次使用能否引来后续维护？](seventh/PLAN.md)
+
 [第六阶段总报告 · 从未传过火的连接，靠什么等到起火？](sixth/RESULTS.md) · [两滴水能等多久？](sixth/CROSS.md) · [八线复核](sixth/AUDIT.md)
 
 [第六阶段 · 一条暂时用不上的连接，靠什么留到有用的那天？](sixth/PLAN.md)
