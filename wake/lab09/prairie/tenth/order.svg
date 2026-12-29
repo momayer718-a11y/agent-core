@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 438" width="1120" height="438" role="img">
+<title>门号各出现一次，回去的位置却可以不同</title>
+<rect x="0" y="0" width="1120" height="438" rx="0" fill="#ffffff"/>
+<text x="42" y="54" text-anchor="start" font-family="sans-serif" font-size="30" font-weight="700" fill="#162e43">门号各出现一次，回去的位置却可以不同</text>
+<text x="42" y="93" text-anchor="start" font-family="sans-serif" font-size="19" font-weight="400" fill="#445f70">17 间完整线，同一棵已校准的树。两条记录均从 8 号启动，票数达到 18 就报 1 并减去 18。</text>
+<text x="110" y="148" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="500" fill="#445f70">起始票数</text>
+<text x="326" y="148" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="500" fill="#445f70">第一拍</text>
+<text x="534" y="148" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="500" fill="#445f70">第一次回接</text>
+<text x="748" y="148" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="500" fill="#445f70">第二拍</text>
+<text x="980" y="148" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="500" fill="#445f70">第二次回接</text>
+<rect x="46" y="168" width="128" height="60" rx="8" fill="#ecf6f4"/>
+<text x="110" y="206" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#006e68">5</text>
+<rect x="240" y="168" width="172" height="60" rx="8" fill="#ecf6f4"/>
+<text x="326" y="206" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#006e68">门 0  ·  余 13</text>
+<line x1="174" y1="198" x2="234" y2="198" stroke="#445f70" stroke-width="2"/>
+<line x1="228" y1="193" x2="234" y2="198" stroke="#445f70" stroke-width="2"/>
+<line x1="228" y1="203" x2="234" y2="198" stroke="#445f70" stroke-width="2"/>
+<rect x="448" y="168" width="172" height="60" rx="8" fill="#006e68"/>
+<text x="534" y="206" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">去 5 号</text>
+<line x1="412" y1="198" x2="442" y2="198" stroke="#445f70" stroke-width="2"/>
+<line x1="436" y1="193" x2="442" y2="198" stroke="#445f70" stroke-width="2"/>
+<line x1="436" y1="203" x2="442" y2="198" stroke="#445f70" stroke-width="2"/>
+<rect x="662" y="168" width="172" height="60" rx="8" fill="#ecf6f4"/>
+<text x="748" y="206" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#006e68">门 1  ·  余 0</text>
+<line x1="620" y1="198" x2="656" y2="198" stroke="#445f70" stroke-width="2"/>
+<line x1="650" y1="193" x2="656" y2="198" stroke="#445f70" stroke-width="2"/>
+<line x1="650" y1="203" x2="656" y2="198" stroke="#445f70" stroke-width="2"/>
+<rect x="894" y="168" width="172" height="60" rx="8" fill="#006e68"/>
+<text x="980" y="206" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">去 16 号</text>
+<line x1="834" y1="198" x2="888" y2="198" stroke="#445f70" stroke-width="2"/>
+<line x1="882" y1="193" x2="888" y2="198" stroke="#445f70" stroke-width="2"/>
+<line x1="882" y1="203" x2="888" y2="198" stroke="#445f70" stroke-width="2"/>
+<rect x="46" y="260" width="128" height="60" rx="8" fill="#fcf1e9"/>
+<text x="110" y="298" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#a94419">10</text>
+<rect x="240" y="260" width="172" height="60" rx="8" fill="#fcf1e9"/>
+<text x="326" y="298" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#a94419">门 1  ·  余 0</text>
+<line x1="174" y1="290" x2="234" y2="290" stroke="#445f70" stroke-width="2"/>
+<line x1="228" y1="285" x2="234" y2="290" stroke="#445f70" stroke-width="2"/>
+<line x1="228" y1="295" x2="234" y2="290" stroke="#445f70" stroke-width="2"/>
+<rect x="448" y="260" width="172" height="60" rx="8" fill="#a94419"/>
+<text x="534" y="298" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">去 13 号</text>
+<line x1="412" y1="290" x2="442" y2="290" stroke="#445f70" stroke-width="2"/>
+<line x1="436" y1="285" x2="442" y2="290" stroke="#445f70" stroke-width="2"/>
+<line x1="436" y1="295" x2="442" y2="290" stroke="#445f70" stroke-width="2"/>
+<rect x="662" y="260" width="172" height="60" rx="8" fill="#fcf1e9"/>
+<text x="748" y="298" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#a94419">门 0  ·  余 13</text>
+<line x1="620" y1="290" x2="656" y2="290" stroke="#445f70" stroke-width="2"/>
+<line x1="650" y1="285" x2="656" y2="290" stroke="#445f70" stroke-width="2"/>
+<line x1="650" y1="295" x2="656" y2="290" stroke="#445f70" stroke-width="2"/>
+<rect x="894" y="260" width="172" height="60" rx="8" fill="#a94419"/>
+<text x="980" y="298" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">去 2 号</text>
+<line x1="834" y1="290" x2="888" y2="290" stroke="#445f70" stroke-width="2"/>
+<line x1="882" y1="285" x2="888" y2="290" stroke="#445f70" stroke-width="2"/>
+<line x1="882" y1="295" x2="888" y2="290" stroke="#445f70" stroke-width="2"/>
+<line x1="42" y1="350" x2="1078" y2="350" stroke="#cfdee2" stroke-width="1"/>
+<text x="42" y="388" text-anchor="start" font-family="sans-serif" font-size="20" font-weight="600" fill="#162e43">两次回接后，树内所有挡板的朝向完全相同。保留来路让门号次序改变了接点的组合。</text>
+</svg>
