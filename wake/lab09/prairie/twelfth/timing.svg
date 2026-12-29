@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="842" viewBox="0 0 1240 842">
+<title>起点合并后仍可能逆走</title><desc>独立时钟的六十五点环，列出输入与初态均随机的全部十六条，横轴为对数拍数。</desc>
+<rect width="1240" height="842" fill="#fafbf9"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="48.00" y="54.00" fill="#132d3b" font-size="34" font-weight="700" text-anchor="start">只剩一处能走，方向仍可能改变</text>
+<text x="48.00" y="93.00" fill="#466372" font-size="20" font-weight="400" text-anchor="start">双层规则  ·  65 点环  ·  输入与控制都随机的全部 16 条  ·  横轴每格十倍</text>
+<circle cx="57.00" cy="132.00" r="6" fill="#236691" stroke="none" stroke-width="1"/>
+<text x="74.00" y="139.00" fill="#236691" font-size="18" font-weight="600" text-anchor="start">H 首次唯一</text>
+<line x1="256.00" y1="123.00" x2="256.00" y2="141.00" stroke="#132d3b" stroke-width="3" stroke-linecap="round"/>
+<text x="271.00" y="139.00" fill="#132d3b" font-size="18" font-weight="600" text-anchor="start">M 首次唯一</text>
+<circle cx="450.00" cy="132.00" r="8" fill="none" stroke="#ba451f" stroke-width="3"/>
+<text x="469.00" y="139.00" fill="#ba451f" font-size="18" font-weight="600" text-anchor="start">单 H 后最后一次逆步</text>
+<rect x="730.00" y="126.00" width="12" height="12" fill="#077368"/>
+<text x="753.00" y="139.00" fill="#077368" font-size="18" font-weight="600" text-anchor="start">首次有完整重置作证的决定</text>
+<text x="50.00" y="189.00" fill="#466372" font-size="17" font-weight="600" text-anchor="start">编号</text>
+<text x="998.00" y="189.00" fill="#236691" font-size="17" font-weight="600" text-anchor="end">单 H 拍数</text>
+<text x="1190.00" y="189.00" fill="#077368" font-size="17" font-weight="600" text-anchor="end">真决定拍数</text>
+<rect x="40.00" y="207.00" width="1160" height="32" fill="#eff3f2"/>
+<rect x="40.00" y="273.00" width="1160" height="32" fill="#eff3f2"/>
+<rect x="40.00" y="339.00" width="1160" height="32" fill="#eff3f2"/>
+<rect x="40.00" y="405.00" width="1160" height="32" fill="#eff3f2"/>
+<rect x="40.00" y="471.00" width="1160" height="32" fill="#eff3f2"/>
+<rect x="40.00" y="537.00" width="1160" height="32" fill="#eff3f2"/>
+<rect x="40.00" y="603.00" width="1160" height="32" fill="#eff3f2"/>
+<rect x="40.00" y="669.00" width="1160" height="32" fill="#eff3f2"/>
+<text x="134.00" y="189.00" fill="#466372" font-size="17" font-weight="400" text-anchor="middle">100</text>
+<line x1="134.00" y1="202.00" x2="134.00" y2="737.00" stroke="#c6d4d8" stroke-width="1" stroke-linecap="round"/>
+<text x="276.00" y="189.00" fill="#466372" font-size="17" font-weight="400" text-anchor="middle">1 千</text>
+<line x1="276.00" y1="202.00" x2="276.00" y2="737.00" stroke="#c6d4d8" stroke-width="1" stroke-linecap="round"/>
+<text x="418.00" y="189.00" fill="#466372" font-size="17" font-weight="400" text-anchor="middle">1 万</text>
+<line x1="418.00" y1="202.00" x2="418.00" y2="737.00" stroke="#c6d4d8" stroke-width="1" stroke-linecap="round"/>
+<text x="560.00" y="189.00" fill="#466372" font-size="17" font-weight="400" text-anchor="middle">10 万</text>
+<line x1="560.00" y1="202.00" x2="560.00" y2="737.00" stroke="#c6d4d8" stroke-width="1" stroke-linecap="round"/>
+<text x="702.00" y="189.00" fill="#466372" font-size="17" font-weight="400" text-anchor="middle">100 万</text>
+<line x1="702.00" y1="202.00" x2="702.00" y2="737.00" stroke="#c6d4d8" stroke-width="1" stroke-linecap="round"/>
+<text x="844.00" y="189.00" fill="#466372" font-size="17" font-weight="400" text-anchor="middle">1000 万</text>
+<line x1="844.00" y1="202.00" x2="844.00" y2="737.00" stroke="#c6d4d8" stroke-width="1" stroke-linecap="round"/>
+<text x="68.00" y="229.00" fill="#132d3b" font-size="18" font-weight="500" text-anchor="middle">0</text>
+<line x1="315.58" y1="223.00" x2="640.90" y2="223.00" stroke="#91aab5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="315.58" cy="223.00" r="5.5" fill="#236691" stroke="none" stroke-width="1"/>
+<line x1="586.76" y1="214.00" x2="586.76" y2="232.00" stroke="#132d3b" stroke-width="3" stroke-linecap="round"/>
+<rect x="635.40" y="217.50" width="11" height="11" fill="#077368"/>
+<circle cx="502.68" cy="223.00" r="9" fill="none" stroke="#ba451f" stroke-width="2.8"/>
+<text x="998.00" y="229.00" fill="#236691" font-size="18" font-weight="500" text-anchor="end">1,900</text>
+<text x="1190.00" y="229.00" fill="#077368" font-size="18" font-weight="500" text-anchor="end">371,321</text>
+<text x="68.00" y="262.00" fill="#132d3b" font-size="18" font-weight="500" text-anchor="middle">1</text>
+<line x1="310.16" y1="256.00" x2="715.57" y2="256.00" stroke="#91aab5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="310.16" cy="256.00" r="5.5" fill="#236691" stroke="none" stroke-width="1"/>
+<line x1="701.43" y1="247.00" x2="701.43" y2="265.00" stroke="#132d3b" stroke-width="3" stroke-linecap="round"/>
+<rect x="710.07" y="250.50" width="11" height="11" fill="#077368"/>
+<circle cx="715.57" cy="256.00" r="9" fill="none" stroke="#ba451f" stroke-width="2.8"/>
+<text x="998.00" y="262.00" fill="#236691" font-size="18" font-weight="500" text-anchor="end">1,740</text>
+<text x="1190.00" y="262.00" fill="#077368" font-size="18" font-weight="500" text-anchor="end">1,246,090</text>
+<text x="68.00" y="295.00" fill="#132d3b" font-size="18" font-weight="500" text-anchor="middle">2</text>
+<line x1="256.34" y1="289.00" x2="710.71" y2="289.00" stroke="#91aab5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="256.34" cy="289.00" r="5.5" fill="#236691" stroke="none" stroke-width="1"/>
+<line x1="695.05" y1="280.00" x2="695.05" y2="298.00" stroke="#132d3b" stroke-width="3" stroke-linecap="round"/>
+<rect x="705.21" y="283.50" width="11" height="11" fill="#077368"/>
+<circle cx="702.81" cy="289.00" r="9" fill="none" stroke="#ba451f" stroke-width="2.8"/>
+<text x="998.00" y="295.00" fill="#236691" font-size="18" font-weight="500" text-anchor="end">727</text>
+<text x="1190.00" y="295.00" fill="#077368" font-size="18" font-weight="500" text-anchor="end">1,151,744</text>
+<text x="68.00" y="328.00" fill="#132d3b" font-size="18" font-weight="500" text-anchor="middle">3</text>
+<line x1="368.01" y1="322.00" x2="662.92" y2="322.00" stroke="#91aab5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="368.01" cy="322.00" r="5.5" fill="#236691" stroke="none" stroke-width="1"/>
+<line x1="647.94" y1="313.00" x2="647.94" y2="331.00" stroke="#132d3b" stroke-width="3" stroke-linecap="round"/>
+<rect x="657.42" y="316.50" width="11" height="11" fill="#077368"/>
+<circle cx="636.33" cy="322.00" r="9" fill="none" stroke="#ba451f" stroke-width="2.8"/>
+<text x="998.00" y="328.00" fill="#236691" font-size="18" font-weight="500" text-anchor="end">4,446</text>
+<text x="1190.00" y="328.00" fill="#077368" font-size="18" font-weight="500" text-anchor="end">530,635</text>
+<text x="68.00" y="361.00" fill="#132d3b" font-size="18" font-weight="500" text-anchor="middle">4</text>
+<line x1="257.93" y1="355.00" x2="706.29" y2="355.00" stroke="#91aab5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="257.93" cy="355.00" r="5.5" fill="#236691" stroke="none" stroke-width="1"/>
+<line x1="686.15" y1="346.00" x2="686.15" y2="364.00" stroke="#132d3b" stroke-width="3" stroke-linecap="round"/>
+<rect x="700.79" y="349.50" width="11" height="11" fill="#077368"/>
+<circle cx="679.14" cy="355.00" r="9" fill="none" stroke="#ba451f" stroke-width="2.8"/>
+<text x="998.00" y="361.00" fill="#236691" font-size="18" font-weight="500" text-anchor="end">746</text>
+<text x="1190.00" y="361.00" fill="#077368" font-size="18" font-weight="500" text-anchor="end">1,072,033</text>
+<text x="68.00" y="394.00" fill="#132d3b" font-size="18" font-weight="500" text-anchor="middle">5</text>
+<line x1="312.35" y1="388.00" x2="717.02" y2="388.00" stroke="#91aab5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="312.35" cy="388.00" r="5.5" fill="#236691" stroke="none" stroke-width="1"/>
+<line x1="710.46" y1="379.00" x2="710.46" y2="397.00" stroke="#132d3b" stroke-width="3" stroke-linecap="round"/>
+<rect x="711.52" y="382.50" width="11" height="11" fill="#077368"/>
+<circle cx="657.64" cy="388.00" r="9" fill="none" stroke="#ba451f" stroke-width="2.8"/>
+<text x="998.00" y="394.00" fill="#236691" font-size="18" font-weight="500" text-anchor="end">1,803</text>
+<text x="1190.00" y="394.00" fill="#077368" font-size="18" font-weight="500" text-anchor="end">1,275,867</text>
+<text x="68.00" y="427.00" fill="#132d3b" font-size="18" font-weight="500" text-anchor="middle">6</text>
+<line x1="228.78" y1="421.00" x2="689.83" y2="421.00" stroke="#91aab5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="228.78" cy="421.00" r="5.5" fill="#236691" stroke="none" stroke-width="1"/>
+<line x1="679.32" y1="412.00" x2="679.32" y2="430.00" stroke="#132d3b" stroke-width="3" stroke-linecap="round"/>
+<rect x="684.33" y="415.50" width="11" height="11" fill="#077368"/>
+<circle cx="667.19" cy="421.00" r="9" fill="none" stroke="#ba451f" stroke-width="2.8"/>
+<text x="998.00" y="427.00" fill="#236691" font-size="18" font-weight="500" text-anchor="end">465</text>
+<text x="1190.00" y="427.00" fill="#077368" font-size="18" font-weight="500" text-anchor="end">820,943</text>
+<text x="68.00" y="460.00" fill="#132d3b" font-size="18" font-weight="500" text-anchor="middle">7</text>
+<line x1="306.55" y1="454.00" x2="613.07" y2="454.00" stroke="#91aab5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="306.55" cy="454.00" r="5.5" fill="#236691" stroke="none" stroke-width="1"/>
+<line x1="569.88" y1="445.00" x2="569.88" y2="463.00" stroke="#132d3b" stroke-width="3" stroke-linecap="round"/>
+<rect x="607.57" y="448.50" width="11" height="11" fill="#077368"/>
+<circle cx="409.59" cy="454.00" r="9" fill="none" stroke="#ba451f" stroke-width="2.8"/>
+<text x="998.00" y="460.00" fill="#236691" font-size="18" font-weight="500" text-anchor="end">1,641</text>
+<text x="1190.00" y="460.00" fill="#077368" font-size="18" font-weight="500" text-anchor="end">236,457</text>
+<text x="68.00" y="493.00" fill="#132d3b" font-size="18" font-weight="500" text-anchor="middle">8</text>
+<line x1="257.60" y1="487.00" x2="651.44" y2="487.00" stroke="#91aab5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="257.60" cy="487.00" r="5.5" fill="#236691" stroke="none" stroke-width="1"/>
+<line x1="591.08" y1="478.00" x2="591.08" y2="496.00" stroke="#132d3b" stroke-width="3" stroke-linecap="round"/>
+<rect x="645.94" y="481.50" width="11" height="11" fill="#077368"/>
+<circle cx="651.44" cy="487.00" r="9" fill="none" stroke="#ba451f" stroke-width="2.8"/>
+<text x="998.00" y="493.00" fill="#236691" font-size="18" font-weight="500" text-anchor="end">742</text>
+<text x="1190.00" y="493.00" fill="#077368" font-size="18" font-weight="500" text-anchor="end">440,466</text>
+<text x="68.00" y="526.00" fill="#132d3b" font-size="18" font-weight="500" text-anchor="middle">9</text>
+<line x1="243.15" y1="520.00" x2="722.31" y2="520.00" stroke="#91aab5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="243.15" cy="520.00" r="5.5" fill="#236691" stroke="none" stroke-width="1"/>
+<line x1="710.16" y1="511.00" x2="710.16" y2="529.00" stroke="#132d3b" stroke-width="3" stroke-linecap="round"/>
+<rect x="716.81" y="514.50" width="11" height="11" fill="#077368"/>
+<circle cx="709.22" cy="520.00" r="9" fill="none" stroke="#ba451f" stroke-width="2.8"/>
+<text x="998.00" y="526.00" fill="#236691" font-size="18" font-weight="500" text-anchor="end">587</text>
+<text x="1190.00" y="526.00" fill="#077368" font-size="18" font-weight="500" text-anchor="end">1,390,088</text>
+<text x="68.00" y="559.00" fill="#132d3b" font-size="18" font-weight="500" text-anchor="middle">10</text>
+<line x1="229.70" y1="553.00" x2="768.05" y2="553.00" stroke="#91aab5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="229.70" cy="553.00" r="5.5" fill="#236691" stroke="none" stroke-width="1"/>
+<line x1="765.26" y1="544.00" x2="765.26" y2="562.00" stroke="#132d3b" stroke-width="3" stroke-linecap="round"/>
+<rect x="762.55" y="547.50" width="11" height="11" fill="#077368"/>
+<circle cx="760.86" cy="553.00" r="9" fill="none" stroke="#ba451f" stroke-width="2.8"/>
+<text x="998.00" y="559.00" fill="#236691" font-size="18" font-weight="500" text-anchor="end">472</text>
+<text x="1190.00" y="559.00" fill="#077368" font-size="18" font-weight="500" text-anchor="end">2,918,145</text>
+<text x="68.00" y="592.00" fill="#132d3b" font-size="18" font-weight="500" text-anchor="middle">11</text>
+<line x1="335.28" y1="586.00" x2="637.43" y2="586.00" stroke="#91aab5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="335.28" cy="586.00" r="5.5" fill="#236691" stroke="none" stroke-width="1"/>
+<line x1="569.15" y1="577.00" x2="569.15" y2="595.00" stroke="#132d3b" stroke-width="3" stroke-linecap="round"/>
+<rect x="631.93" y="580.50" width="11" height="11" fill="#077368"/>
+<circle cx="610.46" cy="586.00" r="9" fill="none" stroke="#ba451f" stroke-width="2.8"/>
+<text x="998.00" y="592.00" fill="#236691" font-size="18" font-weight="500" text-anchor="end">2,615</text>
+<text x="1190.00" y="592.00" fill="#077368" font-size="18" font-weight="500" text-anchor="end">350,995</text>
+<text x="68.00" y="625.00" fill="#132d3b" font-size="18" font-weight="500" text-anchor="middle">12</text>
+<line x1="341.79" y1="619.00" x2="633.96" y2="619.00" stroke="#91aab5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="341.79" cy="619.00" r="5.5" fill="#236691" stroke="none" stroke-width="1"/>
+<line x1="598.30" y1="610.00" x2="598.30" y2="628.00" stroke="#132d3b" stroke-width="3" stroke-linecap="round"/>
+<rect x="628.46" y="613.50" width="11" height="11" fill="#077368"/>
+<circle cx="453.45" cy="619.00" r="9" fill="none" stroke="#ba451f" stroke-width="2.8"/>
+<text x="998.00" y="625.00" fill="#236691" font-size="18" font-weight="500" text-anchor="end">2,906</text>
+<text x="1190.00" y="625.00" fill="#077368" font-size="18" font-weight="500" text-anchor="end">331,750</text>
+<text x="68.00" y="658.00" fill="#132d3b" font-size="18" font-weight="500" text-anchor="middle">13</text>
+<line x1="222.50" y1="652.00" x2="675.52" y2="652.00" stroke="#91aab5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="222.50" cy="652.00" r="5.5" fill="#236691" stroke="none" stroke-width="1"/>
+<line x1="640.75" y1="643.00" x2="640.75" y2="661.00" stroke="#132d3b" stroke-width="3" stroke-linecap="round"/>
+<rect x="670.02" y="646.50" width="11" height="11" fill="#077368"/>
+<circle cx="626.87" cy="652.00" r="9" fill="none" stroke="#ba451f" stroke-width="2.8"/>
+<text x="998.00" y="658.00" fill="#236691" font-size="18" font-weight="500" text-anchor="end">420</text>
+<text x="1190.00" y="658.00" fill="#077368" font-size="18" font-weight="500" text-anchor="end">650,914</text>
+<text x="68.00" y="691.00" fill="#132d3b" font-size="18" font-weight="500" text-anchor="middle">14</text>
+<line x1="285.79" y1="685.00" x2="732.67" y2="685.00" stroke="#91aab5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="285.79" cy="685.00" r="5.5" fill="#236691" stroke="none" stroke-width="1"/>
+<line x1="715.25" y1="676.00" x2="715.25" y2="694.00" stroke="#132d3b" stroke-width="3" stroke-linecap="round"/>
+<rect x="727.17" y="679.50" width="11" height="11" fill="#077368"/>
+<circle cx="713.92" cy="685.00" r="9" fill="none" stroke="#ba451f" stroke-width="2.8"/>
+<text x="998.00" y="691.00" fill="#236691" font-size="18" font-weight="500" text-anchor="end">1,172</text>
+<text x="1190.00" y="691.00" fill="#077368" font-size="18" font-weight="500" text-anchor="end">1,644,205</text>
+<text x="68.00" y="724.00" fill="#132d3b" font-size="18" font-weight="500" text-anchor="middle">15</text>
+<line x1="223.38" y1="718.00" x2="691.61" y2="718.00" stroke="#91aab5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="223.38" cy="718.00" r="5.5" fill="#236691" stroke="none" stroke-width="1"/>
+<line x1="672.20" y1="709.00" x2="672.20" y2="727.00" stroke="#132d3b" stroke-width="3" stroke-linecap="round"/>
+<rect x="686.11" y="712.50" width="11" height="11" fill="#077368"/>
+<text x="998.00" y="724.00" fill="#236691" font-size="18" font-weight="500" text-anchor="end">426</text>
+<text x="1190.00" y="724.00" fill="#077368" font-size="18" font-weight="500" text-anchor="end">844,948</text>
+<text x="48.00" y="780.00" fill="#466372" font-size="19" font-weight="400" text-anchor="start">第 1、8 号的最后一次逆步恰逢决定。第 15 号在 H 唯一后没有逆步。</text>
+<text x="48.00" y="814.00" fill="#466372" font-size="19" font-weight="400" text-anchor="start">真决定是可核验的时点，方向有时更早就已稳定。</text>
+</g>
+</svg>

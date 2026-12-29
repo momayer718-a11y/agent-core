@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="840" viewBox="0 0 1240 840">
+<title>一个可写点，两种分段</title><desc>十五点同一输入。改点二的预期位，按同样顺序点七次，一段停在边三，七段返回边二。</desc>
+<rect width="1240" height="840" fill="#fafbf9"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="48.00" y="56.00" fill="#132d3b" font-size="35" font-weight="700" text-anchor="start">一个可写点，两种分段</text>
+<text x="48.00" y="94.00" fill="#466372" font-size="21" font-weight="400" text-anchor="start">数字是输入。两环都从顶部出发，按顺时针方向先经过点 0。</text>
+<line x1="804.00" y1="39.00" x2="804.00" y2="62.00" stroke="#077368" stroke-width="6" stroke-linecap="round"/>
+<text x="820.00" y="58.00" fill="#077368" font-size="19" font-weight="600" text-anchor="start">分界</text>
+<circle cx="928.00" cy="51.00" r="8" fill="#236691" stroke="none" stroke-width="1"/>
+<text x="945.00" y="58.00" fill="#236691" font-size="19" font-weight="600" text-anchor="start">起始接缝</text>
+<circle cx="1085.00" cy="51.00" r="11" fill="none" stroke="#ba451f" stroke-width="3"/>
+<text x="1104.00" y="58.00" fill="#ba451f" font-size="19" font-weight="600" text-anchor="start">改点 2</text>
+<line x1="620.00" y1="142.00" x2="620.00" y2="519.00" stroke="#c6d4d8" stroke-width="1" stroke-linecap="round"/>
+<circle cx="312.00" cy="330.00" r="153" fill="none" stroke="#c6d4d8" stroke-width="4"/>
+<circle cx="343.81" cy="180.34" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="343.81" y="187.34" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">0</text>
+<circle cx="401.93" cy="206.22" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="401.93" y="213.22" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">1</text>
+<circle cx="444.50" cy="253.50" r="26" fill="#fafbf9" stroke="#ba451f" stroke-width="4"/>
+<text x="476.50" y="259.50" fill="#ba451f" font-size="19" font-weight="600" text-anchor="start">点 2</text>
+<circle cx="444.50" cy="253.50" r="19" fill="#f8e2d5" stroke="none" stroke-width="1"/>
+<text x="444.50" y="260.50" fill="#ba451f" font-size="21" font-weight="600" text-anchor="middle">1</text>
+<circle cx="464.16" cy="314.01" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="464.16" y="321.01" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">0</text>
+<circle cx="457.51" cy="377.28" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="457.51" y="384.28" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">1</text>
+<circle cx="425.70" cy="432.38" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="425.70" y="439.38" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">0</text>
+<circle cx="374.23" cy="469.77" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="374.23" y="476.77" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">1</text>
+<circle cx="312.00" cy="483.00" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="312.00" y="490.00" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">0</text>
+<circle cx="249.77" cy="469.77" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="249.77" y="476.77" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">1</text>
+<circle cx="198.30" cy="432.38" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="198.30" y="439.38" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">0</text>
+<circle cx="166.49" cy="377.28" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="166.49" y="384.28" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">1</text>
+<circle cx="159.84" cy="314.01" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="159.84" y="321.01" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">0</text>
+<circle cx="179.50" cy="253.50" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="179.50" y="260.50" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">1</text>
+<circle cx="222.07" cy="206.22" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="222.07" y="213.22" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">0</text>
+<circle cx="280.19" cy="180.34" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="280.19" y="187.34" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">1</text>
+<line x1="312.00" y1="162.00" x2="312.00" y2="139.00" stroke="#077368" stroke-width="6" stroke-linecap="round"/>
+<circle cx="312.00" cy="177.00" r="8" fill="#236691" stroke="none" stroke-width="1"/>
+<text x="312.00" y="326.00" fill="#132d3b" font-size="34" font-weight="700" text-anchor="middle">一段</text>
+<text x="312.00" y="363.00" fill="#466372" font-size="20" font-weight="400" text-anchor="middle">全环 8 正 7 负</text>
+<circle cx="917.00" cy="330.00" r="153" fill="none" stroke="#c6d4d8" stroke-width="4"/>
+<circle cx="948.81" cy="180.34" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="948.81" y="187.34" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">0</text>
+<circle cx="1006.93" cy="206.22" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="1006.93" y="213.22" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">1</text>
+<circle cx="1049.50" cy="253.50" r="26" fill="#fafbf9" stroke="#ba451f" stroke-width="4"/>
+<text x="1081.50" y="259.50" fill="#ba451f" font-size="19" font-weight="600" text-anchor="start">点 2</text>
+<circle cx="1049.50" cy="253.50" r="19" fill="#f8e2d5" stroke="none" stroke-width="1"/>
+<text x="1049.50" y="260.50" fill="#ba451f" font-size="21" font-weight="600" text-anchor="middle">1</text>
+<line x1="1076.78" y1="278.09" x2="1098.65" y2="270.98" stroke="#077368" stroke-width="6" stroke-linecap="round"/>
+<circle cx="1069.16" cy="314.01" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="1069.16" y="321.01" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">0</text>
+<circle cx="1062.51" cy="377.28" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="1062.51" y="384.28" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">1</text>
+<line x1="1062.49" y1="414.00" x2="1082.41" y2="425.50" stroke="#077368" stroke-width="6" stroke-linecap="round"/>
+<circle cx="1030.70" cy="432.38" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="1030.70" y="439.38" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">0</text>
+<circle cx="979.23" cy="469.77" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="979.23" y="476.77" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">1</text>
+<line x1="951.93" y1="494.33" x2="956.71" y2="516.83" stroke="#077368" stroke-width="6" stroke-linecap="round"/>
+<circle cx="917.00" cy="483.00" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="917.00" y="490.00" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">0</text>
+<circle cx="854.77" cy="469.77" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="854.77" y="476.77" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">1</text>
+<line x1="818.25" y1="465.91" x2="804.73" y2="484.52" stroke="#077368" stroke-width="6" stroke-linecap="round"/>
+<circle cx="803.30" cy="432.38" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="803.30" y="439.38" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">0</text>
+<circle cx="771.49" cy="377.28" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="771.49" y="384.28" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">1</text>
+<line x1="749.92" y1="347.56" x2="727.05" y2="349.96" stroke="#077368" stroke-width="6" stroke-linecap="round"/>
+<circle cx="764.84" cy="314.01" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="764.84" y="321.01" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">0</text>
+<circle cx="784.50" cy="253.50" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="784.50" y="260.50" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">1</text>
+<line x1="792.15" y1="217.59" x2="775.06" y2="202.20" stroke="#077368" stroke-width="6" stroke-linecap="round"/>
+<circle cx="827.07" cy="206.22" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="827.07" y="213.22" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">0</text>
+<circle cx="885.19" cy="180.34" r="19" fill="#e4ecef" stroke="none" stroke-width="1"/>
+<text x="885.19" y="187.34" fill="#132d3b" font-size="21" font-weight="600" text-anchor="middle">1</text>
+<line x1="917.00" y1="162.00" x2="917.00" y2="139.00" stroke="#077368" stroke-width="6" stroke-linecap="round"/>
+<circle cx="917.00" cy="177.00" r="8" fill="#236691" stroke="none" stroke-width="1"/>
+<text x="917.00" y="326.00" fill="#132d3b" font-size="34" font-weight="700" text-anchor="middle">七段</text>
+<text x="917.00" y="363.00" fill="#466372" font-size="20" font-weight="400" text-anchor="middle">六段平票</text>
+<text x="917.00" y="390.00" fill="#466372" font-size="20" font-weight="400" text-anchor="middle">一段 2 正 1 负</text>
+<line x1="48.00" y1="548.00" x2="1192.00" y2="548.00" stroke="#c6d4d8" stroke-width="2" stroke-linecap="round"/>
+<text x="48.00" y="592.00" fill="#132d3b" font-size="25" font-weight="600" text-anchor="start">先翻点 2 的预期位，再按同一顺序点选</text>
+<text x="1188.00" y="592.00" fill="#466372" font-size="18" font-weight="400" text-anchor="end">边 i 连接点 i 和下一点</text>
+<rect x="1082.00" y="615.00" width="100" height="152" fill="#f9e9de"/>
+<text x="51.00" y="645.00" fill="#466372" font-size="20" font-weight="500" text-anchor="start">选中的点</text>
+<text x="51.00" y="699.00" fill="#466372" font-size="20" font-weight="500" text-anchor="start">一段的接缝边</text>
+<text x="51.00" y="753.00" fill="#466372" font-size="20" font-weight="500" text-anchor="start">七段的接缝边</text>
+<text x="269.00" y="645.00" fill="#466372" font-size="20" font-weight="500" text-anchor="middle">初态</text>
+<text x="269.00" y="699.00" fill="#236691" font-size="25" font-weight="600" text-anchor="middle">14</text>
+<text x="269.00" y="753.00" fill="#236691" font-size="25" font-weight="600" text-anchor="middle">14</text>
+<text x="392.00" y="645.00" fill="#466372" font-size="20" font-weight="500" text-anchor="middle">0</text>
+<line x1="293.00" y1="691.00" x2="368.00" y2="691.00" stroke="#c6d4d8" stroke-width="2" stroke-linecap="round"/>
+<text x="392.00" y="699.00" fill="#236691" font-size="25" font-weight="600" text-anchor="middle">0</text>
+<line x1="293.00" y1="745.00" x2="368.00" y2="745.00" stroke="#c6d4d8" stroke-width="2" stroke-linecap="round"/>
+<text x="392.00" y="753.00" fill="#236691" font-size="25" font-weight="600" text-anchor="middle">0</text>
+<text x="515.00" y="645.00" fill="#466372" font-size="20" font-weight="500" text-anchor="middle">1</text>
+<line x1="416.00" y1="691.00" x2="491.00" y2="691.00" stroke="#c6d4d8" stroke-width="2" stroke-linecap="round"/>
+<text x="515.00" y="699.00" fill="#236691" font-size="25" font-weight="600" text-anchor="middle">1</text>
+<line x1="416.00" y1="745.00" x2="491.00" y2="745.00" stroke="#c6d4d8" stroke-width="2" stroke-linecap="round"/>
+<text x="515.00" y="753.00" fill="#236691" font-size="25" font-weight="600" text-anchor="middle">1</text>
+<text x="638.00" y="645.00" fill="#466372" font-size="20" font-weight="500" text-anchor="middle">2</text>
+<line x1="539.00" y1="691.00" x2="614.00" y2="691.00" stroke="#c6d4d8" stroke-width="2" stroke-linecap="round"/>
+<text x="638.00" y="699.00" fill="#236691" font-size="25" font-weight="600" text-anchor="middle">2</text>
+<line x1="539.00" y1="745.00" x2="614.00" y2="745.00" stroke="#c6d4d8" stroke-width="2" stroke-linecap="round"/>
+<text x="638.00" y="753.00" fill="#236691" font-size="25" font-weight="600" text-anchor="middle">2</text>
+<text x="761.00" y="645.00" fill="#466372" font-size="20" font-weight="500" text-anchor="middle">2</text>
+<line x1="662.00" y1="691.00" x2="737.00" y2="691.00" stroke="#c6d4d8" stroke-width="2" stroke-linecap="round"/>
+<text x="761.00" y="699.00" fill="#236691" font-size="25" font-weight="600" text-anchor="middle">2</text>
+<line x1="662.00" y1="745.00" x2="737.00" y2="745.00" stroke="#c6d4d8" stroke-width="2" stroke-linecap="round"/>
+<text x="761.00" y="753.00" fill="#236691" font-size="25" font-weight="600" text-anchor="middle">2</text>
+<text x="884.00" y="645.00" fill="#466372" font-size="20" font-weight="500" text-anchor="middle">2</text>
+<line x1="785.00" y1="691.00" x2="860.00" y2="691.00" stroke="#c6d4d8" stroke-width="2" stroke-linecap="round"/>
+<text x="884.00" y="699.00" fill="#236691" font-size="25" font-weight="600" text-anchor="middle">2</text>
+<line x1="785.00" y1="745.00" x2="860.00" y2="745.00" stroke="#c6d4d8" stroke-width="2" stroke-linecap="round"/>
+<text x="884.00" y="753.00" fill="#236691" font-size="25" font-weight="600" text-anchor="middle">2</text>
+<text x="1007.00" y="645.00" fill="#466372" font-size="20" font-weight="500" text-anchor="middle">3</text>
+<line x1="908.00" y1="691.00" x2="983.00" y2="691.00" stroke="#c6d4d8" stroke-width="2" stroke-linecap="round"/>
+<text x="1007.00" y="699.00" fill="#236691" font-size="25" font-weight="600" text-anchor="middle">3</text>
+<line x1="908.00" y1="745.00" x2="983.00" y2="745.00" stroke="#c6d4d8" stroke-width="2" stroke-linecap="round"/>
+<text x="1007.00" y="753.00" fill="#236691" font-size="25" font-weight="600" text-anchor="middle">3</text>
+<text x="1130.00" y="645.00" fill="#466372" font-size="20" font-weight="500" text-anchor="middle">3</text>
+<line x1="1031.00" y1="691.00" x2="1106.00" y2="691.00" stroke="#c6d4d8" stroke-width="2" stroke-linecap="round"/>
+<text x="1130.00" y="699.00" fill="#236691" font-size="25" font-weight="600" text-anchor="middle">3</text>
+<line x1="1031.00" y1="745.00" x2="1106.00" y2="745.00" stroke="#ba451f" stroke-width="2" stroke-linecap="round"/>
+<text x="1130.00" y="753.00" fill="#ba451f" font-size="25" font-weight="600" text-anchor="middle">2</text>
+<text x="48.00" y="808.00" fill="#ba451f" font-size="21" font-weight="600" text-anchor="start">第七拍选点 3。一段没有动作，七段从边 3 退回边 2。</text>
+</g>
+</svg>
