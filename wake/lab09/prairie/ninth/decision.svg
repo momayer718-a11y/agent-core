@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="458" viewBox="0 0 1040 458" role="img">
+<title>五间的六问方案，后面三次从哪间投珠由前三次回答决定</title>
+<rect width="1040" height="458" fill="#fafbfc"/>
+<g font-family="sans-serif" text-anchor="middle">
+<text x="520" y="39" font-size="23" font-weight="bold" fill="#102f41">先投 3。若出 0 门，接着投 1、1。若出 1 门，接着投 5。</text>
+<text x="520" y="74" font-size="21" font-weight="normal" fill="#465e71">前两次是 10 时第三次投 1，是 11 时第三次投 5。</text>
+<text x="156" y="124" font-size="21" font-weight="bold" fill="#102f41">前三次门号</text>
+<text x="403" y="124" font-size="21" font-weight="bold" fill="#102f41">接着投哪三间</text>
+<text x="675" y="124" font-size="21" font-weight="bold" fill="#102f41">第六次出 0 门</text>
+<text x="906" y="124" font-size="21" font-weight="bold" fill="#102f41">第六次出 1 门</text>
+<rect x="31" y="136" width="978" height="42" rx="9" fill="#edf2f5"/>
+<text x="156" y="165" font-size="22" font-weight="normal" fill="#102f41">0  0  0</text>
+<text x="403" y="165" font-size="22" font-weight="bold" fill="#102f41">1、2、3</text>
+<text x="675" y="165" font-size="21" font-weight="bold" fill="#006c67">直线</text>
+<text x="906" y="165" font-size="21" font-weight="bold" fill="#a03e1c">旁置</text>
+<text x="156" y="210" font-size="22" font-weight="normal" fill="#102f41">0  0  1</text>
+<text x="403" y="210" font-size="22" font-weight="bold" fill="#102f41">1、2、2</text>
+<text x="675" y="210" font-size="21" font-weight="bold" fill="#006c67">直线</text>
+<text x="906" y="210" font-size="21" font-weight="bold" fill="#a03e1c">旁置</text>
+<rect x="31" y="226" width="978" height="42" rx="9" fill="#edf2f5"/>
+<text x="156" y="255" font-size="22" font-weight="normal" fill="#102f41">0  1  0</text>
+<text x="403" y="255" font-size="22" font-weight="bold" fill="#102f41">1、1、2</text>
+<text x="675" y="255" font-size="21" font-weight="bold" fill="#006c67">直线</text>
+<text x="906" y="255" font-size="21" font-weight="bold" fill="#a03e1c">旁置</text>
+<text x="156" y="300" font-size="22" font-weight="normal" fill="#102f41">1  0  1</text>
+<text x="403" y="300" font-size="22" font-weight="bold" fill="#102f41">1、2、2</text>
+<text x="675" y="300" font-size="21" font-weight="bold" fill="#006c67">直线</text>
+<text x="906" y="300" font-size="21" font-weight="bold" fill="#a03e1c">旁置</text>
+<rect x="31" y="316" width="978" height="42" rx="9" fill="#edf2f5"/>
+<text x="156" y="345" font-size="22" font-weight="normal" fill="#102f41">1  1  0</text>
+<text x="403" y="345" font-size="22" font-weight="bold" fill="#102f41">2、2、2</text>
+<text x="675" y="345" font-size="21" font-weight="bold" fill="#006c67">直线</text>
+<text x="906" y="345" font-size="21" font-weight="bold" fill="#a03e1c">旁置</text>
+<text x="156" y="390" font-size="22" font-weight="normal" fill="#102f41">1  1  1</text>
+<text x="403" y="390" font-size="22" font-weight="bold" fill="#102f41">5、4、3</text>
+<text x="675" y="390" font-size="21" font-weight="bold" fill="#a03e1c">旁置</text>
+<text x="906" y="390" font-size="21" font-weight="bold" fill="#006c67">直线</text>
+<text x="520" y="435" font-size="19" font-weight="normal" fill="#465e71">第四和第五次照常投珠，无需读门号。表中包括全部可能的前三次记录。</text>
+</g>
+</svg>

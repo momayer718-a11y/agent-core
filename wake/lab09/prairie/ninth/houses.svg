@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="395" viewBox="0 0 1040 395" role="img">
+<title>五间屋子的两种接法。挡板为 0 走绿色，为 1 走橙色。</title>
+<rect width="1040" height="395" fill="#fafbfc"/>
+<g font-family="sans-serif" text-anchor="middle">
+<text x="520" y="36" font-size="24" font-weight="bold" fill="#102f41">每次先沿挡板指出的路离开，再把挡板翻面</text>
+<text x="68" y="112" font-size="23" font-weight="bold" fill="#102f41">直线</text>
+<path d="M226.00,104.00 L203.00,104.00" fill="none" stroke="#006c67" stroke-width="3"/>
+<polygon points="195.00,104.00 207.00,98.00 207.00,110.00" fill="#006c67"/>
+<path d="M286.00,111.00 L336.00,111.00" fill="none" stroke="#a03e1c" stroke-width="3"/>
+<polygon points="344.00,111.00 332.00,117.00 332.00,105.00" fill="#a03e1c"/>
+<path d="M344.00,97.00 L294.00,97.00" fill="none" stroke="#006c67" stroke-width="3"/>
+<polygon points="286.00,97.00 298.00,91.00 298.00,103.00" fill="#006c67"/>
+<path d="M404.00,111.00 L454.00,111.00" fill="none" stroke="#a03e1c" stroke-width="3"/>
+<polygon points="462.00,111.00 450.00,117.00 450.00,105.00" fill="#a03e1c"/>
+<path d="M462.00,97.00 L412.00,97.00" fill="none" stroke="#006c67" stroke-width="3"/>
+<polygon points="404.00,97.00 416.00,91.00 416.00,103.00" fill="#006c67"/>
+<path d="M522.00,111.00 L572.00,111.00" fill="none" stroke="#a03e1c" stroke-width="3"/>
+<polygon points="580.00,111.00 568.00,117.00 568.00,105.00" fill="#a03e1c"/>
+<path d="M580.00,97.00 L530.00,97.00" fill="none" stroke="#006c67" stroke-width="3"/>
+<polygon points="522.00,97.00 534.00,91.00 534.00,103.00" fill="#006c67"/>
+<path d="M640.00,111.00 L690.00,111.00" fill="none" stroke="#a03e1c" stroke-width="3"/>
+<polygon points="698.00,111.00 686.00,117.00 686.00,105.00" fill="#a03e1c"/>
+<path d="M698.00,97.00 L648.00,97.00" fill="none" stroke="#006c67" stroke-width="3"/>
+<polygon points="640.00,97.00 652.00,91.00 652.00,103.00" fill="#006c67"/>
+<path d="M758.00,104.00 L781.00,104.00" fill="none" stroke="#a03e1c" stroke-width="3"/>
+<polygon points="789.00,104.00 777.00,110.00 777.00,98.00" fill="#a03e1c"/>
+<circle cx="256" cy="104" r="26" fill="#e3eaf0"/>
+<text x="256" y="112" font-size="23" font-weight="bold" fill="#102f41">1</text>
+<circle cx="374" cy="104" r="26" fill="#e3eaf0"/>
+<text x="374" y="112" font-size="23" font-weight="bold" fill="#102f41">2</text>
+<circle cx="492" cy="104" r="26" fill="#102f41"/>
+<text x="492" y="112" font-size="23" font-weight="bold" fill="#ffffff">3</text>
+<circle cx="610" cy="104" r="26" fill="#e3eaf0"/>
+<text x="610" y="112" font-size="23" font-weight="bold" fill="#102f41">4</text>
+<circle cx="728" cy="104" r="26" fill="#e3eaf0"/>
+<text x="728" y="112" font-size="23" font-weight="bold" fill="#102f41">5</text>
+<rect x="136" y="81" width="58" height="46" rx="9" fill="#006c67"/>
+<text x="165" y="111" font-size="18" font-weight="bold" fill="#ffffff">0 门</text>
+<rect x="790" y="81" width="58" height="46" rx="9" fill="#a03e1c"/>
+<text x="819" y="111" font-size="18" font-weight="bold" fill="#ffffff">1 门</text>
+<text x="928" y="110" font-size="18" font-weight="normal" fill="#465e71">能重访 3</text>
+<text x="68" y="308" font-size="23" font-weight="bold" fill="#102f41">旁置入口</text>
+<path d="M226.00,300.00 L203.00,300.00" fill="none" stroke="#006c67" stroke-width="3"/>
+<polygon points="195.00,300.00 207.00,294.00 207.00,306.00" fill="#006c67"/>
+<path d="M286.00,307.00 L336.00,307.00" fill="none" stroke="#a03e1c" stroke-width="3"/>
+<polygon points="344.00,307.00 332.00,313.00 332.00,301.00" fill="#a03e1c"/>
+<path d="M344.00,293.00 L294.00,293.00" fill="none" stroke="#006c67" stroke-width="3"/>
+<polygon points="286.00,293.00 298.00,287.00 298.00,299.00" fill="#006c67"/>
+<path d="M404.00,307.00 L572.00,307.00" fill="none" stroke="#a03e1c" stroke-width="3"/>
+<polygon points="580.00,307.00 568.00,313.00 568.00,301.00" fill="#a03e1c"/>
+<path d="M468.54,224.69 L403.72,276.32" fill="none" stroke="#006c67" stroke-width="3"/>
+<polygon points="397.46,281.31 403.11,269.14 410.59,278.52" fill="#006c67"/>
+<path d="M515.46,224.69 L580.28,276.32" fill="none" stroke="#a03e1c" stroke-width="3"/>
+<polygon points="586.54,281.31 573.41,278.52 580.89,269.14" fill="#a03e1c"/>
+<path d="M580.00,293.00 L412.00,293.00" fill="none" stroke="#006c67" stroke-width="3"/>
+<polygon points="404.00,293.00 416.00,287.00 416.00,299.00" fill="#006c67"/>
+<path d="M640.00,307.00 L690.00,307.00" fill="none" stroke="#a03e1c" stroke-width="3"/>
+<polygon points="698.00,307.00 686.00,313.00 686.00,301.00" fill="#a03e1c"/>
+<path d="M698.00,293.00 L648.00,293.00" fill="none" stroke="#006c67" stroke-width="3"/>
+<polygon points="640.00,293.00 652.00,287.00 652.00,299.00" fill="#006c67"/>
+<path d="M758.00,300.00 L781.00,300.00" fill="none" stroke="#a03e1c" stroke-width="3"/>
+<polygon points="789.00,300.00 777.00,306.00 777.00,294.00" fill="#a03e1c"/>
+<circle cx="256" cy="300" r="26" fill="#e3eaf0"/>
+<text x="256" y="308" font-size="23" font-weight="bold" fill="#102f41">1</text>
+<circle cx="374" cy="300" r="26" fill="#e3eaf0"/>
+<text x="374" y="308" font-size="23" font-weight="bold" fill="#102f41">2</text>
+<circle cx="492" cy="206" r="26" fill="#102f41"/>
+<text x="492" y="214" font-size="23" font-weight="bold" fill="#ffffff">3</text>
+<circle cx="610" cy="300" r="26" fill="#e3eaf0"/>
+<text x="610" y="308" font-size="23" font-weight="bold" fill="#102f41">4</text>
+<circle cx="728" cy="300" r="26" fill="#e3eaf0"/>
+<text x="728" y="308" font-size="23" font-weight="bold" fill="#102f41">5</text>
+<rect x="136" y="277" width="58" height="46" rx="9" fill="#006c67"/>
+<text x="165" y="307" font-size="18" font-weight="bold" fill="#ffffff">0 门</text>
+<rect x="790" y="277" width="58" height="46" rx="9" fill="#a03e1c"/>
+<text x="819" y="307" font-size="18" font-weight="bold" fill="#ffffff">1 门</text>
+<text x="928" y="306" font-size="18" font-weight="normal" fill="#465e71">3 只走一次</text>
+<text x="323" y="372" font-size="21" font-weight="bold" fill="#006c67">0 路向左</text>
+<text x="520" y="372" font-size="21" font-weight="bold" fill="#102f41">从 3 号开始</text>
+<text x="717" y="372" font-size="21" font-weight="bold" fill="#a03e1c">1 路向右</text>
+</g>
+</svg>
