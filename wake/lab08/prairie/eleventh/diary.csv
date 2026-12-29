@@ -1,0 +1,320 @@
+case,L,day,job,arm,ran,stock,tracks,connected,service,hide12,add12
+shortest,3,0,-,blocked,-,1 1 0 0,02 12,1,1,0,1
+shortest,3,0,-,live,-,0 2 0 0,02 12,1,0,0,0
+shortest,3,0,-,wrong2,-,0 1 1 0,02 12,1,0,0,0
+shortest,3,0,-,wrong3,-,0 1 0 1,02 12,1,0,0,0
+shortest,3,0,-,dock,-,0 1 0 0,02 12,1,0,0,0
+shortest,3,0,-,same_site,-,0 2 0 0,02 12,1,0,0,0
+shortest,3,1,20,blocked,0,1 1 0 0,02 12,1,1,0,1
+shortest,3,1,20,live,0,0 2 0 0,02 12,1,0,0,0
+shortest,3,1,20,wrong2,1,1 1 0 0,02 12,1,1,0,1
+shortest,3,1,20,wrong3,0,0 1 0 1,02 12,1,0,0,0
+shortest,3,1,20,dock,0,0 1 0 0,02 12,1,0,0,0
+shortest,3,1,20,same_site,0,0 2 0 0,02 12,1,0,0,0
+shortest,3,2,12,blocked,1,1 0 1 0,12,0,0,0,0
+shortest,3,2,12,live,1,0 1 1 0,12,0,0,0,0
+shortest,3,2,12,wrong2,1,1 0 1 0,02 12,1,1,0,1
+shortest,3,2,12,wrong3,1,0 0 1 1,12,0,0,0,0
+shortest,3,2,12,dock,1,0 0 1 0,12,0,0,0,0
+shortest,3,2,12,same_site,1,0 1 1 0,12,0,0,0,0
+shortest,3,3,30,blocked,0,1 0 1 0,12,0,0,0,0
+shortest,3,3,30,live,0,0 1 1 0,12,0,0,0,0
+shortest,3,3,30,wrong2,0,1 0 1 0,02 12,1,1,0,1
+shortest,3,3,30,wrong3,1,1 0 1 0,03 12,0,0,0,0
+shortest,3,3,30,dock,0,0 0 1 0,12,0,0,0,0
+shortest,3,3,30,same_site,0,0 1 1 0,12,0,0,0,0
+shortest,3,4,13,blocked,0,1 0 1 0,12,0,0,0,0
+shortest,3,4,13,live,1,0 0 1 1,12 13,0,0,0,0
+shortest,3,4,13,wrong2,0,1 0 1 0,12,0,0,0,0
+shortest,3,4,13,wrong3,0,1 0 1 0,03 12,0,0,0,0
+shortest,3,4,13,dock,0,0 0 1 0,12,0,0,0,0
+shortest,3,4,13,same_site,1,0 0 1 1,12 13,0,0,0,0
+shortest,3,4,13,cut13,1,0 0 1 0,12 13,0,0,0,0
+shortest,3,5,20,blocked,1,2 0 0 0,02,0,0,0,1
+shortest,3,5,20,live,1,1 0 0 1,02 13,0,0,0,1
+shortest,3,5,20,wrong2,1,2 0 0 0,02,0,0,0,1
+shortest,3,5,20,wrong3,1,2 0 0 0,02 03,0,0,0,1
+shortest,3,5,20,dock,1,1 0 0 0,02,0,0,0,1
+shortest,3,5,20,same_site,1,1 0 0 1,02 13,0,0,0,1
+shortest,3,5,20,cut13,1,1 0 0 0,02 13,0,0,0,1
+shortest,3,6,32,blocked,0,2 0 0 0,02,0,0,0,1
+shortest,3,6,32,live,1,1 0 1 0,02 13 23,1,1,1,1
+shortest,3,6,32,wrong2,0,2 0 0 0,02,0,0,0,1
+shortest,3,6,32,wrong3,0,2 0 0 0,02,0,0,0,1
+shortest,3,6,32,dock,0,1 0 0 0,02,0,0,0,1
+shortest,3,6,32,same_site,1,1 0 1 0,02 13 23,1,1,1,1
+shortest,3,6,32,cut13,0,1 0 0 0,02 13,0,0,0,1
+shortest,3,7,21,blocked,0,2 0 0 0,02,0,0,0,1
+shortest,3,7,21,live,1,1 1 0 0,02 12 23,1,1,0,1
+shortest,3,7,21,wrong2,0,2 0 0 0,02,0,0,0,1
+shortest,3,7,21,wrong3,0,2 0 0 0,02,0,0,0,1
+shortest,3,7,21,dock,0,1 0 0 0,02,0,0,0,1
+shortest,3,7,21,same_site,1,1 1 0 0,02 12 23,1,1,0,1
+shortest,3,7,21,cut13,0,1 0 0 0,02,0,0,0,1
+continuous,4,0,-,blocked,-,1 1 0 0,02 12,1,1,0,1
+continuous,4,0,-,live,-,0 2 0 0,02 12,1,0,0,0
+continuous,4,0,-,wrong2,-,0 1 1 0,02 12,1,0,0,0
+continuous,4,0,-,wrong3,-,0 1 0 1,02 12,1,0,0,0
+continuous,4,0,-,dock,-,0 1 0 0,02 12,1,0,0,0
+continuous,4,0,-,same_site,-,0 2 0 0,02 12,1,0,0,0
+continuous,4,1,13,blocked,1,1 0 0 1,02 12 13,1,1,0,1
+continuous,4,1,13,live,1,0 1 0 1,02 12 13,1,0,0,0
+continuous,4,1,13,wrong2,1,0 0 1 1,02 12 13,1,0,0,0
+continuous,4,1,13,wrong3,1,0 0 0 2,02 12 13,1,0,0,0
+continuous,4,1,13,dock,1,0 0 0 1,02 12 13,1,0,0,0
+continuous,4,1,13,same_site,1,0 1 0 1,02 12 13,1,0,0,0
+continuous,4,2,20,blocked,0,1 0 0 1,02 12 13,1,1,0,1
+continuous,4,2,20,live,0,0 1 0 1,02 12 13,1,0,0,0
+continuous,4,2,20,wrong2,1,1 0 0 1,02 12 13,1,1,0,1
+continuous,4,2,20,wrong3,0,0 0 0 2,02 12 13,1,0,0,0
+continuous,4,2,20,dock,0,0 0 0 1,02 12 13,1,0,0,0
+continuous,4,2,20,same_site,0,0 1 0 1,02 12 13,1,0,0,0
+continuous,4,3,30,blocked,1,2 0 0 0,03 12 13,1,1,1,1
+continuous,4,3,30,live,1,1 1 0 0,03 12 13,1,1,1,1
+continuous,4,3,30,wrong2,1,2 0 0 0,02 03 12 13,1,1,1,1
+continuous,4,3,30,wrong3,1,1 0 0 1,03 12 13,1,1,1,1
+continuous,4,3,30,dock,1,1 0 0 0,03 12 13,1,1,1,1
+continuous,4,3,30,same_site,1,1 1 0 0,03 12 13,1,1,1,1
+continuous,4,4,30,blocked,0,2 0 0 0,03 13,1,1,1,1
+continuous,4,4,30,live,0,1 1 0 0,03 13,1,1,1,1
+continuous,4,4,30,wrong2,0,2 0 0 0,02 03 13,1,1,1,1
+continuous,4,4,30,wrong3,1,2 0 0 0,03 13,1,1,1,1
+continuous,4,4,30,dock,0,1 0 0 0,03 13,1,1,1,1
+continuous,4,4,30,same_site,0,1 1 0 0,03 13,1,1,1,1
+continuous,4,5,13,blocked,0,2 0 0 0,03,0,0,0,0
+continuous,4,5,13,live,1,1 0 0 1,03 13,1,1,1,1
+continuous,4,5,13,wrong2,0,2 0 0 0,02 03,0,0,0,1
+continuous,4,5,13,wrong3,0,2 0 0 0,03,0,0,0,0
+continuous,4,5,13,dock,0,1 0 0 0,03,0,0,0,0
+continuous,4,5,13,same_site,1,1 0 0 1,03 13,1,1,1,1
+continuous,4,5,13,cut13,1,1 0 0 0,03 13,1,1,1,1
+continuous,4,6,02,blocked,1,1 0 1 0,02 03,0,0,0,1
+continuous,4,6,02,live,1,0 0 1 1,02 03 13,1,0,0,0
+continuous,4,6,02,wrong2,1,1 0 1 0,02 03,0,0,0,1
+continuous,4,6,02,wrong3,1,1 0 1 0,02 03,0,0,0,1
+continuous,4,6,02,dock,1,0 0 1 0,02 03,0,0,0,0
+continuous,4,6,02,same_site,1,0 0 1 1,02 03 13,1,0,0,0
+continuous,4,6,02,cut13,1,0 0 1 0,02 03 13,1,0,0,0
+continuous,4,7,32,blocked,0,1 0 1 0,02,0,0,0,1
+continuous,4,7,32,live,1,0 0 2 0,02 13 23,1,0,0,0
+continuous,4,7,32,wrong2,0,1 0 1 0,02,0,0,0,1
+continuous,4,7,32,wrong3,0,1 0 1 0,02 03,0,0,0,1
+continuous,4,7,32,dock,0,0 0 1 0,02,0,0,0,0
+continuous,4,7,32,same_site,1,0 0 2 0,02 13 23,1,0,0,0
+continuous,4,7,32,cut13,0,0 0 1 0,02 13,0,0,0,0
+continuous,4,8,20,blocked,1,2 0 0 0,02,0,0,0,1
+continuous,4,8,20,live,1,1 0 1 0,02 13 23,1,1,1,1
+continuous,4,8,20,wrong2,1,2 0 0 0,02,0,0,0,1
+continuous,4,8,20,wrong3,1,2 0 0 0,02,0,0,0,1
+continuous,4,8,20,dock,1,1 0 0 0,02,0,0,0,1
+continuous,4,8,20,same_site,1,1 0 1 0,02 13 23,1,1,1,1
+continuous,4,8,20,cut13,1,1 0 0 0,02 13,0,0,0,1
+continuous,4,9,21,blocked,0,2 0 0 0,02,0,0,0,1
+continuous,4,9,21,live,1,1 1 0 0,02 12 23,1,1,0,1
+continuous,4,9,21,wrong2,0,2 0 0 0,02,0,0,0,1
+continuous,4,9,21,wrong3,0,2 0 0 0,02,0,0,0,1
+continuous,4,9,21,dock,0,1 0 0 0,02,0,0,0,1
+continuous,4,9,21,same_site,1,1 1 0 0,02 12 23,1,1,0,1
+continuous,4,9,21,cut13,0,1 0 0 0,02,0,0,0,1
+cost,4,0,-,blocked,-,1 1 0 0,02 12,1,1,0,1
+cost,4,0,-,live,-,0 2 0 0,02 12,1,0,0,0
+cost,4,0,-,wrong2,-,0 1 1 0,02 12,1,0,0,0
+cost,4,0,-,wrong3,-,0 1 0 1,02 12,1,0,0,0
+cost,4,0,-,dock,-,0 1 0 0,02 12,1,0,0,0
+cost,4,0,-,same_site,-,0 2 0 0,02 12,1,0,0,0
+cost,4,1,02,blocked,1,0 1 1 0,02 12,1,0,0,0
+cost,4,1,02,live,0,0 2 0 0,02 12,1,0,0,0
+cost,4,1,02,wrong2,0,0 1 1 0,02 12,1,0,0,0
+cost,4,1,02,wrong3,0,0 1 0 1,02 12,1,0,0,0
+cost,4,1,02,dock,0,0 1 0 0,02 12,1,0,0,0
+cost,4,1,02,same_site,0,0 2 0 0,02 12,1,0,0,0
+cost,4,2,23,blocked,1,0 1 0 1,02 12 23,1,0,0,0
+cost,4,2,23,live,0,0 2 0 0,02 12,1,0,0,0
+cost,4,2,23,wrong2,1,0 1 0 1,02 12 23,1,0,0,0
+cost,4,2,23,wrong3,0,0 1 0 1,02 12,1,0,0,0
+cost,4,2,23,dock,0,0 1 0 0,02 12,1,0,0,0
+cost,4,2,23,same_site,0,0 2 0 0,02 12,1,0,0,0
+cost,4,3,12,blocked,1,0 0 1 1,02 12 23,1,0,0,0
+cost,4,3,12,live,1,0 1 1 0,12,0,0,0,0
+cost,4,3,12,wrong2,1,0 0 1 1,12 23,0,0,0,0
+cost,4,3,12,wrong3,1,0 0 1 1,12,0,0,0,0
+cost,4,3,12,dock,1,0 0 1 0,12,0,0,0,0
+cost,4,3,12,same_site,1,0 1 1 0,12,0,0,0,0
+cost,4,4,30,blocked,1,1 0 1 0,02 03 12 23,1,1,0,1
+cost,4,4,30,live,0,0 1 1 0,12,0,0,0,0
+cost,4,4,30,wrong2,1,1 0 1 0,03 12 23,1,1,0,1
+cost,4,4,30,wrong3,1,1 0 1 0,03 12,0,0,0,0
+cost,4,4,30,dock,0,0 0 1 0,12,0,0,0,0
+cost,4,4,30,same_site,0,0 1 1 0,12,0,0,0,0
+cost,4,5,13,blocked,0,1 0 1 0,03 12 23,1,1,0,1
+cost,4,5,13,live,1,0 0 1 1,12 13,0,0,0,0
+cost,4,5,13,wrong2,0,1 0 1 0,03 12 23,1,1,0,1
+cost,4,5,13,wrong3,0,1 0 1 0,03 12,0,0,0,0
+cost,4,5,13,dock,0,0 0 1 0,12,0,0,0,0
+cost,4,5,13,same_site,1,0 0 1 1,12 13,0,0,0,0
+cost,4,5,13,cut13,1,0 0 1 0,12 13,0,0,0,0
+cost,4,6,32,blocked,0,1 0 1 0,03 12,0,0,0,0
+cost,4,6,32,live,1,0 0 2 0,12 13 23,0,0,0,0
+cost,4,6,32,wrong2,0,1 0 1 0,03 12,0,0,0,0
+cost,4,6,32,wrong3,0,1 0 1 0,03 12,0,0,0,0
+cost,4,6,32,dock,0,0 0 1 0,12,0,0,0,0
+cost,4,6,32,same_site,1,0 0 2 0,12 13 23,0,0,0,0
+cost,4,6,32,cut13,0,0 0 1 0,12 13,0,0,0,0
+cost,4,7,03,blocked,1,0 0 1 1,03,0,0,0,0
+cost,4,7,03,live,0,0 0 2 0,13 23,0,0,0,0
+cost,4,7,03,wrong2,1,0 0 1 1,03,0,0,0,0
+cost,4,7,03,wrong3,1,0 0 1 1,03,0,0,0,0
+cost,4,7,03,dock,0,0 0 1 0,-,0,0,0,0
+cost,4,7,03,same_site,0,0 0 2 0,13 23,0,0,0,0
+cost,4,7,03,cut13,0,0 0 1 0,13,0,0,0,0
+cost,4,8,20,blocked,1,1 0 0 1,02 03,0,0,0,1
+cost,4,8,20,live,1,1 0 1 0,02 13 23,1,1,1,1
+cost,4,8,20,wrong2,1,1 0 0 1,02 03,0,0,0,1
+cost,4,8,20,wrong3,1,1 0 0 1,02 03,0,0,0,1
+cost,4,8,20,dock,1,1 0 0 0,02,0,0,0,1
+cost,4,8,20,same_site,1,1 0 1 0,02 13 23,1,1,1,1
+cost,4,8,20,cut13,1,1 0 0 0,02 13,0,0,0,1
+cost,4,9,21,blocked,0,1 0 0 1,02 03,0,0,0,1
+cost,4,9,21,live,1,1 1 0 0,02 12 23,1,1,0,1
+cost,4,9,21,wrong2,0,1 0 0 1,02 03,0,0,0,1
+cost,4,9,21,wrong3,0,1 0 0 1,02 03,0,0,0,1
+cost,4,9,21,dock,0,1 0 0 0,02,0,0,0,1
+cost,4,9,21,same_site,1,1 1 0 0,02 12 23,1,1,0,1
+cost,4,9,21,cut13,0,1 0 0 0,02,0,0,0,1
+all_sites,5,0,-,blocked,-,2 1 0 0,02 12,1,1,0,1
+all_sites,5,0,-,live,-,1 2 0 0,02 12,1,1,0,1
+all_sites,5,0,-,wrong2,-,1 1 1 0,02 12,1,1,0,1
+all_sites,5,0,-,wrong3,-,1 1 0 1,02 12,1,1,0,1
+all_sites,5,0,-,dock,-,1 1 0 0,02 12,1,1,0,1
+all_sites,5,0,-,same_site,-,1 2 0 0,02 12,1,1,0,1
+all_sites,5,1,20,blocked,0,2 1 0 0,02 12,1,1,0,1
+all_sites,5,1,20,live,0,1 2 0 0,02 12,1,1,0,1
+all_sites,5,1,20,wrong2,1,2 1 0 0,02 12,1,1,0,1
+all_sites,5,1,20,wrong3,0,1 1 0 1,02 12,1,1,0,1
+all_sites,5,1,20,dock,0,1 1 0 0,02 12,1,1,0,1
+all_sites,5,1,20,same_site,0,1 2 0 0,02 12,1,1,0,1
+all_sites,5,2,02,blocked,1,1 1 1 0,02 12,1,1,0,1
+all_sites,5,2,02,live,1,0 2 1 0,02 12,1,0,0,0
+all_sites,5,2,02,wrong2,1,1 1 1 0,02 12,1,1,0,1
+all_sites,5,2,02,wrong3,1,0 1 1 1,02 12,1,0,0,0
+all_sites,5,2,02,dock,1,0 1 1 0,02 12,1,0,0,0
+all_sites,5,2,02,same_site,1,0 2 1 0,02 12,1,0,0,0
+all_sites,5,3,12,blocked,1,1 0 2 0,02 12,1,1,0,1
+all_sites,5,3,12,live,1,0 1 2 0,02 12,1,0,0,0
+all_sites,5,3,12,wrong2,1,1 0 2 0,02 12,1,1,0,1
+all_sites,5,3,12,wrong3,1,0 0 2 1,02 12,1,0,0,0
+all_sites,5,3,12,dock,1,0 0 2 0,02 12,1,0,0,0
+all_sites,5,3,12,same_site,1,0 1 2 0,02 12,1,0,0,0
+all_sites,5,4,13,blocked,0,1 0 2 0,02 12,1,1,0,1
+all_sites,5,4,13,live,1,0 0 2 1,02 12 13,1,0,0,0
+all_sites,5,4,13,wrong2,0,1 0 2 0,02 12,1,1,0,1
+all_sites,5,4,13,wrong3,0,0 0 2 1,02 12,1,0,0,0
+all_sites,5,4,13,dock,0,0 0 2 0,02 12,1,0,0,0
+all_sites,5,4,13,same_site,1,0 0 2 1,02 12 13,1,0,0,0
+all_sites,5,4,13,cut13,1,0 0 2 0,02 12 13,1,0,0,0
+all_sites,5,5,30,blocked,0,1 0 2 0,02 12,1,1,0,1
+all_sites,5,5,30,live,1,1 0 2 0,02 03 12 13,1,1,1,1
+all_sites,5,5,30,wrong2,0,1 0 2 0,02 12,1,1,0,1
+all_sites,5,5,30,wrong3,1,1 0 2 0,02 03 12,1,1,0,1
+all_sites,5,5,30,dock,0,0 0 2 0,02 12,1,0,0,0
+all_sites,5,5,30,same_site,1,1 0 2 0,02 03 12 13,1,1,1,1
+all_sites,5,5,30,cut13,0,0 0 2 0,02 12 13,1,0,0,0
+bypass,5,0,-,blocked,-,1 1 0 0,02 12,1,1,0,1
+bypass,5,0,-,live,-,0 2 0 0,02 12,1,0,0,0
+bypass,5,0,-,wrong2,-,0 1 1 0,02 12,1,0,0,0
+bypass,5,0,-,wrong3,-,0 1 0 1,02 12,1,0,0,0
+bypass,5,0,-,dock,-,0 1 0 0,02 12,1,0,0,0
+bypass,5,0,-,same_site,-,0 2 0 0,02 12,1,0,0,0
+bypass,5,1,13,blocked,1,1 0 0 1,02 12 13,1,1,0,1
+bypass,5,1,13,live,1,0 1 0 1,02 12 13,1,0,0,0
+bypass,5,1,13,wrong2,1,0 0 1 1,02 12 13,1,0,0,0
+bypass,5,1,13,wrong3,1,0 0 0 2,02 12 13,1,0,0,0
+bypass,5,1,13,dock,1,0 0 0 1,02 12 13,1,0,0,0
+bypass,5,1,13,same_site,1,0 1 0 1,02 12 13,1,0,0,0
+bypass,5,2,13,blocked,0,1 0 0 1,02 12 13,1,1,0,1
+bypass,5,2,13,live,1,0 0 0 2,02 12 13,1,0,0,0
+bypass,5,2,13,wrong2,0,0 0 1 1,02 12 13,1,0,0,0
+bypass,5,2,13,wrong3,0,0 0 0 2,02 12 13,1,0,0,0
+bypass,5,2,13,dock,0,0 0 0 1,02 12 13,1,0,0,0
+bypass,5,2,13,same_site,1,0 0 0 2,02 12 13,1,0,0,0
+bypass,5,2,13,cut13,1,0 0 0 1,02 12 13,1,0,0,0
+bypass,5,3,30,blocked,1,2 0 0 0,02 03 12 13,1,1,1,1
+bypass,5,3,30,live,1,1 0 0 1,02 03 12 13,1,1,1,1
+bypass,5,3,30,wrong2,1,1 0 1 0,02 03 12 13,1,1,1,1
+bypass,5,3,30,wrong3,1,1 0 0 1,02 03 12 13,1,1,1,1
+bypass,5,3,30,dock,1,1 0 0 0,02 03 12 13,1,1,1,1
+bypass,5,3,30,same_site,1,1 0 0 1,02 03 12 13,1,1,1,1
+bypass,5,3,30,cut13,1,1 0 0 0,02 03 12 13,1,1,1,1
+bypass,5,4,32,blocked,0,2 0 0 0,03 12 13,1,1,1,1
+bypass,5,4,32,live,1,1 0 1 0,03 12 13 23,1,1,1,1
+bypass,5,4,32,wrong2,0,1 0 1 0,03 12 13,1,1,1,1
+bypass,5,4,32,wrong3,1,1 0 1 0,03 12 13 23,1,1,1,1
+bypass,5,4,32,dock,0,1 0 0 0,03 12 13,1,1,1,1
+bypass,5,4,32,same_site,1,1 0 1 0,03 12 13 23,1,1,1,1
+bypass,5,4,32,cut13,0,1 0 0 0,03 12 13,1,1,1,1
+bypass,5,5,21,blocked,0,2 0 0 0,03 13,1,1,1,1
+bypass,5,5,21,live,1,1 1 0 0,03 12 13 23,1,1,1,1
+bypass,5,5,21,wrong2,1,1 1 0 0,03 12 13,1,1,1,1
+bypass,5,5,21,wrong3,1,1 1 0 0,03 12 13 23,1,1,1,1
+bypass,5,5,21,dock,0,1 0 0 0,03 13,1,1,1,1
+bypass,5,5,21,same_site,1,1 1 0 0,03 12 13 23,1,1,1,1
+bypass,5,5,21,cut13,0,1 0 0 0,03 13,1,1,1,1
+temporary,3,0,-,blocked,-,1 1 0 0,02 12,1,1,0,1
+temporary,3,0,-,live,-,0 2 0 0,02 12,1,0,0,0
+temporary,3,0,-,wrong2,-,0 1 1 0,02 12,1,0,0,0
+temporary,3,0,-,wrong3,-,0 1 0 1,02 12,1,0,0,0
+temporary,3,0,-,dock,-,0 1 0 0,02 12,1,0,0,0
+temporary,3,0,-,same_site,-,0 2 0 0,02 12,1,0,0,0
+temporary,3,1,20,blocked,0,1 1 0 0,02 12,1,1,0,1
+temporary,3,1,20,live,0,0 2 0 0,02 12,1,0,0,0
+temporary,3,1,20,wrong2,1,1 1 0 0,02 12,1,1,0,1
+temporary,3,1,20,wrong3,0,0 1 0 1,02 12,1,0,0,0
+temporary,3,1,20,dock,0,0 1 0 0,02 12,1,0,0,0
+temporary,3,1,20,same_site,0,0 2 0 0,02 12,1,0,0,0
+temporary,3,2,12,blocked,1,1 0 1 0,12,0,0,0,0
+temporary,3,2,12,live,1,0 1 1 0,12,0,0,0,0
+temporary,3,2,12,wrong2,1,1 0 1 0,02 12,1,1,0,1
+temporary,3,2,12,wrong3,1,0 0 1 1,12,0,0,0,0
+temporary,3,2,12,dock,1,0 0 1 0,12,0,0,0,0
+temporary,3,2,12,same_site,1,0 1 1 0,12,0,0,0,0
+temporary,3,3,30,blocked,0,1 0 1 0,12,0,0,0,0
+temporary,3,3,30,live,0,0 1 1 0,12,0,0,0,0
+temporary,3,3,30,wrong2,0,1 0 1 0,02 12,1,1,0,1
+temporary,3,3,30,wrong3,1,1 0 1 0,03 12,0,0,0,0
+temporary,3,3,30,dock,0,0 0 1 0,12,0,0,0,0
+temporary,3,3,30,same_site,0,0 1 1 0,12,0,0,0,0
+temporary,3,4,13,blocked,0,1 0 1 0,12,0,0,0,0
+temporary,3,4,13,live,1,0 0 1 1,12 13,0,0,0,0
+temporary,3,4,13,wrong2,0,1 0 1 0,12,0,0,0,0
+temporary,3,4,13,wrong3,0,1 0 1 0,03 12,0,0,0,0
+temporary,3,4,13,dock,0,0 0 1 0,12,0,0,0,0
+temporary,3,4,13,same_site,1,0 0 1 1,12 13,0,0,0,0
+temporary,3,4,13,cut13,1,0 0 1 0,12 13,0,0,0,0
+temporary,3,5,32,blocked,0,1 0 1 0,-,0,0,0,0
+temporary,3,5,32,live,1,0 0 2 0,13 23,0,0,0,0
+temporary,3,5,32,wrong2,0,1 0 1 0,-,0,0,0,0
+temporary,3,5,32,wrong3,0,1 0 1 0,03,0,0,0,0
+temporary,3,5,32,dock,0,0 0 1 0,-,0,0,0,0
+temporary,3,5,32,same_site,1,0 0 2 0,13 23,0,0,0,0
+temporary,3,5,32,cut13,0,0 0 1 0,13,0,0,0,0
+temporary,3,6,20,blocked,1,2 0 0 0,02,0,0,0,1
+temporary,3,6,20,live,1,1 0 1 0,02 13 23,1,1,1,1
+temporary,3,6,20,wrong2,1,2 0 0 0,02,0,0,0,1
+temporary,3,6,20,wrong3,1,2 0 0 0,02,0,0,0,1
+temporary,3,6,20,dock,1,1 0 0 0,02,0,0,0,1
+temporary,3,6,20,same_site,1,1 0 1 0,02 13 23,1,1,1,1
+temporary,3,6,20,cut13,1,1 0 0 0,02 13,0,0,0,1
+temporary,3,7,21,blocked,0,2 0 0 0,02,0,0,0,1
+temporary,3,7,21,live,1,1 1 0 0,02 12 23,1,1,0,1
+temporary,3,7,21,wrong2,0,2 0 0 0,02,0,0,0,1
+temporary,3,7,21,wrong3,0,2 0 0 0,02,0,0,0,1
+temporary,3,7,21,dock,0,1 0 0 0,02,0,0,0,1
+temporary,3,7,21,same_site,1,1 1 0 0,02 12 23,1,1,0,1
+temporary,3,7,21,cut13,0,1 0 0 0,02,0,0,0,1
+temporary,3,8,13,blocked,0,2 0 0 0,02,0,0,0,1
+temporary,3,8,13,live,1,1 0 0 1,02 12 13,1,1,0,1
+temporary,3,8,13,wrong2,0,2 0 0 0,02,0,0,0,1
+temporary,3,8,13,wrong3,0,2 0 0 0,02,0,0,0,1
+temporary,3,8,13,dock,0,1 0 0 0,02,0,0,0,1
+temporary,3,8,13,same_site,1,1 0 0 1,02 12 13,1,1,0,1
+temporary,3,8,13,cut13,0,1 0 0 0,02,0,0,0,1
