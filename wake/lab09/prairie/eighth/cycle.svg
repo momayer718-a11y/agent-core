@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="368" viewBox="0 0 1000 368" role="img">
+<title>十格环的一段循环，格 3 和格 5 的翻转概率交替升降</title>
+<rect width="1000" height="368" fill="#f8fafb"/>
+<g font-family="sans-serif" text-anchor="middle">
+<text x="272" y="40" font-size="24" font-weight="bold" fill="#142c42">十条边的当前状态</text>
+<text x="607" y="40" font-size="22" font-weight="bold" fill="#006e68">翻格 3</text>
+<text x="755" y="40" font-size="22" font-weight="bold" fill="#a83f1c">翻格 5</text>
+<text x="901" y="40" font-size="20" font-weight="normal" fill="#486277">实际翻转</text>
+<rect x="130" y="67" width="97" height="48" rx="9" fill="#b8e7dd"/>
+<rect x="230" y="67" width="97" height="48" rx="9" fill="#fed5bf"/>
+<circle cx="54" cy="91" r="17" stroke="#142c42" stroke-width="1.5" fill="#142c42"/>
+<text x="54" y="98" font-size="20" font-weight="bold" fill="white">1</text>
+<circle cx="104" cy="91" r="17" stroke="#142c42" stroke-width="1.5" fill="#142c42"/>
+<text x="104" y="98" font-size="20" font-weight="bold" fill="white">1</text>
+<circle cx="154" cy="91" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="154" y="98" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="204" cy="91" r="17" stroke="#142c42" stroke-width="1.5" fill="#142c42"/>
+<text x="204" y="98" font-size="20" font-weight="bold" fill="white">1</text>
+<circle cx="254" cy="91" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="254" y="98" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="304" cy="91" r="17" stroke="#142c42" stroke-width="1.5" fill="#142c42"/>
+<text x="304" y="98" font-size="20" font-weight="bold" fill="white">1</text>
+<circle cx="354" cy="91" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="354" y="98" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="404" cy="91" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="404" y="98" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="454" cy="91" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="454" y="98" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="504" cy="91" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="504" y="98" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<text x="607" y="99" font-size="23" font-weight="bold" fill="#006e68">5 / 160</text>
+<text x="755" y="99" font-size="23" font-weight="normal" fill="#a83f1c">3 / 160</text>
+<text x="901" y="99" font-size="24" font-weight="bold" fill="#142c42">3</text>
+<rect x="130" y="131" width="97" height="48" rx="9" fill="#b8e7dd"/>
+<rect x="230" y="131" width="97" height="48" rx="9" fill="#fed5bf"/>
+<circle cx="54" cy="155" r="17" stroke="#142c42" stroke-width="1.5" fill="#142c42"/>
+<text x="54" y="162" font-size="20" font-weight="bold" fill="white">1</text>
+<circle cx="104" cy="155" r="17" stroke="#142c42" stroke-width="1.5" fill="#142c42"/>
+<text x="104" y="162" font-size="20" font-weight="bold" fill="white">1</text>
+<circle cx="154" cy="155" r="17" stroke="#142c42" stroke-width="1.5" fill="#142c42"/>
+<text x="154" y="162" font-size="20" font-weight="bold" fill="white">1</text>
+<circle cx="204" cy="155" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="204" y="162" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="254" cy="155" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="254" y="162" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="304" cy="155" r="17" stroke="#142c42" stroke-width="1.5" fill="#142c42"/>
+<text x="304" y="162" font-size="20" font-weight="bold" fill="white">1</text>
+<circle cx="354" cy="155" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="354" y="162" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="404" cy="155" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="404" y="162" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="454" cy="155" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="454" y="162" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="504" cy="155" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="504" y="162" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<text x="607" y="163" font-size="23" font-weight="normal" fill="#006e68">3 / 160</text>
+<text x="755" y="163" font-size="23" font-weight="bold" fill="#a83f1c">5 / 160</text>
+<text x="901" y="163" font-size="24" font-weight="bold" fill="#142c42">5</text>
+<rect x="130" y="195" width="97" height="48" rx="9" fill="#b8e7dd"/>
+<rect x="230" y="195" width="97" height="48" rx="9" fill="#fed5bf"/>
+<circle cx="54" cy="219" r="17" stroke="#142c42" stroke-width="1.5" fill="#142c42"/>
+<text x="54" y="226" font-size="20" font-weight="bold" fill="white">1</text>
+<circle cx="104" cy="219" r="17" stroke="#142c42" stroke-width="1.5" fill="#142c42"/>
+<text x="104" y="226" font-size="20" font-weight="bold" fill="white">1</text>
+<circle cx="154" cy="219" r="17" stroke="#142c42" stroke-width="1.5" fill="#142c42"/>
+<text x="154" y="226" font-size="20" font-weight="bold" fill="white">1</text>
+<circle cx="204" cy="219" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="204" y="226" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="254" cy="219" r="17" stroke="#142c42" stroke-width="1.5" fill="#142c42"/>
+<text x="254" y="226" font-size="20" font-weight="bold" fill="white">1</text>
+<circle cx="304" cy="219" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="304" y="226" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="354" cy="219" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="354" y="226" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="404" cy="219" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="404" y="226" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="454" cy="219" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="454" y="226" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="504" cy="219" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="504" y="226" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<text x="607" y="227" font-size="23" font-weight="bold" fill="#006e68">5 / 160</text>
+<text x="755" y="227" font-size="23" font-weight="normal" fill="#a83f1c">3 / 160</text>
+<text x="901" y="227" font-size="24" font-weight="bold" fill="#142c42">3</text>
+<rect x="130" y="259" width="97" height="48" rx="9" fill="#b8e7dd"/>
+<rect x="230" y="259" width="97" height="48" rx="9" fill="#fed5bf"/>
+<circle cx="54" cy="283" r="17" stroke="#142c42" stroke-width="1.5" fill="#142c42"/>
+<text x="54" y="290" font-size="20" font-weight="bold" fill="white">1</text>
+<circle cx="104" cy="283" r="17" stroke="#142c42" stroke-width="1.5" fill="#142c42"/>
+<text x="104" y="290" font-size="20" font-weight="bold" fill="white">1</text>
+<circle cx="154" cy="283" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="154" y="290" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="204" cy="283" r="17" stroke="#142c42" stroke-width="1.5" fill="#142c42"/>
+<text x="204" y="290" font-size="20" font-weight="bold" fill="white">1</text>
+<circle cx="254" cy="283" r="17" stroke="#142c42" stroke-width="1.5" fill="#142c42"/>
+<text x="254" y="290" font-size="20" font-weight="bold" fill="white">1</text>
+<circle cx="304" cy="283" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="304" y="290" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="354" cy="283" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="354" y="290" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="404" cy="283" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="404" y="290" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="454" cy="283" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="454" y="290" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<circle cx="504" cy="283" r="17" stroke="#142c42" stroke-width="1.5" fill="white"/>
+<text x="504" y="290" font-size="20" font-weight="bold" fill="#142c42">0</text>
+<text x="607" y="291" font-size="23" font-weight="normal" fill="#006e68">3 / 160</text>
+<text x="755" y="291" font-size="23" font-weight="bold" fill="#a83f1c">5 / 160</text>
+<text x="901" y="291" font-size="24" font-weight="bold" fill="#142c42">5</text>
+<text x="500" y="346" font-size="19" font-weight="normal" fill="#486277">第四步后回到首行。表中为每拍概率，只列出两个位置，其他位置也可能动。</text>
+</g>
+</svg>
