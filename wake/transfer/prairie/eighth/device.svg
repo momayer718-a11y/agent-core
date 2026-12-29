@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 510" width="960" height="510" role="img" aria-labelledby="title desc">
+<title id="title">端口响应相同，供电方向改变内部过流结果</title>
+<desc id="desc">两个各有五条分支的端口经一个中点相连。驱动甲，最大电流为每八百六十八份中的七百七十份。驱动乙为七百七十六份。阈值为七百七十三份。所有树边都是单位电阻。</desc>
+<rect width="960" height="510" fill="#f7f9fc" rx="15"/>
+<g font-family="Arial, sans-serif" fill="#192f45" text-anchor="middle">
+<text x="480" y="40" font-size="23" font-weight="bold">同一棵树，换一端供电</text>
+<text x="480" y="70" font-size="16">每个框代表一组分支，括号内是跨过首边后各层的分叉数</text>
+<g fill="none" stroke="#56718d" stroke-width="3">
+<path d="M250 121 L349 175 L250 229 M710 121 L611 175 L710 229 M349 175 H611"/>
+</g>
+<g stroke-width="2">
+<rect x="40" y="94" width="210" height="54" rx="8" fill="white" stroke="#92a6b9"/>
+<rect x="40" y="202" width="210" height="54" rx="8" fill="#e1f4f2" stroke="#05746a"/>
+<rect x="710" y="94" width="210" height="54" rx="8" fill="white" stroke="#92a6b9"/>
+<rect x="710" y="202" width="210" height="54" rx="8" fill="#ffebdf" stroke="#b14511"/>
+</g>
+<g font-size="19">
+<text x="145" y="128">2 条 × (3, 7, 8)</text>
+<text x="145" y="236" fill="#05655e">3 条 × (8, 7, 3)</text>
+<text x="815" y="128">3 条 × (4, 5, 9)</text>
+<text x="815" y="236" fill="#a23b0b">2 条 × (9, 5, 4)</text>
+</g>
+<circle cx="349" cy="175" r="23" fill="#05746a"/>
+<circle cx="611" cy="175" r="23" fill="#b14511"/>
+<circle cx="480" cy="175" r="7"/>
+<g font-size="21" fill="white"><text x="349" y="182">甲</text><text x="611" y="182">乙</text></g>
+<text x="480" y="151" font-size="16">中点</text>
+<text x="480" y="238" font-size="16">两端各含 1,086 点</text>
+<path d="M40 284 H920" stroke="#c0ccd9"/>
+<text x="480" y="319" font-size="19" font-weight="bold">稳态最大边电流，放大阈值附近</text>
+<path d="M100 400 H860" stroke="#8096ab" stroke-width="2"/>
+<path d="M480 365 V428" stroke="#192f45" stroke-width="2" stroke-dasharray="5 3"/>
+<g font-size="18">
+<text x="480" y="355">阈值 773/868</text>
+<g fill="#05655e"><circle cx="195" cy="400" r="8"/>
+<text x="195" y="383">甲供电 770/868</text>
+<text x="195" y="437">0 条超过</text></g>
+<g fill="#a23b0b"><circle cx="765" cy="400" r="8"/>
+<text x="765" y="383">乙供电 776/868</text>
+<text x="765" y="437">2 条超过</text></g>
+</g>
+<text x="480" y="480" font-size="16">两次各给一端单位电压，另一端开路。对地电导、边电阻与电容均为 1。</text>
+</g>
+</svg>
