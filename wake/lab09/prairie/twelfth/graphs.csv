@@ -1,0 +1,5 @@
+n,vectors,states,clock_arcs,closed,only_plus,only_minus,can_freeze,frozen_states,max_frozen_H,tests,mismatch
+3,8,64,192,14,1,1,6,12,1,2048,0
+5,32,1024,5120,82,1,1,30,80,1,8192,0
+7,128,16384,114688,478,1,1,126,476,3,32768,0
+9,512,262144,2359296,2786,1,1,510,2784,3,131072,0
