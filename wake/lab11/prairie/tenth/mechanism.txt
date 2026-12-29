@@ -1,0 +1,83 @@
+family 3 5 4 7 6 0
+family 4 10 6 9 7 0
+family 5 17 8 11 8 1
+path warm 0R 2R 4V 5R 7V 6L 4V 5R 7R 9V 8L 6L 4V 5R 7R 9R 1V
+path ordinary 0L 8L 6L 4V 5R 7R 9R 1V
+path first 0L 8L 6L 4V* 4L 2V 3R 5R 7R 9R 1V
+path next 0L 8L 6L 4V* 4L 2V 3L 1V
+arm no_cut 64 11 0
+arm experienced 0 8 0
+arm inhibit_3 64 11 0
+arm transplant_3 0 8 0
+arm crop_after_3 0 8 0
+family 6 26 10 13 9 1
+family 7 37 12 15 10 1
+family 8 50 14 17 11 1
+family 9 65 16 19 12 1
+family 10 82 18 21 13 1
+family 11 101 20 23 14 1
+family 12 122 22 25 15 1
+family 13 145 24 27 16 1
+family 14 170 26 29 17 1
+family 15 197 28 31 18 1
+family 16 226 30 33 19 1
+family 17 257 32 35 20 1
+family 18 290 34 37 21 1
+family 19 325 36 39 22 1
+family 20 362 38 41 23 1
+family 21 401 40 43 24 1
+family 22 442 42 45 25 1
+family 23 485 44 47 26 1
+family 24 530 46 49 27 1
+family 25 577 48 51 28 1
+family 26 626 50 53 29 1
+family 27 677 52 55 30 1
+family 28 730 54 57 31 1
+family 29 785 56 59 32 1
+family 30 842 58 61 33 1
+family 31 901 60 63 34 1
+family 32 962 62 65 35 1
+family 33 1025 64 67 36 1
+family 34 1090 66 69 37 1
+family 35 1157 68 71 38 1
+family 36 1226 70 73 39 1
+family 37 1297 72 75 40 1
+family 38 1370 74 77 41 1
+family 39 1445 76 79 42 1
+family 40 1522 78 81 43 1
+family 41 1601 80 83 44 1
+family 42 1682 82 85 45 1
+family 43 1765 84 87 46 1
+family 44 1850 86 89 47 1
+family 45 1937 88 91 48 1
+family 46 2026 90 93 49 1
+family 47 2117 92 95 50 1
+family 48 2210 94 97 51 1
+family 49 2305 96 99 52 1
+family 50 2402 98 101 53 1
+family 51 2501 100 103 54 1
+family 52 2602 102 105 55 1
+family 53 2705 104 107 56 1
+family 54 2810 106 109 57 1
+family 55 2917 108 111 58 1
+family 56 3026 110 113 59 1
+family 57 3137 112 115 60 1
+family 58 3250 114 117 61 1
+family 59 3365 116 119 62 1
+family 60 3482 118 121 63 1
+family 61 3601 120 123 64 1
+family 62 3722 122 125 65 1
+family 63 3845 124 127 66 1
+family 64 3970 126 129 67 1
+normal 255 29 10 0R 2R 4V 5R 7V 6L 4V 5R 7R 1V
+normal 29 221 10 0L 6L 4V 5R 7V 6L 4V 5R 7R 1V
+normal 221 63 10 0R 2R 4V 5R 7V 6L 4V 5R 7R 1V
+normal 63 255 10 0L 6L 4V 5R 7V 6L 4V 5R 7R 1V
+flip 255 37 15 0R 2R 4V 5R* 5V 4L 2V 3R 5R* 5V 4R 6V 7L* 7R 1V
+flip 199 37 10 0R 2R 4V 5R* 5V 4R 6V 7L* 7R 1V
+bit 2 put 223 back 8 0 0 0
+bit 2 undo 231 ok 10 1 0 1
+bit 3 put 239 ok 9 0 0 1
+bit 3 undo 215 ok 10 1 0 1
+bit 4 put 247 ok 10 1 0 1
+bit 4 undo 207 back 8 0 0 0
