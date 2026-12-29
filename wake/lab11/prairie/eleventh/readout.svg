@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="938" viewBox="0 0 1220 938">
+<title>六镜板上的去程合流和回程写入</title>
+<desc>初次十四步，以后十步。提前一步取走回珠，下一趟八步，往后每趟二十二步。</desc>
+<rect x="0" y="0" width="1220" height="938" rx="0" fill="#f4f4ee"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="44" y="64" text-anchor="start" fill="#182f38" font-size="39" font-weight="700">同一颗珠子的回程，把下一趟从 14 步改成 10 步</text>
+<text x="46" y="107" text-anchor="start" fill="#49626a" font-size="21" font-weight="400">每趟都从 3 号西口出发。只数碰镜次数，第一次触到东孔就记下步数，珠子继续走到出板。</text>
+<rect x="40" y="141" width="459" height="413" rx="18" fill="white"/>
+<text x="66" y="183" text-anchor="start" fill="#182f38" font-size="25" font-weight="650">六面镜子的初始方向</text>
+<path d="M142 312 V257 Q142 240 159 240 H347 Q364 240 364 257 V312" stroke="#305784" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M253 240 V312" stroke="#305784" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M194 233 L204 240 L194 247 M311 233 L301 240 L311 247 M246 267 L253 277 L260 267" stroke="#305784" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="253" cy="240" r="5" fill="#305784" stroke="none" stroke-width="1"/>
+<text x="253" y="224" text-anchor="middle" fill="#305784" font-size="18" font-weight="550">北管汇入 1 号</text>
+<path d="M142 312 V471 m-9 0 h18" stroke="#8ca1a4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M253 312 V471 m-9 0 h18" stroke="#8ca1a4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M364 312 V471 m-9 0 h18" stroke="#8ca1a4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M85 312 H453 m0 -10 v20" stroke="#8ca1a4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="422" y="297" width="9" height="30" rx="3" fill="#e0a65b"/>
+<path d="M85 414 H453 m0 -10 v20" stroke="#8ca1a4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="422" y="399" width="9" height="30" rx="3" fill="#e0a65b"/>
+<path d="M85 302 V322" stroke="#8ca1a4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M70 414 H110 M99 406 L110 414 L99 422" stroke="#076f68" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="64" y="392" text-anchor="start" fill="#076f68" font-size="17" font-weight="650">入口</text>
+<text x="439" y="390" text-anchor="middle" fill="#a04920" font-size="17" font-weight="600">孔 1</text>
+<text x="439" y="288" text-anchor="middle" fill="#a04920" font-size="17" font-weight="600">孔 0</text>
+<circle cx="142" cy="312" r="25" fill="#f1f6f7" stroke="#182f38" stroke-width="2"/>
+<path d="M128 326 L156 298" stroke="#182f38" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="170" y="346" text-anchor="middle" fill="#182f38" font-size="18" font-weight="700">0</text>
+<circle cx="253" cy="312" r="25" fill="#f1f6f7" stroke="#182f38" stroke-width="2"/>
+<path d="M239 326 L267 298" stroke="#182f38" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="281" y="346" text-anchor="middle" fill="#182f38" font-size="18" font-weight="700">1</text>
+<circle cx="364" cy="312" r="25" fill="#f1f6f7" stroke="#182f38" stroke-width="2"/>
+<path d="M350 326 L378 298" stroke="#182f38" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="392" y="346" text-anchor="middle" fill="#182f38" font-size="18" font-weight="700">2</text>
+<circle cx="142" cy="414" r="25" fill="#dcf3ed" stroke="#076f68" stroke-width="2"/>
+<path d="M128 400 L156 428" stroke="#076f68" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="170" y="448" text-anchor="middle" fill="#076f68" font-size="18" font-weight="700">3</text>
+<circle cx="253" cy="414" r="25" fill="#f1f6f7" stroke="#182f38" stroke-width="2"/>
+<path d="M239 428 L267 400" stroke="#182f38" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="281" y="448" text-anchor="middle" fill="#182f38" font-size="18" font-weight="700">4</text>
+<circle cx="364" cy="414" r="25" fill="#dcf3ed" stroke="#076f68" stroke-width="2"/>
+<path d="M350 428 L378 400" stroke="#076f68" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="392" y="448" text-anchor="middle" fill="#076f68" font-size="18" font-weight="700">5</text>
+<text x="269" y="516" text-anchor="middle" fill="#076f68" font-size="19" font-weight="550">每碰一次就翻面。回程净改变 3、5 号。</text>
+<rect x="517" y="141" width="663" height="413" rx="18" fill="white"/>
+<text x="544" y="183" text-anchor="start" fill="#182f38" font-size="25" font-weight="650">两条去程在哪里合到一起？</text>
+<rect x="544" y="212" width="265" height="80" rx="12" fill="#ebf1fa"/>
+<text x="562" y="243" text-anchor="start" fill="#305784" font-size="24" font-weight="700">000100</text>
+<text x="562" y="273" text-anchor="start" fill="#305784" font-size="18" font-weight="400">走 11 步，从 2 号向北</text>
+<rect x="544" y="309" width="265" height="80" rx="12" fill="#e1f3ed"/>
+<text x="562" y="340" text-anchor="start" fill="#076f68" font-size="24" font-weight="700">000001</text>
+<text x="562" y="370" text-anchor="start" fill="#076f68" font-size="18" font-weight="400">走 7 步，从 0 号向北</text>
+<path d="M809 252 H827 Q843 252 843 269 V283 Q843 300 859 300 H879" stroke="#305784" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M809 349 H827 Q843 349 843 332 V317 Q843 300 859 300 H879" stroke="#076f68" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M870 293 L880 300 L870 307" stroke="#182f38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="886" y="235" width="265" height="130" rx="13" fill="#f3f1eb"/>
+<text x="1018" y="270" text-anchor="middle" fill="#49626a" font-size="20" font-weight="400">从 1 号的北口进</text>
+<text x="1018" y="308" text-anchor="middle" fill="#182f38" font-size="26" font-weight="700">011101</text>
+<text x="1018" y="339" text-anchor="middle" fill="#49626a" font-size="18" font-weight="400">珠子和镜位完全相同</text>
+<path d="M1018 365 V408 M1011 399 L1018 409 L1025 399" stroke="#182f38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="544" y="416" width="607" height="112" rx="12" fill="#f1f6f5"/>
+<text x="562" y="450" text-anchor="start" fill="#182f38" font-size="21" font-weight="600">再碰 1、2、5 号，到达同一东孔</text>
+<text x="562" y="487" text-anchor="start" fill="#305784" font-size="21" font-weight="600">到孔时  000100</text>
+<path d="M745 480 H913 M903 473 L914 480 L903 487" stroke="#076f68" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="828" y="514" text-anchor="middle" fill="#076f68" font-size="17" font-weight="600">原珠折返 18 步</text>
+<text x="933" y="487" text-anchor="start" fill="#076f68" font-size="21" font-weight="600">出板时  000001</text>
+<rect x="40" y="573" width="1140" height="332" rx="18" fill="white"/>
+<text x="66" y="616" text-anchor="start" fill="#182f38" font-size="26" font-weight="650">回程少走最后一步，下一趟反而更快</text>
+<text x="66" y="651" text-anchor="start" fill="#49626a" font-size="19" font-weight="400">只改变第一次到孔后的处理。此后每趟都让珠子自然折返。</text>
+<text x="181" y="691" text-anchor="middle" fill="#49626a" font-size="18" font-weight="550">第一次回程</text>
+<text x="460" y="691" text-anchor="middle" fill="#49626a" font-size="18" font-weight="550">出板或取走时</text>
+<text x="697" y="691" text-anchor="middle" fill="#49626a" font-size="18" font-weight="550">下一趟</text>
+<text x="889" y="691" text-anchor="middle" fill="#49626a" font-size="18" font-weight="550">再下一趟</text>
+<text x="1082" y="691" text-anchor="middle" fill="#49626a" font-size="18" font-weight="550">以后每趟</text>
+<rect x="64" y="703" width="1092" height="55" rx="10" fill="#edf2f8"/>
+<text x="85" y="738" text-anchor="start" fill="#305784" font-size="20" font-weight="650">0 步</text>
+<text x="164" y="738" text-anchor="start" fill="#305784" font-size="20" font-weight="550">到孔即取走</text>
+<text x="460" y="739" text-anchor="middle" fill="#305784" font-size="22" font-weight="600">000100</text>
+<text x="697" y="739" text-anchor="middle" fill="#305784" font-size="23" font-weight="700">14 步</text>
+<text x="889" y="739" text-anchor="middle" fill="#305784" font-size="23" font-weight="700">10 步</text>
+<text x="1082" y="739" text-anchor="middle" fill="#305784" font-size="23" font-weight="700">10 步</text>
+<path d="M771 731 h44 m-8 -6 l8 6 l-8 6" stroke="#305784" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M963 731 h44 m-8 -6 l8 6 l-8 6" stroke="#305784" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="64" y="765" width="1092" height="55" rx="10" fill="#fbeddf"/>
+<text x="85" y="800" text-anchor="start" fill="#a04920" font-size="20" font-weight="650">17 步</text>
+<text x="164" y="800" text-anchor="start" fill="#a04920" font-size="20" font-weight="550">差一步取走</text>
+<text x="460" y="801" text-anchor="middle" fill="#a04920" font-size="22" font-weight="600">000101</text>
+<text x="697" y="801" text-anchor="middle" fill="#a04920" font-size="23" font-weight="700">8 步</text>
+<text x="889" y="801" text-anchor="middle" fill="#a04920" font-size="23" font-weight="700">22 步</text>
+<text x="1082" y="801" text-anchor="middle" fill="#a04920" font-size="23" font-weight="700">22 步</text>
+<path d="M771 793 h44 m-8 -6 l8 6 l-8 6" stroke="#a04920" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M963 793 h44 m-8 -6 l8 6 l-8 6" stroke="#a04920" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="64" y="827" width="1092" height="55" rx="10" fill="#e2f3ed"/>
+<text x="85" y="862" text-anchor="start" fill="#076f68" font-size="20" font-weight="650">18 步</text>
+<text x="164" y="862" text-anchor="start" fill="#076f68" font-size="20" font-weight="550">自然走完</text>
+<text x="460" y="863" text-anchor="middle" fill="#076f68" font-size="22" font-weight="600">000001</text>
+<text x="697" y="863" text-anchor="middle" fill="#076f68" font-size="23" font-weight="700">10 步</text>
+<text x="889" y="863" text-anchor="middle" fill="#076f68" font-size="23" font-weight="700">10 步</text>
+<text x="1082" y="863" text-anchor="middle" fill="#076f68" font-size="23" font-weight="700">10 步</text>
+<path d="M771 855 h44 m-8 -6 l8 6 l-8 6" stroke="#076f68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M963 855 h44 m-8 -6 l8 6 l-8 6" stroke="#076f68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g></svg>
