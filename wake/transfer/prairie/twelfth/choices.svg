@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="718" viewBox="0 0 1180 718" role="img">
+<title>在原本分不开的 480 组里，哪些做法有用？</title><desc>横条是完全辨清九个接头的比例。各行按自己的全部粗糙配置或本地口序等权计算。</desc>
+<rect x="0" y="0" width="1180" height="718" rx="0" fill="#F2F6F8"/>
+<text x="38" y="56" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" fill="#162E45" font-weight="700" text-anchor="start">在原本分不开的 480 组里，哪些做法有用？</text>
+<text x="39" y="96" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#496478" font-weight="400" text-anchor="start">横条是完全辨清九个接头的比例。各行按自己的全部粗糙配置或本地口序等权计算。</text>
+<rect x="34" y="126" width="1112" height="552" rx="12" fill="white"/>
+<text x="58" y="172" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="19" fill="#496478" font-weight="600" text-anchor="start">对同动的处理</text>
+<text x="895" y="172" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="19" fill="#496478" font-weight="600" text-anchor="end">辨清比例</text>
+<text x="1119" y="172" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" fill="#496478" font-weight="600" text-anchor="end">每组计入的配置数</text>
+<line x1="315" y1="190" x2="315" y2="615" stroke="#D1DDE3" stroke-width="1" stroke-linecap="round"/>
+<text x="315" y="171" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="16" fill="#496478" font-weight="400" text-anchor="middle">0%</text>
+<line x1="427" y1="190" x2="427" y2="615" stroke="#D1DDE3" stroke-width="1" stroke-linecap="round"/>
+<text x="427" y="171" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="16" fill="#496478" font-weight="400" text-anchor="middle">25%</text>
+<line x1="539" y1="190" x2="539" y2="615" stroke="#D1DDE3" stroke-width="1" stroke-linecap="round"/>
+<text x="539" y="171" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="16" fill="#496478" font-weight="400" text-anchor="middle">50%</text>
+<line x1="651" y1="190" x2="651" y2="615" stroke="#D1DDE3" stroke-width="1" stroke-linecap="round"/>
+<text x="651" y="171" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="16" fill="#496478" font-weight="400" text-anchor="middle">75%</text>
+<line x1="763" y1="190" x2="763" y2="615" stroke="#D1DDE3" stroke-width="1" stroke-linecap="round"/>
+<text x="763" y="171" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="16" fill="#496478" font-weight="400" text-anchor="middle">100%</text>
+<text x="59" y="226" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#162E45" font-weight="400" text-anchor="start">第六拍，全部粗糙</text>
+<circle cx="315" cy="219" r="5" fill="#AD3F27" stroke="#AD3F27" stroke-width="1"/>
+<text x="895" y="226" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="21" fill="#AD3F27" font-weight="700" text-anchor="end">0.00%</text>
+<text x="1117" y="226" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#496478" font-weight="400" text-anchor="end">1</text>
+<text x="59" y="285" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#162E45" font-weight="400" text-anchor="start">第六拍，粗糙配置穷举</text>
+<rect x="315" y="267" width="263.2" height="22" rx="4" fill="#37658A"/>
+<text x="895" y="285" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="21" fill="#37658A" font-weight="700" text-anchor="end">58.75%</text>
+<text x="1117" y="285" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#496478" font-weight="400" text-anchor="end">512</text>
+<line x1="60" y1="308" x2="1118" y2="308" stroke="#D1DDE3" stroke-width="1" stroke-linecap="round"/>
+<text x="59" y="344" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#162E45" font-weight="400" text-anchor="start">连续三次，整组制动</text>
+<circle cx="315" cy="337" r="5" fill="#AD3F27" stroke="#AD3F27" stroke-width="1"/>
+<text x="895" y="344" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="21" fill="#AD3F27" font-weight="700" text-anchor="end">0.00%</text>
+<text x="1117" y="344" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#496478" font-weight="400" text-anchor="end">46,656</text>
+<text x="59" y="403" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#162E45" font-weight="400" text-anchor="start">马上选一个</text>
+<rect x="315" y="385" width="406.93" height="22" rx="4" fill="#37658A"/>
+<text x="895" y="403" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="21" fill="#37658A" font-weight="700" text-anchor="end">90.83%</text>
+<text x="1117" y="403" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#496478" font-weight="400" text-anchor="end">46,656</text>
+<text x="59" y="462" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#00756E" font-weight="700" text-anchor="start">连续三次，只选一个</text>
+<rect x="315" y="444" width="448.0" height="22" rx="4" fill="#00756E"/>
+<text x="895" y="462" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="21" fill="#00756E" font-weight="700" text-anchor="end">100.00%</text>
+<text x="1117" y="462" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#496478" font-weight="400" text-anchor="end">46,656</text>
+<text x="59" y="521" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#162E45" font-weight="400" text-anchor="start">只在第六拍选一个</text>
+<rect x="315" y="503" width="448.0" height="22" rx="4" fill="#37658A"/>
+<text x="895" y="521" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="21" fill="#37658A" font-weight="700" text-anchor="end">100.00%</text>
+<text x="1117" y="521" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#496478" font-weight="400" text-anchor="end">46,656</text>
+<text x="59" y="580" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#162E45" font-weight="400" text-anchor="start">允许选未确认接头</text>
+<rect x="315" y="562" width="448.0" height="22" rx="4" fill="#37658A"/>
+<text x="895" y="580" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="21" fill="#37658A" font-weight="700" text-anchor="end">100.00%</text>
+<text x="1117" y="580" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#496478" font-weight="400" text-anchor="end">46,656</text>
+<text x="58" y="650" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" fill="#496478" font-weight="400" text-anchor="start">前两行只让已确认且邻近疑点的接头制动。后五行由板自己比较同动读数。</text>
+</svg>
