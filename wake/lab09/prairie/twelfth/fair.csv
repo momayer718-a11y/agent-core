@@ -1,0 +1,10 @@
+schedule,n,ticks,min_per_site,max_per_site,observations,min_H,max_H,wrong_steps
+tiles,9,162,18,18,54,3,3,
+tiles,15,450,30,30,150,3,9,
+tiles,21,882,42,42,294,3,15,
+tiles,27,1458,54,54,486,3,21,
+rear_first,5,200,40,40,100,1,1,100
+rear_first,9,648,72,72,324,1,1,324
+rear_first,17,2312,136,136,1156,1,1,1156
+rear_first,33,8712,264,264,4356,1,1,4356
+rear_first,65,33800,520,520,16900,1,1,16900
