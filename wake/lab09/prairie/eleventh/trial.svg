@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="737" viewBox="0 0 1200 737" role="img"><title>同样两种起点，可以一直报同样的点名，也能在测试中分开</title>
+<rect x="0" y="0" width="1200" height="737" rx="0" fill="#ffffff"/>
+<text x="42" y="55" font-family="sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#173448">同样两种起点，可以一直报同样的点名，也能在测试中分开</text>
+<text x="42" y="94" font-family="sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#476174">九点环只看 0、3、6。每格从左到右列出这三个点后面的票数，每段最多三票。</text>
+<text x="42" y="148" font-family="sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#173448">任由合法动作发生</text>
+<text x="189" y="196" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#476174">初始</text>
+<text x="340" y="196" font-family="sans-serif" font-size="18" font-weight="500" text-anchor="middle" fill="#476174">看到 0</text>
+<text x="491" y="196" font-family="sans-serif" font-size="18" font-weight="500" text-anchor="middle" fill="#476174">看到 0</text>
+<text x="642" y="196" font-family="sans-serif" font-size="18" font-weight="500" text-anchor="middle" fill="#476174">看到 0</text>
+<text x="793" y="196" font-family="sans-serif" font-size="18" font-weight="500" text-anchor="middle" fill="#476174">看到 3</text>
+<text x="944" y="196" font-family="sans-serif" font-size="18" font-weight="500" text-anchor="middle" fill="#476174">看到 6</text>
+<text x="1095" y="196" font-family="sans-serif" font-size="18" font-weight="500" text-anchor="middle" fill="#476174">看到 0</text>
+<text x="42" y="246" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#173448">4 票</text>
+<rect x="129" y="216" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="155" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">3</text>
+<text x="189" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<text x="223" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">0</text>
+<line x1="252" y1="239" x2="274" y2="239" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="267" y1="233" x2="274" y2="239" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="267" y1="245" x2="274" y2="239" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="280" y="216" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="306" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<text x="340" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<text x="374" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<line x1="403" y1="239" x2="425" y2="239" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="418" y1="233" x2="425" y2="239" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="418" y1="245" x2="425" y2="239" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="431" y="216" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="457" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<text x="491" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<text x="525" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<line x1="554" y1="239" x2="576" y2="239" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="569" y1="233" x2="576" y2="239" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="569" y1="245" x2="576" y2="239" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="582" y="216" width="120" height="46" rx="7" fill="#e0f2ec"/>
+<text x="608" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#006d63">0</text>
+<text x="642" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#006d63">1</text>
+<text x="676" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#006d63">3</text>
+<line x1="705" y1="239" x2="727" y2="239" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="720" y1="233" x2="727" y2="239" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="720" y1="245" x2="727" y2="239" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="733" y="216" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="759" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<text x="793" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">0</text>
+<text x="827" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">3</text>
+<line x1="856" y1="239" x2="878" y2="239" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="871" y1="233" x2="878" y2="239" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="871" y1="245" x2="878" y2="239" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="884" y="216" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="910" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<text x="944" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<text x="978" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<line x1="1007" y1="239" x2="1029" y2="239" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="1022" y1="233" x2="1029" y2="239" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="1022" y1="245" x2="1029" y2="239" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="1035" y="216" width="120" height="46" rx="7" fill="#e0f2ec"/>
+<text x="1061" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#006d63">0</text>
+<text x="1095" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#006d63">1</text>
+<text x="1129" y="247" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#006d63">3</text>
+<text x="42" y="310" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#173448">5 票</text>
+<rect x="129" y="280" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="155" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">3</text>
+<text x="189" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<text x="223" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">0</text>
+<line x1="252" y1="303" x2="274" y2="303" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="267" y1="297" x2="274" y2="303" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="267" y1="309" x2="274" y2="303" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="280" y="280" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="306" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<text x="340" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<text x="374" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<line x1="403" y1="303" x2="425" y2="303" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="418" y1="297" x2="425" y2="303" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="418" y1="309" x2="425" y2="303" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="431" y="280" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="457" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<text x="491" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<text x="525" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<line x1="554" y1="303" x2="576" y2="303" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="569" y1="297" x2="576" y2="303" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="569" y1="309" x2="576" y2="303" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="582" y="280" width="120" height="46" rx="7" fill="#e0f2ec"/>
+<text x="608" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#006d63">0</text>
+<text x="642" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#006d63">2</text>
+<text x="676" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#006d63">3</text>
+<line x1="705" y1="303" x2="727" y2="303" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="720" y1="297" x2="727" y2="303" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="720" y1="309" x2="727" y2="303" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="733" y="280" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="759" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<text x="793" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<text x="827" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">3</text>
+<line x1="856" y1="303" x2="878" y2="303" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="871" y1="297" x2="878" y2="303" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="871" y1="309" x2="878" y2="303" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="884" y="280" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="910" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<text x="944" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<text x="978" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<line x1="1007" y1="303" x2="1029" y2="303" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="1022" y1="297" x2="1029" y2="303" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="1022" y1="309" x2="1029" y2="303" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="1035" y="280" width="120" height="46" rx="7" fill="#e0f2ec"/>
+<text x="1061" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#006d63">0</text>
+<text x="1095" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#006d63">2</text>
+<text x="1129" y="311" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#006d63">3</text>
+<text x="42" y="364" font-family="sans-serif" font-size="19" font-weight="600" text-anchor="start" fill="#006d63">每行的两个绿色格相同。此后 3、6、0 可以一直重复，两种总数都能做到。</text>
+<line x1="42" y1="392" x2="1157" y2="392" stroke="#d4dfe5" stroke-width="1" stroke-linecap="round"/>
+<text x="42" y="437" font-family="sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#173448">从同样的段票数出发，重复请求 0、3、0</text>
+<text x="189" y="485" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#476174">初始</text>
+<text x="340" y="485" font-family="sans-serif" font-size="18" font-weight="500" text-anchor="middle" fill="#476174">请求 0</text>
+<text x="491" y="485" font-family="sans-serif" font-size="18" font-weight="500" text-anchor="middle" fill="#476174">请求 3</text>
+<text x="642" y="485" font-family="sans-serif" font-size="18" font-weight="500" text-anchor="middle" fill="#476174">请求 0</text>
+<text x="793" y="485" font-family="sans-serif" font-size="18" font-weight="500" text-anchor="middle" fill="#476174">请求 0</text>
+<text x="944" y="485" font-family="sans-serif" font-size="18" font-weight="500" text-anchor="middle" fill="#476174">请求 3</text>
+<text x="1095" y="485" font-family="sans-serif" font-size="18" font-weight="500" text-anchor="middle" fill="#476174">请求 0</text>
+<text x="42" y="535" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#173448">4 票</text>
+<rect x="129" y="505" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="155" y="536" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">3</text>
+<text x="189" y="536" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<text x="223" y="536" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">0</text>
+<line x1="252" y1="528" x2="274" y2="528" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="267" y1="522" x2="274" y2="528" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="267" y1="534" x2="274" y2="528" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="280" y="505" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="306" y="536" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<text x="340" y="536" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<text x="374" y="536" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<line x1="403" y1="528" x2="425" y2="528" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="418" y1="522" x2="425" y2="528" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="418" y1="534" x2="425" y2="528" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="431" y="505" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="457" y="536" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">3</text>
+<text x="491" y="536" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">0</text>
+<text x="525" y="536" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<line x1="554" y1="528" x2="576" y2="528" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="569" y1="522" x2="576" y2="528" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="569" y1="534" x2="576" y2="528" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="582" y="505" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="608" y="536" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<text x="642" y="536" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">0</text>
+<text x="676" y="536" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<line x1="705" y1="528" x2="727" y2="528" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="720" y1="522" x2="727" y2="528" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="720" y1="534" x2="727" y2="528" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="733" y="505" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="759" y="536" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<text x="793" y="536" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">0</text>
+<text x="827" y="536" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">3</text>
+<line x1="856" y1="528" x2="878" y2="528" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="871" y1="522" x2="878" y2="528" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="871" y1="534" x2="878" y2="528" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="884" y="505" width="120" height="46" rx="8" fill="#a8401b"/>
+<text x="944" y="535" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#ffffff">拒绝</text>
+<text x="42" y="599" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#173448">5 票</text>
+<rect x="129" y="569" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="155" y="600" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">3</text>
+<text x="189" y="600" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<text x="223" y="600" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">0</text>
+<line x1="252" y1="592" x2="274" y2="592" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="267" y1="586" x2="274" y2="592" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="267" y1="598" x2="274" y2="592" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="280" y="569" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="306" y="600" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<text x="340" y="600" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<text x="374" y="600" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<line x1="403" y1="592" x2="425" y2="592" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="418" y1="586" x2="425" y2="592" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="418" y1="598" x2="425" y2="592" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="431" y="569" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="457" y="600" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">3</text>
+<text x="491" y="600" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<text x="525" y="600" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<line x1="554" y1="592" x2="576" y2="592" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="569" y1="586" x2="576" y2="592" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="569" y1="598" x2="576" y2="592" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="582" y="569" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="608" y="600" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<text x="642" y="600" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<text x="676" y="600" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<line x1="705" y1="592" x2="727" y2="592" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="720" y1="586" x2="727" y2="592" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="720" y1="598" x2="727" y2="592" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="733" y="569" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="759" y="600" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<text x="793" y="600" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">1</text>
+<text x="827" y="600" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">3</text>
+<line x1="856" y1="592" x2="878" y2="592" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="871" y1="586" x2="878" y2="592" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="871" y1="598" x2="878" y2="592" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="884" y="569" width="120" height="46" rx="7" fill="#f1f5f7"/>
+<text x="910" y="600" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">2</text>
+<text x="944" y="600" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">0</text>
+<text x="978" y="600" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#173448">3</text>
+<line x1="1007" y1="592" x2="1029" y2="592" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="1022" y1="586" x2="1029" y2="592" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<line x1="1022" y1="598" x2="1029" y2="592" stroke="#476174" stroke-width="2" stroke-linecap="round"/>
+<rect x="1035" y="569" width="120" height="46" rx="8" fill="#a8401b"/>
+<text x="1095" y="599" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#ffffff">拒绝</text>
+<text x="42" y="651" font-family="sans-serif" font-size="19" font-weight="600" text-anchor="start" fill="#a8401b">四票时，点 3 后面没有票。五票时，点 3 还能动，下一次轮到点 0，去处却已满。</text>
+<text x="42" y="706" font-family="sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#476174">这里按原环上的点名写请求。把 0、3、6 依次改叫 0、1、2，就是循环测试 0、1、0。</text>
+</svg>
