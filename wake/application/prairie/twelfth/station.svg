@@ -1,0 +1,285 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="980" viewBox="0 0 1440 980" role="img" aria-labelledby="title desc">
+<title id="title">固定工位在左倾与上倾后先后发挥不同作用</title>
+<desc id="desc">18 件料台有三格短轨和十五格长轨。左倾后工位接触两处短轨，上倾后接触一短一长。底部展示一个要等三十圈的装载。</desc>
+<rect x="0" y="0" width="1440" height="980" rx="0" fill="#F7F8F6" stroke="none" stroke-width="0"/>
+<rect x="54" y="43" width="7" height="46" rx="2" fill="#006C63" stroke="none" stroke-width="0"/>
+<text x="80" y="80" text-anchor="start" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="41" font-weight="680">一处固定工位，先收拢，再跨轨交换</text>
+<text x="80" y="125" text-anchor="start" fill="#456071" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="450">每次倾到底，只要框内两格都有件，就把较轻的留在上格。</text>
+<rect x="909" y="42" width="26" height="26" rx="5" fill="#006C63" stroke="none" stroke-width="0"/>
+<text x="948" y="64" text-anchor="start" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">短轨 A</text>
+<rect x="1080" y="42" width="26" height="26" rx="5" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1119" y="64" text-anchor="start" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">长轨 B</text>
+<rect x="1245" y="42" width="26" height="26" rx="5" fill="none" stroke="#B14A14" stroke-width="4"/>
+<text x="1285" y="64" text-anchor="start" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">工位</text>
+<text x="909" y="122" text-anchor="start" fill="#456071" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="450">数字追踪槽位，工位只交换料件。</text>
+<rect x="54" y="155" width="1332" height="1" rx="0" fill="#CBD7D9" stroke="none" stroke-width="0"/>
+<text x="176" y="205" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="680">圈初</text>
+<rect x="78" y="227" width="196" height="334" rx="10" fill="#FFFFFF" stroke="#BACBCF" stroke-width="2"/>
+<rect x="87" y="236" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="107" y="264" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">0</text>
+<rect x="133" y="236" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="153" y="264" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">1</text>
+<rect x="179" y="236" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="199" y="264" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">2</text>
+<rect x="225" y="236" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="245" y="264" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">3</text>
+<rect x="87" y="282" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="107" y="310" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">4</text>
+<rect x="133" y="282" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="153" y="310" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">5</text>
+<rect x="179" y="282" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="199" y="310" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">6</text>
+<rect x="225" y="282" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="245" y="310" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">7</text>
+<rect x="87" y="328" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="107" y="356" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">8</text>
+<rect x="133" y="328" width="40" height="40" rx="6" fill="#006C63" stroke="none" stroke-width="0"/>
+<text x="153" y="356" text-anchor="middle" fill="white" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">9</text>
+<rect x="179" y="328" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="199" y="356" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">10</text>
+<rect x="225" y="328" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="87" y="374" width="40" height="40" rx="6" fill="#006C63" stroke="none" stroke-width="0"/>
+<text x="107" y="402" text-anchor="middle" fill="white" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">11</text>
+<rect x="133" y="374" width="40" height="40" rx="6" fill="#006C63" stroke="none" stroke-width="0"/>
+<text x="153" y="402" text-anchor="middle" fill="white" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">12</text>
+<rect x="179" y="374" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="225" y="374" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="87" y="420" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="107" y="448" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">13</text>
+<rect x="133" y="420" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="153" y="448" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">14</text>
+<rect x="179" y="420" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="225" y="420" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="87" y="466" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="107" y="494" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">15</text>
+<rect x="133" y="466" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="153" y="494" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">16</text>
+<rect x="179" y="466" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="225" y="466" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="87" y="512" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="107" y="540" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">17</text>
+<rect x="133" y="512" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="179" y="512" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="225" y="512" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="130" y="371" width="46" height="92" rx="8" fill="none" stroke="#B14A14" stroke-width="4"/>
+<text x="176" y="603" text-anchor="middle" fill="#456071" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="450">圈初不比较</text>
+<path d="M 296 392 h 30 m -10 -10 l 10 10 -10 10" fill="none" stroke="#849DA5" stroke-width="3" stroke-linecap="round"/>
+<text x="448" y="205" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="680">R   向右</text>
+<rect x="350" y="227" width="196" height="334" rx="10" fill="#FFFFFF" stroke="#BACBCF" stroke-width="2"/>
+<rect x="359" y="236" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="379" y="264" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">0</text>
+<rect x="405" y="236" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="425" y="264" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">1</text>
+<rect x="451" y="236" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="471" y="264" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">2</text>
+<rect x="497" y="236" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="517" y="264" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">3</text>
+<rect x="359" y="282" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="379" y="310" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">4</text>
+<rect x="405" y="282" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="425" y="310" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">5</text>
+<rect x="451" y="282" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="471" y="310" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">6</text>
+<rect x="497" y="282" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="517" y="310" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">7</text>
+<rect x="359" y="328" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="405" y="328" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="425" y="356" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">8</text>
+<rect x="451" y="328" width="40" height="40" rx="6" fill="#006C63" stroke="none" stroke-width="0"/>
+<text x="471" y="356" text-anchor="middle" fill="white" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">9</text>
+<rect x="497" y="328" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="517" y="356" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">10</text>
+<rect x="359" y="374" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="405" y="374" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="451" y="374" width="40" height="40" rx="6" fill="#006C63" stroke="none" stroke-width="0"/>
+<text x="471" y="402" text-anchor="middle" fill="white" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">11</text>
+<rect x="497" y="374" width="40" height="40" rx="6" fill="#006C63" stroke="none" stroke-width="0"/>
+<text x="517" y="402" text-anchor="middle" fill="white" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">12</text>
+<rect x="359" y="420" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="405" y="420" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="451" y="420" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="471" y="448" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">13</text>
+<rect x="497" y="420" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="517" y="448" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">14</text>
+<rect x="359" y="466" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="405" y="466" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="451" y="466" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="471" y="494" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">15</text>
+<rect x="497" y="466" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="517" y="494" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">16</text>
+<rect x="359" y="512" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="405" y="512" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="451" y="512" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="497" y="512" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="517" y="540" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">17</text>
+<rect x="402" y="371" width="46" height="92" rx="8" fill="none" stroke="#B14A14" stroke-width="4"/>
+<text x="448" y="603" text-anchor="middle" fill="#456071" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="450">两格都空</text>
+<path d="M 568 392 h 30 m -10 -10 l 10 10 -10 10" fill="none" stroke="#849DA5" stroke-width="3" stroke-linecap="round"/>
+<text x="720" y="205" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="680">D   向下</text>
+<rect x="622" y="227" width="196" height="334" rx="10" fill="#FFFFFF" stroke="#BACBCF" stroke-width="2"/>
+<rect x="631" y="236" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="677" y="236" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="723" y="236" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="769" y="236" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="789" y="264" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">3</text>
+<rect x="631" y="282" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="677" y="282" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="723" y="282" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="743" y="310" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">2</text>
+<rect x="769" y="282" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="789" y="310" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">7</text>
+<rect x="631" y="328" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="677" y="328" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="723" y="328" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="743" y="356" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">6</text>
+<rect x="769" y="328" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="789" y="356" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">10</text>
+<rect x="631" y="374" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="677" y="374" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="723" y="374" width="40" height="40" rx="6" fill="#006C63" stroke="none" stroke-width="0"/>
+<text x="743" y="402" text-anchor="middle" fill="white" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">9</text>
+<rect x="769" y="374" width="40" height="40" rx="6" fill="#006C63" stroke="none" stroke-width="0"/>
+<text x="789" y="402" text-anchor="middle" fill="white" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">12</text>
+<rect x="631" y="420" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="677" y="420" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="697" y="448" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">1</text>
+<rect x="723" y="420" width="40" height="40" rx="6" fill="#006C63" stroke="none" stroke-width="0"/>
+<text x="743" y="448" text-anchor="middle" fill="white" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">11</text>
+<rect x="769" y="420" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="789" y="448" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">14</text>
+<rect x="631" y="466" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="651" y="494" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">0</text>
+<rect x="677" y="466" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="697" y="494" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">5</text>
+<rect x="723" y="466" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="743" y="494" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">13</text>
+<rect x="769" y="466" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="789" y="494" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">16</text>
+<rect x="631" y="512" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="651" y="540" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">4</text>
+<rect x="677" y="512" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="697" y="540" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">8</text>
+<rect x="723" y="512" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="743" y="540" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">15</text>
+<rect x="769" y="512" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="789" y="540" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">17</text>
+<rect x="674" y="371" width="46" height="92" rx="8" fill="none" stroke="#B14A14" stroke-width="4"/>
+<text x="720" y="603" text-anchor="middle" fill="#456071" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="450">只有下格有件</text>
+<path d="M 840 392 h 30 m -10 -10 l 10 10 -10 10" fill="none" stroke="#849DA5" stroke-width="3" stroke-linecap="round"/>
+<text x="992" y="205" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="680">L   向左</text>
+<rect x="894" y="227" width="196" height="334" rx="10" fill="#FFFFFF" stroke="#BACBCF" stroke-width="2"/>
+<rect x="903" y="236" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="923" y="264" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">3</text>
+<rect x="949" y="236" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="995" y="236" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="1041" y="236" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="903" y="282" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="923" y="310" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">2</text>
+<rect x="949" y="282" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="969" y="310" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">7</text>
+<rect x="995" y="282" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="1041" y="282" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="903" y="328" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="923" y="356" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">6</text>
+<rect x="949" y="328" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="969" y="356" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">10</text>
+<rect x="995" y="328" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="1041" y="328" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="903" y="374" width="40" height="40" rx="6" fill="#006C63" stroke="none" stroke-width="0"/>
+<text x="923" y="402" text-anchor="middle" fill="white" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">9</text>
+<rect x="949" y="374" width="40" height="40" rx="6" fill="#006C63" stroke="none" stroke-width="0"/>
+<text x="969" y="402" text-anchor="middle" fill="white" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">12</text>
+<rect x="995" y="374" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="1041" y="374" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="903" y="420" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="923" y="448" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">1</text>
+<rect x="949" y="420" width="40" height="40" rx="6" fill="#006C63" stroke="none" stroke-width="0"/>
+<text x="969" y="448" text-anchor="middle" fill="white" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">11</text>
+<rect x="995" y="420" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1015" y="448" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">14</text>
+<rect x="1041" y="420" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="903" y="466" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="923" y="494" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">0</text>
+<rect x="949" y="466" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="969" y="494" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">5</text>
+<rect x="995" y="466" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1015" y="494" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">13</text>
+<rect x="1041" y="466" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1061" y="494" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">16</text>
+<rect x="903" y="512" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="923" y="540" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">4</text>
+<rect x="949" y="512" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="969" y="540" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">8</text>
+<rect x="995" y="512" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1015" y="540" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">15</text>
+<rect x="1041" y="512" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1061" y="540" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">17</text>
+<rect x="946" y="371" width="46" height="92" rx="8" fill="none" stroke="#B14A14" stroke-width="4"/>
+<text x="992" y="603" text-anchor="middle" fill="#B14A14" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">短轨内部收拢</text>
+<path d="M 1112 392 h 30 m -10 -10 l 10 10 -10 10" fill="none" stroke="#849DA5" stroke-width="3" stroke-linecap="round"/>
+<text x="1264" y="205" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="680">U   向上</text>
+<rect x="1166" y="227" width="196" height="334" rx="10" fill="#FFFFFF" stroke="#BACBCF" stroke-width="2"/>
+<rect x="1175" y="236" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1195" y="264" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">3</text>
+<rect x="1221" y="236" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1241" y="264" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">7</text>
+<rect x="1267" y="236" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1287" y="264" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">14</text>
+<rect x="1313" y="236" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1333" y="264" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">16</text>
+<rect x="1175" y="282" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1195" y="310" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">2</text>
+<rect x="1221" y="282" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1241" y="310" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">10</text>
+<rect x="1267" y="282" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1287" y="310" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">13</text>
+<rect x="1313" y="282" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1333" y="310" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">17</text>
+<rect x="1175" y="328" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1195" y="356" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">6</text>
+<rect x="1221" y="328" width="40" height="40" rx="6" fill="#006C63" stroke="none" stroke-width="0"/>
+<text x="1241" y="356" text-anchor="middle" fill="white" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">12</text>
+<rect x="1267" y="328" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1287" y="356" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">15</text>
+<rect x="1313" y="328" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="1175" y="374" width="40" height="40" rx="6" fill="#006C63" stroke="none" stroke-width="0"/>
+<text x="1195" y="402" text-anchor="middle" fill="white" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">9</text>
+<rect x="1221" y="374" width="40" height="40" rx="6" fill="#006C63" stroke="none" stroke-width="0"/>
+<text x="1241" y="402" text-anchor="middle" fill="white" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">11</text>
+<rect x="1267" y="374" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="1313" y="374" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="1175" y="420" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1195" y="448" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">1</text>
+<rect x="1221" y="420" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1241" y="448" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">5</text>
+<rect x="1267" y="420" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="1313" y="420" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="1175" y="466" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1195" y="494" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">0</text>
+<rect x="1221" y="466" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1241" y="494" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">8</text>
+<rect x="1267" y="466" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="1313" y="466" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="1175" y="512" width="40" height="40" rx="6" fill="#DFE8EB" stroke="none" stroke-width="0"/>
+<text x="1195" y="540" text-anchor="middle" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">4</text>
+<rect x="1221" y="512" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="1267" y="512" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="1313" y="512" width="40" height="40" rx="6" fill="#F4F6F6" stroke="none" stroke-width="0"/>
+<rect x="1218" y="371" width="46" height="92" rx="8" fill="none" stroke="#B14A14" stroke-width="4"/>
+<text x="1264" y="603" text-anchor="middle" fill="#B14A14" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="680">两轨之间交换</text>
+<text x="59" y="660" text-anchor="start" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="680">左倾后，框内较重的件被送到 11。上倾后，11 和长轨的 5 恰好同框。</text>
+<rect x="54" y="700" width="1332" height="236" rx="18" fill="#E6EFEC" stroke="none" stroke-width="0"/>
+<text x="86" y="748" text-anchor="start" fill="#006C63" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="29" font-weight="680">为什么要等 30 圈</text>
+<text x="366" y="747" text-anchor="start" fill="#456071" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="450">轻件起初在 2、11、14。目标是让它们都留在 9、11、12。</text>
+<text x="86" y="811" text-anchor="start" fill="#006C63" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680">第 14 圈</text>
+<text x="86" y="852" text-anchor="start" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="680">换走一件重件</text>
+<text x="86" y="894" text-anchor="start" fill="#456071" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="450">圈末轻件在 5、11、12</text>
+<rect x="448" y="782" width="2" height="121" rx="0" fill="#BBD1C9" stroke="none" stroke-width="0"/>
+<text x="476" y="811" text-anchor="start" fill="#006C63" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680">第 15 圈</text>
+<text x="476" y="852" text-anchor="start" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="680">下一件重件还没到，错过轻件</text>
+<text x="476" y="894" text-anchor="start" fill="#456071" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="450">圈末轻件在 9、12、14</text>
+<rect x="934" y="782" width="2" height="121" rx="0" fill="#BBD1C9" stroke="none" stroke-width="0"/>
+<text x="962" y="811" text-anchor="start" fill="#006C63" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="680">第 30 圈</text>
+<text x="962" y="852" text-anchor="start" fill="#152F3C" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="680">轻件绕行一圈，终于分好</text>
+<text x="962" y="894" text-anchor="start" fill="#456071" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="450">圈末轻件在 9、11、12</text>
+</svg>
