@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="440" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+<title id="title">十人反例中，正量为什么多留了一天？</title><desc id="desc">第四、五天的会面分别沿四人环和六人环进行，四名正数持有者只在内部换搭档。</desc>
+<style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="1100" height="440" fill="#ffffff"/>
+<text x="36" y="46" font-size="29" font-weight="650" fill="#132e3d" text-anchor="start">十人反例中，正量为什么多留了一天？</text>
+<text x="36" y="82" font-size="17" font-weight="400" fill="#496271" text-anchor="start">圆内为人员编号，旁边是第 4 天结束时的个人读数。</text>
+<line x1="715" y1="74" x2="757" y2="74" stroke="#132e3d" stroke-width="4"/>
+<text x="773" y="81" font-size="17" font-weight="400" fill="#132e3d" text-anchor="start">第 4 天</text>
+<line x1="891" y1="74" x2="933" y2="74" stroke="#496271" stroke-width="4" stroke-dasharray="7 5"/>
+<text x="949" y="81" font-size="17" font-weight="400" fill="#132e3d" text-anchor="start">第 5 天</text>
+<line x1="35" y1="103" x2="1065" y2="103" stroke="#c9d5d9" stroke-width="1"/>
+<line x1="135" y1="194" x2="355" y2="194" stroke="#132e3d" stroke-width="4"/>
+<line x1="355" y1="194" x2="355" y2="328" stroke="#496271" stroke-width="4" stroke-dasharray="7 5"/>
+<line x1="355" y1="328" x2="135" y2="328" stroke="#132e3d" stroke-width="4"/>
+<line x1="135" y1="328" x2="135" y2="194" stroke="#496271" stroke-width="4" stroke-dasharray="7 5"/>
+<circle cx="135" cy="194" r="26" fill="#007669"/>
+<text x="135" y="202" font-size="23" font-weight="650" fill="#ffffff" text-anchor="middle">3</text>
+<text x="135" y="153" font-size="19" font-weight="600" fill="#007669" text-anchor="middle">+2/16</text>
+<circle cx="355" cy="194" r="26" fill="#007669"/>
+<text x="355" y="202" font-size="23" font-weight="650" fill="#ffffff" text-anchor="middle">4</text>
+<text x="355" y="153" font-size="19" font-weight="600" fill="#007669" text-anchor="middle">+2/16</text>
+<circle cx="355" cy="328" r="26" fill="#007669"/>
+<text x="355" y="336" font-size="23" font-weight="650" fill="#ffffff" text-anchor="middle">9</text>
+<text x="355" y="385" font-size="19" font-weight="600" fill="#007669" text-anchor="middle">+3/16</text>
+<circle cx="135" cy="328" r="26" fill="#007669"/>
+<text x="135" y="336" font-size="23" font-weight="650" fill="#ffffff" text-anchor="middle">6</text>
+<text x="135" y="385" font-size="19" font-weight="600" fill="#007669" text-anchor="middle">+3/16</text>
+<line x1="597" y1="194" x2="780" y2="194" stroke="#132e3d" stroke-width="4"/>
+<line x1="780" y1="194" x2="963" y2="194" stroke="#496271" stroke-width="4" stroke-dasharray="7 5"/>
+<line x1="963" y1="194" x2="963" y2="328" stroke="#132e3d" stroke-width="4"/>
+<line x1="963" y1="328" x2="780" y2="328" stroke="#496271" stroke-width="4" stroke-dasharray="7 5"/>
+<line x1="780" y1="328" x2="597" y2="328" stroke="#132e3d" stroke-width="4"/>
+<line x1="597" y1="328" x2="597" y2="194" stroke="#496271" stroke-width="4" stroke-dasharray="7 5"/>
+<circle cx="597" cy="194" r="26" fill="#bd492a"/>
+<text x="597" y="202" font-size="23" font-weight="650" fill="#ffffff" text-anchor="middle">0</text>
+<text x="597" y="153" font-size="19" font-weight="600" fill="#bd492a" text-anchor="middle">−2/16</text>
+<circle cx="780" cy="194" r="26" fill="#bd492a"/>
+<text x="780" y="202" font-size="23" font-weight="650" fill="#ffffff" text-anchor="middle">5</text>
+<text x="780" y="153" font-size="19" font-weight="600" fill="#bd492a" text-anchor="middle">−2/16</text>
+<circle cx="963" cy="194" r="26" fill="#496271"/>
+<text x="963" y="202" font-size="23" font-weight="650" fill="#ffffff" text-anchor="middle">1</text>
+<text x="963" y="153" font-size="19" font-weight="600" fill="#496271" text-anchor="middle">0</text>
+<circle cx="963" cy="328" r="26" fill="#496271"/>
+<text x="963" y="336" font-size="23" font-weight="650" fill="#ffffff" text-anchor="middle">2</text>
+<text x="963" y="385" font-size="19" font-weight="600" fill="#496271" text-anchor="middle">0</text>
+<circle cx="780" cy="328" r="26" fill="#bd492a"/>
+<text x="780" y="336" font-size="23" font-weight="650" fill="#ffffff" text-anchor="middle">8</text>
+<text x="780" y="385" font-size="19" font-weight="600" fill="#bd492a" text-anchor="middle">−3/16</text>
+<circle cx="597" cy="328" r="26" fill="#bd492a"/>
+<text x="597" y="336" font-size="23" font-weight="650" fill="#ffffff" text-anchor="middle">7</text>
+<text x="597" y="385" font-size="19" font-weight="600" fill="#bd492a" text-anchor="middle">−3/16</text>
+<line x1="478" y1="125" x2="478" y2="391" stroke="#c9d5d9" stroke-width="1"/>
+<text x="245" y="269" font-size="19" font-weight="600" fill="#007669" text-anchor="middle">四人合计 +5/8</text>
+<text x="780" y="269" font-size="19" font-weight="600" fill="#bd492a" text-anchor="middle">六人合计 −5/8</text>
+<text x="550" y="424" font-size="17" font-weight="400" fill="#496271" text-anchor="middle">第 5 天，四人仍只在彼此之间取平均，其余六人的读数都不大于零。</text>
+</svg>
