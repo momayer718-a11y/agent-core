@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="590" viewBox="0 0 1140 590" role="img">
+<title>四张单都不去 0 和 1，为什么两端重新接通了？</title>
+<rect width="1140" height="590" fill="#f5f8f9"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="36" y="49" font-size="29" text-anchor="start" fill="#17334a" font-weight="650">四张单都不去 0 和 1，为什么两端重新接通了？</text>
+<text x="36" y="91" font-size="21" text-anchor="start" fill="#486070" font-weight="400">过去依次走 02、03、14、15。未来固定为 23、45、24、35。图中只画接手者回来前仍有脚印的路。</text>
+<rect x="32" y="119" rx="15" width="340" height="401" fill="white"/>
+<text x="202" y="165" font-size="24" text-anchor="middle" fill="#275da0" font-weight="650">准时到场</text>
+<line x1="140" y1="303" x2="264" y2="303" stroke="#275da0" stroke-width="8" stroke-linecap="round"/>
+<line x1="140" y1="303" x2="89" y2="217" stroke="#97acb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="140" y1="303" x2="89" y2="389" stroke="#97acb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="264" y1="303" x2="315" y2="217" stroke="#97acb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="264" y1="303" x2="315" y2="389" stroke="#97acb4" stroke-width="5" stroke-linecap="round"/>
+<circle cx="140" cy="303" r="21" fill="#275da0"/>
+<text x="140" y="310" font-size="21" text-anchor="middle" fill="white" font-weight="650">0</text>
+<circle cx="264" cy="303" r="21" fill="#275da0"/>
+<text x="264" y="310" font-size="21" text-anchor="middle" fill="white" font-weight="650">1</text>
+<circle cx="89" cy="217" r="21" fill="#17334a"/>
+<text x="89" y="224" font-size="21" text-anchor="middle" fill="white" font-weight="650">2</text>
+<circle cx="89" cy="389" r="21" fill="#17334a"/>
+<text x="89" y="396" font-size="21" text-anchor="middle" fill="white" font-weight="650">3</text>
+<circle cx="315" cy="217" r="21" fill="#17334a"/>
+<text x="315" y="224" font-size="21" text-anchor="middle" fill="white" font-weight="650">4</text>
+<circle cx="315" cy="389" r="21" fill="#17334a"/>
+<text x="315" y="396" font-size="21" text-anchor="middle" fill="white" font-weight="650">5</text>
+<text x="202" y="453" font-size="20" text-anchor="middle" fill="#486070" font-weight="400">24 沿 2—0—1—4 走</text>
+<text x="202" y="492" font-size="22" text-anchor="middle" fill="#275da0" font-weight="650">遮住 01 就断开</text>
+<rect x="400" y="119" rx="15" width="340" height="401" fill="white"/>
+<text x="570" y="165" font-size="24" text-anchor="middle" fill="#007566" font-weight="650">失约，保留旧印</text>
+<line x1="508" y1="303" x2="457" y2="217" stroke="#007566" stroke-width="8" stroke-linecap="round"/>
+<line x1="508" y1="303" x2="457" y2="389" stroke="#97acb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="632" y1="303" x2="683" y2="217" stroke="#007566" stroke-width="8" stroke-linecap="round"/>
+<line x1="632" y1="303" x2="683" y2="389" stroke="#97acb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="457" y1="217" x2="683" y2="217" stroke="#007566" stroke-width="8" stroke-linecap="round"/>
+<circle cx="508" cy="303" r="21" fill="#007566"/>
+<text x="508" y="310" font-size="21" text-anchor="middle" fill="white" font-weight="650">0</text>
+<circle cx="632" cy="303" r="21" fill="#007566"/>
+<text x="632" y="310" font-size="21" text-anchor="middle" fill="white" font-weight="650">1</text>
+<circle cx="457" cy="217" r="21" fill="#17334a"/>
+<text x="457" y="224" font-size="21" text-anchor="middle" fill="white" font-weight="650">2</text>
+<circle cx="457" cy="389" r="21" fill="#17334a"/>
+<text x="457" y="396" font-size="21" text-anchor="middle" fill="white" font-weight="650">3</text>
+<circle cx="683" cy="217" r="21" fill="#17334a"/>
+<text x="683" y="224" font-size="21" text-anchor="middle" fill="white" font-weight="650">4</text>
+<circle cx="683" cy="389" r="21" fill="#17334a"/>
+<text x="683" y="396" font-size="21" text-anchor="middle" fill="white" font-weight="650">5</text>
+<text x="570" y="453" font-size="20" text-anchor="middle" fill="#486070" font-weight="400">24 新开 2—4</text>
+<text x="570" y="492" font-size="22" text-anchor="middle" fill="#007566" font-weight="650">替路 0—2—4—1 接通</text>
+<rect x="768" y="119" rx="15" width="340" height="401" fill="white"/>
+<text x="938" y="165" font-size="24" text-anchor="middle" fill="#a94725" font-weight="650">失约，抹去旧印</text>
+<line x1="825" y1="217" x2="825" y2="389" stroke="#97acb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="825" y1="217" x2="1051" y2="217" stroke="#97acb4" stroke-width="5" stroke-linecap="round"/>
+<line x1="1051" y1="217" x2="1051" y2="389" stroke="#97acb4" stroke-width="5" stroke-linecap="round"/>
+<circle cx="876" cy="303" r="21" fill="#a94725"/>
+<text x="876" y="310" font-size="21" text-anchor="middle" fill="white" font-weight="650">0</text>
+<circle cx="1000" cy="303" r="21" fill="#a94725"/>
+<text x="1000" y="310" font-size="21" text-anchor="middle" fill="white" font-weight="650">1</text>
+<circle cx="825" cy="217" r="21" fill="#17334a"/>
+<text x="825" y="224" font-size="21" text-anchor="middle" fill="white" font-weight="650">2</text>
+<circle cx="825" cy="389" r="21" fill="#17334a"/>
+<text x="825" y="396" font-size="21" text-anchor="middle" fill="white" font-weight="650">3</text>
+<circle cx="1051" cy="217" r="21" fill="#17334a"/>
+<text x="1051" y="224" font-size="21" text-anchor="middle" fill="white" font-weight="650">4</text>
+<circle cx="1051" cy="389" r="21" fill="#17334a"/>
+<text x="1051" y="396" font-size="21" text-anchor="middle" fill="white" font-weight="650">5</text>
+<text x="938" y="453" font-size="20" text-anchor="middle" fill="#486070" font-weight="400">23、45 各自穿沙</text>
+<text x="938" y="492" font-size="22" text-anchor="middle" fill="#a94725" font-weight="650">0 和 1 都无人经过</text>
+<text x="36" y="562" font-size="22" text-anchor="start" fill="#17334a" font-weight="550">关键在前两单。23 经过 0，45 经过 1，旧脚印到期前又被踩了一遍。</text>
+</g>
+</svg>
