@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="412" viewBox="0 0 1080 412">
+<title>十格环上每拍与甲相遇的珠</title>
+<desc>撤走 B 后第三拍甲减速，C 和 D 开始交替。若 C 不刹，第八拍脱开。</desc>
+<rect width="1080" height="412" rx="16" fill="#f6f8f7"/>
+<g font-family="sans-serif" fill="#132d39">
+<text x="32" y="44" text-anchor="start" font-size="26" font-weight="700" fill="#132d39">同一段过去，三种后续</text>
+<text x="32" y="76" text-anchor="start" font-size="17" font-weight="400" fill="#132d39">字母表示这一拍与甲同格的珠。空点表示没有相遇。</text>
+<rect x="544" y="126" width="50" height="212" rx="8" fill="#fce6bf"/>
+<path d="M444 123V338" stroke="#617984" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="32" y="115" text-anchor="start" font-size="16" font-weight="400" fill="#132d39">相对拍数</text>
+<text x="219" y="115" text-anchor="middle" font-size="16" font-weight="400" fill="#132d39">-4</text>
+<text x="269" y="115" text-anchor="middle" font-size="16" font-weight="400" fill="#132d39">-3</text>
+<text x="319" y="115" text-anchor="middle" font-size="16" font-weight="400" fill="#132d39">-2</text>
+<text x="369" y="115" text-anchor="middle" font-size="16" font-weight="400" fill="#132d39">-1</text>
+<text x="419" y="115" text-anchor="middle" font-size="16" font-weight="400" fill="#132d39">0</text>
+<text x="469" y="115" text-anchor="middle" font-size="16" font-weight="400" fill="#132d39">1</text>
+<text x="519" y="115" text-anchor="middle" font-size="16" font-weight="400" fill="#132d39">2</text>
+<text x="569" y="115" text-anchor="middle" font-size="16" font-weight="400" fill="#132d39">3</text>
+<text x="619" y="115" text-anchor="middle" font-size="16" font-weight="400" fill="#132d39">4</text>
+<text x="669" y="115" text-anchor="middle" font-size="16" font-weight="400" fill="#132d39">5</text>
+<text x="719" y="115" text-anchor="middle" font-size="16" font-weight="400" fill="#132d39">6</text>
+<text x="769" y="115" text-anchor="middle" font-size="16" font-weight="400" fill="#132d39">7</text>
+<text x="819" y="115" text-anchor="middle" font-size="16" font-weight="400" fill="#132d39">8</text>
+<text x="869" y="115" text-anchor="middle" font-size="16" font-weight="400" fill="#132d39">9</text>
+<text x="919" y="115" text-anchor="middle" font-size="16" font-weight="400" fill="#132d39">10</text>
+<text x="969" y="115" text-anchor="middle" font-size="16" font-weight="400" fill="#132d39">11</text>
+<text x="1019" y="115" text-anchor="middle" font-size="16" font-weight="400" fill="#132d39">12</text>
+<text x="32" y="161" text-anchor="start" font-size="18" font-weight="400" fill="#132d39">保留 B</text>
+<circle cx="219" cy="155" r="17" fill="#385773"/>
+<text x="219" y="161" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">A</text>
+<circle cx="269" cy="155" r="3" fill="#96a9b0"/>
+<circle cx="319" cy="155" r="17" fill="#385773"/>
+<text x="319" y="161" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">B</text>
+<circle cx="369" cy="155" r="3" fill="#96a9b0"/>
+<circle cx="419" cy="155" r="17" fill="#385773"/>
+<text x="419" y="161" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">A</text>
+<circle cx="469" cy="155" r="3" fill="#96a9b0"/>
+<circle cx="519" cy="155" r="17" fill="#385773"/>
+<text x="519" y="161" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">B</text>
+<circle cx="569" cy="155" r="3" fill="#96a9b0"/>
+<circle cx="619" cy="155" r="17" fill="#385773"/>
+<text x="619" y="161" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">A</text>
+<circle cx="669" cy="155" r="3" fill="#96a9b0"/>
+<circle cx="719" cy="155" r="17" fill="#385773"/>
+<text x="719" y="161" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">B</text>
+<circle cx="769" cy="155" r="3" fill="#96a9b0"/>
+<circle cx="819" cy="155" r="17" fill="#385773"/>
+<text x="819" y="161" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">A</text>
+<circle cx="869" cy="155" r="3" fill="#96a9b0"/>
+<circle cx="919" cy="155" r="17" fill="#385773"/>
+<text x="919" y="161" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">B</text>
+<circle cx="969" cy="155" r="3" fill="#96a9b0"/>
+<circle cx="1019" cy="155" r="17" fill="#385773"/>
+<text x="1019" y="161" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">A</text>
+<text x="32" y="217" text-anchor="start" font-size="18" font-weight="400" fill="#132d39">撤走 B</text>
+<circle cx="219" cy="211" r="17" fill="#385773"/>
+<text x="219" y="217" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">A</text>
+<circle cx="269" cy="211" r="3" fill="#96a9b0"/>
+<circle cx="319" cy="211" r="17" fill="#385773"/>
+<text x="319" y="217" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">B</text>
+<circle cx="369" cy="211" r="3" fill="#96a9b0"/>
+<circle cx="419" cy="211" r="17" fill="#385773"/>
+<text x="419" y="217" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">A</text>
+<circle cx="469" cy="211" r="3" fill="#96a9b0"/>
+<circle cx="519" cy="211" r="3" fill="#96a9b0"/>
+<circle cx="569" cy="211" r="17" fill="#007362"/>
+<text x="569" y="217" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">C</text>
+<circle cx="619" cy="211" r="3" fill="#96a9b0"/>
+<circle cx="669" cy="211" r="17" fill="#007362"/>
+<text x="669" y="217" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">D</text>
+<circle cx="719" cy="211" r="3" fill="#96a9b0"/>
+<circle cx="769" cy="211" r="17" fill="#007362"/>
+<text x="769" y="217" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">C</text>
+<circle cx="819" cy="211" r="3" fill="#96a9b0"/>
+<circle cx="869" cy="211" r="17" fill="#007362"/>
+<text x="869" y="217" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">D</text>
+<circle cx="919" cy="211" r="3" fill="#96a9b0"/>
+<circle cx="969" cy="211" r="17" fill="#007362"/>
+<text x="969" y="217" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">C</text>
+<circle cx="1019" cy="211" r="3" fill="#96a9b0"/>
+<text x="32" y="267" text-anchor="start" font-size="18" font-weight="400" fill="#132d39">撤后甲走几格</text>
+<text x="219" y="267" text-anchor="middle" font-size="18" font-weight="400" fill="#506775">3</text>
+<text x="269" y="267" text-anchor="middle" font-size="18" font-weight="400" fill="#506775">3</text>
+<text x="319" y="267" text-anchor="middle" font-size="18" font-weight="400" fill="#506775">3</text>
+<text x="369" y="267" text-anchor="middle" font-size="18" font-weight="400" fill="#506775">3</text>
+<text x="419" y="267" text-anchor="middle" font-size="18" font-weight="400" fill="#506775">3</text>
+<text x="469" y="267" text-anchor="middle" font-size="18" font-weight="400" fill="#506775">3</text>
+<text x="519" y="267" text-anchor="middle" font-size="18" font-weight="400" fill="#506775">3</text>
+<text x="569" y="267" text-anchor="middle" font-size="18" font-weight="700" fill="#894009">2</text>
+<text x="619" y="267" text-anchor="middle" font-size="18" font-weight="400" fill="#506775">3</text>
+<text x="669" y="267" text-anchor="middle" font-size="18" font-weight="400" fill="#506775">3</text>
+<text x="719" y="267" text-anchor="middle" font-size="18" font-weight="400" fill="#506775">3</text>
+<text x="769" y="267" text-anchor="middle" font-size="18" font-weight="400" fill="#506775">3</text>
+<text x="819" y="267" text-anchor="middle" font-size="18" font-weight="400" fill="#506775">3</text>
+<text x="869" y="267" text-anchor="middle" font-size="18" font-weight="400" fill="#506775">3</text>
+<text x="919" y="267" text-anchor="middle" font-size="18" font-weight="400" fill="#506775">3</text>
+<text x="969" y="267" text-anchor="middle" font-size="18" font-weight="400" fill="#506775">3</text>
+<text x="1019" y="267" text-anchor="middle" font-size="18" font-weight="400" fill="#506775">3</text>
+<text x="32" y="317" text-anchor="start" font-size="18" font-weight="400" fill="#132d39">撤 B，且 C 不刹</text>
+<circle cx="219" cy="311" r="17" fill="#385773"/>
+<text x="219" y="317" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">A</text>
+<circle cx="269" cy="311" r="3" fill="#96a9b0"/>
+<circle cx="319" cy="311" r="17" fill="#385773"/>
+<text x="319" y="317" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">B</text>
+<circle cx="369" cy="311" r="3" fill="#96a9b0"/>
+<circle cx="419" cy="311" r="17" fill="#385773"/>
+<text x="419" y="317" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">A</text>
+<circle cx="469" cy="311" r="3" fill="#96a9b0"/>
+<circle cx="519" cy="311" r="3" fill="#96a9b0"/>
+<circle cx="569" cy="311" r="17" fill="#007362"/>
+<text x="569" y="317" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">C</text>
+<circle cx="619" cy="311" r="3" fill="#96a9b0"/>
+<circle cx="669" cy="311" r="17" fill="#007362"/>
+<text x="669" y="317" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">D</text>
+<circle cx="719" cy="311" r="3" fill="#96a9b0"/>
+<circle cx="769" cy="311" r="3" fill="#96a9b0"/>
+<text x="819" y="317" text-anchor="middle" font-size="20" font-weight="700" fill="#aa3529">断</text>
+<text x="32" y="379" text-anchor="start" font-size="17" font-weight="400" fill="#132d39">第 0 拍末撤走 B。第 3 拍甲少走一格，第一次遇到 C。若 C 不刹，第 7 拍它赶不上，第 8 拍离合器脱开。</text>
+</g>
+</svg>
