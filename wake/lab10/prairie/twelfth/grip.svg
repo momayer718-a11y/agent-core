@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="838" viewBox="0 0 1200 838">
+<title>转矩只改一拍，夹子滑动五次，长出一节链</title><desc>位置 2 的轮晚 3 拍受力，初角多 5 格。正负号表示方向，橙色标出翻面或失去合力。</desc>
+<g font-family="sans-serif" fill="#143544">
+<rect x="0" y="0" width="1200" height="838" rx="0" fill="#fcfbf7"/>
+<rect x="48" y="38" width="6" height="40" rx="0" fill="#096f62"/>
+<text x="71" y="71" text-anchor="start" font-size="36" font-weight="700" fill="#143544">转矩只改一拍，夹子滑动五次，长出一节链</text>
+<text x="48" y="117" text-anchor="start" font-size="22" font-weight="400" fill="#143544">位置 2 的轮晚 3 拍受力，初角多 5 格。正负号表示方向，橙色标出翻面或失去合力。</text>
+<path d="M48 143 L1152 143" fill="none" stroke="#d3ddd9" stroke-width="1.5" stroke-linecap="round"/>
+<text x="48" y="179" text-anchor="start" font-size="20" font-weight="400" fill="#47606a">拍数</text>
+<text x="261" y="179" text-anchor="middle" font-size="20" font-weight="500" fill="#47606a">0</text>
+<text x="322" y="179" text-anchor="middle" font-size="20" font-weight="500" fill="#47606a">1</text>
+<text x="383" y="179" text-anchor="middle" font-size="20" font-weight="500" fill="#47606a">2</text>
+<text x="444" y="179" text-anchor="middle" font-size="20" font-weight="500" fill="#47606a">3</text>
+<text x="505" y="179" text-anchor="middle" font-size="20" font-weight="500" fill="#47606a">4</text>
+<text x="566" y="179" text-anchor="middle" font-size="20" font-weight="500" fill="#47606a">5</text>
+<text x="627" y="179" text-anchor="middle" font-size="20" font-weight="500" fill="#47606a">6</text>
+<text x="688" y="179" text-anchor="middle" font-size="20" font-weight="500" fill="#47606a">7</text>
+<text x="749" y="179" text-anchor="middle" font-size="20" font-weight="500" fill="#47606a">8</text>
+<text x="810" y="179" text-anchor="middle" font-size="20" font-weight="500" fill="#47606a">9</text>
+<text x="871" y="179" text-anchor="middle" font-size="20" font-weight="500" fill="#47606a">10</text>
+<text x="932" y="179" text-anchor="middle" font-size="20" font-weight="500" fill="#47606a">11</text>
+<text x="993" y="179" text-anchor="middle" font-size="20" font-weight="500" fill="#47606a">12</text>
+<text x="1054" y="179" text-anchor="middle" font-size="20" font-weight="500" fill="#47606a">13</text>
+<text x="1115" y="179" text-anchor="middle" font-size="20" font-weight="500" fill="#47606a">14</text>
+<text x="48" y="228" text-anchor="start" font-size="21" font-weight="400" fill="#143544">近轮转矩</text>
+<rect x="234" y="202" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M252 221 L270 221" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M261 212 L261 230" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="295" y="202" width="54" height="38" rx="5" fill="#fbe4d4"/>
+<path d="M313 221 L331 221" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<path d="M322 212 L322 230" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<rect x="356" y="202" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M374 221 L392 221" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M383 212 L383 230" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="417" y="202" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M435 221 L453 221" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="478" y="202" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M496 221 L514 221" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M505 212 L505 230" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="539" y="202" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M557 221 L575 221" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="600" y="202" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M618 221 L636 221" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M627 212 L627 230" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="661" y="202" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M679 221 L697 221" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="722" y="202" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M740 221 L758 221" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M749 212 L749 230" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="783" y="202" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M801 221 L819 221" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="844" y="202" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M862 221 L880 221" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M871 212 L871 230" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="905" y="202" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M923 221 L941 221" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="966" y="202" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M984 221 L1002 221" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M993 212 L993 230" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="1027" y="202" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M1045 221 L1063 221" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="1088" y="202" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M1106 221 L1124 221" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M1115 212 L1115 230" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<text x="48" y="275" text-anchor="start" font-size="21" font-weight="400" fill="#143544">位置 2 的转矩</text>
+<rect x="234" y="249" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M252 268 L270 268" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="295" y="249" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M313 268 L331 268" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M322 259 L322 277" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="356" y="249" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M374 268 L392 268" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="417" y="249" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M435 268 L453 268" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M444 259 L444 277" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="478" y="249" width="54" height="38" rx="5" fill="#fbe4d4"/>
+<path d="M496 268 L514 268" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<path d="M505 259 L505 277" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<rect x="539" y="249" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M557 268 L575 268" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M566 259 L566 277" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="600" y="249" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M618 268 L636 268" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="661" y="249" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M679 268 L697 268" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M688 259 L688 277" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="722" y="249" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M740 268 L758 268" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="783" y="249" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M801 268 L819 268" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M810 259 L810 277" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="844" y="249" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M862 268 L880 268" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="905" y="249" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M923 268 L941 268" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M932 259 L932 277" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="966" y="249" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M984 268 L1002 268" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="1027" y="249" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M1045 268 L1063 268" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M1054 259 L1054 277" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="1088" y="249" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M1106 268 L1124 268" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M234 332 L1142 332" fill="none" stroke="#d3ddd9" stroke-width="2" stroke-linecap="round"/>
+<text x="48" y="339" text-anchor="start" font-size="21" font-weight="400" fill="#143544">位置 0</text>
+<path d="M234 383 L1142 383" fill="none" stroke="#d3ddd9" stroke-width="2" stroke-linecap="round"/>
+<text x="48" y="390" text-anchor="start" font-size="21" font-weight="400" fill="#143544">位置 1</text>
+<path d="M234 434 L1142 434" fill="none" stroke="#d3ddd9" stroke-width="2" stroke-linecap="round"/>
+<text x="48" y="441" text-anchor="start" font-size="21" font-weight="400" fill="#096f62">位置 2 · 受力轮</text>
+<path d="M261 332 L322 332" fill="none" stroke="#096f62" stroke-width="4" stroke-linecap="round"/>
+<path d="M322 332 L383 332" fill="none" stroke="#096f62" stroke-width="4" stroke-linecap="round"/>
+<path d="M383 332 L444 383" fill="none" stroke="#a33e17" stroke-width="4" stroke-linecap="round"/>
+<path d="M444 383 L505 383" fill="none" stroke="#096f62" stroke-width="4" stroke-linecap="round"/>
+<path d="M505 383 L566 383" fill="none" stroke="#096f62" stroke-width="4" stroke-linecap="round"/>
+<path d="M566 383 L627 434" fill="none" stroke="#a33e17" stroke-width="4" stroke-linecap="round"/>
+<path d="M627 434 L688 332" fill="none" stroke="#a33e17" stroke-width="4" stroke-linecap="round"/>
+<path d="M688 332 L749 383" fill="none" stroke="#a33e17" stroke-width="4" stroke-linecap="round"/>
+<path d="M749 383 L810 434" fill="none" stroke="#a33e17" stroke-width="4" stroke-linecap="round"/>
+<path d="M810 434 L871 434" fill="none" stroke="#096f62" stroke-width="4" stroke-linecap="round"/>
+<path d="M871 434 L932 434" fill="none" stroke="#096f62" stroke-width="4" stroke-linecap="round"/>
+<path d="M932 434 L993 434" fill="none" stroke="#096f62" stroke-width="4" stroke-linecap="round"/>
+<path d="M993 434 L1054 434" fill="none" stroke="#096f62" stroke-width="4" stroke-linecap="round"/>
+<path d="M1054 434 L1115 434" fill="none" stroke="#096f62" stroke-width="4" stroke-linecap="round"/>
+<rect x="248" y="319" width="26" height="26" rx="13" fill="#096f62"/>
+<rect x="309" y="319" width="26" height="26" rx="13" fill="#096f62"/>
+<rect x="370" y="319" width="26" height="26" rx="13" fill="#a33e17"/>
+<path d="M378 327 L388 337" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M378 337 L388 327" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+<rect x="431" y="370" width="26" height="26" rx="13" fill="#096f62"/>
+<rect x="492" y="370" width="26" height="26" rx="13" fill="#096f62"/>
+<rect x="553" y="370" width="26" height="26" rx="13" fill="#a33e17"/>
+<path d="M561 378 L571 388" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M561 388 L571 378" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+<rect x="614" y="421" width="26" height="26" rx="13" fill="#a33e17"/>
+<path d="M622 429 L632 439" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M622 439 L632 429" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+<rect x="675" y="319" width="26" height="26" rx="13" fill="#a33e17"/>
+<path d="M683 327 L693 337" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M683 337 L693 327" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+<rect x="736" y="370" width="26" height="26" rx="13" fill="#a33e17"/>
+<path d="M744 378 L754 388" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M744 388 L754 378" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+<rect x="797" y="421" width="26" height="26" rx="13" fill="#096f62"/>
+<rect x="858" y="421" width="26" height="26" rx="13" fill="#096f62"/>
+<rect x="919" y="421" width="26" height="26" rx="13" fill="#096f62"/>
+<rect x="980" y="421" width="26" height="26" rx="13" fill="#096f62"/>
+<rect x="1041" y="421" width="26" height="26" rx="13" fill="#096f62"/>
+<rect x="1102" y="421" width="26" height="26" rx="13" fill="#096f62"/>
+<text x="48" y="505" text-anchor="start" font-size="21" font-weight="400" fill="#143544">链头行程</text>
+<rect x="234" y="479" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M252 498 L270 498" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M261 489 L261 507" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="295" y="479" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M313 498 L331 498" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M322 489 L322 507" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="356" y="479" width="54" height="38" rx="5" fill="#fbe4d4"/>
+<path d="M374 498 L392 498" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<rect x="417" y="479" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M435 498 L453 498" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M444 489 L444 507" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="478" y="479" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M496 498 L514 498" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M505 489 L505 507" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="539" y="479" width="54" height="38" rx="5" fill="#fbe4d4"/>
+<path d="M557 498 L575 498" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<rect x="600" y="479" width="54" height="38" rx="5" fill="#fbe4d4"/>
+<path d="M618 498 L636 498" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<path d="M627 489 L627 507" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<rect x="661" y="479" width="54" height="38" rx="5" fill="#fbe4d4"/>
+<path d="M679 498 L697 498" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<path d="M688 489 L688 507" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<rect x="722" y="479" width="54" height="38" rx="5" fill="#fbe4d4"/>
+<path d="M740 498 L758 498" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<path d="M749 489 L749 507" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<rect x="783" y="479" width="54" height="38" rx="5" fill="#deefe9"/>
+<path d="M801 498 L819 498" fill="none" stroke="#096f62" stroke-width="3" stroke-linecap="round"/>
+<rect x="844" y="479" width="54" height="38" rx="5" fill="#deefe9"/>
+<path d="M862 498 L880 498" fill="none" stroke="#096f62" stroke-width="3" stroke-linecap="round"/>
+<rect x="905" y="479" width="54" height="38" rx="5" fill="#deefe9"/>
+<path d="M923 498 L941 498" fill="none" stroke="#096f62" stroke-width="3" stroke-linecap="round"/>
+<path d="M932 489 L932 507" fill="none" stroke="#096f62" stroke-width="3" stroke-linecap="round"/>
+<rect x="966" y="479" width="54" height="38" rx="5" fill="#deefe9"/>
+<path d="M984 498 L1002 498" fill="none" stroke="#096f62" stroke-width="3" stroke-linecap="round"/>
+<rect x="1027" y="479" width="54" height="38" rx="5" fill="#deefe9"/>
+<path d="M1045 498 L1063 498" fill="none" stroke="#096f62" stroke-width="3" stroke-linecap="round"/>
+<rect x="1088" y="479" width="54" height="38" rx="5" fill="#deefe9"/>
+<path d="M1106 498 L1124 498" fill="none" stroke="#096f62" stroke-width="3" stroke-linecap="round"/>
+<path d="M1115 489 L1115 507" fill="none" stroke="#096f62" stroke-width="3" stroke-linecap="round"/>
+<text x="48" y="552" text-anchor="start" font-size="21" font-weight="400" fill="#143544">夹到的行程</text>
+<rect x="234" y="526" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M252 545 L270 545" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M261 536 L261 554" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="295" y="526" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M313 545 L331 545" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M322 536 L322 554" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="356" y="526" width="54" height="38" rx="5" fill="#fbe4d4"/>
+<path d="M374 545 L392 545" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<path d="M383 536 L383 554" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<rect x="417" y="526" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M435 545 L453 545" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M444 536 L444 554" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="478" y="526" width="54" height="38" rx="5" fill="#eff2f1"/>
+<path d="M496 545 L514 545" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<path d="M505 536 L505 554" fill="none" stroke="#143544" stroke-width="3" stroke-linecap="round"/>
+<rect x="539" y="526" width="54" height="38" rx="5" fill="#fbe4d4"/>
+<path d="M557 545 L575 545" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<path d="M566 536 L566 554" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<rect x="600" y="526" width="54" height="38" rx="5" fill="#fbe4d4"/>
+<path d="M618 545 L636 545" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<rect x="661" y="526" width="54" height="38" rx="5" fill="#fbe4d4"/>
+<path d="M679 545 L697 545" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<rect x="722" y="526" width="54" height="38" rx="5" fill="#fbe4d4"/>
+<path d="M740 545 L758 545" fill="none" stroke="#a33e17" stroke-width="3" stroke-linecap="round"/>
+<rect x="783" y="526" width="54" height="38" rx="5" fill="#deefe9"/>
+<path d="M801 545 L819 545" fill="none" stroke="#096f62" stroke-width="3" stroke-linecap="round"/>
+<rect x="844" y="526" width="54" height="38" rx="5" fill="#deefe9"/>
+<path d="M862 545 L880 545" fill="none" stroke="#096f62" stroke-width="3" stroke-linecap="round"/>
+<rect x="905" y="526" width="54" height="38" rx="5" fill="#deefe9"/>
+<path d="M923 545 L941 545" fill="none" stroke="#096f62" stroke-width="3" stroke-linecap="round"/>
+<path d="M932 536 L932 554" fill="none" stroke="#096f62" stroke-width="3" stroke-linecap="round"/>
+<rect x="966" y="526" width="54" height="38" rx="5" fill="#deefe9"/>
+<path d="M984 545 L1002 545" fill="none" stroke="#096f62" stroke-width="3" stroke-linecap="round"/>
+<rect x="1027" y="526" width="54" height="38" rx="5" fill="#deefe9"/>
+<path d="M1045 545 L1063 545" fill="none" stroke="#096f62" stroke-width="3" stroke-linecap="round"/>
+<rect x="1088" y="526" width="54" height="38" rx="5" fill="#deefe9"/>
+<path d="M1106 545 L1124 545" fill="none" stroke="#096f62" stroke-width="3" stroke-linecap="round"/>
+<path d="M1115 536 L1115 554" fill="none" stroke="#096f62" stroke-width="3" stroke-linecap="round"/>
+<text x="48" y="611" text-anchor="start" font-size="21" font-weight="400" fill="#143544">链长</text>
+<rect x="234" y="584" width="420" height="40" rx="6" fill="#ebeeed"/>
+<text x="444.0" y="611" text-anchor="middle" font-size="21" font-weight="600" fill="#47606a">0 节</text>
+<rect x="661" y="584" width="481" height="40" rx="6" fill="#deefe9"/>
+<text x="901.5" y="611" text-anchor="middle" font-size="21" font-weight="600" fill="#096f62">1 节</text>
+<path d="M48 652 L1152 652" fill="none" stroke="#d3ddd9" stroke-width="1.5" stroke-linecap="round"/>
+<text x="48" y="696" text-anchor="start" font-size="21" font-weight="700" fill="#096f62">第 0 至 1 拍</text>
+<text x="228" y="696" text-anchor="start" font-size="21" font-weight="400" fill="#143544">夹在位置 0 时第一次合力，翻转下一拍的转矩。以后转矩照常交替。</text>
+<text x="48" y="742" text-anchor="start" font-size="21" font-weight="700" fill="#096f62">第 6 至 7 拍</text>
+<text x="228" y="742" text-anchor="start" font-size="21" font-weight="400" fill="#143544">第一次碰到受力轮时两边方向相反，夹子滑过接缝，牵出一节链。</text>
+<text x="48" y="788" text-anchor="start" font-size="21" font-weight="700" fill="#096f62">从第 9 拍起</text>
+<text x="228" y="788" text-anchor="start" font-size="21" font-weight="400" fill="#143544">回到位置 2，靠每拍合力留下。一节链足以同步，真实传力仍要三拍。</text>
+</g></svg>
