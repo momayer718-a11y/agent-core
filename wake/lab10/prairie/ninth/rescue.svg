@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="570" viewBox="0 0 1120 570">
+<title>失约后的两种位置与严格救回区间</title>
+<desc>甲降速后，Y 落后 1.5 时赶在到期前接上。落后 4.5 时和 X 一样迟到。右图按每一组实际结果着色。</desc>
+<rect width="1120" height="570" rx="18" fill="#f7f9fa"/>
+<g font-family="sans-serif">
+<text x="32" y="44" font-size="26" font-weight="700" fill="#193043" text-anchor="start">一颗原本永远碰不到的珠，能不能及时赶上？</text>
+<text x="32" y="82" font-size="20" font-weight="700" fill="#193043" text-anchor="start">同一失约，只有 Y 的位置不同</text>
+<text x="32" y="111" font-size="16" font-weight="400" fill="#465e6a" text-anchor="start">从甲降速算起，横轴为时间，纵轴为落后距离。</text>
+<path d="M604 65L604 534" stroke="#ced9de" stroke-width="1" fill="none" />
+<path d="M78 414L545 414" stroke="#dbe3e6" stroke-width="1" fill="none" />
+<text x="64" y="420" font-size="15" font-weight="400" fill="#465e6a" text-anchor="end">0</text>
+<path d="M78 330.0L545 330.0" stroke="#dbe3e6" stroke-width="1" fill="none" />
+<text x="64" y="336.0" font-size="15" font-weight="400" fill="#465e6a" text-anchor="end">1.5</text>
+<path d="M78 288.0L545 288.0" stroke="#dbe3e6" stroke-width="1" fill="none" />
+<text x="64" y="294.0" font-size="15" font-weight="400" fill="#465e6a" text-anchor="end">2.25</text>
+<path d="M78 246L545 246" stroke="#dbe3e6" stroke-width="1" fill="none" />
+<text x="64" y="252" font-size="15" font-weight="400" fill="#465e6a" text-anchor="end">3</text>
+<path d="M78 162.0L545 162.0" stroke="#dbe3e6" stroke-width="1" fill="none" />
+<text x="64" y="168.0" font-size="15" font-weight="400" fill="#465e6a" text-anchor="end">4.5</text>
+<path d="M78 414L78 420" stroke="#193043" stroke-width="1" fill="none" />
+<text x="78" y="441" font-size="15" font-weight="400" fill="#465e6a" text-anchor="middle">0</text>
+<path d="M228.0 414L228.0 420" stroke="#193043" stroke-width="1" fill="none" />
+<text x="228.0" y="441" font-size="15" font-weight="400" fill="#465e6a" text-anchor="middle">0.75</text>
+<path d="M378.0 414L378.0 420" stroke="#193043" stroke-width="1" fill="none" />
+<text x="378.0" y="441" font-size="15" font-weight="400" fill="#465e6a" text-anchor="middle">1.5</text>
+<path d="M478 414L478 420" stroke="#193043" stroke-width="1" fill="none" />
+<text x="478" y="441" font-size="15" font-weight="400" fill="#465e6a" text-anchor="middle">2</text>
+<path d="M528.0 414L528.0 420" stroke="#193043" stroke-width="1" fill="none" />
+<text x="528.0" y="441" font-size="15" font-weight="400" fill="#465e6a" text-anchor="middle">2.25</text>
+<path d="M78 154L78 414" stroke="#193043" stroke-width="1" fill="none" />
+<path d="M78 414L545 414" stroke="#193043" stroke-width="1" fill="none" />
+<path d="M478 159L478 414" stroke="#ab4026" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
+<text x="478" y="146" font-size="16" font-weight="700" fill="#ab4026" text-anchor="middle">到期</text>
+<path d="M78 162.0L478 386.0" stroke="#ab4026" stroke-width="3" fill="none" />
+<circle cx="78" cy="162.0" r="4" fill="#ab4026"/>
+<text x="95" y="154.0" font-size="16" font-weight="700" fill="#ab4026" text-anchor="start">远处的 Y</text>
+<path d="M478 386.0L528 414" stroke="#ab4026" stroke-width="2" fill="none" stroke-dasharray="3 4"/>
+<path d="M78 288.0L478 400.0" stroke="#3454a4" stroke-width="3" fill="none" />
+<circle cx="78" cy="288.0" r="4" fill="#3454a4"/>
+<text x="95" y="280.0" font-size="16" font-weight="700" fill="#3454a4" text-anchor="start">失约的 X</text>
+<path d="M478 400.0L528 414" stroke="#3454a4" stroke-width="2" fill="none" stroke-dasharray="3 4"/>
+<path d="M78 330.0L228.0 414.0" stroke="#006e59" stroke-width="3" fill="none" />
+<circle cx="78" cy="330.0" r="4" fill="#006e59"/>
+<text x="95" y="322.0" font-size="16" font-weight="700" fill="#006e59" text-anchor="start">实际的 Y</text>
+<circle cx="228" cy="414" r="6" fill="#006e59"/>
+<text x="238" y="404" font-size="16" font-weight="700" fill="#006e59" text-anchor="start">接上</text>
+<text x="32" y="491" font-size="17" font-weight="400" fill="#193043" text-anchor="start">实际的 Y 用 0.75 追上。远处的 Y 和 X 都要 2.25。</text>
+<text x="32" y="522" font-size="15" font-weight="400" fill="#465e6a" text-anchor="start">蓝线按远处那一路计算。虚线是假定到期后仍能追赶。</text>
+<text x="633" y="82" font-size="20" font-weight="700" fill="#193043" text-anchor="start">哪些位置能严格救回？</text>
+<text x="633" y="111" font-size="15" font-weight="400" fill="#465e6a" text-anchor="start">λ = 0.75，图中只画两次都能在 2 以内赶上的范围。</text>
+<path d="M704 166L704 414" stroke="#dbe3e6" stroke-width="1" fill="none" />
+<path d="M704 414L1044 414" stroke="#dbe3e6" stroke-width="1" fill="none" />
+<text x="689" y="419" font-size="15" font-weight="400" fill="#465e6a" text-anchor="end">0</text>
+<text x="704" y="439" font-size="15" font-weight="400" fill="#465e6a" text-anchor="middle">0</text>
+<path d="M789 166L789 414" stroke="#dbe3e6" stroke-width="1" fill="none" />
+<path d="M704 352L1044 352" stroke="#dbe3e6" stroke-width="1" fill="none" />
+<text x="689" y="357" font-size="15" font-weight="400" fill="#465e6a" text-anchor="end">0.5</text>
+<text x="789" y="439" font-size="15" font-weight="400" fill="#465e6a" text-anchor="middle">0.5</text>
+<path d="M874 166L874 414" stroke="#dbe3e6" stroke-width="1" fill="none" />
+<path d="M704 290L1044 290" stroke="#dbe3e6" stroke-width="1" fill="none" />
+<text x="689" y="295" font-size="15" font-weight="400" fill="#465e6a" text-anchor="end">1</text>
+<text x="874" y="439" font-size="15" font-weight="400" fill="#465e6a" text-anchor="middle">1</text>
+<path d="M959 166L959 414" stroke="#dbe3e6" stroke-width="1" fill="none" />
+<path d="M704 228L1044 228" stroke="#dbe3e6" stroke-width="1" fill="none" />
+<text x="689" y="233" font-size="15" font-weight="400" fill="#465e6a" text-anchor="end">1.5</text>
+<text x="959" y="439" font-size="15" font-weight="400" fill="#465e6a" text-anchor="middle">1.5</text>
+<path d="M1044 166L1044 414" stroke="#dbe3e6" stroke-width="1" fill="none" />
+<path d="M704 166L1044 166" stroke="#dbe3e6" stroke-width="1" fill="none" />
+<text x="689" y="171" font-size="15" font-weight="400" fill="#465e6a" text-anchor="end">2</text>
+<text x="1044" y="439" font-size="15" font-weight="400" fill="#465e6a" text-anchor="middle">2</text>
+<text x="637" y="146" font-size="15" font-weight="400" fill="#465e6a" text-anchor="start">z（Y 所需时间）</text>
+<text x="1081" y="461" font-size="15" font-weight="400" fill="#465e6a" text-anchor="end">x（X 首次所需时间）</text>
+<path d="M704 414L1044 414" stroke="#193043" stroke-width="1" fill="none" />
+<path d="M704 414L704 166" stroke="#193043" stroke-width="1" fill="none" />
+<circle cx="746.5" cy="383" r="6" fill="#aab7bf"/>
+<circle cx="746.5" cy="352" r="6" fill="#aab7bf"/>
+<circle cx="746.5" cy="321" r="6" fill="#aab7bf"/>
+<circle cx="746.5" cy="290" r="6" fill="#aab7bf"/>
+<circle cx="746.5" cy="259" r="6" fill="#aab7bf"/>
+<circle cx="746.5" cy="228" r="6" fill="#aab7bf"/>
+<circle cx="746.5" cy="197" r="6" fill="#aab7bf"/>
+<circle cx="746.5" cy="166" r="6" fill="#aab7bf"/>
+<circle cx="789.0" cy="383" r="6" fill="#aab7bf"/>
+<circle cx="789.0" cy="352" r="6" fill="#aab7bf"/>
+<circle cx="789.0" cy="321" r="6" fill="#aab7bf"/>
+<circle cx="789.0" cy="290" r="6" fill="#aab7bf"/>
+<circle cx="789.0" cy="259" r="6" fill="#aab7bf"/>
+<circle cx="789.0" cy="228" r="6" fill="#aab7bf"/>
+<circle cx="789.0" cy="197" r="6" fill="#aab7bf"/>
+<circle cx="789.0" cy="166" r="6" fill="#aab7bf"/>
+<circle cx="831.5" cy="383" r="6" fill="#aab7bf"/>
+<circle cx="831.5" cy="352" r="6" fill="#aab7bf"/>
+<circle cx="831.5" cy="321" r="6" fill="#aab7bf"/>
+<circle cx="831.5" cy="290" r="6" fill="#aab7bf"/>
+<circle cx="831.5" cy="259" r="6" fill="#aab7bf"/>
+<circle cx="831.5" cy="228" r="6" fill="#aab7bf"/>
+<circle cx="831.5" cy="197" r="6" fill="#aab7bf"/>
+<circle cx="831.5" cy="166" r="6" fill="#aab7bf"/>
+<circle cx="874.0" cy="383" r="6" fill="#aab7bf"/>
+<circle cx="874.0" cy="352" r="6" fill="#aab7bf"/>
+<circle cx="874.0" cy="321" r="6" fill="#aab7bf"/>
+<circle cx="874.0" cy="290" r="6" fill="#aab7bf"/>
+<circle cx="874.0" cy="259" r="6" fill="#aab7bf"/>
+<circle cx="874.0" cy="228" r="6" fill="#aab7bf"/>
+<circle cx="874.0" cy="197" r="6" fill="#aab7bf"/>
+<circle cx="874.0" cy="166" r="6" fill="#aab7bf"/>
+<circle cx="916.5" cy="383" r="6" fill="#aab7bf"/>
+<circle cx="916.5" cy="352" r="6" fill="#aab7bf"/>
+<circle cx="916.5" cy="321" r="6" fill="#aab7bf"/>
+<circle cx="916.5" cy="290" r="6" fill="#aab7bf"/>
+<circle cx="916.5" cy="259" r="6" fill="#aab7bf"/>
+<circle cx="916.5" cy="228" r="6" fill="#aab7bf"/>
+<circle cx="916.5" cy="197" r="6" fill="#aab7bf"/>
+<circle cx="916.5" cy="166" r="6" fill="#aab7bf"/>
+<circle cx="959.0" cy="383" r="6" fill="#aab7bf"/>
+<circle cx="959.0" cy="352" r="6" fill="#aab7bf"/>
+<circle cx="959.0" cy="321" r="6" fill="#006e59"/>
+<circle cx="959.0" cy="321" r="11" stroke="#193043" stroke-width="2" fill="none"/>
+<circle cx="959.0" cy="290" r="6" fill="#3454a4"/>
+<circle cx="959.0" cy="259" r="6" fill="#3454a4"/>
+<circle cx="959.0" cy="228" r="6" fill="#3454a4"/>
+<circle cx="959.0" cy="197" r="6" fill="#3454a4"/>
+<circle cx="959.0" cy="166" r="6" fill="#3454a4"/>
+<circle cx="1001.5" cy="383" r="6" fill="#aab7bf"/>
+<circle cx="1001.5" cy="352" r="6" fill="#006e59"/>
+<circle cx="1001.5" cy="321" r="6" fill="#006e59"/>
+<circle cx="1001.5" cy="290" r="6" fill="#3454a4"/>
+<circle cx="1001.5" cy="259" r="6" fill="#3454a4"/>
+<circle cx="1001.5" cy="228" r="6" fill="#3454a4"/>
+<circle cx="1001.5" cy="197" r="6" fill="#3454a4"/>
+<circle cx="1001.5" cy="166" r="6" fill="#3454a4"/>
+<circle cx="1044.0" cy="383" r="6" fill="#006e59"/>
+<circle cx="1044.0" cy="352" r="6" fill="#006e59"/>
+<circle cx="1044.0" cy="321" r="6" fill="#006e59"/>
+<circle cx="1044.0" cy="290" r="6" fill="#3454a4"/>
+<circle cx="1044.0" cy="259" r="6" fill="#3454a4"/>
+<circle cx="1044.0" cy="228" r="6" fill="#3454a4"/>
+<circle cx="1044.0" cy="197" r="6" fill="#3454a4"/>
+<circle cx="1044.0" cy="166" r="6" fill="#3454a4"/>
+<circle cx="644" cy="487" r="6" fill="#aab7bf"/>
+<text x="657" y="493" font-size="16" font-weight="400" fill="#193043" text-anchor="start">未严格救回</text>
+<circle cx="805" cy="487" r="6" fill="#3454a4"/>
+<text x="818" y="493" font-size="16" font-weight="400" fill="#193043" text-anchor="start">当场必要</text>
+<circle cx="936" cy="487" r="6" fill="#006e59"/>
+<text x="949" y="493" font-size="16" font-weight="400" fill="#193043" text-anchor="start">之后仍必要</text>
+<text x="633" y="523" font-size="15" font-weight="400" fill="#465e6a" text-anchor="start">圈出的是左图这组。蓝点在恢复后还能换回 X。</text>
+</g>
+</svg>
