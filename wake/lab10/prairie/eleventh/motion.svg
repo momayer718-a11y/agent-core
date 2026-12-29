@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="696" viewBox="0 0 1160 696" role="img" aria-labelledby="title desc">
+<title id="title">两块板一起动，到底带动了哪一块？</title>
+<desc id="desc">梁停一拍，晚一拍的真连板继续跟随，独自运行的板在第 4 拍露出差异。</desc>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1160" height="696" fill="#fafbf8" rx="0"/>
+<rect x="38" y="33" width="6" height="75" fill="#006a5b" rx="3"/>
+<text x="62" y="61" fill="#152f3e" font-size="34" font-weight="700" text-anchor="start">两块板一起动，到底带动了哪一块？</text>
+<text x="62" y="102" fill="#536979" font-size="21" font-weight="450" text-anchor="start">一块板晚一拍跟着横梁动，另一块独自按高、低、低循环。开始时两块板的动作完全一样。</text>
+<rect x="36" y="132" width="1088" height="396" fill="white" rx="15"/>
+<rect x="504" y="143" width="300" height="372" fill="#fff1d7" rx="11"/>
+<rect x="810" y="143" width="148" height="372" fill="#fce9e3" rx="11"/>
+<text x="63" y="175" fill="#536979" font-size="20" font-weight="600" text-anchor="start">拍号</text>
+<text x="272" y="178" fill="#152f3e" font-size="26" font-weight="650" text-anchor="middle">0</text>
+<text x="425" y="178" fill="#152f3e" font-size="26" font-weight="650" text-anchor="middle">1</text>
+<text x="578" y="178" fill="#152f3e" font-size="26" font-weight="650" text-anchor="middle">2</text>
+<text x="731" y="178" fill="#152f3e" font-size="26" font-weight="650" text-anchor="middle">3</text>
+<text x="884" y="178" fill="#152f3e" font-size="26" font-weight="650" text-anchor="middle">4</text>
+<text x="1037" y="178" fill="#152f3e" font-size="26" font-weight="650" text-anchor="middle">5</text>
+<rect x="53" y="195" width="1054" height="1" fill="#d7e2e4" rx="0"/>
+<rect x="53" y="300" width="1054" height="1" fill="#d7e2e4" rx="0"/>
+<rect x="53" y="404" width="1054" height="1" fill="#d7e2e4" rx="0"/>
+<text x="63" y="248" fill="#006a5b" font-size="23" font-weight="650" text-anchor="start">横梁</text>
+<text x="63" y="275" fill="#536979" font-size="17" font-weight="450" text-anchor="start">先看这一拍</text>
+<path d="M 218 269 H 348 V 269 H 501 V 227 H 654 V 227 H 807 V 269 H 960 V 269 H 1091" fill="none" stroke="#006a5b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="272" cy="269" r="7" fill="#006a5b" stroke="white" stroke-width="2"/>
+<text x="272" y="256" fill="#006a5b" font-size="17" font-weight="600" text-anchor="middle">低</text>
+<circle cx="425" cy="269" r="7" fill="#006a5b" stroke="white" stroke-width="2"/>
+<text x="425" y="256" fill="#006a5b" font-size="17" font-weight="600" text-anchor="middle">低</text>
+<circle cx="578" cy="227" r="7" fill="#006a5b" stroke="white" stroke-width="2"/>
+<text x="578" y="257" fill="#006a5b" font-size="17" font-weight="600" text-anchor="middle">高</text>
+<circle cx="731" cy="227" r="7" fill="#006a5b" stroke="white" stroke-width="2"/>
+<text x="731" y="257" fill="#006a5b" font-size="17" font-weight="600" text-anchor="middle">高</text>
+<circle cx="884" cy="269" r="7" fill="#006a5b" stroke="white" stroke-width="2"/>
+<text x="884" y="256" fill="#006a5b" font-size="17" font-weight="600" text-anchor="middle">低</text>
+<circle cx="1037" cy="269" r="7" fill="#006a5b" stroke="white" stroke-width="2"/>
+<text x="1037" y="256" fill="#006a5b" font-size="17" font-weight="600" text-anchor="middle">低</text>
+<text x="63" y="351" fill="#225b9d" font-size="23" font-weight="650" text-anchor="start">随梁的板</text>
+<text x="63" y="378" fill="#536979" font-size="17" font-weight="450" text-anchor="start">晚一拍</text>
+<path d="M 218 330 H 348 V 372 H 501 V 372 H 654 V 330 H 807 V 330 H 960 V 372 H 1091" fill="none" stroke="#225b9d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="272" cy="330" r="7" fill="#225b9d" stroke="white" stroke-width="2"/>
+<text x="272" y="360" fill="#225b9d" font-size="17" font-weight="600" text-anchor="middle">高</text>
+<circle cx="425" cy="372" r="7" fill="#225b9d" stroke="white" stroke-width="2"/>
+<text x="425" y="359" fill="#225b9d" font-size="17" font-weight="600" text-anchor="middle">低</text>
+<circle cx="578" cy="372" r="7" fill="#225b9d" stroke="white" stroke-width="2"/>
+<text x="578" y="359" fill="#225b9d" font-size="17" font-weight="600" text-anchor="middle">低</text>
+<circle cx="731" cy="330" r="7" fill="#225b9d" stroke="white" stroke-width="2"/>
+<text x="731" y="360" fill="#225b9d" font-size="17" font-weight="600" text-anchor="middle">高</text>
+<circle cx="884" cy="330" r="7" fill="#225b9d" stroke="white" stroke-width="2"/>
+<text x="884" y="360" fill="#225b9d" font-size="17" font-weight="600" text-anchor="middle">高</text>
+<circle cx="1037" cy="372" r="7" fill="#225b9d" stroke="white" stroke-width="2"/>
+<text x="1037" y="359" fill="#225b9d" font-size="17" font-weight="600" text-anchor="middle">低</text>
+<text x="63" y="455" fill="#b43e1c" font-size="23" font-weight="650" text-anchor="start">背景板</text>
+<text x="63" y="482" fill="#536979" font-size="17" font-weight="450" text-anchor="start">自己转动</text>
+<path d="M 218 434 H 348 V 476 H 501 V 476 H 654 V 434 H 807 V 476 H 960 V 476 H 1091" fill="none" stroke="#b43e1c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="272" cy="434" r="7" fill="#b43e1c" stroke="white" stroke-width="2"/>
+<text x="272" y="464" fill="#b43e1c" font-size="17" font-weight="600" text-anchor="middle">高</text>
+<circle cx="425" cy="476" r="7" fill="#b43e1c" stroke="white" stroke-width="2"/>
+<text x="425" y="463" fill="#b43e1c" font-size="17" font-weight="600" text-anchor="middle">低</text>
+<circle cx="578" cy="476" r="7" fill="#b43e1c" stroke="white" stroke-width="2"/>
+<text x="578" y="463" fill="#b43e1c" font-size="17" font-weight="600" text-anchor="middle">低</text>
+<circle cx="731" cy="434" r="7" fill="#b43e1c" stroke="white" stroke-width="2"/>
+<text x="731" y="464" fill="#b43e1c" font-size="17" font-weight="600" text-anchor="middle">高</text>
+<circle cx="884" cy="476" r="7" fill="#b43e1c" stroke="white" stroke-width="2"/>
+<text x="884" y="463" fill="#b43e1c" font-size="17" font-weight="600" text-anchor="middle">低</text>
+<circle cx="1037" cy="476" r="7" fill="#b43e1c" stroke="white" stroke-width="2"/>
+<text x="1037" y="463" fill="#b43e1c" font-size="17" font-weight="600" text-anchor="middle">低</text>
+<rect x="36" y="552" width="1088" height="118" fill="#152f3e" rx="14"/>
+<text x="60" y="597" fill="white" font-size="23" font-weight="650" text-anchor="start">第 0 拍 · 断带</text>
+<text x="60" y="638" fill="#cee8e3" font-size="19" font-weight="450" text-anchor="start">连向当前梁高的两条带子断开。</text>
+<text x="425" y="597" fill="white" font-size="23" font-weight="650" text-anchor="start">第 2 拍 · 停一下</text>
+<text x="425" y="638" fill="#cee8e3" font-size="19" font-weight="450" text-anchor="start">梁刚抬起，弹片让它再高一拍。</text>
+<text x="783" y="597" fill="white" font-size="23" font-weight="650" text-anchor="start">第 4 拍 · 分开</text>
+<text x="783" y="638" fill="#cee8e3" font-size="19" font-weight="450" text-anchor="start">只有蓝线还跟着上一拍的梁。</text>
+</g></svg>
