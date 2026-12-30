@@ -1,0 +1,5 @@
+batch,gate,worlds,edits,unordered,edit_joint,edit_hurt,unchanged,paid,clear_ticks,clear_jobs,clear_fast,clear_slow,positive,negative,groups,mixed,bound,wait_wins,now_wins
+dev,spring,328,340,12,8,320,0,32,2272,3276,0,0,0,0,70,0,0,296,8
+dev,memory,328,364,12,60,296,0,32,2304,3356,72,0,36,0,82,0,0,332,8
+hold,spring,1222,1328,112,238,1058,0,46,11312,15918,0,0,0,0,347,3,6,856,18
+hold,memory,1222,1440,112,524,842,6,46,9268,12914,168,12,84,6,412,6,18,1090,24

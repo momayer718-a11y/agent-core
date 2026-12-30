@@ -1,0 +1,17 @@
+batch,gate,subset,edits,joint,hurt,unchanged
+dev,spring,all,340,8,320,0
+dev,spring,ordered,328,8,308,0
+dev,spring,local,168,8,160,0
+dev,spring,strict,168,8,160,0
+dev,memory,all,364,60,296,0
+dev,memory,ordered,352,60,284,0
+dev,memory,local,176,16,152,0
+dev,memory,strict,176,16,152,0
+hold,spring,all,1328,238,1058,0
+hold,spring,ordered,1216,184,1016,0
+hold,spring,local,726,94,626,0
+hold,spring,strict,726,94,626,0
+hold,memory,all,1440,524,842,6
+hold,memory,ordered,1328,460,814,6
+hold,memory,local,744,140,550,6
+hold,memory,strict,736,140,542,6
