@@ -1,0 +1,138 @@
+{
+  "contrast": {
+    "segments": [
+      {
+        "baseline_saving": 0,
+        "costly_wait": 0,
+        "helpful_wait": 0,
+        "jobs": 4608,
+        "missed_wait": 1152,
+        "peer_gain_wait": 0,
+        "peer_loss_wait": 0,
+        "regret": 1152,
+        "timely_now": 3456,
+        "wait_elsewhere": 0,
+        "wait_on_loss": 0,
+        "waits": 0
+      },
+      {
+        "baseline_saving": -144,
+        "costly_wait": 340,
+        "helpful_wait": 284,
+        "jobs": 4608,
+        "missed_wait": 794,
+        "peer_gain_wait": 84,
+        "peer_loss_wait": 10,
+        "regret": 1370,
+        "timely_now": 3190,
+        "wait_elsewhere": 340,
+        "wait_on_loss": 284,
+        "waits": 624
+      },
+      {
+        "baseline_saving": 264,
+        "costly_wait": 398,
+        "helpful_wait": 594,
+        "jobs": 4608,
+        "missed_wait": 422,
+        "peer_gain_wait": 152,
+        "peer_loss_wait": 6,
+        "regret": 1024,
+        "timely_now": 3194,
+        "wait_elsewhere": 404,
+        "wait_on_loss": 588,
+        "waits": 992
+      },
+      {
+        "baseline_saving": 366,
+        "costly_wait": 428,
+        "helpful_wait": 626,
+        "jobs": 4608,
+        "missed_wait": 364,
+        "peer_gain_wait": 192,
+        "peer_loss_wait": 14,
+        "regret": 948,
+        "timely_now": 3190,
+        "wait_elsewhere": 434,
+        "wait_on_loss": 620,
+        "waits": 1054
+      }
+    ],
+    "whole": {
+      "both_use_wait": 0,
+      "count": 576,
+      "itemwise_joint": 0,
+      "joint": 104,
+      "only_wait_on_loss": 302,
+      "some_other_wait": 274
+    }
+  },
+  "recent": {
+    "segments": [
+      {
+        "baseline_saving": -96,
+        "costly_wait": 108,
+        "helpful_wait": 84,
+        "jobs": 4608,
+        "missed_wait": 1062,
+        "peer_gain_wait": 12,
+        "peer_loss_wait": 6,
+        "regret": 1254,
+        "timely_now": 3354,
+        "wait_elsewhere": 108,
+        "wait_on_loss": 84,
+        "waits": 192
+      },
+      {
+        "baseline_saving": -294,
+        "costly_wait": 440,
+        "helpful_wait": 420,
+        "jobs": 4608,
+        "missed_wait": 687,
+        "peer_gain_wait": 52,
+        "peer_loss_wait": 19,
+        "regret": 1491,
+        "timely_now": 3061,
+        "wait_elsewhere": 434,
+        "wait_on_loss": 426,
+        "waits": 860
+      },
+      {
+        "baseline_saving": -419,
+        "costly_wait": 419,
+        "helpful_wait": 264,
+        "jobs": 4608,
+        "missed_wait": 845,
+        "peer_gain_wait": 50,
+        "peer_loss_wait": 19,
+        "regret": 1614,
+        "timely_now": 3080,
+        "wait_elsewhere": 413,
+        "wait_on_loss": 270,
+        "waits": 683
+      },
+      {
+        "baseline_saving": -241,
+        "costly_wait": 493,
+        "helpful_wait": 354,
+        "jobs": 4608,
+        "missed_wait": 703,
+        "peer_gain_wait": 130,
+        "peer_loss_wait": 43,
+        "regret": 1488,
+        "timely_now": 3058,
+        "wait_elsewhere": 489,
+        "wait_on_loss": 358,
+        "waits": 847
+      }
+    ],
+    "whole": {
+      "both_use_wait": 6,
+      "count": 576,
+      "itemwise_joint": 6,
+      "joint": 60,
+      "only_wait_on_loss": 230,
+      "some_other_wait": 346
+    }
+  }
+}

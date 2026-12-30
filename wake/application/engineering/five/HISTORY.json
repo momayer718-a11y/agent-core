@@ -1,0 +1,190 @@
+{
+  "contrast": {
+    "examples": [
+      [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          372,
+          1,
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          10
+        ],
+        [
+          144,
+          0,
+          10
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          12
+        ],
+        [
+          324,
+          1,
+          12
+        ]
+      ]
+    ],
+    "segments": [
+      {
+        "ambiguous_contexts": 56,
+        "ambiguous_jobs": 4350,
+        "contexts": 78,
+        "errors": 1152,
+        "excess": 1152,
+        "fewest_errors": 778,
+        "jobs": 4608,
+        "least_excess": 814
+      },
+      {
+        "ambiguous_contexts": 88,
+        "ambiguous_jobs": 2287,
+        "contexts": 443,
+        "errors": 1134,
+        "excess": 1370,
+        "fewest_errors": 130,
+        "jobs": 4608,
+        "least_excess": 134
+      },
+      {
+        "ambiguous_contexts": 48,
+        "ambiguous_jobs": 1058,
+        "contexts": 619,
+        "errors": 820,
+        "excess": 1024,
+        "fewest_errors": 60,
+        "jobs": 4608,
+        "least_excess": 62
+      },
+      {
+        "ambiguous_contexts": 98,
+        "ambiguous_jobs": 2890,
+        "contexts": 760,
+        "errors": 792,
+        "excess": 948,
+        "fewest_errors": 192,
+        "jobs": 4608,
+        "least_excess": 192
+      }
+    ]
+  },
+  "recent": {
+    "examples": [
+      [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          360,
+          1,
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          9
+        ],
+        [
+          486,
+          1,
+          9
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          12
+        ],
+        [
+          324,
+          1,
+          12
+        ]
+      ]
+    ],
+    "segments": [
+      {
+        "ambiguous_contexts": 55,
+        "ambiguous_jobs": 4347,
+        "contexts": 78,
+        "errors": 1170,
+        "excess": 1254,
+        "fewest_errors": 774,
+        "jobs": 4608,
+        "least_excess": 812
+      },
+      {
+        "ambiguous_contexts": 109,
+        "ambiguous_jobs": 2988,
+        "contexts": 404,
+        "errors": 1127,
+        "excess": 1491,
+        "fewest_errors": 161,
+        "jobs": 4608,
+        "least_excess": 165
+      },
+      {
+        "ambiguous_contexts": 69,
+        "ambiguous_jobs": 1365,
+        "contexts": 714,
+        "errors": 1264,
+        "excess": 1614,
+        "fewest_errors": 91,
+        "jobs": 4608,
+        "least_excess": 95
+      },
+      {
+        "ambiguous_contexts": 138,
+        "ambiguous_jobs": 2999,
+        "contexts": 1066,
+        "errors": 1196,
+        "excess": 1488,
+        "fewest_errors": 235,
+        "jobs": 4608,
+        "least_excess": 238
+      }
+    ]
+  }
+}
