@@ -1,0 +1,42 @@
+{
+  "erase_one_bad_one": {
+    "cases": 3600,
+    "unique": 3600
+  },
+  "erase_three": {
+    "cases": 8400,
+    "unique": 8400
+  },
+  "one_bad": {
+    "cases": 240,
+    "unique": 240
+  },
+  "singleton_visible": [
+    "++?+",
+    "++?+"
+  ],
+  "two_bad_tie": {
+    "flip_in_first": [
+      3,
+      7
+    ],
+    "flip_in_second": [
+      11,
+      12
+    ],
+    "worlds": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ]
+  }
+}

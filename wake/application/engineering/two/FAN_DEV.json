@@ -1,0 +1,70 @@
+{
+  "forward_reverse": {
+    "directed": {
+      "distinct_histories": 2401,
+      "prediction_counts": {
+        "abstain": 8192,
+        "correct": 253952,
+        "wrong": 0
+      },
+      "unique": 1296,
+      "worlds": 4096
+    },
+    "shared_generator": {
+      "max_compatible": 16,
+      "prediction_counts": {
+        "abstain": 16,
+        "correct": 944,
+        "wrong": 0
+      },
+      "unique": 10,
+      "unique_by_largest_group": {
+        "1": 1,
+        "2": 9
+      },
+      "worlds": 15
+    }
+  },
+  "forward_twice": {
+    "directed": {
+      "distinct_histories": 256,
+      "prediction_counts": {
+        "abstain": 45056,
+        "correct": 217088,
+        "wrong": 0
+      },
+      "unique": 16,
+      "worlds": 4096
+    },
+    "shared_generator": {
+      "max_compatible": 256,
+      "prediction_counts": {
+        "abstain": 116,
+        "correct": 844,
+        "wrong": 0
+      },
+      "unique": 1,
+      "unique_by_largest_group": {
+        "1": 1
+      },
+      "worlds": 15
+    }
+  },
+  "ports": 4,
+  "test_orders": 16,
+  "training_rows": 8,
+  "unidirectional_twins": {
+    "allow_extra_markers": {
+      "abstain": 16,
+      "correct": 48,
+      "wrong": 0
+    },
+    "physical_test_orders_per_twin": 16,
+    "predict_as_shared": {
+      "abstain": 0,
+      "correct": 48,
+      "wrong": 16
+    },
+    "true_world": "neighbor"
+  }
+}
