@@ -1,0 +1,973 @@
+{
+  "cases": {
+    "error": {
+      "at": 15,
+      "columns": [
+        [
+          1
+        ]
+      ],
+      "empty": 2,
+      "essential": [
+        10,
+        14
+      ],
+      "exact_removed": 0,
+      "exchange": [
+        10,
+        3
+      ],
+      "held": [
+        [
+          6,
+          2,
+          8,
+          12,
+          14,
+          8,
+          10,
+          12
+        ],
+        [
+          8,
+          2,
+          10,
+          10,
+          12,
+          8,
+          8,
+          10
+        ],
+        [
+          8,
+          2,
+          10,
+          10,
+          12,
+          8,
+          8,
+          10
+        ]
+      ],
+      "prior": [
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          27,
+          2
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          29,
+          2
+        ],
+        [
+          27,
+          2
+        ],
+        [
+          16,
+          6
+        ]
+      ],
+      "read": [
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "seed": 904,
+      "serial": [
+        4,
+        5
+      ],
+      "source_index": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14
+      ],
+      "swap": 2,
+      "trial": [
+        [
+          6,
+          2,
+          8,
+          12,
+          14,
+          8,
+          10,
+          12
+        ],
+        [
+          8,
+          0,
+          8,
+          12,
+          14,
+          8,
+          10,
+          12
+        ],
+        [
+          8,
+          0,
+          8,
+          12,
+          14,
+          8,
+          10,
+          12
+        ]
+      ]
+    },
+    "first": {
+      "at": 11,
+      "columns": [
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "empty": 2,
+      "essential": [
+        9
+      ],
+      "exact_removed": 2,
+      "exchange": [
+        9,
+        3
+      ],
+      "held": [
+        [
+          8,
+          2,
+          10,
+          10,
+          12,
+          8,
+          8,
+          10
+        ],
+        [
+          6,
+          2,
+          8,
+          12,
+          14,
+          8,
+          10,
+          12
+        ],
+        [
+          8,
+          2,
+          10,
+          10,
+          12,
+          8,
+          8,
+          10
+        ]
+      ],
+      "prior": [
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          31,
+          2
+        ]
+      ],
+      "read": [
+        4,
+        2,
+        2,
+        4,
+        4
+      ],
+      "seed": 901,
+      "serial": [
+        2,
+        5
+      ],
+      "source_index": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "swap": 2,
+      "trial": [
+        [
+          8,
+          2,
+          10,
+          10,
+          12,
+          8,
+          8,
+          10
+        ],
+        [
+          6,
+          0,
+          6,
+          6,
+          8,
+          8,
+          8,
+          10
+        ],
+        [
+          8,
+          2,
+          10,
+          10,
+          12,
+          8,
+          8,
+          10
+        ]
+      ]
+    },
+    "new": {
+      "at": 14,
+      "columns": [
+        [
+          2
+        ]
+      ],
+      "empty": 2,
+      "essential": [
+        9,
+        12
+      ],
+      "exact_removed": 0,
+      "exchange": [
+        9,
+        3
+      ],
+      "held": [
+        [
+          8,
+          2,
+          10,
+          10,
+          12,
+          8,
+          8,
+          10
+        ],
+        [
+          6,
+          2,
+          8,
+          12,
+          14,
+          8,
+          10,
+          12
+        ],
+        [
+          4,
+          2,
+          6,
+          6,
+          8,
+          8,
+          8,
+          10
+        ]
+      ],
+      "prior": [
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          31,
+          2
+        ]
+      ],
+      "read": [
+        2,
+        2,
+        4,
+        2,
+        4
+      ],
+      "seed": 901,
+      "serial": [
+        2,
+        5
+      ],
+      "source_index": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13
+      ],
+      "swap": 2,
+      "trial": [
+        [
+          8,
+          2,
+          10,
+          10,
+          12,
+          8,
+          8,
+          10
+        ],
+        [
+          6,
+          0,
+          6,
+          6,
+          8,
+          8,
+          8,
+          10
+        ],
+        [
+          4,
+          0,
+          4,
+          4,
+          6,
+          8,
+          8,
+          10
+        ]
+      ]
+    },
+    "passed": {
+      "at": 11,
+      "columns": [
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "empty": 2,
+      "essential": [
+        9
+      ],
+      "exact_removed": 2,
+      "exchange": [
+        9,
+        3
+      ],
+      "held": [
+        [
+          8,
+          2,
+          10,
+          10,
+          12,
+          8,
+          8,
+          10
+        ],
+        [
+          6,
+          2,
+          8,
+          12,
+          14,
+          8,
+          10,
+          12
+        ],
+        [
+          8,
+          2,
+          10,
+          10,
+          12,
+          8,
+          8,
+          10
+        ]
+      ],
+      "prior": [
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          31,
+          2
+        ]
+      ],
+      "read": [
+        4,
+        2,
+        2,
+        4,
+        4
+      ],
+      "seed": 901,
+      "serial": [
+        2,
+        5
+      ],
+      "source_index": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "swap": 2,
+      "trial": [
+        [
+          8,
+          2,
+          10,
+          10,
+          12,
+          8,
+          8,
+          10
+        ],
+        [
+          6,
+          0,
+          6,
+          6,
+          8,
+          8,
+          8,
+          10
+        ],
+        [
+          8,
+          2,
+          10,
+          10,
+          12,
+          8,
+          8,
+          10
+        ]
+      ]
+    },
+    "single": {
+      "at": 11,
+      "columns": [
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "empty": 2,
+      "essential": [
+        9
+      ],
+      "exact_removed": 2,
+      "exchange": [
+        9,
+        3
+      ],
+      "held": [
+        [
+          8,
+          2,
+          10,
+          10,
+          12,
+          8,
+          8,
+          10
+        ],
+        [
+          6,
+          2,
+          8,
+          12,
+          14,
+          8,
+          10,
+          12
+        ],
+        [
+          8,
+          2,
+          10,
+          10,
+          12,
+          8,
+          8,
+          10
+        ]
+      ],
+      "prior": [
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          31,
+          2
+        ]
+      ],
+      "read": [
+        4,
+        2,
+        2,
+        4,
+        4
+      ],
+      "seed": 901,
+      "serial": [
+        2,
+        5
+      ],
+      "source_index": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "swap": 2,
+      "trial": [
+        [
+          8,
+          2,
+          10,
+          10,
+          12,
+          8,
+          8,
+          10
+        ],
+        [
+          6,
+          0,
+          6,
+          6,
+          8,
+          8,
+          8,
+          10
+        ],
+        [
+          8,
+          2,
+          10,
+          10,
+          12,
+          8,
+          8,
+          10
+        ]
+      ]
+    }
+  },
+  "costs": {
+    "forever": {
+      "a_late": 162,
+      "a_saved_late": 147,
+      "a_saved_total": 1702,
+      "a_saved_worst": 0,
+      "a_slower": 138,
+      "a_total": 6416,
+      "a_worst": 168,
+      "b_late": 162,
+      "b_saved_late": 147,
+      "b_saved_total": 294,
+      "b_saved_worst": 0,
+      "b_slower": 138,
+      "b_total": 1668,
+      "b_worst": 48,
+      "clean": 0,
+      "finish": -10,
+      "joint": 12,
+      "later": 3,
+      "loss": 12
+    },
+    "full": {
+      "a_late": 164,
+      "a_saved_late": 145,
+      "a_saved_total": 870,
+      "a_saved_worst": 0,
+      "a_slower": 0,
+      "a_total": 7248,
+      "a_worst": 168,
+      "b_late": 164,
+      "b_saved_late": 145,
+      "b_saved_total": 290,
+      "b_saved_worst": 0,
+      "b_slower": 0,
+      "b_total": 1672,
+      "b_worst": 48,
+      "clean": 12,
+      "finish": -12,
+      "joint": 12,
+      "later": 0,
+      "loss": 0
+    },
+    "keep": {
+      "a_late": 309,
+      "a_saved_late": 0,
+      "a_saved_total": 0,
+      "a_saved_worst": 0,
+      "a_slower": 0,
+      "a_total": 8118,
+      "a_worst": 168,
+      "b_late": 309,
+      "b_saved_late": 0,
+      "b_saved_total": 0,
+      "b_saved_worst": 0,
+      "b_slower": 0,
+      "b_total": 1962,
+      "b_worst": 48,
+      "clean": 0,
+      "finish": 0,
+      "joint": 0,
+      "later": 0,
+      "loss": 0
+    },
+    "minimal": {
+      "a_late": 59,
+      "a_saved_late": 250,
+      "a_saved_total": 1514,
+      "a_saved_worst": 0,
+      "a_slower": 0,
+      "a_total": 6604,
+      "a_worst": 168,
+      "b_late": 59,
+      "b_saved_late": 250,
+      "b_saved_total": 500,
+      "b_saved_worst": 0,
+      "b_slower": 0,
+      "b_total": 1462,
+      "b_worst": 48,
+      "clean": 12,
+      "finish": -16,
+      "joint": 12,
+      "later": 0,
+      "loss": 0
+    },
+    "next": {
+      "a_late": 251,
+      "a_saved_late": 58,
+      "a_saved_total": 624,
+      "a_saved_worst": 0,
+      "a_slower": 41,
+      "a_total": 7494,
+      "a_worst": 168,
+      "b_late": 251,
+      "b_saved_late": 58,
+      "b_saved_total": 116,
+      "b_saved_worst": 0,
+      "b_slower": 41,
+      "b_total": 1846,
+      "b_worst": 48,
+      "clean": 0,
+      "finish": -6,
+      "joint": 11,
+      "later": 1,
+      "loss": 12
+    },
+    "now": {
+      "a_late": 228,
+      "a_saved_late": 81,
+      "a_saved_total": 1620,
+      "a_saved_worst": 0,
+      "a_slower": 216,
+      "a_total": 6498,
+      "a_worst": 168,
+      "b_late": 228,
+      "b_saved_late": 81,
+      "b_saved_total": 162,
+      "b_saved_worst": 0,
+      "b_slower": 216,
+      "b_total": 1800,
+      "b_worst": 48,
+      "clean": 0,
+      "finish": -10,
+      "joint": 10,
+      "later": 3,
+      "loss": 12
+    },
+    "offset": {
+      "a_late": 240,
+      "a_saved_late": 69,
+      "a_saved_total": 834,
+      "a_saved_worst": 0,
+      "a_slower": 71,
+      "a_total": 7284,
+      "a_worst": 168,
+      "b_late": 240,
+      "b_saved_late": 69,
+      "b_saved_total": 138,
+      "b_saved_worst": 0,
+      "b_slower": 71,
+      "b_total": 1824,
+      "b_worst": 48,
+      "clean": 0,
+      "finish": -8,
+      "joint": 10,
+      "later": 2,
+      "loss": 12
+    },
+    "rotate": {
+      "a_late": 282,
+      "a_saved_late": 27,
+      "a_saved_total": 236,
+      "a_saved_worst": 0,
+      "a_slower": 6,
+      "a_total": 7882,
+      "a_worst": 168,
+      "b_late": 282,
+      "b_saved_late": 27,
+      "b_saved_total": 54,
+      "b_saved_worst": 0,
+      "b_slower": 6,
+      "b_total": 1908,
+      "b_worst": 48,
+      "clean": 4,
+      "finish": 0,
+      "joint": 7,
+      "later": 0,
+      "loss": 3
+    },
+    "short": {
+      "a_late": 45,
+      "a_saved_late": 264,
+      "a_saved_total": 1614,
+      "a_saved_worst": 0,
+      "a_slower": 2,
+      "a_total": 6504,
+      "a_worst": 168,
+      "b_late": 45,
+      "b_saved_late": 264,
+      "b_saved_total": 528,
+      "b_saved_worst": 0,
+      "b_slower": 2,
+      "b_total": 1434,
+      "b_worst": 48,
+      "clean": 11,
+      "finish": -16,
+      "joint": 12,
+      "later": 0,
+      "loss": 1
+    }
+  },
+  "counts": {
+    "consecutive": 138,
+    "days": 12,
+    "early_harm": 2,
+    "early_joint": 115,
+    "early_moves": 128,
+    "early_saved": 934,
+    "eligible": 12,
+    "empty": 12,
+    "errors": 2,
+    "exception": 279,
+    "first_changes_on_one_deletion": 12,
+    "first_still_changes_without_equal": 9,
+    "harm_days": 1,
+    "later_harm": 0,
+    "later_joint": 151,
+    "later_moves": 151,
+    "later_saved": 1208,
+    "new": 121,
+    "new_days": 12,
+    "no_move": 0,
+    "no_opportunity": 0,
+    "passed": 7,
+    "single_days": 7,
+    "singles": 15,
+    "swapped": 7,
+    "used": 12
+  },
+  "first": 901,
+  "hashes": [
+    "0e4ebbeaef7c197f1ce6bda7eeaaf6f836f9e61702cb73d3892d8f65677f3fc1",
+    "d46fa8748c662436e813e581f6060620de313c8bf013719b006118ca5dd9fdc7",
+    "fead8050f85c8f52dcb9b03dca9b1d4a6c9f90c9bac02bb66af23c057e36d005",
+    "02f58554cf7570a922c8504fe96604443d0bbc519a4ad197db6090b388e3a9a5",
+    "723fa05bb29d61114b9e5c81aa253164f708fb387b8cfd8302b3e0d78b5075db",
+    "3b7106184134a28020516698fd2121d99ee8671cb179efa469bb654f111e8d51",
+    "161b23dd1595d4b8512c694d1b65650a8256359c49f1464335a1dd70fed6878a",
+    "9b244d1aca978ef3206103d1c22f6b4277553418bf0fc4dc00f16ae67c71776a",
+    "5348d9465fa4d263879d970436e8e1e121ea6fea2a8f94423176d9b80a2c5358",
+    "e501a903c97c514df8f77349c433b091ba3fcd72d13842d5039980540c23c570",
+    "c9b8742b1318630356d950e2ef0050dca3cb6cb861e1f7ef74ed1336d45d3d43",
+    "2d4e7f8fd74f9a1321c391c5a9de50b47ac6df5e2666af8d68954e565794bdde"
+  ],
+  "last": 912,
+  "passed": false,
+  "tests": {
+    "full": true,
+    "offset": true,
+    "rotate": true,
+    "success": false,
+    "transfer": true
+  }
+}
