@@ -1,0 +1,165 @@
+{
+  "costs": {
+    "4": [
+      -2,
+      0
+    ],
+    "6": [
+      -6,
+      -2
+    ],
+    "8": [
+      2,
+      2
+    ]
+  },
+  "counts": {
+    "both": {
+      "0": {
+        "a_change": -780,
+        "affected": 250,
+        "ambiguous": 25,
+        "b_change": -140,
+        "groups": 32,
+        "hurt_now": 70,
+        "lost_joint": 140,
+        "minimum_errors": 60,
+        "other": 40,
+        "worlds": 320
+      },
+      "1": {
+        "a_change": -15160,
+        "affected": 5380,
+        "ambiguous": 1030,
+        "b_change": -2200,
+        "groups": 2624,
+        "hurt_now": 1860,
+        "lost_joint": 2960,
+        "minimum_errors": 1640,
+        "other": 560,
+        "worlds": 10240
+      },
+      "2": {
+        "a_change": -266160,
+        "affected": 108520,
+        "ambiguous": 33340,
+        "b_change": -24560,
+        "groups": 149888,
+        "hurt_now": 44680,
+        "lost_joint": 56960,
+        "minimum_errors": 39600,
+        "other": 6880,
+        "worlds": 327680
+      }
+    },
+    "old": {
+      "0": {
+        "a_change": -780,
+        "affected": 250,
+        "ambiguous": 25,
+        "b_change": -140,
+        "groups": 32,
+        "hurt_now": 70,
+        "lost_joint": 140,
+        "minimum_errors": 60,
+        "other": 40,
+        "worlds": 320
+      },
+      "1": {
+        "a_change": -16600,
+        "affected": 6020,
+        "ambiguous": 1130,
+        "b_change": -2280,
+        "groups": 1984,
+        "hurt_now": 2100,
+        "lost_joint": 3240,
+        "minimum_errors": 1800,
+        "other": 680,
+        "worlds": 10240
+      },
+      "2": {
+        "a_change": -315120,
+        "affected": 130600,
+        "ambiguous": 39700,
+        "b_change": -26960,
+        "groups": 119168,
+        "hurt_now": 53800,
+        "lost_joint": 67280,
+        "minimum_errors": 46320,
+        "other": 9520,
+        "worlds": 327680
+      }
+    }
+  },
+  "example": {
+    "history": [
+      1,
+      6,
+      25
+    ],
+    "next": 3,
+    "worlds": [
+      {
+        "delta": [
+          2,
+          2
+        ],
+        "now": 8,
+        "pair": [
+          1,
+          2
+        ],
+        "past": [
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ]
+      },
+      {
+        "delta": [
+          -6,
+          -2
+        ],
+        "now": 6,
+        "pair": [
+          1,
+          3
+        ],
+        "past": [
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  "passed": null,
+  "phase": "dev",
+  "switch": {
+    "ambiguous": 160,
+    "groups": 320,
+    "hurt_now": 240,
+    "lost_joint": 240,
+    "minimum_errors": 160,
+    "worlds": 640
+  },
+  "tests": null
+}
