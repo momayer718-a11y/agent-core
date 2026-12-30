@@ -1,0 +1,44 @@
+{"event": "open", "later": ["elm", "oak"], "site": "seats", "symbol": "0", "tick": 0}
+{"arm": "handoff", "event": "record", "held": ["elm"], "live": ["elm", "fir", "oak", "yew"], "site": "seats", "tick": 0, "visible": "elm"}
+{"event": "request", "proposal": null, "query": "new", "site": "seats", "tick": 1}
+{"arm": "ask1", "event": "record", "held": ["elm"], "live": ["elm", "fir", "oak", "yew"], "site": "seats", "tick": 1, "visible": "elm"}
+{"event": "reveal", "outcome": "visitor", "query": "new", "site": "seats", "tick": 1}
+{"arm": "done1", "event": "record", "held": ["elm"], "live": ["elm", "fir", "oak", "yew"], "site": "seats", "tick": 1, "visible": "elm"}
+{"event": "request", "proposal": "place-yew", "query": "yew", "site": "seats", "tick": 2}
+{"arm": "ask2", "event": "record", "held": ["elm"], "live": ["elm", "fir", "oak", "yew"], "site": "seats", "tick": 2, "visible": "elm"}
+{"event": "reveal", "outcome": "place-yew", "query": "yew", "site": "seats", "tick": 2}
+{"arm": "done2", "event": "record", "held": ["elm"], "live": ["elm", "fir", "oak"], "site": "seats", "tick": 2, "visible": "elm"}
+{"event": "request", "proposal": "place-oak", "query": "oak", "site": "seats", "tick": 3}
+{"arm": "ask3", "event": "record", "held": ["elm"], "live": ["elm", "fir", "oak"], "site": "seats", "tick": 3, "visible": "elm"}
+{"event": "reveal", "outcome": "place-oak", "query": "oak", "site": "seats", "tick": 3}
+{"arm": "done3", "event": "record", "held": ["elm"], "live": ["elm", "fir"], "site": "seats", "tick": 3, "visible": "elm"}
+{"event": "request", "proposal": "place-elm", "query": "elm", "site": "seats", "tick": 4}
+{"arm": "ask4", "event": "record", "held": ["elm"], "live": ["elm", "fir"], "site": "seats", "tick": 4, "visible": "elm"}
+{"event": "reveal", "outcome": "wait-elm", "query": "elm", "site": "seats", "tick": 4}
+{"arm": "done4", "event": "record", "held": [], "live": ["fir"], "site": "seats", "tick": 4, "visible": "elm"}
+{"event": "request", "proposal": "place-fir", "query": "fir", "site": "seats", "tick": 5}
+{"arm": "ask5", "event": "record", "held": [], "live": ["fir"], "site": "seats", "tick": 5, "visible": "elm"}
+{"event": "reveal", "outcome": "place-fir", "query": "fir", "site": "seats", "tick": 5}
+{"arm": "done5", "event": "record", "held": [], "live": [], "site": "seats", "tick": 5, "visible": "elm"}
+{"event": "open", "later": ["elm", "oak"], "site": "stock", "symbol": "0", "tick": 0}
+{"arm": "handoff", "event": "record", "held": ["oak"], "live": ["elm", "fir", "oak", "yew"], "site": "stock", "tick": 0, "visible": "elm"}
+{"event": "request", "proposal": null, "query": "new", "site": "stock", "tick": 1}
+{"arm": "ask1", "event": "record", "held": ["oak"], "live": ["elm", "fir", "oak", "yew"], "site": "stock", "tick": 1, "visible": "elm"}
+{"event": "reveal", "outcome": "visitor", "query": "new", "site": "stock", "tick": 1}
+{"arm": "done1", "event": "record", "held": ["oak"], "live": ["elm", "fir", "oak", "yew"], "site": "stock", "tick": 1, "visible": "elm"}
+{"event": "request", "proposal": "unit-yew", "query": "yew", "site": "stock", "tick": 2}
+{"arm": "ask2", "event": "record", "held": ["oak"], "live": ["elm", "fir", "oak", "yew"], "site": "stock", "tick": 2, "visible": "elm"}
+{"event": "reveal", "outcome": "unit-yew", "query": "yew", "site": "stock", "tick": 2}
+{"arm": "done2", "event": "record", "held": ["oak"], "live": ["elm", "fir", "oak"], "site": "stock", "tick": 2, "visible": "elm"}
+{"event": "request", "proposal": "unit-oak", "query": "oak", "site": "stock", "tick": 3}
+{"arm": "ask3", "event": "record", "held": ["oak"], "live": ["elm", "fir", "oak"], "site": "stock", "tick": 3, "visible": "elm"}
+{"event": "reveal", "outcome": "wait-oak", "query": "oak", "site": "stock", "tick": 3}
+{"arm": "done3", "event": "record", "held": [], "live": ["elm", "fir"], "site": "stock", "tick": 3, "visible": "elm"}
+{"event": "request", "proposal": "unit-elm", "query": "elm", "site": "stock", "tick": 4}
+{"arm": "ask4", "event": "record", "held": [], "live": ["elm", "fir"], "site": "stock", "tick": 4, "visible": "elm"}
+{"event": "reveal", "outcome": "unit-elm", "query": "elm", "site": "stock", "tick": 4}
+{"arm": "done4", "event": "record", "held": [], "live": ["fir"], "site": "stock", "tick": 4, "visible": "elm"}
+{"event": "request", "proposal": "unit-fir", "query": "fir", "site": "stock", "tick": 5}
+{"arm": "ask5", "event": "record", "held": [], "live": ["fir"], "site": "stock", "tick": 5, "visible": "elm"}
+{"event": "reveal", "outcome": "unit-fir", "query": "fir", "site": "stock", "tick": 5}
+{"arm": "done5", "event": "record", "held": [], "live": [], "site": "stock", "tick": 5, "visible": "elm"}
