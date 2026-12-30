@@ -1,0 +1,813 @@
+{
+  "drain": {
+    "consensus": {
+      "earliest": 60,
+      "latest": 71,
+      "total": 24053877
+    },
+    "forever": {
+      "earliest": 60,
+      "latest": 71,
+      "total": 24056505
+    },
+    "keep": {
+      "earliest": 60,
+      "latest": 72,
+      "total": 24079312
+    },
+    "last": {
+      "earliest": 60,
+      "latest": 71,
+      "total": 24068131
+    },
+    "narrow": {
+      "earliest": 60,
+      "latest": 71,
+      "total": 24055793
+    },
+    "same": {
+      "earliest": 60,
+      "latest": 71,
+      "total": 24062061
+    },
+    "triple": {
+      "earliest": 60,
+      "latest": 71,
+      "total": 24070003
+    },
+    "upper": {
+      "earliest": 60,
+      "latest": 71,
+      "total": 23955312
+    }
+  },
+  "longest": {
+    "item": 3,
+    "key": [
+      "5678",
+      "88855555"
+    ],
+    "later_triples": 5,
+    "shift": 1
+  },
+  "phase": {
+    "first_need": {
+      "A": {
+        "delta": 0,
+        "equal": 387096,
+        "faster": 0,
+        "items": 387096,
+        "max": 19,
+        "over6": 387096,
+        "slower": 0,
+        "total": 3986574
+      },
+      "B": {
+        "delta": 0,
+        "equal": 387096,
+        "faster": 0,
+        "items": 387096,
+        "max": 17,
+        "over6": 304456,
+        "slower": 0,
+        "total": 3212382
+      },
+      "C": {
+        "delta": 0,
+        "equal": 387096,
+        "faster": 0,
+        "items": 387096,
+        "max": 13,
+        "over6": 41822,
+        "slower": 0,
+        "total": 1663998
+      },
+      "local_A": {
+        "delta": 0,
+        "equal": 387096,
+        "faster": 0,
+        "items": 387096,
+        "max": 4,
+        "over6": 0,
+        "slower": 0,
+        "total": 1548384
+      },
+      "local_B": {
+        "delta": 0,
+        "equal": 387096,
+        "faster": 0,
+        "items": 387096,
+        "max": 3,
+        "over6": 0,
+        "slower": 0,
+        "total": 1161288
+      }
+    },
+    "miss_again": {
+      "A": {
+        "delta": -9552,
+        "equal": 644382,
+        "faster": 9552,
+        "items": 653934,
+        "max": 18,
+        "over6": 653934,
+        "slower": 0,
+        "total": 6001490
+      },
+      "B": {
+        "delta": -9552,
+        "equal": 644382,
+        "faster": 9552,
+        "items": 653934,
+        "max": 16,
+        "over6": 349904,
+        "slower": 0,
+        "total": 4693622
+      },
+      "C": {
+        "delta": -9552,
+        "equal": 644382,
+        "faster": 9552,
+        "items": 653934,
+        "max": 12,
+        "over6": 23880,
+        "slower": 0,
+        "total": 2077886
+      },
+      "local_A": {
+        "delta": 0,
+        "equal": 653934,
+        "faster": 0,
+        "items": 653934,
+        "max": 4,
+        "over6": 0,
+        "slower": 0,
+        "total": 2615736
+      },
+      "local_B": {
+        "delta": 0,
+        "equal": 653934,
+        "faster": 0,
+        "items": 653934,
+        "max": 3,
+        "over6": 0,
+        "slower": 0,
+        "total": 1961802
+      }
+    },
+    "old": {
+      "A": {
+        "delta": -14668,
+        "equal": 1949876,
+        "faster": 14668,
+        "items": 1964544,
+        "max": 18,
+        "over6": 1586669,
+        "slower": 0,
+        "total": 16735619
+      },
+      "B": {
+        "delta": -14668,
+        "equal": 1949876,
+        "faster": 14668,
+        "items": 1964544,
+        "max": 16,
+        "over6": 1014912,
+        "slower": 0,
+        "total": 12806531
+      },
+      "C": {
+        "delta": -14668,
+        "equal": 1949876,
+        "faster": 14668,
+        "items": 1964544,
+        "max": 18,
+        "over6": 1586669,
+        "slower": 0,
+        "total": 16735619
+      },
+      "local_A": {
+        "delta": 0,
+        "equal": 1964544,
+        "faster": 0,
+        "items": 1964544,
+        "max": 1,
+        "over6": 0,
+        "slower": 0,
+        "total": 1964544
+      },
+      "local_B": {
+        "delta": 0,
+        "equal": 1964544,
+        "faster": 0,
+        "items": 1964544,
+        "max": 1,
+        "over6": 0,
+        "slower": 0,
+        "total": 1964544
+      }
+    },
+    "use": {
+      "A": {
+        "delta": -339491,
+        "equal": 0,
+        "faster": 140154,
+        "items": 140154,
+        "max": 16,
+        "over6": 64732,
+        "slower": 0,
+        "total": 969158
+      },
+      "B": {
+        "delta": -339491,
+        "equal": 0,
+        "faster": 140154,
+        "items": 140154,
+        "max": 14,
+        "over6": 33231,
+        "slower": 0,
+        "total": 688850
+      },
+      "C": {
+        "delta": 501433,
+        "equal": 0,
+        "faster": 0,
+        "items": 140154,
+        "max": 16,
+        "over6": 64732,
+        "slower": 140154,
+        "total": 969158
+      },
+      "local_A": {
+        "delta": -420462,
+        "equal": 0,
+        "faster": 140154,
+        "items": 140154,
+        "max": 1,
+        "over6": 0,
+        "slower": 0,
+        "total": 140154
+      },
+      "local_B": {
+        "delta": -280308,
+        "equal": 0,
+        "faster": 140154,
+        "items": 140154,
+        "max": 1,
+        "over6": 0,
+        "slower": 0,
+        "total": 140154
+      }
+    },
+    "wrong_use": {
+      "A": {
+        "delta": 0,
+        "equal": 0,
+        "faster": 0,
+        "items": 0,
+        "max": 0,
+        "over6": 0,
+        "slower": 0,
+        "total": 0
+      },
+      "B": {
+        "delta": 0,
+        "equal": 0,
+        "faster": 0,
+        "items": 0,
+        "max": 0,
+        "over6": 0,
+        "slower": 0,
+        "total": 0
+      },
+      "C": {
+        "delta": 0,
+        "equal": 0,
+        "faster": 0,
+        "items": 0,
+        "max": 0,
+        "over6": 0,
+        "slower": 0,
+        "total": 0
+      },
+      "local_A": {
+        "delta": 0,
+        "equal": 0,
+        "faster": 0,
+        "items": 0,
+        "max": 0,
+        "over6": 0,
+        "slower": 0,
+        "total": 0
+      },
+      "local_B": {
+        "delta": 0,
+        "equal": 0,
+        "faster": 0,
+        "items": 0,
+        "max": 0,
+        "over6": 0,
+        "slower": 0,
+        "total": 0
+      }
+    }
+  },
+  "single": [
+    {
+      "A": -2,
+      "B": -2,
+      "C": 4,
+      "cases": 81431,
+      "later_each_person": 0,
+      "later_triples": 0,
+      "local_A": -3,
+      "local_B": -2,
+      "shift": 0
+    },
+    {
+      "A": -3,
+      "B": -3,
+      "C": 3,
+      "cases": 42851,
+      "later_each_person": 0,
+      "later_triples": 0,
+      "local_A": -3,
+      "local_B": -2,
+      "shift": 1
+    },
+    {
+      "A": -3,
+      "B": -3,
+      "C": 3,
+      "cases": 10077,
+      "later_each_person": -1,
+      "later_triples": 1,
+      "local_A": -3,
+      "local_B": -2,
+      "shift": 1
+    },
+    {
+      "A": -3,
+      "B": -3,
+      "C": 3,
+      "cases": 3445,
+      "later_each_person": -2,
+      "later_triples": 2,
+      "local_A": -3,
+      "local_B": -2,
+      "shift": 1
+    },
+    {
+      "A": -3,
+      "B": -3,
+      "C": 3,
+      "cases": 1396,
+      "later_each_person": -3,
+      "later_triples": 3,
+      "local_A": -3,
+      "local_B": -2,
+      "shift": 1
+    },
+    {
+      "A": -3,
+      "B": -3,
+      "C": 3,
+      "cases": 641,
+      "later_each_person": -4,
+      "later_triples": 4,
+      "local_A": -3,
+      "local_B": -2,
+      "shift": 1
+    },
+    {
+      "A": -3,
+      "B": -3,
+      "C": 3,
+      "cases": 313,
+      "later_each_person": -5,
+      "later_triples": 5,
+      "local_A": -3,
+      "local_B": -2,
+      "shift": 1
+    }
+  ],
+  "vs_keep": {
+    "consensus": {
+      "A": {
+        "delta": -363711,
+        "equal": 2981354,
+        "faster": 164374,
+        "items": 3145728,
+        "max": 19,
+        "over6": 2692431,
+        "slower": 0,
+        "total": 27692841
+      },
+      "B": {
+        "delta": -363711,
+        "equal": 2981354,
+        "faster": 164374,
+        "items": 3145728,
+        "max": 17,
+        "over6": 1702503,
+        "slower": 0,
+        "total": 21401385
+      },
+      "C": {
+        "delta": 477213,
+        "equal": 2981354,
+        "faster": 24220,
+        "items": 3145728,
+        "max": 18,
+        "over6": 1717103,
+        "slower": 140154,
+        "total": 21446661
+      },
+      "local_A": {
+        "delta": -420462,
+        "equal": 3005574,
+        "faster": 140154,
+        "items": 3145728,
+        "max": 4,
+        "over6": 0,
+        "slower": 0,
+        "total": 6268818
+      },
+      "local_B": {
+        "delta": -280308,
+        "equal": 3005574,
+        "faster": 140154,
+        "items": 3145728,
+        "max": 3,
+        "over6": 0,
+        "slower": 0,
+        "total": 5227788
+      }
+    },
+    "forever": {
+      "A": {
+        "delta": 177305,
+        "equal": 1429536,
+        "faster": 794088,
+        "items": 3145728,
+        "max": 19,
+        "over6": 2709939,
+        "slower": 922104,
+        "total": 28233857
+      },
+      "B": {
+        "delta": 177305,
+        "equal": 1429536,
+        "faster": 794088,
+        "items": 3145728,
+        "max": 17,
+        "over6": 1764712,
+        "slower": 922104,
+        "total": 21942401
+      },
+      "C": {
+        "delta": -590791,
+        "equal": 1429536,
+        "faster": 922104,
+        "items": 3145728,
+        "max": 18,
+        "over6": 1541763,
+        "slower": 794088,
+        "total": 20378657
+      },
+      "local_A": {
+        "delta": 384048,
+        "equal": 1429536,
+        "faster": 794088,
+        "items": 3145728,
+        "max": 4,
+        "over6": 0,
+        "slower": 922104,
+        "total": 7073328
+      },
+      "local_B": {
+        "delta": 256032,
+        "equal": 1429536,
+        "faster": 794088,
+        "items": 3145728,
+        "max": 3,
+        "over6": 0,
+        "slower": 922104,
+        "total": 5764128
+      }
+    },
+    "keep": {
+      "A": {
+        "delta": 0,
+        "equal": 3145728,
+        "faster": 0,
+        "items": 3145728,
+        "max": 19,
+        "over6": 2772652,
+        "slower": 0,
+        "total": 28056552
+      },
+      "B": {
+        "delta": 0,
+        "equal": 3145728,
+        "faster": 0,
+        "items": 3145728,
+        "max": 17,
+        "over6": 1744120,
+        "slower": 0,
+        "total": 21765096
+      },
+      "C": {
+        "delta": 0,
+        "equal": 3145728,
+        "faster": 0,
+        "items": 3145728,
+        "max": 18,
+        "over6": 1668483,
+        "slower": 0,
+        "total": 20969448
+      },
+      "local_A": {
+        "delta": 0,
+        "equal": 3145728,
+        "faster": 0,
+        "items": 3145728,
+        "max": 4,
+        "over6": 0,
+        "slower": 0,
+        "total": 6689280
+      },
+      "local_B": {
+        "delta": 0,
+        "equal": 3145728,
+        "faster": 0,
+        "items": 3145728,
+        "max": 3,
+        "over6": 0,
+        "slower": 0,
+        "total": 5508096
+      }
+    },
+    "last": {
+      "A": {
+        "delta": 153339,
+        "equal": 2117933,
+        "faster": 451958,
+        "items": 3145728,
+        "max": 19,
+        "over6": 2747537,
+        "slower": 575837,
+        "total": 28209891
+      },
+      "B": {
+        "delta": 153339,
+        "equal": 2117933,
+        "faster": 451958,
+        "items": 3145728,
+        "max": 17,
+        "over6": 1768629,
+        "slower": 575837,
+        "total": 21918435
+      },
+      "C": {
+        "delta": -427269,
+        "equal": 2117933,
+        "faster": 548726,
+        "items": 3145728,
+        "max": 18,
+        "over6": 1578361,
+        "slower": 479069,
+        "total": 20542179
+      },
+      "local_A": {
+        "delta": 290304,
+        "equal": 2159616,
+        "faster": 444672,
+        "items": 3145728,
+        "max": 4,
+        "over6": 0,
+        "slower": 541440,
+        "total": 6979584
+      },
+      "local_B": {
+        "delta": 193536,
+        "equal": 2159616,
+        "faster": 444672,
+        "items": 3145728,
+        "max": 3,
+        "over6": 0,
+        "slower": 541440,
+        "total": 5701632
+      }
+    },
+    "narrow": {
+      "A": {
+        "delta": -132931,
+        "equal": 2527594,
+        "faster": 331239,
+        "items": 3145728,
+        "max": 19,
+        "over6": 2707727,
+        "slower": 286895,
+        "total": 27923621
+      },
+      "B": {
+        "delta": -132931,
+        "equal": 2527594,
+        "faster": 331239,
+        "items": 3145728,
+        "max": 17,
+        "over6": 1741029,
+        "slower": 286895,
+        "total": 21632165
+      },
+      "C": {
+        "delta": 16145,
+        "equal": 2527594,
+        "faster": 306393,
+        "items": 3145728,
+        "max": 18,
+        "over6": 1639567,
+        "slower": 311741,
+        "total": 20985593
+      },
+      "local_A": {
+        "delta": -74538,
+        "equal": 2582778,
+        "faster": 293898,
+        "items": 3145728,
+        "max": 4,
+        "over6": 0,
+        "slower": 269052,
+        "total": 6614742
+      },
+      "local_B": {
+        "delta": -49692,
+        "equal": 2582778,
+        "faster": 293898,
+        "items": 3145728,
+        "max": 3,
+        "over6": 0,
+        "slower": 269052,
+        "total": 5458404
+      }
+    },
+    "same": {
+      "A": {
+        "delta": -71723,
+        "equal": 2542328,
+        "faster": 310645,
+        "items": 3145728,
+        "max": 19,
+        "over6": 2720292,
+        "slower": 292755,
+        "total": 27984829
+      },
+      "B": {
+        "delta": -71723,
+        "equal": 2542328,
+        "faster": 310645,
+        "items": 3145728,
+        "max": 17,
+        "over6": 1746522,
+        "slower": 292755,
+        "total": 21693373
+      },
+      "C": {
+        "delta": -71723,
+        "equal": 2542328,
+        "faster": 310645,
+        "items": 3145728,
+        "max": 18,
+        "over6": 1631041,
+        "slower": 292755,
+        "total": 20897725
+      },
+      "local_A": {
+        "delta": 0,
+        "equal": 2596584,
+        "faster": 274572,
+        "items": 3145728,
+        "max": 4,
+        "over6": 0,
+        "slower": 274572,
+        "total": 6689280
+      },
+      "local_B": {
+        "delta": 0,
+        "equal": 2596584,
+        "faster": 274572,
+        "items": 3145728,
+        "max": 3,
+        "over6": 0,
+        "slower": 274572,
+        "total": 5508096
+      }
+    },
+    "triple": {
+      "A": {
+        "delta": -115185,
+        "equal": 3092768,
+        "faster": 52283,
+        "items": 3145728,
+        "max": 19,
+        "over6": 2746125,
+        "slower": 677,
+        "total": 27941367
+      },
+      "B": {
+        "delta": -115185,
+        "equal": 3092768,
+        "faster": 52283,
+        "items": 3145728,
+        "max": 17,
+        "over6": 1733225,
+        "slower": 677,
+        "total": 21649911
+      },
+      "C": {
+        "delta": 153339,
+        "equal": 3092768,
+        "faster": 7529,
+        "items": 3145728,
+        "max": 18,
+        "over6": 1682010,
+        "slower": 45431,
+        "total": 21122787
+      },
+      "local_A": {
+        "delta": -134262,
+        "equal": 3099630,
+        "faster": 45426,
+        "items": 3145728,
+        "max": 4,
+        "over6": 0,
+        "slower": 672,
+        "total": 6555018
+      },
+      "local_B": {
+        "delta": -89508,
+        "equal": 3099630,
+        "faster": 45426,
+        "items": 3145728,
+        "max": 3,
+        "over6": 0,
+        "slower": 672,
+        "total": 5418588
+      }
+    },
+    "upper": {
+      "A": {
+        "delta": -2778336,
+        "equal": 1893279,
+        "faster": 1252449,
+        "items": 3145728,
+        "max": 18,
+        "over6": 2247270,
+        "slower": 0,
+        "total": 25278216
+      },
+      "B": {
+        "delta": -2778336,
+        "equal": 1893279,
+        "faster": 1252449,
+        "items": 3145728,
+        "max": 16,
+        "over6": 1338774,
+        "slower": 0,
+        "total": 18986760
+      },
+      "C": {
+        "delta": 4308768,
+        "equal": 1893279,
+        "faster": 71265,
+        "items": 3145728,
+        "max": 18,
+        "over6": 2247270,
+        "slower": 1181184,
+        "total": 25278216
+      },
+      "local_A": {
+        "delta": -3543552,
+        "equal": 1964544,
+        "faster": 1181184,
+        "items": 3145728,
+        "max": 1,
+        "over6": 0,
+        "slower": 0,
+        "total": 3145728
+      },
+      "local_B": {
+        "delta": -2362368,
+        "equal": 1964544,
+        "faster": 1181184,
+        "items": 3145728,
+        "max": 1,
+        "over6": 0,
+        "slower": 0,
+        "total": 3145728
+      }
+    }
+  },
+  "worlds": 393216
+}
