@@ -1,0 +1,47 @@
+{
+  "composition": {
+    "active": 81932,
+    "all_size_1": 44740,
+    "all_size_3": 29616,
+    "cut_multiple": 1052,
+    "cut_size_3": 1168,
+    "cut_target": 168,
+    "cut_target_last_needed": 64,
+    "cuts": 1168,
+    "fresh_size_3": 13848,
+    "last_needed": 588,
+    "no_size_1": 25548,
+    "no_size_3": 15512,
+    "target_size_3": 1816,
+    "target_with_multiple": 512,
+    "unresolved": 7576,
+    "unresolved_protects": 4172,
+    "unresolved_saves": 3404,
+    "yes_size_1": 19192,
+    "yes_size_3": 14104
+  },
+  "prefixes": {
+    "binary_errors": 1904,
+    "groups": 65908,
+    "missed_mixed": 2492,
+    "missed_unanimous": 912,
+    "mixed_groups": 1248,
+    "necessary_mixed": 2584,
+    "only_protects_groups": 32780,
+    "only_protects_positions": 42648,
+    "only_saves_groups": 31880,
+    "only_saves_positions": 34208,
+    "positions": 81932
+  },
+  "routes": {
+    "all_safe_jobs": 0,
+    "jobs": 36700,
+    "room_cases": 2912,
+    "room_positions": 2200,
+    "room_upstream": 416,
+    "target_cases": 2688,
+    "target_positions": 1816,
+    "target_upstream": 384,
+    "upstream_with_opportunity": 1200
+  }
+}
