@@ -1,0 +1,4728 @@
+{
+  "engine": "heat",
+  "gates": [
+    "left",
+    "right",
+    "first",
+    "last",
+    "outside"
+  ],
+  "groups": {
+    "all": {
+      "F": 480,
+      "F_after_T": 0,
+      "F_before_T": 62,
+      "F_without_T": 418,
+      "T": 1426,
+      "before_F": {
+        "ambiguous": 54,
+        "no_prior_divergence": 242,
+        "triple_not_yet_available": 182,
+        "unique": 2
+      },
+      "before_T": {
+        "ambiguous": 330,
+        "no_prior_divergence": 588,
+        "triple_not_yet_available": 486,
+        "unique": 22
+      },
+      "both_individual": 4220,
+      "different": 2420,
+      "late": 4080,
+      "methods": {
+        "busy": {
+          "F": {
+            "exact": 8,
+            "exact_with_timing": 8,
+            "extra": 458,
+            "held": 458,
+            "lead": {
+              "3": 6,
+              "4": 2
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                229,
+                0,
+                7
+              ],
+              [
+                0,
+                229,
+                4,
+                0,
+                7
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 458,
+            "opportunity_numerator": 1608,
+            "unanswered": 14,
+            "wrong": 458
+          },
+          "T": {
+            "exact": 1020,
+            "exact_with_timing": 1020,
+            "extra": 146,
+            "held": 1116,
+            "lead": {
+              "0": 752,
+              "1": 172,
+              "2": 14,
+              "3": 30,
+              "4": 10,
+              "5": 34,
+              "7": 8
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                510,
+                73,
+                0,
+                73
+              ],
+              [
+                0,
+                73,
+                510,
+                0,
+                73
+              ],
+              [
+                0,
+                27,
+                27,
+                0,
+                34
+              ]
+            ],
+            "missing": 200,
+            "opportunity_numerator": 4518,
+            "unanswered": 206,
+            "wrong": 200
+          },
+          "answer": 20480,
+          "ever_answer": 2420,
+          "ever_wrong": 2098,
+          "exact": 5786,
+          "extra": 12288,
+          "false_stops": 4700,
+          "missing": 8192,
+          "residual": 740,
+          "retained": 21360,
+          "saved": 3340,
+          "unanswered": 9660,
+          "wrong": 14694
+        },
+        "concur": {
+          "F": {
+            "exact": 4,
+            "exact_with_timing": 4,
+            "extra": 0,
+            "held": 0,
+            "lead": {
+              "0": 4
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                238
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                238
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 4,
+            "unanswered": 476,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 150,
+            "exact_with_timing": 150,
+            "extra": 0,
+            "held": 150,
+            "lead": {
+              "0": 144,
+              "1": 6
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                74,
+                0,
+                0,
+                582
+              ],
+              [
+                0,
+                0,
+                74,
+                0,
+                582
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                86
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 1584,
+            "unanswered": 1276,
+            "wrong": 0
+          },
+          "answer": 5121,
+          "ever_answer": 1737,
+          "ever_wrong": 0,
+          "exact": 5121,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 2496,
+          "retained": 26060,
+          "saved": 1584,
+          "unanswered": 25019,
+          "wrong": 0
+        },
+        "infer": {
+          "F": {
+            "exact": 10,
+            "exact_with_timing": 10,
+            "extra": 0,
+            "held": 0,
+            "lead": {
+              "0": 10
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                0,
+                0,
+                235
+              ],
+              [
+                0,
+                0,
+                5,
+                0,
+                235
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 4,
+            "unanswered": 470,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 150,
+            "exact_with_timing": 150,
+            "extra": 0,
+            "held": 150,
+            "lead": {
+              "0": 132,
+              "1": 18
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                74,
+                0,
+                0,
+                582
+              ],
+              [
+                0,
+                0,
+                74,
+                0,
+                582
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                86
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 1584,
+            "unanswered": 1276,
+            "wrong": 0
+          },
+          "answer": 5464,
+          "ever_answer": 1769,
+          "ever_wrong": 0,
+          "exact": 5464,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 2496,
+          "retained": 26060,
+          "saved": 1584,
+          "unanswered": 24676,
+          "wrong": 0
+        },
+        "recent": {
+          "F": {
+            "exact": 100,
+            "exact_with_timing": 100,
+            "extra": 294,
+            "held": 294,
+            "lead": {
+              "0": 92,
+              "1": 6,
+              "2": 2
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                50,
+                147,
+                0,
+                43
+              ],
+              [
+                0,
+                147,
+                50,
+                0,
+                43
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 294,
+            "opportunity_numerator": 1088,
+            "unanswered": 86,
+            "wrong": 294
+          },
+          "T": {
+            "exact": 722,
+            "exact_with_timing": 722,
+            "extra": 296,
+            "held": 772,
+            "lead": {
+              "0": 652,
+              "1": 52,
+              "2": 10,
+              "3": 8
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                361,
+                148,
+                0,
+                147
+              ],
+              [
+                0,
+                148,
+                361,
+                0,
+                147
+              ],
+              [
+                0,
+                19,
+                19,
+                0,
+                50
+              ]
+            ],
+            "missing": 334,
+            "opportunity_numerator": 3052,
+            "unanswered": 370,
+            "wrong": 334
+          },
+          "answer": 18430,
+          "ever_answer": 2420,
+          "ever_wrong": 2404,
+          "exact": 5166,
+          "extra": 11058,
+          "false_stops": 3176,
+          "missing": 7372,
+          "residual": 1816,
+          "retained": 22884,
+          "saved": 2264,
+          "unanswered": 11710,
+          "wrong": 13264
+        },
+        "single": {
+          "F": {
+            "exact": 2,
+            "exact_with_timing": 2,
+            "extra": 0,
+            "held": 0,
+            "lead": {
+              "0": 2
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0,
+                239
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                239
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 4,
+            "unanswered": 478,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 22,
+            "exact_with_timing": 22,
+            "extra": 0,
+            "held": 22,
+            "lead": {
+              "0": 16,
+              "1": 6
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                10,
+                0,
+                0,
+                646
+              ],
+              [
+                0,
+                0,
+                10,
+                0,
+                646
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                86
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 308,
+            "unanswered": 1404,
+            "wrong": 0
+          },
+          "answer": 3125,
+          "ever_answer": 829,
+          "ever_wrong": 0,
+          "exact": 3125,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 3772,
+          "retained": 26060,
+          "saved": 308,
+          "unanswered": 27015,
+          "wrong": 0
+        }
+      },
+      "no_individual_but_joint": 4220,
+      "regained": 476,
+      "requests": 30140,
+      "runs": 2740,
+      "single_ever": 480,
+      "timely": 26060,
+      "usable": 2390
+    },
+    "clean": {
+      "F": 418,
+      "F_after_T": 0,
+      "F_before_T": 0,
+      "F_without_T": 418,
+      "T": 0,
+      "before_F": {
+        "ambiguous": 54,
+        "no_prior_divergence": 210,
+        "triple_not_yet_available": 152,
+        "unique": 2
+      },
+      "before_T": {},
+      "both_individual": 462,
+      "different": 1098,
+      "late": 0,
+      "methods": {
+        "busy": {
+          "F": {
+            "exact": 8,
+            "exact_with_timing": 8,
+            "extra": 396,
+            "held": 396,
+            "lead": {
+              "3": 6,
+              "4": 2
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                198,
+                0,
+                7
+              ],
+              [
+                0,
+                198,
+                4,
+                0,
+                7
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 396,
+            "opportunity_numerator": 1306,
+            "unanswered": 14,
+            "wrong": 396
+          },
+          "T": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "answer": 9336,
+          "ever_answer": 1098,
+          "ever_wrong": 1088,
+          "exact": 240,
+          "extra": 9064,
+          "false_stops": 3522,
+          "missing": 2886,
+          "residual": 0,
+          "retained": 10932,
+          "saved": 0,
+          "unanswered": 5118,
+          "wrong": 9096
+        },
+        "concur": {
+          "F": {
+            "exact": 4,
+            "exact_with_timing": 4,
+            "extra": 0,
+            "held": 0,
+            "lead": {
+              "0": 4
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                207
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                207
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 414,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "answer": 2409,
+          "ever_answer": 645,
+          "ever_wrong": 0,
+          "exact": 2409,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 0,
+          "retained": 14454,
+          "saved": 0,
+          "unanswered": 12045,
+          "wrong": 0
+        },
+        "infer": {
+          "F": {
+            "exact": 8,
+            "exact_with_timing": 8,
+            "extra": 0,
+            "held": 0,
+            "lead": {
+              "0": 8
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                0,
+                0,
+                205
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                205
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 410,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "answer": 2654,
+          "ever_answer": 669,
+          "ever_wrong": 0,
+          "exact": 2654,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 0,
+          "retained": 14454,
+          "saved": 0,
+          "unanswered": 11800,
+          "wrong": 0
+        },
+        "recent": {
+          "F": {
+            "exact": 74,
+            "exact_with_timing": 74,
+            "extra": 262,
+            "held": 262,
+            "lead": {
+              "0": 66,
+              "1": 6,
+              "2": 2
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                37,
+                131,
+                0,
+                41
+              ],
+              [
+                0,
+                131,
+                37,
+                0,
+                41
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 262,
+            "opportunity_numerator": 920,
+            "unanswered": 82,
+            "wrong": 262
+          },
+          "T": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "answer": 8310,
+          "ever_answer": 1098,
+          "ever_wrong": 1098,
+          "exact": 706,
+          "extra": 7578,
+          "false_stops": 2388,
+          "missing": 1978,
+          "residual": 0,
+          "retained": 12066,
+          "saved": 0,
+          "unanswered": 6144,
+          "wrong": 7604
+        },
+        "single": {
+          "F": {
+            "exact": 2,
+            "exact_with_timing": 2,
+            "extra": 0,
+            "held": 0,
+            "lead": {
+              "0": 2
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0,
+                208
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                208
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 416,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "answer": 1941,
+          "ever_answer": 429,
+          "ever_wrong": 0,
+          "exact": 1941,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 0,
+          "retained": 14454,
+          "saved": 0,
+          "unanswered": 12513,
+          "wrong": 0
+        }
+      },
+      "no_individual_but_joint": 3516,
+      "regained": 414,
+      "requests": 14454,
+      "runs": 1314,
+      "single_ever": 418,
+      "timely": 14454,
+      "usable": 1082
+    },
+    "error": {
+      "F": 62,
+      "F_after_T": 0,
+      "F_before_T": 62,
+      "F_without_T": 0,
+      "T": 1426,
+      "before_F": {
+        "no_prior_divergence": 32,
+        "triple_not_yet_available": 30
+      },
+      "before_T": {
+        "ambiguous": 330,
+        "no_prior_divergence": 588,
+        "triple_not_yet_available": 486,
+        "unique": 22
+      },
+      "both_individual": 3758,
+      "different": 1322,
+      "late": 4080,
+      "methods": {
+        "busy": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 62,
+            "held": 62,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                31,
+                0,
+                0
+              ],
+              [
+                0,
+                31,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 62,
+            "opportunity_numerator": 302,
+            "unanswered": 0,
+            "wrong": 62
+          },
+          "T": {
+            "exact": 1020,
+            "exact_with_timing": 1020,
+            "extra": 146,
+            "held": 1116,
+            "lead": {
+              "0": 752,
+              "1": 172,
+              "2": 14,
+              "3": 30,
+              "4": 10,
+              "5": 34,
+              "7": 8
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                510,
+                73,
+                0,
+                73
+              ],
+              [
+                0,
+                73,
+                510,
+                0,
+                73
+              ],
+              [
+                0,
+                27,
+                27,
+                0,
+                34
+              ]
+            ],
+            "missing": 200,
+            "opportunity_numerator": 4518,
+            "unanswered": 206,
+            "wrong": 200
+          },
+          "answer": 11144,
+          "ever_answer": 1322,
+          "ever_wrong": 1010,
+          "exact": 5546,
+          "extra": 3224,
+          "false_stops": 1178,
+          "missing": 5306,
+          "residual": 740,
+          "retained": 10428,
+          "saved": 3340,
+          "unanswered": 4542,
+          "wrong": 5598
+        },
+        "concur": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                31
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                31
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 4,
+            "unanswered": 62,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 150,
+            "exact_with_timing": 150,
+            "extra": 0,
+            "held": 150,
+            "lead": {
+              "0": 144,
+              "1": 6
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                74,
+                0,
+                0,
+                582
+              ],
+              [
+                0,
+                0,
+                74,
+                0,
+                582
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                86
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 1584,
+            "unanswered": 1276,
+            "wrong": 0
+          },
+          "answer": 2712,
+          "ever_answer": 1092,
+          "ever_wrong": 0,
+          "exact": 2712,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 2496,
+          "retained": 11606,
+          "saved": 1584,
+          "unanswered": 12974,
+          "wrong": 0
+        },
+        "infer": {
+          "F": {
+            "exact": 2,
+            "exact_with_timing": 2,
+            "extra": 0,
+            "held": 0,
+            "lead": {
+              "0": 2
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0,
+                30
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                30
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 4,
+            "unanswered": 60,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 150,
+            "exact_with_timing": 150,
+            "extra": 0,
+            "held": 150,
+            "lead": {
+              "0": 132,
+              "1": 18
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                74,
+                0,
+                0,
+                582
+              ],
+              [
+                0,
+                0,
+                74,
+                0,
+                582
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                86
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 1584,
+            "unanswered": 1276,
+            "wrong": 0
+          },
+          "answer": 2810,
+          "ever_answer": 1100,
+          "ever_wrong": 0,
+          "exact": 2810,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 2496,
+          "retained": 11606,
+          "saved": 1584,
+          "unanswered": 12876,
+          "wrong": 0
+        },
+        "recent": {
+          "F": {
+            "exact": 26,
+            "exact_with_timing": 26,
+            "extra": 32,
+            "held": 32,
+            "lead": {
+              "0": 26
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                13,
+                16,
+                0,
+                2
+              ],
+              [
+                0,
+                16,
+                13,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 32,
+            "opportunity_numerator": 168,
+            "unanswered": 4,
+            "wrong": 32
+          },
+          "T": {
+            "exact": 722,
+            "exact_with_timing": 722,
+            "extra": 296,
+            "held": 772,
+            "lead": {
+              "0": 652,
+              "1": 52,
+              "2": 10,
+              "3": 8
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                361,
+                148,
+                0,
+                147
+              ],
+              [
+                0,
+                148,
+                361,
+                0,
+                147
+              ],
+              [
+                0,
+                19,
+                19,
+                0,
+                50
+              ]
+            ],
+            "missing": 334,
+            "opportunity_numerator": 3052,
+            "unanswered": 370,
+            "wrong": 334
+          },
+          "answer": 10120,
+          "ever_answer": 1322,
+          "ever_wrong": 1306,
+          "exact": 4460,
+          "extra": 3480,
+          "false_stops": 788,
+          "missing": 5394,
+          "residual": 1816,
+          "retained": 10818,
+          "saved": 2264,
+          "unanswered": 5566,
+          "wrong": 5660
+        },
+        "single": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                31
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                31
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 4,
+            "unanswered": 62,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 22,
+            "exact_with_timing": 22,
+            "extra": 0,
+            "held": 22,
+            "lead": {
+              "0": 16,
+              "1": 6
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                10,
+                0,
+                0,
+                646
+              ],
+              [
+                0,
+                0,
+                10,
+                0,
+                646
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                86
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 308,
+            "unanswered": 1404,
+            "wrong": 0
+          },
+          "answer": 1184,
+          "ever_answer": 400,
+          "ever_wrong": 0,
+          "exact": 1184,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 3772,
+          "retained": 11606,
+          "saved": 308,
+          "unanswered": 14502,
+          "wrong": 0
+        }
+      },
+      "no_individual_but_joint": 704,
+      "regained": 62,
+      "requests": 15686,
+      "runs": 1426,
+      "single_ever": 62,
+      "timely": 11606,
+      "usable": 1308
+    },
+    "first": {
+      "F": 480,
+      "F_after_T": 0,
+      "F_before_T": 62,
+      "F_without_T": 418,
+      "T": 88,
+      "before_F": {
+        "ambiguous": 54,
+        "no_prior_divergence": 242,
+        "triple_not_yet_available": 182,
+        "unique": 2
+      },
+      "before_T": {
+        "ambiguous": 50,
+        "no_prior_divergence": 26,
+        "triple_not_yet_available": 10,
+        "unique": 2
+      },
+      "both_individual": 116,
+      "different": 484,
+      "late": 116,
+      "methods": {
+        "busy": {
+          "F": {
+            "exact": 8,
+            "exact_with_timing": 8,
+            "extra": 458,
+            "held": 458,
+            "lead": {
+              "3": 6,
+              "4": 2
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                229,
+                0,
+                7
+              ],
+              [
+                0,
+                229,
+                4,
+                0,
+                7
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 458,
+            "opportunity_numerator": 1608,
+            "unanswered": 14,
+            "wrong": 458
+          },
+          "T": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 54,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                27,
+                27,
+                0,
+                34
+              ]
+            ],
+            "missing": 54,
+            "opportunity_numerator": 302,
+            "unanswered": 34,
+            "wrong": 54
+          },
+          "answer": 4096,
+          "ever_answer": 484,
+          "ever_wrong": 484,
+          "exact": 144,
+          "extra": 3890,
+          "false_stops": 1546,
+          "missing": 1608,
+          "residual": 54,
+          "retained": 4366,
+          "saved": 62,
+          "unanswered": 1932,
+          "wrong": 3952
+        },
+        "concur": {
+          "F": {
+            "exact": 4,
+            "exact_with_timing": 4,
+            "extra": 0,
+            "held": 0,
+            "lead": {
+              "0": 4
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                238
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                238
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 4,
+            "unanswered": 476,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 2,
+            "exact_with_timing": 2,
+            "extra": 0,
+            "held": 2,
+            "lead": {
+              "0": 2
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                86
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 4,
+            "unanswered": 86,
+            "wrong": 0
+          },
+          "answer": 600,
+          "ever_answer": 270,
+          "ever_wrong": 0,
+          "exact": 600,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 112,
+          "retained": 5912,
+          "saved": 4,
+          "unanswered": 5428,
+          "wrong": 0
+        },
+        "infer": {
+          "F": {
+            "exact": 10,
+            "exact_with_timing": 10,
+            "extra": 0,
+            "held": 0,
+            "lead": {
+              "0": 10
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                0,
+                0,
+                235
+              ],
+              [
+                0,
+                0,
+                5,
+                0,
+                235
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 4,
+            "unanswered": 470,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 2,
+            "exact_with_timing": 2,
+            "extra": 0,
+            "held": 2,
+            "lead": {
+              "0": 2
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                86
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 4,
+            "unanswered": 86,
+            "wrong": 0
+          },
+          "answer": 696,
+          "ever_answer": 286,
+          "ever_wrong": 0,
+          "exact": 696,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 112,
+          "retained": 5912,
+          "saved": 4,
+          "unanswered": 5332,
+          "wrong": 0
+        },
+        "recent": {
+          "F": {
+            "exact": 100,
+            "exact_with_timing": 100,
+            "extra": 294,
+            "held": 294,
+            "lead": {
+              "0": 92,
+              "1": 6,
+              "2": 2
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                50,
+                147,
+                0,
+                43
+              ],
+              [
+                0,
+                147,
+                50,
+                0,
+                43
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 294,
+            "opportunity_numerator": 1088,
+            "unanswered": 86,
+            "wrong": 294
+          },
+          "T": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 38,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                19,
+                19,
+                0,
+                50
+              ]
+            ],
+            "missing": 38,
+            "opportunity_numerator": 168,
+            "unanswered": 50,
+            "wrong": 38
+          },
+          "answer": 3686,
+          "ever_answer": 484,
+          "ever_wrong": 484,
+          "exact": 436,
+          "extra": 3206,
+          "false_stops": 1044,
+          "missing": 1088,
+          "residual": 72,
+          "retained": 4868,
+          "saved": 44,
+          "unanswered": 2342,
+          "wrong": 3250
+        },
+        "single": {
+          "F": {
+            "exact": 2,
+            "exact_with_timing": 2,
+            "extra": 0,
+            "held": 0,
+            "lead": {
+              "0": 2
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0,
+                239
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                239
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 4,
+            "unanswered": 478,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 2,
+            "exact_with_timing": 2,
+            "extra": 0,
+            "held": 2,
+            "lead": {
+              "0": 2
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                86
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 4,
+            "unanswered": 86,
+            "wrong": 0
+          },
+          "answer": 240,
+          "ever_answer": 84,
+          "ever_wrong": 0,
+          "exact": 240,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 112,
+          "retained": 5912,
+          "saved": 4,
+          "unanswered": 5788,
+          "wrong": 0
+        }
+      },
+      "no_individual_but_joint": 4104,
+      "regained": 476,
+      "requests": 6028,
+      "runs": 548,
+      "single_ever": 480,
+      "timely": 5912,
+      "usable": 478
+    },
+    "last": {
+      "F": 0,
+      "F_after_T": 0,
+      "F_before_T": 0,
+      "F_without_T": 0,
+      "T": 506,
+      "before_F": {},
+      "before_T": {
+        "ambiguous": 54,
+        "no_prior_divergence": 268,
+        "triple_not_yet_available": 182,
+        "unique": 2
+      },
+      "both_individual": 4104,
+      "different": 484,
+      "late": 1924,
+      "methods": {
+        "busy": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 458,
+            "exact_with_timing": 458,
+            "extra": 8,
+            "held": 458,
+            "lead": {
+              "0": 338,
+              "1": 82,
+              "2": 4,
+              "3": 12,
+              "4": 4,
+              "5": 16,
+              "7": 2
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                229,
+                4,
+                0,
+                7
+              ],
+              [
+                0,
+                4,
+                229,
+                0,
+                7
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 8,
+            "opportunity_numerator": 1608,
+            "unanswered": 40,
+            "wrong": 8
+          },
+          "answer": 4096,
+          "ever_answer": 484,
+          "ever_wrong": 484,
+          "exact": 1546,
+          "extra": 206,
+          "false_stops": 0,
+          "missing": 2488,
+          "residual": 316,
+          "retained": 4104,
+          "saved": 1608,
+          "unanswered": 1932,
+          "wrong": 2550
+        },
+        "concur": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 40,
+            "exact_with_timing": 40,
+            "extra": 0,
+            "held": 40,
+            "lead": {
+              "0": 40
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                20,
+                0,
+                0,
+                220
+              ],
+              [
+                0,
+                0,
+                20,
+                0,
+                220
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 788,
+            "unanswered": 466,
+            "wrong": 0
+          },
+          "answer": 1044,
+          "ever_answer": 406,
+          "ever_wrong": 0,
+          "exact": 1044,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 1136,
+          "retained": 4104,
+          "saved": 788,
+          "unanswered": 4984,
+          "wrong": 0
+        },
+        "infer": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 40,
+            "exact_with_timing": 40,
+            "extra": 0,
+            "held": 40,
+            "lead": {
+              "0": 40
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                20,
+                0,
+                0,
+                220
+              ],
+              [
+                0,
+                0,
+                20,
+                0,
+                220
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 788,
+            "unanswered": 466,
+            "wrong": 0
+          },
+          "answer": 1044,
+          "ever_answer": 406,
+          "ever_wrong": 0,
+          "exact": 1044,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 1136,
+          "retained": 4104,
+          "saved": 788,
+          "unanswered": 4984,
+          "wrong": 0
+        },
+        "recent": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 294,
+            "exact_with_timing": 294,
+            "extra": 100,
+            "held": 294,
+            "lead": {
+              "0": 274,
+              "1": 14,
+              "2": 4,
+              "3": 2
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                147,
+                50,
+                0,
+                43
+              ],
+              [
+                0,
+                50,
+                147,
+                0,
+                43
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 100,
+            "opportunity_numerator": 1088,
+            "unanswered": 112,
+            "wrong": 100
+          },
+          "answer": 3686,
+          "ever_answer": 484,
+          "ever_wrong": 484,
+          "exact": 1044,
+          "extra": 480,
+          "false_stops": 0,
+          "missing": 2598,
+          "residual": 836,
+          "retained": 4104,
+          "saved": 1088,
+          "unanswered": 2342,
+          "wrong": 2642
+        },
+        "single": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 2,
+            "exact_with_timing": 2,
+            "extra": 0,
+            "held": 2,
+            "lead": {
+              "0": 2
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                1,
+                0,
+                0,
+                239
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                239
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 150,
+            "unanswered": 504,
+            "wrong": 0
+          },
+          "answer": 406,
+          "ever_answer": 138,
+          "ever_wrong": 0,
+          "exact": 406,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 1774,
+          "retained": 4104,
+          "saved": 150,
+          "unanswered": 5622,
+          "wrong": 0
+        }
+      },
+      "no_individual_but_joint": 116,
+      "regained": 0,
+      "requests": 6028,
+      "runs": 548,
+      "single_ever": 0,
+      "timely": 4104,
+      "usable": 478
+    },
+    "left": {
+      "F": 0,
+      "F_after_T": 0,
+      "F_before_T": 0,
+      "F_without_T": 0,
+      "T": 416,
+      "before_F": {},
+      "before_T": {
+        "ambiguous": 113,
+        "no_prior_divergence": 147,
+        "triple_not_yet_available": 147,
+        "unique": 9
+      },
+      "both_individual": 0,
+      "different": 484,
+      "late": 1020,
+      "methods": {
+        "busy": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 281,
+            "exact_with_timing": 281,
+            "extra": 69,
+            "held": 302,
+            "lead": {
+              "0": 207,
+              "1": 45,
+              "2": 5,
+              "3": 9,
+              "4": 3,
+              "5": 9,
+              "7": 3
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                281,
+                69,
+                0,
+                66
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 69,
+            "opportunity_numerator": 1304,
+            "unanswered": 66,
+            "wrong": 69
+          },
+          "answer": 4096,
+          "ever_answer": 484,
+          "ever_wrong": 323,
+          "exact": 2048,
+          "extra": 2048,
+          "false_stops": 773,
+          "missing": 2048,
+          "residual": 185,
+          "retained": 4235,
+          "saved": 835,
+          "unanswered": 1932,
+          "wrong": 2048
+        },
+        "concur": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 54,
+            "exact_with_timing": 54,
+            "extra": 0,
+            "held": 54,
+            "lead": {
+              "0": 51,
+              "1": 3
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                54,
+                0,
+                0,
+                362
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 396,
+            "unanswered": 362,
+            "wrong": 0
+          },
+          "answer": 839,
+          "ever_answer": 338,
+          "ever_wrong": 0,
+          "exact": 839,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 624,
+          "retained": 5008,
+          "saved": 396,
+          "unanswered": 5189,
+          "wrong": 0
+        },
+        "infer": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 54,
+            "exact_with_timing": 54,
+            "extra": 0,
+            "held": 54,
+            "lead": {
+              "0": 45,
+              "1": 9
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                54,
+                0,
+                0,
+                362
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 396,
+            "unanswered": 362,
+            "wrong": 0
+          },
+          "answer": 886,
+          "ever_answer": 346,
+          "ever_wrong": 0,
+          "exact": 886,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 624,
+          "retained": 5008,
+          "saved": 396,
+          "unanswered": 5142,
+          "wrong": 0
+        },
+        "recent": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 214,
+            "exact_with_timing": 214,
+            "extra": 98,
+            "held": 220,
+            "lead": {
+              "0": 189,
+              "1": 19,
+              "2": 3,
+              "3": 3
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                214,
+                98,
+                0,
+                104
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 98,
+            "opportunity_numerator": 898,
+            "unanswered": 104,
+            "wrong": 98
+          },
+          "answer": 3686,
+          "ever_answer": 484,
+          "ever_wrong": 476,
+          "exact": 1843,
+          "extra": 1843,
+          "false_stops": 522,
+          "missing": 1843,
+          "residual": 454,
+          "retained": 4486,
+          "saved": 566,
+          "unanswered": 2342,
+          "wrong": 1843
+        },
+        "single": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 9,
+            "exact_with_timing": 9,
+            "extra": 0,
+            "held": 9,
+            "lead": {
+              "0": 6,
+              "1": 3
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                9,
+                0,
+                0,
+                407
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 77,
+            "unanswered": 407,
+            "wrong": 0
+          },
+          "answer": 406,
+          "ever_answer": 138,
+          "ever_wrong": 0,
+          "exact": 406,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 943,
+          "retained": 5008,
+          "saved": 77,
+          "unanswered": 5622,
+          "wrong": 0
+        }
+      },
+      "no_individual_but_joint": 0,
+      "regained": 0,
+      "requests": 6028,
+      "runs": 548,
+      "single_ever": 0,
+      "timely": 5008,
+      "usable": 478
+    },
+    "outside": {
+      "F": 0,
+      "F_after_T": 0,
+      "F_before_T": 0,
+      "F_without_T": 0,
+      "T": 0,
+      "before_F": {},
+      "before_T": {},
+      "both_individual": 0,
+      "different": 484,
+      "late": 0,
+      "methods": {
+        "busy": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "answer": 4096,
+          "ever_answer": 484,
+          "ever_wrong": 484,
+          "exact": 0,
+          "extra": 4096,
+          "false_stops": 1608,
+          "missing": 0,
+          "residual": 0,
+          "retained": 4420,
+          "saved": 0,
+          "unanswered": 1932,
+          "wrong": 4096
+        },
+        "concur": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "answer": 1799,
+          "ever_answer": 385,
+          "ever_wrong": 0,
+          "exact": 1799,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 0,
+          "retained": 6028,
+          "saved": 0,
+          "unanswered": 4229,
+          "wrong": 0
+        },
+        "infer": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "answer": 1952,
+          "ever_answer": 385,
+          "ever_wrong": 0,
+          "exact": 1952,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 0,
+          "retained": 6028,
+          "saved": 0,
+          "unanswered": 4076,
+          "wrong": 0
+        },
+        "recent": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "answer": 3686,
+          "ever_answer": 484,
+          "ever_wrong": 484,
+          "exact": 0,
+          "extra": 3686,
+          "false_stops": 1088,
+          "missing": 0,
+          "residual": 0,
+          "retained": 4940,
+          "saved": 0,
+          "unanswered": 2342,
+          "wrong": 3686
+        },
+        "single": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "answer": 1667,
+          "ever_answer": 331,
+          "ever_wrong": 0,
+          "exact": 1667,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 0,
+          "retained": 6028,
+          "saved": 0,
+          "unanswered": 4361,
+          "wrong": 0
+        }
+      },
+      "no_individual_but_joint": 0,
+      "regained": 0,
+      "requests": 6028,
+      "runs": 548,
+      "single_ever": 0,
+      "timely": 6028,
+      "usable": 478
+    },
+    "right": {
+      "F": 0,
+      "F_after_T": 0,
+      "F_before_T": 0,
+      "F_without_T": 0,
+      "T": 416,
+      "before_F": {},
+      "before_T": {
+        "ambiguous": 113,
+        "no_prior_divergence": 147,
+        "triple_not_yet_available": 147,
+        "unique": 9
+      },
+      "both_individual": 0,
+      "different": 484,
+      "late": 1020,
+      "methods": {
+        "busy": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 281,
+            "exact_with_timing": 281,
+            "extra": 69,
+            "held": 302,
+            "lead": {
+              "0": 207,
+              "1": 45,
+              "2": 5,
+              "3": 9,
+              "4": 3,
+              "5": 9,
+              "7": 3
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                69,
+                281,
+                0,
+                66
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 69,
+            "opportunity_numerator": 1304,
+            "unanswered": 66,
+            "wrong": 69
+          },
+          "answer": 4096,
+          "ever_answer": 484,
+          "ever_wrong": 323,
+          "exact": 2048,
+          "extra": 2048,
+          "false_stops": 773,
+          "missing": 2048,
+          "residual": 185,
+          "retained": 4235,
+          "saved": 835,
+          "unanswered": 1932,
+          "wrong": 2048
+        },
+        "concur": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 54,
+            "exact_with_timing": 54,
+            "extra": 0,
+            "held": 54,
+            "lead": {
+              "0": 51,
+              "1": 3
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                54,
+                0,
+                362
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 396,
+            "unanswered": 362,
+            "wrong": 0
+          },
+          "answer": 839,
+          "ever_answer": 338,
+          "ever_wrong": 0,
+          "exact": 839,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 624,
+          "retained": 5008,
+          "saved": 396,
+          "unanswered": 5189,
+          "wrong": 0
+        },
+        "infer": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 54,
+            "exact_with_timing": 54,
+            "extra": 0,
+            "held": 54,
+            "lead": {
+              "0": 45,
+              "1": 9
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                54,
+                0,
+                362
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 396,
+            "unanswered": 362,
+            "wrong": 0
+          },
+          "answer": 886,
+          "ever_answer": 346,
+          "ever_wrong": 0,
+          "exact": 886,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 624,
+          "retained": 5008,
+          "saved": 396,
+          "unanswered": 5142,
+          "wrong": 0
+        },
+        "recent": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 214,
+            "exact_with_timing": 214,
+            "extra": 98,
+            "held": 220,
+            "lead": {
+              "0": 189,
+              "1": 19,
+              "2": 3,
+              "3": 3
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                98,
+                214,
+                0,
+                104
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 98,
+            "opportunity_numerator": 898,
+            "unanswered": 104,
+            "wrong": 98
+          },
+          "answer": 3686,
+          "ever_answer": 484,
+          "ever_wrong": 476,
+          "exact": 1843,
+          "extra": 1843,
+          "false_stops": 522,
+          "missing": 1843,
+          "residual": 454,
+          "retained": 4486,
+          "saved": 566,
+          "unanswered": 2342,
+          "wrong": 1843
+        },
+        "single": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 9,
+            "exact_with_timing": 9,
+            "extra": 0,
+            "held": 9,
+            "lead": {
+              "0": 6,
+              "1": 3
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                9,
+                0,
+                407
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 77,
+            "unanswered": 407,
+            "wrong": 0
+          },
+          "answer": 406,
+          "ever_answer": 138,
+          "ever_wrong": 0,
+          "exact": 406,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 943,
+          "retained": 5008,
+          "saved": 77,
+          "unanswered": 5622,
+          "wrong": 0
+        }
+      },
+      "no_individual_but_joint": 0,
+      "regained": 0,
+      "requests": 6028,
+      "runs": 548,
+      "single_ever": 0,
+      "timely": 5008,
+      "usable": 478
+    },
+    "synchronous": {
+      "F": 0,
+      "F_after_T": 0,
+      "F_before_T": 0,
+      "F_without_T": 0,
+      "T": 104,
+      "before_F": {},
+      "before_T": {
+        "no_prior_divergence": 104
+      },
+      "both_individual": 704,
+      "different": 0,
+      "late": 184,
+      "methods": {
+        "busy": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 104,
+            "wrong": 0
+          },
+          "answer": 0,
+          "ever_answer": 0,
+          "ever_wrong": 0,
+          "exact": 0,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 184,
+          "retained": 3336,
+          "saved": 0,
+          "unanswered": 3520,
+          "wrong": 0
+        },
+        "concur": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 104,
+            "wrong": 0
+          },
+          "answer": 317,
+          "ever_answer": 55,
+          "ever_wrong": 0,
+          "exact": 317,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 184,
+          "retained": 3336,
+          "saved": 0,
+          "unanswered": 3203,
+          "wrong": 0
+        },
+        "infer": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 104,
+            "wrong": 0
+          },
+          "answer": 328,
+          "ever_answer": 55,
+          "ever_wrong": 0,
+          "exact": 328,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 184,
+          "retained": 3336,
+          "saved": 0,
+          "unanswered": 3192,
+          "wrong": 0
+        },
+        "recent": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 104,
+            "wrong": 0
+          },
+          "answer": 0,
+          "ever_answer": 0,
+          "ever_wrong": 0,
+          "exact": 0,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 184,
+          "retained": 3336,
+          "saved": 0,
+          "unanswered": 3520,
+          "wrong": 0
+        },
+        "single": {
+          "F": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 0,
+            "wrong": 0
+          },
+          "T": {
+            "exact": 0,
+            "exact_with_timing": 0,
+            "extra": 0,
+            "held": 0,
+            "lead": {},
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                26
+              ]
+            ],
+            "missing": 0,
+            "opportunity_numerator": 0,
+            "unanswered": 104,
+            "wrong": 0
+          },
+          "answer": 317,
+          "ever_answer": 55,
+          "ever_wrong": 0,
+          "exact": 317,
+          "extra": 0,
+          "false_stops": 0,
+          "missing": 0,
+          "residual": 184,
+          "retained": 3336,
+          "saved": 0,
+          "unanswered": 3203,
+          "wrong": 0
+        }
+      },
+      "no_individual_but_joint": 704,
+      "regained": 0,
+      "requests": 3520,
+      "runs": 320,
+      "single_ever": 0,
+      "timely": 3336,
+      "usable": 0
+    }
+  },
+  "length": 11
+}

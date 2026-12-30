@@ -1,0 +1,445 @@
+{
+  "heat": {
+    "copies": {
+      "copy_wrong": 4474,
+      "copy_wrong_at_T": 224,
+      "correct_deadline": 4474,
+      "direct_correct": 4474,
+      "externally_late": 2040,
+      "identical_requests": 12056,
+      "same_tracks": 1096,
+      "unanswered": 7582,
+      "unique_visible_station": 3768
+    },
+    "examples": {
+      "opposite": {
+        "durations": [
+          6,
+          4
+        ],
+        "first_left": 6,
+        "first_right": null,
+        "left": 15,
+        "outside_prefix": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            14
+          ]
+        ],
+        "request": 1,
+        "right": 16
+      },
+      "wrong_at_T": {
+        "copy": 20,
+        "direct": 50,
+        "duration": 6,
+        "forecast": [
+          1,
+          2,
+          0,
+          34,
+          35,
+          17,
+          13,
+          1,
+          5,
+          2,
+          2,
+          1,
+          5,
+          1,
+          5,
+          1,
+          5
+        ],
+        "masks": [
+          1,
+          0
+        ],
+        "prior_scored": [
+          [
+            1,
+            0,
+            0,
+            4,
+            4,
+            4,
+            4,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            4,
+            4,
+            4,
+            8,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            2,
+            2,
+            10,
+            1,
+            1
+          ],
+          [
+            1,
+            4,
+            0,
+            4,
+            4,
+            4,
+            16,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            4,
+            4,
+            2,
+            4,
+            20,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            4,
+            3,
+            23,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            4,
+            5,
+            4,
+            28,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            4,
+            5,
+            4,
+            32,
+            1,
+            1
+          ],
+          [
+            0,
+            4,
+            0,
+            2,
+            3,
+            2,
+            34,
+            1,
+            1
+          ]
+        ],
+        "t": 10
+      }
+    },
+    "shifts": {
+      "gaps": {
+        "correct_became_wrong": 0,
+        "correct_now_unanswered": 6187,
+        "held_now_but_timely": 0,
+        "new_correct": 0,
+        "new_wrong": 0,
+        "requests": 30140
+      },
+      "late": {
+        "correct_became_wrong": 0,
+        "correct_now_unanswered": 2098,
+        "held_now_but_timely": 0,
+        "new_correct": 0,
+        "new_wrong": 0,
+        "requests": 30140
+      },
+      "names": {
+        "correct_became_wrong": 0,
+        "correct_now_unanswered": 0,
+        "held_now_but_timely": 0,
+        "new_correct": 0,
+        "new_wrong": 0,
+        "requests": 30140
+      },
+      "noise": {
+        "correct_became_wrong": 288,
+        "correct_now_unanswered": 7374,
+        "held_now_but_timely": 230,
+        "new_correct": 2103,
+        "new_wrong": 2260,
+        "requests": 30140
+      }
+    },
+    "stations": {
+      "direct_pairs": 548,
+      "mirror_tracks": 2740,
+      "neither_late": 42,
+      "observable_split": 238,
+      "same_before_first_loss": 268,
+      "same_but_outcomes_differ": 242
+    }
+  },
+  "queue": {
+    "copies": {
+      "copy_wrong": 4022,
+      "copy_wrong_at_T": 112,
+      "correct_deadline": 4022,
+      "direct_correct": 4022,
+      "externally_late": 5836,
+      "identical_requests": 12056,
+      "same_tracks": 1096,
+      "unanswered": 8034,
+      "unique_visible_station": 2168
+    },
+    "examples": {
+      "opposite": {
+        "durations": [
+          8,
+          4
+        ],
+        "first_left": 6,
+        "first_right": null,
+        "left": 15,
+        "outside_prefix": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            14
+          ]
+        ],
+        "request": 1,
+        "right": 16
+      },
+      "wrong_at_T": {
+        "copy": 45,
+        "direct": 111,
+        "duration": 6,
+        "forecast": [
+          2,
+          2,
+          4,
+          38,
+          37,
+          17,
+          17,
+          6,
+          6,
+          1,
+          5,
+          -1,
+          -1,
+          6,
+          6,
+          6,
+          6
+        ],
+        "masks": [
+          2,
+          0
+        ],
+        "prior_scored": [
+          [
+            1,
+            0,
+            0,
+            4,
+            4,
+            4,
+            4,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            4,
+            4,
+            4,
+            8,
+            2,
+            1
+          ],
+          [
+            0,
+            4,
+            0,
+            2,
+            2,
+            2,
+            10,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            6,
+            4,
+            4,
+            16,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            4,
+            4,
+            2,
+            2,
+            18,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            4,
+            4,
+            24,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            4,
+            4,
+            4,
+            28,
+            2,
+            1
+          ],
+          [
+            1,
+            4,
+            0,
+            4,
+            4,
+            4,
+            32,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            6,
+            2,
+            2,
+            34,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            4,
+            6,
+            4,
+            4,
+            40,
+            2,
+            1
+          ]
+        ],
+        "t": 11
+      }
+    },
+    "shifts": {
+      "gaps": {
+        "correct_became_wrong": 0,
+        "correct_now_unanswered": 4801,
+        "held_now_but_timely": 0,
+        "new_correct": 0,
+        "new_wrong": 0,
+        "requests": 30140
+      },
+      "late": {
+        "correct_became_wrong": 0,
+        "correct_now_unanswered": 1830,
+        "held_now_but_timely": 0,
+        "new_correct": 0,
+        "new_wrong": 0,
+        "requests": 30140
+      },
+      "names": {
+        "correct_became_wrong": 0,
+        "correct_now_unanswered": 0,
+        "held_now_but_timely": 0,
+        "new_correct": 0,
+        "new_wrong": 0,
+        "requests": 30140
+      },
+      "noise": {
+        "correct_became_wrong": 8,
+        "correct_now_unanswered": 7503,
+        "held_now_but_timely": 1,
+        "new_correct": 1684,
+        "new_wrong": 3132,
+        "requests": 30140
+      }
+    },
+    "stations": {
+      "direct_pairs": 548,
+      "mirror_tracks": 2740,
+      "neither_late": 17,
+      "observable_split": 164,
+      "same_before_first_loss": 367,
+      "same_but_outcomes_differ": 320
+    }
+  }
+}
