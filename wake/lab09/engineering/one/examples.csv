@@ -1,0 +1,10 @@
+case,n,graph,q,failed,read,hidden,M,A
+local_miss,3,5,2,0,1,6,,
+drop_failed,3,5,2,1,1,6,,
+majority_final,5,29,2,1,25,6,,
+count_holds_final,,,,,,,,
+majority_prefix,5,29,2,0,25,6,,
+count_holds_prefix,3,3,2,0,1,,0,0
+extra,3,7,2,,,,1,2
+over_twice,7,7764,4,,,,2,5
+tight,3,7,2,,,,1,2
