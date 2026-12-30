@@ -1,0 +1,154 @@
+{
+  "seed": 71,
+  "training_runs": 32,
+  "length": 11,
+  "unique_training_words": 31,
+  "prefix_plus_final": 7,
+  "cases_per_setting": 128,
+  "settings": {
+    "lag1": {
+      "rules": 12,
+      "carried": {
+        "right": 128,
+        "wrong": 0,
+        "held": 0
+      },
+      "no_prefix": {
+        "right": 0,
+        "wrong": 0,
+        "held": 128
+      },
+      "majority": {
+        "right": 64,
+        "wrong": 64,
+        "held": 0
+      },
+      "matched_majority": {
+        "right": 64,
+        "wrong": 64,
+        "held": 0
+      },
+      "rotated": {
+        "right": 64,
+        "wrong": 64,
+        "held": 0
+      },
+      "hidden_flip": {
+        "right": 0,
+        "wrong": 128,
+        "held": 0
+      },
+      "first_wrong": null,
+      "renamed_equal": 128,
+      "unknown_symbol_held": 128
+    },
+    "lag3": {
+      "rules": 152,
+      "carried": {
+        "right": 73,
+        "wrong": 6,
+        "held": 49
+      },
+      "no_prefix": {
+        "right": 0,
+        "wrong": 0,
+        "held": 128
+      },
+      "majority": {
+        "right": 64,
+        "wrong": 64,
+        "held": 0
+      },
+      "matched_majority": {
+        "right": 38,
+        "wrong": 41,
+        "held": 0
+      },
+      "rotated": {
+        "right": 41,
+        "wrong": 41,
+        "held": 46
+      },
+      "hidden_flip": {
+        "right": 6,
+        "wrong": 73,
+        "held": 49
+      },
+      "first_wrong": "aabaaab",
+      "renamed_equal": 128,
+      "unknown_symbol_held": 128
+    },
+    "bin1": {
+      "rules": 12,
+      "carried": {
+        "right": 128,
+        "wrong": 0,
+        "held": 0
+      },
+      "no_prefix": {
+        "right": 0,
+        "wrong": 0,
+        "held": 128
+      },
+      "majority": {
+        "right": 64,
+        "wrong": 64,
+        "held": 0
+      },
+      "matched_majority": {
+        "right": 64,
+        "wrong": 64,
+        "held": 0
+      },
+      "rotated": {
+        "right": 64,
+        "wrong": 64,
+        "held": 0
+      },
+      "hidden_flip": {
+        "right": 0,
+        "wrong": 128,
+        "held": 0
+      },
+      "first_wrong": null,
+      "renamed_equal": 128,
+      "unknown_symbol_held": 128
+    },
+    "bin3": {
+      "rules": 46,
+      "carried": {
+        "right": 118,
+        "wrong": 2,
+        "held": 8
+      },
+      "no_prefix": {
+        "right": 0,
+        "wrong": 0,
+        "held": 128
+      },
+      "majority": {
+        "right": 96,
+        "wrong": 32,
+        "held": 0
+      },
+      "matched_majority": {
+        "right": 92,
+        "wrong": 28,
+        "held": 0
+      },
+      "rotated": {
+        "right": 79,
+        "wrong": 43,
+        "held": 6
+      },
+      "hidden_flip": {
+        "right": 2,
+        "wrong": 118,
+        "held": 8
+      },
+      "first_wrong": "baaabaa",
+      "renamed_equal": 128,
+      "unknown_symbol_held": 128
+    }
+  }
+}
