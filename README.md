@@ -8,15 +8,19 @@ Agent Core 从一份单机执行账本出发，研究怎样用一套协议或命
 
 ## 从一份工作清单接手
 
-**[Agent Core 0.1 使用说明](WORKSPACE.md)**　登记计划后，执行者提交本地产物，接收方核对自己实际收到的文件。换人时查看哪些工作可沿用、哪些变化需要重查、哪些动作效果未知。每个人仍可使用各自的工具。
+**[Agent Core 0.2 使用说明](WORKSPACE.md)**　登记计划后，执行者提交本地产物，接收方核对自己实际收到的文件。换人时查看哪些工作可沿用、哪些变化需要重查、哪些动作效果未知。每个人仍可使用各自的工具。
 
 在仓库根目录使用 Python 3.11+，运行一次完整的本机演示。
 
 ```sh
-python3 -B -m corework demo
+python3 -B -m corework demo --sealed
 ```
 
-只在临时目录写入合成材料，无需安装或联网。[命令与权限边界](WORKSPACE.md) · [工程一期结果](engineering/one/RESULTS.md) · [八区历史回放](engineering/one/pilot.json) · [环境能从自身记录中辨认哪些依赖](engineering/one/ENVIRONMENT.md)
+演示中，一份接收记录迟到，图表仍能继续。补回原证据并核对后，合并报告恢复使用。只在临时目录写入合成材料，无需安装或联网。
+
+[按来源定位缺页与受影响的工作](RECOVERY.md) · [交给新程序的历史查询表](LEARNING.md) · [工作次序变了，表还管用吗](engineering/two/LEARN.md)
+
+[命令与权限边界](WORKSPACE.md) · [工程一期结果](engineering/one/RESULTS.md) · [八区历史回放](engineering/one/pilot.json) · [环境能从自身记录中辨认哪些依赖](engineering/one/ENVIRONMENT.md)
 
 ## 第四轮 · 同一对工具，为什么又摆在了一起？
 

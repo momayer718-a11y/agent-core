@@ -1,4 +1,4 @@
-"""Version 1 manifests and the untrusted JSON boundary."""
+"""Version 1 and segmented version 2 manifests and the untrusted JSON boundary."""
 
 import hashlib
 import json
@@ -115,7 +115,7 @@ def path_key(path):
 def validate_plan(plan):
     """Freeze the expected inventory. Artifacts cannot be implicit inputs."""
     fields(plan, "version", "id", "owner", "worker", "receiver", "items")
-    require(positive(plan["version"]) == 1, "unsupported plan version")
+    require(positive(plan["version"]) in (1, 2), "unsupported plan version")
     identifier(plan["id"])
     roles = {identifier(plan[k]).casefold() for k in ("owner", "worker", "receiver")}
     require(len(roles) == 3, "owner, worker and receiver must be distinct")
@@ -123,8 +123,21 @@ def validate_plan(plan):
     graph, names, outputs, sources = {}, set(), set(), set()
     for item in plan["items"]:
         extra = ("watch",) if isinstance(item, dict) and "watch" in item else ()
-        fields(item, "id", "title", "depends", "inputs", "artifact", "target", *extra)
+        segmented = ("sources",) if plan["version"] == 2 else ()
+        fields(
+            item, "id", "title", "depends", "inputs", "artifact", "target", *extra, *segmented
+        )
+        if segmented:
+            channels = item["sources"]
+            require(type(channels) is list and channels, "missing receiver sources")
+            keys = {identifier(s).casefold() for s in channels}
+            require(
+                len(keys) == len(channels) and plan["worker"].casefold() not in keys,
+                "ambiguous or writer-owned source",
+            )
         name = identifier(item["id"])
+        if segmented:
+            require(not name.endswith("."), "ambiguous evidence directory")
         require(name.casefold() not in names, "duplicate or ambiguous item identifier")
         names.add(name.casefold())
         line(item["title"])

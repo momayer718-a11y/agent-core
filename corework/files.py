@@ -2,6 +2,7 @@
 
 import hashlib
 import os
+import re
 import stat
 from contextlib import ExitStack, contextmanager
 from pathlib import Path
@@ -38,7 +39,7 @@ class AbsentFile(FileNotFoundError):
 
 
 @contextmanager
-def _file(root, relative):
+def _file(root, relative, *, stage_pattern=None):
     """Only called with validated manifest paths or generated receipt names."""
     require(
         hasattr(os, "O_NOFOLLOW") and hasattr(os, "O_DIRECTORY"), "requires POSIX file access"
@@ -59,8 +60,14 @@ def _file(root, relative):
             raise AbsentFile("missing final component") from e
         with os.fdopen(fd, "rb") as f:
             before = os.fstat(fd)
+            aliases = 0
+            if before.st_nlink > 1 and stage_pattern:
+                for scratch in os.listdir(parent):
+                    if re.fullmatch(stage_pattern, scratch):
+                        other = os.stat(scratch, dir_fd=parent, follow_symlinks=False)
+                        aliases += os.path.samestat(before, other)
             require(
-                stat.S_ISREG(before.st_mode) and before.st_nlink == 1,
+                stat.S_ISREG(before.st_mode) and before.st_nlink == 1 + aliases,
                 "file must be regular and unaliased",
             )
             yield f

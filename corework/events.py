@@ -3,6 +3,8 @@
 from dataclasses import dataclass, field
 
 from .authority import check
+from .evidence import check_entry, remember
+from .renewal import anchor
 from .contract import (
     digest,
     fields,
@@ -28,6 +30,14 @@ class Item:
     review: dict | None = None
     approval: str | None = None
     samples: list = field(default_factory=list)
+
+    reviews: list = field(default_factory=list)
+    totals: dict | None = None
+    blocks: dict = field(default_factory=dict)
+    positions: dict = field(default_factory=dict)
+    effect: str | None = None
+    dispute: bool = False
+    overlaps: dict = field(default_factory=dict)
 
     def allows(self, action, actor=None):
         current = self.grants[action]
@@ -62,6 +72,9 @@ def _validate_command(cmd):
     if op == "submit":
         fields(cmd, *common, "ticket")
         digest(cmd["ticket"])
+    elif op == "collect":
+        fields(cmd, *common, "at", "entry")
+        positive(cmd["at"])
     elif op == "review":
         fields(cmd, *common, "at")
         positive(cmd["at"])
@@ -88,6 +101,7 @@ class History:
         self.by_key = {}
         self.plan = None
         self.items = {}
+        self.claims = {}
         self.tip = "0" * 64
         for row in records:
             self.apply(row)
@@ -105,7 +119,10 @@ class History:
         require(self.seq and cmd["item"] in self.items, "unknown work item")
         require("at" not in cmd or cmd["at"] == self.seq, "stale view, check status again")
         item = self.items[cmd["item"]]
-        if op in CONFIG:
+        if op == "collect":
+            require(item.allows("review", cmd["actor"]), "wrong actor or revoked permission")
+            check_entry(self.plan, item, cmd["entry"])
+        elif op in CONFIG:
             require(cmd["actor"] == self.plan["owner"], "owner required")
             if op in ("grant", "revoke"):
                 require(
@@ -161,6 +178,13 @@ class History:
         item.review = None
         item.approval = None
         item.revision += 1
+        item.reviews.clear()
+        item.totals = None
+        item.blocks.clear()
+        item.positions.clear()
+        item.dispute = False
+        item.overlaps.clear()
+        item.effect = None
         # Names are positional and stable under the fixed plan. Only content is compared.
         inputs = {f"file{i}": h for i, h in enumerate(hashes[:required], 1)}
         inputs.update({f"watch{i}": h for i, h in enumerate(hashes[required:], 1)})
@@ -173,6 +197,22 @@ class History:
         item.samples.append(
             {"run": f"r{item.revision}", "inputs": inputs, "output": data["digest"]}
         )
+
+    def _claim(self, item, effect):
+        # One receiver per plan. Its actual effect IDs must span all tickets,
+        # including prior revisions. Repeated observations of one ticket agree.
+        claims = self.claims.setdefault(effect, set())
+        ticket = (item.spec["id"], item.revision)
+        if ticket in claims:
+            return
+        claims.add(ticket)
+        if len(claims) > 1:
+            for name, revision in claims:
+                other = self.items[name]
+                if other.revision == revision:
+                    other.overlaps[effect] = claims
+                    other.dispute = True
+                    other.approval = None
 
     def _review(self, item, data):
         fields(data, "revision", "state", "evidence")
@@ -188,10 +228,36 @@ class History:
         item.review = {**data, "epoch": item.grants["review"]["epoch"]}
         # Equal event numbers in two copies may refer to different work.
         # Include the upstream scope recursively via the parent's fixed-size stamp.
+        first = self.seq + 1
+        if self.plan["version"] == 2:
+            item.reviews.append(
+                {
+                    "seq": first,
+                    "epoch": item.review["epoch"],
+                    "state": data["state"],
+                    "evidence": data["evidence"],
+                }
+            )
+            if data["state"] == "verified":
+                require(
+                    item.totals is not None and not item.dispute and item.blocks,
+                    "review disagrees with receiver index",
+                )
+                require(
+                    sum(item.totals.values()) == len(item.positions)
+                    and all(n <= item.totals[s] for s, n in item.positions),
+                    "incomplete receiver index",
+                )
+                require(
+                    fingerprint({"totals": item.totals, "blocks": sorted(item.blocks)})
+                    == data["evidence"],
+                    "verified evidence does not match receiver index",
+                )
+                first = anchor(item.reviews)
         item.approval = (
             fingerprint(
                 {
-                    "seq": self.seq + 1,
+                    "seq": first,
                     "submission": item.submission,
                     "review": item.review,
                 }
@@ -212,7 +278,7 @@ class History:
         self.authorize(cmd)
         op = cmd["action"]
         require((key == "init") == (op == "init"), "reserved initialization key")
-        if op not in ROLES:
+        if op not in ROLES and op != "collect":
             fields(data)
         if op == "init":
             self._init(cmd)
@@ -222,6 +288,12 @@ class History:
                 self._submit(item, cmd, data)
             elif op == "review":
                 self._review(item, data)
+            elif op == "collect":
+                remember(item, cmd["entry"], data)
+                if cmd["entry"]["kind"] == "row":
+                    self._claim(item, data["effect"])
+                if item.dispute:
+                    item.approval = None
             elif op == "invalidate":
                 item.invalidated = self.seq + 1
             else:

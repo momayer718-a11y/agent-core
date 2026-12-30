@@ -2,7 +2,8 @@
 
 from pathlib import Path
 
-from . import journal
+from . import evidence, journal
+from .frontier import locate
 from .contract import (
     canonical,
     digest,
@@ -29,6 +30,11 @@ def _ack(record, repeat):
         "action": event["command"]["action"],
         "replayed": repeat,
         **{k: event["command"][k] for k in ("item", "ticket") if k in event["command"]},
+        **(
+            {"entry": event["command"]["entry"]}
+            if event["command"]["action"] == "collect"
+            else {}
+        ),
         **{k: result[k] for k in ("state", "revision", "digest") if k in result},
     }
 
@@ -100,6 +106,31 @@ class Workspace:
         view["checkpoint"] = f"{history.seq}.{history.tip}"
         return view
 
+    def recover(self):
+        """Use the same observations for both the local diagnosis and the dependency graph."""
+        history = self._history()
+        view = self._view(history)
+        graph = {it.spec["id"]: it.spec["depends"] for it in history.items.values()}
+        roots = locate(graph, [r["id"] for r in view["rows"] if r["state"] != "verified"])
+        observations = view.get("observations", {})
+        rows = []
+        for row in view["rows"]:
+            name = row["id"]
+            rows.append(
+                {
+                    **{k: row[k] for k in ("id", "title", "state", "reason")},
+                    "roots": roots[name],
+                    "missing": observations.get(name, {}).get("missing", {}),
+                }
+            )
+        return {
+            **{k: view[k] for k in ("workspace", "seq", "checkpoint", "summary", "revisions")},
+            "version": history.plan["version"],
+            "advisory": True,
+            "rows": rows,
+            "observations": observations,
+        }
+
     def show(self, name):
         """Recover the frozen instructions without consulting an old conversation."""
         history = self._history()
@@ -118,7 +149,16 @@ class Workspace:
             "parents": {p: history.items[p].spec["artifact"] for p in item.spec["depends"]},
             "submitted_revision": item.revision,
             "submitted_ticket": view["submitted_tickets"].get(name),
-            "receipt": receipt_path(name, item.revision) if item.revision else None,
+            "receipt": (evidence.directory if history.plan["version"] == 2 else receipt_path)(
+                name, item.revision
+            )
+            if item.revision
+            else None,
+            **(
+                {"observation": view["observations"].get(name)}
+                if history.plan["version"] == 2
+                else {}
+            ),
             "next_ticket": view["tickets"].get(name),
         }
 
@@ -128,6 +168,13 @@ class Workspace:
         require(key != "init", "reserved operation key")
         command = parse(canonical(command))
         history = self._history()
+        packet = None
+        if isinstance(command, dict) and command.get("action") == "collect":
+            require(
+                "packet" in command and "entry" not in command, "expected an evidence packet"
+            )
+            packet = command.pop("packet")
+            command["entry"] = evidence.compact(history.plan, packet)
         if key in history.by_key:
             old = history.by_key[key]
             require(
@@ -151,6 +198,8 @@ class Workspace:
                 "digest": hash_file(self.root, item.spec["artifact"]),
                 "inputs": inputs[name],
             }
+        elif command["action"] == "collect":
+            result = evidence.save(self.root, item, packet, command["entry"])
         elif command["action"] == "review":
             result = observe(self.root, history, item)
             require(

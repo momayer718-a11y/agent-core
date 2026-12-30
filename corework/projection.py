@@ -2,6 +2,7 @@
 
 from .continuity import handoff
 from .contract import fields, fingerprint, require
+from .evidence import snapshot
 from .files import AbsentFile, hash_file, read_receipt
 from .reconcile import reconcile
 
@@ -10,6 +11,8 @@ def observe(root, history, item):
     """Read a single receiver-owned snapshot. Never execute or deliver."""
     require(item.submission is not None, "nothing has been submitted")
     require(item.allows("review"), "receiver access revoked")
+    if history.plan["version"] == 2:
+        return snapshot(root, history.plan, item)[0]
     name = item.spec["id"]
     expected = {
         "id": name,
@@ -36,13 +39,31 @@ def observe(root, history, item):
     return result
 
 
-def _effect(root, history, item):
+def _effect(root, history, item, observations):
     """Hold unresolved effects even when a source or access generation changed."""
     if not item.submission:
         return None
     if not item.allows("review"):
         return "blocked", "接收方核验权限已撤销"
     review = item.review
+    if history.plan["version"] == 2:
+        live, info = snapshot(root, history.plan, item)
+        observations[item.spec["id"]] = info
+        if live["state"] == "conflict":
+            return "conflict", info["reason"]
+        if live["state"] == "unknown":
+            if review and review["state"] == "conflict":
+                return "conflict", "上次核验有冲突，" + info["reason"]
+            return "unknown", info["reason"]
+        if (
+            not review
+            or review["epoch"] != item.grants["review"]["epoch"]
+            or review["state"] != "verified"
+        ):
+            return "submitted", "记录已到齐，等待接收方按当前授权复核原交付，禁止重发"
+        if live["evidence"] != review["evidence"]:
+            return "conflict", "接收记录与已核验的版本不一致，禁止重发"
+        return None
     if review and review["state"] != "verified":
         if review["state"] == "conflict":
             return "conflict", "上次核验有冲突，接收方需重新核对原交付"
@@ -57,8 +78,8 @@ def _effect(root, history, item):
     return None
 
 
-def _classify(root, history, item, prior, input_hashes):
-    held = _effect(root, history, item)
+def _classify(root, history, item, prior, input_hashes, observations):
+    held = _effect(root, history, item, observations)
     if held:
         return held
     if not item.allows("submit") or not item.allows("review"):
@@ -98,11 +119,11 @@ def _classify(root, history, item, prior, input_hashes):
 
 def project(root, history):
     """Sample the workspace once in dependency order, display in plan order."""
-    indexed, inputs, revisions = {}, {}, {}
+    indexed, inputs, revisions, observations = {}, {}, {}, {}
     for name in history.order:
         item = history.items[name]
         inputs[name] = []
-        state, reason = _classify(root, history, item, indexed, inputs[name])
+        state, reason = _classify(root, history, item, indexed, inputs[name], observations)
         indexed[name] = {
             "id": name,
             "title": item.spec["title"],
@@ -131,4 +152,6 @@ def project(root, history):
         },
         "tickets": tickets,
     }
+    if history.plan["version"] == 2:
+        view["observations"] = observations
     return view, inputs
