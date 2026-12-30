@@ -1,0 +1,11 @@
+case,expected,processes
+empty,valid,2
+tie,valid,2
+second,valid,2
+top,valid,2
+bool,rejected,2
+missing,rejected,2
+work,rejected,2
+shape,rejected,2
+range,rejected,2
+submit,rejected,2
