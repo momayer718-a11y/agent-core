@@ -1,0 +1,539 @@
+{
+  "by_flips": {
+    "0": {
+      "candidates": 539478,
+      "full_information_correct": 174096,
+      "methods": {
+        "box": {
+          "abstain": 18840,
+          "correct": 155256,
+          "outside": 0,
+          "unsafe_set": 0,
+          "wrong": 0
+        },
+        "current": {
+          "abstain": 19080,
+          "correct": 155016,
+          "outside": 0,
+          "unsafe_set": 0,
+          "wrong": 0
+        },
+        "fixed": {
+          "abstain": 720,
+          "correct": 173376,
+          "outside": 0,
+          "unsafe_set": 0,
+          "wrong": 0
+        },
+        "joint": {
+          "abstain": 15960,
+          "correct": 158136,
+          "outside": 0,
+          "unsafe_set": 0,
+          "wrong": 0
+        }
+      },
+      "scenes": 174096
+    },
+    "1": {
+      "candidates": 1548498,
+      "full_information_correct": 505098,
+      "methods": {
+        "box": {
+          "abstain": 55800,
+          "correct": 449298,
+          "outside": 0,
+          "unsafe_set": 0,
+          "wrong": 0
+        },
+        "current": {
+          "abstain": 56520,
+          "correct": 448578,
+          "outside": 0,
+          "unsafe_set": 0,
+          "wrong": 0
+        },
+        "fixed": {
+          "abstain": 2160,
+          "correct": 468593,
+          "outside": 113112,
+          "unsafe_set": 46866,
+          "wrong": 34345
+        },
+        "joint": {
+          "abstain": 47340,
+          "correct": 457758,
+          "outside": 0,
+          "unsafe_set": 0,
+          "wrong": 0
+        }
+      },
+      "scenes": 505098
+    },
+    "2": {
+      "candidates": 1481520,
+      "full_information_correct": 488496,
+      "methods": {
+        "box": {
+          "abstain": 55080,
+          "correct": 433296,
+          "outside": 4800,
+          "unsafe_set": 120,
+          "wrong": 120
+        },
+        "current": {
+          "abstain": 55800,
+          "correct": 432696,
+          "outside": 0,
+          "unsafe_set": 0,
+          "wrong": 0
+        },
+        "fixed": {
+          "abstain": 2160,
+          "correct": 422237,
+          "outside": 192864,
+          "unsafe_set": 86022,
+          "wrong": 64099
+        },
+        "joint": {
+          "abstain": 46800,
+          "correct": 438576,
+          "outside": 4800,
+          "unsafe_set": 3120,
+          "wrong": 3120
+        }
+      },
+      "scenes": 488496
+    }
+  },
+  "examples": {
+    "fixed_wrong_after_1": {
+      "after": [],
+      "before": [
+        "1"
+      ],
+      "chosen": "A",
+      "earlier_clear": [
+        "A",
+        "B",
+        "m",
+        "z"
+      ],
+      "flips": [
+        "1"
+      ],
+      "gains_after": {
+        "A": 1,
+        "B": 1,
+        "m": 1,
+        "x": 1,
+        "z": 2
+      },
+      "gains_before": {
+        "A": 1,
+        "B": 1,
+        "m": 1,
+        "x": 1,
+        "z": 1
+      },
+      "graph": {
+        "1": [
+          "z"
+        ],
+        "A": [],
+        "B": [],
+        "m": [],
+        "x": [],
+        "z": []
+      },
+      "now": {
+        "1": [
+          "z"
+        ],
+        "A": [
+          "A"
+        ],
+        "B": [
+          "B"
+        ],
+        "m": [
+          "m"
+        ],
+        "x": [
+          "x"
+        ],
+        "z": [
+          "z"
+        ]
+      },
+      "prediction": {
+        "bounds": {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            1,
+            1
+          ],
+          "m": [
+            1,
+            1
+          ],
+          "x": [
+            1,
+            1
+          ],
+          "z": [
+            1,
+            1
+          ]
+        },
+        "certain": [
+          "A",
+          "B",
+          "m",
+          "x",
+          "z"
+        ]
+      }
+    },
+    "joint_only": {
+      "earlier_clear": [
+        "1",
+        "A",
+        "B",
+        "z"
+      ],
+      "exact": {
+        "bounds": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1,
+            1
+          ],
+          "x": [
+            1,
+            1
+          ],
+          "z": [
+            1,
+            2
+          ]
+        },
+        "certain": [
+          "A"
+        ]
+      },
+      "graph": {
+        "1": [
+          "A"
+        ],
+        "A": [],
+        "B": [],
+        "m": [
+          "z"
+        ],
+        "x": [],
+        "z": []
+      },
+      "now": {
+        "1": [
+          "A"
+        ],
+        "A": [
+          "A"
+        ],
+        "B": [
+          "B"
+        ],
+        "m": [
+          "z"
+        ],
+        "x": [
+          "x"
+        ],
+        "z": [
+          "z"
+        ]
+      },
+      "prediction": {
+        "box": {
+          "bounds": {
+            "A": [
+              1,
+              2
+            ],
+            "B": [
+              1,
+              1
+            ],
+            "x": [
+              1,
+              1
+            ],
+            "z": [
+              1,
+              2
+            ]
+          },
+          "certain": []
+        },
+        "current": {
+          "bounds": {
+            "A": [
+              1,
+              2
+            ],
+            "B": [
+              1,
+              1
+            ],
+            "x": [
+              1,
+              1
+            ],
+            "z": [
+              1,
+              2
+            ]
+          },
+          "certain": []
+        },
+        "fixed": {
+          "bounds": {
+            "A": [
+              2,
+              2
+            ],
+            "B": [
+              1,
+              1
+            ],
+            "x": [
+              1,
+              1
+            ],
+            "z": [
+              1,
+              1
+            ]
+          },
+          "certain": [
+            "A"
+          ]
+        },
+        "joint": {
+          "bounds": {
+            "A": [
+              1,
+              2
+            ],
+            "B": [
+              1,
+              1
+            ],
+            "x": [
+              1,
+              1
+            ],
+            "z": [
+              1,
+              2
+            ]
+          },
+          "certain": [
+            "A"
+          ]
+        }
+      }
+    },
+    "joint_wrong_after_2": {
+      "after": [
+        "1"
+      ],
+      "before": [
+        "m"
+      ],
+      "chosen": "A",
+      "earlier_clear": [
+        "1",
+        "A",
+        "B",
+        "z"
+      ],
+      "flips": [
+        "1",
+        "m"
+      ],
+      "gains_after": {
+        "A": 1,
+        "B": 1,
+        "x": 1,
+        "z": 2
+      },
+      "gains_before": {
+        "A": 2,
+        "B": 1,
+        "x": 1,
+        "z": 1
+      },
+      "graph": {
+        "1": [
+          "A"
+        ],
+        "A": [],
+        "B": [],
+        "m": [
+          "z"
+        ],
+        "x": [],
+        "z": []
+      },
+      "now": {
+        "1": [
+          "A"
+        ],
+        "A": [
+          "A"
+        ],
+        "B": [
+          "B"
+        ],
+        "m": [
+          "z"
+        ],
+        "x": [
+          "x"
+        ],
+        "z": [
+          "z"
+        ]
+      },
+      "prediction": {
+        "bounds": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1,
+            1
+          ],
+          "x": [
+            1,
+            1
+          ],
+          "z": [
+            1,
+            2
+          ]
+        },
+        "certain": [
+          "A"
+        ]
+      }
+    },
+    "same_observation": {
+      "earlier_clear": [
+        "1",
+        "A",
+        "x"
+      ],
+      "exact": {
+        "bounds": {
+          "A": [
+            2,
+            2
+          ],
+          "x": [
+            1,
+            1
+          ],
+          "z": [
+            1,
+            3
+          ]
+        },
+        "certain": []
+      },
+      "gains": [
+        {
+          "A": 2,
+          "x": 1,
+          "z": 3
+        },
+        {
+          "A": 2,
+          "x": 1,
+          "z": 1
+        }
+      ],
+      "graph": {
+        "1": [
+          "A"
+        ],
+        "A": [],
+        "B": [
+          "z"
+        ],
+        "m": [
+          "z"
+        ],
+        "x": [],
+        "z": []
+      },
+      "hidden": [
+        [],
+        [
+          "B",
+          "m"
+        ]
+      ],
+      "now": {
+        "1": [
+          "A"
+        ],
+        "A": [
+          "A"
+        ],
+        "B": [
+          "z"
+        ],
+        "m": [
+          "z"
+        ],
+        "x": [
+          "x"
+        ],
+        "z": [
+          "z"
+        ]
+      }
+    }
+  },
+  "groups": {
+    "ambiguous_gains": 8852,
+    "earlier_maps": 56235,
+    "graphs": 7622,
+    "joint_extra_answers": 1944,
+    "joint_extra_sets": 1944,
+    "no_shared_optimum": 180,
+    "notes": 56235
+  },
+  "nodes": 6,
+  "oracle_mismatches": {
+    "box_bounds": 0,
+    "box_unsound": 0,
+    "current": 0,
+    "fixed": 0,
+    "joint": 0
+  },
+  "stream_sha256": {
+    "inputs": "77b5444e17b62c2d5c79bdb7c7c5b6edb82c189584757c4d6b427fca40a32209",
+    "predictions": "cec6c6458ab43d6e78c1c94d8fd883594675bb8515f2ef97ecb1120fc2e7a9e9"
+  }
+}
