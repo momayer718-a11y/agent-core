@@ -1,0 +1,29 @@
+{
+  "five_parties": {
+    "summary": {
+      "late_blocked": 2592,
+      "omitted_blocked": 2592,
+      "others_harmed": 2198,
+      "others_slower": 2304,
+      "overall_better": 2186,
+      "overall_flat": 174,
+      "overall_worse": 232,
+      "selected": 2592,
+      "source": 34560
+    },
+    "time_change": {
+      "A": -14472,
+      "B": 0,
+      "C": -3492,
+      "D": 7242,
+      "E": -4901
+    }
+  },
+  "previous": {
+    "absent": 576,
+    "matched": 576,
+    "offset_compatible": 72,
+    "offset_rejected": 504,
+    "same_evidence": 96
+  }
+}
