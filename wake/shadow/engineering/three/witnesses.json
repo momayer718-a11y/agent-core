@@ -1,0 +1,161 @@
+{
+  "d_gaps": {
+    "device": "local",
+    "generated": {
+      "d": 1,
+      "first": 7,
+      "raw": "LLRRLLRLLLLRLLLR"
+    },
+    "max_d": {
+      "d": 2,
+      "first": 6,
+      "raw": "LLRRLLLRLLRLLLLR"
+    },
+    "max_t": {
+      "d": 1,
+      "first": 7,
+      "raw": "LLRRLLRLLLLRLLLR"
+    },
+    "min_d": {
+      "d": -1,
+      "first": 6,
+      "raw": "LLRRLLLRLLLRLLRL"
+    },
+    "min_t": {
+      "d": -1,
+      "first": 6,
+      "raw": "LLRRLLLRLLLRLLRL"
+    },
+    "order": "ABCD",
+    "possible": {
+      "6": [
+        -1,
+        2
+      ],
+      "7": [
+        1
+      ]
+    },
+    "profile": "0035",
+    "totals": [
+      [
+        2,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        3
+      ]
+    ]
+  },
+  "fixed_first_opposite": null,
+  "opposite": {
+    "device": "local",
+    "generated": {
+      "d": 1,
+      "first": 7,
+      "raw": "LLRRLLRLLLLRLLLR"
+    },
+    "max_d": {
+      "d": 2,
+      "first": 6,
+      "raw": "LLRRLLLRLLRLLLLR"
+    },
+    "max_t": {
+      "d": 1,
+      "first": 7,
+      "raw": "LLRRLLRLLLLRLLLR"
+    },
+    "min_d": {
+      "d": -1,
+      "first": 6,
+      "raw": "LLRRLLLRLLLRLLRL"
+    },
+    "min_t": {
+      "d": -1,
+      "first": 6,
+      "raw": "LLRRLLLRLLLRLLRL"
+    },
+    "order": "ABCD",
+    "possible": {
+      "6": [
+        -1,
+        2
+      ],
+      "7": [
+        1
+      ]
+    },
+    "profile": "0035",
+    "totals": [
+      [
+        2,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        3
+      ]
+    ]
+  },
+  "positive_open_first": {
+    "device": "local",
+    "generated": {
+      "d": 6,
+      "first": 5,
+      "raw": "LLRRLRRLLRRLLRRL"
+    },
+    "max_d": {
+      "d": 6,
+      "first": 5,
+      "raw": "LLRRLRRLLRRLLRRL"
+    },
+    "max_t": {
+      "d": 6,
+      "first": 5,
+      "raw": "LLRRLRRLLRRLLRRL"
+    },
+    "min_d": {
+      "d": 4,
+      "first": 2,
+      "raw": "LRRLLLRRLRRLLRRL"
+    },
+    "min_t": {
+      "d": 4,
+      "first": 2,
+      "raw": "LRRLLLRRLRRLLRRL"
+    },
+    "order": "ABCD",
+    "possible": {
+      "2": [
+        4
+      ],
+      "5": [
+        6
+      ]
+    },
+    "profile": "0101",
+    "totals": [
+      [
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        3,
+        4,
+        1
+      ]
+    ]
+  }
+}
