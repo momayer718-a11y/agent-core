@@ -1,0 +1,142 @@
+{
+  "distinct_frozen_rules": 51,
+  "distinct_queries": 32,
+  "orders_per_world": 16,
+  "ports": 4,
+  "questions_per_method_and_schedule": 960,
+  "real_test_calls": 960,
+  "real_training_calls": 960,
+  "scores": {
+    "fixed": {
+      "context": {
+        "abstain": 594,
+        "correct": 366,
+        "perfect_worlds": 0,
+        "wrong": 0
+      },
+      "current": {
+        "abstain": 0,
+        "correct": 658,
+        "perfect_worlds": 1,
+        "wrong": 302
+      },
+      "joined": {
+        "abstain": 0,
+        "correct": 592,
+        "perfect_worlds": 1,
+        "wrong": 368
+      },
+      "model": {
+        "abstain": 320,
+        "correct": 640,
+        "perfect_worlds": 4,
+        "wrong": 0
+      }
+    },
+    "mirror": {
+      "context": {
+        "abstain": 332,
+        "correct": 628,
+        "perfect_worlds": 0,
+        "wrong": 0
+      },
+      "current": {
+        "abstain": 544,
+        "correct": 386,
+        "perfect_worlds": 1,
+        "wrong": 30
+      },
+      "joined": {
+        "abstain": 0,
+        "correct": 592,
+        "perfect_worlds": 1,
+        "wrong": 368
+      },
+      "model": {
+        "abstain": 48,
+        "correct": 912,
+        "perfect_worlds": 13,
+        "wrong": 0
+      }
+    },
+    "stride1": {
+      "context": {
+        "abstain": 184,
+        "correct": 776,
+        "perfect_worlds": 1,
+        "wrong": 0
+      },
+      "current": {
+        "abstain": 192,
+        "correct": 580,
+        "perfect_worlds": 1,
+        "wrong": 188
+      },
+      "joined": {
+        "abstain": 0,
+        "correct": 960,
+        "perfect_worlds": 15,
+        "wrong": 0
+      },
+      "model": {
+        "abstain": 0,
+        "correct": 960,
+        "perfect_worlds": 15,
+        "wrong": 0
+      }
+    },
+    "stride2": {
+      "context": {
+        "abstain": 374,
+        "correct": 586,
+        "perfect_worlds": 0,
+        "wrong": 0
+      },
+      "current": {
+        "abstain": 416,
+        "correct": 450,
+        "perfect_worlds": 1,
+        "wrong": 94
+      },
+      "joined": {
+        "abstain": 0,
+        "correct": 592,
+        "perfect_worlds": 1,
+        "wrong": 368
+      },
+      "model": {
+        "abstain": 48,
+        "correct": 912,
+        "perfect_worlds": 13,
+        "wrong": 0
+      }
+    }
+  },
+  "wiring": {
+    "fixed": {
+      "distinct_histories": 8,
+      "joined_exact": 1,
+      "max_compatible": 4,
+      "unique_worlds": 4
+    },
+    "mirror": {
+      "distinct_histories": 14,
+      "joined_exact": 1,
+      "max_compatible": 2,
+      "unique_worlds": 13
+    },
+    "stride1": {
+      "distinct_histories": 15,
+      "joined_exact": 15,
+      "max_compatible": 1,
+      "unique_worlds": 15
+    },
+    "stride2": {
+      "distinct_histories": 14,
+      "joined_exact": 1,
+      "max_compatible": 2,
+      "unique_worlds": 13
+    }
+  },
+  "worlds": 15
+}

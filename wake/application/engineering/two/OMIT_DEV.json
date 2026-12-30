@@ -1,0 +1,79 @@
+{
+  "development": {
+    "erased_replies": {
+      "min_changed_replies": 4,
+      "minimal_size_erasure_sets": 37,
+      "pairs_at_minimum": 47
+    },
+    "lost_one": {
+      "largest_family": 1,
+      "sets": 4,
+      "sets_allowing_ambiguity": 0,
+      "unique": 60,
+      "world_cases": 60
+    },
+    "lost_two": {
+      "largest_family": 2,
+      "sets": 6,
+      "sets_allowing_ambiguity": 6,
+      "unique": 62,
+      "world_cases": 90
+    },
+    "one_row_cycle_recovered": 60,
+    "one_row_joined_exact": 40,
+    "silent_step_pairs": {
+      "different": 68,
+      "same": 172
+    }
+  },
+  "witnesses": {
+    "challenge": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "mirror_twins": {
+      "common": [
+        "++--",
+        "++--",
+        "++--",
+        "++--"
+      ],
+      "test": [
+        "+-+-",
+        "++--"
+      ]
+    },
+    "neighbor_twins": {
+      "common": [
+        "+---",
+        "+---",
+        "+---",
+        "+---"
+      ],
+      "test": [
+        "+---",
+        "++--"
+      ]
+    },
+    "silent_examples": [
+      [
+        "?+--",
+        "?++-"
+      ],
+      [
+        "+?--",
+        "+?-+"
+      ],
+      [
+        "++?-",
+        "++?-"
+      ],
+      [
+        "++-?",
+        "++-?"
+      ]
+    ]
+  }
+}
