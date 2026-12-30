@@ -1,0 +1,830 @@
+[
+  {
+    "T": [
+      null,
+      null
+    ],
+    "depths": [
+      0,
+      1
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      12,
+      336
+    ],
+    "kind": "queue",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      14,
+      14
+    ],
+    "depths": [
+      0,
+      1
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      14,
+      338
+    ],
+    "kind": "queue",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      null,
+      null
+    ],
+    "depths": [
+      0,
+      1
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      16,
+      340
+    ],
+    "kind": "queue",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      14,
+      14
+    ],
+    "depths": [
+      0,
+      1
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      18,
+      342
+    ],
+    "kind": "queue",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      null,
+      null
+    ],
+    "depths": [
+      0,
+      1
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      20,
+      344
+    ],
+    "kind": "queue",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      14,
+      14
+    ],
+    "depths": [
+      0,
+      1
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      22,
+      346
+    ],
+    "kind": "queue",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      null,
+      null
+    ],
+    "depths": [
+      0,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      24,
+      420
+    ],
+    "kind": "queue",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      14,
+      14
+    ],
+    "depths": [
+      0,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      26,
+      422
+    ],
+    "kind": "queue",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      null,
+      null
+    ],
+    "depths": [
+      0,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      28,
+      424
+    ],
+    "kind": "queue",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      14,
+      14
+    ],
+    "depths": [
+      0,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      30,
+      426
+    ],
+    "kind": "queue",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      null,
+      null
+    ],
+    "depths": [
+      0,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      32,
+      428
+    ],
+    "kind": "queue",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      14,
+      14
+    ],
+    "depths": [
+      0,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      34,
+      430
+    ],
+    "kind": "queue",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      null,
+      null
+    ],
+    "depths": [
+      1,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      108,
+      432
+    ],
+    "kind": "queue",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      14,
+      14
+    ],
+    "depths": [
+      1,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      110,
+      434
+    ],
+    "kind": "queue",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      null,
+      null
+    ],
+    "depths": [
+      1,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      112,
+      436
+    ],
+    "kind": "queue",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      14,
+      14
+    ],
+    "depths": [
+      1,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      114,
+      438
+    ],
+    "kind": "queue",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      null,
+      null
+    ],
+    "depths": [
+      1,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      116,
+      440
+    ],
+    "kind": "queue",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      14,
+      14
+    ],
+    "depths": [
+      1,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      118,
+      442
+    ],
+    "kind": "queue",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      null,
+      null
+    ],
+    "depths": [
+      0,
+      1
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      516,
+      840
+    ],
+    "kind": "slots",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      14,
+      14
+    ],
+    "depths": [
+      0,
+      1
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      518,
+      842
+    ],
+    "kind": "slots",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      null,
+      null
+    ],
+    "depths": [
+      0,
+      1
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      520,
+      844
+    ],
+    "kind": "slots",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      14,
+      14
+    ],
+    "depths": [
+      0,
+      1
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      522,
+      846
+    ],
+    "kind": "slots",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      null,
+      null
+    ],
+    "depths": [
+      0,
+      1
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      524,
+      848
+    ],
+    "kind": "slots",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      14,
+      14
+    ],
+    "depths": [
+      0,
+      1
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      526,
+      850
+    ],
+    "kind": "slots",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      null,
+      null
+    ],
+    "depths": [
+      0,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      528,
+      924
+    ],
+    "kind": "slots",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      14,
+      14
+    ],
+    "depths": [
+      0,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      530,
+      926
+    ],
+    "kind": "slots",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      null,
+      null
+    ],
+    "depths": [
+      0,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      532,
+      928
+    ],
+    "kind": "slots",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      14,
+      14
+    ],
+    "depths": [
+      0,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      534,
+      930
+    ],
+    "kind": "slots",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      null,
+      null
+    ],
+    "depths": [
+      0,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      536,
+      932
+    ],
+    "kind": "slots",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      14,
+      14
+    ],
+    "depths": [
+      0,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      538,
+      934
+    ],
+    "kind": "slots",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      null,
+      null
+    ],
+    "depths": [
+      1,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      612,
+      936
+    ],
+    "kind": "slots",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      14,
+      14
+    ],
+    "depths": [
+      1,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      614,
+      938
+    ],
+    "kind": "slots",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      null,
+      null
+    ],
+    "depths": [
+      1,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      616,
+      940
+    ],
+    "kind": "slots",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      14,
+      14
+    ],
+    "depths": [
+      1,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      618,
+      942
+    ],
+    "kind": "slots",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      null,
+      null
+    ],
+    "depths": [
+      1,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      620,
+      944
+    ],
+    "kind": "slots",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  },
+  {
+    "T": [
+      14,
+      14
+    ],
+    "depths": [
+      1,
+      2
+    ],
+    "different_refills": true,
+    "effect": [
+      "L",
+      "R"
+    ],
+    "indices": [
+      622,
+      946
+    ],
+    "kind": "slots",
+    "same_judgments": true,
+    "same_observation": true,
+    "same_raw_pulls": true
+  }
+]
