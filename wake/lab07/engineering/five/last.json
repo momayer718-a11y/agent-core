@@ -1,0 +1,500 @@
+{
+  "matches": {
+    "cross": {
+      "example": {
+        "key": [
+          3,
+          2,
+          3,
+          0,
+          36,
+          [
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              12,
+              0,
+              17
+            ],
+            [
+              24,
+              1,
+              27
+            ]
+          ]
+        ],
+        "now": [
+          [
+            24,
+            0,
+            5,
+            3,
+            -1,
+            -1
+          ],
+          0,
+          [
+            12,
+            8
+          ],
+          [
+            0,
+            12,
+            2,
+            5,
+            3,
+            [
+              -1,
+              0
+            ],
+            3,
+            1,
+            1,
+            0,
+            [
+              -1,
+              0
+            ]
+          ]
+        ],
+        "wait": [
+          [
+            24,
+            0,
+            1,
+            3,
+            -1,
+            -1
+          ],
+          0,
+          [
+            60,
+            32
+          ],
+          [
+            0,
+            12,
+            2,
+            5,
+            3,
+            [
+              2,
+              3
+            ],
+            3,
+            1,
+            1,
+            0,
+            [
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      "groups": 12
+    },
+    "eligible_keys": 268,
+    "within": {
+      "example": {
+        "key": [
+          3,
+          2,
+          3,
+          0,
+          36,
+          [
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              12,
+              0,
+              17
+            ],
+            [
+              24,
+              1,
+              27
+            ]
+          ]
+        ],
+        "now": [
+          [
+            24,
+            0,
+            5,
+            3,
+            -1,
+            -1
+          ],
+          0,
+          [
+            12,
+            8
+          ],
+          [
+            0,
+            12,
+            2,
+            5,
+            3,
+            [
+              -1,
+              0
+            ],
+            3,
+            1,
+            1,
+            0,
+            [
+              -4,
+              -3
+            ]
+          ]
+        ],
+        "wait": [
+          [
+            24,
+            0,
+            1,
+            3,
+            -1,
+            -1
+          ],
+          0,
+          [
+            60,
+            32
+          ],
+          [
+            0,
+            12,
+            2,
+            5,
+            3,
+            [
+              2,
+              3
+            ],
+            3,
+            1,
+            1,
+            0,
+            [
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      "groups": 4
+    }
+  },
+  "meter": {
+    "full": {
+      "fast": {
+        "actions": 2328,
+        "aligned_split": 1888,
+        "all_same": 232,
+        "any_costly": 2328,
+        "both_wait_align": 11760,
+        "both_waits": 12600,
+        "costly_waits": 43000,
+        "different": 2328,
+        "door_shift": 0,
+        "faster_jobs": 0,
+        "helpful_waits": 0,
+        "hurt": 2328,
+        "jobs": 122880,
+        "joint": 0,
+        "joint_no_slower": 0,
+        "joint_with_slower": 0,
+        "lost": 43000,
+        "missed_solo": 0,
+        "more_late": 1164,
+        "net": -43000,
+        "net_positive_hurt": 0,
+        "neutral_pair": 232,
+        "no_slower": 232,
+        "old_queue": 247808,
+        "one_wait_off": 5920,
+        "opportunity": 0,
+        "outside": 43000,
+        "queue": 247808,
+        "queue_down_no_net": 0,
+        "runs": 2560,
+        "saved": 0,
+        "service": 245760,
+        "slower_jobs": 43000,
+        "totals_both_down": 0,
+        "unchanged_jobs": 79880,
+        "unused": 0,
+        "used": 0,
+        "worse_tail": 2128,
+        "zero_with_trade": 0
+      },
+      "slow": {
+        "actions": 2328,
+        "aligned_split": 2208,
+        "all_same": 232,
+        "any_costly": 2328,
+        "both_wait_align": 480,
+        "both_waits": 600,
+        "costly_waits": 5896,
+        "different": 2328,
+        "door_shift": 0,
+        "faster_jobs": 0,
+        "helpful_waits": 0,
+        "hurt": 2328,
+        "jobs": 122880,
+        "joint": 0,
+        "joint_no_slower": 0,
+        "joint_with_slower": 0,
+        "lost": 5896,
+        "missed_solo": 0,
+        "more_late": 1080,
+        "net": -5896,
+        "net_positive_hurt": 0,
+        "neutral_pair": 232,
+        "no_slower": 232,
+        "old_queue": 247808,
+        "one_wait_off": 920,
+        "opportunity": 0,
+        "outside": 5896,
+        "queue": 247808,
+        "queue_down_no_net": 0,
+        "runs": 2560,
+        "saved": 0,
+        "service": 245760,
+        "slower_jobs": 5896,
+        "totals_both_down": 0,
+        "unchanged_jobs": 116984,
+        "unused": 0,
+        "used": 0,
+        "worse_tail": 1984,
+        "zero_with_trade": 0
+      }
+    },
+    "origin": {
+      "false": {
+        "beneficial_repeat": 0,
+        "correct_stop": 0,
+        "fast_over_slow_peer_saved": 0,
+        "fast_over_slow_self_saved": -1160,
+        "followed": 1160,
+        "harmful_repeat": 1160,
+        "missed_repeat": 0,
+        "natural_repeat": 1160,
+        "probes": 1160
+      },
+      "slow": {
+        "beneficial_repeat": 0,
+        "correct_stop": 4736,
+        "fast_over_slow_peer_saved": 0,
+        "fast_over_slow_self_saved": -4736,
+        "followed": 4736,
+        "harmful_repeat": 0,
+        "missed_repeat": 0,
+        "natural_repeat": 0,
+        "probes": 4736
+      }
+    },
+    "paired": {
+      "fast": {
+        "actual_hurt_only": 0,
+        "actual_only": 0,
+        "both": 0,
+        "copy_hurt_only": 0,
+        "copy_only": 0,
+        "different_actions": 2328,
+        "neither": 2560,
+        "scenes": 2560
+      },
+      "slow": {
+        "actual_hurt_only": 0,
+        "actual_only": 0,
+        "both": 0,
+        "copy_hurt_only": 0,
+        "copy_only": 0,
+        "different_actions": 880,
+        "neither": 2560,
+        "scenes": 2560
+      }
+    },
+    "probes": {
+      "apparent": 1160,
+      "apparent_off_calendar": 1160,
+      "apparent_on_calendar": 0,
+      "different_own_finish": 5896,
+      "different_peer_finish": 0,
+      "effective": 0,
+      "fast_only_wait": 5896,
+      "followed": 5896,
+      "prediction_errors": 0,
+      "probes": 5896,
+      "untried_groups": 7544
+    }
+  },
+  "press": {
+    "full": {
+      "fast": {
+        "actions": 2328,
+        "aligned_split": 1888,
+        "all_same": 232,
+        "any_costly": 1592,
+        "both_wait_align": 10096,
+        "both_waits": 10736,
+        "costly_waits": 26752,
+        "different": 2328,
+        "door_shift": 20,
+        "faster_jobs": 27088,
+        "helpful_waits": 13544,
+        "hurt": 1512,
+        "jobs": 122880,
+        "joint": 816,
+        "joint_no_slower": 736,
+        "joint_with_slower": 80,
+        "lost": 26752,
+        "missed_solo": 11600,
+        "more_late": 756,
+        "net": 68056,
+        "net_positive_hurt": 1028,
+        "neutral_pair": 232,
+        "no_slower": 968,
+        "old_queue": 247808,
+        "one_wait_off": 5280,
+        "opportunity": 2400,
+        "outside": 40296,
+        "queue": 139456,
+        "queue_down_no_net": 44,
+        "runs": 2560,
+        "saved": 94808,
+        "service": 245760,
+        "slower_jobs": 26752,
+        "totals_both_down": 1724,
+        "unchanged_jobs": 69040,
+        "unused": 512,
+        "used": 1888,
+        "worse_tail": 1512,
+        "zero_with_trade": 20
+      },
+      "slow": {
+        "actions": 2328,
+        "aligned_split": 2208,
+        "all_same": 232,
+        "any_costly": 1232,
+        "both_wait_align": 688,
+        "both_waits": 808,
+        "costly_waits": 2336,
+        "different": 2328,
+        "door_shift": 0,
+        "faster_jobs": 6416,
+        "helpful_waits": 3208,
+        "hurt": 712,
+        "jobs": 122880,
+        "joint": 1616,
+        "joint_no_slower": 1096,
+        "joint_with_slower": 520,
+        "lost": 2336,
+        "missed_solo": 51088,
+        "more_late": 296,
+        "net": 20120,
+        "net_positive_hurt": 592,
+        "neutral_pair": 232,
+        "no_slower": 1328,
+        "old_queue": 247808,
+        "one_wait_off": 720,
+        "opportunity": 2400,
+        "outside": 5544,
+        "queue": 222144,
+        "queue_down_no_net": 0,
+        "runs": 2560,
+        "saved": 22456,
+        "service": 245760,
+        "slower_jobs": 2336,
+        "totals_both_down": 2160,
+        "unchanged_jobs": 114128,
+        "unused": 192,
+        "used": 2208,
+        "worse_tail": 592,
+        "zero_with_trade": 0
+      }
+    },
+    "origin": {
+      "false": {
+        "beneficial_repeat": 80,
+        "correct_stop": 0,
+        "fast_over_slow_peer_saved": -3040,
+        "fast_over_slow_self_saved": -4000,
+        "followed": 960,
+        "harmful_repeat": 880,
+        "missed_repeat": 0,
+        "natural_repeat": 960,
+        "probes": 960
+      },
+      "real": {
+        "beneficial_repeat": 1568,
+        "correct_stop": 0,
+        "fast_over_slow_peer_saved": 4192,
+        "fast_over_slow_self_saved": 2064,
+        "followed": 2128,
+        "harmful_repeat": 560,
+        "missed_repeat": 0,
+        "natural_repeat": 2128,
+        "probes": 2128
+      },
+      "slow": {
+        "beneficial_repeat": 0,
+        "correct_stop": 0,
+        "fast_over_slow_peer_saved": 9824,
+        "fast_over_slow_self_saved": 7368,
+        "followed": 2456,
+        "harmful_repeat": 0,
+        "missed_repeat": 2456,
+        "natural_repeat": 0,
+        "probes": 2456
+      }
+    },
+    "paired": {
+      "fast": {
+        "actual_hurt_only": 0,
+        "actual_only": 0,
+        "both": 816,
+        "copy_hurt_only": 0,
+        "copy_only": 0,
+        "different_actions": 1512,
+        "neither": 1744,
+        "scenes": 2560
+      },
+      "slow": {
+        "actual_hurt_only": 840,
+        "actual_only": 40,
+        "both": 776,
+        "copy_hurt_only": 40,
+        "copy_only": 840,
+        "different_actions": 2328,
+        "neither": 904,
+        "scenes": 2560
+      }
+    },
+    "probes": {
+      "apparent": 3088,
+      "apparent_off_calendar": 960,
+      "apparent_on_calendar": 2128,
+      "different_own_finish": 5544,
+      "different_peer_finish": 5464,
+      "effective": 2128,
+      "fast_only_wait": 5544,
+      "followed": 5544,
+      "prediction_errors": 0,
+      "probes": 5544,
+      "untried_groups": 7896
+    }
+  }
+}
