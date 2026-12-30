@@ -1,0 +1,24 @@
+{
+  "cart": {
+    "deadline": 2,
+    "pressure": 3,
+    "rules": [
+      [
+        3,
+        2,
+        0
+      ]
+    ]
+  },
+  "slide": {
+    "deadline": 2,
+    "pressure": 3,
+    "rules": [
+      [
+        1,
+        0,
+        1
+      ]
+    ]
+  }
+}
