@@ -1,0 +1,12 @@
+{
+  "dev": {
+    "decisions": 2640,
+    "tapes": 80,
+    "waits": 1357
+  },
+  "held": {
+    "decisions": 93600,
+    "tapes": 1440,
+    "waits": 48636
+  }
+}
