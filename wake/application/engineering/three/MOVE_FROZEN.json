@@ -1,0 +1,211 @@
+{
+  "old": {
+    "J": "ready",
+    "K": "ready",
+    "L": "ready"
+  },
+  "old_rows": [
+    [
+      "J",
+      "ready"
+    ],
+    [
+      "K",
+      "ready"
+    ],
+    [
+      "L",
+      "ready"
+    ],
+    [
+      "J",
+      "ready"
+    ],
+    [
+      "K",
+      "ready"
+    ],
+    [
+      "L",
+      "ready"
+    ],
+    [
+      "J",
+      "ready"
+    ],
+    [
+      "K",
+      "ready"
+    ],
+    [
+      "L",
+      "ready"
+    ],
+    [
+      "J",
+      "ready"
+    ],
+    [
+      "K",
+      "ready"
+    ],
+    [
+      "L",
+      "ready"
+    ],
+    [
+      "J",
+      "ready"
+    ],
+    [
+      "K",
+      "ready"
+    ],
+    [
+      "L",
+      "ready"
+    ],
+    [
+      "J",
+      "ready"
+    ],
+    [
+      "K",
+      "ready"
+    ],
+    [
+      "L",
+      "ready"
+    ]
+  ],
+  "tables": {
+    "covered": {
+      "{\"arrived\":[\"J\",\"K\"],\"exited\":[\"J\"],\"sent_live\":1,\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"arrived\":[\"J\",\"K\"],\"exited\":[\"K\"],\"sent_live\":1,\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"arrived\":[\"J\",\"L\"],\"exited\":[\"J\"],\"sent_live\":1,\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"arrived\":[\"J\",\"L\"],\"exited\":[\"L\"],\"sent_live\":1,\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"arrived\":[\"J\"],\"exited\":[\"J\"],\"sent_live\":0,\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"arrived\":[\"J\"],\"exited\":[\"J\"],\"sent_live\":0,\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"arrived\":[\"J\"],\"exited\":[\"J\"],\"sent_live\":1,\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"arrived\":[\"J\"],\"exited\":[\"J\"],\"sent_live\":1,\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"arrived\":[\"J\"],\"exited\":[\"K\"],\"sent_live\":1,\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"arrived\":[\"J\"],\"exited\":[\"L\"],\"sent_live\":1,\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"arrived\":[\"K\",\"L\"],\"exited\":[\"K\"],\"sent_live\":1,\"starts\":[\"K\",\"L\"]}": "L",
+      "{\"arrived\":[\"K\",\"L\"],\"exited\":[\"L\"],\"sent_live\":1,\"starts\":[\"K\",\"L\"]}": "K",
+      "{\"arrived\":[\"K\"],\"exited\":[\"J\"],\"sent_live\":1,\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"arrived\":[\"K\"],\"exited\":[\"K\"],\"sent_live\":0,\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"arrived\":[\"K\"],\"exited\":[\"K\"],\"sent_live\":0,\"starts\":[\"K\",\"L\"]}": "K",
+      "{\"arrived\":[\"K\"],\"exited\":[\"K\"],\"sent_live\":1,\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"arrived\":[\"K\"],\"exited\":[\"K\"],\"sent_live\":1,\"starts\":[\"K\",\"L\"]}": "L",
+      "{\"arrived\":[\"K\"],\"exited\":[\"L\"],\"sent_live\":1,\"starts\":[\"K\",\"L\"]}": "K",
+      "{\"arrived\":[\"L\"],\"exited\":[\"J\"],\"sent_live\":1,\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"arrived\":[\"L\"],\"exited\":[\"K\"],\"sent_live\":1,\"starts\":[\"K\",\"L\"]}": "L",
+      "{\"arrived\":[\"L\"],\"exited\":[\"L\"],\"sent_live\":0,\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"arrived\":[\"L\"],\"exited\":[\"L\"],\"sent_live\":0,\"starts\":[\"K\",\"L\"]}": "L",
+      "{\"arrived\":[\"L\"],\"exited\":[\"L\"],\"sent_live\":1,\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"arrived\":[\"L\"],\"exited\":[\"L\"],\"sent_live\":1,\"starts\":[\"K\",\"L\"]}": "K",
+      "{\"arrived\":[],\"exited\":[\"J\"],\"sent_live\":0,\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"arrived\":[],\"exited\":[\"J\"],\"sent_live\":0,\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"arrived\":[],\"exited\":[\"J\"],\"sent_live\":1,\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"arrived\":[],\"exited\":[\"J\"],\"sent_live\":1,\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"arrived\":[],\"exited\":[\"K\"],\"sent_live\":0,\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"arrived\":[],\"exited\":[\"K\"],\"sent_live\":0,\"starts\":[\"K\",\"L\"]}": "L",
+      "{\"arrived\":[],\"exited\":[\"K\"],\"sent_live\":1,\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"arrived\":[],\"exited\":[\"K\"],\"sent_live\":1,\"starts\":[\"K\",\"L\"]}": "L",
+      "{\"arrived\":[],\"exited\":[\"L\"],\"sent_live\":0,\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"arrived\":[],\"exited\":[\"L\"],\"sent_live\":0,\"starts\":[\"K\",\"L\"]}": "K",
+      "{\"arrived\":[],\"exited\":[\"L\"],\"sent_live\":1,\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"arrived\":[],\"exited\":[\"L\"],\"sent_live\":1,\"starts\":[\"K\",\"L\"]}": "K"
+    },
+    "fixed": {
+      "{}": "J"
+    },
+    "gate": {
+      "{\"closed\":false,\"exited\":[\"J\"],\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"closed\":false,\"exited\":[\"J\"],\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"closed\":false,\"exited\":[\"K\"],\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"closed\":false,\"exited\":[\"K\"],\"starts\":[\"K\",\"L\"]}": "L",
+      "{\"closed\":false,\"exited\":[\"L\"],\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"closed\":false,\"exited\":[\"L\"],\"starts\":[\"K\",\"L\"]}": "K",
+      "{\"closed\":true,\"exited\":[\"J\"],\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"closed\":true,\"exited\":[\"J\"],\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"closed\":true,\"exited\":[\"K\"],\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"closed\":true,\"exited\":[\"K\"],\"starts\":[\"K\",\"L\"]}": "K",
+      "{\"closed\":true,\"exited\":[\"L\"],\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"closed\":true,\"exited\":[\"L\"],\"starts\":[\"K\",\"L\"]}": "L"
+    },
+    "live": {
+      "{\"exited\":[\"J\"],\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"exited\":[\"J\"],\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"exited\":[\"K\"],\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"exited\":[\"K\"],\"starts\":[\"K\",\"L\"]}": "L",
+      "{\"exited\":[\"L\"],\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"exited\":[\"L\"],\"starts\":[\"K\",\"L\"]}": "K"
+    },
+    "strict": {
+      "{\"arrived\":[\"J\",\"K\"],\"closed\":false,\"exited\":[\"J\"],\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"arrived\":[\"J\",\"K\"],\"closed\":false,\"exited\":[\"K\"],\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"arrived\":[\"J\",\"L\"],\"closed\":false,\"exited\":[\"J\"],\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"arrived\":[\"J\",\"L\"],\"closed\":false,\"exited\":[\"L\"],\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"arrived\":[\"J\"],\"closed\":false,\"exited\":[\"J\"],\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"arrived\":[\"J\"],\"closed\":false,\"exited\":[\"J\"],\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"arrived\":[\"J\"],\"closed\":false,\"exited\":[\"K\"],\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"arrived\":[\"J\"],\"closed\":false,\"exited\":[\"L\"],\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"arrived\":[\"J\"],\"closed\":true,\"exited\":[\"J\"],\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"arrived\":[\"J\"],\"closed\":true,\"exited\":[\"J\"],\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"arrived\":[\"K\",\"L\"],\"closed\":false,\"exited\":[\"K\"],\"starts\":[\"K\",\"L\"]}": "L",
+      "{\"arrived\":[\"K\",\"L\"],\"closed\":false,\"exited\":[\"L\"],\"starts\":[\"K\",\"L\"]}": "K",
+      "{\"arrived\":[\"K\"],\"closed\":false,\"exited\":[\"J\"],\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"arrived\":[\"K\"],\"closed\":false,\"exited\":[\"K\"],\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"arrived\":[\"K\"],\"closed\":false,\"exited\":[\"K\"],\"starts\":[\"K\",\"L\"]}": "L",
+      "{\"arrived\":[\"K\"],\"closed\":false,\"exited\":[\"L\"],\"starts\":[\"K\",\"L\"]}": "K",
+      "{\"arrived\":[\"K\"],\"closed\":true,\"exited\":[\"K\"],\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"arrived\":[\"K\"],\"closed\":true,\"exited\":[\"K\"],\"starts\":[\"K\",\"L\"]}": "K",
+      "{\"arrived\":[\"L\"],\"closed\":false,\"exited\":[\"J\"],\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"arrived\":[\"L\"],\"closed\":false,\"exited\":[\"K\"],\"starts\":[\"K\",\"L\"]}": "L",
+      "{\"arrived\":[\"L\"],\"closed\":false,\"exited\":[\"L\"],\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"arrived\":[\"L\"],\"closed\":false,\"exited\":[\"L\"],\"starts\":[\"K\",\"L\"]}": "K",
+      "{\"arrived\":[\"L\"],\"closed\":true,\"exited\":[\"L\"],\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"arrived\":[\"L\"],\"closed\":true,\"exited\":[\"L\"],\"starts\":[\"K\",\"L\"]}": "L",
+      "{\"arrived\":[],\"closed\":false,\"exited\":[\"J\"],\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"arrived\":[],\"closed\":false,\"exited\":[\"J\"],\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"arrived\":[],\"closed\":false,\"exited\":[\"K\"],\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"arrived\":[],\"closed\":false,\"exited\":[\"K\"],\"starts\":[\"K\",\"L\"]}": "L",
+      "{\"arrived\":[],\"closed\":false,\"exited\":[\"L\"],\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"arrived\":[],\"closed\":false,\"exited\":[\"L\"],\"starts\":[\"K\",\"L\"]}": "K",
+      "{\"arrived\":[],\"closed\":true,\"exited\":[\"J\"],\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"arrived\":[],\"closed\":true,\"exited\":[\"J\"],\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"arrived\":[],\"closed\":true,\"exited\":[\"K\"],\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"arrived\":[],\"closed\":true,\"exited\":[\"K\"],\"starts\":[\"K\",\"L\"]}": "L",
+      "{\"arrived\":[],\"closed\":true,\"exited\":[\"L\"],\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"arrived\":[],\"closed\":true,\"exited\":[\"L\"],\"starts\":[\"K\",\"L\"]}": "K"
+    },
+    "switch": {
+      "{\"arrived\":[\"J\",\"K\"],\"exited\":[\"J\"],\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"arrived\":[\"J\",\"K\"],\"exited\":[\"K\"],\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"arrived\":[\"J\",\"L\"],\"exited\":[\"J\"],\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"arrived\":[\"J\",\"L\"],\"exited\":[\"L\"],\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"arrived\":[\"J\"],\"exited\":[\"J\"],\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"arrived\":[\"J\"],\"exited\":[\"J\"],\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"arrived\":[\"J\"],\"exited\":[\"K\"],\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"arrived\":[\"J\"],\"exited\":[\"L\"],\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"arrived\":[\"K\",\"L\"],\"exited\":[\"K\"],\"starts\":[\"K\",\"L\"]}": "L",
+      "{\"arrived\":[\"K\",\"L\"],\"exited\":[\"L\"],\"starts\":[\"K\",\"L\"]}": "K",
+      "{\"arrived\":[\"K\"],\"exited\":[\"J\"],\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"arrived\":[\"K\"],\"exited\":[\"K\"],\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"arrived\":[\"K\"],\"exited\":[\"K\"],\"starts\":[\"K\",\"L\"]}": "K",
+      "{\"arrived\":[\"K\"],\"exited\":[\"L\"],\"starts\":[\"K\",\"L\"]}": "K",
+      "{\"arrived\":[\"L\"],\"exited\":[\"J\"],\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"arrived\":[\"L\"],\"exited\":[\"K\"],\"starts\":[\"K\",\"L\"]}": "L",
+      "{\"arrived\":[\"L\"],\"exited\":[\"L\"],\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"arrived\":[\"L\"],\"exited\":[\"L\"],\"starts\":[\"K\",\"L\"]}": "L",
+      "{\"arrived\":[],\"exited\":[\"J\"],\"starts\":[\"J\",\"K\"]}": "K",
+      "{\"arrived\":[],\"exited\":[\"J\"],\"starts\":[\"J\",\"L\"]}": "L",
+      "{\"arrived\":[],\"exited\":[\"K\"],\"starts\":[\"J\",\"K\"]}": "J",
+      "{\"arrived\":[],\"exited\":[\"K\"],\"starts\":[\"K\",\"L\"]}": "L",
+      "{\"arrived\":[],\"exited\":[\"L\"],\"starts\":[\"J\",\"L\"]}": "J",
+      "{\"arrived\":[],\"exited\":[\"L\"],\"starts\":[\"K\",\"L\"]}": "K"
+    }
+  },
+  "version": "a1f431659569cf5779e9567c9e028846af59718e602e7dcd4174b3236a9105b5"
+}
