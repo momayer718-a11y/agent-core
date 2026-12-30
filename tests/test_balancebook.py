@@ -2,6 +2,7 @@ import shutil
 import sqlite3
 import tempfile
 import unittest
+from contextlib import closing
 from copy import deepcopy
 from pathlib import Path
 from unittest.mock import patch
@@ -149,7 +150,7 @@ class BalanceBook(unittest.TestCase):
 
     def test_no_earlier_read_if_later_damage(self):
         self.add()
-        with sqlite3.connect(self.p / "balance.sqlite") as db:
+        with closing(sqlite3.connect(self.p / "balance.sqlite")) as db, db:
             db.execute("DELETE FROM corework_journal_v1 WHERE seq=3")
         with self.assertRaises(sqlite3.DatabaseError):
             b.inspect_balance(self.p, cut=26)

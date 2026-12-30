@@ -1,4 +1,4 @@
-# Agent Core 0.5 · 让一步，两边真的都少等了吗？
+# Agent Core 0.5.1 · 让一步，两边真的都少等了吗？
 
 [工作区与安装](WORKSPACE.md) · [核对来源和等待](TRACE.md) · [八件工作为何这样安排](engineering/five/plain/REPORT.md)
 
@@ -84,3 +84,60 @@ core audit-balance pair-book --check "$(read_balance_pin < early.json)" --cut 26
 每本最多 128 个严格递增的截止拍。新凭据在上一次截止拍至本次截止拍之间收到，含左端，不含右端。上次检查点、截止拍和输入完全相同可以安全重试，返回原回执并标记已重放。内容不同、检查点过旧或其他进程先写入，应停下重读。回读先核验全本，然后仅呈现指定截面。`--check` 接受该截面或更早的外存检查点。应独立保管最后收到的检查点才能发现整体回退。工具不能确认真实物理工况、凭据真实性、是否有清单外工作、排程是否遵守同一规则或谁真正造成结果。
 
 正常核对返回 0，未齐和超容也按数据状态返回 0。输入或存储错误退出 2。不能用退出码授权。Python 入口为 `corework.balance.balance(case, before, *, focus=None)` 和 `corework.balancebook` 的 `open_balance`、`extend_balance`、`inspect_balance`。`execution_authorized` 始终为假。
+
+## 两次运行的外部条件真的相同吗
+
+0.5.1 增加了 `core pair-balance`。当两次运行各有自己的输入记录时，先检查可比性。即使总工作量相同，一次同拍先后对调也可能改变谁获益。[两名写者的原始对照](https://github.com/momayer718-a11y/agent-core/blob/77da2080463d95f49ff9de9b79742095ed9416d8/wake/application/engineering/five/FIELD.md)中，错配组的合计节省一拍未变，却报错了受益方。
+
+沿用上面的 two.json。下面把两次输入分开。假设启动前已经独立记录了每件若同拍时谁先行，以及恢复开销。试行中即使没有相撞，这一项也不能靠猜。把试行的先后凭据推迟，再看它到达后两种不同的值会怎样改变结论。
+
+```sh
+python3 - <<'PY'
+from pathlib import Path
+import json
+data = json.loads(Path("two.json").read_text())
+packet = {"required":["order","reset"]}
+for arm in ("base","trial"):
+    row = {k:data[k] for k in ("jobs","ready","capacity")}
+    row["events"] = [r for r in data["events"] if r["arm"] == arm]
+    row["conditions"] = {"order":{k:[0,0] for k in data["jobs"]},
+                         "reset":{k:[3,0] for k in data["jobs"]}}
+    packet[arm] = row
+for v, path in [(0,"matched.json"),(1,"changed.json")]:
+    packet["trial"]["conditions"]["order"] = {k:[v,6] for k in data["jobs"]}
+    Path(path).write_text(json.dumps(packet))
+PY
+core pair-balance matched.json --before 6 --text
+core pair-balance matched.json --before 7 --focus p --text
+core pair-balance changed.json --before 7 --text
+```
+
+- 最外层恰有 `required`、`base` 和 `trial`。先列 1 到 16 个需要核对的外部条件名，不能重复。每边各有完整的 `jobs`、`capacity`、`ready`、自己的 `events` 与 `conditions`。本命令要求明确填写每件的最早可递交拍。单份事件只可标自己的组名。
+- 条件为“条件名 → 作业名 → [整数值, 收到拍]”。名称沿用作业名格式，值取 0 到 2⁶³−1，收到拍至多 2⁶³−2。取值含义由提供人事先统一。例中 0 表示 p 先、1 表示 q 先。未到、缺列、缺项或 null 都是缺证。相同值允许在不同拍收到。不得填写未声明的列或清单外作业。
+- `pairing` 为 `different` 时清单、容量、准备或已知条件有差异。已知差异优先于缺证。为 `unknown` 时尚缺工况。两者都不给得失，`view` 为 null。条件计数以共有作业和所需条件的组合为单位。报告同时给出清单差异和首个缺项或不同项。
+- `matched` 只说明列出的条件都核对相同。还要检查 `view.state` 是否为 `complete`，未齐和超容都没有得失判定。外层 `evidence` 绑定这一截止拍可见的条件、清单和凭据。没有把两次运行的实际机制、条件完整性或外部记录真实性变成已证事实。
+- Python 入口为 `corework.pairing.pair_balance(data, before, *, focus=None)`。这是独立的只读比较。原有 `balance` 和核对本仍假定使用同一份清单，不会自动核验外因。各文件及工况证明由记录方分别保留。
+
+### 批量找回对应的原组
+
+如果保留了两边整批原始记录，但行序可能打乱，把最外层的 `base` 和 `trial` 各写成一组独立记录的数组。加 `--batch`，例如接上面的练习。
+
+```sh
+python3 - <<'PY'
+from pathlib import Path
+import json, copy
+x = json.loads(Path("matched.json").read_text())
+y = copy.deepcopy(x)
+for arm in ("base","trial"):
+    y[arm]["jobs"]["p"][3] = 5
+batch = {"required":x["required"], "base":[x["base"],y["base"]], "trial":[y["trial"],x["trial"]]}
+Path("runs.json").write_text(json.dumps(batch))
+PY
+core pair-balance runs.json --batch --before 7 --text
+```
+
+以清单、准备、容量、到截止前已收到的全部必需条件的值分组。不会看谁节省得多来挑基准。两边各最多 1,024 份，整批共至多 65,536 件，单文件仍受 8 MiB 限制。组内下标从 0 起。批量不接受 `--focus`。
+
+- 单一匹配 `unique` 可以按下标回看。同一组有多个原组副本时，只有数量相等且它们可见的完成记录一致，才记为 `equivalent`。这只证明该比较不受副本交换影响，无法还原每份记录的唯一出处。
+- 原组可见凭据不同记 `ambiguous`，两边份数不等记 `unbalanced`，都暂缓整组。遇到任一工况缺证，同一清单、容量和准备的所有候选均记 `unknown`，以免用尚未到的外因排除另一种配对。其他清单仍可独立判断。
+- `summary.compared` 只数可配的试行份数，`complete` 才是比较得失的分母。未配、未收齐和超容分别保留。Python 入口为 `corework.pairing.rejoin_balance(data, before)`。

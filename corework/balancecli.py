@@ -5,11 +5,27 @@ from .balancebook import extend_balance, inspect_balance, open_balance
 from .balancedemo import demo, example
 from .contract import require
 from .files import load_json
+from .pairing import describe_pair, pair_balance, rejoin_balance, describe_batch
 
-COMMANDS = ("balance", "balance-demo", "open-balance", "extend-balance", "audit-balance")
+COMMANDS = (
+    "pair-balance",
+    "balance",
+    "balance-demo",
+    "open-balance",
+    "extend-balance",
+    "audit-balance",
+)
 
 
 def register(add):
+    pair = add("pair-balance", "先核对两份清单和各自声明的外部条件，再比较")
+    pair.add_argument("case", help="所需工况、原组与试行三部分组成的 JSON 文件")
+    pair.add_argument(
+        "--before", type=int, required=True, help="只使用此拍之前收到的条件和凭据"
+    )
+    pair.add_argument(
+        "--batch", action="store_true", help="按事前条件重配两组记录，不能指定单件"
+    )
     direct = add("balance", "按原始到达核对两方的整批工作和每一件的得失")
     direct.add_argument("case", help="同一份原始清单及两种做法的完成凭据")
     direct.add_argument("--before", type=int, required=True, help="只使用此拍之前收到的凭据")
@@ -29,7 +45,7 @@ def register(add):
     inspect.add_argument("book")
     inspect.add_argument("--check", help="在该截面或之前独立保存的检查点")
     inspect.add_argument("--cut", type=int, help="已登记的截止拍")
-    for cmd in (direct, inspect):
+    for cmd in (direct, inspect, pair):
         cmd.add_argument("--text", action="store_true", help="中文摘要，省略逐件明细")
         cmd.add_argument("--focus", help="查看某件原始到达时，本方已到达和已返还的工作")
 
@@ -38,6 +54,13 @@ def dispatch(a):
     require(a.since is None, "balance commands use separate checkpoints")
     if a.action == "balance-demo":
         return example() if a.case else demo(a.json)
+    if a.action == "pair-balance":
+        if a.batch:
+            require(a.focus is None, "batch comparisons do not accept a focus")
+            result = rejoin_balance(load_json(a.case), a.before)
+            return describe_batch(result) if a.text else result
+        result = pair_balance(load_json(a.case), a.before, focus=a.focus)
+        return describe_pair(result) if a.text else result
     if a.action == "balance":
         result = balance(load_json(a.case), a.before, focus=a.focus)
         return describe(result) if a.text else result
