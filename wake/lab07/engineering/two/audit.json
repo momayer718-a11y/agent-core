@@ -1,0 +1,64 @@
+{
+  "census": [
+    {
+      "cycles_tested": 0,
+      "cyclic_graphs": 0,
+      "dags": 1,
+      "nodes": 1,
+      "snapshots": 2,
+      "with_hidden": 0,
+      "with_joint_block": 0
+    },
+    {
+      "cycles_tested": 1,
+      "cyclic_graphs": 1,
+      "dags": 3,
+      "nodes": 2,
+      "snapshots": 12,
+      "with_hidden": 2,
+      "with_joint_block": 0
+    },
+    {
+      "cycles_tested": 39,
+      "cyclic_graphs": 39,
+      "dags": 25,
+      "nodes": 3,
+      "snapshots": 200,
+      "with_hidden": 78,
+      "with_joint_block": 6
+    },
+    {
+      "cycles_tested": 3553,
+      "cyclic_graphs": 3553,
+      "dags": 543,
+      "nodes": 4,
+      "snapshots": 8688,
+      "with_hidden": 5138,
+      "with_joint_block": 728
+    },
+    {
+      "cycles_tested": 0,
+      "cyclic_graphs": 1019295,
+      "dags": 29281,
+      "nodes": 5,
+      "snapshots": 936992,
+      "with_hidden": 695550,
+      "with_joint_block": 130750
+    }
+  ],
+  "chain": {
+    "all_missing_one_root": true,
+    "cycle_rejected": true,
+    "length": 100000
+  },
+  "repeated": {
+    "final_unique": 2048,
+    "paths_per_root": 256,
+    "roots": 2048
+  },
+  "wide": {
+    "final_unique": 20000,
+    "paths_per_root": 1,
+    "roots": 20000
+  }
+}
