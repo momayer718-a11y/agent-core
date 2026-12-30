@@ -1,0 +1,55 @@
+{
+  "desk": {
+    "earliest": {
+      "maple": [
+        "maple5",
+        "maple4"
+      ],
+      "pine": [
+        "pine3",
+        null
+      ]
+    },
+    "minimum": 1,
+    "received": [
+      99,
+      100
+    ],
+    "rejections": 8,
+    "replay": true,
+    "slower": [
+      "pine4"
+    ],
+    "times": {
+      "maple": [
+        [
+          21,
+          5
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "pine": [
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          3
+        ]
+      ]
+    }
+  },
+  "processes": {
+    "committed": 1,
+    "conflicts": 1,
+    "crash_replay": [
+      2,
+      3
+    ],
+    "retry": true
+  }
+}
