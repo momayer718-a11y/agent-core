@@ -6,6 +6,12 @@ Agent Core 从一份单机执行账本出发，研究怎样用一套协议或命
 
 [运行账本](LEDGER.md) · [研究全景与复算](RESEARCH.md) · [已实现、未实现与路线图](ROADMAP.md) · [逐次研究笔记](fieldnotes/README.md)
 
+## 旧习惯留着，这件能破例吗？
+
+**[本机 0.7 · 查先例和相反的证据](PRECEDENT.md)**　运行 `python3 -B -m corework precedent-demo`。第 70 拍前两种判断都有依据。补到一张旧对照后，留下的先例看起来一致，这一次却仍有下游工作变慢。复核清单能分别查明过去、当时的证据和实际代价，回看拿掉某件后结论是否还站得住。
+
+[第七阶段目标](engineering/seven/PLAN.md) · [适用范围的反例](engineering/seven/FIRST.md) · [两盘夹具的实验](engineering/seven/FOURTH.md)
+
 ## 改掉习惯之前，自己知道什么？
 
 **[本机 0.6.1 · 决定时的经历](CONTRAST.md)**　运行 `python3 -B -m corework contrast-demo`，再加 `--unheard` 试一次。同一件工作已经完成，本方可能已经知道，也可能暂时收不到结果。工具分开列出最早可见差别、最早行动分歧和审计凭据到齐的时刻，指出哪件工作付出了代价。可以保存旧结果交给下一班复核。再运行 `python3 -B -m corework scope-demo`，看看 A 省两拍的同时，C 为什么多花三拍。
