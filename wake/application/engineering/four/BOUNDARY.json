@@ -1,0 +1,98 @@
+{
+  "cuts": [
+    {
+      "ack": false,
+      "committed": false,
+      "cut": "in_buffer",
+      "reader_got_bytes": false,
+      "size": 1,
+      "write_returned": true
+    },
+    {
+      "ack": true,
+      "committed": true,
+      "cut": "flushed",
+      "reader_got_bytes": true,
+      "size": 1,
+      "write_returned": true
+    },
+    {
+      "ack": false,
+      "committed": false,
+      "cut": "read_only",
+      "reader_got_bytes": true,
+      "size": 1,
+      "write_returned": true
+    },
+    {
+      "ack": false,
+      "committed": true,
+      "cut": "committed",
+      "reader_got_bytes": true,
+      "size": 1,
+      "write_returned": true
+    },
+    {
+      "ack": true,
+      "committed": true,
+      "cut": "normal",
+      "reader_got_bytes": true,
+      "size": 1,
+      "write_returned": true
+    },
+    {
+      "ack": false,
+      "committed": false,
+      "cut": "in_buffer",
+      "reader_got_bytes": false,
+      "size": 257,
+      "write_returned": true
+    },
+    {
+      "ack": true,
+      "committed": true,
+      "cut": "flushed",
+      "reader_got_bytes": true,
+      "size": 257,
+      "write_returned": true
+    },
+    {
+      "ack": false,
+      "committed": false,
+      "cut": "read_only",
+      "reader_got_bytes": true,
+      "size": 257,
+      "write_returned": true
+    },
+    {
+      "ack": false,
+      "committed": true,
+      "cut": "committed",
+      "reader_got_bytes": true,
+      "size": 257,
+      "write_returned": true
+    },
+    {
+      "ack": true,
+      "committed": true,
+      "cut": "normal",
+      "reader_got_bytes": true,
+      "size": 257,
+      "write_returned": true
+    }
+  ],
+  "pressure": [
+    {
+      "after_drain": true,
+      "read_back": true,
+      "size": 1,
+      "would_block": true
+    },
+    {
+      "after_drain": true,
+      "read_back": true,
+      "size": 257,
+      "would_block": true
+    }
+  ]
+}
