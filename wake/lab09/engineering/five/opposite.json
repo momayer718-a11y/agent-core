@@ -1,0 +1,438 @@
+[
+  {
+    "arrival_B": 24,
+    "decision_A": 0,
+    "times": [
+      {
+        "action": 0,
+        "arrived": 0,
+        "collision": false,
+        "id": "A0",
+        "late": false,
+        "outside": 0,
+        "port": 0,
+        "queue": 0,
+        "service": 2,
+        "times": [
+          0,
+          0,
+          2
+        ],
+        "total": 2
+      },
+      {
+        "action": 0,
+        "arrived": 3,
+        "collision": false,
+        "id": "B0",
+        "late": false,
+        "outside": 0,
+        "port": 0,
+        "queue": 0,
+        "service": 2,
+        "times": [
+          3,
+          3,
+          5
+        ],
+        "total": 2
+      },
+      {
+        "action": 0,
+        "arrived": 12,
+        "collision": true,
+        "id": "A1",
+        "late": true,
+        "outside": 0,
+        "port": 0,
+        "queue": 4,
+        "service": 2,
+        "times": [
+          12,
+          16,
+          18
+        ],
+        "total": 6
+      },
+      {
+        "action": 0,
+        "arrived": 12,
+        "collision": true,
+        "id": "B1",
+        "late": false,
+        "outside": 0,
+        "port": 0,
+        "queue": 2,
+        "service": 2,
+        "times": [
+          12,
+          14,
+          16
+        ],
+        "total": 4
+      },
+      {
+        "action": 0,
+        "arrived": 24,
+        "collision": true,
+        "id": "A2",
+        "late": false,
+        "outside": 0,
+        "port": 0,
+        "queue": 2,
+        "service": 2,
+        "times": [
+          24,
+          26,
+          28
+        ],
+        "total": 4
+      },
+      {
+        "action": 0,
+        "arrived": 24,
+        "collision": true,
+        "id": "B2",
+        "late": true,
+        "outside": 0,
+        "port": 0,
+        "queue": 4,
+        "service": 2,
+        "times": [
+          24,
+          28,
+          30
+        ],
+        "total": 6
+      }
+    ],
+    "trace": "226446"
+  },
+  {
+    "arrival_B": 24,
+    "decision_A": 1,
+    "times": [
+      {
+        "action": 0,
+        "arrived": 0,
+        "collision": false,
+        "id": "A0",
+        "late": false,
+        "outside": 0,
+        "port": 0,
+        "queue": 0,
+        "service": 2,
+        "times": [
+          0,
+          0,
+          2
+        ],
+        "total": 2
+      },
+      {
+        "action": 0,
+        "arrived": 3,
+        "collision": false,
+        "id": "B0",
+        "late": false,
+        "outside": 0,
+        "port": 0,
+        "queue": 0,
+        "service": 2,
+        "times": [
+          3,
+          3,
+          5
+        ],
+        "total": 2
+      },
+      {
+        "action": 0,
+        "arrived": 12,
+        "collision": true,
+        "id": "A1",
+        "late": true,
+        "outside": 0,
+        "port": 0,
+        "queue": 4,
+        "service": 2,
+        "times": [
+          12,
+          16,
+          18
+        ],
+        "total": 6
+      },
+      {
+        "action": 0,
+        "arrived": 12,
+        "collision": true,
+        "id": "B1",
+        "late": false,
+        "outside": 0,
+        "port": 0,
+        "queue": 2,
+        "service": 2,
+        "times": [
+          12,
+          14,
+          16
+        ],
+        "total": 4
+      },
+      {
+        "action": 1,
+        "arrived": 24,
+        "collision": false,
+        "id": "A2",
+        "late": false,
+        "outside": 1,
+        "port": 1,
+        "queue": 0,
+        "service": 2,
+        "times": [
+          25,
+          25,
+          27
+        ],
+        "total": 3
+      },
+      {
+        "action": 0,
+        "arrived": 24,
+        "collision": false,
+        "id": "B2",
+        "late": false,
+        "outside": 0,
+        "port": 0,
+        "queue": 0,
+        "service": 2,
+        "times": [
+          24,
+          24,
+          26
+        ],
+        "total": 2
+      }
+    ],
+    "trace": "2264D2"
+  },
+  {
+    "arrival_B": 27,
+    "decision_A": 0,
+    "times": [
+      {
+        "action": 0,
+        "arrived": 0,
+        "collision": false,
+        "id": "A0",
+        "late": false,
+        "outside": 0,
+        "port": 0,
+        "queue": 0,
+        "service": 2,
+        "times": [
+          0,
+          0,
+          2
+        ],
+        "total": 2
+      },
+      {
+        "action": 0,
+        "arrived": 3,
+        "collision": false,
+        "id": "B0",
+        "late": false,
+        "outside": 0,
+        "port": 0,
+        "queue": 0,
+        "service": 2,
+        "times": [
+          3,
+          3,
+          5
+        ],
+        "total": 2
+      },
+      {
+        "action": 0,
+        "arrived": 12,
+        "collision": true,
+        "id": "A1",
+        "late": true,
+        "outside": 0,
+        "port": 0,
+        "queue": 4,
+        "service": 2,
+        "times": [
+          12,
+          16,
+          18
+        ],
+        "total": 6
+      },
+      {
+        "action": 0,
+        "arrived": 12,
+        "collision": true,
+        "id": "B1",
+        "late": false,
+        "outside": 0,
+        "port": 0,
+        "queue": 2,
+        "service": 2,
+        "times": [
+          12,
+          14,
+          16
+        ],
+        "total": 4
+      },
+      {
+        "action": 0,
+        "arrived": 24,
+        "collision": false,
+        "id": "A2",
+        "late": false,
+        "outside": 0,
+        "port": 0,
+        "queue": 0,
+        "service": 2,
+        "times": [
+          24,
+          24,
+          26
+        ],
+        "total": 2
+      },
+      {
+        "action": 0,
+        "arrived": 27,
+        "collision": false,
+        "id": "B2",
+        "late": false,
+        "outside": 0,
+        "port": 0,
+        "queue": 0,
+        "service": 2,
+        "times": [
+          27,
+          27,
+          29
+        ],
+        "total": 2
+      }
+    ],
+    "trace": "226422"
+  },
+  {
+    "arrival_B": 27,
+    "decision_A": 1,
+    "times": [
+      {
+        "action": 0,
+        "arrived": 0,
+        "collision": false,
+        "id": "A0",
+        "late": false,
+        "outside": 0,
+        "port": 0,
+        "queue": 0,
+        "service": 2,
+        "times": [
+          0,
+          0,
+          2
+        ],
+        "total": 2
+      },
+      {
+        "action": 0,
+        "arrived": 3,
+        "collision": false,
+        "id": "B0",
+        "late": false,
+        "outside": 0,
+        "port": 0,
+        "queue": 0,
+        "service": 2,
+        "times": [
+          3,
+          3,
+          5
+        ],
+        "total": 2
+      },
+      {
+        "action": 0,
+        "arrived": 12,
+        "collision": true,
+        "id": "A1",
+        "late": true,
+        "outside": 0,
+        "port": 0,
+        "queue": 4,
+        "service": 2,
+        "times": [
+          12,
+          16,
+          18
+        ],
+        "total": 6
+      },
+      {
+        "action": 0,
+        "arrived": 12,
+        "collision": true,
+        "id": "B1",
+        "late": false,
+        "outside": 0,
+        "port": 0,
+        "queue": 2,
+        "service": 2,
+        "times": [
+          12,
+          14,
+          16
+        ],
+        "total": 4
+      },
+      {
+        "action": 1,
+        "arrived": 24,
+        "collision": false,
+        "id": "A2",
+        "late": false,
+        "outside": 1,
+        "port": 1,
+        "queue": 0,
+        "service": 2,
+        "times": [
+          25,
+          25,
+          27
+        ],
+        "total": 3
+      },
+      {
+        "action": 0,
+        "arrived": 27,
+        "collision": false,
+        "id": "B2",
+        "late": false,
+        "outside": 0,
+        "port": 0,
+        "queue": 0,
+        "service": 2,
+        "times": [
+          27,
+          27,
+          29
+        ],
+        "total": 2
+      }
+    ],
+    "trace": "2264D2"
+  }
+]

@@ -1,0 +1,7 @@
+machine,runs,no_turn,first_A,first_B,first_both,last_pair,split,no_change,moved_then_same,gain_now,gain_later,never_faster,joint_later,joint_not_clean,joint_only_local,joint_only_hold,joint_vs_stale,stale_vs_joint,shift_wins,earlier_shift,patches,patch_changed,patch_outcome,patch_lost,patch_gained
+latch,512,64,224,224,0,0,448,64,0,256,160,96,160,160,416,0,128,0,2368,1056,448,448,448,128,0
+instant,512,64,224,224,0,0,448,96,32,256,160,96,160,0,416,0,128,0,2368,1056,448,448,416,128,0
+hot,512,64,96,96,256,0,0,64,0,0,0,512,0,0,0,0,0,0,0,0,704,704,704,0,672
+free,512,512,0,0,0,0,0,512,0,0,0,512,0,0,0,0,0,0,0,0,0,0,0,0,0
+reset,512,64,224,224,0,0,448,64,0,256,0,256,0,64,192,0,128,128,1600,1184,448,448,448,64,64
+serial,512,512,0,0,0,0,0,512,0,0,0,512,0,0,0,0,0,0,0,0,0,0,0,0,0
