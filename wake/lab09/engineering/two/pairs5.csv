@@ -1,0 +1,9 @@
+loss,live,cases,new_vs_cuts,fewer_vs_cuts,worse_vs_cuts,new_vs_singles,fewer_vs_singles,worse_vs_singles,unresolved_live,unresolved_no_copy
+intact,all,18000,0,0,0,0,0,0,0,0
+intact,one_down,72000,0,0,0,0,0,0,0,7200
+one_job,all,72000,0,42000,0,0,5640,0,0,0
+one_job,one_down,288000,120528,0,0,15168,3840,0,30672,28800
+one_source,all,72000,0,0,0,0,0,0,0,0
+one_source,one_down,288000,0,0,0,0,0,0,12960,28800
+scattered,all,432000,0,137808,0,0,8448,0,0,0
+scattered,one_down,1728000,321264,199584,0,16800,8448,0,106128,172800

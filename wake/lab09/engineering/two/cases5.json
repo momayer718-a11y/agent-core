@@ -1,0 +1,297 @@
+{
+  "different_feasibility": {
+    "request": [
+      3,
+      2
+    ],
+    "live": 13,
+    "must": 0,
+    "may": 14,
+    "first": {
+      "missing": 61440,
+      "visible": 300,
+      "token": 232,
+      "joint": 12,
+      "minimal": [
+        4,
+        8
+      ]
+    },
+    "second": {
+      "missing": 61440,
+      "visible": 330,
+      "token": 242,
+      "joint": 0,
+      "minimal": [
+        2,
+        8
+      ]
+    }
+  },
+  "different_cost": {
+    "request": [
+      3,
+      2
+    ],
+    "live": 15,
+    "must": 0,
+    "may": 14,
+    "first": {
+      "missing": 61440,
+      "visible": 300,
+      "token": 232,
+      "joint": 12,
+      "minimal": [
+        4,
+        8
+      ]
+    },
+    "second": {
+      "missing": 61440,
+      "visible": 362,
+      "token": 259,
+      "joint": 14,
+      "minimal": [
+        2,
+        4,
+        8
+      ]
+    }
+  },
+  "joint_after_shift_wrong": {
+    "n": 5,
+    "missing": 0,
+    "visible": 12890,
+    "request": [
+      4,
+      0
+    ],
+    "live": 15,
+    "decisions": {
+      "current": 15,
+      "zero": 8,
+      "cuts": 8,
+      "singles": 8,
+      "joint": 8,
+      "oracle": 8
+    },
+    "wiring_by_source": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "path": 8,
+    "shifted_path": 1
+  },
+  "zero_wrong": {
+    "n": 5,
+    "missing": 15,
+    "visible": 12880,
+    "request": [
+      4,
+      0
+    ],
+    "live": 15,
+    "decisions": {
+      "current": 15,
+      "zero": 2,
+      "cuts": 15,
+      "singles": 8,
+      "joint": 8,
+      "oracle": 8
+    },
+    "wiring_by_source": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "path": 8,
+    "shifted_path": 1
+  },
+  "unknown_despite_live_copy": {
+    "n": 5,
+    "missing": 15,
+    "visible": 12880,
+    "request": [
+      1,
+      4
+    ],
+    "live": 7,
+    "decisions": {
+      "current": 0,
+      "zero": 1,
+      "cuts": 0,
+      "singles": 0,
+      "joint": 0,
+      "oracle": 1
+    },
+    "wiring_by_source": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "path": 9,
+    "shifted_path": 3
+  },
+  "joint_only": {
+    "n": 5,
+    "missing": 15,
+    "visible": 13008,
+    "request": [
+      1,
+      4
+    ],
+    "live": 14,
+    "decisions": {
+      "current": 0,
+      "zero": 2,
+      "cuts": 0,
+      "singles": 0,
+      "joint": 12,
+      "oracle": 4
+    },
+    "wiring_by_source": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "path": 5,
+    "shifted_path": 10
+  },
+  "disjoint": {
+    "missing": 15,
+    "visible": 13008,
+    "request": [
+      4,
+      0
+    ],
+    "wiring_a": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "path_a": 4,
+    "wiring_b": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "path_b": 8
+  },
+  "joint_cheaper": {
+    "n": 5,
+    "missing": 61440,
+    "visible": 602,
+    "request": [
+      3,
+      2
+    ],
+    "live": 15,
+    "decisions": {
+      "current": 15,
+      "zero": 1,
+      "cuts": 15,
+      "singles": 15,
+      "joint": 5,
+      "oracle": 2
+    },
+    "wiring_by_source": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "path": 6,
+    "shifted_path": 12
+  }
+}

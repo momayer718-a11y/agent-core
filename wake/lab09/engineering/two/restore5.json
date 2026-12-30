@@ -1,0 +1,78 @@
+{
+  "first": {
+    "missing": 15,
+    "visible": 4672,
+    "request": [
+      4,
+      0
+    ],
+    "failed": 3,
+    "offline": [
+      4682
+    ],
+    "online": [
+      4680,
+      4681,
+      4685
+    ],
+    "local": 2,
+    "unrestricted": 2
+  },
+  "improvement": {
+    "missing": 4369,
+    "visible": 8300,
+    "request": [
+      3,
+      2
+    ],
+    "failed": 2,
+    "offline": [
+      8556,
+      12668
+    ],
+    "online": [
+      8573,
+      12653
+    ],
+    "local": 4112,
+    "unrestricted": 1
+  },
+  "outside_one": {
+    "missing": 4369,
+    "visible": 8300,
+    "request": [
+      3,
+      2
+    ],
+    "failed": 2,
+    "offline": [
+      8556,
+      12668
+    ],
+    "online": [
+      8573,
+      12653
+    ],
+    "local": 4112,
+    "unrestricted": 1
+  },
+  "hardest": {
+    "missing": 15,
+    "visible": 4928,
+    "request": [
+      1,
+      4
+    ],
+    "failed": 3,
+    "offline": [
+      4937
+    ],
+    "online": [
+      4936,
+      4939,
+      4941
+    ],
+    "local": 7,
+    "unrestricted": 7
+  }
+}
