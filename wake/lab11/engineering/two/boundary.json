@@ -1,0 +1,398 @@
+[
+  {
+    "batched_departures": false,
+    "best": 24,
+    "binary": {
+      "scores": [
+        24,
+        0,
+        0
+      ],
+      "symbols": 2
+    },
+    "binary_histogram": {
+      "0": 64,
+      "12": 1280,
+      "16": 960,
+      "20": 384,
+      "24": 64,
+      "4": 384,
+      "8": 960
+    },
+    "entire_view": 24,
+    "no_message": 0,
+    "opportunities": 24,
+    "optimal_count": 64,
+    "position": 1,
+    "ternary": {
+      "scores": [
+        24,
+        0,
+        0
+      ],
+      "symbols": 2
+    },
+    "training": "A"
+  },
+  {
+    "batched_departures": false,
+    "best": 24,
+    "binary": {
+      "scores": [
+        24,
+        0,
+        0
+      ],
+      "symbols": 2
+    },
+    "binary_histogram": {
+      "0": 64,
+      "12": 1280,
+      "16": 960,
+      "20": 384,
+      "24": 64,
+      "4": 384,
+      "8": 960
+    },
+    "entire_view": 24,
+    "no_message": 0,
+    "opportunities": 24,
+    "optimal_count": 64,
+    "position": 1,
+    "ternary": {
+      "scores": [
+        24,
+        0,
+        0
+      ],
+      "symbols": 2
+    },
+    "training": "B"
+  },
+  {
+    "batched_departures": true,
+    "best": 24,
+    "binary": {
+      "scores": [
+        24,
+        0,
+        0
+      ],
+      "symbols": 2
+    },
+    "binary_histogram": {
+      "0": 64,
+      "12": 1280,
+      "16": 960,
+      "20": 384,
+      "24": 64,
+      "4": 384,
+      "8": 960
+    },
+    "entire_view": 24,
+    "no_message": 0,
+    "opportunities": 24,
+    "optimal_count": 64,
+    "position": 1,
+    "ternary": {
+      "scores": [
+        24,
+        0,
+        0
+      ],
+      "symbols": 2
+    },
+    "training": "A"
+  },
+  {
+    "batched_departures": true,
+    "best": 24,
+    "binary": {
+      "scores": [
+        24,
+        0,
+        0
+      ],
+      "symbols": 2
+    },
+    "binary_histogram": {
+      "0": 64,
+      "12": 1280,
+      "16": 960,
+      "20": 384,
+      "24": 64,
+      "4": 384,
+      "8": 960
+    },
+    "entire_view": 24,
+    "no_message": 0,
+    "opportunities": 24,
+    "optimal_count": 64,
+    "position": 1,
+    "ternary": {
+      "scores": [
+        24,
+        0,
+        0
+      ],
+      "symbols": 2
+    },
+    "training": "B"
+  },
+  {
+    "batched_departures": false,
+    "best": 16,
+    "binary": {
+      "scores": [
+        16,
+        0,
+        8
+      ],
+      "symbols": 2
+    },
+    "binary_histogram": {
+      "0": 16,
+      "12": 1728,
+      "16": 1296,
+      "4": 192,
+      "8": 864
+    },
+    "entire_view": 24,
+    "no_message": 0,
+    "opportunities": 24,
+    "optimal_count": 1296,
+    "position": 2,
+    "ternary": {
+      "scores": [
+        24,
+        0,
+        0
+      ],
+      "symbols": 3
+    },
+    "training": "A"
+  },
+  {
+    "batched_departures": false,
+    "best": 16,
+    "binary": {
+      "scores": [
+        16,
+        0,
+        8
+      ],
+      "symbols": 2
+    },
+    "binary_histogram": {
+      "0": 16,
+      "12": 1728,
+      "16": 1296,
+      "4": 192,
+      "8": 864
+    },
+    "entire_view": 24,
+    "no_message": 0,
+    "opportunities": 24,
+    "optimal_count": 1296,
+    "position": 2,
+    "ternary": {
+      "scores": [
+        24,
+        0,
+        0
+      ],
+      "symbols": 3
+    },
+    "training": "B"
+  },
+  {
+    "batched_departures": true,
+    "best": 16,
+    "binary": {
+      "scores": [
+        16,
+        0,
+        8
+      ],
+      "symbols": 2
+    },
+    "binary_histogram": {
+      "0": 22,
+      "10": 360,
+      "12": 136,
+      "14": 120,
+      "16": 6,
+      "2": 600,
+      "4": 1128,
+      "6": 968,
+      "8": 756
+    },
+    "entire_view": 24,
+    "no_message": 0,
+    "opportunities": 24,
+    "optimal_count": 6,
+    "position": 2,
+    "ternary": {
+      "scores": [
+        24,
+        0,
+        0
+      ],
+      "symbols": 3
+    },
+    "training": "A"
+  },
+  {
+    "batched_departures": true,
+    "best": 16,
+    "binary": {
+      "scores": [
+        16,
+        0,
+        8
+      ],
+      "symbols": 2
+    },
+    "binary_histogram": {
+      "0": 22,
+      "10": 360,
+      "12": 136,
+      "14": 120,
+      "16": 6,
+      "2": 600,
+      "4": 1128,
+      "6": 968,
+      "8": 756
+    },
+    "entire_view": 24,
+    "no_message": 0,
+    "opportunities": 24,
+    "optimal_count": 6,
+    "position": 2,
+    "ternary": {
+      "scores": [
+        24,
+        0,
+        0
+      ],
+      "symbols": 3
+    },
+    "training": "B"
+  },
+  {
+    "batched_departures": false,
+    "best": 0,
+    "binary": {
+      "scores": [
+        0,
+        0,
+        24
+      ],
+      "symbols": 1
+    },
+    "binary_histogram": {
+      "0": 4096
+    },
+    "entire_view": 0,
+    "no_message": 0,
+    "opportunities": 24,
+    "optimal_count": 4096,
+    "position": 3,
+    "ternary": {
+      "scores": [
+        0,
+        0,
+        24
+      ],
+      "symbols": 1
+    },
+    "training": "A"
+  },
+  {
+    "batched_departures": false,
+    "best": 0,
+    "binary": {
+      "scores": [
+        0,
+        0,
+        24
+      ],
+      "symbols": 1
+    },
+    "binary_histogram": {
+      "0": 4096
+    },
+    "entire_view": 0,
+    "no_message": 0,
+    "opportunities": 24,
+    "optimal_count": 4096,
+    "position": 3,
+    "ternary": {
+      "scores": [
+        0,
+        0,
+        24
+      ],
+      "symbols": 1
+    },
+    "training": "B"
+  },
+  {
+    "batched_departures": true,
+    "best": 0,
+    "binary": {
+      "scores": [
+        0,
+        0,
+        24
+      ],
+      "symbols": 1
+    },
+    "binary_histogram": {
+      "0": 4096
+    },
+    "entire_view": 0,
+    "no_message": 0,
+    "opportunities": 24,
+    "optimal_count": 4096,
+    "position": 3,
+    "ternary": {
+      "scores": [
+        0,
+        0,
+        24
+      ],
+      "symbols": 1
+    },
+    "training": "A"
+  },
+  {
+    "batched_departures": true,
+    "best": 0,
+    "binary": {
+      "scores": [
+        0,
+        0,
+        24
+      ],
+      "symbols": 1
+    },
+    "binary_histogram": {
+      "0": 4096
+    },
+    "entire_view": 0,
+    "no_message": 0,
+    "opportunities": 24,
+    "optimal_count": 4096,
+    "position": 3,
+    "ternary": {
+      "scores": [
+        0,
+        0,
+        24
+      ],
+      "symbols": 1
+    },
+    "training": "B"
+  }
+]
