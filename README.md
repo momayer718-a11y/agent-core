@@ -6,6 +6,10 @@ Agent Core 从一份单机执行账本出发，研究怎样用一套协议或命
 
 [运行账本](LEDGER.md) · [研究全景与复算](RESEARCH.md) · [已实现、未实现与路线图](ROADMAP.md) · [逐次研究笔记](fieldnotes/README.md)
 
+## 两个人用不同的 Agent，能接着做一件工作吗？
+
+**[试用 Agent Room](agentroom/README.md)**　从主线源码运行 `python3 -B -m agentroom demo`。也可以打成单文件，给 Codex CLI、Claude Code 或支持标准输入输出 MCP 的客户端按次加载。两端共享明确提交的文本、回执和反馈，保留各自的工具和配置。适用于互相信任的小范围试用。[真实客户端与预设操作的边界](agentroom/TRIAL.md)
+
 ## 旧习惯留着，这件能破例吗？
 
 **[本机 0.7.1 · 查先例和相反的证据](PRECEDENT.md)**　运行 `python3 -B -m corework precedent-demo`。第 70 拍做决定时，两种判断都有依据。补到一张旧对照后，留下的先例看起来一致，这一次却仍有下游工作变慢。复核清单能分别查明过去、当时的证据和实际代价，回看拿掉某件后结论是否还站得住。在 `precedent` 或 `audit-precedent` 中加上 `--focus I --local-scope` 可另列本件的正反条件。
