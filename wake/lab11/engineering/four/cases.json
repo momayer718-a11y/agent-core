@@ -1,0 +1,214 @@
+[
+  {
+    "title": "尚未观察到取用",
+    "rows": [
+      {
+        "id": "batch",
+        "state": "empty",
+        "sources": [],
+        "reason": "本时点暂无取用。"
+      },
+      {
+        "id": "batch.2",
+        "state": "incomplete",
+        "sources": [
+          "west"
+        ],
+        "reason": "独立批次仍需补查。"
+      },
+      {
+        "id": "Batch",
+        "state": "empty",
+        "sources": [],
+        "reason": "原文含 \"[batch] 矛盾\"，仅供说明。"
+      }
+    ]
+  },
+  {
+    "title": "出现取用，返还仍未到",
+    "rows": [
+      {
+        "id": "batch",
+        "state": "incomplete",
+        "sources": [],
+        "reason": "允许的返还时段尚未结束。"
+      },
+      {
+        "id": "batch.2",
+        "state": "incomplete",
+        "sources": [
+          "west"
+        ],
+        "reason": "独立批次仍需补查。"
+      },
+      {
+        "id": "Batch",
+        "state": "empty",
+        "sources": [],
+        "reason": "原文含 \"[batch] 矛盾\"，仅供说明。"
+      }
+    ]
+  },
+  {
+    "title": "目前仅有一处返还",
+    "rows": [
+      {
+        "id": "batch",
+        "state": "incomplete",
+        "sources": [
+          "east"
+        ],
+        "reason": "西线记录尚未收齐。"
+      },
+      {
+        "id": "batch.2",
+        "state": "incomplete",
+        "sources": [
+          "west"
+        ],
+        "reason": "独立批次仍需补查。"
+      },
+      {
+        "id": "Batch",
+        "state": "empty",
+        "sources": [],
+        "reason": "原文含 \"[batch] 矛盾\"，仅供说明。"
+      }
+    ]
+  },
+  {
+    "title": "迟到的另一处也符合",
+    "rows": [
+      {
+        "id": "batch",
+        "state": "incomplete",
+        "sources": [
+          "west",
+          "east"
+        ],
+        "reason": "两处都有记录，仍未确认完整。"
+      },
+      {
+        "id": "batch.2",
+        "state": "incomplete",
+        "sources": [
+          "west"
+        ],
+        "reason": "独立批次仍需补查。"
+      },
+      {
+        "id": "Batch",
+        "state": "empty",
+        "sources": [],
+        "reason": "原文含 \"[batch] 矛盾\"，仅供说明。"
+      }
+    ]
+  },
+  {
+    "title": "记录已完整",
+    "rows": [
+      {
+        "id": "batch",
+        "state": "multiple",
+        "sources": [
+          "west",
+          "east"
+        ],
+        "reason": "两种分配均能解释当前取用。"
+      },
+      {
+        "id": "batch.2",
+        "state": "incomplete",
+        "sources": [
+          "west"
+        ],
+        "reason": "独立批次仍需补查。"
+      },
+      {
+        "id": "Batch",
+        "state": "empty",
+        "sources": [],
+        "reason": "原文含 \"[batch] 矛盾\"，仅供说明。"
+      }
+    ]
+  },
+  {
+    "title": "同一通道的后续取用排除西线",
+    "rows": [
+      {
+        "id": "batch",
+        "state": "unique",
+        "sources": [
+          "east"
+        ],
+        "reason": "仅东线能覆盖整批。"
+      },
+      {
+        "id": "batch.2",
+        "state": "incomplete",
+        "sources": [
+          "west"
+        ],
+        "reason": "独立批次仍需补查。"
+      },
+      {
+        "id": "Batch",
+        "state": "empty",
+        "sources": [],
+        "reason": "原文含 \"[batch] 矛盾\"，仅供说明。"
+      }
+    ]
+  },
+  {
+    "title": "新增取用使剩余解释失效",
+    "rows": [
+      {
+        "id": "batch",
+        "state": "conflict",
+        "sources": [],
+        "reason": "同一返还不能重复占用。"
+      },
+      {
+        "id": "batch.2",
+        "state": "incomplete",
+        "sources": [
+          "west"
+        ],
+        "reason": "独立批次仍需补查。"
+      },
+      {
+        "id": "Batch",
+        "state": "empty",
+        "sources": [],
+        "reason": "原文含 \"[batch] 矛盾\"，仅供说明。"
+      }
+    ]
+  },
+  {
+    "title": "仅重放旧快照",
+    "rows": [
+      {
+        "id": "batch",
+        "state": "unique",
+        "sources": [
+          "east"
+        ],
+        "reason": "仅东线能覆盖整批。"
+      },
+      {
+        "id": "batch.2",
+        "state": "incomplete",
+        "sources": [
+          "west"
+        ],
+        "reason": "独立批次仍需补查。"
+      },
+      {
+        "id": "Batch",
+        "state": "empty",
+        "sources": [],
+        "reason": "原文含 \"[batch] 矛盾\"，仅供说明。"
+      }
+    ]
+  }
+]
