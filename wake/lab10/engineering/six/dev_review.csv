@@ -1,0 +1,5 @@
+rule,away_body,away_cool,away_hide,away_message,away_other,back,exact,free,habit,hidden_wrong,missed,n,need,no_lead,passive,pulse_cost_0_a,pulse_cost_0_b,pulse_cost_1_a,pulse_cost_1_b,read_diff,retired,split,stay_body,stay_cool,stay_hide,stay_message,stay_other,success,visible,wrong
+base,192,0,192,192,0,192,384,1152,1152,192,768,1152,1152,384,1152,384,192,0,0,208,384,384,192,192,0,192,0,192,400,192
+guard,128,0,128,128,0,0,384,1152,1152,0,1024,1152,1152,384,1152,256,128,0,0,208,128,128,128,128,0,128,0,128,208,0
+constant,,,,,,0,384,1152,1152,0,1152,1152,1152,384,1152,,,,,208,0,0,,,,,,0,208,0
+proxy,,,,,,160,384,1152,1152,160,896,1152,1152,384,1152,,,,,208,256,256,,,,,,96,368,160
