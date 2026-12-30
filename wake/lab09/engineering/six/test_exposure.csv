@@ -1,0 +1,13 @@
+method,group,runs,no_early,exposed,no_difference,last_only,usable,before_stop,after_stop,active_only,active_late,stopped_shared,stopped_split,identical_at_stop,earlier_joint_loss,survived
+one,all,2312,68,2158,154,0,2158,1980,178,264,0,546,2244,264,282,1698
+one,covered,86,0,0,86,0,0,0,0,86,0,86,86,86,0,0
+one,no_advance,68,68,0,68,0,0,0,0,0,0,0,0,0,0,0
+one,nonmultiple,1488,0,1488,0,0,1488,1310,178,178,0,460,1488,178,282,1028
+one,offset,604,0,604,0,0,604,604,0,0,0,0,604,0,0,604
+one,solo,66,0,66,0,0,66,66,0,0,0,0,66,0,0,66
+two,all,2312,68,2158,154,0,2158,2158,0,86,2,86,2244,86,0,2158
+two,covered,86,0,0,86,0,0,0,0,86,2,86,86,86,0,0
+two,no_advance,68,68,0,68,0,0,0,0,0,0,0,0,0,0,0
+two,nonmultiple,1488,0,1488,0,0,1488,1488,0,0,0,0,1488,0,0,1488
+two,offset,604,0,604,0,0,604,604,0,0,0,0,604,0,0,604
+two,solo,66,0,66,0,0,66,66,0,0,0,0,66,0,0,66
