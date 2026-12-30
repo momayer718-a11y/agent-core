@@ -8,6 +8,8 @@ Agent Core 从一份单机执行账本出发，研究怎样用一套协议或命
 
 ## 从一份工作清单接手
 
+[工程与研究第二阶段结果](engineering/two/RESULTS.md) · [复算与分支清单](engineering/two/README.md) · [一次独立接手](engineering/two/HANDOFF.md)
+
 **[Agent Core 0.2 使用说明](WORKSPACE.md)**　登记计划后，执行者提交本地产物，接收方核对自己实际收到的文件。换人时查看哪些工作可沿用、哪些变化需要重查、哪些动作效果未知。每个人仍可使用各自的工具。
 
 在仓库根目录使用 Python 3.11+，运行一次完整的本机演示。
