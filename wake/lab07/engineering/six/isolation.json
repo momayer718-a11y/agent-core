@@ -1,0 +1,22 @@
+{
+  "development": {
+    "calendar": 4800,
+    "cautious": 4800,
+    "keep": 1920,
+    "relaxed": 4800,
+    "speed": 4800
+  },
+  "distinct_inputs_by_rule": {
+    "calendar": 4165,
+    "cautious": 2965,
+    "keep": 2288,
+    "relaxed": 3209,
+    "speed": 167
+  },
+  "held": {
+    "calendar": 414720,
+    "cautious": 414720,
+    "keep": 165888,
+    "relaxed": 414720
+  }
+}

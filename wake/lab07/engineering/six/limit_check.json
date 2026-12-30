@@ -1,0 +1,87 @@
+{
+  "post_advance_decisions_while_keeping": {
+    "only_safe": 1296,
+    "with_harmful_explanation": 13104
+  },
+  "reproduced": {
+    "classes": {
+      "additional_safe_but_ambiguous_peer": 180,
+      "all_safe_groups": 52,
+      "cautious_different_time": 0,
+      "cautious_missed_safe": 0,
+      "cautious_outside_certificate": 0,
+      "eligible": 2880,
+      "first_certificate_delay_1": 144,
+      "first_certificate_delay_2": 72,
+      "max_safe_releases": 216,
+      "mixed_cases": 2568,
+      "mixed_groups": 176,
+      "no_early": 864,
+      "no_next": 1440,
+      "personal_max_no_own_harm": 432,
+      "personal_would_transfer": 36,
+      "protect": 720,
+      "relaxed_outside_certificate": 288,
+      "relaxed_outside_with_harm": 64,
+      "safe": 1920,
+      "terminal_groups": 260,
+      "total": 5184,
+      "transfer": 240,
+      "unavoidable_binary_errors": 864
+    },
+    "primary": {
+      "actual_free_hits": 32,
+      "actual_gain_holder": 936,
+      "actual_gain_peer": 208,
+      "actual_loss_holder": 728,
+      "actual_loss_peer": 1664,
+      "equal_all_views": 32,
+      "free_splits": 32,
+      "identical_physical_stream": 32,
+      "last_loss_holder": 112,
+      "last_loss_peer": 256,
+      "matched": 32,
+      "pairs": 1296,
+      "safe_across_plants": 0,
+      "safe_without_light": 32,
+      "simultaneous_wrong_release": 32
+    },
+    "transfer": {
+      "action_checks": 2400,
+      "action_strings": 61680,
+      "pairs": 240,
+      "strings_harming_one_peer": 61440,
+      "suffix_positions": 1200
+    }
+  },
+  "safe_classes_without_natural_loss": {
+    "matched_protection_costly": 120,
+    "sites": 120,
+    "whole_groups": 20
+  },
+  "stopped_by_actual_natural_cost": {
+    "calendar": {
+      "free_hurt": 576,
+      "free_safe": 1776,
+      "paid_hurt": 384,
+      "paid_safe": 144
+    },
+    "cautious": {
+      "free_safe": 120,
+      "paid_safe": 96
+    },
+    "cautious_by_site": {
+      "free_light_-3": 40,
+      "free_light_1": 40,
+      "free_light_w+1": 40,
+      "paid_heat_1": 32,
+      "paid_light_1": 32,
+      "paid_plain_1": 32
+    },
+    "relaxed": {
+      "free_hurt": 64,
+      "free_safe": 344,
+      "paid_safe": 96
+    }
+  }
+}
