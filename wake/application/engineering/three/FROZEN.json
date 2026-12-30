@@ -1,0 +1,339 @@
+{
+  "old_rows": [
+    [
+      "A",
+      "ready"
+    ],
+    [
+      "B",
+      "ready"
+    ],
+    [
+      "C",
+      "ready"
+    ],
+    [
+      "D",
+      "ready"
+    ],
+    [
+      "A",
+      "ready"
+    ],
+    [
+      "B",
+      "ready"
+    ],
+    [
+      "C",
+      "ready"
+    ],
+    [
+      "D",
+      "ready"
+    ],
+    [
+      "A",
+      "ready"
+    ],
+    [
+      "B",
+      "ready"
+    ],
+    [
+      "C",
+      "ready"
+    ],
+    [
+      "D",
+      "ready"
+    ],
+    [
+      "A",
+      "ready"
+    ],
+    [
+      "B",
+      "ready"
+    ],
+    [
+      "C",
+      "ready"
+    ],
+    [
+      "D",
+      "ready"
+    ],
+    [
+      "A",
+      "ready"
+    ],
+    [
+      "B",
+      "ready"
+    ],
+    [
+      "C",
+      "ready"
+    ],
+    [
+      "D",
+      "ready"
+    ],
+    [
+      "A",
+      "ready"
+    ],
+    [
+      "B",
+      "ready"
+    ],
+    [
+      "C",
+      "ready"
+    ],
+    [
+      "D",
+      "ready"
+    ]
+  ],
+  "policy": {
+    "old": {
+      "A": "ready",
+      "B": "ready",
+      "C": "ready",
+      "D": "ready"
+    },
+    "scopes": {
+      "{\"exited\":[\"A\"],\"starts\":[\"A\",\"B\"]}": {
+        "both": [
+          "A",
+          "B"
+        ],
+        "fixed1": [
+          "A"
+        ],
+        "fixed2": [
+          "A",
+          "B"
+        ],
+        "gone": [
+          "A"
+        ],
+        "live": [
+          "B"
+        ]
+      },
+      "{\"exited\":[\"A\"],\"starts\":[\"A\",\"C\"]}": {
+        "both": [
+          "A",
+          "C"
+        ],
+        "fixed1": [
+          "A"
+        ],
+        "fixed2": [
+          "A",
+          "B"
+        ],
+        "gone": [
+          "A"
+        ],
+        "live": [
+          "C"
+        ]
+      },
+      "{\"exited\":[\"A\"],\"starts\":[\"A\",\"D\"]}": {
+        "both": [
+          "A",
+          "D"
+        ],
+        "fixed1": [
+          "A"
+        ],
+        "fixed2": [
+          "A",
+          "B"
+        ],
+        "gone": [
+          "A"
+        ],
+        "live": [
+          "D"
+        ]
+      },
+      "{\"exited\":[\"B\"],\"starts\":[\"A\",\"B\"]}": {
+        "both": [
+          "A",
+          "B"
+        ],
+        "fixed1": [
+          "A"
+        ],
+        "fixed2": [
+          "A",
+          "B"
+        ],
+        "gone": [
+          "B"
+        ],
+        "live": [
+          "A"
+        ]
+      },
+      "{\"exited\":[\"B\"],\"starts\":[\"B\",\"C\"]}": {
+        "both": [
+          "B",
+          "C"
+        ],
+        "fixed1": [
+          "A"
+        ],
+        "fixed2": [
+          "A",
+          "B"
+        ],
+        "gone": [
+          "B"
+        ],
+        "live": [
+          "C"
+        ]
+      },
+      "{\"exited\":[\"B\"],\"starts\":[\"B\",\"D\"]}": {
+        "both": [
+          "B",
+          "D"
+        ],
+        "fixed1": [
+          "A"
+        ],
+        "fixed2": [
+          "A",
+          "B"
+        ],
+        "gone": [
+          "B"
+        ],
+        "live": [
+          "D"
+        ]
+      },
+      "{\"exited\":[\"C\"],\"starts\":[\"A\",\"C\"]}": {
+        "both": [
+          "A",
+          "C"
+        ],
+        "fixed1": [
+          "A"
+        ],
+        "fixed2": [
+          "A",
+          "B"
+        ],
+        "gone": [
+          "C"
+        ],
+        "live": [
+          "A"
+        ]
+      },
+      "{\"exited\":[\"C\"],\"starts\":[\"B\",\"C\"]}": {
+        "both": [
+          "B",
+          "C"
+        ],
+        "fixed1": [
+          "A"
+        ],
+        "fixed2": [
+          "A",
+          "B"
+        ],
+        "gone": [
+          "C"
+        ],
+        "live": [
+          "B"
+        ]
+      },
+      "{\"exited\":[\"C\"],\"starts\":[\"C\",\"D\"]}": {
+        "both": [
+          "C",
+          "D"
+        ],
+        "fixed1": [
+          "A"
+        ],
+        "fixed2": [
+          "A",
+          "B"
+        ],
+        "gone": [
+          "C"
+        ],
+        "live": [
+          "D"
+        ]
+      },
+      "{\"exited\":[\"D\"],\"starts\":[\"A\",\"D\"]}": {
+        "both": [
+          "A",
+          "D"
+        ],
+        "fixed1": [
+          "A"
+        ],
+        "fixed2": [
+          "A",
+          "B"
+        ],
+        "gone": [
+          "D"
+        ],
+        "live": [
+          "A"
+        ]
+      },
+      "{\"exited\":[\"D\"],\"starts\":[\"B\",\"D\"]}": {
+        "both": [
+          "B",
+          "D"
+        ],
+        "fixed1": [
+          "A"
+        ],
+        "fixed2": [
+          "A",
+          "B"
+        ],
+        "gone": [
+          "D"
+        ],
+        "live": [
+          "B"
+        ]
+      },
+      "{\"exited\":[\"D\"],\"starts\":[\"C\",\"D\"]}": {
+        "both": [
+          "C",
+          "D"
+        ],
+        "fixed1": [
+          "A"
+        ],
+        "fixed2": [
+          "A",
+          "B"
+        ],
+        "gone": [
+          "D"
+        ],
+        "live": [
+          "C"
+        ]
+      }
+    },
+    "version": "d8209fc1c66c0d39a49ca189f7f9bb0e96ff0a76c90afd140e9dcea6f9783f00"
+  }
+}
