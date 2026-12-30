@@ -1,0 +1,28 @@
+{
+  "cases": 1080,
+  "draft_states": {
+    "missing": {
+      "blocked": 364,
+      "conflict": 360,
+      "stale": 7,
+      "submitted": 12,
+      "unknown": 336,
+      "verified": 1
+    },
+    "returned": {
+      "blocked": 392,
+      "conflict": 360,
+      "stale": 56,
+      "submitted": 264,
+      "verified": 8
+    },
+    "reviewed": {
+      "blocked": 480,
+      "conflict": 360,
+      "stale": 210,
+      "verified": 30
+    }
+  },
+  "mismatches": [],
+  "views": 3240
+}
