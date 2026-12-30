@@ -1,0 +1,84 @@
+{
+  "3": {
+    "bins": {
+      "inner": [
+        1,
+        2
+      ],
+      "outer": [
+        3,
+        4
+      ],
+      "shifts": 3,
+      "table": [
+        "parcel0",
+        "parcel1",
+        "parcel2"
+      ],
+      "weights": [
+        1
+      ]
+    },
+    "queue": {
+      "inner": [
+        1,
+        2
+      ],
+      "outer": [
+        3,
+        4
+      ],
+      "shifts": 3,
+      "table": [
+        "parcel0",
+        "parcel1",
+        "parcel2"
+      ],
+      "weights": [
+        1
+      ]
+    }
+  },
+  "4": {
+    "bins": {
+      "inner": [
+        1,
+        2
+      ],
+      "outer": [
+        3,
+        4
+      ],
+      "shifts": 6,
+      "table": [
+        "parcel0",
+        "parcel1",
+        "parcel2",
+        "parcel3"
+      ],
+      "weights": [
+        2
+      ]
+    },
+    "queue": {
+      "inner": [
+        1,
+        2
+      ],
+      "outer": [
+        3,
+        4
+      ],
+      "shifts": 6,
+      "table": [
+        "parcel0",
+        "parcel1",
+        "parcel2",
+        "parcel3"
+      ],
+      "weights": [
+        2
+      ]
+    }
+  }
+}
