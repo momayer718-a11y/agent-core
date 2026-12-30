@@ -6,6 +6,16 @@ Agent Core 从一份单机执行账本出发，研究怎样用一套协议或命
 
 [运行账本](LEDGER.md) · [研究全景与复算](RESEARCH.md) · [已实现、未实现与路线图](ROADMAP.md) · [逐次研究笔记](fieldnotes/README.md)
 
+## 哪条线可能支撑了外面的工作？
+
+**[Agent Core 0.4 · 取用和返还](TRACE.md)**　两次取用都赶上同一次返还，能不能算交了两件？程序把每份返还只算一次，列出整批固定来源以及逐件可换来源时的不同解释。晚到的收据可以继续补，旧判断留给接手者复查。候选不能证明实际影响，也不授予操作权限。
+
+```sh
+python3 -B -m corework trace-demo
+```
+
+[两条目标](engineering/four/PLAN.md) · [怎样在首错前检验实际交货方](engineering/four/STUDY.md)
+
 ## 旧经验还可靠吗？
 
 **[Agent Core 0.3 · 在下一项请求出现前看风险](WARNING.md)**　过去总一起移动的两根指针，这次各自都在正常范围里，却不再一致。程序可以先标出哪些建议应当暂缓，保留其他选择。等结果到齐，再检查当时有没有看漏或停错。建议记录独立存放，不授予执行权限。
@@ -22,7 +32,7 @@ python3 -B -m corework warning-demo
 
 [工程与研究第二阶段结果](engineering/two/RESULTS.md) · [复算与分支清单](engineering/two/README.md) · [一次独立接手](engineering/two/HANDOFF.md)
 
-**[Agent Core 0.3 使用说明](WORKSPACE.md)**　登记计划后，执行者提交本地产物，接收方核对自己实际收到的文件。换人时查看哪些工作可沿用、哪些变化需要重查、哪些动作效果未知。每个人仍可使用各自的工具。
+**[Agent Core 0.4 使用说明](WORKSPACE.md)**　登记计划后，执行者提交本地产物，接收方核对自己实际收到的文件。换人时查看哪些工作可沿用、哪些变化需要重查、哪些动作效果未知。每个人仍可使用各自的工具。
 
 在仓库根目录使用 Python 3.11+，运行一次完整的本机演示。
 
