@@ -1,0 +1,117 @@
+{
+  "examples": {
+    "3": {
+      "all_different": 6,
+      "equal": 3,
+      "folded_answered": 0,
+      "folded_skipped": 0,
+      "schedules": 3
+    },
+    "4": {
+      "all_different": 30,
+      "equal": 6,
+      "folded_answered": 24,
+      "folded_skipped": 6,
+      "schedules": 6
+    }
+  },
+  "sync_allowed": {
+    "1": {
+      "example": [
+        "?"
+      ],
+      "max": 1,
+      "rows": 1
+    },
+    "2": {
+      "example": [
+        "?B"
+      ],
+      "max": 1,
+      "rows": 4
+    },
+    "3": {
+      "example": [
+        "?BA",
+        "?AB"
+      ],
+      "max": 2,
+      "rows": 12
+    },
+    "4": {
+      "example": [
+        "?BBA",
+        "?BAB",
+        "?ABB"
+      ],
+      "max": 3,
+      "rows": 32
+    },
+    "5": {
+      "example": [
+        "?BBAA",
+        "?BABA",
+        "?BAAB",
+        "?ABBA",
+        "?ABAB",
+        "?AABB"
+      ],
+      "max": 6,
+      "rows": 80
+    }
+  },
+  "sync_excluded": {
+    "1": {
+      "example": [
+        "B"
+      ],
+      "max": 1,
+      "rows": 2
+    },
+    "2": {
+      "example": [
+        "BA",
+        "AB"
+      ],
+      "max": 2,
+      "rows": 4
+    },
+    "3": {
+      "example": [
+        "BBA",
+        "BAB",
+        "ABB"
+      ],
+      "max": 3,
+      "rows": 8
+    },
+    "4": {
+      "example": [
+        "BBAA",
+        "BABA",
+        "BAAB",
+        "ABBA",
+        "ABAB",
+        "AABB"
+      ],
+      "max": 6,
+      "rows": 16
+    },
+    "5": {
+      "example": [
+        "BBBAA",
+        "BBABA",
+        "BBAAB",
+        "BABBA",
+        "BABAB",
+        "BAABB",
+        "ABBBA",
+        "ABBAB",
+        "ABABB",
+        "AABBB"
+      ],
+      "max": 10,
+      "rows": 32
+    }
+  }
+}
