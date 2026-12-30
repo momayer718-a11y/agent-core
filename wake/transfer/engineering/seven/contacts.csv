@@ -1,0 +1,6 @@
+type,blocked_per_input,found_of_four,warn_of_four,inputs,old,proposed,used,Z_diff,up,down,flat
+0000,0,1,0,20,8,320,320,-160,0,20,0
+1111,0,1,0,20,8,320,320,0,0,0,20
+even,0,1,0,18,2,288,288,238,18,0,0
+even,16,4,1,22,6,352,0,0,0,0,22
+odd,0,1,0,40,4,640,640,408,40,0,0
