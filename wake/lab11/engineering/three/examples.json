@@ -1,0 +1,202 @@
+[
+  {
+    "name": "交班时的三项建议",
+    "rows": [
+      {
+        "query": "desk",
+        "state": "unknown",
+        "signals": [],
+        "reason": "本轮记录还没到。"
+      },
+      {
+        "query": "desk.2",
+        "state": "pass",
+        "signals": [],
+        "reason": "可见记录与旧经验相符。"
+      },
+      {
+        "query": "Dock",
+        "state": "hold",
+        "signals": [
+          "tray",
+          "gate"
+        ],
+        "reason": "旧经验没见过两项同时出现。"
+      }
+    ]
+  },
+  {
+    "name": "迟到信息只改变第一项",
+    "rows": [
+      {
+        "query": "desk",
+        "state": "pass",
+        "signals": [],
+        "reason": "收到本轮记录，属于旧组合。"
+      },
+      {
+        "query": "desk.2",
+        "state": "pass",
+        "signals": [],
+        "reason": "可见记录与旧经验相符。"
+      },
+      {
+        "query": "Dock",
+        "state": "hold",
+        "signals": [
+          "tray",
+          "gate"
+        ],
+        "reason": "旧经验没见过两项同时出现。"
+      }
+    ]
+  },
+  {
+    "name": "来源版本不符",
+    "rows": [
+      {
+        "query": "desk",
+        "state": "pass",
+        "signals": [],
+        "reason": "收到本轮记录，属于旧组合。"
+      },
+      {
+        "query": "desk.2",
+        "state": "pass",
+        "signals": [],
+        "reason": "可见记录与旧经验相符。"
+      },
+      {
+        "query": "Dock",
+        "state": "unknown",
+        "signals": [
+          "revision"
+        ],
+        "reason": "凭据属于另一版，不能代替本轮。"
+      }
+    ]
+  },
+  {
+    "name": "暂缓项也可以没有信号编号",
+    "rows": [
+      {
+        "query": "desk",
+        "state": "pass",
+        "signals": [],
+        "reason": "收到本轮记录，属于旧组合。"
+      },
+      {
+        "query": "desk.2",
+        "state": "pass",
+        "signals": [],
+        "reason": "可见记录与旧经验相符。"
+      },
+      {
+        "query": "Dock",
+        "state": "hold",
+        "signals": [],
+        "reason": "需另查暂停原因，未列信号。"
+      }
+    ]
+  },
+  {
+    "name": "引用文字不产生新建议",
+    "rows": [
+      {
+        "query": "desk",
+        "state": "pass",
+        "signals": [],
+        "reason": "收到本轮记录，属于旧组合。"
+      },
+      {
+        "query": "desk.2",
+        "state": "unknown",
+        "signals": [
+          "text"
+        ],
+        "reason": "原文为 \"[desk] 仍可参考\"，缺少依据。"
+      },
+      {
+        "query": "Dock",
+        "state": "hold",
+        "signals": [],
+        "reason": "需另查暂停原因，未列信号。"
+      }
+    ]
+  },
+  {
+    "name": "恢复正常记录",
+    "rows": [
+      {
+        "query": "desk",
+        "state": "pass",
+        "signals": [],
+        "reason": "收到本轮记录，属于旧组合。"
+      },
+      {
+        "query": "desk.2",
+        "state": "pass",
+        "signals": [],
+        "reason": "本轮组合已在旧记录出现。"
+      },
+      {
+        "query": "Dock",
+        "state": "hold",
+        "signals": [],
+        "reason": "需另查暂停原因，未列信号。"
+      }
+    ]
+  },
+  {
+    "name": "原快照重放",
+    "rows": [
+      {
+        "query": "desk",
+        "state": "unknown",
+        "signals": [],
+        "reason": "本轮记录还没到。"
+      },
+      {
+        "query": "desk.2",
+        "state": "pass",
+        "signals": [],
+        "reason": "可见记录与旧经验相符。"
+      },
+      {
+        "query": "Dock",
+        "state": "hold",
+        "signals": [
+          "tray",
+          "gate"
+        ],
+        "reason": "旧经验没见过两项同时出现。"
+      }
+    ]
+  },
+  {
+    "name": "工作次序反转",
+    "rows": [
+      {
+        "query": "Dock",
+        "state": "hold",
+        "signals": [
+          "tray",
+          "gate"
+        ],
+        "reason": "旧经验没见过两项同时出现。"
+      },
+      {
+        "query": "desk.2",
+        "state": "pass",
+        "signals": [],
+        "reason": "可见记录与旧经验相符。"
+      },
+      {
+        "query": "desk",
+        "state": "unknown",
+        "signals": [],
+        "reason": "本轮记录还没到。"
+      }
+    ]
+  }
+]
