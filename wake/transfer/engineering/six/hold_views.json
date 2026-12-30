@@ -1,0 +1,26 @@
+{
+  "complete": {
+    "conflicts": 12,
+    "decisions": 2418,
+    "first": [
+      "011_001_001_010_16",
+      "011_010_001_001_16"
+    ],
+    "groups": 12,
+    "minimum": 232,
+    "repeated": 12,
+    "ties": 174
+  },
+  "decision": {
+    "conflicts": 11,
+    "decisions": 2418,
+    "first": [
+      "011_001_001_010_16",
+      "011_010_001_001_16"
+    ],
+    "groups": 11,
+    "minimum": 232,
+    "repeated": 11,
+    "ties": 174
+  }
+}
