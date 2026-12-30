@@ -1,0 +1,150 @@
+[
+  {
+    "title": "空表",
+    "rows": []
+  },
+  {
+    "title": "支持已有，另两张还待核",
+    "rows": [
+      {
+        "id": "new.4",
+        "state": "ambiguous",
+        "support": [
+          "z.3"
+        ],
+        "against": [],
+        "pending": [
+          "A",
+          "z.1"
+        ],
+        "single": null
+      }
+    ]
+  },
+  {
+    "title": "后到的两张都支持，后一件也照旧",
+    "rows": [
+      {
+        "id": "new.4",
+        "state": "consistent",
+        "support": [
+          "z.3",
+          "A",
+          "z.1"
+        ],
+        "against": [],
+        "pending": [],
+        "single": true
+      }
+    ]
+  },
+  {
+    "title": "后到材料形成同条件冲突，后邻仍待核",
+    "rows": [
+      {
+        "id": "new.4",
+        "state": "conflict",
+        "support": [
+          "z.3"
+        ],
+        "against": [
+          "A",
+          "z.1"
+        ],
+        "pending": [],
+        "single": null
+      }
+    ]
+  },
+  {
+    "title": "条件不齐与尚无先例",
+    "rows": [
+      {
+        "id": "z",
+        "state": "missing",
+        "support": [],
+        "against": [],
+        "pending": [
+          "b",
+          "a"
+        ],
+        "single": null
+      },
+      {
+        "id": "A",
+        "state": "unseen",
+        "support": [],
+        "against": [],
+        "pending": [],
+        "single": false
+      }
+    ]
+  },
+  {
+    "title": "只见无益，另件的不同说法不能统一",
+    "rows": [
+      {
+        "id": "A.2",
+        "state": "opposed",
+        "support": [],
+        "against": [
+          "p.2",
+          "p.1"
+        ],
+        "pending": [],
+        "single": false
+      },
+      {
+        "id": "A.1",
+        "state": "ambiguous",
+        "support": [
+          "p.1"
+        ],
+        "against": [
+          "p.3"
+        ],
+        "pending": [],
+        "single": true
+      }
+    ]
+  },
+  {
+    "title": "同一编号跨列照录",
+    "rows": [
+      {
+        "id": "x",
+        "state": "unseen",
+        "support": [
+          "x",
+          "X"
+        ],
+        "against": [
+          "X",
+          "x"
+        ],
+        "pending": [
+          "x"
+        ],
+        "single": true
+      }
+    ]
+  },
+  {
+    "title": "重开第一份非空表",
+    "rows": [
+      {
+        "id": "new.4",
+        "state": "ambiguous",
+        "support": [
+          "z.3"
+        ],
+        "against": [],
+        "pending": [
+          "A",
+          "z.1"
+        ],
+        "single": null
+      }
+    ]
+  }
+]
