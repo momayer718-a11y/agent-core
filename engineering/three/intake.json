@@ -1,0 +1,24 @@
+{
+  "after": [
+    1
+  ],
+  "after_commit": 13,
+  "after_retry": 13,
+  "appended": 2,
+  "before": [
+    1,
+    2
+  ],
+  "before_commit": 12,
+  "different_commits": 1,
+  "different_writers": 2,
+  "first_missed": true,
+  "retained": {
+    "east": "hold",
+    "north": "pass",
+    "south": "hold",
+    "west": "hold"
+  },
+  "same_new_frames": 1,
+  "same_writers": 4
+}
