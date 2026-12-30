@@ -1,0 +1,22 @@
+{
+  "detailed_cases": [
+    "all_clear",
+    "double",
+    "full_faded",
+    "lost",
+    "rescued",
+    "silent"
+  ],
+  "fields": 14870,
+  "first_stage_per_target": 512,
+  "generations": 8,
+  "matched": {
+    "dev.json": 1613,
+    "exchange.json": 1290,
+    "main.json": 1851,
+    "notes.jsonl": 10116
+  },
+  "pairs_with_fixed_prefix": 1024,
+  "second_stage_per_target": 8192,
+  "work_per_long_arm": 1769472
+}
