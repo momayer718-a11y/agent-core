@@ -10,7 +10,7 @@ Agent Core 从一份单机执行账本出发，研究怎样用一套协议或命
 
 **[本机 0.7.1 · 查先例和相反的证据](PRECEDENT.md)**　运行 `python3 -B -m corework precedent-demo`。第 70 拍做决定时，两种判断都有依据。补到一张旧对照后，留下的先例看起来一致，这一次却仍有下游工作变慢。复核清单能分别查明过去、当时的证据和实际代价，回看拿掉某件后结论是否还站得住。在 `precedent` 或 `audit-precedent` 中加上 `--focus I --local-scope` 可另列本件的正反条件。
 
-[第七阶段记录](engineering/seven/PLAN.md) · [一次独立接手](engineering/seven/HANDOFF.md) · [适用范围的反例](engineering/seven/FIRST.md) · [两盘夹具的实验](engineering/seven/FOURTH.md)
+[第七阶段总览与复算](engineering/seven/README.md) · [一条经验怎样只管这一件](engineering/seven/RESULTS.md) · [八区发现](engineering/seven/BRANCHES.md) · [原始计划](engineering/seven/PLAN.md) · [一次独立接手](engineering/seven/HANDOFF.md) · [适用范围的反例](engineering/seven/FIRST.md) · [两盘夹具的实验](engineering/seven/FOURTH.md)
 
 ## 改掉习惯之前，自己知道什么？
 
