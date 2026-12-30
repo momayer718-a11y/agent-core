@@ -1,0 +1,10 @@
+case,state,readers
+endpoints,valid,2
+none,valid,2
+unrelated,valid,2
+top,valid,2
+overlap,invalid,2
+overflow,invalid,2
+bool,invalid,2
+extra,invalid,2
+absent,invalid,2
