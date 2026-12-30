@@ -1,0 +1,27 @@
+{
+  "erased_replies": {
+    "min_changed_replies": 4,
+    "minimal_size_erasure_sets": 141,
+    "pairs_at_minimum": 312
+  },
+  "lost_one": {
+    "largest_family": 1,
+    "sets": 6,
+    "sets_allowing_ambiguity": 0,
+    "unique": 1218,
+    "world_cases": 1218
+  },
+  "lost_two": {
+    "largest_family": 2,
+    "sets": 15,
+    "sets_allowing_ambiguity": 15,
+    "unique": 2421,
+    "world_cases": 3045
+  },
+  "one_row_cycle_recovered": 1218,
+  "one_row_joined_exact": 906,
+  "silent_step_pairs": {
+    "different": 2172,
+    "same": 5136
+  }
+}
