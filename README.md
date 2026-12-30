@@ -10,7 +10,7 @@ Agent Core 从一份单机执行账本出发，研究怎样用一套协议或命
 
 **[本机 0.5.1 · 两种做法的得失](BALANCE.md)**　运行 `python3 -B -m corework balance-demo`，看一份晚到的凭据如何补齐比较。两边各省四拍，仍有两件各慢一拍。可以查看损失落在哪件工作、等待是否移到队列之外、同样的局部经历能否解释不同的行动。两份记录分开提供时，可用 `core pair-balance` 先检查同拍先后等条件。已知不一致与缺证都暂停比较。结果仅供复核。
 
-[第五阶段登记](engineering/five/PLAN.md) · [第一个反例](engineering/five/FIRST.md) · [没有额外开销的队列](engineering/five/plain/REPORT.md)
+[第五阶段总结果](engineering/five/RESULTS.md) · [错配与重配](engineering/five/PAIRING.md) · [一拍余温](engineering/five/FIFTH.md) · [八区与完整核验](engineering/five/README.md)
 
 ## 哪条线可能支撑了外面的工作？
 
