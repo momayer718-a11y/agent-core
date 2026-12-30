@@ -1,0 +1,8 @@
+world,method,missed,cost
+orders,inventory,0,0
+orders,until_move,0,26124
+orders,until_empty,0,33204
+with_swap,inventory,6048,0
+with_swap,until_move,6048,26124
+with_swap,until_empty,6048,33204
+variable,inventory,0,836
