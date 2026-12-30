@@ -1,0 +1,612 @@
+{
+  "development": {
+    "store": {
+      "misses": {
+        "cleared": 4,
+        "never": 0,
+        "inside_scalar": 0,
+        "wrong_on_first_use": 0
+      },
+      "examples": {
+        "cleared": {
+          "seed": 41,
+          "query": "q2",
+          "position": 29,
+          "limits": [
+            [
+              8,
+              20
+            ]
+          ],
+          "sequence": [
+            {
+              "after": 0,
+              "values": [
+                20
+              ],
+              "warned": false
+            },
+            {
+              "after": 6,
+              "values": [
+                9
+              ],
+              "warned": false
+            },
+            {
+              "after": 9,
+              "values": [
+                17
+              ],
+              "warned": false
+            },
+            {
+              "after": 11,
+              "values": [
+                8
+              ],
+              "warned": false
+            },
+            {
+              "after": 15,
+              "values": [
+                14
+              ],
+              "warned": false
+            },
+            {
+              "after": 21,
+              "values": [
+                3
+              ],
+              "warned": true
+            },
+            {
+              "after": 22,
+              "values": [
+                8
+              ],
+              "warned": false
+            }
+          ]
+        },
+        "visible": {
+          "seed": 42,
+          "query": "q1",
+          "position": 30,
+          "limits": [
+            [
+              8,
+              20
+            ]
+          ],
+          "sequence": [
+            {
+              "after": 0,
+              "values": [
+                20
+              ],
+              "warned": false
+            },
+            {
+              "after": 7,
+              "values": [
+                9
+              ],
+              "warned": false
+            },
+            {
+              "after": 8,
+              "values": [
+                15
+              ],
+              "warned": false
+            },
+            {
+              "after": 15,
+              "values": [
+                8
+              ],
+              "warned": false
+            },
+            {
+              "after": 23,
+              "values": [
+                13
+              ],
+              "warned": false
+            },
+            {
+              "after": 26,
+              "values": [
+                3
+              ],
+              "warned": true
+            },
+            {
+              "after": 29,
+              "values": [
+                6
+              ],
+              "warned": true
+            }
+          ]
+        }
+      }
+    },
+    "press": {
+      "misses": {
+        "cleared": 0,
+        "never": 0,
+        "inside_scalar": 3,
+        "wrong_on_first_use": 0
+      },
+      "examples": {
+        "pair_only": {
+          "seed": 41,
+          "query": "q2",
+          "position": 29,
+          "limits": [
+            [
+              -16,
+              17
+            ],
+            [
+              -16,
+              17
+            ],
+            [
+              -2,
+              2
+            ]
+          ],
+          "sequence": [
+            {
+              "after": 0,
+              "values": [
+                -11,
+                -11,
+                0
+              ],
+              "warned": false
+            },
+            {
+              "after": 6,
+              "values": [
+                10,
+                11,
+                -1
+              ],
+              "warned": false
+            },
+            {
+              "after": 9,
+              "values": [
+                -12,
+                -12,
+                0
+              ],
+              "warned": false
+            },
+            {
+              "after": 11,
+              "values": [
+                10,
+                13,
+                -3
+              ],
+              "warned": true
+            },
+            {
+              "after": 15,
+              "values": [
+                -8,
+                -6,
+                -2
+              ],
+              "warned": false
+            },
+            {
+              "after": 21,
+              "values": [
+                10,
+                15,
+                -5
+              ],
+              "warned": true
+            },
+            {
+              "after": 22,
+              "values": [
+                -15,
+                -7,
+                -8
+              ],
+              "warned": true
+            }
+          ]
+        },
+        "visible": {
+          "seed": 42,
+          "query": "q1",
+          "position": 29,
+          "limits": [
+            [
+              -16,
+              16
+            ],
+            [
+              -16,
+              16
+            ],
+            [
+              -2,
+              2
+            ]
+          ],
+          "sequence": [
+            {
+              "after": 0,
+              "values": [
+                -11,
+                -11,
+                0
+              ],
+              "warned": false
+            },
+            {
+              "after": 7,
+              "values": [
+                8,
+                10,
+                -2
+              ],
+              "warned": false
+            },
+            {
+              "after": 8,
+              "values": [
+                -12,
+                -11,
+                -1
+              ],
+              "warned": false
+            },
+            {
+              "after": 15,
+              "values": [
+                8,
+                10,
+                -2
+              ],
+              "warned": false
+            },
+            {
+              "after": 23,
+              "values": [
+                -13,
+                -9,
+                -4
+              ],
+              "warned": true
+            },
+            {
+              "after": 26,
+              "values": [
+                15,
+                23,
+                -8
+              ],
+              "warned": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "held": {
+    "store": {
+      "misses": {
+        "cleared": 44,
+        "never": 0,
+        "inside_scalar": 0,
+        "wrong_on_first_use": 0
+      },
+      "examples": {
+        "visible": {
+          "seed": 7101,
+          "query": "q0",
+          "position": 45,
+          "limits": [
+            [
+              8,
+              20
+            ]
+          ],
+          "sequence": [
+            {
+              "after": 0,
+              "values": [
+                20
+              ],
+              "warned": false
+            },
+            {
+              "after": 10,
+              "values": [
+                10
+              ],
+              "warned": false
+            },
+            {
+              "after": 13,
+              "values": [
+                11
+              ],
+              "warned": false
+            },
+            {
+              "after": 14,
+              "values": [
+                3
+              ],
+              "warned": true
+            },
+            {
+              "after": 25,
+              "values": [
+                8
+              ],
+              "warned": false
+            },
+            {
+              "after": 30,
+              "values": [
+                0
+              ],
+              "warned": true
+            },
+            {
+              "after": 36,
+              "values": [
+                6
+              ],
+              "warned": true
+            }
+          ]
+        },
+        "cleared": {
+          "seed": 7102,
+          "query": "q1",
+          "position": 40,
+          "limits": [
+            [
+              8,
+              20
+            ]
+          ],
+          "sequence": [
+            {
+              "after": 0,
+              "values": [
+                20
+              ],
+              "warned": false
+            },
+            {
+              "after": 7,
+              "values": [
+                9
+              ],
+              "warned": false
+            },
+            {
+              "after": 8,
+              "values": [
+                17
+              ],
+              "warned": false
+            },
+            {
+              "after": 19,
+              "values": [
+                6
+              ],
+              "warned": true
+            },
+            {
+              "after": 31,
+              "values": [
+                9
+              ],
+              "warned": false
+            },
+            {
+              "after": 33,
+              "values": [
+                3
+              ],
+              "warned": true
+            },
+            {
+              "after": 35,
+              "values": [
+                8
+              ],
+              "warned": false
+            }
+          ]
+        }
+      }
+    },
+    "press": {
+      "misses": {
+        "cleared": 0,
+        "never": 0,
+        "inside_scalar": 99,
+        "wrong_on_first_use": 0
+      },
+      "examples": {
+        "visible": {
+          "seed": 7101,
+          "query": "q0",
+          "position": 36,
+          "limits": [
+            [
+              -17,
+              16
+            ],
+            [
+              -17,
+              16
+            ],
+            [
+              -2,
+              2
+            ]
+          ],
+          "sequence": [
+            {
+              "after": 0,
+              "values": [
+                -11,
+                -11,
+                0
+              ],
+              "warned": false
+            },
+            {
+              "after": 10,
+              "values": [
+                11,
+                11,
+                0
+              ],
+              "warned": false
+            },
+            {
+              "after": 13,
+              "values": [
+                -15,
+                -15,
+                0
+              ],
+              "warned": false
+            },
+            {
+              "after": 14,
+              "values": [
+                12,
+                15,
+                -3
+              ],
+              "warned": true
+            },
+            {
+              "after": 25,
+              "values": [
+                -14,
+                -7,
+                -7
+              ],
+              "warned": true
+            },
+            {
+              "after": 30,
+              "values": [
+                15,
+                22,
+                -7
+              ],
+              "warned": true
+            }
+          ]
+        },
+        "pair_only": {
+          "seed": 7102,
+          "query": "q1",
+          "position": 40,
+          "limits": [
+            [
+              -16,
+              17
+            ],
+            [
+              -15,
+              17
+            ],
+            [
+              -2,
+              2
+            ]
+          ],
+          "sequence": [
+            {
+              "after": 0,
+              "values": [
+                -11,
+                -11,
+                0
+              ],
+              "warned": false
+            },
+            {
+              "after": 7,
+              "values": [
+                16,
+                17,
+                -1
+              ],
+              "warned": false
+            },
+            {
+              "after": 8,
+              "values": [
+                -8,
+                -9,
+                1
+              ],
+              "warned": false
+            },
+            {
+              "after": 19,
+              "values": [
+                12,
+                15,
+                -3
+              ],
+              "warned": true
+            },
+            {
+              "after": 31,
+              "values": [
+                -6,
+                -2,
+                -4
+              ],
+              "warned": true
+            },
+            {
+              "after": 33,
+              "values": [
+                10,
+                16,
+                -6
+              ],
+              "warned": true
+            },
+            {
+              "after": 35,
+              "values": [
+                -15,
+                -9,
+                -6
+              ],
+              "warned": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}
