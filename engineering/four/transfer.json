@@ -1,0 +1,742 @@
+{
+  "development": {
+    "device": {
+      "cart": {
+        "counts": {
+          "both": {
+            "already_failed": 4,
+            "first_errors": 28,
+            "incomplete_after": 0,
+            "indistinguishable": 40,
+            "orders": 1280,
+            "runs": 40,
+            "scoring_stalls": 80
+          },
+          "decoy": {
+            "already_failed": 0,
+            "correct_withdrawn": 6,
+            "first_errors": 28,
+            "incomplete_after": 0,
+            "incorrect_withdrawn": 6,
+            "indistinguishable": 40,
+            "orders": 1280,
+            "original_answers": 12,
+            "original_timely": 4,
+            "original_timely_right": 2,
+            "original_timely_wrong": 2,
+            "original_wrong": 6,
+            "runs": 40,
+            "scoring_stalls": 80,
+            "withdrawn": 12
+          },
+          "exit": {
+            "already_failed": 4,
+            "first_errors": 28,
+            "incomplete_after": 0,
+            "indistinguishable": 40,
+            "orders": 1280,
+            "original_answers": 8,
+            "original_timely": 4,
+            "original_timely_right": 2,
+            "original_timely_wrong": 2,
+            "original_wrong": 4,
+            "retained_answers": 8,
+            "retained_timely": 4,
+            "retained_timely_right": 2,
+            "retained_timely_wrong": 2,
+            "retained_wrong": 4,
+            "runs": 40,
+            "scoring_stalls": 80
+          },
+          "gate": {
+            "already_failed": 2,
+            "correct_withdrawn": 4,
+            "first_errors": 28,
+            "incomplete_after": 0,
+            "incorrect_withdrawn": 0,
+            "indistinguishable": 32,
+            "orders": 1280,
+            "original_answers": 8,
+            "original_timely": 6,
+            "original_timely_right": 6,
+            "original_timely_wrong": 0,
+            "original_wrong": 0,
+            "retained_answers": 4,
+            "retained_timely": 2,
+            "retained_timely_right": 2,
+            "retained_timely_wrong": 0,
+            "retained_wrong": 0,
+            "runs": 40,
+            "scoring_stalls": 80,
+            "withdrawn": 4
+          },
+          "late": {
+            "already_failed": 2,
+            "first_errors": 28,
+            "incomplete_after": 40,
+            "indistinguishable": 32,
+            "orders": 1280,
+            "runs": 40,
+            "scoring_stalls": 80
+          },
+          "quiet": {
+            "already_failed": 2,
+            "correct_withdrawn": 4,
+            "first_errors": 2,
+            "incomplete_after": 0,
+            "incorrect_withdrawn": 0,
+            "indistinguishable": 32,
+            "orders": 1280,
+            "original_answers": 8,
+            "original_wrong": 0,
+            "retained_answers": 4,
+            "retained_wrong": 0,
+            "runs": 40,
+            "scoring_stalls": 80,
+            "withdrawn": 4
+          },
+          "shadow": {
+            "already_failed": 2,
+            "correct_withdrawn": 0,
+            "first_errors": 28,
+            "incomplete_after": 0,
+            "incorrect_withdrawn": 4,
+            "indistinguishable": 32,
+            "orders": 1280,
+            "original_answers": 8,
+            "original_timely": 6,
+            "original_timely_right": 0,
+            "original_timely_wrong": 6,
+            "original_wrong": 8,
+            "retained_answers": 4,
+            "retained_timely": 4,
+            "retained_timely_right": 0,
+            "retained_timely_wrong": 4,
+            "retained_wrong": 4,
+            "runs": 40,
+            "scoring_stalls": 80,
+            "withdrawn": 4
+          },
+          "steady": {
+            "already_failed": 0,
+            "first_errors": 28,
+            "incomplete_after": 0,
+            "indistinguishable": 40,
+            "orders": 1280,
+            "runs": 40,
+            "scoring_stalls": 80
+          }
+        },
+        "delay_to_add": {
+          "both": {},
+          "decoy": {
+            "3": 4,
+            "4": 8
+          },
+          "exit": {},
+          "gate": {
+            "3": 2,
+            "5": 2
+          },
+          "late": {},
+          "quiet": {
+            "3": 2,
+            "5": 2
+          },
+          "shadow": {
+            "3": 2,
+            "5": 2
+          },
+          "steady": {}
+        },
+        "digest": {
+          "both": "346af1acccc8472989ec165eaad6309e1213bfd145ef5ca9899e71712e29c928",
+          "decoy": "7869d04029d06da436bc3cbd7964aeb425044035198fc5589109b55528f40773",
+          "exit": "3071a0204785985e26c9c66b11c8e2055dcaf929f206474d38590d663773e50c",
+          "gate": "c8e0ac19981e6d6061be93393fca93ccdf5cc6eb490dffe280868fa0fa1ffcee",
+          "late": "f29096fa0a5ca1f9d4f336b6cd1010b023d8095a8c175214e87f94921c3dd5f6",
+          "quiet": "f261a6a1da3f73e70aec57e74c08604f295e6c9a82ffda5cbf2d5182ce00a5a5",
+          "shadow": "f9bbd43ea7833779938da1af32310403789d3e0b11eb967bdcef9a7412430e43",
+          "steady": "dcf74b97d7f3c1eb5737f92a6f70dbeafca26d9675e66923044c01fc764a2a0a"
+        },
+        "expectations": {
+          "decoy": true,
+          "negative_conditions": true,
+          "no_timely_mistake": true,
+          "retention": true
+        },
+        "passed": true,
+        "shared_exit_failure": true
+      },
+      "tank": {
+        "counts": {
+          "both": {
+            "already_failed": 4,
+            "first_errors": 40,
+            "incomplete_after": 0,
+            "indistinguishable": 40,
+            "orders": 1280,
+            "runs": 40,
+            "scoring_stalls": 80
+          },
+          "decoy": {
+            "already_failed": 0,
+            "correct_withdrawn": 6,
+            "first_errors": 40,
+            "incomplete_after": 0,
+            "incorrect_withdrawn": 6,
+            "indistinguishable": 40,
+            "orders": 1280,
+            "original_answers": 12,
+            "original_timely": 12,
+            "original_timely_right": 6,
+            "original_timely_wrong": 6,
+            "original_wrong": 6,
+            "runs": 40,
+            "scoring_stalls": 80,
+            "withdrawn": 12
+          },
+          "exit": {
+            "already_failed": 4,
+            "first_errors": 40,
+            "incomplete_after": 0,
+            "indistinguishable": 40,
+            "orders": 1280,
+            "original_answers": 8,
+            "original_timely": 4,
+            "original_timely_right": 2,
+            "original_timely_wrong": 2,
+            "original_wrong": 4,
+            "retained_answers": 8,
+            "retained_timely": 4,
+            "retained_timely_right": 2,
+            "retained_timely_wrong": 2,
+            "retained_wrong": 4,
+            "runs": 40,
+            "scoring_stalls": 80
+          },
+          "gate": {
+            "already_failed": 2,
+            "correct_withdrawn": 4,
+            "first_errors": 40,
+            "incomplete_after": 0,
+            "incorrect_withdrawn": 0,
+            "indistinguishable": 32,
+            "orders": 1280,
+            "original_answers": 8,
+            "original_timely": 6,
+            "original_timely_right": 6,
+            "original_timely_wrong": 0,
+            "original_wrong": 0,
+            "retained_answers": 4,
+            "retained_timely": 2,
+            "retained_timely_right": 2,
+            "retained_timely_wrong": 0,
+            "retained_wrong": 0,
+            "runs": 40,
+            "scoring_stalls": 80,
+            "withdrawn": 4
+          },
+          "late": {
+            "already_failed": 2,
+            "first_errors": 40,
+            "incomplete_after": 40,
+            "indistinguishable": 32,
+            "orders": 1280,
+            "runs": 40,
+            "scoring_stalls": 80
+          },
+          "quiet": {
+            "already_failed": 2,
+            "correct_withdrawn": 4,
+            "first_errors": 2,
+            "incomplete_after": 0,
+            "incorrect_withdrawn": 0,
+            "indistinguishable": 32,
+            "orders": 1280,
+            "original_answers": 8,
+            "original_wrong": 0,
+            "retained_answers": 4,
+            "retained_wrong": 0,
+            "runs": 40,
+            "scoring_stalls": 80,
+            "withdrawn": 4
+          },
+          "shadow": {
+            "already_failed": 2,
+            "correct_withdrawn": 0,
+            "first_errors": 40,
+            "incomplete_after": 0,
+            "incorrect_withdrawn": 4,
+            "indistinguishable": 32,
+            "orders": 1280,
+            "original_answers": 8,
+            "original_timely": 6,
+            "original_timely_right": 0,
+            "original_timely_wrong": 6,
+            "original_wrong": 8,
+            "retained_answers": 4,
+            "retained_timely": 4,
+            "retained_timely_right": 0,
+            "retained_timely_wrong": 4,
+            "retained_wrong": 4,
+            "runs": 40,
+            "scoring_stalls": 80,
+            "withdrawn": 4
+          },
+          "steady": {
+            "already_failed": 0,
+            "first_errors": 40,
+            "incomplete_after": 0,
+            "indistinguishable": 40,
+            "orders": 1280,
+            "runs": 40,
+            "scoring_stalls": 80
+          }
+        },
+        "delay_to_add": {
+          "both": {},
+          "decoy": {
+            "3": 4,
+            "4": 8
+          },
+          "exit": {},
+          "gate": {
+            "3": 2,
+            "5": 2
+          },
+          "late": {},
+          "quiet": {
+            "3": 2,
+            "5": 2
+          },
+          "shadow": {
+            "3": 2,
+            "5": 2
+          },
+          "steady": {}
+        },
+        "digest": {
+          "both": "76d0abab5ad1159dc5456f7c0c56e17d37f4e97e53a81341f25100b35b16daa5",
+          "decoy": "4f331be5b6123735edbd5559553e17b9d10f5dcbec17cbee8a5be4cadb719134",
+          "exit": "4985ba51cfd01643ef3c1683c781f710b4dbaee3eafe1f6293ba3ce15920c368",
+          "gate": "0556ab2428262fdfc7380fbe0e54be09f813b3f66b06ff56ea26c3de30d4615d",
+          "late": "72203117f3c0d72b6c4c6af39f59fd205cb65cacfa53ea1c1af06dfe18774a61",
+          "quiet": "f261a6a1da3f73e70aec57e74c08604f295e6c9a82ffda5cbf2d5182ce00a5a5",
+          "shadow": "9f5db3f6c135c16926f371e3d60a38ca10c5a6d768ce7e27949e7d7c7b0c3828",
+          "steady": "d6c31f2cc37c798ec8c6238b90603c55bd24df3c24806e29086a00525ab51f69"
+        },
+        "expectations": {
+          "decoy": true,
+          "negative_conditions": true,
+          "no_timely_mistake": true,
+          "retention": true
+        },
+        "passed": true,
+        "shared_exit_failure": true
+      }
+    },
+    "first": 161,
+    "last": 170
+  },
+  "fresh": {
+    "device": {
+      "cart": {
+        "counts": {
+          "both": {
+            "already_failed": 100,
+            "first_errors": 1224,
+            "incomplete_after": 32,
+            "indistinguishable": 1600,
+            "orders": 51200,
+            "runs": 1600,
+            "scoring_stalls": 3200
+          },
+          "decoy": {
+            "already_failed": 0,
+            "correct_withdrawn": 158,
+            "first_errors": 1208,
+            "incomplete_after": 0,
+            "incorrect_withdrawn": 158,
+            "indistinguishable": 1600,
+            "orders": 51200,
+            "original_answers": 316,
+            "original_timely": 256,
+            "original_timely_right": 128,
+            "original_timely_wrong": 128,
+            "original_wrong": 158,
+            "runs": 1600,
+            "scoring_stalls": 3200,
+            "withdrawn": 316
+          },
+          "exit": {
+            "already_failed": 100,
+            "correct_withdrawn": 16,
+            "first_errors": 1224,
+            "incomplete_after": 32,
+            "incorrect_withdrawn": 16,
+            "indistinguishable": 1600,
+            "orders": 51200,
+            "original_answers": 328,
+            "original_timely": 164,
+            "original_timely_right": 82,
+            "original_timely_wrong": 82,
+            "original_wrong": 164,
+            "retained_answers": 296,
+            "retained_timely": 156,
+            "retained_timely_right": 78,
+            "retained_timely_wrong": 78,
+            "retained_wrong": 148,
+            "runs": 1600,
+            "scoring_stalls": 3200,
+            "withdrawn": 32
+          },
+          "gate": {
+            "already_failed": 50,
+            "correct_withdrawn": 190,
+            "first_errors": 1216,
+            "incomplete_after": 16,
+            "incorrect_withdrawn": 0,
+            "indistinguishable": 1136,
+            "orders": 51200,
+            "original_answers": 338,
+            "original_timely": 218,
+            "original_timely_right": 218,
+            "original_timely_wrong": 0,
+            "original_wrong": 0,
+            "retained_answers": 148,
+            "retained_timely": 78,
+            "retained_timely_right": 78,
+            "retained_timely_wrong": 0,
+            "retained_wrong": 0,
+            "runs": 1600,
+            "scoring_stalls": 3200,
+            "withdrawn": 190
+          },
+          "late": {
+            "already_failed": 50,
+            "first_errors": 1216,
+            "incomplete_after": 1600,
+            "indistinguishable": 1136,
+            "orders": 51200,
+            "runs": 1600,
+            "scoring_stalls": 3200
+          },
+          "quiet": {
+            "already_failed": 50,
+            "correct_withdrawn": 190,
+            "first_errors": 50,
+            "incomplete_after": 16,
+            "incorrect_withdrawn": 0,
+            "indistinguishable": 1136,
+            "orders": 51200,
+            "original_answers": 338,
+            "original_wrong": 0,
+            "retained_answers": 148,
+            "retained_wrong": 0,
+            "runs": 1600,
+            "scoring_stalls": 3200,
+            "withdrawn": 190
+          },
+          "shadow": {
+            "already_failed": 50,
+            "correct_withdrawn": 0,
+            "first_errors": 1216,
+            "incomplete_after": 16,
+            "incorrect_withdrawn": 190,
+            "indistinguishable": 1136,
+            "orders": 51200,
+            "original_answers": 338,
+            "original_timely": 218,
+            "original_timely_right": 0,
+            "original_timely_wrong": 218,
+            "original_wrong": 338,
+            "retained_answers": 148,
+            "retained_timely": 112,
+            "retained_timely_right": 0,
+            "retained_timely_wrong": 112,
+            "retained_wrong": 148,
+            "runs": 1600,
+            "scoring_stalls": 3200,
+            "withdrawn": 190
+          },
+          "steady": {
+            "already_failed": 0,
+            "first_errors": 1208,
+            "incomplete_after": 0,
+            "indistinguishable": 1600,
+            "orders": 51200,
+            "runs": 1600,
+            "scoring_stalls": 3200
+          }
+        },
+        "delay_to_add": {
+          "both": {},
+          "decoy": {
+            "1": 88,
+            "2": 92,
+            "3": 40,
+            "4": 20,
+            "5": 36,
+            "6": 36,
+            "8": 4
+          },
+          "exit": {
+            "6": 12,
+            "7": 12,
+            "8": 8
+          },
+          "gate": {
+            "1": 36,
+            "2": 34,
+            "3": 44,
+            "4": 24,
+            "5": 16,
+            "6": 24,
+            "7": 8,
+            "8": 4
+          },
+          "late": {},
+          "quiet": {
+            "1": 36,
+            "2": 34,
+            "3": 44,
+            "4": 24,
+            "5": 16,
+            "6": 24,
+            "7": 8,
+            "8": 4
+          },
+          "shadow": {
+            "1": 36,
+            "2": 34,
+            "3": 44,
+            "4": 24,
+            "5": 16,
+            "6": 24,
+            "7": 8,
+            "8": 4
+          },
+          "steady": {}
+        },
+        "digest": {
+          "both": "adf22396194d6209b251ccc721b50730af6ce2f81d7f9bef85a7ebb992c5270c",
+          "decoy": "8eb642d2056fcecc16ffd984d6f4d01d5eabb726d48af40bbb5c670eb0365bdd",
+          "exit": "25867c89035b7a7033e4e4961b5588fb5f40496b8e25e0c01589a42a63268c4c",
+          "gate": "d7027205b0509736a2663dc35026449c900a0d308956506d694f86f9f7e5386f",
+          "late": "0924ef4058449aeb3e3c26cf9959901edbb32a3ccc8f3919a6ee44a42c4dbe74",
+          "quiet": "7f9535810617ff36e10e1a85e7987f16853ff8b62bda3ad78594cb6040fd5e20",
+          "shadow": "5711c9d449793333e172c481f28f0419b6f01eae8a4fe0cd0e913c3fe25bde11",
+          "steady": "88c52d17f0f20121b7bfaa2627ac04395f3cbfbc85ff82732985a56cdc04a354"
+        },
+        "expectations": {
+          "decoy": true,
+          "negative_conditions": true,
+          "no_timely_mistake": true,
+          "retention": true
+        },
+        "passed": true,
+        "shared_exit_failure": true
+      },
+      "tank": {
+        "counts": {
+          "both": {
+            "already_failed": 100,
+            "first_errors": 1600,
+            "incomplete_after": 32,
+            "indistinguishable": 1600,
+            "orders": 51200,
+            "runs": 1600,
+            "scoring_stalls": 3200
+          },
+          "decoy": {
+            "already_failed": 0,
+            "correct_withdrawn": 158,
+            "first_errors": 1600,
+            "incomplete_after": 0,
+            "incorrect_withdrawn": 158,
+            "indistinguishable": 1600,
+            "orders": 51200,
+            "original_answers": 316,
+            "original_timely": 316,
+            "original_timely_right": 158,
+            "original_timely_wrong": 158,
+            "original_wrong": 158,
+            "runs": 1600,
+            "scoring_stalls": 3200,
+            "withdrawn": 316
+          },
+          "exit": {
+            "already_failed": 100,
+            "correct_withdrawn": 16,
+            "first_errors": 1600,
+            "incomplete_after": 32,
+            "incorrect_withdrawn": 16,
+            "indistinguishable": 1600,
+            "orders": 51200,
+            "original_answers": 328,
+            "original_timely": 228,
+            "original_timely_right": 114,
+            "original_timely_wrong": 114,
+            "original_wrong": 164,
+            "retained_answers": 296,
+            "retained_timely": 216,
+            "retained_timely_right": 108,
+            "retained_timely_wrong": 108,
+            "retained_wrong": 148,
+            "runs": 1600,
+            "scoring_stalls": 3200,
+            "withdrawn": 32
+          },
+          "gate": {
+            "already_failed": 50,
+            "correct_withdrawn": 190,
+            "first_errors": 1600,
+            "incomplete_after": 16,
+            "incorrect_withdrawn": 0,
+            "indistinguishable": 1136,
+            "orders": 51200,
+            "original_answers": 338,
+            "original_timely": 288,
+            "original_timely_right": 288,
+            "original_timely_wrong": 0,
+            "original_wrong": 0,
+            "retained_answers": 148,
+            "retained_timely": 108,
+            "retained_timely_right": 108,
+            "retained_timely_wrong": 0,
+            "retained_wrong": 0,
+            "runs": 1600,
+            "scoring_stalls": 3200,
+            "withdrawn": 190
+          },
+          "late": {
+            "already_failed": 50,
+            "first_errors": 1600,
+            "incomplete_after": 1600,
+            "indistinguishable": 1136,
+            "orders": 51200,
+            "runs": 1600,
+            "scoring_stalls": 3200
+          },
+          "quiet": {
+            "already_failed": 50,
+            "correct_withdrawn": 190,
+            "first_errors": 50,
+            "incomplete_after": 16,
+            "incorrect_withdrawn": 0,
+            "indistinguishable": 1136,
+            "orders": 51200,
+            "original_answers": 338,
+            "original_wrong": 0,
+            "retained_answers": 148,
+            "retained_wrong": 0,
+            "runs": 1600,
+            "scoring_stalls": 3200,
+            "withdrawn": 190
+          },
+          "shadow": {
+            "already_failed": 50,
+            "correct_withdrawn": 0,
+            "first_errors": 1600,
+            "incomplete_after": 16,
+            "incorrect_withdrawn": 190,
+            "indistinguishable": 1136,
+            "orders": 51200,
+            "original_answers": 338,
+            "original_timely": 288,
+            "original_timely_right": 0,
+            "original_timely_wrong": 288,
+            "original_wrong": 338,
+            "retained_answers": 148,
+            "retained_timely": 148,
+            "retained_timely_right": 0,
+            "retained_timely_wrong": 148,
+            "retained_wrong": 148,
+            "runs": 1600,
+            "scoring_stalls": 3200,
+            "withdrawn": 190
+          },
+          "steady": {
+            "already_failed": 0,
+            "first_errors": 1600,
+            "incomplete_after": 0,
+            "indistinguishable": 1600,
+            "orders": 51200,
+            "runs": 1600,
+            "scoring_stalls": 3200
+          }
+        },
+        "delay_to_add": {
+          "both": {},
+          "decoy": {
+            "1": 88,
+            "2": 92,
+            "3": 40,
+            "4": 20,
+            "5": 36,
+            "6": 36,
+            "8": 4
+          },
+          "exit": {
+            "6": 12,
+            "7": 12,
+            "8": 8
+          },
+          "gate": {
+            "1": 36,
+            "2": 34,
+            "3": 44,
+            "4": 24,
+            "5": 16,
+            "6": 24,
+            "7": 8,
+            "8": 4
+          },
+          "late": {},
+          "quiet": {
+            "1": 36,
+            "2": 34,
+            "3": 44,
+            "4": 24,
+            "5": 16,
+            "6": 24,
+            "7": 8,
+            "8": 4
+          },
+          "shadow": {
+            "1": 36,
+            "2": 34,
+            "3": 44,
+            "4": 24,
+            "5": 16,
+            "6": 24,
+            "7": 8,
+            "8": 4
+          },
+          "steady": {}
+        },
+        "digest": {
+          "both": "281ef8f22b29c898ffb7940728f2693a32e2241d39d16f138a06526ffca26714",
+          "decoy": "8d4865b33e35191a9b9181ba1b84c51caf76f693e54c827f639c600f2e8d18c1",
+          "exit": "5fc3d57174ae97503d62c01f6d296596143dfb1bc508ad3c47f89269c38b9fee",
+          "gate": "2fc67689479be39dabe3595bf2df84936b7ac590e4cb84072dba8025432115f2",
+          "late": "ecad6d4e4d380805f8c18f1c0d45621356002c9fafbbdf5413c1f31b8a3f6f71",
+          "quiet": "7f9535810617ff36e10e1a85e7987f16853ff8b62bda3ad78594cb6040fd5e20",
+          "shadow": "9f6480aee699df1446a7a63e69b7b1fecfdef93b890b5e21a47d8793bdc12d9d",
+          "steady": "abdd8ec75bb12c139eae42c8bc0551b9b6e61578e12dea66d09eccc8f4a48fbe"
+        },
+        "expectations": {
+          "decoy": true,
+          "negative_conditions": true,
+          "no_timely_mistake": true,
+          "retention": true
+        },
+        "passed": true,
+        "shared_exit_failure": true
+      }
+    },
+    "first": 52001,
+    "last": 52400
+  }
+}
