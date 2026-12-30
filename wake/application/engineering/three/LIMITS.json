@@ -1,0 +1,42 @@
+{
+  "all_evidence": {
+    "added_no_losses": 144,
+    "base": 1584,
+    "best_no_losses": 1728,
+    "best_unrestricted": 1728,
+    "class_gain_possible": 12,
+    "class_switch_possible": 12,
+    "classes": 48,
+    "projections": 3456
+  },
+  "delivered": {
+    "added_no_losses": 0,
+    "base": 1584,
+    "best_no_losses": 1584,
+    "best_unrestricted": 1584,
+    "class_gain_possible": 0,
+    "class_switch_possible": 0,
+    "classes": 24,
+    "projections": 3456
+  },
+  "plus_gate": {
+    "added_no_losses": 144,
+    "base": 1584,
+    "best_no_losses": 1728,
+    "best_unrestricted": 1728,
+    "class_gain_possible": 12,
+    "class_switch_possible": 12,
+    "classes": 36,
+    "projections": 3456
+  },
+  "plus_sent": {
+    "added_no_losses": 0,
+    "base": 1584,
+    "best_no_losses": 1584,
+    "best_unrestricted": 1584,
+    "class_gain_possible": 0,
+    "class_switch_possible": 0,
+    "classes": 36,
+    "projections": 3456
+  }
+}
