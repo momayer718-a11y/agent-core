@@ -62,6 +62,11 @@ def register(add):
     for cmd in (direct, audit):
         cmd.add_argument("--focus", help="只详查这一件，逐一列出最小条件组合和对应证据")
         cmd.add_argument("--expect-plan", help="预先保存的完整 plan_id")
+        cmd.add_argument(
+            "--local-scope",
+            action="store_true",
+            help="配合 --focus，保留全局冲突并列出仅与这件相符的正反条件",
+        )
         cmd.add_argument("--text", action="store_true", help="输出中文交班复核")
 
 
@@ -93,9 +98,22 @@ def dispatch(a):
     if a.action == "extend-precedent":
         return extend_book(a.book, a.at, load_json(a.events), a.before)
     if a.action == "precedent":
-        result = review(load_json(a.case), a.before, focus=a.focus, expect=a.expect_plan)
+        result = review(
+            load_json(a.case),
+            a.before,
+            focus=a.focus,
+            expect=a.expect_plan,
+            local_scope=a.local_scope,
+        )
         return explain(result) if a.text else result
-    audit = inspect_book(a.book, cut=a.cut, check=a.check, focus=a.focus, expect=a.expect_plan)
+    audit = inspect_book(
+        a.book,
+        cut=a.cut,
+        check=a.check,
+        focus=a.focus,
+        expect=a.expect_plan,
+        local_scope=a.local_scope,
+    )
     if not a.text:
         return audit
     lines = ["检查点 " + audit["checkpoint"], "问题指纹 " + audit["plan_id"]]

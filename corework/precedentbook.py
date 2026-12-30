@@ -132,7 +132,9 @@ def extend_book(directory, at, events, before):
     return book.append(_pin(at), {"op": "cut", "before": before, "events": events})
 
 
-def inspect_book(directory, *, cut=None, check=None, focus=None, expect=None):
+def inspect_book(
+    directory, *, cut=None, check=None, focus=None, expect=None, local_scope=False
+):
     """Replay everything, including unselected cuts. Return the requested prefix only."""
     book = _Book(_path(directory))
     require(book.entries, "no initialized precedent book")
@@ -147,9 +149,13 @@ def inspect_book(directory, *, cut=None, check=None, focus=None, expect=None):
     if check is not None:
         require(book.pins.get(_pin(check), n + 1) <= n, "checkpoint outside selected prefix")
     cuts = book.cuts[: n - 1]
+    require(
+        type(local_scope) is bool and (not local_scope or focus is not None),
+        "local scope requires a focused decision",
+    )
     if not cuts:
         require(focus is None, "no recorded cut")
-    view = _report(book.data, cuts[-1]["before"], focus) if cuts else None
+    view = _report(book.data, cuts[-1]["before"], focus, local_scope) if cuts else None
     return advice(
         schema=VERSION,
         seq=n,

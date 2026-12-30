@@ -258,7 +258,7 @@ def _divide(cols, target, examples, labels, explain):
     return out
 
 
-def _prior(data, key, before, detail):
+def _prior(data, key, before, detail, local_scope=False):
     at = data.ids[key]
     target = data.reading(key, before)
     ids = []
@@ -286,6 +286,10 @@ def _prior(data, key, before, detail):
         labels[k] = data.pairs[k]["label"] == "gain"
     waiting = set(groups["pending"] + absent)
     result = _divide(data.plan["columns"], target, examples, labels, detail)
+    if local_scope:
+        from .localscope import _check
+
+        result["local_scope"] = _check(data.plan["columns"], target, examples, labels)
     if detail:
         result["sources"] = [
             {
@@ -339,7 +343,11 @@ def _actions(data, before):
     return {r["id"]: r["actual"] for r in rows}, single, segments
 
 
-def _report(data, before, focus):
+def _report(data, before, focus, local_scope=False):
+    require(
+        type(local_scope) is bool and (not local_scope or focus is not None),
+        "local scope requires a focused decision",
+    )
     tick(before)
     if focus is not None:
         require(
@@ -351,8 +359,8 @@ def _report(data, before, focus):
     for key, at in data.ids.items():
         if at >= before or (focus is not None and key != focus):
             continue
-        past = _prior(data, key, before, focus is not None)
-        then = _prior(data, key, at + 1, False)
+        past = _prior(data, key, before, focus is not None, local_scope)
+        then = _prior(data, key, at + 1, False, local_scope)
         result = data.receipt(key, before)
         history = {k: past[k] for k in then}
         if result is not None:
@@ -390,7 +398,7 @@ def _report(data, before, focus):
     )
 
 
-def review(case, before, *, focus=None, expect=None):
+def review(case, before, *, focus=None, expect=None, local_scope=False):
     """Check one immutable input, exposing no receipts beyond the exclusive audit cut."""
     _object(case)
     fields(case, "plan", "events")
@@ -398,7 +406,7 @@ def review(case, before, *, focus=None, expect=None):
     if expect is not None:
         require(type(expect) is str and digest(expect) == data.mark, "wrong precedent plan")
     data.add(case["events"])
-    return _report(data, before, focus)
+    return _report(data, before, focus, local_scope)
 
 
 def explain(report):
@@ -474,6 +482,13 @@ def explain(report):
                 lines.append(
                     f"  固定其余记录，去掉 {change['without']} 后为{states[change['state']]}。"
                 )
+        if "local_scope" in p:
+            from .localscope import _describe
+
+            lines.extend(_describe(p["local_scope"]))
+            if p["local_scope"] != then["local_scope"]:
+                lines.append("  原拍另查所得如下。")
+                lines.extend(_describe(then["local_scope"]))
         outcome = r["outcome"]
         if outcome:
             lines.append(

@@ -22,6 +22,19 @@ core precedent cases.json --before 131 --focus I --expect-plan "$PID" > result.j
 
 第二，后来看到的支持不能保证这件也好。I 的配对结果中 A 少用两拍，C 多用一拍，C 还多了一件超时。合计少一拍，逐件标签仍是 `harm`。这次实做是否只改了一件，要等紧邻的 J 的实做凭据收到才能确认。结论和当时发生的选择分开保存。
 
+## 冲突发生在别处时
+
+0.7.1 提供可选的本件复核。整本的结论保持原样。再看一个小问题，例如只知道眼前这件备好材料，所有备好材料的旧件都获益吗？若有一种同样简洁的说法支持相反结论，它也会列出来。
+
+```sh
+core precedent cases.json --before 130 --focus I --local-scope --text
+core precedent cases.json --before 131 --focus I --local-scope --text
+```
+
+- 在 `prior.local_scope` 里，要找支持条件，就只从当时能用的旧记录里筛。每个组合必须至少匹配一条获益先例，还要把所有反例都排除。拿掉任一列就会混入反例，`necessary` 给出一条见证。反面条件从相反方向同样检验。所有这样的组合都保留。查询必须给 `--focus`。已存的账本用 `audit-precedent` 加相同选项，无须重建。
+- 两个方向都有证据时，本件结论为 ambiguous。只找到支持为 consistent，只找到反面为 opposed。没有可用组合为 unseen。当目标的完整条件恰有正反两类，保留 conflict 和冲突的两个编号。目标缺证为 missing。只见一类旧例时仅查完整条件相同，必要性标记为空。仍须检查上层的 `settled`。
+- 上例 I 补件前按 stock 或 lane 能得到不同结论。补件后只剩 stock 支持，删掉 stock 就会混入 F。看 `at_decision.local_scope` 仍能看到当初的不同说法。即便本件只剩支持，下游 c 仍然受损。这些条件只能解释已有记录。
+
 ## 证据分批来，怎样交班
 
 ```sh
