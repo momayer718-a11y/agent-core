@@ -1,0 +1,270 @@
+{
+  "file": {
+    "both": {
+      "clean": 576,
+      "clean_cost": 1152,
+      "cost": 2016,
+      "early": 1152,
+      "feedback_only_first": 0,
+      "held": 3456,
+      "lead": [
+        360,
+        312,
+        264,
+        216
+      ],
+      "missed": 0,
+      "onsite": 0,
+      "pending": 0,
+      "remaining": 0,
+      "retained": 3456,
+      "runs": 1728,
+      "saved": 1440,
+      "unanswered": 0
+    },
+    "fixed1": {
+      "clean": 576,
+      "clean_cost": 576,
+      "cost": 1368,
+      "early": 288,
+      "feedback_only_first": 864,
+      "held": 1728,
+      "lead": [
+        90,
+        78,
+        66,
+        54
+      ],
+      "missed": 864,
+      "onsite": 0,
+      "pending": 0,
+      "remaining": 1080,
+      "retained": 4104,
+      "runs": 1728,
+      "saved": 360,
+      "unanswered": 0
+    },
+    "fixed2": {
+      "clean": 576,
+      "clean_cost": 1152,
+      "cost": 2736,
+      "early": 576,
+      "feedback_only_first": 576,
+      "held": 3456,
+      "lead": [
+        180,
+        156,
+        132,
+        108
+      ],
+      "missed": 576,
+      "onsite": 0,
+      "pending": 0,
+      "remaining": 720,
+      "retained": 2736,
+      "runs": 1728,
+      "saved": 720,
+      "unanswered": 0
+    },
+    "gone": {
+      "clean": 576,
+      "clean_cost": 576,
+      "cost": 1152,
+      "early": 432,
+      "feedback_only_first": 720,
+      "held": 1728,
+      "lead": [
+        144,
+        120,
+        96,
+        72
+      ],
+      "missed": 720,
+      "onsite": 0,
+      "pending": 0,
+      "remaining": 864,
+      "retained": 4320,
+      "runs": 1728,
+      "saved": 576,
+      "unanswered": 0
+    },
+    "live": {
+      "clean": 576,
+      "clean_cost": 576,
+      "cost": 864,
+      "early": 720,
+      "feedback_only_first": 432,
+      "held": 1728,
+      "lead": [
+        216,
+        192,
+        168,
+        144
+      ],
+      "missed": 432,
+      "onsite": 0,
+      "pending": 0,
+      "remaining": 576,
+      "retained": 4608,
+      "runs": 1728,
+      "saved": 864,
+      "unanswered": 0
+    },
+    "onsite": {
+      "clean": 576,
+      "clean_cost": 576,
+      "cost": 864,
+      "early": 0,
+      "feedback_only_first": 432,
+      "held": 1728,
+      "lead": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "missed": 432,
+      "onsite": 720,
+      "pending": 0,
+      "remaining": 576,
+      "retained": 4608,
+      "runs": 1728,
+      "saved": 864,
+      "unanswered": 0
+    }
+  },
+  "lock": {
+    "both": {
+      "clean": 864,
+      "clean_cost": 1728,
+      "cost": 2592,
+      "early": 864,
+      "feedback_only_first": 0,
+      "held": 3456,
+      "lead": [
+        216,
+        216,
+        216,
+        216
+      ],
+      "missed": 0,
+      "onsite": 0,
+      "pending": 0,
+      "remaining": 0,
+      "retained": 3456,
+      "runs": 1728,
+      "saved": 864,
+      "unanswered": 0
+    },
+    "fixed1": {
+      "clean": 864,
+      "clean_cost": 864,
+      "cost": 1512,
+      "early": 216,
+      "feedback_only_first": 648,
+      "held": 1728,
+      "lead": [
+        54,
+        54,
+        54,
+        54
+      ],
+      "missed": 648,
+      "onsite": 0,
+      "pending": 0,
+      "remaining": 648,
+      "retained": 4536,
+      "runs": 1728,
+      "saved": 216,
+      "unanswered": 0
+    },
+    "fixed2": {
+      "clean": 864,
+      "clean_cost": 1728,
+      "cost": 3024,
+      "early": 432,
+      "feedback_only_first": 432,
+      "held": 3456,
+      "lead": [
+        108,
+        108,
+        108,
+        108
+      ],
+      "missed": 432,
+      "onsite": 0,
+      "pending": 0,
+      "remaining": 432,
+      "retained": 3024,
+      "runs": 1728,
+      "saved": 432,
+      "unanswered": 0
+    },
+    "gone": {
+      "clean": 864,
+      "clean_cost": 864,
+      "cost": 1728,
+      "early": 0,
+      "feedback_only_first": 864,
+      "held": 1728,
+      "lead": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "missed": 864,
+      "onsite": 0,
+      "pending": 0,
+      "remaining": 864,
+      "retained": 4320,
+      "runs": 1728,
+      "saved": 0,
+      "unanswered": 0
+    },
+    "live": {
+      "clean": 864,
+      "clean_cost": 864,
+      "cost": 864,
+      "early": 864,
+      "feedback_only_first": 0,
+      "held": 1728,
+      "lead": [
+        216,
+        216,
+        216,
+        216
+      ],
+      "missed": 0,
+      "onsite": 0,
+      "pending": 0,
+      "remaining": 0,
+      "retained": 5184,
+      "runs": 1728,
+      "saved": 864,
+      "unanswered": 0
+    },
+    "onsite": {
+      "clean": 864,
+      "clean_cost": 864,
+      "cost": 864,
+      "early": 0,
+      "feedback_only_first": 0,
+      "held": 1728,
+      "lead": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "missed": 0,
+      "onsite": 864,
+      "pending": 0,
+      "remaining": 0,
+      "retained": 5184,
+      "runs": 1728,
+      "saved": 864,
+      "unanswered": 0
+    }
+  }
+}
