@@ -1,0 +1,7 @@
+condition,key,window,pre,cycle,period
+period_up,11_00_00_00_6,-22,-40,20,20
+period_down,11_01_01_01_6,-22,-41,-4,20
+short_win_long_loss,11_00_00_00_6,-22,-40,20,20
+clean_loss,11_00_00_00_6,-22,-40,20,20
+clean_win,11_01_10_10_16,-1,-21,-36,20
+clean_both_loss,,,,,

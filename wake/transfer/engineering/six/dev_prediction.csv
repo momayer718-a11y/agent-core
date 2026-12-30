@@ -1,0 +1,7 @@
+scope,when,n,hold,drop,groups,repeated,conflicts,minimum,first,second
+all,before,44,22,22,11,11,11,22,00_6,01_6
+all,after,44,22,22,22,22,22,22,00_6,01_6
+constant,before,22,11,11,11,11,11,11,00_6,11_6
+constant,after,22,11,11,22,0,0,0,,
+changing,before,22,11,11,11,11,11,11,01_6,10_6
+changing,after,22,11,11,22,0,0,0,,
