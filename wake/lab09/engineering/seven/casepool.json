@@ -1,0 +1,231 @@
+{
+  "grid": [
+    {
+      "duplicate": 0,
+      "length": 0,
+      "valid": 16
+    },
+    {
+      "duplicate": 0,
+      "length": 1,
+      "valid": 624
+    },
+    {
+      "duplicate": 8112,
+      "length": 2,
+      "valid": 16224
+    },
+    {
+      "duplicate": 738192,
+      "length": 3,
+      "valid": 210912
+    }
+  ],
+  "large": 100000,
+  "reopens": {
+    "calls": [
+      {
+        "at": 4,
+        "before": 9,
+        "result": {
+          "excluded": [
+            "w"
+          ],
+          "late": [
+            "u"
+          ],
+          "pending": [
+            "m"
+          ],
+          "ready": [
+            "v"
+          ]
+        }
+      },
+      {
+        "at": 4,
+        "before": 8,
+        "result": {
+          "excluded": [
+            "w"
+          ],
+          "late": [],
+          "pending": [
+            "u",
+            "m",
+            "v"
+          ],
+          "ready": []
+        }
+      },
+      {
+        "at": 5,
+        "before": 6,
+        "result": {
+          "excluded": [],
+          "late": [],
+          "pending": [
+            "u",
+            "m",
+            "v",
+            "w"
+          ],
+          "ready": []
+        }
+      },
+      {
+        "at": 5,
+        "before": 7,
+        "result": {
+          "excluded": [],
+          "late": [],
+          "pending": [
+            "u",
+            "m",
+            "v"
+          ],
+          "ready": [
+            "w"
+          ]
+        }
+      },
+      {
+        "at": 5,
+        "before": 9,
+        "result": {
+          "excluded": [],
+          "late": [],
+          "pending": [
+            "m"
+          ],
+          "ready": [
+            "u",
+            "v",
+            "w"
+          ]
+        }
+      },
+      {
+        "at": 4,
+        "before": 9,
+        "result": {
+          "excluded": [
+            "w"
+          ],
+          "late": [
+            "u"
+          ],
+          "pending": [
+            "m"
+          ],
+          "ready": [
+            "v"
+          ]
+        }
+      }
+    ],
+    "rows": [
+      {
+        "at": 1,
+        "id": "u",
+        "receipt": [
+          5,
+          8
+        ]
+      },
+      {
+        "at": 0,
+        "id": "m",
+        "receipt": null
+      },
+      {
+        "at": 3,
+        "id": "v",
+        "receipt": [
+          4,
+          8
+        ]
+      },
+      {
+        "at": 4,
+        "id": "w",
+        "receipt": [
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "witnesses": {
+    "accept_current": {
+      "at": 0,
+      "before": 0,
+      "expected": "excluded",
+      "row": {
+        "at": 0,
+        "id": "a",
+        "receipt": [
+          0,
+          0
+        ]
+      },
+      "wrong": "pending"
+    },
+    "discard_formation_tie": {
+      "at": 1,
+      "before": 2,
+      "expected": "ready",
+      "row": {
+        "at": 0,
+        "id": "a",
+        "receipt": [
+          1,
+          1
+        ]
+      },
+      "wrong": "late"
+    },
+    "include_cutoff": {
+      "at": 1,
+      "before": 0,
+      "expected": "pending",
+      "row": {
+        "at": 0,
+        "id": "a",
+        "receipt": [
+          0,
+          0
+        ]
+      },
+      "wrong": "ready"
+    },
+    "leak_unseen": {
+      "at": 1,
+      "before": 0,
+      "expected": "pending",
+      "row": {
+        "at": 0,
+        "id": "a",
+        "receipt": [
+          2,
+          2
+        ]
+      },
+      "wrong": "late"
+    },
+    "use_audit_as_formation": {
+      "at": 1,
+      "before": 3,
+      "expected": "ready",
+      "row": {
+        "at": 0,
+        "id": "a",
+        "receipt": [
+          0,
+          2
+        ]
+      },
+      "wrong": "late"
+    }
+  }
+}
