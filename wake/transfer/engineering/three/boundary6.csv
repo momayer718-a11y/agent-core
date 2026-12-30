@@ -1,0 +1,12 @@
+device,mode,physical,observed,cases
+shift,single,-,-,110592
+shift,single,001,001,12288
+shift,single,01,01,12288
+shift,single,1,1,12288
+stock,single,-,-,110976
+stock,single,-,1,128
+stock,single,01,01,2816
+stock,single,01,1,256
+stock,single,1,-,2560
+stock,single,1,1,17920
+stock,single,21,21,12800
