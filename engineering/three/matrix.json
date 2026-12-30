@@ -1,0 +1,83 @@
+{
+  "data": {
+    "brief": {
+      "calls": 192,
+      "false_holds": 8,
+      "first": 0,
+      "flagged": 0,
+      "other_holds": 0,
+      "rejected": 0,
+      "remaining": 0,
+      "sessions": 8
+    },
+    "cycle3": {
+      "calls": 192,
+      "false_holds": 0,
+      "first": 8,
+      "flagged": 0,
+      "other_holds": 0,
+      "rejected": 24,
+      "remaining": 8,
+      "sessions": 8
+    },
+    "cycle4": {
+      "calls": 192,
+      "false_holds": 0,
+      "first": 8,
+      "flagged": 8,
+      "other_holds": 0,
+      "rejected": 16,
+      "remaining": 0,
+      "sessions": 8
+    },
+    "cycle5": {
+      "calls": 192,
+      "false_holds": 8,
+      "first": 8,
+      "flagged": 8,
+      "other_holds": 0,
+      "rejected": 8,
+      "remaining": 0,
+      "sessions": 8
+    },
+    "duplicate": {
+      "calls": 192,
+      "false_holds": 0,
+      "first": 8,
+      "flagged": 0,
+      "other_holds": 0,
+      "rejected": 16,
+      "remaining": 16,
+      "sessions": 8
+    },
+    "normal": {
+      "calls": 192,
+      "false_holds": 0,
+      "first": 0,
+      "flagged": 0,
+      "other_holds": 0,
+      "rejected": 0,
+      "remaining": 0,
+      "sessions": 8
+    },
+    "spacing": {
+      "calls": 192,
+      "false_holds": 24,
+      "first": 0,
+      "flagged": 0,
+      "other_holds": 0,
+      "rejected": 0,
+      "remaining": 0,
+      "sessions": 8
+    }
+  },
+  "predictions": {
+    "all_rows": true,
+    "harmless_delay": true,
+    "no_lead": true,
+    "other_sites": true,
+    "prior_alert": true,
+    "unchanged": true
+  },
+  "training_calls": 24
+}
