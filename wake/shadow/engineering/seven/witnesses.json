@@ -1,0 +1,255 @@
+{
+  "covers": {
+    "4": [
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "8": [
+      [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ]
+  },
+  "error_positions": {
+    "2": 301,
+    "4": 163,
+    "6": 59
+  },
+  "schedules": {
+    "none_-1": {
+      "cases": 523,
+      "detected": 0,
+      "recovered": 0,
+      "touched": 0
+    },
+    "single_0": {
+      "cases": 523,
+      "detected": 0,
+      "recovered": 0,
+      "touched": 0
+    },
+    "single_1": {
+      "cases": 523,
+      "detected": 0,
+      "recovered": 0,
+      "touched": 0
+    },
+    "single_10": {
+      "cases": 523,
+      "detected": 135,
+      "recovered": 135,
+      "touched": 135
+    },
+    "single_11": {
+      "cases": 523,
+      "detected": 151,
+      "recovered": 151,
+      "touched": 151
+    },
+    "single_12": {
+      "cases": 523,
+      "detected": 146,
+      "recovered": 146,
+      "touched": 146
+    },
+    "single_13": {
+      "cases": 523,
+      "detected": 184,
+      "recovered": 184,
+      "touched": 184
+    },
+    "single_14": {
+      "cases": 523,
+      "detected": 194,
+      "recovered": 194,
+      "touched": 194
+    },
+    "single_15": {
+      "cases": 523,
+      "detected": 198,
+      "recovered": 198,
+      "touched": 198
+    },
+    "single_2": {
+      "cases": 523,
+      "detected": 3,
+      "recovered": 3,
+      "touched": 3
+    },
+    "single_3": {
+      "cases": 523,
+      "detected": 6,
+      "recovered": 6,
+      "touched": 6
+    },
+    "single_4": {
+      "cases": 523,
+      "detected": 35,
+      "recovered": 35,
+      "touched": 35
+    },
+    "single_5": {
+      "cases": 523,
+      "detected": 84,
+      "recovered": 84,
+      "touched": 84
+    },
+    "single_6": {
+      "cases": 523,
+      "detected": 110,
+      "recovered": 110,
+      "touched": 110
+    },
+    "single_7": {
+      "cases": 523,
+      "detected": 145,
+      "recovered": 145,
+      "touched": 145
+    },
+    "single_8": {
+      "cases": 523,
+      "detected": 94,
+      "recovered": 94,
+      "touched": 94
+    },
+    "single_9": {
+      "cases": 523,
+      "detected": 123,
+      "recovered": 123,
+      "touched": 123
+    },
+    "step0_0": {
+      "cases": 523,
+      "detected": 206,
+      "recovered": 206,
+      "touched": 206
+    },
+    "step0_1": {
+      "cases": 523,
+      "detected": 271,
+      "recovered": 271,
+      "touched": 271
+    },
+    "step0_2": {
+      "cases": 523,
+      "detected": 296,
+      "recovered": 296,
+      "touched": 296
+    },
+    "step0_3": {
+      "cases": 523,
+      "detected": 328,
+      "recovered": 328,
+      "touched": 328
+    },
+    "step1_0": {
+      "cases": 523,
+      "detected": 523,
+      "recovered": 523,
+      "touched": 523
+    },
+    "step1_1": {
+      "cases": 523,
+      "detected": 523,
+      "recovered": 523,
+      "touched": 523
+    },
+    "step1_2": {
+      "cases": 523,
+      "detected": 523,
+      "recovered": 523,
+      "touched": 523
+    },
+    "step1_3": {
+      "cases": 523,
+      "detected": 523,
+      "recovered": 523,
+      "touched": 523
+    },
+    "step2_0": {
+      "cases": 523,
+      "detected": 368,
+      "recovered": 368,
+      "touched": 368
+    },
+    "step2_1": {
+      "cases": 523,
+      "detected": 426,
+      "recovered": 426,
+      "touched": 426
+    },
+    "step2_2": {
+      "cases": 523,
+      "detected": 368,
+      "recovered": 368,
+      "touched": 368
+    },
+    "step2_3": {
+      "cases": 523,
+      "detected": 426,
+      "recovered": 426,
+      "touched": 426
+    },
+    "step3_0": {
+      "cases": 523,
+      "detected": 523,
+      "recovered": 523,
+      "touched": 523
+    },
+    "step3_1": {
+      "cases": 523,
+      "detected": 523,
+      "recovered": 523,
+      "touched": 523
+    },
+    "step3_2": {
+      "cases": 523,
+      "detected": 523,
+      "recovered": 523,
+      "touched": 523
+    },
+    "step3_3": {
+      "cases": 523,
+      "detected": 523,
+      "recovered": 523,
+      "touched": 523
+    }
+  }
+}
