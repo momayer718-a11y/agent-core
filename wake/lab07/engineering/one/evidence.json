@@ -1,0 +1,126 @@
+{
+  "census": [
+    {
+      "checked": 7,
+      "cyclic_graphs_rejected": 0,
+      "dags": 1,
+      "nodes": 1,
+      "shallow_false_releases": {
+        "next": 0,
+        "reusable": 0,
+        "review": 0
+      },
+      "shallow_unsafe_snapshots": 0
+    },
+    {
+      "checked": 147,
+      "cyclic_graphs_rejected": 1,
+      "dags": 3,
+      "nodes": 2,
+      "shallow_false_releases": {
+        "next": 0,
+        "reusable": 0,
+        "review": 0
+      },
+      "shallow_unsafe_snapshots": 0
+    },
+    {
+      "checked": 8575,
+      "cyclic_graphs_rejected": 39,
+      "dags": 25,
+      "nodes": 3,
+      "shallow_false_releases": {
+        "next": 72,
+        "reusable": 36,
+        "review": 36
+      },
+      "shallow_unsafe_snapshots": 144
+    },
+    {
+      "checked": 1303743,
+      "cyclic_graphs_rejected": 3553,
+      "dags": 543,
+      "nodes": 4,
+      "shallow_false_releases": {
+        "next": 23760,
+        "reusable": 11880,
+        "review": 11880
+      },
+      "shallow_unsafe_snapshots": 45216
+    }
+  ],
+  "chain": {
+    "cycle_rejected": true,
+    "initially_held": 100000,
+    "length": 100000,
+    "then_reusable": 100000
+  },
+  "paired": [
+    {
+      "after": {
+        "complete": false,
+        "hold": [
+          "y",
+          "R"
+        ],
+        "next": [
+          "x"
+        ],
+        "reusable": [
+          "L"
+        ],
+        "review": []
+      },
+      "before": {
+        "complete": false,
+        "hold": [
+          "x",
+          "y",
+          "L",
+          "R"
+        ],
+        "next": [],
+        "reusable": [],
+        "review": []
+      },
+      "x_depends": "L",
+      "y_depends": "R"
+    },
+    {
+      "after": {
+        "complete": false,
+        "hold": [
+          "x",
+          "R"
+        ],
+        "next": [
+          "y"
+        ],
+        "reusable": [
+          "L"
+        ],
+        "review": []
+      },
+      "before": {
+        "complete": false,
+        "hold": [
+          "x",
+          "y",
+          "L",
+          "R"
+        ],
+        "next": [],
+        "reusable": [],
+        "review": []
+      },
+      "x_depends": "R",
+      "y_depends": "L"
+    }
+  ],
+  "smallest_shallow_failure": 3,
+  "wide": {
+    "sink_with_all_verified": "review",
+    "sink_with_one_stale": "hold",
+    "width": 20000
+  }
+}
