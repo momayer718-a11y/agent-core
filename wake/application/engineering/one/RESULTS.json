@@ -1,0 +1,34 @@
+{
+  "cli": {
+    "exit_counts": {
+      "0": 5,
+      "2": 5,
+      "3": 2,
+      "4": 1,
+      "5": 1
+    }
+  },
+  "crash": {
+    "read_before_recovery": "SQLITE_READONLY_ROLLBACK",
+    "retry_seq": 2,
+    "uncommitted_spill": true
+  },
+  "lost_ack": {
+    "original_seq": 1,
+    "rekey_seq": 3,
+    "same_event_rows_after": 2,
+    "same_event_rows_before": 1
+  },
+  "model": {
+    "actions_per_state": 60,
+    "outcomes": {
+      "ahead": 1416,
+      "append": 156,
+      "different": 1464,
+      "replay": 1464,
+      "stale": 240
+    },
+    "states": 79
+  },
+  "unit_tests": 12
+}
