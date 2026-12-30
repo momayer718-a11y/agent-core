@@ -1,0 +1,10 @@
+layout,depth,states,ambiguous_arcs,missing_arcs,replay_errors,prefixes_and_mark
+0011,0,2,4,0,,-|x|x
+0011,1,4,2,0,,xy|xxx|x
+0011,2,6,0,0,0,
+0101,0,2,4,0,,-|yx|x
+0101,1,4,2,0,,x|y|x
+0101,2,6,0,0,0,
+1100,0,2,4,0,,-|x|x
+1100,1,4,2,0,,xy|xxx|x
+1100,2,6,0,0,0,
