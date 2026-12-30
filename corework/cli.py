@@ -22,7 +22,7 @@ def parser():
         allow_abbrev=False,
         description="Agent Core · 本机工作清单与交接。只记录、核对和建议，不触发业务动作。",
     )
-    p.add_argument("--version", action="version", version="%(prog)s 0.2.0")
+    p.add_argument("--version", action="version", version="%(prog)s 0.3.0")
     p.add_argument("--root", default=".", help="受信任的本机工作区，默认为当前目录")
     p.add_argument("--since", help="核对外部保存的日志检查点，拒绝缺失或分叉的历史")
     commands = p.add_subparsers(dest="action", required=True)
@@ -131,11 +131,28 @@ def parser():
     sub.add_argument("case")
     sub.add_argument("--after", help="来自后续已完成运行的反例，停用出现过矛盾的请求")
     sub.add_argument("--assuming", help="只在所有相容解释与表一致时给建议")
+    from .warning import register
+
+    register(add)
     return p
 
 
 def dispatch(a):
     op = a.action
+    if op in (
+        "profile",
+        "watch",
+        "horizon",
+        "warning-demo",
+        "open-book",
+        "prepare",
+        "advise",
+        "feedback",
+        "audit-book",
+    ):
+        from .warning import dispatch as warning_command
+
+        return warning_command(a), 0
     if (
         op
         in (
@@ -159,7 +176,7 @@ def dispatch(a):
         raise ValueError("this tool does not read a workspace checkpoint")
     if op in ("example", "demo"):
         if a.sealed:
-            from .demo import segmented, rehearsal
+            from .demo import rehearsal, segmented
 
             return (segmented() if op == "example" else rehearsal()), 0
         from .demo import demo, example
