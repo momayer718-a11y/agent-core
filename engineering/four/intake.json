@@ -1,0 +1,52 @@
+{
+  "processes": {
+    "accepted": 1,
+    "conflicts": 3,
+    "interruptions": [
+      "before_commit",
+      "after_commit"
+    ],
+    "recoveries": [
+      2,
+      3
+    ],
+    "retried": true
+  },
+  "receipt_check": {
+    "allocations": {
+      "elm": {
+        "q1": "e1",
+        "q2": "f1",
+        "q3": "e2",
+        "q4": "e3"
+      },
+      "fir": {
+        "q1": "e1",
+        "q2": "e2",
+        "q3": "f2",
+        "q4": "e3"
+      },
+      "oak": {
+        "q1": "e1",
+        "q2": "e2",
+        "q3": "o2",
+        "q4": "e3"
+      }
+    },
+    "complete_at": 16,
+    "early": "incomplete",
+    "entries": [
+      19,
+      22
+    ],
+    "initial_candidate": 14,
+    "q3": [
+      "elm",
+      "fir",
+      "oak"
+    ],
+    "refusals": 5,
+    "replay_cuts": 3,
+    "source": "fir"
+  }
+}
