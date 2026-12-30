@@ -1,0 +1,779 @@
+{
+  "empty_no_action": 1099,
+  "first_examples": {
+    "coverage_first_loss_hidden": {
+      "best_wait": 3,
+      "gains": {
+        "a": 1,
+        "b": 2
+      },
+      "graph": {
+        "a": [],
+        "b": [],
+        "c": [
+          "a"
+        ],
+        "d": [
+          "b"
+        ]
+      },
+      "missing": [
+        "a",
+        "b",
+        "c"
+      ],
+      "policy": "ab",
+      "policy_wait": 4
+    },
+    "coverage_first_loss_visible": {
+      "best_wait": 5,
+      "gains": {
+        "a": 1,
+        "b": 2,
+        "c": 1
+      },
+      "graph": {
+        "a": [],
+        "b": [],
+        "c": [],
+        "d": [
+          "b"
+        ],
+        "e": [
+          "a",
+          "c"
+        ]
+      },
+      "missing": [
+        "a",
+        "b",
+        "c"
+      ],
+      "policy": "abc",
+      "policy_wait": 6
+    },
+    "coverage_wait_loss_hidden": {
+      "best_wait": 3,
+      "gains": {
+        "a": 1,
+        "b": 2
+      },
+      "graph": {
+        "a": [],
+        "b": [],
+        "c": [
+          "a"
+        ],
+        "d": [
+          "b"
+        ]
+      },
+      "missing": [
+        "a",
+        "b",
+        "c"
+      ],
+      "policy": "ab",
+      "policy_wait": 4
+    },
+    "coverage_wait_loss_visible": {
+      "best_wait": 5,
+      "gains": {
+        "a": 1,
+        "b": 2,
+        "c": 1
+      },
+      "graph": {
+        "a": [],
+        "b": [],
+        "c": [],
+        "d": [
+          "b"
+        ],
+        "e": [
+          "a",
+          "c"
+        ]
+      },
+      "missing": [
+        "a",
+        "b",
+        "c"
+      ],
+      "policy": "abc",
+      "policy_wait": 6
+    },
+    "exclusive_first_loss_hidden": {
+      "best_wait": 3,
+      "gains": {
+        "a": 1,
+        "b": 2
+      },
+      "graph": {
+        "a": [],
+        "b": [],
+        "c": [
+          "a"
+        ],
+        "d": [
+          "b"
+        ]
+      },
+      "missing": [
+        "a",
+        "b",
+        "c"
+      ],
+      "policy": "ab",
+      "policy_wait": 4
+    },
+    "exclusive_wait_loss_hidden": {
+      "best_wait": 3,
+      "gains": {
+        "a": 1,
+        "b": 2
+      },
+      "graph": {
+        "a": [],
+        "b": [],
+        "c": [
+          "a"
+        ],
+        "d": [
+          "b"
+        ]
+      },
+      "missing": [
+        "a",
+        "b",
+        "c"
+      ],
+      "policy": "ab",
+      "policy_wait": 4
+    },
+    "exclusive_wait_loss_visible": {
+      "best_wait": 4,
+      "gains": {
+        "a": 1,
+        "b": 1,
+        "c": 1
+      },
+      "graph": {
+        "a": [],
+        "b": [],
+        "c": [],
+        "d": [
+          "b",
+          "c"
+        ]
+      },
+      "missing": [
+        "a",
+        "b",
+        "c"
+      ],
+      "policy": "abc",
+      "policy_wait": 5
+    },
+    "more_roots": {
+      "after": {
+        "a": [],
+        "b": [
+          "b"
+        ],
+        "c": [
+          "c"
+        ]
+      },
+      "before": {
+        "a": [
+          "a"
+        ],
+        "b": [
+          "a"
+        ],
+        "c": [
+          "a"
+        ]
+      },
+      "clear": "a",
+      "graph": {
+        "a": [],
+        "b": [
+          "a"
+        ],
+        "c": [
+          "a"
+        ]
+      },
+      "missing": [
+        "a",
+        "b",
+        "c"
+      ]
+    }
+  },
+  "graphs": 1099,
+  "nonempty": {
+    "hidden": {
+      "cases": 22329,
+      "choices": 8648,
+      "coverage_first_loss": 243,
+      "coverage_over": 27720,
+      "coverage_wait_loss": 258,
+      "exclusive_first_loss": 237,
+      "exclusive_over": 19988,
+      "exclusive_wait_loss": 267,
+      "first_trials": 31969,
+      "more_roots": 2959,
+      "new_root": 19988,
+      "orders": 35309,
+      "varying_wait": 2820
+    },
+    "visible": {
+      "cases": 10438,
+      "choices": 5033,
+      "coverage_first_loss": 6,
+      "coverage_over": 3132,
+      "coverage_wait_loss": 6,
+      "exclusive_first_loss": 0,
+      "exclusive_over": 0,
+      "exclusive_wait_loss": 49,
+      "first_trials": 16464,
+      "more_roots": 0,
+      "new_root": 0,
+      "orders": 20361,
+      "varying_wait": 2629
+    }
+  },
+  "three_sources": [
+    {
+      "p": 1,
+      "q": 0,
+      "waits": {
+        "abc": 3,
+        "acb": 3,
+        "bac": 4,
+        "bca": 5,
+        "cab": 4,
+        "cba": 5
+      }
+    },
+    {
+      "p": 1,
+      "q": 1,
+      "waits": {
+        "abc": 5,
+        "acb": 5,
+        "bac": 6,
+        "bca": 6,
+        "cab": 6,
+        "cba": 6
+      }
+    },
+    {
+      "p": 1,
+      "q": 2,
+      "waits": {
+        "abc": 7,
+        "acb": 7,
+        "bac": 8,
+        "bca": 7,
+        "cab": 8,
+        "cba": 7
+      }
+    },
+    {
+      "p": 1,
+      "q": 3,
+      "waits": {
+        "abc": 9,
+        "acb": 9,
+        "bac": 10,
+        "bca": 8,
+        "cab": 10,
+        "cba": 8
+      }
+    },
+    {
+      "p": 1,
+      "q": 4,
+      "waits": {
+        "abc": 11,
+        "acb": 11,
+        "bac": 12,
+        "bca": 9,
+        "cab": 12,
+        "cba": 9
+      }
+    },
+    {
+      "p": 1,
+      "q": 5,
+      "waits": {
+        "abc": 13,
+        "acb": 13,
+        "bac": 14,
+        "bca": 10,
+        "cab": 14,
+        "cba": 10
+      }
+    },
+    {
+      "p": 1,
+      "q": 6,
+      "waits": {
+        "abc": 15,
+        "acb": 15,
+        "bac": 16,
+        "bca": 11,
+        "cab": 16,
+        "cba": 11
+      }
+    },
+    {
+      "p": 1,
+      "q": 7,
+      "waits": {
+        "abc": 17,
+        "acb": 17,
+        "bac": 18,
+        "bca": 12,
+        "cab": 18,
+        "cba": 12
+      }
+    },
+    {
+      "p": 1,
+      "q": 8,
+      "waits": {
+        "abc": 19,
+        "acb": 19,
+        "bac": 20,
+        "bca": 13,
+        "cab": 20,
+        "cba": 13
+      }
+    },
+    {
+      "p": 1,
+      "q": 9,
+      "waits": {
+        "abc": 21,
+        "acb": 21,
+        "bac": 22,
+        "bca": 14,
+        "cab": 22,
+        "cba": 14
+      }
+    },
+    {
+      "p": 1,
+      "q": 10,
+      "waits": {
+        "abc": 23,
+        "acb": 23,
+        "bac": 24,
+        "bca": 15,
+        "cab": 24,
+        "cba": 15
+      }
+    },
+    {
+      "p": 2,
+      "q": 0,
+      "waits": {
+        "abc": 3,
+        "acb": 3,
+        "bac": 5,
+        "bca": 7,
+        "cab": 5,
+        "cba": 7
+      }
+    },
+    {
+      "p": 2,
+      "q": 1,
+      "waits": {
+        "abc": 5,
+        "acb": 5,
+        "bac": 7,
+        "bca": 8,
+        "cab": 7,
+        "cba": 8
+      }
+    },
+    {
+      "p": 2,
+      "q": 2,
+      "waits": {
+        "abc": 7,
+        "acb": 7,
+        "bac": 9,
+        "bca": 9,
+        "cab": 9,
+        "cba": 9
+      }
+    },
+    {
+      "p": 2,
+      "q": 3,
+      "waits": {
+        "abc": 9,
+        "acb": 9,
+        "bac": 11,
+        "bca": 10,
+        "cab": 11,
+        "cba": 10
+      }
+    },
+    {
+      "p": 2,
+      "q": 4,
+      "waits": {
+        "abc": 11,
+        "acb": 11,
+        "bac": 13,
+        "bca": 11,
+        "cab": 13,
+        "cba": 11
+      }
+    },
+    {
+      "p": 2,
+      "q": 5,
+      "waits": {
+        "abc": 13,
+        "acb": 13,
+        "bac": 15,
+        "bca": 12,
+        "cab": 15,
+        "cba": 12
+      }
+    },
+    {
+      "p": 2,
+      "q": 6,
+      "waits": {
+        "abc": 15,
+        "acb": 15,
+        "bac": 17,
+        "bca": 13,
+        "cab": 17,
+        "cba": 13
+      }
+    },
+    {
+      "p": 2,
+      "q": 7,
+      "waits": {
+        "abc": 17,
+        "acb": 17,
+        "bac": 19,
+        "bca": 14,
+        "cab": 19,
+        "cba": 14
+      }
+    },
+    {
+      "p": 2,
+      "q": 8,
+      "waits": {
+        "abc": 19,
+        "acb": 19,
+        "bac": 21,
+        "bca": 15,
+        "cab": 21,
+        "cba": 15
+      }
+    },
+    {
+      "p": 2,
+      "q": 9,
+      "waits": {
+        "abc": 21,
+        "acb": 21,
+        "bac": 23,
+        "bca": 16,
+        "cab": 23,
+        "cba": 16
+      }
+    },
+    {
+      "p": 2,
+      "q": 10,
+      "waits": {
+        "abc": 23,
+        "acb": 23,
+        "bac": 25,
+        "bca": 17,
+        "cab": 25,
+        "cba": 17
+      }
+    },
+    {
+      "p": 3,
+      "q": 0,
+      "waits": {
+        "abc": 3,
+        "acb": 3,
+        "bac": 6,
+        "bca": 9,
+        "cab": 6,
+        "cba": 9
+      }
+    },
+    {
+      "p": 3,
+      "q": 1,
+      "waits": {
+        "abc": 5,
+        "acb": 5,
+        "bac": 8,
+        "bca": 10,
+        "cab": 8,
+        "cba": 10
+      }
+    },
+    {
+      "p": 3,
+      "q": 2,
+      "waits": {
+        "abc": 7,
+        "acb": 7,
+        "bac": 10,
+        "bca": 11,
+        "cab": 10,
+        "cba": 11
+      }
+    },
+    {
+      "p": 3,
+      "q": 3,
+      "waits": {
+        "abc": 9,
+        "acb": 9,
+        "bac": 12,
+        "bca": 12,
+        "cab": 12,
+        "cba": 12
+      }
+    },
+    {
+      "p": 3,
+      "q": 4,
+      "waits": {
+        "abc": 11,
+        "acb": 11,
+        "bac": 14,
+        "bca": 13,
+        "cab": 14,
+        "cba": 13
+      }
+    },
+    {
+      "p": 3,
+      "q": 5,
+      "waits": {
+        "abc": 13,
+        "acb": 13,
+        "bac": 16,
+        "bca": 14,
+        "cab": 16,
+        "cba": 14
+      }
+    },
+    {
+      "p": 3,
+      "q": 6,
+      "waits": {
+        "abc": 15,
+        "acb": 15,
+        "bac": 18,
+        "bca": 15,
+        "cab": 18,
+        "cba": 15
+      }
+    },
+    {
+      "p": 3,
+      "q": 7,
+      "waits": {
+        "abc": 17,
+        "acb": 17,
+        "bac": 20,
+        "bca": 16,
+        "cab": 20,
+        "cba": 16
+      }
+    },
+    {
+      "p": 3,
+      "q": 8,
+      "waits": {
+        "abc": 19,
+        "acb": 19,
+        "bac": 22,
+        "bca": 17,
+        "cab": 22,
+        "cba": 17
+      }
+    },
+    {
+      "p": 3,
+      "q": 9,
+      "waits": {
+        "abc": 21,
+        "acb": 21,
+        "bac": 24,
+        "bca": 18,
+        "cab": 24,
+        "cba": 18
+      }
+    },
+    {
+      "p": 3,
+      "q": 10,
+      "waits": {
+        "abc": 23,
+        "acb": 23,
+        "bac": 26,
+        "bca": 19,
+        "cab": 26,
+        "cba": 19
+      }
+    },
+    {
+      "p": 4,
+      "q": 0,
+      "waits": {
+        "abc": 3,
+        "acb": 3,
+        "bac": 7,
+        "bca": 11,
+        "cab": 7,
+        "cba": 11
+      }
+    },
+    {
+      "p": 4,
+      "q": 1,
+      "waits": {
+        "abc": 5,
+        "acb": 5,
+        "bac": 9,
+        "bca": 12,
+        "cab": 9,
+        "cba": 12
+      }
+    },
+    {
+      "p": 4,
+      "q": 2,
+      "waits": {
+        "abc": 7,
+        "acb": 7,
+        "bac": 11,
+        "bca": 13,
+        "cab": 11,
+        "cba": 13
+      }
+    },
+    {
+      "p": 4,
+      "q": 3,
+      "waits": {
+        "abc": 9,
+        "acb": 9,
+        "bac": 13,
+        "bca": 14,
+        "cab": 13,
+        "cba": 14
+      }
+    },
+    {
+      "p": 4,
+      "q": 4,
+      "waits": {
+        "abc": 11,
+        "acb": 11,
+        "bac": 15,
+        "bca": 15,
+        "cab": 15,
+        "cba": 15
+      }
+    },
+    {
+      "p": 4,
+      "q": 5,
+      "waits": {
+        "abc": 13,
+        "acb": 13,
+        "bac": 17,
+        "bca": 16,
+        "cab": 17,
+        "cba": 16
+      }
+    },
+    {
+      "p": 4,
+      "q": 6,
+      "waits": {
+        "abc": 15,
+        "acb": 15,
+        "bac": 19,
+        "bca": 17,
+        "cab": 19,
+        "cba": 17
+      }
+    },
+    {
+      "p": 4,
+      "q": 7,
+      "waits": {
+        "abc": 17,
+        "acb": 17,
+        "bac": 21,
+        "bca": 18,
+        "cab": 21,
+        "cba": 18
+      }
+    },
+    {
+      "p": 4,
+      "q": 8,
+      "waits": {
+        "abc": 19,
+        "acb": 19,
+        "bac": 23,
+        "bca": 19,
+        "cab": 23,
+        "cba": 19
+      }
+    },
+    {
+      "p": 4,
+      "q": 9,
+      "waits": {
+        "abc": 21,
+        "acb": 21,
+        "bac": 25,
+        "bca": 20,
+        "cab": 25,
+        "cba": 20
+      }
+    },
+    {
+      "p": 4,
+      "q": 10,
+      "waits": {
+        "abc": 23,
+        "acb": 23,
+        "bac": 27,
+        "bca": 21,
+        "cab": 27,
+        "cba": 21
+      }
+    }
+  ]
+}
