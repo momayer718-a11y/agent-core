@@ -1,0 +1,7 @@
+mode,cases,unique_load,unique_future,finite_delay,persistent,certain_queries,ambiguous_queries,all_four_known,all_four_known_persistent
+known,14732,14732,14732,0,0,58928,0,14732,0
+lost_request,14732,14732,14732,0,0,58928,0,14732,0
+lost_reply,14732,14732,14732,0,0,58928,0,14732,0
+lost_both,14732,596,596,0,14136,47328,11600,9284,8688
+net,14732,10388,11156,2044,1532,54376,4552,12632,964
+net_group,9389,7217,7601,1022,766,35280,2276,8339,482
