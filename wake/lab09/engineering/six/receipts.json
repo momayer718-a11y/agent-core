@@ -1,0 +1,1548 @@
+{
+  "counts": {
+    "by_job": 62400,
+    "by_value": 27188,
+    "duplicate": 18800,
+    "global_key": 17520,
+    "inclusive": 42600,
+    "inputs": 262564,
+    "order": 129600,
+    "prefix": 106540,
+    "valid": 114164,
+    "wait_as_time": 30352
+  },
+  "examples": {
+    "by_job": {
+      "before": 0,
+      "events": [
+        {
+          "arm": "left",
+          "id": "a",
+          "kind": "arrive",
+          "seen": 0,
+          "value": 0
+        },
+        {
+          "arm": "left",
+          "id": "a",
+          "kind": "wait",
+          "seen": 0,
+          "value": 0
+        }
+      ],
+      "expected": {
+        "left": {},
+        "right": {}
+      },
+      "mistaken": "invalid"
+    },
+    "by_value": {
+      "before": 2,
+      "events": [
+        {
+          "arm": "left",
+          "id": "a",
+          "kind": "arrive",
+          "seen": 2,
+          "value": 1
+        }
+      ],
+      "expected": {
+        "left": {},
+        "right": {}
+      },
+      "mistaken": {
+        "left": {
+          "a": {
+            "arrive": [
+              1,
+              2
+            ]
+          }
+        },
+        "right": {}
+      }
+    },
+    "global_key": {
+      "before": 0,
+      "events": [
+        {
+          "arm": "left",
+          "id": "a",
+          "kind": "arrive",
+          "seen": 0,
+          "value": 0
+        },
+        {
+          "arm": "right",
+          "id": "a",
+          "kind": "arrive",
+          "seen": 0,
+          "value": 0
+        }
+      ],
+      "expected": {
+        "left": {},
+        "right": {}
+      },
+      "mistaken": "invalid"
+    },
+    "inclusive": {
+      "before": 0,
+      "events": [
+        {
+          "arm": "left",
+          "id": "a",
+          "kind": "arrive",
+          "seen": 0,
+          "value": 0
+        }
+      ],
+      "expected": {
+        "left": {},
+        "right": {}
+      },
+      "mistaken": {
+        "left": {
+          "a": {
+            "arrive": [
+              0,
+              0
+            ]
+          }
+        },
+        "right": {}
+      }
+    },
+    "prefix": {
+      "before": 0,
+      "events": [
+        {
+          "arm": "left",
+          "id": "a",
+          "kind": "arrive",
+          "seen": 0,
+          "value": 0
+        },
+        {
+          "arm": "left",
+          "id": "a",
+          "kind": "arrive",
+          "seen": 0,
+          "value": 0
+        }
+      ],
+      "expected": "invalid",
+      "mistaken": {
+        "left": {},
+        "right": {}
+      }
+    },
+    "wait_as_time": {
+      "before": 0,
+      "events": [
+        {
+          "arm": "left",
+          "id": "a",
+          "kind": "wait",
+          "seen": 2,
+          "value": 3
+        }
+      ],
+      "expected": {
+        "left": {},
+        "right": {}
+      },
+      "mistaken": "invalid"
+    }
+  },
+  "reopens": {
+    "jobs": {
+      "left": [
+        [
+          0,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          0,
+          3,
+          4,
+          4
+        ]
+      ],
+      "right": [
+        [
+          0,
+          1,
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          1,
+          4,
+          5,
+          5
+        ]
+      ]
+    },
+    "reads": [
+      {
+        "before": 0,
+        "name": "cut",
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "result": {
+          "left": {},
+          "right": {}
+        },
+        "view": {
+          "actions": null,
+          "returned": null
+        }
+      },
+      {
+        "before": 1,
+        "name": "cut",
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "result": {
+          "left": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            }
+          },
+          "right": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            }
+          }
+        },
+        "view": {
+          "actions": null,
+          "returned": null
+        }
+      },
+      {
+        "before": 2,
+        "name": "cut",
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "result": {
+          "left": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            }
+          },
+          "right": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            }
+          }
+        },
+        "view": {
+          "actions": null,
+          "returned": null
+        }
+      },
+      {
+        "before": 3,
+        "name": "cut",
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "result": {
+          "left": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "done": [
+                2,
+                2
+              ],
+              "known": [
+                2,
+                2
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            }
+          },
+          "right": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "done": [
+                2,
+                2
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            }
+          }
+        },
+        "view": {
+          "actions": null,
+          "returned": null
+        }
+      },
+      {
+        "before": 4,
+        "name": "cut",
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "result": {
+          "left": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "done": [
+                2,
+                2
+              ],
+              "known": [
+                2,
+                2
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            },
+            "b": {
+              "arrive": [
+                3,
+                3
+              ],
+              "send": [
+                3,
+                3
+              ],
+              "wait": [
+                0,
+                3
+              ]
+            }
+          },
+          "right": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "done": [
+                2,
+                2
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            },
+            "b": {
+              "arrive": [
+                3,
+                3
+              ],
+              "wait": [
+                1,
+                3
+              ]
+            }
+          }
+        },
+        "view": {
+          "actions": [
+            0,
+            1
+          ],
+          "returned": null
+        }
+      },
+      {
+        "before": 5,
+        "name": "cut",
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "result": {
+          "left": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "done": [
+                2,
+                2
+              ],
+              "known": [
+                2,
+                2
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            },
+            "b": {
+              "arrive": [
+                3,
+                3
+              ],
+              "done": [
+                4,
+                4
+              ],
+              "known": [
+                4,
+                4
+              ],
+              "send": [
+                3,
+                3
+              ],
+              "wait": [
+                0,
+                3
+              ]
+            }
+          },
+          "right": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "done": [
+                2,
+                2
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            },
+            "b": {
+              "arrive": [
+                3,
+                3
+              ],
+              "send": [
+                4,
+                4
+              ],
+              "wait": [
+                1,
+                3
+              ]
+            }
+          }
+        },
+        "view": {
+          "actions": [
+            0,
+            1
+          ],
+          "returned": null
+        }
+      },
+      {
+        "before": 6,
+        "name": "cut",
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "result": {
+          "left": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "done": [
+                2,
+                2
+              ],
+              "known": [
+                2,
+                2
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            },
+            "b": {
+              "arrive": [
+                3,
+                3
+              ],
+              "done": [
+                4,
+                4
+              ],
+              "known": [
+                4,
+                4
+              ],
+              "send": [
+                3,
+                3
+              ],
+              "wait": [
+                0,
+                3
+              ]
+            }
+          },
+          "right": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "done": [
+                2,
+                2
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            },
+            "b": {
+              "arrive": [
+                3,
+                3
+              ],
+              "done": [
+                5,
+                5
+              ],
+              "known": [
+                5,
+                5
+              ],
+              "send": [
+                4,
+                4
+              ],
+              "wait": [
+                1,
+                3
+              ]
+            }
+          }
+        },
+        "view": {
+          "actions": [
+            0,
+            1
+          ],
+          "returned": null
+        }
+      },
+      {
+        "before": 12,
+        "name": "cut",
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "result": {
+          "left": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "done": [
+                2,
+                2
+              ],
+              "known": [
+                2,
+                2
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            },
+            "b": {
+              "arrive": [
+                3,
+                3
+              ],
+              "done": [
+                4,
+                4
+              ],
+              "known": [
+                4,
+                4
+              ],
+              "send": [
+                3,
+                3
+              ],
+              "wait": [
+                0,
+                3
+              ]
+            }
+          },
+          "right": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "done": [
+                2,
+                2
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            },
+            "b": {
+              "arrive": [
+                3,
+                3
+              ],
+              "done": [
+                5,
+                5
+              ],
+              "known": [
+                5,
+                5
+              ],
+              "send": [
+                4,
+                4
+              ],
+              "wait": [
+                1,
+                3
+              ]
+            }
+          }
+        },
+        "view": {
+          "actions": [
+            0,
+            1
+          ],
+          "returned": null
+        }
+      },
+      {
+        "before": 13,
+        "name": "cut",
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "result": {
+          "left": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "done": [
+                2,
+                2
+              ],
+              "known": [
+                2,
+                2
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            },
+            "b": {
+              "arrive": [
+                3,
+                3
+              ],
+              "done": [
+                4,
+                4
+              ],
+              "known": [
+                4,
+                4
+              ],
+              "send": [
+                3,
+                3
+              ],
+              "wait": [
+                0,
+                3
+              ]
+            }
+          },
+          "right": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "done": [
+                2,
+                2
+              ],
+              "known": [
+                4,
+                12
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            },
+            "b": {
+              "arrive": [
+                3,
+                3
+              ],
+              "done": [
+                5,
+                5
+              ],
+              "known": [
+                5,
+                5
+              ],
+              "send": [
+                4,
+                4
+              ],
+              "wait": [
+                1,
+                3
+              ]
+            }
+          }
+        },
+        "view": {
+          "actions": [
+            0,
+            1
+          ],
+          "returned": [
+            true,
+            false
+          ]
+        }
+      },
+      {
+        "before": 4,
+        "name": "reopen",
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "result": {
+          "left": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "done": [
+                2,
+                2
+              ],
+              "known": [
+                2,
+                2
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            },
+            "b": {
+              "arrive": [
+                3,
+                3
+              ],
+              "send": [
+                3,
+                3
+              ],
+              "wait": [
+                0,
+                3
+              ]
+            }
+          },
+          "right": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "done": [
+                2,
+                2
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            },
+            "b": {
+              "arrive": [
+                3,
+                3
+              ],
+              "wait": [
+                1,
+                3
+              ]
+            }
+          }
+        },
+        "view": {
+          "actions": [
+            0,
+            1
+          ],
+          "returned": null
+        }
+      },
+      {
+        "before": 4,
+        "name": "ties",
+        "order": [
+          3,
+          2,
+          1,
+          0,
+          5,
+          4,
+          8,
+          7,
+          6,
+          13,
+          12,
+          11,
+          10,
+          9,
+          16,
+          15,
+          14,
+          18,
+          17,
+          19
+        ],
+        "result": {
+          "left": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "done": [
+                2,
+                2
+              ],
+              "known": [
+                2,
+                2
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            },
+            "b": {
+              "arrive": [
+                3,
+                3
+              ],
+              "send": [
+                3,
+                3
+              ],
+              "wait": [
+                0,
+                3
+              ]
+            }
+          },
+          "right": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "done": [
+                2,
+                2
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            },
+            "b": {
+              "arrive": [
+                3,
+                3
+              ],
+              "wait": [
+                1,
+                3
+              ]
+            }
+          }
+        },
+        "view": {
+          "actions": [
+            0,
+            1
+          ],
+          "returned": null
+        }
+      },
+      {
+        "before": 0,
+        "name": "bad_order",
+        "order": [
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "result": "invalid",
+        "view": "invalid"
+      },
+      {
+        "before": 4,
+        "name": "late_duplicate",
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          19
+        ],
+        "result": "invalid",
+        "view": "invalid"
+      },
+      {
+        "before": 100,
+        "name": "never_arrived",
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "result": {
+          "left": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "done": [
+                2,
+                2
+              ],
+              "known": [
+                2,
+                2
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            },
+            "b": {
+              "arrive": [
+                3,
+                3
+              ],
+              "done": [
+                4,
+                4
+              ],
+              "known": [
+                4,
+                4
+              ],
+              "send": [
+                3,
+                3
+              ],
+              "wait": [
+                0,
+                3
+              ]
+            }
+          },
+          "right": {
+            "a": {
+              "arrive": [
+                0,
+                0
+              ],
+              "done": [
+                2,
+                2
+              ],
+              "send": [
+                1,
+                1
+              ],
+              "wait": [
+                1,
+                0
+              ]
+            },
+            "b": {
+              "arrive": [
+                3,
+                3
+              ],
+              "done": [
+                5,
+                5
+              ],
+              "known": [
+                5,
+                5
+              ],
+              "send": [
+                4,
+                4
+              ],
+              "wait": [
+                1,
+                3
+              ]
+            }
+          }
+        },
+        "view": {
+          "actions": [
+            0,
+            1
+          ],
+          "returned": null
+        }
+      }
+    ],
+    "stream": [
+      {
+        "arm": "left",
+        "id": "a",
+        "kind": "arrive",
+        "seen": 0,
+        "value": 0
+      },
+      {
+        "arm": "left",
+        "id": "a",
+        "kind": "wait",
+        "seen": 0,
+        "value": 1
+      },
+      {
+        "arm": "right",
+        "id": "a",
+        "kind": "arrive",
+        "seen": 0,
+        "value": 0
+      },
+      {
+        "arm": "right",
+        "id": "a",
+        "kind": "wait",
+        "seen": 0,
+        "value": 1
+      },
+      {
+        "arm": "left",
+        "id": "a",
+        "kind": "send",
+        "seen": 1,
+        "value": 1
+      },
+      {
+        "arm": "right",
+        "id": "a",
+        "kind": "send",
+        "seen": 1,
+        "value": 1
+      },
+      {
+        "arm": "left",
+        "id": "a",
+        "kind": "done",
+        "seen": 2,
+        "value": 2
+      },
+      {
+        "arm": "left",
+        "id": "a",
+        "kind": "known",
+        "seen": 2,
+        "value": 2
+      },
+      {
+        "arm": "right",
+        "id": "a",
+        "kind": "done",
+        "seen": 2,
+        "value": 2
+      },
+      {
+        "arm": "left",
+        "id": "b",
+        "kind": "arrive",
+        "seen": 3,
+        "value": 3
+      },
+      {
+        "arm": "left",
+        "id": "b",
+        "kind": "wait",
+        "seen": 3,
+        "value": 0
+      },
+      {
+        "arm": "left",
+        "id": "b",
+        "kind": "send",
+        "seen": 3,
+        "value": 3
+      },
+      {
+        "arm": "right",
+        "id": "b",
+        "kind": "arrive",
+        "seen": 3,
+        "value": 3
+      },
+      {
+        "arm": "right",
+        "id": "b",
+        "kind": "wait",
+        "seen": 3,
+        "value": 1
+      },
+      {
+        "arm": "left",
+        "id": "b",
+        "kind": "done",
+        "seen": 4,
+        "value": 4
+      },
+      {
+        "arm": "left",
+        "id": "b",
+        "kind": "known",
+        "seen": 4,
+        "value": 4
+      },
+      {
+        "arm": "right",
+        "id": "b",
+        "kind": "send",
+        "seen": 4,
+        "value": 4
+      },
+      {
+        "arm": "right",
+        "id": "b",
+        "kind": "done",
+        "seen": 5,
+        "value": 5
+      },
+      {
+        "arm": "right",
+        "id": "b",
+        "kind": "known",
+        "seen": 5,
+        "value": 5
+      },
+      {
+        "arm": "right",
+        "id": "a",
+        "kind": "known",
+        "seen": 12,
+        "value": 4
+      }
+    ]
+  }
+}
