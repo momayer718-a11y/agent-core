@@ -14,7 +14,9 @@ Agent Core 从一份单机执行账本出发，研究怎样用一套协议或命
 python3 -B -m corework warning-demo
 ```
 
-[研究判据](engineering/three/MATRIX.md) · [第一份预测为何失败](engineering/three/CONTROL.md) · [如何验证恢复](engineering/three/NOTES.md)
+[第三阶段结果](engineering/three/RESULTS.md) · [真实接手](engineering/three/HANDOFF.md) · [本机命令试用](engineering/three/PILOT.md) · [快速核验与完整复算](engineering/three/README.md)
+
+在两条同时运转的补给线上，做甲的工作却看见乙的表动了。只调整原有警报的去向，能否比第一次缺货早一步发现？[同一段工作，两条交货线](engineering/three/LINKS.md) · [第一份预测为何失败](engineering/three/CONTROL.md) · [回升到哪里才算正常](engineering/three/REPORT.md)
 
 ## 从一份工作清单接手
 
