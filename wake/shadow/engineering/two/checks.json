@@ -1,0 +1,24 @@
+[
+  {
+    "length": 0,
+    "rejected": 6,
+    "unknown": 1
+  },
+  {
+    "conflict": 60,
+    "length": 1,
+    "rejected": 384,
+    "verified": 4
+  },
+  {
+    "conflict": 4088,
+    "length": 2,
+    "rejected": 24576,
+    "verified": 8
+  },
+  {
+    "conflict": 262128,
+    "length": 3,
+    "verified": 16
+  }
+]
