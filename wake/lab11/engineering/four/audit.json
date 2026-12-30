@@ -1,0 +1,55 @@
+{
+  "capacities": {
+    "sync_allowed": [
+      1,
+      1,
+      2,
+      3,
+      6
+    ],
+    "sync_excluded": [
+      1,
+      2,
+      3,
+      6,
+      10
+    ]
+  },
+  "derived_stressed_pairs": {
+    "bins": {
+      "both_at_25": 144,
+      "neither_at_25": 144,
+      "only_one_at_25": 288
+    },
+    "queue": {
+      "both_at_25": 144,
+      "neither_at_25": 144,
+      "only_one_at_25": 288
+    }
+  },
+  "journal_events": 206,
+  "matched_values": 13197,
+  "pairs_per_site": {
+    "clean_pair": 576,
+    "different_T": 384,
+    "opposite_effect": 1152,
+    "pairs": 1152,
+    "same_visible": 1152
+  },
+  "sites": [
+    "bins",
+    "queue"
+  ],
+  "unpaired_per_site": {
+    "both": 1728,
+    "delay": 13824,
+    "dev": 432,
+    "dock": 13824,
+    "either": 1728,
+    "extra": 6912,
+    "main": 6912,
+    "missing": 13824,
+    "other": 1728,
+    "two_missing": 20736
+  }
+}
