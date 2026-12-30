@@ -14,7 +14,7 @@ Agent Core 从一份单机执行账本出发，研究怎样用一套协议或命
 python3 -B -m corework trace-demo
 ```
 
-[两条目标](engineering/four/PLAN.md) · [怎样在首错前检验实际交货方](engineering/four/STUDY.md)
+[第四阶段结果](engineering/four/RESULTS.md) · [两处等待](engineering/four/SCOPE.md) · [把备用车让给谁](engineering/four/ACTION.md) · [离线接手](engineering/four/HANDOFF.md) · [核对和复算](engineering/four/README.md)
 
 ## 旧经验还可靠吗？
 
