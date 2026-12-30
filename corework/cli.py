@@ -22,7 +22,7 @@ def parser():
         allow_abbrev=False,
         description="Agent Core · 本机工作清单与交接。只记录、核对和建议，不触发业务动作。",
     )
-    p.add_argument("--version", action="version", version="%(prog)s 0.4.2")
+    p.add_argument("--version", action="version", version="%(prog)s 0.5.0")
     p.add_argument("--root", default=".", help="受信任的本机工作区，默认为当前目录")
     p.add_argument("--since", help="核对外部保存的日志检查点，拒绝缺失或分叉的历史")
     commands = p.add_subparsers(dest="action", required=True)
@@ -131,18 +131,22 @@ def parser():
     sub.add_argument("case")
     sub.add_argument("--after", help="来自后续已完成运行的反例，停用出现过矛盾的请求")
     sub.add_argument("--assuming", help="只在所有相容解释与表一致时给建议")
+    from .balancecli import register as register_balance
     from .tracecli import register as register_trace
     from .warning import register
 
     register(add)
     register_trace(add)
+    register_balance(add)
     return p
 
 
 def dispatch(a):
-    from . import tracecli
+    from . import balancecli, tracecli
 
     op = a.action
+    if op in balancecli.COMMANDS:
+        return balancecli.dispatch(a), 0
     if op in tracecli.COMMANDS:
         return tracecli.dispatch(a), 0
     if op in (
