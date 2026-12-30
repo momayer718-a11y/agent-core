@@ -1,0 +1,1553 @@
+{
+  "counterexample": {
+    "training": [
+      "abab",
+      "aabb",
+      "aababb"
+    ],
+    "identical_records": true,
+    "case": {
+      "history": [
+        [
+          "a",
+          "y"
+        ],
+        [
+          "a",
+          "y"
+        ]
+      ],
+      "query": "a"
+    },
+    "learned": {
+      "advisory": true,
+      "output": "y",
+      "reason": "observed_agreement",
+      "depth": 0,
+      "support": {
+        "y": 3
+      },
+      "prefix_discarded": 0
+    },
+    "possible": [
+      "x",
+      "y"
+    ],
+    "combined": null,
+    "actual": [
+      "x",
+      "y"
+    ]
+  },
+  "training_runs": 96,
+  "seed": 8173,
+  "cases_per_condition": 512,
+  "choices": {
+    "lag1": {
+      "validation": {
+        "right": 360,
+        "wrong": 0,
+        "held": 0
+      },
+      "mask": 1
+    },
+    "lag2": {
+      "validation": {
+        "right": 360,
+        "wrong": 0,
+        "held": 0
+      },
+      "mask": 2
+    },
+    "lag4": {
+      "validation": {
+        "right": 0,
+        "wrong": 0,
+        "held": 360
+      },
+      "mask": 0
+    },
+    "bin1": {
+      "validation": {
+        "right": 318,
+        "wrong": 0,
+        "held": 42
+      },
+      "mask": 57
+    },
+    "bin2": {
+      "validation": {
+        "right": 305,
+        "wrong": 0,
+        "held": 55
+      },
+      "mask": 63
+    },
+    "bin4": {
+      "validation": {
+        "right": 278,
+        "wrong": 0,
+        "held": 82
+      },
+      "mask": 63
+    }
+  },
+  "settings": {
+    "lag1_to_1": {
+      "complete": {
+        "suffix": {
+          "right": 512,
+          "wrong": 0,
+          "held": 0
+        },
+        "known_family": {
+          "right": 510,
+          "wrong": 0,
+          "held": 2
+        },
+        "both": {
+          "right": 510,
+          "wrong": 0,
+          "held": 2
+        },
+        "old_only_guard": {
+          "right": 512,
+          "wrong": 0,
+          "held": 0
+        },
+        "selected": {
+          "right": 512,
+          "wrong": 0,
+          "held": 0
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      },
+      "last_reply": {
+        "suffix": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "known_family": {
+          "right": 506,
+          "wrong": 0,
+          "held": 6
+        },
+        "both": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "old_only_guard": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "selected": {
+          "right": 512,
+          "wrong": 0,
+          "held": 0
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      },
+      "fourth_step": {
+        "suffix": {
+          "right": 512,
+          "wrong": 0,
+          "held": 0
+        },
+        "known_family": {
+          "right": 498,
+          "wrong": 0,
+          "held": 14
+        },
+        "both": {
+          "right": 498,
+          "wrong": 0,
+          "held": 14
+        },
+        "old_only_guard": {
+          "right": 512,
+          "wrong": 0,
+          "held": 0
+        },
+        "selected": {
+          "right": 512,
+          "wrong": 0,
+          "held": 0
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      }
+    },
+    "lag1_to_2": {
+      "complete": {
+        "suffix": {
+          "right": 256,
+          "wrong": 256,
+          "held": 0
+        },
+        "known_family": {
+          "right": 506,
+          "wrong": 0,
+          "held": 6
+        },
+        "both": {
+          "right": 254,
+          "wrong": 0,
+          "held": 258
+        },
+        "old_only_guard": {
+          "right": 2,
+          "wrong": 2,
+          "held": 508
+        },
+        "selected": {
+          "right": 256,
+          "wrong": 256,
+          "held": 0
+        },
+        "first_wrong": {
+          "suffix": "aaaaaaaba",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": "aaaaaaaba",
+          "selected": "aaaaaaaba"
+        }
+      },
+      "last_reply": {
+        "suffix": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "known_family": {
+          "right": 502,
+          "wrong": 0,
+          "held": 10
+        },
+        "both": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "old_only_guard": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "selected": {
+          "right": 256,
+          "wrong": 256,
+          "held": 0
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": "aaaaaaaba"
+        }
+      },
+      "fourth_step": {
+        "suffix": {
+          "right": 256,
+          "wrong": 256,
+          "held": 0
+        },
+        "known_family": {
+          "right": 488,
+          "wrong": 0,
+          "held": 24
+        },
+        "both": {
+          "right": 248,
+          "wrong": 0,
+          "held": 264
+        },
+        "old_only_guard": {
+          "right": 8,
+          "wrong": 8,
+          "held": 496
+        },
+        "selected": {
+          "right": 256,
+          "wrong": 256,
+          "held": 0
+        },
+        "first_wrong": {
+          "suffix": "aaaaaaaba",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": "aaaaaaaba",
+          "selected": "aaaaaaaba"
+        }
+      }
+    },
+    "lag2_to_2": {
+      "complete": {
+        "suffix": {
+          "right": 512,
+          "wrong": 0,
+          "held": 0
+        },
+        "known_family": {
+          "right": 506,
+          "wrong": 0,
+          "held": 6
+        },
+        "both": {
+          "right": 506,
+          "wrong": 0,
+          "held": 6
+        },
+        "old_only_guard": {
+          "right": 512,
+          "wrong": 0,
+          "held": 0
+        },
+        "selected": {
+          "right": 512,
+          "wrong": 0,
+          "held": 0
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      },
+      "last_reply": {
+        "suffix": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "known_family": {
+          "right": 502,
+          "wrong": 0,
+          "held": 10
+        },
+        "both": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "old_only_guard": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "selected": {
+          "right": 512,
+          "wrong": 0,
+          "held": 0
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      },
+      "fourth_step": {
+        "suffix": {
+          "right": 512,
+          "wrong": 0,
+          "held": 0
+        },
+        "known_family": {
+          "right": 488,
+          "wrong": 0,
+          "held": 24
+        },
+        "both": {
+          "right": 488,
+          "wrong": 0,
+          "held": 24
+        },
+        "old_only_guard": {
+          "right": 512,
+          "wrong": 0,
+          "held": 0
+        },
+        "selected": {
+          "right": 512,
+          "wrong": 0,
+          "held": 0
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      }
+    },
+    "lag2_to_1": {
+      "complete": {
+        "suffix": {
+          "right": 256,
+          "wrong": 256,
+          "held": 0
+        },
+        "known_family": {
+          "right": 510,
+          "wrong": 0,
+          "held": 2
+        },
+        "both": {
+          "right": 256,
+          "wrong": 0,
+          "held": 256
+        },
+        "old_only_guard": {
+          "right": 2,
+          "wrong": 2,
+          "held": 508
+        },
+        "selected": {
+          "right": 256,
+          "wrong": 256,
+          "held": 0
+        },
+        "first_wrong": {
+          "suffix": "aaaaaaaba",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": "aaaaaaaba",
+          "selected": "aaaaaaaba"
+        }
+      },
+      "last_reply": {
+        "suffix": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "known_family": {
+          "right": 506,
+          "wrong": 0,
+          "held": 6
+        },
+        "both": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "old_only_guard": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "selected": {
+          "right": 256,
+          "wrong": 256,
+          "held": 0
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": "aaaaaaaba"
+        }
+      },
+      "fourth_step": {
+        "suffix": {
+          "right": 256,
+          "wrong": 256,
+          "held": 0
+        },
+        "known_family": {
+          "right": 498,
+          "wrong": 0,
+          "held": 14
+        },
+        "both": {
+          "right": 252,
+          "wrong": 0,
+          "held": 260
+        },
+        "old_only_guard": {
+          "right": 8,
+          "wrong": 8,
+          "held": 496
+        },
+        "selected": {
+          "right": 256,
+          "wrong": 256,
+          "held": 0
+        },
+        "first_wrong": {
+          "suffix": "aaaaaaaba",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": "aaaaaaaba",
+          "selected": "aaaaaaaba"
+        }
+      }
+    },
+    "lag2_to_4": {
+      "complete": {
+        "suffix": {
+          "right": 256,
+          "wrong": 256,
+          "held": 0
+        },
+        "known_family": {
+          "right": 506,
+          "wrong": 0,
+          "held": 6
+        },
+        "both": {
+          "right": 254,
+          "wrong": 0,
+          "held": 258
+        },
+        "old_only_guard": {
+          "right": 4,
+          "wrong": 4,
+          "held": 504
+        },
+        "selected": {
+          "right": 256,
+          "wrong": 256,
+          "held": 0
+        },
+        "first_wrong": {
+          "suffix": "aaaaaabaa",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": "aaaaaabaa",
+          "selected": "aaaaaabaa"
+        }
+      },
+      "last_reply": {
+        "suffix": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "known_family": {
+          "right": 502,
+          "wrong": 0,
+          "held": 10
+        },
+        "both": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "old_only_guard": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "selected": {
+          "right": 256,
+          "wrong": 256,
+          "held": 0
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": "aaaaaabaa"
+        }
+      },
+      "fourth_step": {
+        "suffix": {
+          "right": 256,
+          "wrong": 256,
+          "held": 0
+        },
+        "known_family": {
+          "right": 488,
+          "wrong": 0,
+          "held": 24
+        },
+        "both": {
+          "right": 252,
+          "wrong": 0,
+          "held": 260
+        },
+        "old_only_guard": {
+          "right": 16,
+          "wrong": 16,
+          "held": 480
+        },
+        "selected": {
+          "right": 256,
+          "wrong": 256,
+          "held": 0
+        },
+        "first_wrong": {
+          "suffix": "aaaaaabaa",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": "aaaaaabaa",
+          "selected": "aaaaaabaa"
+        }
+      }
+    },
+    "lag4_to_4": {
+      "complete": {
+        "suffix": {
+          "right": 261,
+          "wrong": 14,
+          "held": 237
+        },
+        "known_family": {
+          "right": 506,
+          "wrong": 0,
+          "held": 6
+        },
+        "both": {
+          "right": 255,
+          "wrong": 0,
+          "held": 257
+        },
+        "old_only_guard": {
+          "right": 261,
+          "wrong": 0,
+          "held": 251
+        },
+        "selected": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "first_wrong": {
+          "suffix": "aaababbab",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      },
+      "last_reply": {
+        "suffix": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "known_family": {
+          "right": 502,
+          "wrong": 0,
+          "held": 10
+        },
+        "both": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "old_only_guard": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "selected": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      },
+      "fourth_step": {
+        "suffix": {
+          "right": 261,
+          "wrong": 14,
+          "held": 237
+        },
+        "known_family": {
+          "right": 488,
+          "wrong": 0,
+          "held": 24
+        },
+        "both": {
+          "right": 243,
+          "wrong": 0,
+          "held": 269
+        },
+        "old_only_guard": {
+          "right": 261,
+          "wrong": 0,
+          "held": 251
+        },
+        "selected": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "first_wrong": {
+          "suffix": "aaababbab",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      }
+    },
+    "lag4_to_2": {
+      "complete": {
+        "suffix": {
+          "right": 164,
+          "wrong": 144,
+          "held": 204
+        },
+        "known_family": {
+          "right": 506,
+          "wrong": 0,
+          "held": 6
+        },
+        "both": {
+          "right": 162,
+          "wrong": 0,
+          "held": 350
+        },
+        "old_only_guard": {
+          "right": 4,
+          "wrong": 4,
+          "held": 504
+        },
+        "selected": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "first_wrong": {
+          "suffix": "aaaaaabaa",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": "aaaaaabaa",
+          "selected": null
+        }
+      },
+      "last_reply": {
+        "suffix": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "known_family": {
+          "right": 502,
+          "wrong": 0,
+          "held": 10
+        },
+        "both": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "old_only_guard": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "selected": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      },
+      "fourth_step": {
+        "suffix": {
+          "right": 164,
+          "wrong": 144,
+          "held": 204
+        },
+        "known_family": {
+          "right": 488,
+          "wrong": 0,
+          "held": 24
+        },
+        "both": {
+          "right": 158,
+          "wrong": 0,
+          "held": 354
+        },
+        "old_only_guard": {
+          "right": 13,
+          "wrong": 10,
+          "held": 489
+        },
+        "selected": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "first_wrong": {
+          "suffix": "aaaaaabaa",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": "aaaaaabaa",
+          "selected": null
+        }
+      }
+    },
+    "bin1_to_1": {
+      "complete": {
+        "suffix": {
+          "right": 512,
+          "wrong": 0,
+          "held": 0
+        },
+        "known_family": {
+          "right": 491,
+          "wrong": 0,
+          "held": 21
+        },
+        "both": {
+          "right": 491,
+          "wrong": 0,
+          "held": 21
+        },
+        "old_only_guard": {
+          "right": 512,
+          "wrong": 0,
+          "held": 0
+        },
+        "selected": {
+          "right": 480,
+          "wrong": 0,
+          "held": 32
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      },
+      "last_reply": {
+        "suffix": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "known_family": {
+          "right": 478,
+          "wrong": 0,
+          "held": 34
+        },
+        "both": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "old_only_guard": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "selected": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      },
+      "fourth_step": {
+        "suffix": {
+          "right": 512,
+          "wrong": 0,
+          "held": 0
+        },
+        "known_family": {
+          "right": 475,
+          "wrong": 0,
+          "held": 37
+        },
+        "both": {
+          "right": 475,
+          "wrong": 0,
+          "held": 37
+        },
+        "old_only_guard": {
+          "right": 512,
+          "wrong": 0,
+          "held": 0
+        },
+        "selected": {
+          "right": 480,
+          "wrong": 0,
+          "held": 32
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      }
+    },
+    "bin1_to_2": {
+      "complete": {
+        "suffix": {
+          "right": 427,
+          "wrong": 85,
+          "held": 0
+        },
+        "known_family": {
+          "right": 463,
+          "wrong": 0,
+          "held": 49
+        },
+        "both": {
+          "right": 399,
+          "wrong": 0,
+          "held": 113
+        },
+        "old_only_guard": {
+          "right": 89,
+          "wrong": 21,
+          "held": 402
+        },
+        "selected": {
+          "right": 407,
+          "wrong": 85,
+          "held": 20
+        },
+        "first_wrong": {
+          "suffix": "aaaaaaabb",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": "abababbaa",
+          "selected": "aaaaaaabb"
+        }
+      },
+      "last_reply": {
+        "suffix": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "known_family": {
+          "right": 449,
+          "wrong": 0,
+          "held": 63
+        },
+        "both": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "old_only_guard": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "selected": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      },
+      "fourth_step": {
+        "suffix": {
+          "right": 427,
+          "wrong": 85,
+          "held": 0
+        },
+        "known_family": {
+          "right": 431,
+          "wrong": 0,
+          "held": 81
+        },
+        "both": {
+          "right": 381,
+          "wrong": 0,
+          "held": 131
+        },
+        "old_only_guard": {
+          "right": 139,
+          "wrong": 33,
+          "held": 340
+        },
+        "selected": {
+          "right": 407,
+          "wrong": 85,
+          "held": 20
+        },
+        "first_wrong": {
+          "suffix": "aaaaaaabb",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": "abaaaaabb",
+          "selected": "aaaaaaabb"
+        }
+      }
+    },
+    "bin2_to_2": {
+      "complete": {
+        "suffix": {
+          "right": 502,
+          "wrong": 0,
+          "held": 10
+        },
+        "known_family": {
+          "right": 463,
+          "wrong": 0,
+          "held": 49
+        },
+        "both": {
+          "right": 455,
+          "wrong": 0,
+          "held": 57
+        },
+        "old_only_guard": {
+          "right": 502,
+          "wrong": 0,
+          "held": 10
+        },
+        "selected": {
+          "right": 449,
+          "wrong": 0,
+          "held": 63
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      },
+      "last_reply": {
+        "suffix": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "known_family": {
+          "right": 449,
+          "wrong": 0,
+          "held": 63
+        },
+        "both": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "old_only_guard": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "selected": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      },
+      "fourth_step": {
+        "suffix": {
+          "right": 491,
+          "wrong": 0,
+          "held": 21
+        },
+        "known_family": {
+          "right": 431,
+          "wrong": 0,
+          "held": 81
+        },
+        "both": {
+          "right": 429,
+          "wrong": 0,
+          "held": 83
+        },
+        "old_only_guard": {
+          "right": 491,
+          "wrong": 0,
+          "held": 21
+        },
+        "selected": {
+          "right": 449,
+          "wrong": 0,
+          "held": 63
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      }
+    },
+    "bin2_to_1": {
+      "complete": {
+        "suffix": {
+          "right": 420,
+          "wrong": 84,
+          "held": 8
+        },
+        "known_family": {
+          "right": 491,
+          "wrong": 0,
+          "held": 21
+        },
+        "both": {
+          "right": 420,
+          "wrong": 0,
+          "held": 92
+        },
+        "old_only_guard": {
+          "right": 87,
+          "wrong": 20,
+          "held": 405
+        },
+        "selected": {
+          "right": 320,
+          "wrong": 64,
+          "held": 128
+        },
+        "first_wrong": {
+          "suffix": "aaaaaaabb",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": "abababbaa",
+          "selected": "aaaaaaabb"
+        }
+      },
+      "last_reply": {
+        "suffix": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "known_family": {
+          "right": 478,
+          "wrong": 0,
+          "held": 34
+        },
+        "both": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "old_only_guard": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "selected": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      },
+      "fourth_step": {
+        "suffix": {
+          "right": 416,
+          "wrong": 80,
+          "held": 16
+        },
+        "known_family": {
+          "right": 475,
+          "wrong": 0,
+          "held": 37
+        },
+        "both": {
+          "right": 416,
+          "wrong": 0,
+          "held": 96
+        },
+        "old_only_guard": {
+          "right": 129,
+          "wrong": 27,
+          "held": 356
+        },
+        "selected": {
+          "right": 320,
+          "wrong": 64,
+          "held": 128
+        },
+        "first_wrong": {
+          "suffix": "aaaaaaabb",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": "abaaaaabb",
+          "selected": "aaaaaaabb"
+        }
+      }
+    },
+    "bin2_to_4": {
+      "complete": {
+        "suffix": {
+          "right": 439,
+          "wrong": 64,
+          "held": 9
+        },
+        "known_family": {
+          "right": 463,
+          "wrong": 0,
+          "held": 49
+        },
+        "both": {
+          "right": 419,
+          "wrong": 0,
+          "held": 93
+        },
+        "old_only_guard": {
+          "right": 238,
+          "wrong": 27,
+          "held": 247
+        },
+        "selected": {
+          "right": 365,
+          "wrong": 37,
+          "held": 110
+        },
+        "first_wrong": {
+          "suffix": "aaaaaabbb",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": "aababbaaa",
+          "selected": "aaaaaabbb"
+        }
+      },
+      "last_reply": {
+        "suffix": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "known_family": {
+          "right": 449,
+          "wrong": 0,
+          "held": 63
+        },
+        "both": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "old_only_guard": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "selected": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      },
+      "fourth_step": {
+        "suffix": {
+          "right": 426,
+          "wrong": 61,
+          "held": 25
+        },
+        "known_family": {
+          "right": 413,
+          "wrong": 0,
+          "held": 99
+        },
+        "both": {
+          "right": 393,
+          "wrong": 0,
+          "held": 119
+        },
+        "old_only_guard": {
+          "right": 289,
+          "wrong": 41,
+          "held": 182
+        },
+        "selected": {
+          "right": 365,
+          "wrong": 37,
+          "held": 110
+        },
+        "first_wrong": {
+          "suffix": "aaaaaabbb",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": "aabaaabbb",
+          "selected": "aaaaaabbb"
+        }
+      }
+    },
+    "bin4_to_4": {
+      "complete": {
+        "suffix": {
+          "right": 467,
+          "wrong": 7,
+          "held": 38
+        },
+        "known_family": {
+          "right": 463,
+          "wrong": 0,
+          "held": 49
+        },
+        "both": {
+          "right": 424,
+          "wrong": 0,
+          "held": 88
+        },
+        "old_only_guard": {
+          "right": 467,
+          "wrong": 0,
+          "held": 45
+        },
+        "selected": {
+          "right": 389,
+          "wrong": 0,
+          "held": 123
+        },
+        "first_wrong": {
+          "suffix": "aaaababaa",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      },
+      "last_reply": {
+        "suffix": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "known_family": {
+          "right": 449,
+          "wrong": 0,
+          "held": 63
+        },
+        "both": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "old_only_guard": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "selected": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      },
+      "fourth_step": {
+        "suffix": {
+          "right": 422,
+          "wrong": 1,
+          "held": 89
+        },
+        "known_family": {
+          "right": 413,
+          "wrong": 0,
+          "held": 99
+        },
+        "both": {
+          "right": 384,
+          "wrong": 0,
+          "held": 128
+        },
+        "old_only_guard": {
+          "right": 421,
+          "wrong": 0,
+          "held": 91
+        },
+        "selected": {
+          "right": 389,
+          "wrong": 0,
+          "held": 123
+        },
+        "first_wrong": {
+          "suffix": "aaaababaa",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      }
+    },
+    "bin4_to_2": {
+      "complete": {
+        "suffix": {
+          "right": 447,
+          "wrong": 36,
+          "held": 29
+        },
+        "known_family": {
+          "right": 463,
+          "wrong": 0,
+          "held": 49
+        },
+        "both": {
+          "right": 426,
+          "wrong": 0,
+          "held": 86
+        },
+        "old_only_guard": {
+          "right": 231,
+          "wrong": 22,
+          "held": 259
+        },
+        "selected": {
+          "right": 406,
+          "wrong": 21,
+          "held": 85
+        },
+        "first_wrong": {
+          "suffix": "aaaaaabbb",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": "aabababaa",
+          "selected": "aaaaaabbb"
+        }
+      },
+      "last_reply": {
+        "suffix": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "known_family": {
+          "right": 449,
+          "wrong": 0,
+          "held": 63
+        },
+        "both": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "old_only_guard": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "selected": {
+          "right": 0,
+          "wrong": 0,
+          "held": 512
+        },
+        "first_wrong": {
+          "suffix": null,
+          "known_family": null,
+          "both": null,
+          "old_only_guard": null,
+          "selected": null
+        }
+      },
+      "fourth_step": {
+        "suffix": {
+          "right": 437,
+          "wrong": 26,
+          "held": 49
+        },
+        "known_family": {
+          "right": 431,
+          "wrong": 0,
+          "held": 81
+        },
+        "both": {
+          "right": 407,
+          "wrong": 0,
+          "held": 105
+        },
+        "old_only_guard": {
+          "right": 249,
+          "wrong": 15,
+          "held": 248
+        },
+        "selected": {
+          "right": 406,
+          "wrong": 21,
+          "held": 85
+        },
+        "first_wrong": {
+          "suffix": "aaaaaabbb",
+          "known_family": null,
+          "both": null,
+          "old_only_guard": "aabababaa",
+          "selected": "aaaaaabbb"
+        }
+      }
+    }
+  }
+}
