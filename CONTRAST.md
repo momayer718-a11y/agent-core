@@ -59,6 +59,46 @@ core audit-contrast review --cut 65 --check "$(contrast_checkpoint prior.json)" 
 - 写入后丢回执，原检查点、原截止和原批内容原序重试，拿回原回执及 `replayed=true`。其他写者已抢先登记，先复查再决定处理方式。`--check` 验证检查点属于所选截面或更早，若要严格核对同一版，另比对返回的 `checkpoint`。`--cut` 仅接受已登记的截止。旧截面也先验整本，后段损坏不会静默忽略。没有外存的较新检查点就无法识别所有回退。检查点不能认证来源。
 - 单次比较和保存记录都不接外部系统。目录与工作账本、`balance` 等分开。不要把示例回执、输入或其他文件放进专用目录。使用受信单机，避免不可信写者和同时更换目录。
 
+## 两方省时，第三方有没有吃亏
+
+0.6.1 增加可选的 `--scope`。适用于原始到货相同、要把几方的代价合起来核对的记录。两处本来就有不同到货时，仍可用不带此选项的 `contrast` 看经历差别。没有受检范围时，每方只统计两处已配齐的子集。
+
+```sh
+core scope-demo
+core scope-demo --case > three.json
+core scope-demo --scope > required.json
+core scope-id required.json > coverage.json
+scope_mark=$(python3 -c 'import json; print(json.load(open("coverage.json"))["scope_id"])')
+core contrast three.json --before 9 --scope required.json --expect-scope "$scope_mark" --text
+core contrast three.json --before 10 --scope required.json --expect-scope "$scope_mark" --text
+```
+
+A 原来等两拍才交，C 能先办完。右边 A 立即递交，和 C 同拍，按例子里固定的次序 A 先做。A 省两拍，B 没变，C 多三拍且超时一件。三方总计反而多花一拍。截止 9 前 B 的结果还没到，程序暂不合计。
+
+### 先定范围，再收证据
+
+另存一个 JSON 文件，包含以下五个字段。沿用决定时间线的编号、时间单位和严格截止。可直接查看示例 `required.json`。
+
+|字段|填写方式|
+|---|---|
+|`order`|预期的全批清单，含所有需要查的下游。与记录中的各方、工作和次序逐项对照|
+|`primary`|主要关心的一方或几方名称，非空且不重复。未列入这一组的其他方另外计算|
+|`limits`|为每一方给定非负整数时限。原始到达到完成的时长严格超过它算超时|
+|`required`|需要对齐的 1 至 16 个条件名，格式同工作名，不能重复|
+|`conditions`|含 `left` 和 `right` 两张表。每张按条件名、工作名依次索引，每格为非负整数值与审计收件拍组成的数组。遗漏或空值记缺证|
+
+例如 `"service":{"a":[3,0]}` 表示工作 a 的声明服务量为 3，审计方在第 0 拍收到。每项条件须覆盖清单中每件工作。请独立提供会影响比较的工况，不能从结论反推条件。初次固定范围时 `conditions` 可以是 `{"left":{},"right":{}}`。
+
+`scope-id` 给出清单、重点分组、时限和条件名称的指纹。提前在范围文件以外保存，用 `--expect-scope` 核对。后来的条件读数不会改动这个指纹，实际可见读数进入本次复核的 `evidence`。少列一方又同步改动清单，要靠外存指纹才能发现。指纹不证明范围无遗漏或声明真实。
+
+直接读取与 `audit-contrast` 均可加这两个选项。`audit-contrast` 把范围结果放在 `scope`，另给出的范围文件不会写入原册，也不由原检查点背书。复核旧判断须同时保留当时的范围文件。原册不能防止后来提供的条件被倒填时间。
+
+- `different` 表示已见成员、工作次序、到达或外因不一致。`unknown` 表示仍缺必要条件，`incomplete` 表示时间凭据未齐。这三种情况都不提供 `summary` 和 `view`。输入或指纹无效才以错误状态退出。要定位单件缺证可再用普通的 `contrast` 查看原记录。
+- `matched` 仅表示按输入可核对。`summary.by_side` 的 `left`、`right`、`change` 依次列总耗时、最慢单件、超时件数，变化为右减左。任一项增加即列入 `harmed`。即使三项都未增加，也要查 `slower` 逐件变慢名单。
+- `primary`、`others`、`all` 分别核对关注各方、其余各方和全部。没有另列其他方时 `others` 为空，无法评价范围之外的影响。`--text --focus ID` 在条件齐备后还会显示这件的历史。
+
+[为什么增加这项检查](engineering/six/SCOPE.md)
+
 ## 输入的两个部分
 
 `order` 把工作按各方自己的到达次序列出，例如 `{"A":["A1","A2"],"B":["B1"]}`。左右两份记录声明使用同一批标识和同一方内次序。1 至 8 方，合计 1 至 128 件。方名和工作名用 1 至 64 个 ASCII 字母、数字、下划线、点或短横线，首字符为字母或数字。工作名全局唯一。各方到达严格递增，跨方可同拍。

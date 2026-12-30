@@ -8,7 +8,7 @@ Agent Core 从一份单机执行账本出发，研究怎样用一套协议或命
 
 ## 改掉习惯之前，自己知道什么？
 
-**[本机 0.6 · 决定时的经历](CONTRAST.md)**　运行 `python3 -B -m corework contrast-demo`，再加 `--unheard` 试一次。同一件工作已经完成，本方可能已经知道，也可能暂时收不到结果。工具分开列出最早可见差别、最早行动分歧和审计凭据到齐的时刻，指出哪件工作付出了代价。可以保存旧结果交给下一班复核。
+**[本机 0.6.1 · 决定时的经历](CONTRAST.md)**　运行 `python3 -B -m corework contrast-demo`，再加 `--unheard` 试一次。同一件工作已经完成，本方可能已经知道，也可能暂时收不到结果。工具分开列出最早可见差别、最早行动分歧和审计凭据到齐的时刻，指出哪件工作付出了代价。可以保存旧结果交给下一班复核。再运行 `python3 -B -m corework scope-demo`，看看 A 省两拍的同时，C 为什么多花三拍。
 
 [第六阶段目标](engineering/six/PLAN.md) · [一次误停](engineering/six/FIRST.md) · [同样的过去与相反的选择](engineering/six/SECOND.md)
 
