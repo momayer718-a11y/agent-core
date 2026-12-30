@@ -1,0 +1,117 @@
+{
+  "common_events": [
+    {
+      "hold": true,
+      "id": "job",
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "op": "predict",
+      "proposal": "ready",
+      "query": "A",
+      "tick": 7,
+      "version": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "id": "job",
+      "op": "observe",
+      "outcome": "busy",
+      "tick": 7
+    }
+  ],
+  "contests": {
+    "different": [
+      "conflict",
+      "new"
+    ],
+    "same": [
+      "new",
+      "same"
+    ]
+  },
+  "interruptions": {
+    "guarded": [
+      {
+        "cut": "before",
+        "hold": false,
+        "interrupted": "S",
+        "next_blocked": true,
+        "order": "SQPRO"
+      },
+      {
+        "cut": "after",
+        "hold": false,
+        "interrupted": "S",
+        "next_blocked": false,
+        "order": "SQPRO"
+      },
+      {
+        "cut": "before",
+        "hold": false,
+        "interrupted": "P",
+        "next_blocked": true,
+        "order": "SQPRO"
+      },
+      {
+        "cut": "after",
+        "hold": false,
+        "interrupted": "P",
+        "next_blocked": false,
+        "order": "SQPRO"
+      }
+    ],
+    "plain": {
+      "effective_scope": "after",
+      "hold": true,
+      "order": "QRSPO",
+      "prediction_before_result": false
+    }
+  },
+  "last_write": {
+    "effective_scope": "after",
+    "hold": true,
+    "order": "SQRSPO",
+    "prediction_before_result": false
+  },
+  "schedules": [
+    {
+      "accepted_prefix": "",
+      "effective_scope": "after",
+      "hold": true,
+      "order": "QRSPO",
+      "prediction_before_result": false
+    },
+    {
+      "accepted_prefix": "",
+      "effective_scope": "onsite",
+      "hold": true,
+      "order": "QSPRO",
+      "prediction_before_result": true
+    },
+    {
+      "accepted_prefix": "",
+      "effective_scope": "onsite",
+      "hold": true,
+      "order": "QSRPO",
+      "prediction_before_result": false
+    },
+    {
+      "accepted_prefix": "SQPRO",
+      "effective_scope": "advance",
+      "hold": true,
+      "order": "SQPRO",
+      "prediction_before_result": true
+    },
+    {
+      "accepted_prefix": "SQ",
+      "effective_scope": "advance",
+      "hold": true,
+      "order": "SQRPO",
+      "prediction_before_result": false
+    }
+  ],
+  "side_channel": {
+    "effective_scope": "after",
+    "hold": true,
+    "order": "XSQPRO",
+    "prediction_before_result": false
+  }
+}
