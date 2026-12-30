@@ -34,16 +34,16 @@ def independent():
             cost += int(held and not failed)
             missed += int(failed and not held)
             length = 2 + 92 * row if case == "spacing" else 1 + 55 * row
-        expected[case] = dict(
-            sessions=8,
-            calls=192,
-            first=8 * int(bool(first)),
-            flagged=8 * flagged,
-            rejected=8 * rejected,
-            remaining=8 * missed,
-            false_holds=8 * cost,
-            other_holds=0,
-        )
+        expected[case] = {
+            "sessions": 8,
+            "calls": 192,
+            "first": 8 * int(bool(first)),
+            "flagged": 8 * flagged,
+            "rejected": 8 * rejected,
+            "remaining": 8 * missed,
+            "false_holds": 8 * cost,
+            "other_holds": 0,
+        }
     return expected
 
 

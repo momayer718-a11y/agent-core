@@ -73,13 +73,13 @@ def verify(family, seeds, report):
     matched = defaultdict(Counter)
     firsts = {}
     for seed in seeds:
-        w, l = reconstruct(family, seed)
-        levels = recovery(family, seed, w)
+        wiring, ranges = reconstruct(family, seed)
+        levels = recovery(family, seed, wiring)
         direct = Machine(family, seed)
         labels = direct.q
         threshold = direct.onset - 1
-        columns = [w[q] for q in labels]
-        limits = [l[q] for q in labels]
+        columns = [wiring[q] for q in labels]
+        limits = [ranges[q] for q in labels]
         queries = [direct.schedule.randrange(4) for _ in range(SIZE)]
         hidden = {
             i for i, j in enumerate(queries) if direct.draw(j, "wear")[1] != "ready"
