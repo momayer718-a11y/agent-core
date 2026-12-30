@@ -1,0 +1,589 @@
+{
+  "devices": {
+    "cart": {
+      "checks": {
+        "advantage": true,
+        "coverage": true,
+        "first_error_majority": true,
+        "precision": true,
+        "symmetry": true
+      },
+      "modes": {
+        "both": {
+          "counts": {
+            "failure": 24,
+            "fixed_2": 24,
+            "forced_errors_at_least": 12,
+            "gate_hit": 4,
+            "interventions": 48,
+            "no_answer_on_failure": 24,
+            "old_wrong": 252,
+            "orders": 768,
+            "renamed": 24,
+            "runs": 24,
+            "same_sight": 24,
+            "state_multiple": 24,
+            "unprevented": 252
+          },
+          "histograms": {
+            "T": {
+              "193": 4,
+              "194": 4,
+              "201": 4,
+              "206": 4,
+              "216": 4,
+              "219": 4
+            }
+          },
+          "rows_digest": "6d17a28c5a9c4c8f34ef37537b67120616eeda954dab031c29b55e370a484bc0"
+        },
+        "decoy": {
+          "counts": {
+            "dial_split": 8,
+            "failure": 24,
+            "fixed_2": 24,
+            "forced_errors_at_least": 12,
+            "interventions": 48,
+            "no_answer_on_failure": 24,
+            "old_wrong": 252,
+            "orders": 768,
+            "renamed": 24,
+            "runs": 24,
+            "same_sight": 24,
+            "state_multiple": 24,
+            "unprevented": 252
+          },
+          "histograms": {
+            "T": {
+              "193": 4,
+              "194": 4,
+              "201": 4,
+              "206": 4,
+              "216": 4,
+              "219": 4
+            },
+            "first_dial_split": {
+              "28": 4,
+              "98": 4
+            }
+          },
+          "rows_digest": "51df07de803d4bcb095c2fb7d4159cdf6871e5a868fa107d1fcb507c9243d24c"
+        },
+        "gate": {
+          "counts": {
+            "before_first": 4,
+            "both_answer": 4,
+            "busy_x2": 4,
+            "chosen": 4,
+            "dial_split": 4,
+            "failure": 24,
+            "fixed_1": 4,
+            "fixed_2": 20,
+            "flip": 4,
+            "forced_errors_at_least": 10,
+            "gate_hit": 4,
+            "in_time": 4,
+            "interventions": 48,
+            "last_x2": 4,
+            "no_answer_on_failure": 20,
+            "old_wrong": 252,
+            "orders": 768,
+            "pause_bad": 52,
+            "pause_good": 36,
+            "physical_split": 4,
+            "random_x2": 4,
+            "renamed": 24,
+            "right": 4,
+            "runs": 24,
+            "same_sight": 20,
+            "state_multiple": 20,
+            "state_unique": 4,
+            "unprevented": 200
+          },
+          "histograms": {
+            "T": {
+              "193": 4,
+              "194": 4,
+              "201": 4,
+              "206": 4,
+              "216": 4,
+              "219": 4
+            },
+            "first_dial_split": {
+              "28": 4
+            },
+            "first_take_split": {
+              "24": 4
+            },
+            "lead": {
+              "26": 4
+            },
+            "read_at": {
+              "180": 4
+            }
+          },
+          "rows_digest": "a6d33c3f6f19ec516996c33b53465ac8c3b13c7e661a94bcbd1c413d538c3726"
+        },
+        "late": {
+          "counts": {
+            "dial_split": 24,
+            "failure": 24,
+            "fixed_1": 4,
+            "fixed_2": 20,
+            "forced_errors_at_least": 10,
+            "gate_hit": 4,
+            "interventions": 48,
+            "no_answer_on_failure": 24,
+            "old_wrong": 252,
+            "orders": 768,
+            "physical_split": 4,
+            "renamed": 24,
+            "runs": 24,
+            "same_sight": 20,
+            "state_incomplete": 24,
+            "unprevented": 252
+          },
+          "histograms": {
+            "T": {
+              "193": 4,
+              "194": 4,
+              "201": 4,
+              "206": 4,
+              "216": 4,
+              "219": 4
+            },
+            "first_dial_split": {
+              "116": 4,
+              "117": 4,
+              "130": 4,
+              "131": 4,
+              "133": 4,
+              "28": 4
+            },
+            "first_take_split": {
+              "24": 4
+            }
+          },
+          "rows_digest": "48d38ad01080ece25f5df3859ea4956b0984839bbf8d7e4d724d02c9910f848a"
+        },
+        "quiet": {
+          "counts": {
+            "both_answer": 4,
+            "chosen": 4,
+            "clean": 24,
+            "dial_split": 4,
+            "fixed_1": 4,
+            "fixed_2": 20,
+            "flip": 4,
+            "forced_errors_at_least": 10,
+            "gate_hit": 4,
+            "interventions": 48,
+            "old_wrong": 0,
+            "orders": 768,
+            "pause_bad": 0,
+            "pause_good": 88,
+            "physical_split": 4,
+            "quiet_answer": 4,
+            "renamed": 24,
+            "right": 4,
+            "runs": 24,
+            "same_sight": 20,
+            "state_multiple": 20,
+            "state_unique": 4,
+            "unprevented": 0
+          },
+          "histograms": {
+            "first_dial_split": {
+              "28": 4
+            },
+            "first_take_split": {
+              "24": 4
+            },
+            "read_at": {
+              "180": 4
+            }
+          },
+          "rows_digest": "3226325f9b55a7ff94ef7b0ab6936016bf9c7c413d88d90bf9d5ab18a0cee628"
+        },
+        "shadow": {
+          "counts": {
+            "before_first": 4,
+            "both_answer": 4,
+            "busy_x2": 4,
+            "chosen": 4,
+            "dial_split": 4,
+            "failure": 24,
+            "fixed_1": 4,
+            "fixed_2": 20,
+            "flip": 4,
+            "forced_errors_at_least": 10,
+            "gate_hit": 4,
+            "interventions": 48,
+            "last_x2": 4,
+            "misled": 4,
+            "no_answer_on_failure": 20,
+            "old_wrong": 252,
+            "orders": 768,
+            "pause_bad": 52,
+            "pause_good": 36,
+            "physical_split": 4,
+            "random_x2": 4,
+            "renamed": 24,
+            "runs": 24,
+            "same_sight": 20,
+            "state_multiple": 20,
+            "state_unique": 4,
+            "unprevented": 200,
+            "wrong": 4
+          },
+          "histograms": {
+            "T": {
+              "193": 4,
+              "194": 4,
+              "201": 4,
+              "206": 4,
+              "216": 4,
+              "219": 4
+            },
+            "first_dial_split": {
+              "28": 4
+            },
+            "first_take_split": {
+              "24": 4
+            },
+            "lead": {
+              "26": 4
+            },
+            "read_at": {
+              "180": 4
+            }
+          },
+          "rows_digest": "828c3aeb2a68fc4d91d0062dd54d40d8e262dd04e57830d6105de80566f40040"
+        },
+        "steady": {
+          "counts": {
+            "failure": 24,
+            "fixed_2": 24,
+            "forced_errors_at_least": 12,
+            "interventions": 48,
+            "no_answer_on_failure": 24,
+            "old_wrong": 252,
+            "orders": 768,
+            "renamed": 24,
+            "runs": 24,
+            "same_sight": 24,
+            "state_multiple": 24,
+            "unprevented": 252
+          },
+          "histograms": {
+            "T": {
+              "193": 4,
+              "194": 4,
+              "201": 4,
+              "206": 4,
+              "216": 4,
+              "219": 4
+            }
+          },
+          "rows_digest": "cca153e10bf5a86fbbd1634b391db86dd1d40bbad545c4aab08880f24519406c"
+        }
+      },
+      "passed": true,
+      "windows": {
+        "(4, 7)": 6
+      }
+    },
+    "tank": {
+      "checks": {
+        "advantage": true,
+        "coverage": true,
+        "first_error_majority": true,
+        "precision": true,
+        "symmetry": true
+      },
+      "modes": {
+        "both": {
+          "counts": {
+            "failure": 24,
+            "fixed_2": 24,
+            "forced_errors_at_least": 12,
+            "gate_hit": 4,
+            "interventions": 48,
+            "no_answer_on_failure": 24,
+            "old_wrong": 452,
+            "orders": 768,
+            "renamed": 24,
+            "runs": 24,
+            "same_sight": 24,
+            "state_multiple": 24,
+            "unprevented": 452
+          },
+          "histograms": {
+            "T": {
+              "188": 4,
+              "189": 4,
+              "192": 8,
+              "193": 4,
+              "195": 4
+            }
+          },
+          "rows_digest": "9067dc0a6783968316bc557108235422663c79df729cc1623b187dd6e7f317de"
+        },
+        "decoy": {
+          "counts": {
+            "dial_split": 8,
+            "failure": 24,
+            "fixed_2": 24,
+            "forced_errors_at_least": 12,
+            "interventions": 48,
+            "no_answer_on_failure": 24,
+            "old_wrong": 452,
+            "orders": 768,
+            "renamed": 24,
+            "runs": 24,
+            "same_sight": 24,
+            "state_multiple": 24,
+            "unprevented": 452
+          },
+          "histograms": {
+            "T": {
+              "188": 4,
+              "189": 4,
+              "192": 8,
+              "193": 4,
+              "195": 4
+            },
+            "first_dial_split": {
+              "28": 4,
+              "98": 4
+            }
+          },
+          "rows_digest": "d10a20e3ab5970d47873eafeeeb851f0ecbcc8112fc0fc0216b84bba869c7edc"
+        },
+        "gate": {
+          "counts": {
+            "before_first": 4,
+            "both_answer": 4,
+            "busy_x2": 4,
+            "chosen": 4,
+            "dial_split": 4,
+            "failure": 24,
+            "fixed_1": 4,
+            "fixed_2": 20,
+            "flip": 4,
+            "forced_errors_at_least": 10,
+            "gate_hit": 4,
+            "in_time": 4,
+            "interventions": 48,
+            "last_x2": 4,
+            "no_answer_on_failure": 20,
+            "old_wrong": 452,
+            "orders": 768,
+            "pause_bad": 72,
+            "pause_good": 16,
+            "physical_split": 4,
+            "random_x2": 4,
+            "renamed": 24,
+            "right": 4,
+            "runs": 24,
+            "same_sight": 20,
+            "state_multiple": 20,
+            "state_unique": 4,
+            "unprevented": 380
+          },
+          "histograms": {
+            "T": {
+              "188": 4,
+              "189": 4,
+              "192": 8,
+              "193": 4,
+              "195": 4
+            },
+            "first_dial_split": {
+              "28": 4
+            },
+            "first_take_split": {
+              "24": 4
+            },
+            "lead": {
+              "15": 4
+            },
+            "read_at": {
+              "180": 4
+            }
+          },
+          "rows_digest": "ca7bb008b3870f3cdd7b1c7a626a4f1b8125dd28614773f8c8d2c54d849ad25d"
+        },
+        "late": {
+          "counts": {
+            "dial_split": 24,
+            "failure": 24,
+            "fixed_1": 4,
+            "fixed_2": 20,
+            "forced_errors_at_least": 10,
+            "gate_hit": 4,
+            "interventions": 48,
+            "no_answer_on_failure": 24,
+            "old_wrong": 452,
+            "orders": 768,
+            "physical_split": 4,
+            "renamed": 24,
+            "runs": 24,
+            "same_sight": 20,
+            "state_incomplete": 24,
+            "unprevented": 452
+          },
+          "histograms": {
+            "T": {
+              "188": 4,
+              "189": 4,
+              "192": 8,
+              "193": 4,
+              "195": 4
+            },
+            "first_dial_split": {
+              "116": 4,
+              "117": 4,
+              "130": 4,
+              "131": 4,
+              "133": 4,
+              "28": 4
+            },
+            "first_take_split": {
+              "24": 4
+            }
+          },
+          "rows_digest": "c4f33519d2afdeca405f8239857e3ce9fd9de91fd7bf53030dbc6ca57454dc76"
+        },
+        "quiet": {
+          "counts": {
+            "both_answer": 4,
+            "chosen": 4,
+            "clean": 24,
+            "dial_split": 4,
+            "fixed_1": 4,
+            "fixed_2": 20,
+            "flip": 4,
+            "forced_errors_at_least": 10,
+            "gate_hit": 4,
+            "interventions": 48,
+            "old_wrong": 0,
+            "orders": 768,
+            "pause_bad": 0,
+            "pause_good": 88,
+            "physical_split": 4,
+            "quiet_answer": 4,
+            "renamed": 24,
+            "right": 4,
+            "runs": 24,
+            "same_sight": 20,
+            "state_multiple": 20,
+            "state_unique": 4,
+            "unprevented": 0
+          },
+          "histograms": {
+            "first_dial_split": {
+              "28": 4
+            },
+            "first_take_split": {
+              "24": 4
+            },
+            "read_at": {
+              "180": 4
+            }
+          },
+          "rows_digest": "3226325f9b55a7ff94ef7b0ab6936016bf9c7c413d88d90bf9d5ab18a0cee628"
+        },
+        "shadow": {
+          "counts": {
+            "before_first": 4,
+            "both_answer": 4,
+            "busy_x2": 4,
+            "chosen": 4,
+            "dial_split": 4,
+            "failure": 24,
+            "fixed_1": 4,
+            "fixed_2": 20,
+            "flip": 4,
+            "forced_errors_at_least": 10,
+            "gate_hit": 4,
+            "interventions": 48,
+            "last_x2": 4,
+            "misled": 4,
+            "no_answer_on_failure": 20,
+            "old_wrong": 452,
+            "orders": 768,
+            "pause_bad": 72,
+            "pause_good": 16,
+            "physical_split": 4,
+            "random_x2": 4,
+            "renamed": 24,
+            "runs": 24,
+            "same_sight": 20,
+            "state_multiple": 20,
+            "state_unique": 4,
+            "unprevented": 380,
+            "wrong": 4
+          },
+          "histograms": {
+            "T": {
+              "188": 4,
+              "189": 4,
+              "192": 8,
+              "193": 4,
+              "195": 4
+            },
+            "first_dial_split": {
+              "28": 4
+            },
+            "first_take_split": {
+              "24": 4
+            },
+            "lead": {
+              "15": 4
+            },
+            "read_at": {
+              "180": 4
+            }
+          },
+          "rows_digest": "4d8d0842db527c09566705916ec15b3019bb3e39eb19d685aac4aad438fd68b5"
+        },
+        "steady": {
+          "counts": {
+            "failure": 24,
+            "fixed_2": 24,
+            "forced_errors_at_least": 12,
+            "interventions": 48,
+            "no_answer_on_failure": 24,
+            "old_wrong": 452,
+            "orders": 768,
+            "renamed": 24,
+            "runs": 24,
+            "same_sight": 24,
+            "state_multiple": 24,
+            "unprevented": 452
+          },
+          "histograms": {
+            "T": {
+              "188": 4,
+              "189": 4,
+              "192": 8,
+              "193": 4,
+              "195": 4
+            }
+          },
+          "rows_digest": "f4d7be79592017991db061c8a67a4debc867038e87629cca6262068c1923e299"
+        }
+      },
+      "passed": true,
+      "windows": {
+        "(4, 7)": 6
+      }
+    }
+  },
+  "joint": true,
+  "seeds": [
+    61,
+    66
+  ]
+}
