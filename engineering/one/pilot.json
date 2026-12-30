@@ -1,0 +1,103 @@
+{
+  "public_archive": {
+    "files": {
+      "07": 61,
+      "08": 52,
+      "09": 52,
+      "10": 65,
+      "11": 23,
+      "E1": 25,
+      "E2": 40,
+      "E3": 35
+    },
+    "initial": {
+      "07": "verified",
+      "08": "verified",
+      "09": "verified",
+      "10": "verified",
+      "11": "verified",
+      "E1": "verified",
+      "E2": "verified",
+      "E3": "verified",
+      "summary": "verified"
+    },
+    "previous_08_files": 38,
+    "version_changed": {
+      "07": "verified",
+      "08": "stale",
+      "09": "verified",
+      "10": "verified",
+      "11": "verified",
+      "E1": "verified",
+      "E2": "verified",
+      "E3": "verified",
+      "summary": "stale"
+    },
+    "impact": {
+      "affected": [
+        "08",
+        "summary"
+      ],
+      "unaffected": [
+        "07",
+        "09",
+        "10",
+        "11",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "paths": {
+        "08": [
+          "08"
+        ],
+        "summary": [
+          "08",
+          "summary"
+        ]
+      }
+    },
+    "faults": {
+      "07": "stale",
+      "08": "verified",
+      "09": "unknown",
+      "10": "verified",
+      "11": "verified",
+      "E1": "conflict",
+      "E2": "conflict",
+      "E3": "conflict",
+      "summary": "stale"
+    },
+    "groups": {
+      "complete": false,
+      "next": [
+        "07"
+      ],
+      "hold": [
+        "09",
+        "E1",
+        "E2",
+        "E3",
+        "summary"
+      ],
+      "reusable": [
+        "08",
+        "10",
+        "11"
+      ],
+      "review": []
+    }
+  },
+  "synthetic_store": {
+    "planned": 100,
+    "settled": 97,
+    "pending": 0,
+    "missing": [
+      "page097",
+      "page098",
+      "page099"
+    ],
+    "batch_state": "finished",
+    "execution_covered": false
+  }
+}

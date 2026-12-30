@@ -1,10 +1,10 @@
 """Enumerate completions independently of the pair finder. No workspace access."""
 
+import json
+import sys
 from collections import Counter
 from itertools import product
 from pathlib import Path
-import json
-import sys
 
 # This script uses the engineering package from the main checkout.
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
@@ -16,7 +16,11 @@ STATES = list(product("01", repeat=3))
 
 def observed(rule, mask):
     return [
-        dict(run=f"r{i}", inputs=dict(zip(NAMES, state)), output=str((rule >> i) & 1))
+        {
+            "run": f"r{i}",
+            "inputs": dict(zip(NAMES, state)),
+            "output": str((rule >> i) & 1),
+        }
         for i, state in enumerate(STATES)
         if mask >> i & 1
     ]
@@ -94,9 +98,11 @@ def run():
                 )
     if counts["views"] != 256 * 255:
         raise AssertionError(counts)
-    return dict(
-        totals=counts, by_visible_rows=counts_by_size, controls=counterexamples()
-    )
+    return {
+        "totals": counts,
+        "by_visible_rows": counts_by_size,
+        "controls": counterexamples(),
+    }
 
 
 if __name__ == "__main__":

@@ -1,7 +1,7 @@
 """Find a concrete pair of observations, never edit a dependency graph."""
 
-from collections.abc import Mapping
 import re
+from collections.abc import Mapping
 
 
 def _token(value: object) -> str:
