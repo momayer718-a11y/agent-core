@@ -1,0 +1,22 @@
+{
+  "A": {
+    "high": 5,
+    "low": 3,
+    "proposal": "L"
+  },
+  "B": {
+    "high": 6,
+    "low": 4,
+    "proposal": "L"
+  },
+  "C": {
+    "high": 11,
+    "low": 9,
+    "proposal": "R"
+  },
+  "D": {
+    "high": 12,
+    "low": 10,
+    "proposal": "R"
+  }
+}
