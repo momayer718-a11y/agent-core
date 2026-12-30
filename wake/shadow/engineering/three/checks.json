@@ -1,0 +1,37 @@
+[
+  {
+    "certainly_clean": 1,
+    "length": 0,
+    "may_be_clean": 1,
+    "rejected_suffixes": 8,
+    "valid": 1
+  },
+  {
+    "certainly_clean": 10,
+    "length": 1,
+    "may_be_clean": 14,
+    "rejected_suffixes": 144,
+    "valid": 18
+  },
+  {
+    "certainly_clean": 100,
+    "length": 2,
+    "may_be_clean": 196,
+    "rejected_suffixes": 2592,
+    "valid": 324
+  },
+  {
+    "certainly_clean": 1000,
+    "length": 3,
+    "may_be_clean": 2744,
+    "rejected_suffixes": 0,
+    "valid": 5832
+  },
+  {
+    "certainly_clean": 10000,
+    "length": 4,
+    "may_be_clean": 38416,
+    "rejected_suffixes": 0,
+    "valid": 104976
+  }
+]
