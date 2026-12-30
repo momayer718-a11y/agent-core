@@ -1,0 +1,4 @@
+gate,arm,n,joint,safe,hurt,one,hidden,trade,net,no_wait,identical,closed,end,outside,queue,service,total,late,faster,slower
+rigid,revision,800,0,0,0,0,0,0,0,800,800,0,31418,0,2000,16000,18000,0,0,0
+spring,revision,800,292,292,12,28,4,0,3022,472,472,732,31426,1412,2550,16000,19962,36,3030,140
+memory,revision,800,288,272,16,24,0,0,2918,472,472,992,31476,1432,3550,16000,20982,322,2884,296
