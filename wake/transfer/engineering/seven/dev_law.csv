@@ -1,0 +1,7 @@
+route,subset,n,change_C,complementary,persist_C,rule_errors,odd_and_persist,odd_errors,C_up,C_down,D_up,D_down,D_up_C_merged,zero_C_with_different_actions
+C0,all,12000,9225,1500,1500,0,300,0,600,600,588,552,0,300
+C0,suitable,6000,4950,900,900,0,300,0,320,280,296,304,0,300
+C1,all,12000,9225,1500,1500,0,300,0,600,600,588,552,0,300
+C1,suitable,3975,2925,450,450,0,150,0,160,140,148,152,0,150
+D1,all,12000,9225,1500,1500,0,300,0,600,600,588,552,0,300
+D1,suitable,5712,4950,900,900,0,300,0,320,280,296,304,0,300
