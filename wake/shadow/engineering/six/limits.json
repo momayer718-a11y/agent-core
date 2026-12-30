@@ -1,0 +1,2366 @@
+{
+  "options": [
+    {
+      "clue": true,
+      "early": 0,
+      "pair": "aliased",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            9,
+            6
+          ],
+          "world": [
+            2,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            4,
+            3
+          ],
+          "world": [
+            1,
+            1
+          ]
+        }
+      ],
+      "safe": false,
+      "slope": 0,
+      "wait": 0
+    },
+    {
+      "clue": true,
+      "early": 0,
+      "pair": "aliased",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            4,
+            4
+          ],
+          "world": [
+            2,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            10,
+            6
+          ],
+          "world": [
+            1,
+            1
+          ]
+        }
+      ],
+      "safe": false,
+      "slope": 0,
+      "wait": 1
+    },
+    {
+      "clue": false,
+      "early": 0,
+      "pair": "aliased",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            5,
+            4
+          ],
+          "world": [
+            2,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            5,
+            4
+          ],
+          "world": [
+            1,
+            1
+          ]
+        }
+      ],
+      "safe": true,
+      "slope": 0,
+      "wait": 2
+    },
+    {
+      "clue": false,
+      "early": 0,
+      "pair": "aliased",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            7,
+            4
+          ],
+          "world": [
+            2,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            7,
+            4
+          ],
+          "world": [
+            1,
+            1
+          ]
+        }
+      ],
+      "safe": true,
+      "slope": 0,
+      "wait": 3
+    },
+    {
+      "clue": false,
+      "early": 1,
+      "pair": "aliased",
+      "prices": [
+        {
+          "keep": [
+            6,
+            4
+          ],
+          "trial": [
+            4,
+            3
+          ],
+          "world": [
+            2,
+            0
+          ]
+        },
+        {
+          "keep": [
+            6,
+            4
+          ],
+          "trial": [
+            4,
+            4
+          ],
+          "world": [
+            1,
+            1
+          ]
+        }
+      ],
+      "safe": true,
+      "slope": 0,
+      "wait": 0
+    },
+    {
+      "clue": true,
+      "early": 1,
+      "pair": "aliased",
+      "prices": [
+        {
+          "keep": [
+            6,
+            4
+          ],
+          "trial": [
+            10,
+            6
+          ],
+          "world": [
+            2,
+            0
+          ]
+        },
+        {
+          "keep": [
+            6,
+            4
+          ],
+          "trial": [
+            5,
+            3
+          ],
+          "world": [
+            1,
+            1
+          ]
+        }
+      ],
+      "safe": false,
+      "slope": 0,
+      "wait": 1
+    },
+    {
+      "clue": true,
+      "early": 1,
+      "pair": "aliased",
+      "prices": [
+        {
+          "keep": [
+            6,
+            4
+          ],
+          "trial": [
+            5,
+            4
+          ],
+          "world": [
+            2,
+            0
+          ]
+        },
+        {
+          "keep": [
+            6,
+            4
+          ],
+          "trial": [
+            11,
+            6
+          ],
+          "world": [
+            1,
+            1
+          ]
+        }
+      ],
+      "safe": false,
+      "slope": 0,
+      "wait": 2
+    },
+    {
+      "clue": false,
+      "early": 1,
+      "pair": "aliased",
+      "prices": [
+        {
+          "keep": [
+            6,
+            4
+          ],
+          "trial": [
+            6,
+            4
+          ],
+          "world": [
+            2,
+            0
+          ]
+        },
+        {
+          "keep": [
+            6,
+            4
+          ],
+          "trial": [
+            6,
+            4
+          ],
+          "world": [
+            1,
+            1
+          ]
+        }
+      ],
+      "safe": true,
+      "slope": 0,
+      "wait": 3
+    },
+    {
+      "clue": true,
+      "early": 0,
+      "pair": "aliased",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            9,
+            6
+          ],
+          "world": [
+            2,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            4,
+            2
+          ],
+          "world": [
+            1,
+            1
+          ]
+        }
+      ],
+      "safe": false,
+      "slope": 1,
+      "wait": 0
+    },
+    {
+      "clue": true,
+      "early": 0,
+      "pair": "aliased",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            3,
+            4
+          ],
+          "world": [
+            2,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            10,
+            6
+          ],
+          "world": [
+            1,
+            1
+          ]
+        }
+      ],
+      "safe": false,
+      "slope": 1,
+      "wait": 1
+    },
+    {
+      "clue": true,
+      "early": 0,
+      "pair": "aliased",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            5,
+            4
+          ],
+          "world": [
+            2,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            4,
+            4
+          ],
+          "world": [
+            1,
+            1
+          ]
+        }
+      ],
+      "safe": true,
+      "slope": 1,
+      "wait": 2
+    },
+    {
+      "clue": false,
+      "early": 0,
+      "pair": "aliased",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            7,
+            4
+          ],
+          "world": [
+            2,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            7,
+            4
+          ],
+          "world": [
+            1,
+            1
+          ]
+        }
+      ],
+      "safe": true,
+      "slope": 1,
+      "wait": 3
+    },
+    {
+      "clue": false,
+      "early": 1,
+      "pair": "aliased",
+      "prices": [
+        {
+          "keep": [
+            6,
+            4
+          ],
+          "trial": [
+            4,
+            2
+          ],
+          "world": [
+            2,
+            0
+          ]
+        },
+        {
+          "keep": [
+            5,
+            4
+          ],
+          "trial": [
+            4,
+            4
+          ],
+          "world": [
+            1,
+            1
+          ]
+        }
+      ],
+      "safe": true,
+      "slope": 1,
+      "wait": 0
+    },
+    {
+      "clue": true,
+      "early": 1,
+      "pair": "aliased",
+      "prices": [
+        {
+          "keep": [
+            6,
+            4
+          ],
+          "trial": [
+            10,
+            6
+          ],
+          "world": [
+            2,
+            0
+          ]
+        },
+        {
+          "keep": [
+            5,
+            4
+          ],
+          "trial": [
+            5,
+            2
+          ],
+          "world": [
+            1,
+            1
+          ]
+        }
+      ],
+      "safe": false,
+      "slope": 1,
+      "wait": 1
+    },
+    {
+      "clue": true,
+      "early": 1,
+      "pair": "aliased",
+      "prices": [
+        {
+          "keep": [
+            6,
+            4
+          ],
+          "trial": [
+            4,
+            4
+          ],
+          "world": [
+            2,
+            0
+          ]
+        },
+        {
+          "keep": [
+            5,
+            4
+          ],
+          "trial": [
+            11,
+            6
+          ],
+          "world": [
+            1,
+            1
+          ]
+        }
+      ],
+      "safe": false,
+      "slope": 1,
+      "wait": 2
+    },
+    {
+      "clue": true,
+      "early": 1,
+      "pair": "aliased",
+      "prices": [
+        {
+          "keep": [
+            6,
+            4
+          ],
+          "trial": [
+            6,
+            4
+          ],
+          "world": [
+            2,
+            0
+          ]
+        },
+        {
+          "keep": [
+            5,
+            4
+          ],
+          "trial": [
+            5,
+            4
+          ],
+          "world": [
+            1,
+            1
+          ]
+        }
+      ],
+      "safe": true,
+      "slope": 1,
+      "wait": 3
+    },
+    {
+      "clue": true,
+      "early": 0,
+      "pair": "absent",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            9,
+            6
+          ],
+          "world": [
+            0,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            4,
+            4
+          ],
+          "world": [
+            0,
+            1
+          ]
+        }
+      ],
+      "safe": false,
+      "slope": 0,
+      "wait": 0
+    },
+    {
+      "clue": true,
+      "early": 0,
+      "pair": "absent",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            5,
+            4
+          ],
+          "world": [
+            0,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            10,
+            6
+          ],
+          "world": [
+            0,
+            1
+          ]
+        }
+      ],
+      "safe": false,
+      "slope": 0,
+      "wait": 1
+    },
+    {
+      "clue": false,
+      "early": 0,
+      "pair": "absent",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            6,
+            4
+          ],
+          "world": [
+            0,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            6,
+            4
+          ],
+          "world": [
+            0,
+            1
+          ]
+        }
+      ],
+      "safe": true,
+      "slope": 0,
+      "wait": 2
+    },
+    {
+      "clue": false,
+      "early": 0,
+      "pair": "absent",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            7,
+            4
+          ],
+          "world": [
+            0,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            7,
+            4
+          ],
+          "world": [
+            0,
+            1
+          ]
+        }
+      ],
+      "safe": true,
+      "slope": 0,
+      "wait": 3
+    },
+    {
+      "clue": false,
+      "early": 1,
+      "pair": "absent",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            4,
+            4
+          ],
+          "world": [
+            0,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            4,
+            4
+          ],
+          "world": [
+            0,
+            1
+          ]
+        }
+      ],
+      "safe": true,
+      "slope": 0,
+      "wait": 0
+    },
+    {
+      "clue": true,
+      "early": 1,
+      "pair": "absent",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            10,
+            6
+          ],
+          "world": [
+            0,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            5,
+            4
+          ],
+          "world": [
+            0,
+            1
+          ]
+        }
+      ],
+      "safe": false,
+      "slope": 0,
+      "wait": 1
+    },
+    {
+      "clue": true,
+      "early": 1,
+      "pair": "absent",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            6,
+            4
+          ],
+          "world": [
+            0,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            11,
+            6
+          ],
+          "world": [
+            0,
+            1
+          ]
+        }
+      ],
+      "safe": false,
+      "slope": 0,
+      "wait": 2
+    },
+    {
+      "clue": false,
+      "early": 1,
+      "pair": "absent",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            7,
+            4
+          ],
+          "world": [
+            0,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            7,
+            4
+          ],
+          "world": [
+            0,
+            1
+          ]
+        }
+      ],
+      "safe": true,
+      "slope": 0,
+      "wait": 3
+    },
+    {
+      "clue": true,
+      "early": 0,
+      "pair": "absent",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            9,
+            6
+          ],
+          "world": [
+            0,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            4,
+            4
+          ],
+          "world": [
+            0,
+            1
+          ]
+        }
+      ],
+      "safe": false,
+      "slope": 1,
+      "wait": 0
+    },
+    {
+      "clue": true,
+      "early": 0,
+      "pair": "absent",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            5,
+            4
+          ],
+          "world": [
+            0,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            10,
+            6
+          ],
+          "world": [
+            0,
+            1
+          ]
+        }
+      ],
+      "safe": false,
+      "slope": 1,
+      "wait": 1
+    },
+    {
+      "clue": false,
+      "early": 0,
+      "pair": "absent",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            6,
+            4
+          ],
+          "world": [
+            0,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            6,
+            4
+          ],
+          "world": [
+            0,
+            1
+          ]
+        }
+      ],
+      "safe": true,
+      "slope": 1,
+      "wait": 2
+    },
+    {
+      "clue": false,
+      "early": 0,
+      "pair": "absent",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            7,
+            4
+          ],
+          "world": [
+            0,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            7,
+            4
+          ],
+          "world": [
+            0,
+            1
+          ]
+        }
+      ],
+      "safe": true,
+      "slope": 1,
+      "wait": 3
+    },
+    {
+      "clue": false,
+      "early": 1,
+      "pair": "absent",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            4,
+            4
+          ],
+          "world": [
+            0,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            4,
+            4
+          ],
+          "world": [
+            0,
+            1
+          ]
+        }
+      ],
+      "safe": true,
+      "slope": 1,
+      "wait": 0
+    },
+    {
+      "clue": true,
+      "early": 1,
+      "pair": "absent",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            10,
+            6
+          ],
+          "world": [
+            0,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            5,
+            4
+          ],
+          "world": [
+            0,
+            1
+          ]
+        }
+      ],
+      "safe": false,
+      "slope": 1,
+      "wait": 1
+    },
+    {
+      "clue": true,
+      "early": 1,
+      "pair": "absent",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            6,
+            4
+          ],
+          "world": [
+            0,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            11,
+            6
+          ],
+          "world": [
+            0,
+            1
+          ]
+        }
+      ],
+      "safe": false,
+      "slope": 1,
+      "wait": 2
+    },
+    {
+      "clue": false,
+      "early": 1,
+      "pair": "absent",
+      "prices": [
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            7,
+            4
+          ],
+          "world": [
+            0,
+            0
+          ]
+        },
+        {
+          "keep": [
+            7,
+            4
+          ],
+          "trial": [
+            7,
+            4
+          ],
+          "world": [
+            0,
+            1
+          ]
+        }
+      ],
+      "safe": true,
+      "slope": 1,
+      "wait": 3
+    }
+  ],
+  "totals": {
+    "0_fixed_B": {
+      "certified": 372,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 372,
+      "harm": 0,
+      "joint": 362,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 0,
+      "n": 1536,
+      "no_stop": 396,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 3354,
+      "save1": 1290,
+      "saved": 4644,
+      "stop": 372,
+      "terminal": 6
+    },
+    "0_fixed_Bhide": {
+      "certified": 372,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 352,
+      "harm": 0,
+      "joint": 332,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 124,
+      "n": 1536,
+      "no_stop": 416,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 2784,
+      "save1": 1176,
+      "saved": 3960,
+      "stop": 352,
+      "terminal": 6
+    },
+    "0_fixed_Bswap": {
+      "certified": 372,
+      "clean": 1422,
+      "early_act": 228,
+      "false_stop": 124,
+      "gain": 518,
+      "harm": 114,
+      "joint": 426,
+      "late0": 114,
+      "late1": 0,
+      "lost": 456,
+      "missed_date": 124,
+      "n": 1536,
+      "no_stop": 312,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 3618,
+      "save1": 1206,
+      "saved": 5280,
+      "stop": 580,
+      "terminal": 6
+    },
+    "0_fixed_Btrigger": {
+      "certified": 372,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 312,
+      "harm": 0,
+      "joint": 292,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 372,
+      "n": 1536,
+      "no_stop": 456,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 1872,
+      "save1": 720,
+      "saved": 2592,
+      "stop": 312,
+      "terminal": 6
+    },
+    "0_fixed_C": {
+      "certified": 372,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 248,
+      "harm": 0,
+      "joint": 248,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 124,
+      "n": 1536,
+      "no_stop": 520,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 2064,
+      "save1": 1032,
+      "saved": 3096,
+      "stop": 248,
+      "terminal": 6
+    },
+    "0_fixed_Chide": {
+      "certified": 372,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 248,
+      "harm": 0,
+      "joint": 248,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 124,
+      "n": 1536,
+      "no_stop": 520,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 2064,
+      "save1": 1032,
+      "saved": 3096,
+      "stop": 248,
+      "terminal": 6
+    },
+    "0_fixed_Cswap": {
+      "certified": 372,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 248,
+      "harm": 0,
+      "joint": 248,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 124,
+      "n": 1536,
+      "no_stop": 520,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 2064,
+      "save1": 1032,
+      "saved": 3096,
+      "stop": 248,
+      "terminal": 6
+    },
+    "0_fixed_Ctrigger": {
+      "certified": 372,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 208,
+      "harm": 0,
+      "joint": 208,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 372,
+      "n": 1536,
+      "no_stop": 560,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 1152,
+      "save1": 576,
+      "saved": 1728,
+      "stop": 208,
+      "terminal": 6
+    },
+    "0_fixed_keep": {
+      "certified": 372,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 0,
+      "harm": 0,
+      "joint": 0,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 372,
+      "n": 1536,
+      "no_stop": 768,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 0,
+      "save1": 0,
+      "saved": 0,
+      "stop": 0,
+      "terminal": 6
+    },
+    "0_fixed_natural": {
+      "certified": 372,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 504,
+      "harm": 0,
+      "joint": 0,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 372,
+      "n": 1536,
+      "no_stop": 768,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 1536,
+      "save1": 0,
+      "saved": 1536,
+      "stop": 0,
+      "terminal": 6
+    },
+    "0_fixed_now": {
+      "certified": 372,
+      "clean": 0,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 1530,
+      "harm": 1536,
+      "joint": 0,
+      "late0": 6144,
+      "late1": 0,
+      "lost": 24576,
+      "missed_date": 372,
+      "n": 1536,
+      "no_stop": 768,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 7424,
+      "save1": -7936,
+      "saved": 24064,
+      "stop": 0,
+      "terminal": 6
+    },
+    "0_fixed_stop": {
+      "certified": 372,
+      "clean": 780,
+      "early_act": 1536,
+      "false_stop": 768,
+      "gain": 1524,
+      "harm": 756,
+      "joint": 516,
+      "late0": 2304,
+      "late1": 0,
+      "lost": 9216,
+      "missed_date": 0,
+      "n": 1536,
+      "no_stop": 0,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 13056,
+      "save1": -768,
+      "saved": 21504,
+      "stop": 1536,
+      "terminal": 6
+    },
+    "0_fixed_thermal": {
+      "certified": 372,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 0,
+      "harm": 0,
+      "joint": 0,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 372,
+      "n": 1536,
+      "no_stop": 768,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 0,
+      "save1": 0,
+      "saved": 0,
+      "stop": 0,
+      "terminal": 6
+    },
+    "0_free_B": {
+      "certified": 744,
+      "clean": 4380,
+      "early_act": 624,
+      "false_stop": 248,
+      "gain": 1172,
+      "harm": 228,
+      "joint": 1000,
+      "late0": 320,
+      "late1": 0,
+      "lost": 1280,
+      "missed_date": 0,
+      "n": 4608,
+      "no_stop": 1304,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 9268,
+      "save1": 3540,
+      "saved": 14088,
+      "stop": 1248,
+      "terminal": 12
+    },
+    "0_free_Bhide": {
+      "certified": 744,
+      "clean": 4440,
+      "early_act": 480,
+      "false_stop": 208,
+      "gain": 1084,
+      "harm": 168,
+      "joint": 960,
+      "late0": 196,
+      "late1": 0,
+      "lost": 784,
+      "missed_date": 0,
+      "n": 4608,
+      "no_stop": 1344,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 7872,
+      "save1": 3308,
+      "saved": 11964,
+      "stop": 1168,
+      "terminal": 12
+    },
+    "0_free_Bswap": {
+      "certified": 744,
+      "clean": 4152,
+      "early_act": 1248,
+      "false_stop": 496,
+      "gain": 1672,
+      "harm": 456,
+      "joint": 1296,
+      "late0": 548,
+      "late1": 0,
+      "lost": 2192,
+      "missed_date": 0,
+      "n": 4608,
+      "no_stop": 928,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 11236,
+      "save1": 3660,
+      "saved": 17088,
+      "stop": 1872,
+      "terminal": 12
+    },
+    "0_free_Btrigger": {
+      "certified": 744,
+      "clean": 4440,
+      "early_act": 480,
+      "false_stop": 208,
+      "gain": 1004,
+      "harm": 168,
+      "joint": 880,
+      "late0": 196,
+      "late1": 0,
+      "lost": 784,
+      "missed_date": 624,
+      "n": 4608,
+      "no_stop": 1424,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 5792,
+      "save1": 2268,
+      "saved": 8844,
+      "stop": 1088,
+      "terminal": 12
+    },
+    "0_free_C": {
+      "certified": 744,
+      "clean": 4608,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 744,
+      "harm": 0,
+      "joint": 744,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 0,
+      "n": 4608,
+      "no_stop": 1560,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 6192,
+      "save1": 3096,
+      "saved": 9288,
+      "stop": 744,
+      "terminal": 12
+    },
+    "0_free_Chide": {
+      "certified": 744,
+      "clean": 4608,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 744,
+      "harm": 0,
+      "joint": 744,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 0,
+      "n": 4608,
+      "no_stop": 1560,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 6192,
+      "save1": 3096,
+      "saved": 9288,
+      "stop": 744,
+      "terminal": 12
+    },
+    "0_free_Cswap": {
+      "certified": 744,
+      "clean": 4608,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 744,
+      "harm": 0,
+      "joint": 744,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 0,
+      "n": 4608,
+      "no_stop": 1560,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 6192,
+      "save1": 3096,
+      "saved": 9288,
+      "stop": 744,
+      "terminal": 12
+    },
+    "0_free_Ctrigger": {
+      "certified": 744,
+      "clean": 4608,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 624,
+      "harm": 0,
+      "joint": 624,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 744,
+      "n": 4608,
+      "no_stop": 1680,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 3456,
+      "save1": 1728,
+      "saved": 5184,
+      "stop": 624,
+      "terminal": 12
+    },
+    "0_free_keep": {
+      "certified": 744,
+      "clean": 4608,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 0,
+      "harm": 0,
+      "joint": 0,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 744,
+      "n": 4608,
+      "no_stop": 2304,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 0,
+      "save1": 0,
+      "saved": 0,
+      "stop": 0,
+      "terminal": 12
+    },
+    "0_free_natural": {
+      "certified": 744,
+      "clean": 4608,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 1512,
+      "harm": 0,
+      "joint": 0,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 744,
+      "n": 4608,
+      "no_stop": 2304,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 4608,
+      "save1": 0,
+      "saved": 4608,
+      "stop": 0,
+      "terminal": 12
+    },
+    "0_free_now": {
+      "certified": 744,
+      "clean": 0,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 4590,
+      "harm": 4608,
+      "joint": 0,
+      "late0": 18432,
+      "late1": 0,
+      "lost": 73728,
+      "missed_date": 744,
+      "n": 4608,
+      "no_stop": 2304,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 22272,
+      "save1": -23808,
+      "saved": 72192,
+      "stop": 0,
+      "terminal": 12
+    },
+    "0_free_stop": {
+      "certified": 744,
+      "clean": 2340,
+      "early_act": 4608,
+      "false_stop": 2304,
+      "gain": 4572,
+      "harm": 2268,
+      "joint": 1548,
+      "late0": 6912,
+      "late1": 0,
+      "lost": 27648,
+      "missed_date": 0,
+      "n": 4608,
+      "no_stop": 0,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 39168,
+      "save1": -2304,
+      "saved": 64512,
+      "stop": 4608,
+      "terminal": 12
+    },
+    "0_free_thermal": {
+      "certified": 744,
+      "clean": 4608,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 0,
+      "harm": 0,
+      "joint": 0,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 744,
+      "n": 4608,
+      "no_stop": 2304,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 0,
+      "save1": 0,
+      "saved": 0,
+      "stop": 0,
+      "terminal": 12
+    },
+    "1_fixed_B": {
+      "certified": 504,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 372,
+      "harm": 0,
+      "joint": 362,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 252,
+      "n": 1536,
+      "no_stop": 396,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 2580,
+      "save1": 2064,
+      "saved": 4644,
+      "stop": 372,
+      "terminal": 4
+    },
+    "1_fixed_Bhide": {
+      "certified": 504,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 352,
+      "harm": 0,
+      "joint": 332,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 376,
+      "n": 1536,
+      "no_stop": 416,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 2124,
+      "save1": 1836,
+      "saved": 3960,
+      "stop": 352,
+      "terminal": 4
+    },
+    "1_fixed_Bswap": {
+      "certified": 504,
+      "clean": 1422,
+      "early_act": 124,
+      "false_stop": 124,
+      "gain": 518,
+      "harm": 114,
+      "joint": 426,
+      "late0": 114,
+      "late1": 0,
+      "lost": 456,
+      "missed_date": 376,
+      "n": 1536,
+      "no_stop": 312,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 2814,
+      "save1": 2124,
+      "saved": 5394,
+      "stop": 580,
+      "terminal": 4
+    },
+    "1_fixed_Btrigger": {
+      "certified": 504,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 312,
+      "harm": 0,
+      "joint": 292,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 504,
+      "n": 1536,
+      "no_stop": 456,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 1440,
+      "save1": 1152,
+      "saved": 2592,
+      "stop": 312,
+      "terminal": 4
+    },
+    "1_fixed_C": {
+      "certified": 504,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 504,
+      "harm": 0,
+      "joint": 484,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 0,
+      "n": 1536,
+      "no_stop": 264,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 3984,
+      "save1": 2952,
+      "saved": 6936,
+      "stop": 504,
+      "terminal": 4
+    },
+    "1_fixed_Chide": {
+      "certified": 504,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 464,
+      "harm": 0,
+      "joint": 424,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 376,
+      "n": 1536,
+      "no_stop": 304,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 2880,
+      "save1": 2304,
+      "saved": 5184,
+      "stop": 464,
+      "terminal": 4
+    },
+    "1_fixed_Cswap": {
+      "certified": 504,
+      "clean": 1080,
+      "early_act": 496,
+      "false_stop": 496,
+      "gain": 712,
+      "harm": 456,
+      "joint": 464,
+      "late0": 456,
+      "late1": 0,
+      "lost": 1824,
+      "missed_date": 376,
+      "n": 1536,
+      "no_stop": 304,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 3108,
+      "save1": 2304,
+      "saved": 7236,
+      "stop": 960,
+      "terminal": 4
+    },
+    "1_fixed_Ctrigger": {
+      "certified": 504,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 464,
+      "harm": 0,
+      "joint": 424,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 504,
+      "n": 1536,
+      "no_stop": 304,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 2688,
+      "save1": 2112,
+      "saved": 4800,
+      "stop": 464,
+      "terminal": 4
+    },
+    "1_fixed_keep": {
+      "certified": 504,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 0,
+      "harm": 0,
+      "joint": 0,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 504,
+      "n": 1536,
+      "no_stop": 768,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 0,
+      "save1": 0,
+      "saved": 0,
+      "stop": 0,
+      "terminal": 4
+    },
+    "1_fixed_natural": {
+      "certified": 504,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 756,
+      "harm": 0,
+      "joint": 0,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 504,
+      "n": 1536,
+      "no_stop": 768,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 3072,
+      "save1": 0,
+      "saved": 3072,
+      "stop": 0,
+      "terminal": 4
+    },
+    "1_fixed_now": {
+      "certified": 504,
+      "clean": 0,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 1530,
+      "harm": 1536,
+      "joint": 0,
+      "late0": 6144,
+      "late1": 0,
+      "lost": 24576,
+      "missed_date": 504,
+      "n": 1536,
+      "no_stop": 768,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 5888,
+      "save1": -4352,
+      "saved": 26112,
+      "stop": 0,
+      "terminal": 4
+    },
+    "1_fixed_stop": {
+      "certified": 504,
+      "clean": 780,
+      "early_act": 1536,
+      "false_stop": 768,
+      "gain": 1524,
+      "harm": 756,
+      "joint": 516,
+      "late0": 2304,
+      "late1": 0,
+      "lost": 9216,
+      "missed_date": 0,
+      "n": 1536,
+      "no_stop": 0,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 11520,
+      "save1": 2304,
+      "saved": 23040,
+      "stop": 1536,
+      "terminal": 4
+    },
+    "1_fixed_thermal": {
+      "certified": 504,
+      "clean": 1536,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 504,
+      "harm": 0,
+      "joint": 0,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 504,
+      "n": 1536,
+      "no_stop": 768,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 1536,
+      "save1": 0,
+      "saved": 1536,
+      "stop": 0,
+      "terminal": 4
+    },
+    "1_free_B": {
+      "certified": 1512,
+      "clean": 4380,
+      "early_act": 248,
+      "false_stop": 248,
+      "gain": 1172,
+      "harm": 228,
+      "joint": 1000,
+      "late0": 320,
+      "late1": 0,
+      "lost": 1280,
+      "missed_date": 752,
+      "n": 4608,
+      "no_stop": 1304,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 7080,
+      "save1": 6048,
+      "saved": 14408,
+      "stop": 1248,
+      "terminal": 12
+    },
+    "1_free_Bhide": {
+      "certified": 1512,
+      "clean": 4440,
+      "early_act": 208,
+      "false_stop": 208,
+      "gain": 1084,
+      "harm": 168,
+      "joint": 960,
+      "late0": 196,
+      "late1": 0,
+      "lost": 784,
+      "missed_date": 1128,
+      "n": 4608,
+      "no_stop": 1344,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 5976,
+      "save1": 5400,
+      "saved": 12160,
+      "stop": 1168,
+      "terminal": 12
+    },
+    "1_free_Bswap": {
+      "certified": 1512,
+      "clean": 4152,
+      "early_act": 496,
+      "false_stop": 496,
+      "gain": 1672,
+      "harm": 456,
+      "joint": 1296,
+      "late0": 548,
+      "late1": 0,
+      "lost": 2192,
+      "missed_date": 1000,
+      "n": 4608,
+      "no_stop": 928,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 8700,
+      "save1": 6744,
+      "saved": 17636,
+      "stop": 1872,
+      "terminal": 12
+    },
+    "1_free_Btrigger": {
+      "certified": 1512,
+      "clean": 4440,
+      "early_act": 208,
+      "false_stop": 208,
+      "gain": 1004,
+      "harm": 168,
+      "joint": 880,
+      "late0": 196,
+      "late1": 0,
+      "lost": 784,
+      "missed_date": 1512,
+      "n": 4608,
+      "no_stop": 1424,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 4416,
+      "save1": 3840,
+      "saved": 9040,
+      "stop": 1088,
+      "terminal": 12
+    },
+    "1_free_C": {
+      "certified": 1512,
+      "clean": 4608,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 1512,
+      "harm": 0,
+      "joint": 1452,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 0,
+      "n": 4608,
+      "no_stop": 792,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 11952,
+      "save1": 8856,
+      "saved": 20808,
+      "stop": 1512,
+      "terminal": 12
+    },
+    "1_free_Chide": {
+      "certified": 1512,
+      "clean": 4608,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 1392,
+      "harm": 0,
+      "joint": 1272,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 1128,
+      "n": 4608,
+      "no_stop": 912,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 8640,
+      "save1": 6912,
+      "saved": 15552,
+      "stop": 1392,
+      "terminal": 12
+    },
+    "1_free_Cswap": {
+      "certified": 1512,
+      "clean": 3240,
+      "early_act": 1488,
+      "false_stop": 1488,
+      "gain": 2136,
+      "harm": 1368,
+      "joint": 1392,
+      "late0": 1368,
+      "late1": 0,
+      "lost": 5472,
+      "missed_date": 1128,
+      "n": 4608,
+      "no_stop": 912,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 9324,
+      "save1": 6912,
+      "saved": 21708,
+      "stop": 2880,
+      "terminal": 12
+    },
+    "1_free_Ctrigger": {
+      "certified": 1512,
+      "clean": 4608,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 1392,
+      "harm": 0,
+      "joint": 1272,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 1512,
+      "n": 4608,
+      "no_stop": 912,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 8064,
+      "save1": 6336,
+      "saved": 14400,
+      "stop": 1392,
+      "terminal": 12
+    },
+    "1_free_keep": {
+      "certified": 1512,
+      "clean": 4608,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 0,
+      "harm": 0,
+      "joint": 0,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 1512,
+      "n": 4608,
+      "no_stop": 2304,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 0,
+      "save1": 0,
+      "saved": 0,
+      "stop": 0,
+      "terminal": 12
+    },
+    "1_free_natural": {
+      "certified": 1512,
+      "clean": 4608,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 2268,
+      "harm": 0,
+      "joint": 0,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 1512,
+      "n": 4608,
+      "no_stop": 2304,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 9216,
+      "save1": 0,
+      "saved": 9216,
+      "stop": 0,
+      "terminal": 12
+    },
+    "1_free_now": {
+      "certified": 1512,
+      "clean": 0,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 4590,
+      "harm": 4608,
+      "joint": 0,
+      "late0": 18432,
+      "late1": 0,
+      "lost": 73728,
+      "missed_date": 1512,
+      "n": 4608,
+      "no_stop": 2304,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 17664,
+      "save1": -13056,
+      "saved": 78336,
+      "stop": 0,
+      "terminal": 12
+    },
+    "1_free_stop": {
+      "certified": 1512,
+      "clean": 2340,
+      "early_act": 4608,
+      "false_stop": 2304,
+      "gain": 4572,
+      "harm": 2268,
+      "joint": 1548,
+      "late0": 6912,
+      "late1": 0,
+      "lost": 27648,
+      "missed_date": 0,
+      "n": 4608,
+      "no_stop": 0,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 34560,
+      "save1": 6912,
+      "saved": 69120,
+      "stop": 4608,
+      "terminal": 12
+    },
+    "1_free_thermal": {
+      "certified": 1512,
+      "clean": 4608,
+      "early_act": 0,
+      "false_stop": 0,
+      "gain": 1512,
+      "harm": 0,
+      "joint": 0,
+      "late0": 0,
+      "late1": 0,
+      "lost": 0,
+      "missed_date": 1512,
+      "n": 4608,
+      "no_stop": 2304,
+      "peak0": 0,
+      "peak1": 0,
+      "save0": 4608,
+      "save1": 0,
+      "saved": 4608,
+      "stop": 0,
+      "terminal": 12
+    }
+  }
+}
