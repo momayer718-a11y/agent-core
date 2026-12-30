@@ -1,0 +1,9 @@
+device,target,policy,first_runs,early,cost,budget,expected_early
+shift,single,one,24576,24576,24576,24576,24576
+shift,single,free,24576,24576,24576,24576,24576
+shift,double,one,24576,0,0,0,0
+shift,double,free,24576,24576,0,0,24576
+stock,single,one,16632,12184,15748,15748,12184
+stock,single,free,16632,16632,151354,15748,18708624/10811
+stock,double,one,18032,4864,2344,2344,4864
+stock,double,free,18032,18032,72288,2344,1320844/2259
