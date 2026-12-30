@@ -1,0 +1,129 @@
+{
+  "central": {
+    "first": {
+      "A": {
+        "action": "A45",
+        "change": -9,
+        "local": "A45",
+        "minimum": 0,
+        "paired": 48,
+        "relation": "together"
+      },
+      "B": {
+        "action": null,
+        "change": 0,
+        "local": "B24",
+        "minimum": 0,
+        "paired": 48,
+        "relation": "local_only"
+      },
+      "first_receipt": 293
+    },
+    "second": {
+      "A": {
+        "action": "A22",
+        "change": -2,
+        "local": null,
+        "minimum": 1,
+        "paired": 22,
+        "relation": "action_only"
+      },
+      "B": {
+        "action": null,
+        "change": 0,
+        "local": "B13",
+        "minimum": 0,
+        "paired": 22,
+        "relation": "local_only"
+      },
+      "first_receipt": 161
+    },
+    "third": {
+      "A": {
+        "action": null,
+        "change": 4,
+        "local": null,
+        "minimum": 0,
+        "paired": 23,
+        "relation": "neither"
+      },
+      "B": {
+        "action": null,
+        "change": 2,
+        "local": "B17",
+        "minimum": 0,
+        "paired": 23,
+        "relation": "local_only"
+      },
+      "first_receipt": 209
+    }
+  },
+  "offset": {
+    "blocked": 504,
+    "compatible": 72,
+    "matched": 576,
+    "offset": 576,
+    "same_first_positions": 318,
+    "unchanged_history": 96,
+    "wrong_sign": 344
+  },
+  "previous": {
+    "busy": {
+      "a": {
+        "action": "a5",
+        "change": 4,
+        "local": null,
+        "minimum": 1,
+        "paired": 5,
+        "relation": "action_only"
+      },
+      "b": {
+        "action": null,
+        "change": 4,
+        "local": null,
+        "minimum": 0,
+        "paired": 5,
+        "relation": "neither"
+      }
+    },
+    "cedar": {
+      "decision": 24,
+      "early": {
+        "action": "cedar1",
+        "change": -5,
+        "local": null,
+        "minimum": 1,
+        "paired": 2,
+        "relation": "unknown"
+      },
+      "known": 19,
+      "later": {
+        "action": "cedar1",
+        "change": -2,
+        "local": "cedar2",
+        "minimum": 1,
+        "paired": 3,
+        "relation": "action_first"
+      },
+      "receipt": 33
+    },
+    "free": {
+      "a": {
+        "action": "a5",
+        "change": -2,
+        "local": null,
+        "minimum": 1,
+        "paired": 5,
+        "relation": "action_only"
+      },
+      "b": {
+        "action": null,
+        "change": -4,
+        "local": null,
+        "minimum": 0,
+        "paired": 5,
+        "relation": "neither"
+      }
+    }
+  }
+}
