@@ -1,0 +1,54 @@
+{
+  "carry_meter": {
+    "counts": {
+      "cases": 108,
+      "joint_errors": 0,
+      "observed_joint": 0,
+      "observed_split": 56,
+      "predicted_joint": 0,
+      "predicted_split": 56,
+      "split_errors": 0
+    },
+    "errors": []
+  },
+  "carry_press": {
+    "counts": {
+      "cases": 108,
+      "freeze_checks": 56,
+      "freeze_errors": 0,
+      "joint_errors": 0,
+      "observed_joint": 16,
+      "observed_split": 56,
+      "predicted_joint": 16,
+      "predicted_split": 56,
+      "split_errors": 0
+    },
+    "errors": []
+  },
+  "clear_meter": {
+    "counts": {
+      "cases": 108,
+      "joint_errors": 0,
+      "observed_joint": 0,
+      "observed_split": 22,
+      "predicted_joint": 0,
+      "predicted_split": 22,
+      "split_errors": 0
+    },
+    "errors": []
+  },
+  "clear_press": {
+    "counts": {
+      "cases": 108,
+      "freeze_checks": 22,
+      "freeze_errors": 0,
+      "joint_errors": 0,
+      "observed_joint": 16,
+      "observed_split": 22,
+      "predicted_joint": 16,
+      "predicted_split": 22,
+      "split_errors": 0
+    },
+    "errors": []
+  }
+}
