@@ -1,0 +1,518 @@
+{
+  "requests": 1258632,
+  "runs": 94392,
+  "studies": {
+    "hbase": {
+      "counts": {
+        "F": 6,
+        "T": 24,
+        "both_individual": 5814,
+        "late": 72,
+        "no_individual_but_joint": 5814,
+        "regained": 6,
+        "requests": 46656,
+        "runs": 1296,
+        "timely": 46584
+      },
+      "exact_F": 0,
+      "exact_T": 0,
+      "method": "repeat",
+      "postponed_correct": 0,
+      "wrong": 0
+    },
+    "hclear": {
+      "counts": {
+        "F": 480,
+        "T": 1426,
+        "both_individual": 4220,
+        "late": 4080,
+        "no_individual_but_joint": 4220,
+        "regained": 476,
+        "requests": 30140,
+        "runs": 2740,
+        "timely": 26060
+      },
+      "exact_F": 28,
+      "exact_T": 314,
+      "limits": {
+        "F": {
+          "clock_influence": 28,
+          "clock_joint_answer": 28,
+          "issued": 28,
+          "opposite_with_same_history": 452,
+          "positive_influence": 28,
+          "positive_joint_answer": 28,
+          "runs": 480
+        },
+        "T": {
+          "clock_influence": 506,
+          "clock_joint_answer": 506,
+          "issued": 314,
+          "opposite_with_same_history": 920,
+          "positive_influence": 314,
+          "positive_joint_answer": 314,
+          "runs": 1426
+        }
+      },
+      "method": "infer",
+      "postponed_correct": 0,
+      "wrong": 0
+    },
+    "hcopy": {
+      "counts": {
+        "F": 0,
+        "T": 832,
+        "both_individual": 0,
+        "late": 2040,
+        "no_individual_but_joint": 0,
+        "regained": 0,
+        "requests": 12056,
+        "runs": 1096,
+        "timely": 10016
+      },
+      "exact_F": 0,
+      "exact_T": 0,
+      "method": "infer",
+      "postponed_correct": 0,
+      "wrong": 4474
+    },
+    "heat": {
+      "counts": {
+        "F": 1468,
+        "T": 3212,
+        "both_individual": 20316,
+        "late": 6320,
+        "no_individual_but_joint": 20316,
+        "regained": 1432,
+        "requests": 116640,
+        "runs": 12960,
+        "timely": 110320
+      },
+      "exact_F": 140,
+      "exact_T": 412,
+      "method": "single",
+      "postponed_correct": 0,
+      "wrong": 0
+    },
+    "hextra": {
+      "counts": {
+        "F": 270,
+        "T": 690,
+        "both_individual": 11160,
+        "late": 1128,
+        "no_individual_but_joint": 11160,
+        "regained": 270,
+        "requests": 93312,
+        "runs": 2592,
+        "timely": 92184
+      },
+      "exact_F": 160,
+      "exact_T": 348,
+      "method": "repeat",
+      "postponed_correct": 0,
+      "transition": {
+        "actual_return": [
+          [
+            60,
+            25,
+            26,
+            27,
+            28,
+            null
+          ],
+          [
+            84,
+            25,
+            26,
+            27,
+            28,
+            null
+          ],
+          [
+            372,
+            25,
+            26,
+            27,
+            28,
+            null
+          ],
+          [
+            636,
+            25,
+            26,
+            27,
+            28,
+            null
+          ]
+        ],
+        "counts": {
+          "F": 270,
+          "also_known_at_previous": 94,
+          "gate_known_at_F": 134,
+          "known_with_T_later": 0,
+          "point_hit": 160,
+          "point_hit_before_T": 6,
+          "same_query_predicted_before_and_at_recovery": 38,
+          "same_type_adjacent_recovery": 0
+        }
+      },
+      "wrong": 0
+    },
+    "hgaps": {
+      "counts": {
+        "F": 480,
+        "T": 1426,
+        "both_individual": 4220,
+        "late": 4080,
+        "no_individual_but_joint": 4220,
+        "regained": 476,
+        "requests": 30140,
+        "runs": 2740,
+        "timely": 26060
+      },
+      "exact_F": 10,
+      "exact_T": 150,
+      "method": "infer",
+      "postponed_correct": 0,
+      "wrong": 0
+    },
+    "hlate": {
+      "counts": {
+        "F": 480,
+        "T": 1426,
+        "both_individual": 4220,
+        "late": 4080,
+        "no_individual_but_joint": 4220,
+        "regained": 476,
+        "requests": 30140,
+        "runs": 2740,
+        "timely": 26060
+      },
+      "exact_F": 10,
+      "exact_T": 292,
+      "method": "infer",
+      "postponed_correct": 0,
+      "wrong": 0
+    },
+    "hnames": {
+      "counts": {
+        "F": 480,
+        "T": 1426,
+        "both_individual": 4220,
+        "late": 4080,
+        "no_individual_but_joint": 4220,
+        "regained": 476,
+        "requests": 30140,
+        "runs": 2740,
+        "timely": 26060
+      },
+      "exact_F": 28,
+      "exact_T": 314,
+      "method": "infer",
+      "postponed_correct": 0,
+      "wrong": 0
+    },
+    "hnoise": {
+      "counts": {
+        "F": 480,
+        "T": 1426,
+        "both_individual": 4220,
+        "late": 4080,
+        "no_individual_but_joint": 4220,
+        "regained": 476,
+        "requests": 30140,
+        "runs": 2740,
+        "timely": 26060
+      },
+      "exact_F": 16,
+      "exact_T": 104,
+      "method": "infer",
+      "postponed_correct": 230,
+      "wrong": 2433
+    },
+    "hshort": {
+      "counts": {
+        "F": 298,
+        "T": 1170,
+        "both_individual": 10692,
+        "late": 3320,
+        "no_individual_but_joint": 10692,
+        "regained": 298,
+        "requests": 93312,
+        "runs": 2592,
+        "timely": 89992
+      },
+      "exact_F": 136,
+      "exact_T": 368,
+      "method": "repeat",
+      "postponed_correct": 296,
+      "wrong": 3682
+    },
+    "qbase": {
+      "counts": {
+        "F": 66,
+        "T": 276,
+        "both_individual": 5406,
+        "late": 1704,
+        "no_individual_but_joint": 5406,
+        "regained": 66,
+        "requests": 46656,
+        "runs": 1296,
+        "timely": 44952
+      },
+      "exact_F": 0,
+      "exact_T": 0,
+      "method": "repeat",
+      "postponed_correct": 0,
+      "wrong": 0
+    },
+    "qclear": {
+      "counts": {
+        "F": 484,
+        "T": 1832,
+        "both_individual": 3254,
+        "late": 11672,
+        "no_individual_but_joint": 3254,
+        "regained": 104,
+        "requests": 30140,
+        "runs": 2740,
+        "timely": 18468
+      },
+      "exact_F": 0,
+      "exact_T": 166,
+      "limits": {
+        "F": {
+          "clock_influence": 0,
+          "clock_joint_answer": 0,
+          "issued": 0,
+          "opposite_with_same_history": 484,
+          "positive_influence": 0,
+          "positive_joint_answer": 0,
+          "runs": 484
+        },
+        "T": {
+          "clock_influence": 280,
+          "clock_joint_answer": 280,
+          "issued": 166,
+          "opposite_with_same_history": 1552,
+          "positive_influence": 166,
+          "positive_joint_answer": 166,
+          "runs": 1832
+        }
+      },
+      "method": "infer",
+      "postponed_correct": 0,
+      "wrong": 0
+    },
+    "qcopy": {
+      "counts": {
+        "F": 0,
+        "T": 938,
+        "both_individual": 0,
+        "late": 5836,
+        "no_individual_but_joint": 0,
+        "regained": 0,
+        "requests": 12056,
+        "runs": 1096,
+        "timely": 6220
+      },
+      "exact_F": 0,
+      "exact_T": 0,
+      "method": "infer",
+      "postponed_correct": 0,
+      "wrong": 4022
+    },
+    "qextra": {
+      "counts": {
+        "F": 276,
+        "T": 1062,
+        "both_individual": 10432,
+        "late": 4744,
+        "no_individual_but_joint": 10432,
+        "regained": 276,
+        "requests": 93312,
+        "runs": 2592,
+        "timely": 88568
+      },
+      "exact_F": 100,
+      "exact_T": 342,
+      "method": "repeat",
+      "postponed_correct": 0,
+      "transition": {
+        "actual_return": [
+          [
+            60,
+            25,
+            26,
+            27,
+            28,
+            null
+          ],
+          [
+            84,
+            25,
+            26,
+            27,
+            28,
+            null
+          ]
+        ],
+        "counts": {
+          "F": 276,
+          "also_known_at_previous": 60,
+          "gate_known_at_F": 76,
+          "known_with_T_later": 10,
+          "point_hit": 100,
+          "point_hit_before_T": 14,
+          "same_query_predicted_before_and_at_recovery": 16,
+          "same_type_adjacent_recovery": 0
+        }
+      },
+      "wrong": 0
+    },
+    "qgaps": {
+      "counts": {
+        "F": 484,
+        "T": 1832,
+        "both_individual": 3254,
+        "late": 11672,
+        "no_individual_but_joint": 3254,
+        "regained": 104,
+        "requests": 30140,
+        "runs": 2740,
+        "timely": 18468
+      },
+      "exact_F": 0,
+      "exact_T": 0,
+      "method": "infer",
+      "postponed_correct": 0,
+      "wrong": 0
+    },
+    "qlate": {
+      "counts": {
+        "F": 484,
+        "T": 1832,
+        "both_individual": 3254,
+        "late": 11672,
+        "no_individual_but_joint": 3254,
+        "regained": 104,
+        "requests": 30140,
+        "runs": 2740,
+        "timely": 18468
+      },
+      "exact_F": 0,
+      "exact_T": 88,
+      "method": "infer",
+      "postponed_correct": 0,
+      "wrong": 0
+    },
+    "qnames": {
+      "counts": {
+        "F": 484,
+        "T": 1832,
+        "both_individual": 3254,
+        "late": 11672,
+        "no_individual_but_joint": 3254,
+        "regained": 104,
+        "requests": 30140,
+        "runs": 2740,
+        "timely": 18468
+      },
+      "exact_F": 0,
+      "exact_T": 166,
+      "method": "infer",
+      "postponed_correct": 0,
+      "wrong": 0
+    },
+    "qnoise": {
+      "counts": {
+        "F": 484,
+        "T": 1832,
+        "both_individual": 3254,
+        "late": 11672,
+        "no_individual_but_joint": 3254,
+        "regained": 104,
+        "requests": 30140,
+        "runs": 2740,
+        "timely": 18468
+      },
+      "exact_F": 0,
+      "exact_T": 33,
+      "method": "infer",
+      "postponed_correct": 1,
+      "wrong": 3131
+    },
+    "qshort": {
+      "counts": {
+        "F": 308,
+        "T": 1586,
+        "both_individual": 5280,
+        "late": 38128,
+        "no_individual_but_joint": 5280,
+        "regained": 198,
+        "requests": 93312,
+        "runs": 2592,
+        "timely": 55184
+      },
+      "exact_F": 32,
+      "exact_T": 164,
+      "method": "repeat",
+      "postponed_correct": 0,
+      "wrong": 664
+    },
+    "queue": {
+      "counts": {
+        "F": 1740,
+        "T": 4492,
+        "both_individual": 16058,
+        "late": 18260,
+        "no_individual_but_joint": 16058,
+        "regained": 814,
+        "requests": 116640,
+        "runs": 12960,
+        "timely": 98380
+      },
+      "exact_F": 86,
+      "exact_T": 478,
+      "method": "single",
+      "postponed_correct": 0,
+      "wrong": 0
+    },
+    "second_heat": {
+      "counts": {
+        "F": 1468,
+        "T": 3212,
+        "both_individual": 20316,
+        "late": 6320,
+        "no_individual_but_joint": 20316,
+        "regained": 1432,
+        "requests": 116640,
+        "runs": 12960,
+        "timely": 110320
+      },
+      "exact_F": 640,
+      "exact_T": 1672,
+      "method": "infer",
+      "postponed_correct": 0,
+      "wrong": 0
+    },
+    "second_queue": {
+      "counts": {
+        "F": 1740,
+        "T": 4492,
+        "both_individual": 16058,
+        "late": 18260,
+        "no_individual_but_joint": 16058,
+        "regained": 814,
+        "requests": 116640,
+        "runs": 12960,
+        "timely": 98380
+      },
+      "exact_F": 456,
+      "exact_T": 1914,
+      "method": "infer",
+      "postponed_correct": 0,
+      "wrong": 0
+    }
+  }
+}
