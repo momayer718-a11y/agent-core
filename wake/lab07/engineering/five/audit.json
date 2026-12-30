@@ -1,0 +1,65 @@
+{
+  "large": {
+    "area": 461168601842737540375000,
+    "busy": 9223372036854775807,
+    "first": 49999,
+    "jobs": 100000,
+    "size_of_witness": 50000
+  },
+  "levels": [
+    {
+      "cases": 4,
+      "closed_endpoint_false_alarm": 0,
+      "counting_queue_false_alarm": 0,
+      "excess_area_differs_from_time": 0,
+      "first_at_zero": 0,
+      "overloaded": 0,
+      "peak_later_than_first": 0
+    },
+    {
+      "cases": 40,
+      "closed_endpoint_false_alarm": 0,
+      "counting_queue_false_alarm": 0,
+      "excess_area_differs_from_time": 0,
+      "first_at_zero": 0,
+      "overloaded": 0,
+      "peak_later_than_first": 0
+    },
+    {
+      "cases": 400,
+      "closed_endpoint_false_alarm": 26,
+      "counting_queue_false_alarm": 18,
+      "excess_area_differs_from_time": 0,
+      "first_at_zero": 9,
+      "overloaded": 68,
+      "peak_later_than_first": 0
+    },
+    {
+      "cases": 4000,
+      "closed_endpoint_false_alarm": 468,
+      "counting_queue_false_alarm": 300,
+      "excess_area_differs_from_time": 424,
+      "first_at_zero": 243,
+      "overloaded": 1388,
+      "peak_later_than_first": 129
+    },
+    {
+      "cases": 40000,
+      "closed_endpoint_false_alarm": 7004,
+      "counting_queue_false_alarm": 4368,
+      "excess_area_differs_from_time": 10608,
+      "first_at_zero": 4401,
+      "overloaded": 20608,
+      "peak_later_than_first": 4030
+    }
+  ],
+  "totals": {
+    "cases": 44444,
+    "closed_endpoint_false_alarm": 7498,
+    "counting_queue_false_alarm": 4686,
+    "excess_area_differs_from_time": 11032,
+    "first_at_zero": 4653,
+    "overloaded": 22064,
+    "peak_later_than_first": 4159
+  }
+}
