@@ -1,0 +1,144 @@
+{
+  "changes": {
+    "drop": {
+      "same": 83424,
+      "unavailable": 60606,
+      "worse": 3426
+    },
+    "swap": {
+      "better": 24,
+      "same": 10584,
+      "unavailable": 131718,
+      "worse": 5130
+    }
+  },
+  "evidence": {
+    "A_hit": 4614,
+    "A_old": 14406,
+    "D_miss": 1266,
+    "D_old": 4860,
+    "N_miss": 8106,
+    "N_old": 52500,
+    "P_miss": 35550,
+    "P_old": 26154
+  },
+  "first_examples_5678": {
+    "101": [
+      "656565",
+      4
+    ],
+    "back_then_hit": [
+      "656565",
+      4
+    ],
+    "drop_worse": [
+      "555666",
+      6
+    ],
+    "hit": [
+      "555666",
+      6
+    ],
+    "swap_better": [
+      "656766",
+      6
+    ],
+    "swap_worse": [
+      "555666",
+      6
+    ]
+  },
+  "grid": {
+    "101_paths": 12,
+    "101_windows": 12,
+    "any_miss": 23064,
+    "any_wrong": 0,
+    "events": 147456,
+    "first_miss": 23064,
+    "first_need": 23064,
+    "no_departure": 20736,
+    "no_need": 1512,
+    "worlds": 24576
+  },
+  "methods": {
+    "consensus": {
+      "clashes": 44922,
+      "departures": 4614,
+      "hit": 4614,
+      "miss": 44922,
+      "no_error_paths": 1512,
+      "worse_paths": 0,
+      "wrong": 0
+    },
+    "forever": {
+      "clashes": 56976,
+      "departures": 60384,
+      "hit": 26472,
+      "miss": 23064,
+      "no_error_paths": 1512,
+      "worse_paths": 9912,
+      "wrong": 33912
+    },
+    "keep": {
+      "clashes": 49536,
+      "departures": 0,
+      "hit": 0,
+      "miss": 49536,
+      "no_error_paths": 1512,
+      "worse_paths": 0,
+      "wrong": 0
+    },
+    "last": {
+      "clashes": 55296,
+      "departures": 37632,
+      "hit": 15936,
+      "miss": 33600,
+      "no_error_paths": 1512,
+      "worse_paths": 11112,
+      "wrong": 21696
+    },
+    "narrow": {
+      "clashes": 49236,
+      "departures": 17364,
+      "hit": 8832,
+      "miss": 40704,
+      "no_error_paths": 1512,
+      "worse_paths": 6966,
+      "wrong": 8532
+    },
+    "same": {
+      "clashes": 49536,
+      "departures": 17112,
+      "hit": 8556,
+      "miss": 40980,
+      "no_error_paths": 1512,
+      "worse_paths": 7188,
+      "wrong": 8556
+    },
+    "triple": {
+      "clashes": 48258,
+      "departures": 1278,
+      "hit": 1278,
+      "miss": 48258,
+      "no_error_paths": 1512,
+      "worse_paths": 0,
+      "wrong": 0
+    },
+    "upper": {
+      "clashes": 0,
+      "departures": 49536,
+      "hit": 49536,
+      "miss": 0,
+      "no_error_paths": 24576,
+      "worse_paths": 0,
+      "wrong": 0
+    }
+  },
+  "returns": {
+    "back_no_further_need": 684,
+    "back_then_hit": 12,
+    "back_then_miss": 624,
+    "ends_on_hit": 1590,
+    "still_needed_next": 1704
+  }
+}
