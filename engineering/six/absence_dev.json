@@ -1,0 +1,1759 @@
+{
+  "n": 3,
+  "passed": false,
+  "tests": {
+    "all_early": true,
+    "apart1": true,
+    "apart2": true,
+    "apart3": true,
+    "conflict": true,
+    "coverage1": true,
+    "coverage2": true,
+    "coverage3": false,
+    "evidence1": true,
+    "evidence2": true,
+    "evidence3": true,
+    "one1": true,
+    "one2": true,
+    "one3": true,
+    "stay": true,
+    "three1": true,
+    "three2": true,
+    "three3": true,
+    "two1": true,
+    "two2": true,
+    "two3": true
+  },
+  "trials": {
+    "apart": {
+      "ambiguous": 0,
+      "digest": "4ea4b141831c19704777ab6baa8a76194c0d2b058bcb26eccff17b188145ff30",
+      "examples": {
+        "1": {
+          "actual": [
+            [
+              56,
+              6,
+              2
+            ],
+            [
+              36,
+              4,
+              0
+            ]
+          ],
+          "after": [
+            [
+              [
+                179,
+                2,
+                181,
+                181,
+                183
+              ],
+              [
+                185,
+                0,
+                185,
+                185,
+                187
+              ]
+            ],
+            [
+              [
+                192,
+                0,
+                192,
+                196,
+                198
+              ],
+              [
+                192,
+                0,
+                192,
+                194,
+                196
+              ]
+            ]
+          ],
+          "at": 1,
+          "baseline": [
+            [
+              54,
+              6,
+              1
+            ],
+            [
+              34,
+              4,
+              0
+            ]
+          ],
+          "before": [
+            [
+              [
+                179,
+                2,
+                181,
+                181,
+                183
+              ],
+              [
+                185,
+                0,
+                185,
+                185,
+                187
+              ]
+            ],
+            [
+              [
+                192,
+                2,
+                194,
+                194,
+                196
+              ],
+              [
+                192,
+                0,
+                192,
+                192,
+                194
+              ]
+            ]
+          ],
+          "early": [
+            0,
+            0,
+            1
+          ],
+          "quit": 4
+        },
+        "2": {
+          "actual": [
+            [
+              56,
+              6,
+              2
+            ],
+            [
+              36,
+              4,
+              0
+            ]
+          ],
+          "after": [
+            [
+              [
+                179,
+                2,
+                181,
+                181,
+                183
+              ],
+              [
+                185,
+                0,
+                185,
+                185,
+                187
+              ]
+            ],
+            [
+              [
+                192,
+                0,
+                192,
+                196,
+                198
+              ],
+              [
+                192,
+                0,
+                192,
+                194,
+                196
+              ]
+            ]
+          ],
+          "at": 1,
+          "baseline": [
+            [
+              54,
+              6,
+              1
+            ],
+            [
+              34,
+              4,
+              0
+            ]
+          ],
+          "before": [
+            [
+              [
+                179,
+                2,
+                181,
+                181,
+                183
+              ],
+              [
+                185,
+                0,
+                185,
+                185,
+                187
+              ]
+            ],
+            [
+              [
+                192,
+                2,
+                194,
+                194,
+                196
+              ],
+              [
+                192,
+                0,
+                192,
+                192,
+                194
+              ]
+            ]
+          ],
+          "early": [
+            1,
+            0,
+            1
+          ],
+          "quit": 4
+        }
+      },
+      "totals": {
+        "1": {
+          "a_late": 55,
+          "a_saved_late": -11,
+          "a_saved_time": -14,
+          "a_saved_worst": 0,
+          "a_slower": 15,
+          "a_time": 1330,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": -34,
+          "b_saved_worst": 0,
+          "b_slower": 19,
+          "b_time": 850,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 22,
+          "harmed": 14,
+          "joint": 0,
+          "later_end": 11,
+          "lost": 14,
+          "missed": 7,
+          "withdraw": 14
+        },
+        "2": {
+          "a_late": 45,
+          "a_saved_late": -1,
+          "a_saved_time": -2,
+          "a_saved_worst": 0,
+          "a_slower": 1,
+          "a_time": 1318,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": -2,
+          "b_saved_worst": 0,
+          "b_slower": 1,
+          "b_time": 818,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 2,
+          "harmed": 1,
+          "joint": 0,
+          "later_end": 1,
+          "lost": 1,
+          "missed": 20,
+          "withdraw": 1
+        },
+        "3": {
+          "a_late": 44,
+          "a_saved_late": 0,
+          "a_saved_time": 0,
+          "a_saved_worst": 0,
+          "a_slower": 0,
+          "a_time": 1316,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": 0,
+          "b_saved_worst": 0,
+          "b_slower": 0,
+          "b_time": 816,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 0,
+          "harmed": 0,
+          "joint": 0,
+          "later_end": 0,
+          "lost": 0,
+          "missed": 21,
+          "withdraw": 0
+        },
+        "keep": {
+          "a_late": 44,
+          "a_saved_late": 0,
+          "a_saved_time": 0,
+          "a_saved_worst": 0,
+          "a_slower": 0,
+          "a_time": 1316,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": 0,
+          "b_saved_worst": 0,
+          "b_slower": 0,
+          "b_time": 816,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 0,
+          "harmed": 0,
+          "joint": 0,
+          "later_end": 0,
+          "lost": 0,
+          "missed": 21,
+          "withdraw": 0
+        },
+        "now": {
+          "a_late": 188,
+          "a_saved_late": -144,
+          "a_saved_time": -204,
+          "a_saved_worst": 0,
+          "a_slower": 164,
+          "a_time": 1520,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": -348,
+          "b_saved_worst": 0,
+          "b_slower": 184,
+          "b_time": 1164,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 48,
+          "harmed": 24,
+          "joint": 0,
+          "later_end": 24,
+          "lost": 24,
+          "missed": 21,
+          "withdraw": 0
+        }
+      }
+    },
+    "gone": {
+      "ambiguous": 0,
+      "digest": "67f33ff1185106b74efd472cffd374270b31ee2190a392240a9f6297d75edf82",
+      "examples": {},
+      "totals": {
+        "1": {
+          "a_late": 8,
+          "a_saved_late": 0,
+          "a_saved_time": 34,
+          "a_saved_worst": 0,
+          "a_slower": 0,
+          "a_time": 398,
+          "a_worst": 48,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": 0,
+          "b_saved_worst": 0,
+          "b_slower": 0,
+          "b_time": 272,
+          "b_worst": 32,
+          "clean": 7,
+          "clean_joint": 0,
+          "days": 8,
+          "dependent": 7,
+          "early": 7,
+          "end_change": 0,
+          "harmed": 0,
+          "joint": 0,
+          "later_end": 0,
+          "lost": 0,
+          "missed": 0,
+          "withdraw": 7
+        },
+        "2": {
+          "a_late": 8,
+          "a_saved_late": 0,
+          "a_saved_time": 12,
+          "a_saved_worst": 0,
+          "a_slower": 0,
+          "a_time": 420,
+          "a_worst": 48,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": 0,
+          "b_saved_worst": 0,
+          "b_slower": 0,
+          "b_time": 272,
+          "b_worst": 32,
+          "clean": 4,
+          "clean_joint": 0,
+          "days": 8,
+          "dependent": 4,
+          "early": 7,
+          "end_change": 0,
+          "harmed": 0,
+          "joint": 0,
+          "later_end": 0,
+          "lost": 0,
+          "missed": 3,
+          "withdraw": 4
+        },
+        "3": {
+          "a_late": 8,
+          "a_saved_late": 0,
+          "a_saved_time": 2,
+          "a_saved_worst": 0,
+          "a_slower": 0,
+          "a_time": 430,
+          "a_worst": 48,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": 0,
+          "b_saved_worst": 0,
+          "b_slower": 0,
+          "b_time": 272,
+          "b_worst": 32,
+          "clean": 1,
+          "clean_joint": 0,
+          "days": 8,
+          "dependent": 1,
+          "early": 7,
+          "end_change": 0,
+          "harmed": 0,
+          "joint": 0,
+          "later_end": 0,
+          "lost": 0,
+          "missed": 6,
+          "withdraw": 1
+        },
+        "keep": {
+          "a_late": 8,
+          "a_saved_late": 0,
+          "a_saved_time": 0,
+          "a_saved_worst": 0,
+          "a_slower": 0,
+          "a_time": 432,
+          "a_worst": 48,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": 0,
+          "b_saved_worst": 0,
+          "b_slower": 0,
+          "b_time": 272,
+          "b_worst": 32,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 8,
+          "dependent": 0,
+          "early": 7,
+          "end_change": 0,
+          "harmed": 0,
+          "joint": 0,
+          "later_end": 0,
+          "lost": 0,
+          "missed": 7,
+          "withdraw": 0
+        },
+        "now": {
+          "a_late": 48,
+          "a_saved_late": -40,
+          "a_saved_time": -16,
+          "a_saved_worst": 0,
+          "a_slower": 40,
+          "a_time": 448,
+          "a_worst": 48,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": -80,
+          "b_saved_worst": 0,
+          "b_slower": 40,
+          "b_time": 352,
+          "b_worst": 32,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 8,
+          "dependent": 0,
+          "early": 7,
+          "end_change": 0,
+          "harmed": 8,
+          "joint": 0,
+          "later_end": 0,
+          "lost": 8,
+          "missed": 7,
+          "withdraw": 0
+        }
+      }
+    },
+    "one": {
+      "ambiguous": 4,
+      "digest": "82330619dd61119844535768fe0e563df0a5c46c1a8c534b9e38c47663091cbc",
+      "examples": {
+        "1": {
+          "actual": [
+            [
+              56,
+              6,
+              2
+            ],
+            [
+              36,
+              4,
+              0
+            ]
+          ],
+          "after": [
+            [
+              [
+                179,
+                2,
+                181,
+                181,
+                183
+              ],
+              [
+                185,
+                0,
+                185,
+                185,
+                187
+              ]
+            ],
+            [
+              [
+                192,
+                0,
+                192,
+                196,
+                198
+              ],
+              [
+                192,
+                0,
+                192,
+                194,
+                196
+              ]
+            ]
+          ],
+          "at": 3,
+          "baseline": [
+            [
+              54,
+              6,
+              1
+            ],
+            [
+              34,
+              4,
+              0
+            ]
+          ],
+          "before": [
+            [
+              [
+                179,
+                2,
+                181,
+                181,
+                183
+              ],
+              [
+                185,
+                0,
+                185,
+                185,
+                187
+              ]
+            ],
+            [
+              [
+                192,
+                2,
+                194,
+                194,
+                196
+              ],
+              [
+                192,
+                0,
+                192,
+                192,
+                194
+              ]
+            ]
+          ],
+          "early": [
+            0,
+            0,
+            1
+          ],
+          "quit": 4
+        },
+        "ambiguous": {
+          "arrival": 192,
+          "at": 3,
+          "early": [
+            0,
+            0,
+            1
+          ],
+          "ordinary": [
+            179,
+            2,
+            181,
+            181,
+            183
+          ],
+          "permanent": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "temporary": [
+            [
+              6,
+              4
+            ],
+            [
+              4,
+              2
+            ]
+          ]
+        }
+      },
+      "totals": {
+        "1": {
+          "a_late": 55,
+          "a_saved_late": -7,
+          "a_saved_time": -9,
+          "a_saved_worst": 0,
+          "a_slower": 12,
+          "a_time": 1329,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": -29,
+          "b_saved_worst": 0,
+          "b_slower": 17,
+          "b_time": 845,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 14,
+          "harmed": 12,
+          "joint": 0,
+          "later_end": 7,
+          "lost": 12,
+          "missed": 9,
+          "withdraw": 12
+        },
+        "2": {
+          "a_late": 48,
+          "a_saved_late": 0,
+          "a_saved_time": 0,
+          "a_saved_worst": 0,
+          "a_slower": 0,
+          "a_time": 1320,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": 0,
+          "b_saved_worst": 0,
+          "b_slower": 0,
+          "b_time": 816,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 0,
+          "harmed": 0,
+          "joint": 0,
+          "later_end": 0,
+          "lost": 0,
+          "missed": 21,
+          "withdraw": 0
+        },
+        "3": {
+          "a_late": 48,
+          "a_saved_late": 0,
+          "a_saved_time": 0,
+          "a_saved_worst": 0,
+          "a_slower": 0,
+          "a_time": 1320,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": 0,
+          "b_saved_worst": 0,
+          "b_slower": 0,
+          "b_time": 816,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 0,
+          "harmed": 0,
+          "joint": 0,
+          "later_end": 0,
+          "lost": 0,
+          "missed": 21,
+          "withdraw": 0
+        },
+        "keep": {
+          "a_late": 48,
+          "a_saved_late": 0,
+          "a_saved_time": 0,
+          "a_saved_worst": 0,
+          "a_slower": 0,
+          "a_time": 1320,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": 0,
+          "b_saved_worst": 0,
+          "b_slower": 0,
+          "b_time": 816,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 0,
+          "harmed": 0,
+          "joint": 0,
+          "later_end": 0,
+          "lost": 0,
+          "missed": 21,
+          "withdraw": 0
+        },
+        "now": {
+          "a_late": 192,
+          "a_saved_late": -144,
+          "a_saved_time": -216,
+          "a_saved_worst": 0,
+          "a_slower": 168,
+          "a_time": 1536,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": -360,
+          "b_saved_worst": 0,
+          "b_slower": 192,
+          "b_time": 1176,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 48,
+          "harmed": 24,
+          "joint": 0,
+          "later_end": 24,
+          "lost": 24,
+          "missed": 21,
+          "withdraw": 0
+        }
+      }
+    },
+    "stay": {
+      "ambiguous": 0,
+      "digest": "d05d7c1f864ddae1a039a7357a20527623e1af3330814f8c730bd1744766f2af",
+      "examples": {},
+      "totals": {
+        "1": {
+          "a_late": 20,
+          "a_saved_late": 0,
+          "a_saved_time": 0,
+          "a_saved_worst": 0,
+          "a_slower": 0,
+          "a_time": 444,
+          "a_worst": 48,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": 0,
+          "b_saved_worst": 0,
+          "b_slower": 0,
+          "b_time": 272,
+          "b_worst": 32,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 8,
+          "dependent": 0,
+          "early": 7,
+          "end_change": 0,
+          "harmed": 0,
+          "joint": 0,
+          "later_end": 0,
+          "lost": 0,
+          "missed": 7,
+          "withdraw": 0
+        },
+        "2": {
+          "a_late": 20,
+          "a_saved_late": 0,
+          "a_saved_time": 0,
+          "a_saved_worst": 0,
+          "a_slower": 0,
+          "a_time": 444,
+          "a_worst": 48,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": 0,
+          "b_saved_worst": 0,
+          "b_slower": 0,
+          "b_time": 272,
+          "b_worst": 32,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 8,
+          "dependent": 0,
+          "early": 7,
+          "end_change": 0,
+          "harmed": 0,
+          "joint": 0,
+          "later_end": 0,
+          "lost": 0,
+          "missed": 7,
+          "withdraw": 0
+        },
+        "3": {
+          "a_late": 20,
+          "a_saved_late": 0,
+          "a_saved_time": 0,
+          "a_saved_worst": 0,
+          "a_slower": 0,
+          "a_time": 444,
+          "a_worst": 48,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": 0,
+          "b_saved_worst": 0,
+          "b_slower": 0,
+          "b_time": 272,
+          "b_worst": 32,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 8,
+          "dependent": 0,
+          "early": 7,
+          "end_change": 0,
+          "harmed": 0,
+          "joint": 0,
+          "later_end": 0,
+          "lost": 0,
+          "missed": 7,
+          "withdraw": 0
+        },
+        "keep": {
+          "a_late": 20,
+          "a_saved_late": 0,
+          "a_saved_time": 0,
+          "a_saved_worst": 0,
+          "a_slower": 0,
+          "a_time": 444,
+          "a_worst": 48,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": 0,
+          "b_saved_worst": 0,
+          "b_slower": 0,
+          "b_time": 272,
+          "b_worst": 32,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 8,
+          "dependent": 0,
+          "early": 7,
+          "end_change": 0,
+          "harmed": 0,
+          "joint": 0,
+          "later_end": 0,
+          "lost": 0,
+          "missed": 7,
+          "withdraw": 0
+        },
+        "now": {
+          "a_late": 68,
+          "a_saved_late": -48,
+          "a_saved_time": -84,
+          "a_saved_worst": 0,
+          "a_slower": 60,
+          "a_time": 528,
+          "a_worst": 48,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": -132,
+          "b_saved_worst": 0,
+          "b_slower": 72,
+          "b_time": 404,
+          "b_worst": 32,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 8,
+          "dependent": 0,
+          "early": 7,
+          "end_change": 16,
+          "harmed": 8,
+          "joint": 0,
+          "later_end": 8,
+          "lost": 8,
+          "missed": 7,
+          "withdraw": 0
+        }
+      }
+    },
+    "three": {
+      "ambiguous": 0,
+      "digest": "5f730fd60960024d7f67d731a9186df47564d9adaa6e01de1969132f501a518a",
+      "examples": {
+        "1": {
+          "actual": [
+            [
+              56,
+              6,
+              2
+            ],
+            [
+              36,
+              4,
+              0
+            ]
+          ],
+          "after": [
+            [
+              [
+                179,
+                2,
+                181,
+                181,
+                183
+              ],
+              [
+                185,
+                0,
+                185,
+                185,
+                187
+              ]
+            ],
+            [
+              [
+                192,
+                0,
+                192,
+                196,
+                198
+              ],
+              [
+                192,
+                0,
+                192,
+                194,
+                196
+              ]
+            ]
+          ],
+          "at": 1,
+          "baseline": [
+            [
+              54,
+              6,
+              1
+            ],
+            [
+              34,
+              4,
+              0
+            ]
+          ],
+          "before": [
+            [
+              [
+                179,
+                2,
+                181,
+                181,
+                183
+              ],
+              [
+                185,
+                0,
+                185,
+                185,
+                187
+              ]
+            ],
+            [
+              [
+                192,
+                2,
+                194,
+                194,
+                196
+              ],
+              [
+                192,
+                0,
+                192,
+                192,
+                194
+              ]
+            ]
+          ],
+          "early": [
+            0,
+            0,
+            1
+          ],
+          "quit": 4
+        },
+        "2": {
+          "actual": [
+            [
+              56,
+              6,
+              2
+            ],
+            [
+              36,
+              4,
+              0
+            ]
+          ],
+          "after": [
+            [
+              [
+                179,
+                2,
+                181,
+                181,
+                183
+              ],
+              [
+                185,
+                0,
+                185,
+                185,
+                187
+              ]
+            ],
+            [
+              [
+                192,
+                0,
+                192,
+                196,
+                198
+              ],
+              [
+                192,
+                0,
+                192,
+                194,
+                196
+              ]
+            ]
+          ],
+          "at": 1,
+          "baseline": [
+            [
+              54,
+              6,
+              1
+            ],
+            [
+              34,
+              4,
+              0
+            ]
+          ],
+          "before": [
+            [
+              [
+                179,
+                2,
+                181,
+                181,
+                183
+              ],
+              [
+                185,
+                0,
+                185,
+                185,
+                187
+              ]
+            ],
+            [
+              [
+                192,
+                2,
+                194,
+                194,
+                196
+              ],
+              [
+                192,
+                0,
+                192,
+                192,
+                194
+              ]
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            1
+          ],
+          "quit": 4
+        },
+        "3": {
+          "actual": [
+            [
+              56,
+              6,
+              2
+            ],
+            [
+              36,
+              4,
+              0
+            ]
+          ],
+          "after": [
+            [
+              [
+                179,
+                2,
+                181,
+                181,
+                183
+              ],
+              [
+                185,
+                0,
+                185,
+                185,
+                187
+              ]
+            ],
+            [
+              [
+                192,
+                0,
+                192,
+                196,
+                198
+              ],
+              [
+                192,
+                0,
+                192,
+                194,
+                196
+              ]
+            ]
+          ],
+          "at": 1,
+          "baseline": [
+            [
+              54,
+              6,
+              1
+            ],
+            [
+              34,
+              4,
+              0
+            ]
+          ],
+          "before": [
+            [
+              [
+                179,
+                2,
+                181,
+                181,
+                183
+              ],
+              [
+                185,
+                0,
+                185,
+                185,
+                187
+              ]
+            ],
+            [
+              [
+                192,
+                2,
+                194,
+                194,
+                196
+              ],
+              [
+                192,
+                0,
+                192,
+                192,
+                194
+              ]
+            ]
+          ],
+          "early": [
+            1,
+            1,
+            1
+          ],
+          "quit": 4
+        }
+      },
+      "totals": {
+        "1": {
+          "a_late": 53,
+          "a_saved_late": -17,
+          "a_saved_time": -6,
+          "a_saved_worst": 0,
+          "a_slower": 17,
+          "a_time": 1314,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": -34,
+          "b_saved_worst": 0,
+          "b_slower": 17,
+          "b_time": 850,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 34,
+          "harmed": 17,
+          "joint": 0,
+          "later_end": 17,
+          "lost": 17,
+          "missed": 4,
+          "withdraw": 17
+        },
+        "2": {
+          "a_late": 42,
+          "a_saved_late": -6,
+          "a_saved_time": -8,
+          "a_saved_worst": 0,
+          "a_slower": 6,
+          "a_time": 1316,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": -12,
+          "b_saved_worst": 0,
+          "b_slower": 6,
+          "b_time": 828,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 12,
+          "harmed": 6,
+          "joint": 0,
+          "later_end": 6,
+          "lost": 6,
+          "missed": 15,
+          "withdraw": 6
+        },
+        "3": {
+          "a_late": 37,
+          "a_saved_late": -1,
+          "a_saved_time": -2,
+          "a_saved_worst": 0,
+          "a_slower": 1,
+          "a_time": 1310,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": -2,
+          "b_saved_worst": 0,
+          "b_slower": 1,
+          "b_time": 818,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 2,
+          "harmed": 1,
+          "joint": 0,
+          "later_end": 1,
+          "lost": 1,
+          "missed": 20,
+          "withdraw": 1
+        },
+        "keep": {
+          "a_late": 36,
+          "a_saved_late": 0,
+          "a_saved_time": 0,
+          "a_saved_worst": 0,
+          "a_slower": 0,
+          "a_time": 1308,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": 0,
+          "b_saved_worst": 0,
+          "b_slower": 0,
+          "b_time": 816,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 0,
+          "harmed": 0,
+          "joint": 0,
+          "later_end": 0,
+          "lost": 0,
+          "missed": 21,
+          "withdraw": 0
+        },
+        "now": {
+          "a_late": 180,
+          "a_saved_late": -144,
+          "a_saved_time": -180,
+          "a_saved_worst": 0,
+          "a_slower": 156,
+          "a_time": 1488,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": -324,
+          "b_saved_worst": 0,
+          "b_slower": 168,
+          "b_time": 1140,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 48,
+          "harmed": 24,
+          "joint": 0,
+          "later_end": 24,
+          "lost": 24,
+          "missed": 21,
+          "withdraw": 0
+        }
+      }
+    },
+    "two": {
+      "ambiguous": 0,
+      "digest": "08f1bcbbe4c4cf4c5561454c1a2858ef291545929d29fa675b8c975032510364",
+      "examples": {
+        "1": {
+          "actual": [
+            [
+              56,
+              6,
+              2
+            ],
+            [
+              36,
+              4,
+              0
+            ]
+          ],
+          "after": [
+            [
+              [
+                179,
+                2,
+                181,
+                181,
+                183
+              ],
+              [
+                185,
+                0,
+                185,
+                185,
+                187
+              ]
+            ],
+            [
+              [
+                192,
+                0,
+                192,
+                196,
+                198
+              ],
+              [
+                192,
+                0,
+                192,
+                194,
+                196
+              ]
+            ]
+          ],
+          "at": 2,
+          "baseline": [
+            [
+              54,
+              6,
+              1
+            ],
+            [
+              34,
+              4,
+              0
+            ]
+          ],
+          "before": [
+            [
+              [
+                179,
+                2,
+                181,
+                181,
+                183
+              ],
+              [
+                185,
+                0,
+                185,
+                185,
+                187
+              ]
+            ],
+            [
+              [
+                192,
+                2,
+                194,
+                194,
+                196
+              ],
+              [
+                192,
+                0,
+                192,
+                192,
+                194
+              ]
+            ]
+          ],
+          "early": [
+            0,
+            0,
+            1
+          ],
+          "quit": 4
+        },
+        "2": {
+          "actual": [
+            [
+              56,
+              6,
+              2
+            ],
+            [
+              36,
+              4,
+              0
+            ]
+          ],
+          "after": [
+            [
+              [
+                179,
+                2,
+                181,
+                181,
+                183
+              ],
+              [
+                185,
+                0,
+                185,
+                185,
+                187
+              ]
+            ],
+            [
+              [
+                192,
+                0,
+                192,
+                196,
+                198
+              ],
+              [
+                192,
+                0,
+                192,
+                194,
+                196
+              ]
+            ]
+          ],
+          "at": 2,
+          "baseline": [
+            [
+              54,
+              6,
+              1
+            ],
+            [
+              34,
+              4,
+              0
+            ]
+          ],
+          "before": [
+            [
+              [
+                179,
+                2,
+                181,
+                181,
+                183
+              ],
+              [
+                185,
+                0,
+                185,
+                185,
+                187
+              ]
+            ],
+            [
+              [
+                192,
+                2,
+                194,
+                194,
+                196
+              ],
+              [
+                192,
+                0,
+                192,
+                192,
+                194
+              ]
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            1
+          ],
+          "quit": 4
+        }
+      },
+      "totals": {
+        "1": {
+          "a_late": 53,
+          "a_saved_late": -13,
+          "a_saved_time": -7,
+          "a_saved_worst": 0,
+          "a_slower": 16,
+          "a_time": 1319,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": -35,
+          "b_saved_worst": 0,
+          "b_slower": 19,
+          "b_time": 851,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 26,
+          "harmed": 16,
+          "joint": 0,
+          "later_end": 13,
+          "lost": 16,
+          "missed": 5,
+          "withdraw": 16
+        },
+        "2": {
+          "a_late": 43,
+          "a_saved_late": -3,
+          "a_saved_time": -5,
+          "a_saved_worst": 0,
+          "a_slower": 4,
+          "a_time": 1317,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": -9,
+          "b_saved_worst": 0,
+          "b_slower": 5,
+          "b_time": 825,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 6,
+          "harmed": 4,
+          "joint": 0,
+          "later_end": 3,
+          "lost": 4,
+          "missed": 17,
+          "withdraw": 4
+        },
+        "3": {
+          "a_late": 40,
+          "a_saved_late": 0,
+          "a_saved_time": 0,
+          "a_saved_worst": 0,
+          "a_slower": 0,
+          "a_time": 1312,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": 0,
+          "b_saved_worst": 0,
+          "b_slower": 0,
+          "b_time": 816,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 0,
+          "harmed": 0,
+          "joint": 0,
+          "later_end": 0,
+          "lost": 0,
+          "missed": 21,
+          "withdraw": 0
+        },
+        "keep": {
+          "a_late": 40,
+          "a_saved_late": 0,
+          "a_saved_time": 0,
+          "a_saved_worst": 0,
+          "a_slower": 0,
+          "a_time": 1312,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": 0,
+          "b_saved_worst": 0,
+          "b_slower": 0,
+          "b_time": 816,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 0,
+          "harmed": 0,
+          "joint": 0,
+          "later_end": 0,
+          "lost": 0,
+          "missed": 21,
+          "withdraw": 0
+        },
+        "now": {
+          "a_late": 184,
+          "a_saved_late": -144,
+          "a_saved_time": -192,
+          "a_saved_worst": 0,
+          "a_slower": 160,
+          "a_time": 1504,
+          "a_worst": 144,
+          "b_late": 0,
+          "b_saved_late": 0,
+          "b_saved_time": -336,
+          "b_saved_worst": 0,
+          "b_slower": 176,
+          "b_time": 1152,
+          "b_worst": 96,
+          "clean": 0,
+          "clean_joint": 0,
+          "days": 24,
+          "dependent": 0,
+          "early": 21,
+          "end_change": 48,
+          "harmed": 24,
+          "joint": 0,
+          "later_end": 24,
+          "lost": 24,
+          "missed": 21,
+          "withdraw": 0
+        }
+      }
+    }
+  }
+}
