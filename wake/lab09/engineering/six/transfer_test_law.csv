@@ -1,0 +1,7 @@
+method,group,runs,changed,good,bad,net,wrong_list,wrong_sum
+forward,spaced,882,128,128,0,512,0,0
+forward,burst,7310,3520,2574,2702,7594,0,0
+forward,all,8192,3648,2702,2702,8106,0,0
+reverse,spaced,882,648,212,436,-1768,0,0
+reverse,burst,7310,3000,1612,1388,-1880,0,0
+reverse,all,8192,3648,1824,1824,-3648,0,0
