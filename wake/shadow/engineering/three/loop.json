@@ -1,0 +1,93 @@
+{
+  "first_variable_d_fixed": {
+    "alternatives": [
+      {
+        "difference": 0,
+        "first": 2,
+        "local": true,
+        "raw": "LRLRLLLLL"
+      },
+      {
+        "difference": 0,
+        "first": 1,
+        "local": true,
+        "raw": "RLLLRLLLL"
+      }
+    ],
+    "control": "010010010",
+    "hold": "100100100",
+    "old": "LLRLLRLLR",
+    "rounds": [
+      1,
+      1,
+      0
+    ],
+    "seen": "??L??LLLL",
+    "stations": [
+      1,
+      1,
+      0
+    ]
+  },
+  "four_by_four_checked": 8592,
+  "missed_reversal": {
+    "alternatives": [
+      {
+        "difference": -2,
+        "first": 2,
+        "local": true,
+        "raw": "LRLRLLLLR"
+      },
+      {
+        "difference": 1,
+        "first": 1,
+        "local": false,
+        "raw": "RLLLLRLRL"
+      }
+    ],
+    "control": "010001001",
+    "hold": "100010010",
+    "old": "LLRLLRLLR",
+    "rounds": [
+      1,
+      1,
+      1
+    ],
+    "seen": "??L?L?L??",
+    "stations": [
+      1,
+      1,
+      1
+    ]
+  },
+  "opposite_fixed_first": {
+    "alternatives": [
+      {
+        "difference": 1,
+        "first": 1,
+        "local": true,
+        "raw": "RLRLRLLLL"
+      },
+      {
+        "difference": -1,
+        "first": 1,
+        "local": true,
+        "raw": "RRLLLRLLL"
+      }
+    ],
+    "control": "010100001",
+    "hold": "100001010",
+    "old": "LLRLLRLLR",
+    "rounds": [
+      2,
+      1,
+      0
+    ],
+    "seen": "R??L??LLL",
+    "stations": [
+      1,
+      1,
+      1
+    ]
+  }
+}
