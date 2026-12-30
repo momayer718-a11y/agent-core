@@ -1,0 +1,91 @@
+{
+  "past_all_verified": true,
+  "before": {
+    "seq": 60,
+    "summary": {
+      "complete": false,
+      "next": [
+        "11"
+      ],
+      "hold": [
+        "08",
+        "E1",
+        "E2",
+        "integration"
+      ],
+      "reusable": [
+        "07",
+        "09",
+        "10",
+        "E3"
+      ],
+      "review": []
+    },
+    "roots": [
+      "08",
+      "11",
+      "E1",
+      "E2"
+    ],
+    "states": {
+      "07": "verified",
+      "08": "unknown",
+      "09": "verified",
+      "10": "verified",
+      "11": "stale",
+      "E1": "blocked",
+      "E2": "conflict",
+      "E3": "verified",
+      "integration": "stale"
+    },
+    "missing": {
+      "inspection": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    "submissions": 9
+  },
+  "programmed_control": {
+    "seq": 62,
+    "summary": {
+      "complete": false,
+      "next": [
+        "11"
+      ],
+      "hold": [
+        "E1",
+        "E2",
+        "integration"
+      ],
+      "reusable": [
+        "07",
+        "08",
+        "09",
+        "10",
+        "E3"
+      ],
+      "review": []
+    },
+    "roots": [
+      "11",
+      "E1",
+      "E2"
+    ],
+    "states": {
+      "07": "verified",
+      "08": "verified",
+      "09": "verified",
+      "10": "verified",
+      "11": "stale",
+      "E1": "blocked",
+      "E2": "conflict",
+      "E3": "verified",
+      "integration": "stale"
+    },
+    "missing": {},
+    "submissions": 9
+  }
+}
