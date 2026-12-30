@@ -1,0 +1,2115 @@
+{
+  "devices": {
+    "dock": {
+      "fresh-aligned": {
+        "counts": {
+          "early": {
+            "chosen_wait": 224,
+            "copy": 440,
+            "copy_better": 47,
+            "copy_changed": 267,
+            "copy_tie": 254,
+            "copy_worse": 220,
+            "correct": 267,
+            "eligible": 521,
+            "go": 299,
+            "now": 299,
+            "now_better": 96,
+            "now_changed": 224,
+            "now_tie": 297,
+            "now_worse": 128,
+            "replace": 258,
+            "replace_better": 72,
+            "replace_changed": 135,
+            "replace_tie": 386,
+            "replace_worse": 63,
+            "yield": 222
+          },
+          "late": {
+            "chosen_wait": 251,
+            "copy": 498,
+            "copy_better": 51,
+            "copy_changed": 310,
+            "copy_tie": 274,
+            "copy_worse": 259,
+            "correct": 290,
+            "eligible": 584,
+            "go": 323,
+            "now": 323,
+            "now_better": 109,
+            "now_changed": 251,
+            "now_tie": 333,
+            "now_worse": 142,
+            "replace": 288,
+            "replace_better": 69,
+            "replace_changed": 136,
+            "replace_tie": 448,
+            "replace_worse": 67,
+            "yield": 261
+          },
+          "whole": {
+            "chosen_wait": 475,
+            "copy": 938,
+            "copy_better": 98,
+            "copy_changed": 577,
+            "copy_tie": 528,
+            "copy_worse": 479,
+            "correct": 557,
+            "eligible": 1105,
+            "go": 622,
+            "now": 622,
+            "now_better": 205,
+            "now_changed": 475,
+            "now_tie": 630,
+            "now_worse": 270,
+            "replace": 546,
+            "replace_better": 141,
+            "replace_changed": 271,
+            "replace_tie": 834,
+            "replace_worse": 130,
+            "yield": 483
+          }
+        },
+        "daily": {
+          "actual": {
+            "clean": 0,
+            "coincide": 406,
+            "days": 8,
+            "harmed": 7,
+            "held": 475,
+            "joint": 1,
+            "loss_days": 8,
+            "saved": -1,
+            "slower": 396
+          },
+          "left": {
+            "clean": 0,
+            "coincide": 368,
+            "days": 8,
+            "harmed": 5,
+            "held": 475,
+            "joint": 3,
+            "loss_days": 8,
+            "saved": 227,
+            "slower": 358
+          },
+          "paired": {
+            "clean": 0,
+            "coincide": 406,
+            "days": 8,
+            "harmed": 7,
+            "held": 475,
+            "joint": 1,
+            "loss_days": 8,
+            "saved": -1,
+            "slower": 396
+          },
+          "right": {
+            "clean": 0,
+            "coincide": 370,
+            "days": 8,
+            "harmed": 6,
+            "held": 475,
+            "joint": 2,
+            "loss_days": 8,
+            "saved": 215,
+            "slower": 360
+          }
+        },
+        "days": {
+          "copy": {
+            "lost": 8
+          },
+          "now": {
+            "lost": 7,
+            "won": 1
+          },
+          "replace": {
+            "lost": 3,
+            "won": 5
+          }
+        },
+        "digest": "f90d99d389bac690f142b357345a2b833f1d81ef51231e894068508d9e524c9c",
+        "examples": {
+          "copy_broke": {
+            "actions": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                6
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "job": 12,
+            "seed": 541,
+            "side": 0
+          },
+          "copy_fixed": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                5
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 1
+          },
+          "first": {
+            "actions": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                3
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 0
+          },
+          "now_broke": {
+            "actions": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                4,
+                1
+              ],
+              [
+                7,
+                5
+              ]
+            ],
+            "job": 11,
+            "seed": 541,
+            "side": 1
+          },
+          "now_fixed": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                5
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 1
+          },
+          "replace_broke": {
+            "actions": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                6
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "job": 12,
+            "seed": 541,
+            "side": 0
+          },
+          "replace_fixed": {
+            "actions": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                3
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 0
+          }
+        }
+      },
+      "lasting-aligned": {
+        "counts": {
+          "early": {
+            "chosen_wait": 226,
+            "copy": 515,
+            "copy_better": 24,
+            "copy_changed": 137,
+            "copy_tie": 420,
+            "copy_worse": 113,
+            "correct": 426,
+            "eligible": 557,
+            "go": 334,
+            "now": 334,
+            "now_better": 159,
+            "now_changed": 226,
+            "now_tie": 331,
+            "now_worse": 67,
+            "replace": 418,
+            "replace_better": 33,
+            "replace_changed": 58,
+            "replace_tie": 499,
+            "replace_worse": 25,
+            "yield": 223
+          },
+          "late": {
+            "chosen_wait": 191,
+            "copy": 480,
+            "copy_better": 24,
+            "copy_changed": 135,
+            "copy_tie": 383,
+            "copy_worse": 111,
+            "correct": 393,
+            "eligible": 518,
+            "go": 324,
+            "now": 324,
+            "now_better": 130,
+            "now_changed": 191,
+            "now_tie": 327,
+            "now_worse": 61,
+            "replace": 392,
+            "replace_better": 26,
+            "replace_changed": 51,
+            "replace_tie": 467,
+            "replace_worse": 25,
+            "yield": 194
+          },
+          "whole": {
+            "chosen_wait": 417,
+            "copy": 995,
+            "copy_better": 48,
+            "copy_changed": 272,
+            "copy_tie": 803,
+            "copy_worse": 224,
+            "correct": 819,
+            "eligible": 1075,
+            "go": 658,
+            "now": 658,
+            "now_better": 289,
+            "now_changed": 417,
+            "now_tie": 658,
+            "now_worse": 128,
+            "replace": 810,
+            "replace_better": 59,
+            "replace_changed": 109,
+            "replace_tie": 966,
+            "replace_worse": 50,
+            "yield": 417
+          }
+        },
+        "daily": {
+          "actual": {
+            "clean": 0,
+            "coincide": 232,
+            "days": 8,
+            "harmed": 5,
+            "held": 417,
+            "joint": 3,
+            "loss_days": 8,
+            "saved": 1197,
+            "slower": 148
+          },
+          "left": {
+            "clean": 0,
+            "coincide": 268,
+            "days": 8,
+            "harmed": 5,
+            "held": 417,
+            "joint": 3,
+            "loss_days": 8,
+            "saved": 981,
+            "slower": 184
+          },
+          "paired": {
+            "clean": 0,
+            "coincide": 232,
+            "days": 8,
+            "harmed": 5,
+            "held": 417,
+            "joint": 3,
+            "loss_days": 8,
+            "saved": 1197,
+            "slower": 148
+          },
+          "right": {
+            "clean": 0,
+            "coincide": 272,
+            "days": 8,
+            "harmed": 5,
+            "held": 417,
+            "joint": 3,
+            "loss_days": 8,
+            "saved": 957,
+            "slower": 188
+          }
+        },
+        "days": {
+          "copy": {
+            "lost": 7,
+            "won": 1
+          },
+          "now": {
+            "won": 8
+          },
+          "replace": {
+            "lost": 2,
+            "tie": 2,
+            "won": 4
+          }
+        },
+        "digest": "0d9523cae6a4b0081ef5a6125b06151d65567da05447250d0073fca9972b7681",
+        "examples": {
+          "copy_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                5,
+                5
+              ]
+            ],
+            "job": 20,
+            "seed": 541,
+            "side": 0
+          },
+          "copy_fixed": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                5
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 1
+          },
+          "first": {
+            "actions": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                3
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 0
+          },
+          "now_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                5,
+                5
+              ]
+            ],
+            "job": 20,
+            "seed": 541,
+            "side": 0
+          },
+          "now_fixed": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                5
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 1
+          },
+          "replace_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                5,
+                5
+              ]
+            ],
+            "job": 20,
+            "seed": 541,
+            "side": 0
+          },
+          "replace_fixed": {
+            "actions": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                3
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 0
+          }
+        }
+      },
+      "lasting-free": {
+        "counts": {
+          "early": {
+            "chosen_wait": 298,
+            "copy": 0,
+            "copy_better": 0,
+            "copy_changed": 200,
+            "copy_tie": 557,
+            "copy_worse": 0,
+            "correct": 0,
+            "eligible": 557,
+            "now": 0,
+            "now_better": 0,
+            "now_changed": 298,
+            "now_tie": 557,
+            "now_worse": 0,
+            "one_changes": 557,
+            "replace": 0,
+            "replace_better": 0,
+            "replace_changed": 244,
+            "replace_tie": 557,
+            "replace_worse": 0
+          },
+          "late": {
+            "chosen_wait": 250,
+            "copy": 0,
+            "copy_better": 0,
+            "copy_changed": 169,
+            "copy_tie": 518,
+            "copy_worse": 0,
+            "correct": 0,
+            "eligible": 518,
+            "now": 0,
+            "now_better": 0,
+            "now_changed": 250,
+            "now_tie": 518,
+            "now_worse": 0,
+            "one_changes": 518,
+            "replace": 0,
+            "replace_better": 0,
+            "replace_changed": 214,
+            "replace_tie": 518,
+            "replace_worse": 0
+          },
+          "whole": {
+            "chosen_wait": 548,
+            "copy": 0,
+            "copy_better": 0,
+            "copy_changed": 369,
+            "copy_tie": 1075,
+            "copy_worse": 0,
+            "correct": 0,
+            "eligible": 1075,
+            "now": 0,
+            "now_better": 0,
+            "now_changed": 548,
+            "now_tie": 1075,
+            "now_worse": 0,
+            "one_changes": 1075,
+            "replace": 0,
+            "replace_better": 0,
+            "replace_changed": 458,
+            "replace_tie": 1075,
+            "replace_worse": 0
+          }
+        },
+        "daily": {
+          "actual": {
+            "clean": 0,
+            "coincide": 455,
+            "days": 8,
+            "harmed": 8,
+            "held": 548,
+            "joint": 0,
+            "loss_days": 8,
+            "saved": -548,
+            "slower": 548
+          },
+          "left": {
+            "clean": 0,
+            "coincide": 423,
+            "days": 8,
+            "harmed": 8,
+            "held": 548,
+            "joint": 0,
+            "loss_days": 8,
+            "saved": -548,
+            "slower": 548
+          },
+          "paired": {
+            "clean": 0,
+            "coincide": 455,
+            "days": 8,
+            "harmed": 8,
+            "held": 548,
+            "joint": 0,
+            "loss_days": 8,
+            "saved": -548,
+            "slower": 548
+          },
+          "right": {
+            "clean": 0,
+            "coincide": 433,
+            "days": 8,
+            "harmed": 8,
+            "held": 548,
+            "joint": 0,
+            "loss_days": 8,
+            "saved": -548,
+            "slower": 548
+          }
+        },
+        "days": {
+          "copy": {
+            "tie": 8
+          },
+          "now": {
+            "tie": 8
+          },
+          "replace": {
+            "tie": 8
+          }
+        },
+        "digest": "3747e2cdda4a087beb40e7aa0f6f18ef2d91f0d3805f59138e06099e6c86fe34",
+        "examples": {
+          "first": {
+            "actions": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "category": "one_changes",
+            "elapsed": [
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 0
+          }
+        }
+      },
+      "lasting-offset": {
+        "counts": {
+          "early": {
+            "chosen_wait": 278,
+            "copy": 202,
+            "copy_better": 69,
+            "copy_changed": 201,
+            "copy_tie": 415,
+            "copy_worse": 73,
+            "correct": 198,
+            "eligible": 557,
+            "go": 203,
+            "now": 203,
+            "now_better": 98,
+            "now_changed": 278,
+            "now_tie": 356,
+            "now_worse": 103,
+            "one_changes": 155,
+            "replace": 214,
+            "replace_better": 86,
+            "replace_changed": 258,
+            "replace_tie": 369,
+            "replace_worse": 102,
+            "yield": 199
+          },
+          "late": {
+            "chosen_wait": 249,
+            "copy": 197,
+            "copy_better": 68,
+            "copy_changed": 184,
+            "copy_tie": 380,
+            "copy_worse": 70,
+            "correct": 195,
+            "eligible": 518,
+            "go": 193,
+            "now": 193,
+            "now_better": 90,
+            "now_changed": 249,
+            "now_tie": 340,
+            "now_worse": 88,
+            "one_changes": 144,
+            "replace": 196,
+            "replace_better": 78,
+            "replace_changed": 218,
+            "replace_tie": 361,
+            "replace_worse": 79,
+            "yield": 181
+          },
+          "whole": {
+            "chosen_wait": 527,
+            "copy": 399,
+            "copy_better": 137,
+            "copy_changed": 385,
+            "copy_tie": 795,
+            "copy_worse": 143,
+            "correct": 393,
+            "eligible": 1075,
+            "go": 396,
+            "now": 396,
+            "now_better": 188,
+            "now_changed": 527,
+            "now_tie": 696,
+            "now_worse": 191,
+            "one_changes": 299,
+            "replace": 410,
+            "replace_better": 164,
+            "replace_changed": 476,
+            "replace_tie": 730,
+            "replace_worse": 181,
+            "yield": 380
+          }
+        },
+        "daily": {
+          "actual": {
+            "clean": 0,
+            "coincide": 293,
+            "days": 8,
+            "harmed": 8,
+            "held": 527,
+            "joint": 0,
+            "loss_days": 8,
+            "saved": -371,
+            "slower": 501
+          },
+          "left": {
+            "clean": 0,
+            "coincide": 309,
+            "days": 8,
+            "harmed": 8,
+            "held": 527,
+            "joint": 0,
+            "loss_days": 8,
+            "saved": -467,
+            "slower": 517
+          },
+          "paired": {
+            "clean": 0,
+            "coincide": 308,
+            "days": 8,
+            "harmed": 8,
+            "held": 527,
+            "joint": 0,
+            "loss_days": 8,
+            "saved": -461,
+            "slower": 516
+          },
+          "right": {
+            "clean": 0,
+            "coincide": 282,
+            "days": 8,
+            "harmed": 7,
+            "held": 527,
+            "joint": 1,
+            "loss_days": 8,
+            "saved": -305,
+            "slower": 490
+          }
+        },
+        "days": {
+          "copy": {
+            "lost": 4,
+            "tie": 1,
+            "won": 3
+          },
+          "now": {
+            "lost": 5,
+            "won": 3
+          },
+          "replace": {
+            "lost": 3,
+            "won": 5
+          }
+        },
+        "digest": "e171512eb3ede68774fba9148fccbb8f77c8c6fdd047b3c76fe19126df1dadaa",
+        "examples": {
+          "copy_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                3
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "job": 6,
+            "seed": 541,
+            "side": 0
+          },
+          "copy_fixed": {
+            "actions": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                3,
+                2
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "job": 7,
+            "seed": 541,
+            "side": 1
+          },
+          "first": {
+            "actions": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                5
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 0
+          },
+          "now_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                3
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "job": 6,
+            "seed": 541,
+            "side": 0
+          },
+          "now_fixed": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                7
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "job": 9,
+            "seed": 541,
+            "side": 0
+          },
+          "replace_broke": {
+            "actions": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                5
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 0
+          },
+          "replace_fixed": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                7
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "job": 9,
+            "seed": 541,
+            "side": 0
+          }
+        }
+      }
+    },
+    "gate": {
+      "fresh-aligned": {
+        "counts": {
+          "early": {
+            "chosen_wait": 226,
+            "copy": 446,
+            "copy_better": 45,
+            "copy_changed": 301,
+            "copy_tie": 220,
+            "copy_worse": 256,
+            "correct": 235,
+            "eligible": 521,
+            "go": 301,
+            "now": 301,
+            "now_better": 80,
+            "now_changed": 226,
+            "now_tie": 295,
+            "now_worse": 146,
+            "replace": 231,
+            "replace_better": 65,
+            "replace_changed": 126,
+            "replace_tie": 395,
+            "replace_worse": 61,
+            "yield": 220
+          },
+          "late": {
+            "chosen_wait": 253,
+            "copy": 502,
+            "copy_better": 49,
+            "copy_changed": 322,
+            "copy_tie": 262,
+            "copy_worse": 273,
+            "correct": 278,
+            "eligible": 584,
+            "go": 329,
+            "now": 329,
+            "now_better": 101,
+            "now_changed": 253,
+            "now_tie": 331,
+            "now_worse": 152,
+            "replace": 273,
+            "replace_better": 68,
+            "replace_changed": 131,
+            "replace_tie": 453,
+            "replace_worse": 63,
+            "yield": 255
+          },
+          "whole": {
+            "chosen_wait": 479,
+            "copy": 948,
+            "copy_better": 94,
+            "copy_changed": 623,
+            "copy_tie": 482,
+            "copy_worse": 529,
+            "correct": 513,
+            "eligible": 1105,
+            "go": 630,
+            "now": 630,
+            "now_better": 181,
+            "now_changed": 479,
+            "now_tie": 626,
+            "now_worse": 298,
+            "replace": 504,
+            "replace_better": 133,
+            "replace_changed": 257,
+            "replace_tie": 848,
+            "replace_worse": 124,
+            "yield": 475
+          }
+        },
+        "daily": {
+          "actual": {
+            "clean": 0,
+            "coincide": 426,
+            "days": 8,
+            "harmed": 8,
+            "held": 479,
+            "joint": 0,
+            "loss_days": 8,
+            "saved": -66,
+            "slower": 420
+          },
+          "left": {
+            "clean": 0,
+            "coincide": 382,
+            "days": 8,
+            "harmed": 6,
+            "held": 479,
+            "joint": 2,
+            "loss_days": 8,
+            "saved": 242,
+            "slower": 376
+          },
+          "paired": {
+            "clean": 0,
+            "coincide": 426,
+            "days": 8,
+            "harmed": 8,
+            "held": 479,
+            "joint": 0,
+            "loss_days": 8,
+            "saved": -66,
+            "slower": 420
+          },
+          "right": {
+            "clean": 0,
+            "coincide": 388,
+            "days": 8,
+            "harmed": 7,
+            "held": 479,
+            "joint": 1,
+            "loss_days": 8,
+            "saved": 200,
+            "slower": 382
+          }
+        },
+        "days": {
+          "copy": {
+            "lost": 8
+          },
+          "now": {
+            "lost": 8
+          },
+          "replace": {
+            "lost": 3,
+            "won": 5
+          }
+        },
+        "digest": "4d73c653f440a21766ad21b39688e3ad8b6c17b988b7e5289e65f599c0e01372",
+        "examples": {
+          "copy_broke": {
+            "actions": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                6,
+                5
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 0
+          },
+          "copy_fixed": {
+            "actions": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "job": 8,
+            "seed": 541,
+            "side": 0
+          },
+          "first": {
+            "actions": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                6,
+                5
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 0
+          },
+          "now_broke": {
+            "actions": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                6,
+                5
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 0
+          },
+          "now_fixed": {
+            "actions": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                4,
+                5
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "job": 9,
+            "seed": 541,
+            "side": 1
+          },
+          "replace_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                1
+              ],
+              [
+                6,
+                5
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 1
+          },
+          "replace_fixed": {
+            "actions": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "job": 9,
+            "seed": 541,
+            "side": 0
+          }
+        }
+      },
+      "lasting-aligned": {
+        "counts": {
+          "early": {
+            "chosen_wait": 228,
+            "copy": 530,
+            "copy_better": 18,
+            "copy_changed": 46,
+            "copy_tie": 511,
+            "copy_worse": 28,
+            "correct": 520,
+            "eligible": 557,
+            "go": 338,
+            "now": 338,
+            "now_better": 205,
+            "now_changed": 228,
+            "now_tie": 329,
+            "now_worse": 23,
+            "replace": 496,
+            "replace_better": 25,
+            "replace_changed": 26,
+            "replace_tie": 531,
+            "replace_worse": 1,
+            "yield": 219
+          },
+          "late": {
+            "chosen_wait": 191,
+            "copy": 501,
+            "copy_better": 12,
+            "copy_changed": 44,
+            "copy_tie": 474,
+            "copy_worse": 32,
+            "correct": 481,
+            "eligible": 518,
+            "go": 328,
+            "now": 328,
+            "now_better": 172,
+            "now_changed": 191,
+            "now_tie": 327,
+            "now_worse": 19,
+            "replace": 480,
+            "replace_better": 4,
+            "replace_changed": 7,
+            "replace_tie": 511,
+            "replace_worse": 3,
+            "yield": 190
+          },
+          "whole": {
+            "chosen_wait": 419,
+            "copy": 1031,
+            "copy_better": 30,
+            "copy_changed": 90,
+            "copy_tie": 985,
+            "copy_worse": 60,
+            "correct": 1001,
+            "eligible": 1075,
+            "go": 666,
+            "now": 666,
+            "now_better": 377,
+            "now_changed": 419,
+            "now_tie": 656,
+            "now_worse": 42,
+            "replace": 976,
+            "replace_better": 29,
+            "replace_changed": 33,
+            "replace_tie": 1042,
+            "replace_worse": 4,
+            "yield": 409
+          }
+        },
+        "daily": {
+          "actual": {
+            "clean": 0,
+            "coincide": 138,
+            "days": 8,
+            "harmed": 3,
+            "held": 419,
+            "joint": 5,
+            "loss_days": 8,
+            "saved": 2122,
+            "slower": 56
+          },
+          "left": {
+            "clean": 0,
+            "coincide": 258,
+            "days": 8,
+            "harmed": 4,
+            "held": 419,
+            "joint": 4,
+            "loss_days": 8,
+            "saved": 1282,
+            "slower": 176
+          },
+          "paired": {
+            "clean": 0,
+            "coincide": 138,
+            "days": 8,
+            "harmed": 2,
+            "held": 419,
+            "joint": 6,
+            "loss_days": 8,
+            "saved": 2122,
+            "slower": 56
+          },
+          "right": {
+            "clean": 0,
+            "coincide": 260,
+            "days": 8,
+            "harmed": 4,
+            "held": 419,
+            "joint": 4,
+            "loss_days": 8,
+            "saved": 1268,
+            "slower": 178
+          }
+        },
+        "days": {
+          "copy": {
+            "lost": 2,
+            "won": 6
+          },
+          "now": {
+            "won": 8
+          },
+          "replace": {
+            "won": 8
+          }
+        },
+        "digest": "0cfd7c9240faee287f4f9686ce9f8439b18f4b5d626e05053ce28cd3d2503360",
+        "examples": {
+          "copy_broke": {
+            "actions": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                4,
+                5
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "job": 82,
+            "seed": 541,
+            "side": 0
+          },
+          "copy_fixed": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                4
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 1
+          },
+          "first": {
+            "actions": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                6,
+                5
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 0
+          },
+          "now_broke": {
+            "actions": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                1
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "job": 50,
+            "seed": 541,
+            "side": 1
+          },
+          "now_fixed": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                4
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 1
+          },
+          "replace_broke": {
+            "actions": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                4,
+                5
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "job": 82,
+            "seed": 541,
+            "side": 1
+          },
+          "replace_fixed": {
+            "actions": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                6,
+                5
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 0
+          }
+        }
+      },
+      "lasting-free": {
+        "counts": {
+          "early": {
+            "chosen_wait": 243,
+            "copy": 132,
+            "copy_better": 8,
+            "copy_changed": 17,
+            "copy_tie": 549,
+            "copy_worse": 0,
+            "correct": 140,
+            "eligible": 557,
+            "go": 156,
+            "now": 156,
+            "now_better": 0,
+            "now_changed": 243,
+            "now_tie": 541,
+            "now_worse": 16,
+            "one_changes": 182,
+            "opposed": 121,
+            "replace": 131,
+            "replace_better": 9,
+            "replace_changed": 19,
+            "replace_tie": 548,
+            "replace_worse": 0,
+            "unchanged": 98
+          },
+          "late": {
+            "chosen_wait": 200,
+            "copy": 139,
+            "copy_better": 10,
+            "copy_changed": 14,
+            "copy_tie": 508,
+            "copy_worse": 0,
+            "correct": 149,
+            "eligible": 518,
+            "go": 153,
+            "now": 153,
+            "now_better": 0,
+            "now_changed": 200,
+            "now_tie": 514,
+            "now_worse": 4,
+            "one_changes": 177,
+            "opposed": 95,
+            "replace": 142,
+            "replace_better": 7,
+            "replace_changed": 11,
+            "replace_tie": 511,
+            "replace_worse": 0,
+            "unchanged": 93
+          },
+          "whole": {
+            "chosen_wait": 443,
+            "copy": 271,
+            "copy_better": 18,
+            "copy_changed": 31,
+            "copy_tie": 1057,
+            "copy_worse": 0,
+            "correct": 289,
+            "eligible": 1075,
+            "go": 309,
+            "now": 309,
+            "now_better": 0,
+            "now_changed": 443,
+            "now_tie": 1055,
+            "now_worse": 20,
+            "one_changes": 359,
+            "opposed": 216,
+            "replace": 273,
+            "replace_better": 16,
+            "replace_changed": 30,
+            "replace_tie": 1059,
+            "replace_worse": 0,
+            "unchanged": 191
+          }
+        },
+        "daily": {
+          "actual": {
+            "clean": 0,
+            "coincide": 130,
+            "days": 8,
+            "harmed": 8,
+            "held": 443,
+            "joint": 0,
+            "loss_days": 8,
+            "saved": -72,
+            "slower": 272
+          },
+          "left": {
+            "clean": 0,
+            "coincide": 246,
+            "days": 8,
+            "harmed": 8,
+            "held": 443,
+            "joint": 0,
+            "loss_days": 8,
+            "saved": -188,
+            "slower": 325
+          },
+          "paired": {
+            "clean": 0,
+            "coincide": 130,
+            "days": 8,
+            "harmed": 8,
+            "held": 443,
+            "joint": 0,
+            "loss_days": 8,
+            "saved": -72,
+            "slower": 249
+          },
+          "right": {
+            "clean": 0,
+            "coincide": 246,
+            "days": 8,
+            "harmed": 8,
+            "held": 443,
+            "joint": 0,
+            "loss_days": 8,
+            "saved": -188,
+            "slower": 312
+          }
+        },
+        "days": {
+          "copy": {
+            "tie": 1,
+            "won": 7
+          },
+          "now": {
+            "lost": 7,
+            "tie": 1
+          },
+          "replace": {
+            "tie": 1,
+            "won": 7
+          }
+        },
+        "digest": "a53b631e5152bc04ba344b0fd082fbc61f444d3f7f454395b00ff6b659002b77",
+        "examples": {
+          "copy_fixed": {
+            "actions": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "job": 51,
+            "seed": 541,
+            "side": 1
+          },
+          "first": {
+            "actions": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "category": "one_changes",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 0
+          },
+          "now_broke": {
+            "actions": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "job": 81,
+            "seed": 541,
+            "side": 1
+          },
+          "replace_fixed": {
+            "actions": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "job": 51,
+            "seed": 541,
+            "side": 1
+          }
+        }
+      },
+      "lasting-offset": {
+        "counts": {
+          "early": {
+            "chosen_wait": 276,
+            "copy": 201,
+            "copy_better": 66,
+            "copy_changed": 217,
+            "copy_tie": 406,
+            "copy_worse": 85,
+            "correct": 182,
+            "eligible": 557,
+            "go": 200,
+            "now": 200,
+            "now_better": 90,
+            "now_changed": 276,
+            "now_tie": 359,
+            "now_worse": 108,
+            "one_changes": 157,
+            "replace": 218,
+            "replace_better": 80,
+            "replace_changed": 266,
+            "replace_tie": 361,
+            "replace_worse": 116,
+            "yield": 200
+          },
+          "late": {
+            "chosen_wait": 249,
+            "copy": 193,
+            "copy_better": 70,
+            "copy_changed": 198,
+            "copy_tie": 365,
+            "copy_worse": 83,
+            "correct": 180,
+            "eligible": 518,
+            "go": 192,
+            "now": 192,
+            "now_better": 83,
+            "now_changed": 249,
+            "now_tie": 340,
+            "now_worse": 95,
+            "one_changes": 143,
+            "replace": 186,
+            "replace_better": 76,
+            "replace_changed": 218,
+            "replace_tie": 360,
+            "replace_worse": 82,
+            "yield": 183
+          },
+          "whole": {
+            "chosen_wait": 525,
+            "copy": 394,
+            "copy_better": 136,
+            "copy_changed": 415,
+            "copy_tie": 771,
+            "copy_worse": 168,
+            "correct": 362,
+            "eligible": 1075,
+            "go": 392,
+            "now": 392,
+            "now_better": 173,
+            "now_changed": 525,
+            "now_tie": 699,
+            "now_worse": 203,
+            "one_changes": 300,
+            "replace": 404,
+            "replace_better": 156,
+            "replace_changed": 484,
+            "replace_tie": 721,
+            "replace_worse": 198,
+            "yield": 383
+          }
+        },
+        "daily": {
+          "actual": {
+            "clean": 0,
+            "coincide": 308,
+            "days": 8,
+            "harmed": 8,
+            "held": 525,
+            "joint": 0,
+            "loss_days": 8,
+            "saved": -448,
+            "slower": 514
+          },
+          "left": {
+            "clean": 0,
+            "coincide": 310,
+            "days": 8,
+            "harmed": 8,
+            "held": 525,
+            "joint": 0,
+            "loss_days": 8,
+            "saved": -462,
+            "slower": 516
+          },
+          "paired": {
+            "clean": 0,
+            "coincide": 315,
+            "days": 8,
+            "harmed": 8,
+            "held": 525,
+            "joint": 0,
+            "loss_days": 8,
+            "saved": -497,
+            "slower": 521
+          },
+          "right": {
+            "clean": 0,
+            "coincide": 269,
+            "days": 8,
+            "harmed": 7,
+            "held": 525,
+            "joint": 1,
+            "loss_days": 8,
+            "saved": -175,
+            "slower": 475
+          }
+        },
+        "days": {
+          "copy": {
+            "lost": 5,
+            "tie": 1,
+            "won": 2
+          },
+          "now": {
+            "lost": 8
+          },
+          "replace": {
+            "lost": 6,
+            "won": 2
+          }
+        },
+        "digest": "23755ec7e231ab8ac8b9f6dc090d4c5df9d5779d013490cc5b8e62789ae8d82a",
+        "examples": {
+          "copy_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "job": 6,
+            "seed": 541,
+            "side": 0
+          },
+          "copy_fixed": {
+            "actions": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            "job": 7,
+            "seed": 541,
+            "side": 1
+          },
+          "first": {
+            "actions": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                4
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 0
+          },
+          "now_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "job": 6,
+            "seed": 541,
+            "side": 0
+          },
+          "now_fixed": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                4,
+                6
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "job": 9,
+            "seed": 541,
+            "side": 0
+          },
+          "replace_broke": {
+            "actions": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                4
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "job": 5,
+            "seed": 541,
+            "side": 0
+          },
+          "replace_fixed": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                4,
+                6
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "job": 9,
+            "seed": 541,
+            "side": 0
+          }
+        }
+      }
+    }
+  },
+  "first": 541,
+  "last": 548,
+  "passed": false,
+  "tests": {
+    "dock": false,
+    "gate": false
+  }
+}
