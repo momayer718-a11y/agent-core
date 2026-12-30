@@ -1,0 +1,173 @@
+[
+  {
+    "title": "尚无作业",
+    "rows": []
+  },
+  {
+    "title": "到货顺序与外部收齐顺序不同",
+    "rows": [
+      {
+        "id": "z",
+        "local": true,
+        "action": true,
+        "seen": 7
+      },
+      {
+        "id": "Z.1",
+        "local": null,
+        "action": false,
+        "seen": null
+      },
+      {
+        "id": "2",
+        "local": false,
+        "action": null,
+        "seen": null
+      },
+      {
+        "id": "a",
+        "local": true,
+        "action": true,
+        "seen": 12
+      }
+    ]
+  },
+  {
+    "title": "迟到的第二件把经历差异提前",
+    "rows": [
+      {
+        "id": "z",
+        "local": true,
+        "action": true,
+        "seen": 7
+      },
+      {
+        "id": "Z.1",
+        "local": false,
+        "action": false,
+        "seen": 30
+      },
+      {
+        "id": "2",
+        "local": false,
+        "action": null,
+        "seen": null
+      },
+      {
+        "id": "a",
+        "local": true,
+        "action": true,
+        "seen": 12
+      }
+    ]
+  },
+  {
+    "title": "另一份后续材料排除第二件的经历差异",
+    "rows": [
+      {
+        "id": "z",
+        "local": true,
+        "action": true,
+        "seen": 7
+      },
+      {
+        "id": "Z.1",
+        "local": true,
+        "action": false,
+        "seen": 30
+      },
+      {
+        "id": "2",
+        "local": false,
+        "action": null,
+        "seen": null
+      },
+      {
+        "id": "a",
+        "local": true,
+        "action": true,
+        "seen": 12
+      }
+    ]
+  },
+  {
+    "title": "两个视角同时有未决",
+    "rows": [
+      {
+        "id": "z",
+        "local": null,
+        "action": null,
+        "seen": 0
+      },
+      {
+        "id": "Z.1",
+        "local": false,
+        "action": false,
+        "seen": null
+      }
+    ]
+  },
+  {
+    "title": "经历相同却选择不同",
+    "rows": [
+      {
+        "id": "z",
+        "local": true,
+        "action": false,
+        "seen": 11
+      },
+      {
+        "id": "Z.1",
+        "local": true,
+        "action": true,
+        "seen": 11
+      }
+    ]
+  },
+  {
+    "title": "两个视角独立于外部时钟",
+    "rows": [
+      {
+        "id": "z",
+        "local": true,
+        "action": null,
+        "seen": 9223372036854775807
+      },
+      {
+        "id": "Z.1",
+        "local": true,
+        "action": true,
+        "seen": null
+      }
+    ]
+  },
+  {
+    "title": "回放第一份非空清单",
+    "rows": [
+      {
+        "id": "z",
+        "local": true,
+        "action": true,
+        "seen": 7
+      },
+      {
+        "id": "Z.1",
+        "local": null,
+        "action": false,
+        "seen": null
+      },
+      {
+        "id": "2",
+        "local": false,
+        "action": null,
+        "seen": null
+      },
+      {
+        "id": "a",
+        "local": true,
+        "action": true,
+        "seen": 12
+      }
+    ]
+  }
+]
