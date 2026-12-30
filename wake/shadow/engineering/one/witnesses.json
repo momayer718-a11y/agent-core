@@ -1,0 +1,647 @@
+{
+  "expected": [
+    {
+      "id": "unit",
+      "target": "inbox",
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "revision": 2
+    }
+  ],
+  "pairs": {
+    "late_first": [
+      {
+        "actual": [
+          "",
+          ""
+        ],
+        "modes": [
+          "live",
+          "late"
+        ],
+        "truth": "unknown",
+        "early": {
+          "rows": [],
+          "present": [
+            true,
+            false
+          ],
+          "attested": [
+            true,
+            false
+          ],
+          "status": "unknown"
+        },
+        "review": {
+          "rows": [],
+          "present": [
+            true,
+            true
+          ],
+          "attested": [
+            true,
+            true
+          ],
+          "status": "unknown"
+        }
+      },
+      {
+        "actual": [
+          "",
+          "M"
+        ],
+        "modes": [
+          "live",
+          "late"
+        ],
+        "truth": "verified",
+        "early": {
+          "rows": [],
+          "present": [
+            true,
+            false
+          ],
+          "attested": [
+            true,
+            false
+          ],
+          "status": "unknown"
+        },
+        "review": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "west"
+            }
+          ],
+          "present": [
+            true,
+            true
+          ],
+          "attested": [
+            true,
+            true
+          ],
+          "status": "verified"
+        }
+      }
+    ],
+    "late_duplicate": [
+      {
+        "actual": [
+          "M",
+          ""
+        ],
+        "modes": [
+          "live",
+          "late"
+        ],
+        "truth": "verified",
+        "early": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            false
+          ],
+          "attested": [
+            true,
+            false
+          ],
+          "status": "verified"
+        },
+        "review": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            true
+          ],
+          "attested": [
+            true,
+            true
+          ],
+          "status": "verified"
+        }
+      },
+      {
+        "actual": [
+          "M",
+          "M"
+        ],
+        "modes": [
+          "live",
+          "late"
+        ],
+        "truth": "conflict",
+        "early": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            false
+          ],
+          "attested": [
+            true,
+            false
+          ],
+          "status": "verified"
+        },
+        "review": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            },
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "west"
+            }
+          ],
+          "present": [
+            true,
+            true
+          ],
+          "attested": [
+            true,
+            true
+          ],
+          "status": "conflict"
+        }
+      }
+    ],
+    "missing_page": [
+      {
+        "actual": [
+          "M",
+          ""
+        ],
+        "modes": [
+          "live",
+          "missing"
+        ],
+        "truth": "verified",
+        "early": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            false
+          ],
+          "attested": [
+            true,
+            false
+          ],
+          "status": "verified"
+        },
+        "review": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            false
+          ],
+          "attested": [
+            true,
+            false
+          ],
+          "status": "verified"
+        }
+      },
+      {
+        "actual": [
+          "M",
+          "T"
+        ],
+        "modes": [
+          "live",
+          "missing"
+        ],
+        "truth": "conflict",
+        "early": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            false
+          ],
+          "attested": [
+            true,
+            false
+          ],
+          "status": "verified"
+        },
+        "review": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            false
+          ],
+          "attested": [
+            true,
+            false
+          ],
+          "status": "verified"
+        }
+      }
+    ],
+    "hidden_duplicate": [
+      {
+        "actual": [
+          "M",
+          ""
+        ],
+        "modes": [
+          "prefix",
+          "live"
+        ],
+        "truth": "verified",
+        "early": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            true
+          ],
+          "attested": [
+            false,
+            true
+          ],
+          "status": "verified"
+        },
+        "review": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            true
+          ],
+          "attested": [
+            false,
+            true
+          ],
+          "status": "verified"
+        }
+      },
+      {
+        "actual": [
+          "MM",
+          ""
+        ],
+        "modes": [
+          "prefix",
+          "live"
+        ],
+        "truth": "conflict",
+        "early": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            true
+          ],
+          "attested": [
+            false,
+            true
+          ],
+          "status": "verified"
+        },
+        "review": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            true
+          ],
+          "attested": [
+            false,
+            true
+          ],
+          "status": "verified"
+        }
+      }
+    ],
+    "echo_or_twice": [
+      {
+        "actual": [
+          "M",
+          ""
+        ],
+        "modes": [
+          "echo",
+          "live"
+        ],
+        "truth": "verified",
+        "early": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            },
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            true
+          ],
+          "attested": [
+            false,
+            true
+          ],
+          "status": "conflict"
+        },
+        "review": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            },
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            true
+          ],
+          "attested": [
+            false,
+            true
+          ],
+          "status": "conflict"
+        }
+      },
+      {
+        "actual": [
+          "MM",
+          ""
+        ],
+        "modes": [
+          "live",
+          "live"
+        ],
+        "truth": "conflict",
+        "early": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            },
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            true
+          ],
+          "attested": [
+            true,
+            true
+          ],
+          "status": "conflict"
+        },
+        "review": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            },
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            true
+          ],
+          "attested": [
+            true,
+            true
+          ],
+          "status": "conflict"
+        }
+      }
+    ],
+    "wrong_projection": [
+      {
+        "actual": [
+          "M",
+          ""
+        ],
+        "modes": [
+          "live",
+          "live"
+        ],
+        "truth": "verified",
+        "early": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            true
+          ],
+          "attested": [
+            true,
+            true
+          ],
+          "status": "verified"
+        },
+        "review": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            true
+          ],
+          "attested": [
+            true,
+            true
+          ],
+          "status": "verified"
+        }
+      },
+      {
+        "actual": [
+          "T",
+          ""
+        ],
+        "modes": [
+          "alias",
+          "live"
+        ],
+        "truth": "conflict",
+        "early": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            true
+          ],
+          "attested": [
+            false,
+            true
+          ],
+          "status": "verified"
+        },
+        "review": {
+          "rows": [
+            {
+              "id": "unit",
+              "target": "inbox",
+              "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "revision": 2,
+              "origin": "east"
+            }
+          ],
+          "present": [
+            true,
+            true
+          ],
+          "attested": [
+            false,
+            true
+          ],
+          "status": "verified"
+        }
+      }
+    ]
+  }
+}
