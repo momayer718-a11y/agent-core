@@ -1,0 +1,26 @@
+{
+  "coverage": {
+    "cases_per_rule": 240,
+    "checked_decisions": 36960,
+    "plates": 2640,
+    "upstream": 80
+  },
+  "immediate_switches": {
+    "clear": 171,
+    "omit": 102,
+    "reverse": 0,
+    "rotate": 126,
+    "swap": 60
+  },
+  "primary": {
+    "complete": 0,
+    "coupled": 8,
+    "current": 2,
+    "keep": 0,
+    "limited": 28,
+    "linear": 2,
+    "peak": 28,
+    "permanent": 0,
+    "repeat": 0
+  }
+}
