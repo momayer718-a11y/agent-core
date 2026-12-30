@@ -1,0 +1,71 @@
+{
+  "controls": {
+    "blind_overwrote_winner": true,
+    "direct_bytes_visible": 7,
+    "direct_retry": "conflict"
+  },
+  "interruptions": [
+    {
+      "after": "created",
+      "residue": "empty",
+      "retry": "new",
+      "visible": false
+    },
+    {
+      "after": "partial",
+      "residue": "prefix",
+      "retry": "new",
+      "visible": false
+    },
+    {
+      "after": "file_synced",
+      "residue": "complete",
+      "retry": "new",
+      "visible": false
+    },
+    {
+      "after": "linked",
+      "residue": "hard_link",
+      "retry": "same",
+      "visible": true
+    },
+    {
+      "after": "cleaned",
+      "residue": "none",
+      "retry": "same",
+      "visible": true
+    },
+    {
+      "after": "dir_synced",
+      "residue": "none",
+      "retry": "same",
+      "visible": true
+    },
+    {
+      "after": "returned",
+      "residue": "none",
+      "retry": "same",
+      "visible": true
+    }
+  ],
+  "late": {
+    "after": {
+      "missing": [],
+      "wrong": []
+    },
+    "before": {
+      "missing": [
+        "A2"
+      ],
+      "wrong": []
+    },
+    "new": 4,
+    "same": 5,
+    "wrong_copy": {
+      "missing": [],
+      "wrong": [
+        "A2"
+      ]
+    }
+  }
+}
