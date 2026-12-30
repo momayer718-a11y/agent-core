@@ -1,0 +1,607 @@
+{
+  "one_hidden_changed": {
+    "case": {
+      "A": "10101010",
+      "B": "10101010",
+      "case": 22,
+      "fa": 0,
+      "fb": 0,
+      "lead": 0,
+      "pa": 2,
+      "pb": 2
+    },
+    "first": {
+      "early": 5,
+      "first_choice": 7,
+      "first_return": 6,
+      "first_visible": 7,
+      "hidden": 6,
+      "jam": 6,
+      "opposite": 1,
+      "resume": 7,
+      "resume_count": 3,
+      "stop": 6,
+      "stop_count": 4,
+      "swapped": -1
+    },
+    "group": "covered",
+    "traces": {
+      "shared": {
+        "direct": "0EEEEEEEEEEEE",
+        "drop": "0EGGGEEEEEEEE",
+        "hide1": "0EGGGGGGEGEGE",
+        "hide2": "0EGGGGGGGGEGG",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEGEGEGEGEG",
+        "one": "0EGGGGEGEGEGE",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGGEGEGEGE",
+        "swap2": "0EGGGGGGEGGGE",
+        "two": "0EGGGGGGEGGGE"
+      },
+      "split": {
+        "direct": "0EEEE00000000",
+        "drop": "0EGGG00000000",
+        "hide1": "0EGGGGGG00000",
+        "hide2": "0EGGGGGGGG000",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEG00000000",
+        "one": "0EGGGG0000000",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGG0000000",
+        "swap2": "0EGGGGGG00000",
+        "two": "0EGGGGGG00000"
+      }
+    }
+  },
+  "one_jam_after": {
+    "case": {
+      "A": "10101010",
+      "B": "10101010",
+      "case": 22,
+      "fa": 0,
+      "fb": 0,
+      "lead": 0,
+      "pa": 2,
+      "pb": 2
+    },
+    "first": {
+      "early": 5,
+      "first_choice": 7,
+      "first_return": 6,
+      "first_visible": 7,
+      "hidden": 6,
+      "jam": 6,
+      "opposite": 1,
+      "resume": 7,
+      "resume_count": 3,
+      "stop": 6,
+      "stop_count": 4,
+      "swapped": -1
+    },
+    "group": "covered",
+    "traces": {
+      "shared": {
+        "direct": "0EEEEEEEEEEEE",
+        "drop": "0EGGGEEEEEEEE",
+        "hide1": "0EGGGGGGEGEGE",
+        "hide2": "0EGGGGGGGGEGG",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEGEGEGEGEG",
+        "one": "0EGGGGEGEGEGE",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGGEGEGEGE",
+        "swap2": "0EGGGGGGEGGGE",
+        "two": "0EGGGGGGEGGGE"
+      },
+      "split": {
+        "direct": "0EEEE00000000",
+        "drop": "0EGGG00000000",
+        "hide1": "0EGGGGGG00000",
+        "hide2": "0EGGGGGGGG000",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEG00000000",
+        "one": "0EGGGG0000000",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGG0000000",
+        "swap2": "0EGGGGGG00000",
+        "two": "0EGGGGGG00000"
+      }
+    }
+  },
+  "one_no_early": {
+    "case": {
+      "A": "00000000",
+      "B": "00000000",
+      "case": 0,
+      "fa": -1,
+      "fb": -1,
+      "lead": 0,
+      "pa": 0,
+      "pb": 0
+    },
+    "first": {
+      "early": -1,
+      "first_choice": -1,
+      "first_return": -1,
+      "first_visible": -1,
+      "hidden": -1,
+      "jam": -1,
+      "opposite": 0,
+      "resume": -1,
+      "resume_count": 0,
+      "stop": -1,
+      "stop_count": 0,
+      "swapped": -1
+    },
+    "group": "no_advance",
+    "traces": {
+      "shared": {
+        "direct": "0EEEEEEEEEEEE",
+        "drop": "0EGGGEEEEEEEE",
+        "hide1": "0EGGGGGGGGGGG",
+        "hide2": "0EGGGGGGGGGGG",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEGEGEGEGEG",
+        "one": "0EGGGGGGGGGGG",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGGGGGGGGG",
+        "swap2": "0EGGGGGGGGGGG",
+        "two": "0EGGGGGGGGGGG"
+      },
+      "split": {
+        "direct": "0EEEE00000000",
+        "drop": "0EGGG00000000",
+        "hide1": "0EGGGGGGGGGGG",
+        "hide2": "0EGGGGGGGGGGG",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEG00000000",
+        "one": "0EGGGGGGGGGGG",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGGGGGGGGG",
+        "swap2": "0EGGGGGGGGGGG",
+        "two": "0EGGGGGGGGGGG"
+      }
+    }
+  },
+  "one_opposite_now": {
+    "case": {
+      "A": "10101010",
+      "B": "10101010",
+      "case": 22,
+      "fa": 0,
+      "fb": 0,
+      "lead": 0,
+      "pa": 2,
+      "pb": 2
+    },
+    "first": {
+      "early": 5,
+      "first_choice": 7,
+      "first_return": 6,
+      "first_visible": 7,
+      "hidden": 6,
+      "jam": 6,
+      "opposite": 1,
+      "resume": 7,
+      "resume_count": 3,
+      "stop": 6,
+      "stop_count": 4,
+      "swapped": -1
+    },
+    "group": "covered",
+    "traces": {
+      "shared": {
+        "direct": "0EEEEEEEEEEEE",
+        "drop": "0EGGGEEEEEEEE",
+        "hide1": "0EGGGGGGEGEGE",
+        "hide2": "0EGGGGGGGGEGG",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEGEGEGEGEG",
+        "one": "0EGGGGEGEGEGE",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGGEGEGEGE",
+        "swap2": "0EGGGGGGEGGGE",
+        "two": "0EGGGGGGEGGGE"
+      },
+      "split": {
+        "direct": "0EEEE00000000",
+        "drop": "0EGGG00000000",
+        "hide1": "0EGGGGGG00000",
+        "hide2": "0EGGGGGGGG000",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEG00000000",
+        "one": "0EGGGG0000000",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGG0000000",
+        "swap2": "0EGGGGGG00000",
+        "two": "0EGGGGGG00000"
+      }
+    }
+  },
+  "one_swapped_changed": {
+    "case": {
+      "A": "00000000",
+      "B": "10101010",
+      "case": 2,
+      "fa": -1,
+      "fb": 0,
+      "lead": 0,
+      "pa": 0,
+      "pb": 2
+    },
+    "first": {
+      "early": 5,
+      "first_choice": 6,
+      "first_return": 5,
+      "first_visible": 6,
+      "hidden": -1,
+      "jam": -1,
+      "opposite": 0,
+      "resume": -1,
+      "resume_count": 0,
+      "stop": -1,
+      "stop_count": 0,
+      "swapped": 6
+    },
+    "group": "solo",
+    "traces": {
+      "shared": {
+        "direct": "0EEEE0E0E0E0E",
+        "drop": "0EGGG0E0E0E0E",
+        "hide1": "0EGGGUGUGUGUG",
+        "hide2": "0EGGGUGUGUGUG",
+        "keep": "0EGGGUGUGUGUG",
+        "loose": "0EGEG0EUG0EUG",
+        "one": "0EGGGUGUGUGUG",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGUEUGUGUG",
+        "swap2": "0EGGGUGUGUGUG",
+        "two": "0EGGGUGUGUGUG"
+      },
+      "split": {
+        "direct": "0EEEE00000000",
+        "drop": "0EGGG00000000",
+        "hide1": "0EGGGGGG00000",
+        "hide2": "0EGGGGGGGG000",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEG00000000",
+        "one": "0EGGGG0000000",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGGGG00000",
+        "swap2": "0EGGGGGGGG000",
+        "two": "0EGGGGGG00000"
+      }
+    }
+  },
+  "two_hidden_changed": {
+    "case": {
+      "A": "10101010",
+      "B": "10101010",
+      "case": 22,
+      "fa": 0,
+      "fb": 0,
+      "lead": 0,
+      "pa": 2,
+      "pb": 2
+    },
+    "first": {
+      "early": 5,
+      "first_choice": 9,
+      "first_return": 8,
+      "first_visible": 9,
+      "hidden": 8,
+      "jam": 8,
+      "opposite": 1,
+      "resume": 9,
+      "resume_count": 1,
+      "stop": 8,
+      "stop_count": 2,
+      "swapped": -1
+    },
+    "group": "covered",
+    "traces": {
+      "shared": {
+        "direct": "0EEEEEEEEEEEE",
+        "drop": "0EGGGEEEEEEEE",
+        "hide1": "0EGGGGGGEGEGE",
+        "hide2": "0EGGGGGGGGEGG",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEGEGEGEGEG",
+        "one": "0EGGGGEGEGEGE",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGGEGEGEGE",
+        "swap2": "0EGGGGGGEGGGE",
+        "two": "0EGGGGGGEGGGE"
+      },
+      "split": {
+        "direct": "0EEEE00000000",
+        "drop": "0EGGG00000000",
+        "hide1": "0EGGGGGG00000",
+        "hide2": "0EGGGGGGGG000",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEG00000000",
+        "one": "0EGGGG0000000",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGG0000000",
+        "swap2": "0EGGGGGG00000",
+        "two": "0EGGGGGG00000"
+      }
+    }
+  },
+  "two_jam_after": {
+    "case": {
+      "A": "10101010",
+      "B": "10101010",
+      "case": 22,
+      "fa": 0,
+      "fb": 0,
+      "lead": 0,
+      "pa": 2,
+      "pb": 2
+    },
+    "first": {
+      "early": 5,
+      "first_choice": 9,
+      "first_return": 8,
+      "first_visible": 9,
+      "hidden": 8,
+      "jam": 8,
+      "opposite": 1,
+      "resume": 9,
+      "resume_count": 1,
+      "stop": 8,
+      "stop_count": 2,
+      "swapped": -1
+    },
+    "group": "covered",
+    "traces": {
+      "shared": {
+        "direct": "0EEEEEEEEEEEE",
+        "drop": "0EGGGEEEEEEEE",
+        "hide1": "0EGGGGGGEGEGE",
+        "hide2": "0EGGGGGGGGEGG",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEGEGEGEGEG",
+        "one": "0EGGGGEGEGEGE",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGGEGEGEGE",
+        "swap2": "0EGGGGGGEGGGE",
+        "two": "0EGGGGGGEGGGE"
+      },
+      "split": {
+        "direct": "0EEEE00000000",
+        "drop": "0EGGG00000000",
+        "hide1": "0EGGGGGG00000",
+        "hide2": "0EGGGGGGGG000",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEG00000000",
+        "one": "0EGGGG0000000",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGG0000000",
+        "swap2": "0EGGGGGG00000",
+        "two": "0EGGGGGG00000"
+      }
+    }
+  },
+  "two_late_only": {
+    "case": {
+      "A": "10101010",
+      "B": "00100010",
+      "case": 36,
+      "fa": 0,
+      "fb": 2,
+      "lead": 0,
+      "pa": 2,
+      "pb": 4
+    },
+    "first": {
+      "early": 7,
+      "first_choice": -1,
+      "first_return": 12,
+      "first_visible": -1,
+      "hidden": 12,
+      "jam": 12,
+      "opposite": 1,
+      "resume": -1,
+      "resume_count": 0,
+      "stop": 12,
+      "stop_count": 1,
+      "swapped": -1
+    },
+    "group": "covered",
+    "traces": {
+      "shared": {
+        "direct": "0EEEE0EEE0EEE",
+        "drop": "0EGGG0EEE0EEE",
+        "hide1": "0EGGGGGGGGGGE",
+        "hide2": "0EGGGGGGGGGGG",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEG0EGEGEGE",
+        "one": "0EGGGGGGEGGGE",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGGGGEGGGE",
+        "swap2": "0EGGGGGGGGGGE",
+        "two": "0EGGGGGGGGGGE"
+      },
+      "split": {
+        "direct": "0EEEE00000000",
+        "drop": "0EGGG00000000",
+        "hide1": "0EGGGGGGGGGG0",
+        "hide2": "0EGGGGGGGGGGG",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEG00000000",
+        "one": "0EGGGGGG00000",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGGGG00000",
+        "swap2": "0EGGGGGGGGGG0",
+        "two": "0EGGGGGGGGGG0"
+      }
+    }
+  },
+  "two_no_early": {
+    "case": {
+      "A": "00000000",
+      "B": "00000000",
+      "case": 0,
+      "fa": -1,
+      "fb": -1,
+      "lead": 0,
+      "pa": 0,
+      "pb": 0
+    },
+    "first": {
+      "early": -1,
+      "first_choice": -1,
+      "first_return": -1,
+      "first_visible": -1,
+      "hidden": -1,
+      "jam": -1,
+      "opposite": 0,
+      "resume": -1,
+      "resume_count": 0,
+      "stop": -1,
+      "stop_count": 0,
+      "swapped": -1
+    },
+    "group": "no_advance",
+    "traces": {
+      "shared": {
+        "direct": "0EEEEEEEEEEEE",
+        "drop": "0EGGGEEEEEEEE",
+        "hide1": "0EGGGGGGGGGGG",
+        "hide2": "0EGGGGGGGGGGG",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEGEGEGEGEG",
+        "one": "0EGGGGGGGGGGG",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGGGGGGGGG",
+        "swap2": "0EGGGGGGGGGGG",
+        "two": "0EGGGGGGGGGGG"
+      },
+      "split": {
+        "direct": "0EEEE00000000",
+        "drop": "0EGGG00000000",
+        "hide1": "0EGGGGGGGGGGG",
+        "hide2": "0EGGGGGGGGGGG",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEG00000000",
+        "one": "0EGGGGGGGGGGG",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGGGGGGGGG",
+        "swap2": "0EGGGGGGGGGGG",
+        "two": "0EGGGGGGGGGGG"
+      }
+    }
+  },
+  "two_opposite_now": {
+    "case": {
+      "A": "10101010",
+      "B": "10101010",
+      "case": 22,
+      "fa": 0,
+      "fb": 0,
+      "lead": 0,
+      "pa": 2,
+      "pb": 2
+    },
+    "first": {
+      "early": 5,
+      "first_choice": 9,
+      "first_return": 8,
+      "first_visible": 9,
+      "hidden": 8,
+      "jam": 8,
+      "opposite": 1,
+      "resume": 9,
+      "resume_count": 1,
+      "stop": 8,
+      "stop_count": 2,
+      "swapped": -1
+    },
+    "group": "covered",
+    "traces": {
+      "shared": {
+        "direct": "0EEEEEEEEEEEE",
+        "drop": "0EGGGEEEEEEEE",
+        "hide1": "0EGGGGGGEGEGE",
+        "hide2": "0EGGGGGGGGEGG",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEGEGEGEGEG",
+        "one": "0EGGGGEGEGEGE",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGGEGEGEGE",
+        "swap2": "0EGGGGGGEGGGE",
+        "two": "0EGGGGGGEGGGE"
+      },
+      "split": {
+        "direct": "0EEEE00000000",
+        "drop": "0EGGG00000000",
+        "hide1": "0EGGGGGG00000",
+        "hide2": "0EGGGGGGGG000",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEG00000000",
+        "one": "0EGGGG0000000",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGG0000000",
+        "swap2": "0EGGGGGG00000",
+        "two": "0EGGGGGG00000"
+      }
+    }
+  },
+  "two_swapped_changed": {
+    "case": {
+      "A": "10101010",
+      "B": "01001001",
+      "case": 28,
+      "fa": 0,
+      "fb": 1,
+      "lead": 0,
+      "pa": 2,
+      "pb": 3
+    },
+    "first": {
+      "early": 6,
+      "first_choice": 10,
+      "first_return": 6,
+      "first_visible": 7,
+      "hidden": -1,
+      "jam": -1,
+      "opposite": 0,
+      "resume": -1,
+      "resume_count": 0,
+      "stop": -1,
+      "stop_count": 0,
+      "swapped": 10
+    },
+    "group": "nonmultiple",
+    "traces": {
+      "shared": {
+        "direct": "0EEEE000EEE00",
+        "drop": "0EGGG000EEE00",
+        "hide1": "0EGGGGUGGGEGU",
+        "hide2": "0EGGGGUGGGGGU",
+        "keep": "0EGGGGUGGGGGU",
+        "loose": "0EGEG000EGEG0",
+        "one": "0EGGGGUGGGEGU",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGGU0EGEGU",
+        "swap2": "0EGGGGUGGGEGU",
+        "two": "0EGGGGUGGGGGU"
+      },
+      "split": {
+        "direct": "0EEEE00000000",
+        "drop": "0EGGG00000000",
+        "hide1": "0EGGGGGGGG000",
+        "hide2": "0EGGGGGGGGGGG",
+        "keep": "0EGGGGGGGGGGG",
+        "loose": "0EGEG00000000",
+        "one": "0EGGGGG000000",
+        "plain": "0EGGGGGGGGGGG",
+        "swap1": "0EGGGGGGGG000",
+        "swap2": "0EGGGGGGGGGGG",
+        "two": "0EGGGGGGGG000"
+      }
+    }
+  }
+}

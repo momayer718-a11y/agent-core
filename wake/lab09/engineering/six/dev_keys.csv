@@ -1,0 +1,7 @@
+group,runs,moments,split_keys,ambiguous_keys,certain_split_keys,mixed_now,split_moments,unsafe_at_same_history,min_wrong
+all,163,3200,57,57,0,113,1600,1600,712
+covered,52,416,52,52,0,52,208,208,192
+no_advance,8,320,8,8,0,8,160,160,112
+nonmultiple,158,1408,52,28,24,57,704,322,248
+offset,97,768,52,7,45,28,384,62,120
+solo,97,288,52,7,45,3,144,20,20
