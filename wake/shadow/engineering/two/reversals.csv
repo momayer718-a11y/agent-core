@@ -1,0 +1,16 @@
+method,before,after,judgments
+none,right,right,7299072
+none,undecided,undecided,29859840
+last,right,right,11142144
+last,right,undecided,2405376
+last,right,wrong,884736
+last,undecided,right,1216512
+last,undecided,undecided,20321280
+last,undecided,wrong,1188864
+both,right,right,17033472
+both,right,undecided,2594304
+both,right,wrong,3707136
+both,undecided,right,1299456
+both,undecided,undecided,11229696
+both,undecided,wrong,1294848
+known,right,right,37158912

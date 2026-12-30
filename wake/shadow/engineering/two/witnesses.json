@@ -1,0 +1,229 @@
+{
+  "mis_scoped": {
+    "expected": {
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "job",
+      "revision": 1,
+      "target": "tray"
+    },
+    "rows": [
+      {
+        "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "effect": "new.0.0",
+        "id": "job",
+        "revision": 1,
+        "source": "north",
+        "target": "tray"
+      },
+      {
+        "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "effect": "new.0.0",
+        "id": "job",
+        "revision": 1,
+        "source": "south",
+        "target": "tray"
+      }
+    ],
+    "verdict": {
+      "effects": [
+        "new.0.0"
+      ],
+      "state": "verified"
+    }
+  },
+  "one_shared": {
+    "current_route_and_owners_by_id": [
+      [
+        "0123",
+        "U"
+      ],
+      [
+        "0123",
+        "V"
+      ]
+    ],
+    "forecast": "??",
+    "history": [
+      [
+        "1122",
+        "0122"
+      ],
+      [
+        "1212",
+        "0212"
+      ]
+    ],
+    "owners": "*UVV",
+    "receipts": [
+      [
+        "new.0.0",
+        0,
+        "north"
+      ],
+      [
+        "new.0.0",
+        0,
+        "south"
+      ]
+    ],
+    "rule": 0
+  },
+  "silent_swap": {
+    "current_route_and_owners_by_id": [
+      [
+        "0123",
+        "U"
+      ],
+      [
+        "1023",
+        "V"
+      ]
+    ],
+    "forecast": "0z",
+    "history": [
+      [
+        "1122",
+        "0122"
+      ],
+      [
+        "1212",
+        "0212"
+      ]
+    ],
+    "owners": "UVVV",
+    "receipts": [
+      [
+        "new.0.0",
+        0,
+        "north"
+      ],
+      [
+        "new.0.0",
+        0,
+        "south"
+      ]
+    ],
+    "rule": 0
+  },
+  "split_group": {
+    "current_route_and_owners_by_id": [
+      [
+        "0123",
+        "U"
+      ],
+      [
+        "1023",
+        "V"
+      ]
+    ],
+    "forecast": "??",
+    "history": [
+      [
+        "1122",
+        "0122"
+      ],
+      [
+        "1122",
+        "0122"
+      ]
+    ],
+    "owners": "UVUV",
+    "receipts": [
+      [
+        "new.0.0",
+        0,
+        "north"
+      ],
+      [
+        "new.0.0",
+        0,
+        "south"
+      ]
+    ],
+    "rule": 27
+  },
+  "stable_group": {
+    "current_route_and_owners_by_id": [
+      [
+        "0123",
+        "U"
+      ],
+      [
+        "1023",
+        "U"
+      ]
+    ],
+    "forecast": "0z",
+    "history": [
+      [
+        "1122",
+        "0122"
+      ],
+      [
+        "1122",
+        "0122"
+      ]
+    ],
+    "owners": "UUVV",
+    "receipts": [
+      [
+        "new.0.0",
+        0,
+        "north"
+      ],
+      [
+        "new.0.0",
+        0,
+        "south"
+      ]
+    ],
+    "rule": 27
+  },
+  "two_shared": {
+    "current_route_and_owners_by_id": [
+      [
+        "0123",
+        "UV"
+      ],
+      [
+        "0123",
+        "VU"
+      ]
+    ],
+    "forecast": "oo",
+    "history": [
+      [
+        "1122",
+        "0122"
+      ],
+      [
+        "1212",
+        "0212"
+      ]
+    ],
+    "owners": "*UVV",
+    "receipts": [
+      [
+        "new.0.0",
+        0,
+        "north"
+      ],
+      [
+        "new.0.1",
+        0,
+        "north"
+      ],
+      [
+        "new.0.0",
+        0,
+        "south"
+      ],
+      [
+        "new.0.1",
+        0,
+        "south"
+      ]
+    ],
+    "rule": 0
+  }
+}
