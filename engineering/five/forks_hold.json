@@ -1,0 +1,2178 @@
+{
+  "devices": {
+    "dock": {
+      "fresh-aligned": {
+        "counts": {
+          "early": {
+            "chosen_wait": 9195,
+            "copy": 17632,
+            "copy_better": 1873,
+            "copy_changed": 9855,
+            "copy_tie": 11239,
+            "copy_worse": 7982,
+            "correct": 11523,
+            "eligible": 21094,
+            "go": 12198,
+            "now": 12198,
+            "now_better": 4260,
+            "now_changed": 9195,
+            "now_tie": 11899,
+            "now_worse": 4935,
+            "replace": 11561,
+            "replace_better": 2456,
+            "replace_changed": 4950,
+            "replace_tie": 16144,
+            "replace_worse": 2494,
+            "yield": 8896
+          },
+          "late": {
+            "chosen_wait": 9885,
+            "copy": 19423,
+            "copy_better": 2009,
+            "copy_changed": 11055,
+            "copy_tie": 11974,
+            "copy_worse": 9046,
+            "correct": 12386,
+            "eligible": 23029,
+            "go": 13219,
+            "now": 13219,
+            "now_better": 4526,
+            "now_changed": 9885,
+            "now_tie": 13144,
+            "now_worse": 5359,
+            "replace": 12407,
+            "replace_better": 2621,
+            "replace_changed": 5263,
+            "replace_tie": 17766,
+            "replace_worse": 2642,
+            "yield": 9810
+          },
+          "whole": {
+            "chosen_wait": 19080,
+            "copy": 37055,
+            "copy_better": 3882,
+            "copy_changed": 20910,
+            "copy_tie": 23213,
+            "copy_worse": 17028,
+            "correct": 23909,
+            "eligible": 44123,
+            "go": 25417,
+            "now": 25417,
+            "now_better": 8786,
+            "now_changed": 19080,
+            "now_tie": 25043,
+            "now_worse": 10294,
+            "replace": 23968,
+            "replace_better": 5077,
+            "replace_changed": 10213,
+            "replace_tie": 33910,
+            "replace_worse": 5136,
+            "yield": 18706
+          }
+        },
+        "daily": {
+          "actual": {
+            "clean": 0,
+            "coincide": 15085,
+            "days": 320,
+            "harmed": 212,
+            "held": 19080,
+            "joint": 107,
+            "loss_days": 320,
+            "saved": 4872,
+            "slower": 15088
+          },
+          "left": {
+            "clean": 0,
+            "coincide": 15497,
+            "days": 320,
+            "harmed": 231,
+            "held": 19080,
+            "joint": 88,
+            "loss_days": 320,
+            "saved": 2400,
+            "slower": 15500
+          },
+          "paired": {
+            "clean": 0,
+            "coincide": 15085,
+            "days": 320,
+            "harmed": 213,
+            "held": 19080,
+            "joint": 105,
+            "loss_days": 320,
+            "saved": 4872,
+            "slower": 15088
+          },
+          "right": {
+            "clean": 0,
+            "coincide": 15523,
+            "days": 320,
+            "harmed": 234,
+            "held": 19080,
+            "joint": 85,
+            "loss_days": 320,
+            "saved": 2244,
+            "slower": 15526
+          }
+        },
+        "days": {
+          "copy": {
+            "lost": 320
+          },
+          "now": {
+            "lost": 214,
+            "tie": 9,
+            "won": 97
+          },
+          "replace": {
+            "lost": 144,
+            "tie": 35,
+            "won": 141
+          }
+        },
+        "digest": "9e2057db0208a52c9804646c1b827eb89ba117f62a3900a817c33151b15e2ff7",
+        "examples": {
+          "copy_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                3,
+                2
+              ],
+              [
+                7,
+                5
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "copy_fixed": {
+            "actions": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                3,
+                3
+              ],
+              [
+                7,
+                6
+              ]
+            ],
+            "job": 6,
+            "seed": 64001,
+            "side": 0
+          },
+          "first": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                3,
+                2
+              ],
+              [
+                7,
+                5
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "now_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                3,
+                2
+              ],
+              [
+                7,
+                5
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "now_fixed": {
+            "actions": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                6,
+                5
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "job": 6,
+            "seed": 64001,
+            "side": 1
+          },
+          "replace_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                3,
+                2
+              ],
+              [
+                7,
+                5
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "replace_fixed": {
+            "actions": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                2
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "job": 18,
+            "seed": 64001,
+            "side": 1
+          }
+        }
+      },
+      "lasting-aligned": {
+        "counts": {
+          "early": {
+            "chosen_wait": 8483,
+            "copy": 19560,
+            "copy_better": 963,
+            "copy_changed": 7082,
+            "copy_tie": 14273,
+            "copy_worse": 6119,
+            "correct": 14404,
+            "eligible": 21355,
+            "go": 13203,
+            "now": 13203,
+            "now_better": 4842,
+            "now_changed": 8483,
+            "now_tie": 12872,
+            "now_worse": 3641,
+            "replace": 14607,
+            "replace_better": 1016,
+            "replace_changed": 2235,
+            "replace_tie": 19120,
+            "replace_worse": 1219,
+            "yield": 8152
+          },
+          "late": {
+            "chosen_wait": 8867,
+            "copy": 21297,
+            "copy_better": 978,
+            "copy_changed": 8124,
+            "copy_tie": 14785,
+            "copy_worse": 7146,
+            "correct": 15129,
+            "eligible": 22909,
+            "go": 14374,
+            "now": 14374,
+            "now_better": 4811,
+            "now_changed": 8867,
+            "now_tie": 14042,
+            "now_worse": 4056,
+            "replace": 15343,
+            "replace_better": 1029,
+            "replace_changed": 2272,
+            "replace_tie": 20637,
+            "replace_worse": 1243,
+            "yield": 8535
+          },
+          "whole": {
+            "chosen_wait": 17350,
+            "copy": 40857,
+            "copy_better": 1941,
+            "copy_changed": 15206,
+            "copy_tie": 29058,
+            "copy_worse": 13265,
+            "correct": 29533,
+            "eligible": 44264,
+            "go": 27577,
+            "now": 27577,
+            "now_better": 9653,
+            "now_changed": 17350,
+            "now_tie": 26914,
+            "now_worse": 7697,
+            "replace": 29950,
+            "replace_better": 2045,
+            "replace_changed": 4507,
+            "replace_tie": 39757,
+            "replace_worse": 2462,
+            "yield": 16687
+          }
+        },
+        "daily": {
+          "actual": {
+            "clean": 0,
+            "coincide": 10349,
+            "days": 320,
+            "harmed": 173,
+            "held": 17350,
+            "joint": 146,
+            "loss_days": 320,
+            "saved": 34478,
+            "slower": 8712
+          },
+          "left": {
+            "clean": 0,
+            "coincide": 11205,
+            "days": 320,
+            "harmed": 177,
+            "held": 17350,
+            "joint": 143,
+            "loss_days": 320,
+            "saved": 29342,
+            "slower": 9568
+          },
+          "paired": {
+            "clean": 0,
+            "coincide": 10349,
+            "days": 320,
+            "harmed": 175,
+            "held": 17350,
+            "joint": 144,
+            "loss_days": 320,
+            "saved": 34478,
+            "slower": 8712
+          },
+          "right": {
+            "clean": 0,
+            "coincide": 11251,
+            "days": 320,
+            "harmed": 178,
+            "held": 17350,
+            "joint": 142,
+            "loss_days": 320,
+            "saved": 29066,
+            "slower": 9614
+          }
+        },
+        "days": {
+          "copy": {
+            "lost": 306,
+            "tie": 2,
+            "won": 12
+          },
+          "now": {
+            "lost": 91,
+            "tie": 11,
+            "won": 218
+          },
+          "replace": {
+            "lost": 194,
+            "tie": 47,
+            "won": 79
+          }
+        },
+        "digest": "ea0840d6ea303ca523b3d0549bb5e85acf935dda8448658001c52d917ae5e6e3",
+        "examples": {
+          "copy_broke": {
+            "actions": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                4
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "job": 22,
+            "seed": 64001,
+            "side": 0
+          },
+          "copy_fixed": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                6,
+                5
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            "job": 6,
+            "seed": 64001,
+            "side": 0
+          },
+          "first": {
+            "actions": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                6,
+                4
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "now_broke": {
+            "actions": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                3
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "job": 23,
+            "seed": 64001,
+            "side": 0
+          },
+          "now_fixed": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                6,
+                5
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            "job": 6,
+            "seed": 64001,
+            "side": 0
+          },
+          "replace_broke": {
+            "actions": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                6,
+                4
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "replace_fixed": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                6,
+                5
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            "job": 6,
+            "seed": 64001,
+            "side": 0
+          }
+        }
+      },
+      "lasting-free": {
+        "counts": {
+          "early": {
+            "chosen_wait": 10720,
+            "copy": 0,
+            "copy_better": 0,
+            "copy_changed": 7302,
+            "copy_tie": 21355,
+            "copy_worse": 0,
+            "correct": 0,
+            "eligible": 21355,
+            "now": 0,
+            "now_better": 0,
+            "now_changed": 10720,
+            "now_tie": 21355,
+            "now_worse": 0,
+            "one_changes": 21355,
+            "replace": 0,
+            "replace_better": 0,
+            "replace_changed": 9017,
+            "replace_tie": 21355,
+            "replace_worse": 0
+          },
+          "late": {
+            "chosen_wait": 11547,
+            "copy": 0,
+            "copy_better": 0,
+            "copy_changed": 7609,
+            "copy_tie": 22909,
+            "copy_worse": 0,
+            "correct": 0,
+            "eligible": 22909,
+            "now": 0,
+            "now_better": 0,
+            "now_changed": 11547,
+            "now_tie": 22909,
+            "now_worse": 0,
+            "one_changes": 22909,
+            "replace": 0,
+            "replace_better": 0,
+            "replace_changed": 9983,
+            "replace_tie": 22909,
+            "replace_worse": 0
+          },
+          "whole": {
+            "chosen_wait": 22267,
+            "copy": 0,
+            "copy_better": 0,
+            "copy_changed": 14911,
+            "copy_tie": 44264,
+            "copy_worse": 0,
+            "correct": 0,
+            "eligible": 44264,
+            "now": 0,
+            "now_better": 0,
+            "now_changed": 22267,
+            "now_tie": 44264,
+            "now_worse": 0,
+            "one_changes": 44264,
+            "replace": 0,
+            "replace_better": 0,
+            "replace_changed": 19000,
+            "replace_tie": 44264,
+            "replace_worse": 0
+          }
+        },
+        "daily": {
+          "actual": {
+            "clean": 0,
+            "coincide": 16482,
+            "days": 320,
+            "harmed": 320,
+            "held": 22267,
+            "joint": 0,
+            "loss_days": 320,
+            "saved": -22267,
+            "slower": 22267
+          },
+          "left": {
+            "clean": 0,
+            "coincide": 16024,
+            "days": 320,
+            "harmed": 320,
+            "held": 22267,
+            "joint": 0,
+            "loss_days": 320,
+            "saved": -22267,
+            "slower": 22267
+          },
+          "paired": {
+            "clean": 0,
+            "coincide": 16482,
+            "days": 320,
+            "harmed": 320,
+            "held": 22267,
+            "joint": 0,
+            "loss_days": 320,
+            "saved": -22267,
+            "slower": 22267
+          },
+          "right": {
+            "clean": 0,
+            "coincide": 16016,
+            "days": 320,
+            "harmed": 320,
+            "held": 22267,
+            "joint": 0,
+            "loss_days": 320,
+            "saved": -22267,
+            "slower": 22267
+          }
+        },
+        "days": {
+          "copy": {
+            "tie": 320
+          },
+          "now": {
+            "tie": 320
+          },
+          "replace": {
+            "tie": 320
+          }
+        },
+        "digest": "725acebf0bf4282cc06e6963efe7ce1fc1be8a20ec6c5c5f7ed6cb0796eeed22",
+        "examples": {
+          "first": {
+            "actions": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "category": "one_changes",
+            "elapsed": [
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          }
+        }
+      },
+      "lasting-offset": {
+        "counts": {
+          "early": {
+            "chosen_wait": 9902,
+            "copy": 8581,
+            "copy_better": 2672,
+            "copy_changed": 7716,
+            "copy_tie": 15618,
+            "copy_worse": 3065,
+            "correct": 8188,
+            "eligible": 21355,
+            "go": 8564,
+            "now": 8564,
+            "now_better": 3490,
+            "now_changed": 9902,
+            "now_tie": 13999,
+            "now_worse": 3866,
+            "one_changes": 5528,
+            "replace": 8288,
+            "replace_better": 3201,
+            "replace_changed": 8770,
+            "replace_tie": 14853,
+            "replace_worse": 3301,
+            "yield": 7263
+          },
+          "late": {
+            "chosen_wait": 10569,
+            "copy": 9325,
+            "copy_better": 2920,
+            "copy_changed": 7961,
+            "copy_tie": 16980,
+            "copy_worse": 3009,
+            "correct": 9236,
+            "eligible": 22909,
+            "go": 9333,
+            "now": 9333,
+            "now_better": 3907,
+            "now_changed": 10569,
+            "now_tie": 14998,
+            "now_worse": 4004,
+            "one_changes": 5815,
+            "replace": 9079,
+            "replace_better": 3632,
+            "replace_changed": 9539,
+            "replace_tie": 15802,
+            "replace_worse": 3475,
+            "yield": 7761
+          },
+          "whole": {
+            "chosen_wait": 20471,
+            "copy": 17906,
+            "copy_better": 5592,
+            "copy_changed": 15677,
+            "copy_tie": 32598,
+            "copy_worse": 6074,
+            "correct": 17424,
+            "eligible": 44264,
+            "go": 17897,
+            "now": 17897,
+            "now_better": 7397,
+            "now_changed": 20471,
+            "now_tie": 28997,
+            "now_worse": 7870,
+            "one_changes": 11343,
+            "replace": 17367,
+            "replace_better": 6833,
+            "replace_changed": 18309,
+            "replace_tie": 30655,
+            "replace_worse": 6776,
+            "yield": 15024
+          }
+        },
+        "daily": {
+          "actual": {
+            "clean": 0,
+            "coincide": 11002,
+            "days": 320,
+            "harmed": 302,
+            "held": 20471,
+            "joint": 18,
+            "loss_days": 320,
+            "saved": -12995,
+            "slower": 19225
+          },
+          "left": {
+            "clean": 0,
+            "coincide": 11207,
+            "days": 320,
+            "harmed": 312,
+            "held": 20471,
+            "joint": 7,
+            "loss_days": 320,
+            "saved": -14225,
+            "slower": 19430
+          },
+          "paired": {
+            "clean": 0,
+            "coincide": 11165,
+            "days": 320,
+            "harmed": 305,
+            "held": 20471,
+            "joint": 15,
+            "loss_days": 320,
+            "saved": -13973,
+            "slower": 19388
+          },
+          "right": {
+            "clean": 0,
+            "coincide": 11240,
+            "days": 320,
+            "harmed": 306,
+            "held": 20471,
+            "joint": 11,
+            "loss_days": 320,
+            "saved": -14423,
+            "slower": 19463
+          }
+        },
+        "days": {
+          "copy": {
+            "lost": 156,
+            "tie": 16,
+            "won": 148
+          },
+          "now": {
+            "lost": 179,
+            "tie": 6,
+            "won": 135
+          },
+          "replace": {
+            "lost": 158,
+            "tie": 10,
+            "won": 152
+          }
+        },
+        "digest": "f09c71ae770e45971e9d6f10039629f2936539100bcb2d771f9b27625a997a3e",
+        "examples": {
+          "copy_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                3,
+                2
+              ],
+              [
+                7,
+                5
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "copy_fixed": {
+            "actions": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                4,
+                7
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "job": 7,
+            "seed": 64001,
+            "side": 0
+          },
+          "first": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                3,
+                2
+              ],
+              [
+                7,
+                5
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "now_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                3,
+                2
+              ],
+              [
+                7,
+                5
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "now_fixed": {
+            "actions": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                4,
+                7
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "job": 7,
+            "seed": 64001,
+            "side": 0
+          },
+          "replace_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                3,
+                2
+              ],
+              [
+                7,
+                5
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "replace_fixed": {
+            "actions": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                2
+              ],
+              [
+                6,
+                5
+              ]
+            ],
+            "job": 9,
+            "seed": 64001,
+            "side": 0
+          }
+        }
+      }
+    },
+    "gate": {
+      "fresh-aligned": {
+        "counts": {
+          "early": {
+            "chosen_wait": 9111,
+            "copy": 18013,
+            "copy_better": 1745,
+            "copy_changed": 10701,
+            "copy_tie": 10393,
+            "copy_worse": 8956,
+            "correct": 10802,
+            "eligible": 21094,
+            "go": 12123,
+            "now": 12123,
+            "now_better": 3895,
+            "now_changed": 9111,
+            "now_tie": 11983,
+            "now_worse": 5216,
+            "replace": 10896,
+            "replace_better": 2307,
+            "replace_changed": 4708,
+            "replace_tie": 16386,
+            "replace_worse": 2401,
+            "yield": 8971
+          },
+          "late": {
+            "chosen_wait": 9863,
+            "copy": 19653,
+            "copy_better": 1921,
+            "copy_changed": 11543,
+            "copy_tie": 11486,
+            "copy_worse": 9622,
+            "correct": 11952,
+            "eligible": 23029,
+            "go": 13199,
+            "now": 13199,
+            "now_better": 4308,
+            "now_changed": 9863,
+            "now_tie": 13166,
+            "now_worse": 5555,
+            "replace": 11937,
+            "replace_better": 2499,
+            "replace_changed": 4983,
+            "replace_tie": 18046,
+            "replace_worse": 2484,
+            "yield": 9830
+          },
+          "whole": {
+            "chosen_wait": 18974,
+            "copy": 37666,
+            "copy_better": 3666,
+            "copy_changed": 22244,
+            "copy_tie": 21879,
+            "copy_worse": 18578,
+            "correct": 22754,
+            "eligible": 44123,
+            "go": 25322,
+            "now": 25322,
+            "now_better": 8203,
+            "now_changed": 18974,
+            "now_tie": 25149,
+            "now_worse": 10771,
+            "replace": 22833,
+            "replace_better": 4806,
+            "replace_changed": 9691,
+            "replace_tie": 34432,
+            "replace_worse": 4885,
+            "yield": 18801
+          }
+        },
+        "daily": {
+          "actual": {
+            "clean": 0,
+            "coincide": 15657,
+            "days": 320,
+            "harmed": 293,
+            "held": 18974,
+            "joint": 27,
+            "loss_days": 320,
+            "saved": 4966,
+            "slower": 15554
+          },
+          "left": {
+            "clean": 0,
+            "coincide": 15597,
+            "days": 320,
+            "harmed": 307,
+            "held": 18974,
+            "joint": 13,
+            "loss_days": 320,
+            "saved": 5386,
+            "slower": 15494
+          },
+          "paired": {
+            "clean": 0,
+            "coincide": 15657,
+            "days": 320,
+            "harmed": 298,
+            "held": 18974,
+            "joint": 22,
+            "loss_days": 320,
+            "saved": 4966,
+            "slower": 15554
+          },
+          "right": {
+            "clean": 0,
+            "coincide": 15621,
+            "days": 320,
+            "harmed": 312,
+            "held": 18974,
+            "joint": 8,
+            "loss_days": 320,
+            "saved": 5218,
+            "slower": 15518
+          }
+        },
+        "days": {
+          "copy": {
+            "lost": 320
+          },
+          "now": {
+            "lost": 223,
+            "tie": 7,
+            "won": 90
+          },
+          "replace": {
+            "lost": 156,
+            "tie": 26,
+            "won": 138
+          }
+        },
+        "digest": "cb825401ed70029618c91bdc13f1606a3afcd1bd7b6f923a9b8e82fbf62b4811",
+        "examples": {
+          "copy_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "copy_fixed": {
+            "actions": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                6,
+                5
+              ]
+            ],
+            "job": 8,
+            "seed": 64001,
+            "side": 0
+          },
+          "first": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "now_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "now_fixed": {
+            "actions": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                4
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "job": 9,
+            "seed": 64001,
+            "side": 1
+          },
+          "replace_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "replace_fixed": {
+            "actions": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                6,
+                5
+              ]
+            ],
+            "job": 9,
+            "seed": 64001,
+            "side": 0
+          }
+        }
+      },
+      "lasting-aligned": {
+        "counts": {
+          "early": {
+            "chosen_wait": 8250,
+            "copy": 20533,
+            "copy_better": 500,
+            "copy_changed": 1558,
+            "copy_tie": 19797,
+            "copy_worse": 1058,
+            "correct": 19975,
+            "eligible": 21355,
+            "go": 13249,
+            "now": 13249,
+            "now_better": 7488,
+            "now_changed": 8250,
+            "now_tie": 13105,
+            "now_worse": 762,
+            "replace": 19615,
+            "replace_better": 468,
+            "replace_changed": 576,
+            "replace_tie": 20779,
+            "replace_worse": 108,
+            "yield": 8106
+          },
+          "late": {
+            "chosen_wait": 8715,
+            "copy": 22167,
+            "copy_better": 461,
+            "copy_changed": 1140,
+            "copy_tie": 21769,
+            "copy_worse": 679,
+            "correct": 21949,
+            "eligible": 22909,
+            "go": 14430,
+            "now": 14430,
+            "now_better": 8117,
+            "now_changed": 8715,
+            "now_tie": 14194,
+            "now_worse": 598,
+            "replace": 21665,
+            "replace_better": 341,
+            "replace_changed": 398,
+            "replace_tie": 22511,
+            "replace_worse": 57,
+            "yield": 8479
+          },
+          "whole": {
+            "chosen_wait": 16965,
+            "copy": 42700,
+            "copy_better": 961,
+            "copy_changed": 2698,
+            "copy_tie": 41566,
+            "copy_worse": 1737,
+            "correct": 41924,
+            "eligible": 44264,
+            "go": 27679,
+            "now": 27679,
+            "now_better": 15605,
+            "now_changed": 16965,
+            "now_tie": 27299,
+            "now_worse": 1360,
+            "replace": 41280,
+            "replace_better": 809,
+            "replace_changed": 974,
+            "replace_tie": 43290,
+            "replace_worse": 165,
+            "yield": 16585
+          }
+        },
+        "daily": {
+          "actual": {
+            "clean": 51,
+            "coincide": 3910,
+            "days": 320,
+            "harmed": 124,
+            "held": 16965,
+            "joint": 196,
+            "loss_days": 269,
+            "saved": 88574,
+            "slower": 1888
+          },
+          "left": {
+            "clean": 46,
+            "coincide": 7164,
+            "days": 320,
+            "harmed": 151,
+            "held": 16965,
+            "joint": 169,
+            "loss_days": 274,
+            "saved": 65796,
+            "slower": 5142
+          },
+          "paired": {
+            "clean": 51,
+            "coincide": 3910,
+            "days": 320,
+            "harmed": 122,
+            "held": 16965,
+            "joint": 198,
+            "loss_days": 269,
+            "saved": 88574,
+            "slower": 1888
+          },
+          "right": {
+            "clean": 46,
+            "coincide": 7164,
+            "days": 320,
+            "harmed": 157,
+            "held": 16965,
+            "joint": 163,
+            "loss_days": 274,
+            "saved": 65796,
+            "slower": 5142
+          }
+        },
+        "days": {
+          "copy": {
+            "lost": 73,
+            "tie": 9,
+            "won": 238
+          },
+          "now": {
+            "lost": 3,
+            "tie": 2,
+            "won": 315
+          },
+          "replace": {
+            "lost": 12,
+            "tie": 47,
+            "won": 261
+          }
+        },
+        "digest": "cbaf8abcf3d9b62a2270b0bca9c125f9a4a0f15c176bb7050b4bf23c13c80569",
+        "examples": {
+          "copy_broke": {
+            "actions": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                4
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "job": 55,
+            "seed": 64001,
+            "side": 0
+          },
+          "copy_fixed": {
+            "actions": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                4,
+                5
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 1
+          },
+          "first": {
+            "actions": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "now_broke": {
+            "actions": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                1
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "job": 29,
+            "seed": 64001,
+            "side": 1
+          },
+          "now_fixed": {
+            "actions": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                4,
+                5
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 1
+          },
+          "replace_broke": {
+            "actions": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                4
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "job": 55,
+            "seed": 64001,
+            "side": 0
+          },
+          "replace_fixed": {
+            "actions": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                1
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "job": 30,
+            "seed": 64001,
+            "side": 1
+          }
+        }
+      },
+      "lasting-free": {
+        "counts": {
+          "early": {
+            "chosen_wait": 8531,
+            "copy": 6042,
+            "copy_better": 174,
+            "copy_changed": 522,
+            "copy_tie": 21178,
+            "copy_worse": 3,
+            "correct": 6213,
+            "eligible": 21355,
+            "go": 6474,
+            "now": 6474,
+            "now_better": 0,
+            "now_changed": 8531,
+            "now_tie": 21094,
+            "now_worse": 261,
+            "one_changes": 6772,
+            "opposed": 4133,
+            "replace": 6043,
+            "replace_better": 187,
+            "replace_changed": 545,
+            "replace_tie": 21151,
+            "replace_worse": 17,
+            "unchanged": 3976
+          },
+          "late": {
+            "chosen_wait": 9127,
+            "copy": 6603,
+            "copy_better": 248,
+            "copy_changed": 447,
+            "copy_tie": 22661,
+            "copy_worse": 0,
+            "correct": 6851,
+            "eligible": 22909,
+            "go": 7178,
+            "now": 7178,
+            "now_better": 0,
+            "now_changed": 9127,
+            "now_tie": 22582,
+            "now_worse": 327,
+            "one_changes": 7278,
+            "opposed": 4251,
+            "replace": 6654,
+            "replace_better": 210,
+            "replace_changed": 435,
+            "replace_tie": 22686,
+            "replace_worse": 13,
+            "unchanged": 4202
+          },
+          "whole": {
+            "chosen_wait": 17658,
+            "copy": 12645,
+            "copy_better": 422,
+            "copy_changed": 969,
+            "copy_tie": 43839,
+            "copy_worse": 3,
+            "correct": 13064,
+            "eligible": 44264,
+            "go": 13652,
+            "now": 13652,
+            "now_better": 0,
+            "now_changed": 17658,
+            "now_tie": 43676,
+            "now_worse": 588,
+            "one_changes": 14050,
+            "opposed": 8384,
+            "replace": 12697,
+            "replace_better": 397,
+            "replace_changed": 980,
+            "replace_tie": 43837,
+            "replace_worse": 30,
+            "unchanged": 8178
+          }
+        },
+        "daily": {
+          "actual": {
+            "clean": 0,
+            "coincide": 3725,
+            "days": 320,
+            "harmed": 320,
+            "held": 17658,
+            "joint": 0,
+            "loss_days": 320,
+            "saved": -2396,
+            "slower": 10119
+          },
+          "left": {
+            "clean": 0,
+            "coincide": 7409,
+            "days": 320,
+            "harmed": 320,
+            "held": 17658,
+            "joint": 0,
+            "loss_days": 320,
+            "saved": -6080,
+            "slower": 11913
+          },
+          "paired": {
+            "clean": 0,
+            "coincide": 3725,
+            "days": 320,
+            "harmed": 320,
+            "held": 17658,
+            "joint": 0,
+            "loss_days": 320,
+            "saved": -2396,
+            "slower": 9979
+          },
+          "right": {
+            "clean": 0,
+            "coincide": 7403,
+            "days": 320,
+            "harmed": 320,
+            "held": 17658,
+            "joint": 0,
+            "loss_days": 320,
+            "saved": -6074,
+            "slower": 11866
+          }
+        },
+        "days": {
+          "copy": {
+            "tie": 84,
+            "won": 236
+          },
+          "now": {
+            "lost": 213,
+            "tie": 107
+          },
+          "replace": {
+            "lost": 7,
+            "tie": 93,
+            "won": 220
+          }
+        },
+        "digest": "89e8ac8eb0da04bffbe5b64d30281a8280f905d9677711bb1219eb3598a298cc",
+        "examples": {
+          "copy_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "job": 5,
+            "seed": 64173,
+            "side": 1
+          },
+          "copy_fixed": {
+            "actions": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "job": 55,
+            "seed": 64001,
+            "side": 1
+          },
+          "first": {
+            "actions": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "now_broke": {
+            "actions": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "job": 54,
+            "seed": 64001,
+            "side": 0
+          },
+          "replace_broke": {
+            "actions": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "job": 13,
+            "seed": 64025,
+            "side": 0
+          },
+          "replace_fixed": {
+            "actions": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "job": 58,
+            "seed": 64003,
+            "side": 1
+          }
+        }
+      },
+      "lasting-offset": {
+        "counts": {
+          "early": {
+            "chosen_wait": 9885,
+            "copy": 8512,
+            "copy_better": 2637,
+            "copy_changed": 7837,
+            "copy_tie": 15529,
+            "copy_worse": 3189,
+            "correct": 7960,
+            "eligible": 21355,
+            "go": 8535,
+            "now": 8535,
+            "now_better": 3366,
+            "now_changed": 9885,
+            "now_tie": 14048,
+            "now_worse": 3941,
+            "one_changes": 5563,
+            "replace": 8267,
+            "replace_better": 3116,
+            "replace_changed": 8851,
+            "replace_tie": 14816,
+            "replace_worse": 3423,
+            "yield": 7257
+          },
+          "late": {
+            "chosen_wait": 10536,
+            "copy": 9395,
+            "copy_better": 2896,
+            "copy_changed": 7711,
+            "copy_tie": 17153,
+            "copy_worse": 2860,
+            "correct": 9431,
+            "eligible": 22909,
+            "go": 9333,
+            "now": 9333,
+            "now_better": 3991,
+            "now_changed": 10536,
+            "now_tie": 15025,
+            "now_worse": 3893,
+            "one_changes": 5810,
+            "replace": 9122,
+            "replace_better": 3649,
+            "replace_changed": 9356,
+            "replace_tie": 15920,
+            "replace_worse": 3340,
+            "yield": 7766
+          },
+          "whole": {
+            "chosen_wait": 20421,
+            "copy": 17907,
+            "copy_better": 5533,
+            "copy_changed": 15548,
+            "copy_tie": 32682,
+            "copy_worse": 6049,
+            "correct": 17391,
+            "eligible": 44264,
+            "go": 17868,
+            "now": 17868,
+            "now_better": 7357,
+            "now_changed": 20421,
+            "now_tie": 29073,
+            "now_worse": 7834,
+            "one_changes": 11373,
+            "replace": 17389,
+            "replace_better": 6765,
+            "replace_changed": 18207,
+            "replace_tie": 30736,
+            "replace_worse": 6763,
+            "yield": 15023
+          }
+        },
+        "daily": {
+          "actual": {
+            "clean": 0,
+            "coincide": 10983,
+            "days": 320,
+            "harmed": 297,
+            "held": 20421,
+            "joint": 22,
+            "loss_days": 320,
+            "saved": -11566,
+            "slower": 19156
+          },
+          "left": {
+            "clean": 0,
+            "coincide": 11121,
+            "days": 320,
+            "harmed": 308,
+            "held": 20421,
+            "joint": 12,
+            "loss_days": 320,
+            "saved": -12532,
+            "slower": 19294
+          },
+          "paired": {
+            "clean": 0,
+            "coincide": 11139,
+            "days": 320,
+            "harmed": 297,
+            "held": 20421,
+            "joint": 23,
+            "loss_days": 320,
+            "saved": -12658,
+            "slower": 19312
+          },
+          "right": {
+            "clean": 0,
+            "coincide": 11133,
+            "days": 320,
+            "harmed": 306,
+            "held": 20421,
+            "joint": 14,
+            "loss_days": 320,
+            "saved": -12616,
+            "slower": 19306
+          }
+        },
+        "days": {
+          "copy": {
+            "lost": 156,
+            "tie": 8,
+            "won": 156
+          },
+          "now": {
+            "lost": 167,
+            "tie": 10,
+            "won": 143
+          },
+          "replace": {
+            "lost": 154,
+            "tie": 7,
+            "won": 159
+          }
+        },
+        "digest": "c81801f107c04fb8906463103db1eb86b2184572ffd225cf72182e60baaaa3c8",
+        "examples": {
+          "copy_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "copy_fixed": {
+            "actions": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                5
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "job": 7,
+            "seed": 64001,
+            "side": 0
+          },
+          "first": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "now_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "now_fixed": {
+            "actions": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "category": "yield",
+            "elapsed": [
+              [
+                5,
+                5
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "job": 7,
+            "seed": 64001,
+            "side": 0
+          },
+          "replace_broke": {
+            "actions": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                2
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "job": 5,
+            "seed": 64001,
+            "side": 0
+          },
+          "replace_fixed": {
+            "actions": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "category": "go",
+            "elapsed": [
+              [
+                1,
+                1
+              ],
+              [
+                6,
+                4
+              ]
+            ],
+            "job": 9,
+            "seed": 64001,
+            "side": 0
+          }
+        }
+      }
+    }
+  },
+  "first": 64001,
+  "last": 64320,
+  "passed": false,
+  "tests": {
+    "dock": false,
+    "gate": false
+  }
+}
