@@ -1,0 +1,3 @@
+cost,cases,all_joint,only_all,any_partial,partial_not_all,all_ab_loss,ab_loss_with_c_fixed,both_losses,fixed_c_only,adaptive_c_only,no_c_wait,both_same_trace,all_no_c_total_rise,all_c_total_rise
+0,10368,0,0,0,0,122,0,0,0,122,0,0,0,122
+2,10368,50,10,3196,3156,186,18,2,16,184,0,0,162,24
