@@ -1,0 +1,1424 @@
+{
+  "devices": {
+    "dock": {
+      "days": {
+        "0": {
+          "clean": 1,
+          "days": 8,
+          "harmed": 6,
+          "held": 705,
+          "joint": 2,
+          "loss_days": 7,
+          "saved": -531,
+          "slower": 676
+        },
+        "16": {
+          "clean": 0,
+          "days": 8,
+          "harmed": 6,
+          "held": 770,
+          "joint": 2,
+          "loss_days": 8,
+          "saved": -266,
+          "slower": 686
+        },
+        "4": {
+          "clean": 1,
+          "days": 8,
+          "harmed": 6,
+          "held": 705,
+          "joint": 2,
+          "loss_days": 7,
+          "saved": -531,
+          "slower": 676
+        },
+        "48": {
+          "clean": 0,
+          "days": 8,
+          "harmed": 5,
+          "held": 558,
+          "joint": 3,
+          "loss_days": 8,
+          "saved": 654,
+          "slower": 356
+        },
+        "actual": {
+          "clean": 0,
+          "days": 8,
+          "harmed": 4,
+          "held": 454,
+          "joint": 4,
+          "loss_days": 8,
+          "saved": 1034,
+          "slower": 206
+        },
+        "now": {
+          "clean": 0,
+          "days": 8,
+          "harmed": 0,
+          "held": 0,
+          "joint": 0,
+          "loss_days": 0,
+          "saved": 0,
+          "slower": 0
+        }
+      },
+      "digest": "c6585c4a3cf78d56d0f9a3c72f6b07158ee7cf084d8e1c3f1404672e88dfe836",
+      "examples": {
+        "failed": {
+          "actions": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "both_changed": false,
+          "job": 21,
+          "seed": 561,
+          "side": 0,
+          "spans": {
+            "1": [
+              [
+                [
+                  6,
+                  6,
+                  1
+                ],
+                [
+                  6,
+                  6,
+                  1
+                ]
+              ],
+              [
+                [
+                  4,
+                  4,
+                  0
+                ],
+                [
+                  3,
+                  3,
+                  0
+                ]
+              ]
+            ],
+            "16": [
+              [
+                [
+                  54,
+                  7,
+                  5
+                ],
+                [
+                  60,
+                  7,
+                  5
+                ]
+              ],
+              [
+                [
+                  55,
+                  7,
+                  6
+                ],
+                [
+                  59,
+                  6,
+                  5
+                ]
+              ]
+            ],
+            "4": [
+              [
+                [
+                  23,
+                  7,
+                  3
+                ],
+                [
+                  21,
+                  6,
+                  4
+                ]
+              ],
+              [
+                [
+                  10,
+                  4,
+                  0
+                ],
+                [
+                  10,
+                  3,
+                  0
+                ]
+              ]
+            ],
+            "76": [
+              [
+                [
+                  238,
+                  7,
+                  16
+                ],
+                [
+                  276,
+                  7,
+                  16
+                ]
+              ],
+              [
+                [
+                  260,
+                  7,
+                  23
+                ],
+                [
+                  290,
+                  7,
+                  21
+                ]
+              ]
+            ]
+          }
+        },
+        "first": {
+          "actions": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "both_changed": false,
+          "job": 21,
+          "seed": 561,
+          "side": 0,
+          "spans": {
+            "1": [
+              [
+                [
+                  6,
+                  6,
+                  1
+                ],
+                [
+                  6,
+                  6,
+                  1
+                ]
+              ],
+              [
+                [
+                  4,
+                  4,
+                  0
+                ],
+                [
+                  3,
+                  3,
+                  0
+                ]
+              ]
+            ],
+            "16": [
+              [
+                [
+                  54,
+                  7,
+                  5
+                ],
+                [
+                  60,
+                  7,
+                  5
+                ]
+              ],
+              [
+                [
+                  55,
+                  7,
+                  6
+                ],
+                [
+                  59,
+                  6,
+                  5
+                ]
+              ]
+            ],
+            "4": [
+              [
+                [
+                  23,
+                  7,
+                  3
+                ],
+                [
+                  21,
+                  6,
+                  4
+                ]
+              ],
+              [
+                [
+                  10,
+                  4,
+                  0
+                ],
+                [
+                  10,
+                  3,
+                  0
+                ]
+              ]
+            ],
+            "76": [
+              [
+                [
+                  238,
+                  7,
+                  16
+                ],
+                [
+                  276,
+                  7,
+                  16
+                ]
+              ],
+              [
+                [
+                  260,
+                  7,
+                  23
+                ],
+                [
+                  290,
+                  7,
+                  21
+                ]
+              ]
+            ]
+          }
+        },
+        "paid": {
+          "actions": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "both_changed": true,
+          "job": 80,
+          "seed": 561,
+          "side": 0,
+          "spans": {
+            "1": [
+              [
+                [
+                  6,
+                  6,
+                  1
+                ],
+                [
+                  6,
+                  6,
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  3,
+                  0
+                ]
+              ]
+            ],
+            "16": [
+              [
+                [
+                  76,
+                  7,
+                  8
+                ],
+                [
+                  71,
+                  7,
+                  7
+                ]
+              ],
+              [
+                [
+                  77,
+                  7,
+                  10
+                ],
+                [
+                  82,
+                  7,
+                  9
+                ]
+              ]
+            ],
+            "17": [
+              [
+                [
+                  78,
+                  7,
+                  8
+                ],
+                [
+                  74,
+                  7,
+                  7
+                ]
+              ],
+              [
+                [
+                  82,
+                  7,
+                  11
+                ],
+                [
+                  89,
+                  7,
+                  10
+                ]
+              ]
+            ],
+            "4": [
+              [
+                [
+                  22,
+                  6,
+                  3
+                ],
+                [
+                  22,
+                  7,
+                  3
+                ]
+              ],
+              [
+                [
+                  8,
+                  3,
+                  0
+                ],
+                [
+                  12,
+                  4,
+                  0
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "opportunity_days": {
+        "any": 5,
+        "eligible": 8
+      },
+      "passed": false,
+      "windows": {
+        "alone": {
+          "faster": {
+            "1": {
+              "both": 40,
+              "cases": 40,
+              "collision": 0,
+              "harmed": 0,
+              "intact": 40,
+              "joint": 40,
+              "net": 264,
+              "slower": 0
+            },
+            "16": {
+              "both": 26,
+              "cases": 34,
+              "harmed": 6,
+              "intact": 24,
+              "joint": 26,
+              "net": 409,
+              "short": 6,
+              "slower": 88
+            },
+            "4": {
+              "both": 33,
+              "cases": 39,
+              "harmed": 2,
+              "intact": 32,
+              "joint": 33,
+              "net": 342,
+              "short": 1,
+              "slower": 17
+            },
+            "all": {
+              "both": 28,
+              "cases": 40,
+              "harmed": 8,
+              "intact": 20,
+              "joint": 28,
+              "net": 425,
+              "slower": 300
+            }
+          },
+          "slower": {
+            "1": {
+              "both": 0,
+              "cases": 34,
+              "collision": 34,
+              "harmed": 34,
+              "intact": 0,
+              "joint": 0,
+              "net": -224,
+              "slower": 68
+            },
+            "16": {
+              "both": 3,
+              "cases": 28,
+              "harmed": 22,
+              "intact": 0,
+              "joint": 3,
+              "net": -88,
+              "short": 6,
+              "slower": 163
+            },
+            "4": {
+              "both": 2,
+              "cases": 33,
+              "harmed": 29,
+              "intact": 0,
+              "joint": 1,
+              "net": -293,
+              "short": 1,
+              "slower": 128
+            },
+            "all": {
+              "both": 8,
+              "cases": 34,
+              "harmed": 21,
+              "intact": 0,
+              "joint": 8,
+              "net": -39,
+              "slower": 298
+            }
+          }
+        },
+        "double": {
+          "faster": {
+            "1": {
+              "both": 69,
+              "cases": 69,
+              "collision": 69,
+              "harmed": 0,
+              "intact": 69,
+              "joint": 69,
+              "net": 138,
+              "slower": 0
+            },
+            "16": {
+              "both": 8,
+              "cases": 46,
+              "harmed": 44,
+              "intact": 0,
+              "joint": 2,
+              "net": -26,
+              "short": 23,
+              "slower": 479
+            },
+            "4": {
+              "both": 4,
+              "cases": 65,
+              "harmed": 51,
+              "intact": 0,
+              "joint": 3,
+              "net": -13,
+              "short": 4,
+              "slower": 234
+            },
+            "all": {
+              "both": 32,
+              "cases": 69,
+              "harmed": 41,
+              "intact": 3,
+              "joint": 28,
+              "net": 445,
+              "slower": 856
+            }
+          },
+          "other": {
+            "1": {
+              "both": 0,
+              "cases": 1,
+              "collision": 0,
+              "harmed": 1,
+              "intact": 0,
+              "joint": 0,
+              "net": 0,
+              "slower": 1
+            },
+            "16": {
+              "both": 0,
+              "cases": 1,
+              "harmed": 1,
+              "intact": 0,
+              "joint": 0,
+              "net": 0,
+              "slower": 16
+            },
+            "4": {
+              "both": 0,
+              "cases": 1,
+              "harmed": 1,
+              "intact": 0,
+              "joint": 0,
+              "net": 0,
+              "slower": 4
+            },
+            "all": {
+              "both": 0,
+              "cases": 1,
+              "harmed": 1,
+              "intact": 0,
+              "joint": 0,
+              "net": 2,
+              "slower": 30
+            }
+          },
+          "slower": {
+            "1": {
+              "both": 0,
+              "cases": 63,
+              "collision": 63,
+              "harmed": 63,
+              "intact": 0,
+              "joint": 0,
+              "net": -126,
+              "slower": 126
+            },
+            "16": {
+              "both": 8,
+              "cases": 43,
+              "harmed": 42,
+              "intact": 0,
+              "joint": 1,
+              "net": -107,
+              "short": 20,
+              "slower": 496
+            },
+            "4": {
+              "both": 6,
+              "cases": 60,
+              "harmed": 55,
+              "intact": 0,
+              "joint": 2,
+              "net": -17,
+              "short": 3,
+              "slower": 240
+            },
+            "all": {
+              "both": 25,
+              "cases": 63,
+              "harmed": 43,
+              "intact": 0,
+              "joint": 19,
+              "net": 273,
+              "slower": 873
+            }
+          }
+        },
+        "together": {
+          "faster": {
+            "1": {
+              "both": 2,
+              "cases": 2,
+              "collision": 0,
+              "harmed": 0,
+              "intact": 2,
+              "joint": 2,
+              "net": 12,
+              "slower": 0
+            },
+            "16": {
+              "both": 0,
+              "cases": 2,
+              "harmed": 2,
+              "intact": 0,
+              "joint": 0,
+              "net": 0,
+              "slower": 20
+            },
+            "4": {
+              "both": 2,
+              "cases": 2,
+              "harmed": 1,
+              "intact": 1,
+              "joint": 1,
+              "net": 24,
+              "slower": 2
+            },
+            "all": {
+              "both": 0,
+              "cases": 2,
+              "harmed": 2,
+              "intact": 0,
+              "joint": 0,
+              "net": -10,
+              "slower": 38
+            }
+          },
+          "slower": {
+            "1": {
+              "both": 0,
+              "cases": 264,
+              "collision": 264,
+              "harmed": 264,
+              "intact": 0,
+              "joint": 0,
+              "net": -1572,
+              "slower": 528
+            },
+            "16": {
+              "both": 4,
+              "cases": 178,
+              "harmed": 175,
+              "intact": 0,
+              "joint": 3,
+              "net": -5974,
+              "short": 86,
+              "slower": 2505
+            },
+            "4": {
+              "both": 0,
+              "cases": 250,
+              "harmed": 250,
+              "intact": 0,
+              "joint": 0,
+              "net": -4878,
+              "short": 14,
+              "slower": 1696
+            },
+            "all": {
+              "both": 17,
+              "cases": 264,
+              "harmed": 245,
+              "intact": 0,
+              "joint": 16,
+              "net": -4870,
+              "slower": 4249
+            }
+          }
+        },
+        "unilateral": {
+          "faster": {
+            "1": {
+              "both": 42,
+              "cases": 42,
+              "collision": 0,
+              "harmed": 0,
+              "intact": 42,
+              "joint": 42,
+              "net": 276,
+              "slower": 0
+            },
+            "16": {
+              "both": 26,
+              "cases": 36,
+              "harmed": 8,
+              "intact": 24,
+              "joint": 26,
+              "net": 409,
+              "short": 6,
+              "slower": 108
+            },
+            "4": {
+              "both": 35,
+              "cases": 41,
+              "harmed": 3,
+              "intact": 33,
+              "joint": 34,
+              "net": 366,
+              "short": 1,
+              "slower": 19
+            },
+            "all": {
+              "both": 28,
+              "cases": 42,
+              "harmed": 10,
+              "intact": 20,
+              "joint": 28,
+              "net": 415,
+              "slower": 338
+            }
+          },
+          "slower": {
+            "1": {
+              "both": 0,
+              "cases": 298,
+              "collision": 298,
+              "harmed": 298,
+              "intact": 0,
+              "joint": 0,
+              "net": -1796,
+              "slower": 596
+            },
+            "16": {
+              "both": 7,
+              "cases": 206,
+              "harmed": 197,
+              "intact": 0,
+              "joint": 6,
+              "net": -6062,
+              "short": 92,
+              "slower": 2668
+            },
+            "4": {
+              "both": 2,
+              "cases": 283,
+              "harmed": 279,
+              "intact": 0,
+              "joint": 1,
+              "net": -5171,
+              "short": 15,
+              "slower": 1824
+            },
+            "all": {
+              "both": 25,
+              "cases": 298,
+              "harmed": 266,
+              "intact": 0,
+              "joint": 24,
+              "net": -4909,
+              "slower": 4547
+            }
+          }
+        }
+      }
+    },
+    "gate": {
+      "days": {
+        "0": {
+          "clean": 1,
+          "days": 8,
+          "harmed": 7,
+          "held": 705,
+          "joint": 1,
+          "loss_days": 7,
+          "saved": -502,
+          "slower": 676
+        },
+        "16": {
+          "clean": 1,
+          "days": 8,
+          "harmed": 7,
+          "held": 743,
+          "joint": 1,
+          "loss_days": 7,
+          "saved": 34,
+          "slower": 632
+        },
+        "4": {
+          "clean": 1,
+          "days": 8,
+          "harmed": 7,
+          "held": 705,
+          "joint": 1,
+          "loss_days": 7,
+          "saved": -502,
+          "slower": 676
+        },
+        "48": {
+          "clean": 2,
+          "days": 8,
+          "harmed": 5,
+          "held": 573,
+          "joint": 3,
+          "loss_days": 6,
+          "saved": 1282,
+          "slower": 308
+        },
+        "actual": {
+          "clean": 3,
+          "days": 8,
+          "harmed": 1,
+          "held": 437,
+          "joint": 7,
+          "loss_days": 5,
+          "saved": 2356,
+          "slower": 38
+        },
+        "now": {
+          "clean": 0,
+          "days": 8,
+          "harmed": 0,
+          "held": 0,
+          "joint": 0,
+          "loss_days": 0,
+          "saved": 0,
+          "slower": 0
+        }
+      },
+      "digest": "51f5ff846db4508a89c66d1b30b8df3b3b5fdd2de53de5f13b30efd6ba9c2ef7",
+      "examples": {
+        "failed": {
+          "actions": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "both_changed": true,
+          "job": 23,
+          "seed": 562,
+          "side": 0,
+          "spans": {
+            "1": [
+              [
+                [
+                  4,
+                  4,
+                  0
+                ],
+                [
+                  5,
+                  5,
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  2,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0
+                ]
+              ]
+            ],
+            "16": [
+              [
+                [
+                  81,
+                  6,
+                  13
+                ],
+                [
+                  71,
+                  6,
+                  9
+                ]
+              ],
+              [
+                [
+                  32,
+                  2,
+                  0
+                ],
+                [
+                  16,
+                  1,
+                  0
+                ]
+              ]
+            ],
+            "4": [
+              [
+                [
+                  21,
+                  6,
+                  3
+                ],
+                [
+                  19,
+                  5,
+                  3
+                ]
+              ],
+              [
+                [
+                  8,
+                  2,
+                  0
+                ],
+                [
+                  4,
+                  1,
+                  0
+                ]
+              ]
+            ],
+            "74": [
+              [
+                [
+                  190,
+                  6,
+                  19
+                ],
+                [
+                  184,
+                  6,
+                  15
+                ]
+              ],
+              [
+                [
+                  141,
+                  6,
+                  6
+                ],
+                [
+                  129,
+                  6,
+                  6
+                ]
+              ]
+            ]
+          }
+        },
+        "first": {
+          "actions": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "both_changed": true,
+          "job": 23,
+          "seed": 562,
+          "side": 0,
+          "spans": {
+            "1": [
+              [
+                [
+                  4,
+                  4,
+                  0
+                ],
+                [
+                  5,
+                  5,
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  2,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0
+                ]
+              ]
+            ],
+            "16": [
+              [
+                [
+                  81,
+                  6,
+                  13
+                ],
+                [
+                  71,
+                  6,
+                  9
+                ]
+              ],
+              [
+                [
+                  32,
+                  2,
+                  0
+                ],
+                [
+                  16,
+                  1,
+                  0
+                ]
+              ]
+            ],
+            "4": [
+              [
+                [
+                  21,
+                  6,
+                  3
+                ],
+                [
+                  19,
+                  5,
+                  3
+                ]
+              ],
+              [
+                [
+                  8,
+                  2,
+                  0
+                ],
+                [
+                  4,
+                  1,
+                  0
+                ]
+              ]
+            ],
+            "74": [
+              [
+                [
+                  190,
+                  6,
+                  19
+                ],
+                [
+                  184,
+                  6,
+                  15
+                ]
+              ],
+              [
+                [
+                  141,
+                  6,
+                  6
+                ],
+                [
+                  129,
+                  6,
+                  6
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "opportunity_days": {
+        "any": 0,
+        "eligible": 2,
+        "empty": 6
+      },
+      "passed": false,
+      "windows": {
+        "alone": {
+          "faster": {
+            "1": {
+              "both": 21,
+              "cases": 21,
+              "collision": 0,
+              "harmed": 0,
+              "intact": 21,
+              "joint": 21,
+              "net": 158,
+              "slower": 0
+            },
+            "16": {
+              "both": 17,
+              "cases": 18,
+              "harmed": 1,
+              "intact": 17,
+              "joint": 17,
+              "net": 230,
+              "short": 3,
+              "slower": 5
+            },
+            "4": {
+              "both": 19,
+              "cases": 20,
+              "harmed": 1,
+              "intact": 19,
+              "joint": 19,
+              "net": 190,
+              "short": 1,
+              "slower": 3
+            },
+            "all": {
+              "both": 20,
+              "cases": 21,
+              "harmed": 1,
+              "intact": 20,
+              "joint": 20,
+              "net": 254,
+              "slower": 5
+            }
+          },
+          "slower": {
+            "1": {
+              "both": 0,
+              "cases": 1,
+              "collision": 1,
+              "harmed": 1,
+              "intact": 0,
+              "joint": 0,
+              "net": -8,
+              "slower": 2
+            },
+            "16": {
+              "both": 0,
+              "cases": 1,
+              "harmed": 1,
+              "intact": 0,
+              "joint": 0,
+              "net": -8,
+              "slower": 2
+            },
+            "4": {
+              "both": 0,
+              "cases": 1,
+              "harmed": 1,
+              "intact": 0,
+              "joint": 0,
+              "net": -8,
+              "slower": 2
+            },
+            "all": {
+              "both": 0,
+              "cases": 1,
+              "harmed": 1,
+              "intact": 0,
+              "joint": 0,
+              "net": -8,
+              "slower": 2
+            }
+          }
+        },
+        "double": {
+          "faster": {
+            "1": {
+              "both": 9,
+              "cases": 9,
+              "collision": 9,
+              "harmed": 0,
+              "intact": 9,
+              "joint": 9,
+              "net": 18,
+              "slower": 0
+            },
+            "16": {
+              "both": 0,
+              "cases": 9,
+              "harmed": 8,
+              "intact": 0,
+              "joint": 0,
+              "net": -38,
+              "slower": 98
+            },
+            "4": {
+              "both": 0,
+              "cases": 9,
+              "harmed": 3,
+              "intact": 0,
+              "joint": 0,
+              "net": -2,
+              "slower": 32
+            },
+            "all": {
+              "both": 0,
+              "cases": 9,
+              "harmed": 9,
+              "intact": 0,
+              "joint": 0,
+              "net": -54,
+              "slower": 106
+            }
+          },
+          "slower": {
+            "1": {
+              "both": 0,
+              "cases": 7,
+              "collision": 7,
+              "harmed": 7,
+              "intact": 0,
+              "joint": 0,
+              "net": -14,
+              "slower": 14
+            },
+            "16": {
+              "both": 0,
+              "cases": 7,
+              "harmed": 7,
+              "intact": 0,
+              "joint": 0,
+              "net": -40,
+              "slower": 92
+            },
+            "4": {
+              "both": 0,
+              "cases": 7,
+              "harmed": 3,
+              "intact": 0,
+              "joint": 0,
+              "net": 0,
+              "slower": 28
+            },
+            "all": {
+              "both": 0,
+              "cases": 7,
+              "harmed": 7,
+              "intact": 0,
+              "joint": 0,
+              "net": -56,
+              "slower": 98
+            }
+          }
+        },
+        "together": {
+          "slower": {
+            "1": {
+              "both": 0,
+              "cases": 32,
+              "collision": 32,
+              "harmed": 32,
+              "intact": 0,
+              "joint": 0,
+              "net": -220,
+              "slower": 64
+            },
+            "16": {
+              "both": 0,
+              "cases": 32,
+              "harmed": 32,
+              "intact": 0,
+              "joint": 0,
+              "net": -1772,
+              "slower": 562
+            },
+            "4": {
+              "both": 0,
+              "cases": 32,
+              "harmed": 32,
+              "intact": 0,
+              "joint": 0,
+              "net": -772,
+              "slower": 228
+            },
+            "all": {
+              "both": 0,
+              "cases": 32,
+              "harmed": 32,
+              "intact": 0,
+              "joint": 0,
+              "net": -1804,
+              "slower": 576
+            }
+          }
+        },
+        "unilateral": {
+          "faster": {
+            "1": {
+              "both": 21,
+              "cases": 21,
+              "collision": 0,
+              "harmed": 0,
+              "intact": 21,
+              "joint": 21,
+              "net": 158,
+              "slower": 0
+            },
+            "16": {
+              "both": 17,
+              "cases": 18,
+              "harmed": 1,
+              "intact": 17,
+              "joint": 17,
+              "net": 230,
+              "short": 3,
+              "slower": 5
+            },
+            "4": {
+              "both": 19,
+              "cases": 20,
+              "harmed": 1,
+              "intact": 19,
+              "joint": 19,
+              "net": 190,
+              "short": 1,
+              "slower": 3
+            },
+            "all": {
+              "both": 20,
+              "cases": 21,
+              "harmed": 1,
+              "intact": 20,
+              "joint": 20,
+              "net": 254,
+              "slower": 5
+            }
+          },
+          "slower": {
+            "1": {
+              "both": 0,
+              "cases": 33,
+              "collision": 33,
+              "harmed": 33,
+              "intact": 0,
+              "joint": 0,
+              "net": -228,
+              "slower": 66
+            },
+            "16": {
+              "both": 0,
+              "cases": 33,
+              "harmed": 33,
+              "intact": 0,
+              "joint": 0,
+              "net": -1780,
+              "slower": 564
+            },
+            "4": {
+              "both": 0,
+              "cases": 33,
+              "harmed": 33,
+              "intact": 0,
+              "joint": 0,
+              "net": -780,
+              "slower": 230
+            },
+            "all": {
+              "both": 0,
+              "cases": 33,
+              "harmed": 33,
+              "intact": 0,
+              "joint": 0,
+              "net": -1812,
+              "slower": 578
+            }
+          }
+        }
+      }
+    }
+  },
+  "first": 561,
+  "last": 568,
+  "passed": false
+}
