@@ -1,0 +1,253 @@
+{
+  "cohorts": {
+    "error": {
+      "indistinguishable": 6262,
+      "methods": {
+        "added": {
+          "after": 331,
+          "early": 306,
+          "false_stops": 1354,
+          "full_early": 0,
+          "held_pending": 0,
+          "lead": {
+            "0": 281,
+            "1": 25
+          },
+          "never": 6563,
+          "onsite": 0,
+          "quota_numerator": 1744,
+          "residual": 87810,
+          "retained": 342446,
+          "saved": 390,
+          "scope_numerator": 9002,
+          "withdrawn": 1422,
+          "withheld": 1744
+        },
+        "packet": {
+          "after": 415,
+          "early": 428,
+          "false_stops": 2026,
+          "full_early": 0,
+          "held_pending": 0,
+          "lead": {
+            "0": 370,
+            "1": 58
+          },
+          "never": 6357,
+          "onsite": 0,
+          "quota_numerator": 2601,
+          "residual": 87625,
+          "retained": 341774,
+          "saved": 575,
+          "scope_numerator": 18224,
+          "withdrawn": 2976,
+          "withheld": 2601
+        },
+        "reopen": {
+          "after": 331,
+          "early": 306,
+          "false_stops": 1354,
+          "full_early": 0,
+          "held_pending": 0,
+          "lead": {
+            "0": 281,
+            "1": 25
+          },
+          "never": 6563,
+          "onsite": 0,
+          "quota_numerator": 1744,
+          "residual": 87810,
+          "retained": 342446,
+          "saved": 390,
+          "scope_numerator": 8958,
+          "withdrawn": 1422,
+          "withheld": 1744
+        },
+        "whole": {
+          "after": 415,
+          "early": 428,
+          "false_stops": 2026,
+          "full_early": 0,
+          "held_pending": 0,
+          "lead": {
+            "0": 370,
+            "1": 58
+          },
+          "never": 6357,
+          "onsite": 0,
+          "quota_numerator": 2601,
+          "residual": 87625,
+          "retained": 341774,
+          "saved": 575,
+          "scope_numerator": 18224,
+          "withdrawn": 2976,
+          "withheld": 2601
+        }
+      },
+      "pending": 0,
+      "right": 343800,
+      "runs": 7200,
+      "unanswered": 0,
+      "wrong": 88200
+    },
+    "normal": {
+      "indistinguishable": 0,
+      "methods": {
+        "added": {
+          "after": 0,
+          "early": 0,
+          "false_stops": 154,
+          "full_early": 0,
+          "held_pending": 0,
+          "lead": {},
+          "never": 0,
+          "onsite": 0,
+          "quota_numerator": 0,
+          "residual": 0,
+          "retained": 43046,
+          "saved": 0,
+          "scope_numerator": 0,
+          "withdrawn": 0,
+          "withheld": 154
+        },
+        "packet": {
+          "after": 0,
+          "early": 0,
+          "false_stops": 250,
+          "full_early": 0,
+          "held_pending": 0,
+          "lead": {},
+          "never": 0,
+          "onsite": 0,
+          "quota_numerator": 0,
+          "residual": 0,
+          "retained": 42950,
+          "saved": 0,
+          "scope_numerator": 0,
+          "withdrawn": 0,
+          "withheld": 250
+        },
+        "reopen": {
+          "after": 0,
+          "early": 0,
+          "false_stops": 154,
+          "full_early": 0,
+          "held_pending": 0,
+          "lead": {},
+          "never": 0,
+          "onsite": 0,
+          "quota_numerator": 0,
+          "residual": 0,
+          "retained": 43046,
+          "saved": 0,
+          "scope_numerator": 0,
+          "withdrawn": 0,
+          "withheld": 154
+        },
+        "whole": {
+          "after": 0,
+          "early": 0,
+          "false_stops": 250,
+          "full_early": 0,
+          "held_pending": 0,
+          "lead": {},
+          "never": 0,
+          "onsite": 0,
+          "quota_numerator": 0,
+          "residual": 0,
+          "retained": 42950,
+          "saved": 0,
+          "scope_numerator": 0,
+          "withdrawn": 0,
+          "withheld": 250
+        }
+      },
+      "pending": 0,
+      "right": 43200,
+      "runs": 720,
+      "unanswered": 0,
+      "wrong": 0
+    },
+    "quiet": {
+      "indistinguishable": 0,
+      "methods": {
+        "added": {
+          "after": 0,
+          "early": 0,
+          "false_stops": 1843,
+          "full_early": 0,
+          "held_pending": 0,
+          "lead": {},
+          "never": 0,
+          "onsite": 0,
+          "quota_numerator": 0,
+          "residual": 0,
+          "retained": 516557,
+          "saved": 0,
+          "scope_numerator": 0,
+          "withdrawn": 0,
+          "withheld": 1843
+        },
+        "packet": {
+          "after": 0,
+          "early": 0,
+          "false_stops": 2997,
+          "full_early": 0,
+          "held_pending": 0,
+          "lead": {},
+          "never": 0,
+          "onsite": 0,
+          "quota_numerator": 0,
+          "residual": 0,
+          "retained": 515403,
+          "saved": 0,
+          "scope_numerator": 0,
+          "withdrawn": 0,
+          "withheld": 2997
+        },
+        "reopen": {
+          "after": 0,
+          "early": 0,
+          "false_stops": 1843,
+          "full_early": 0,
+          "held_pending": 0,
+          "lead": {},
+          "never": 0,
+          "onsite": 0,
+          "quota_numerator": 0,
+          "residual": 0,
+          "retained": 516557,
+          "saved": 0,
+          "scope_numerator": 0,
+          "withdrawn": 0,
+          "withheld": 1843
+        },
+        "whole": {
+          "after": 0,
+          "early": 0,
+          "false_stops": 2997,
+          "full_early": 0,
+          "held_pending": 0,
+          "lead": {},
+          "never": 0,
+          "onsite": 0,
+          "quota_numerator": 0,
+          "residual": 0,
+          "retained": 515403,
+          "saved": 0,
+          "scope_numerator": 0,
+          "withdrawn": 0,
+          "withheld": 2997
+        }
+      },
+      "pending": 0,
+      "right": 518400,
+      "runs": 8640,
+      "unanswered": 0,
+      "wrong": 0
+    }
+  },
+  "control_denominator": 60,
+  "queries": 30,
+  "worlds": 6
+}
