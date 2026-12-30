@@ -93,6 +93,44 @@ def replay_areas():
             )
 
 
+def smoke_test():
+    # Smoke-test the public CLI and exact reordering without requiring any area Git objects.
+    import copy
+
+    demo = json.loads(run(["examples.py", "--case", "free"]))
+    sample = {"required": ["reset"]}
+    for arm in ("base", "trial"):
+        source = {k: demo[k] for k in ("jobs", "ready", "capacity")}
+        source["conditions"] = {"reset": {job: [3, 0] for job in source["jobs"]}}
+        source["events"] = [e for e in demo["events"] if e["arm"] == arm]
+        sample[arm] = source
+    with TemporaryDirectory() as scratch:
+        path = Path(scratch) / "cases.json"
+
+        def audit(entry, *extra):
+            path.write_text(json.dumps(entry))
+            return json.loads(
+                run(
+                    ["-m", "corework", "pair-balance", str(path), "--before", "60", *extra],
+                    ROOT,
+                )
+            )
+
+        assert audit(sample)["view"]["verdict"]["clean_joint"]
+        item = copy.deepcopy(sample)
+        for k in ("base", "trial"):
+            item[k]["jobs"]["a1"][-1] = 9
+        assert audit(dict(sample, base=item["base"]))["pairing"] == "different"
+        batch = {
+            "required": sample["required"],
+            "base": [sample["base"], item["base"]],
+            "trial": [item["trial"], sample["trial"]],
+        }
+        assert audit(batch, "--batch")["summary"]["unique"] == 2
+        sample["base"]["conditions"] = {}
+        assert audit(sample)["pairing"] == "unknown"
+
+
 def verify():
     args = argparse.ArgumentParser(description=__doc__)
     args.add_argument(
@@ -110,7 +148,7 @@ def verify():
         raise SystemExit("Use a main checkout with assertions enabled")
     if opt.full or opt.areas:
         run(["check.py"])
-    assert run(["-m", "corework", "--version"], ROOT).strip() == b"core 0.5.0"
+    assert run(["-m", "corework", "--version"], ROOT).strip() == b"core 0.5.1"
     demo = json.loads(run(["-m", "corework", "balance-demo", "--json"], ROOT))
     assert [k["state"] for k in demo["cuts"]] == ["incomplete", "complete"]
     assert demo["early"]["verdict"] is None
@@ -128,6 +166,7 @@ def verify():
         old, new = [view["arms"][arm]["by_side"] for arm in ("base", "trial")]
         assert sum(new[s]["late"] - old[s]["late"] for s in "ab") == extra
         assert not view["verdict"]["joint"] and view["verdict"]["net"] > 0
+    smoke_test()
     checks = (
         ("primary", "primary", "independent"),
         ("streak", "streak", "paired"),
@@ -145,6 +184,7 @@ def verify():
         run(["-m", "unittest", "discover", "-s", "tests", "-t", ".", "-q"], ROOT)
         run(["-m", "unittest", "test_agent_core", "-q"], ROOT)
         run(["pilot.py", "--check"])
+        run(["match.py", "--grid"])
         run(["verify.py"], HERE / "plain")
         for program, base, other in checks:
             run([program + ".py", "hold", "--check"])
