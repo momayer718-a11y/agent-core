@@ -1,0 +1,54 @@
+{
+  "reverse_receipts": {
+    "jobs": 100000,
+    "visible_receipts": 99998,
+    "visible_submissions": 100000
+  },
+  "small": {
+    "cases": 85955,
+    "levels": [
+      {
+        "actual_wait_exceeds_intent": 0,
+        "ambiguous_groups": 0,
+        "cases": 7,
+        "intent_only": 0,
+        "largest_group": 1,
+        "receipt_reordered": 0,
+        "same_tick_receipt": 0,
+        "same_tick_submission": 0,
+        "unreceived_completion": 0,
+        "visible_groups_at_tick": 7
+      },
+      {
+        "actual_wait_exceeds_intent": 504,
+        "ambiguous_groups": 126,
+        "cases": 1302,
+        "intent_only": 224,
+        "largest_group": 20,
+        "receipt_reordered": 0,
+        "same_tick_receipt": 252,
+        "same_tick_submission": 196,
+        "unreceived_completion": 210,
+        "visible_groups_at_tick": 632
+      },
+      {
+        "actual_wait_exceeds_intent": 55145,
+        "ambiguous_groups": 6757,
+        "cases": 84646,
+        "intent_only": 15642,
+        "largest_group": 252,
+        "receipt_reordered": 13285,
+        "same_tick_receipt": 32761,
+        "same_tick_submission": 20976,
+        "unreceived_completion": 25564,
+        "visible_groups_at_tick": 35937
+      }
+    ],
+    "rows": 252
+  },
+  "validation": {
+    "accepted": 196,
+    "hidden_malformed": 1230,
+    "rejected": 15429
+  }
+}
