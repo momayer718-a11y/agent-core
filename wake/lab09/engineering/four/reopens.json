@@ -1,0 +1,435 @@
+{
+  "first": {
+    "by_tick": {
+      "before": 1,
+      "events": [
+        {
+          "id": "z",
+          "op": "take",
+          "seen": 1,
+          "tick": 0
+        }
+      ],
+      "expected": {
+        "releases": {},
+        "take_through": -1,
+        "takes": {},
+        "through": {}
+      },
+      "mistaken": {
+        "releases": {},
+        "take_through": -1,
+        "takes": {
+          "z": 0
+        },
+        "through": {}
+      }
+    },
+    "inclusive": {
+      "before": 0,
+      "events": [
+        {
+          "id": "z",
+          "op": "take",
+          "seen": 0,
+          "tick": 0
+        }
+      ],
+      "expected": {
+        "releases": {},
+        "take_through": -1,
+        "takes": {},
+        "through": {}
+      },
+      "mistaken": {
+        "releases": {},
+        "take_through": -1,
+        "takes": {
+          "z": 0
+        },
+        "through": {}
+      }
+    },
+    "prefix_only": {
+      "before": 0,
+      "events": [
+        {
+          "id": "z",
+          "op": "take",
+          "seen": 1,
+          "tick": 0
+        },
+        {
+          "id": "y",
+          "op": "take",
+          "seen": 0,
+          "tick": 0
+        }
+      ],
+      "expected": "invalid",
+      "mistaken": {
+        "releases": {},
+        "take_through": -1,
+        "takes": {},
+        "through": {}
+      }
+    }
+  },
+  "reopens": {
+    "events": [
+      {
+        "id": "t2",
+        "op": "take",
+        "seen": 4,
+        "tick": 4
+      },
+      {
+        "id": "r1",
+        "op": "release",
+        "seen": 5,
+        "source": "A",
+        "tick": 3
+      },
+      {
+        "id": "t1",
+        "op": "take",
+        "seen": 6,
+        "tick": 1
+      },
+      {
+        "id": "c1",
+        "op": "close",
+        "seen": 6,
+        "tick": 1
+      },
+      {
+        "id": "r2",
+        "op": "release",
+        "seen": 7,
+        "source": "A",
+        "tick": 6
+      },
+      {
+        "id": "s1",
+        "op": "seal",
+        "seen": 7,
+        "source": "A",
+        "tick": 6
+      },
+      {
+        "id": "r3",
+        "op": "release",
+        "seen": 9,
+        "source": "B",
+        "tick": 2
+      },
+      {
+        "id": "s2",
+        "op": "seal",
+        "seen": 9,
+        "source": "B",
+        "tick": 2
+      },
+      {
+        "id": "c2",
+        "op": "close",
+        "seen": 9,
+        "tick": 7
+      }
+    ],
+    "reads": [
+      {
+        "before": 4,
+        "name": "cut4",
+        "order": [
+          "t2",
+          "r1",
+          "t1",
+          "c1",
+          "r2",
+          "s1",
+          "r3",
+          "s2",
+          "c2"
+        ],
+        "view": {
+          "releases": {},
+          "take_through": -1,
+          "takes": {},
+          "through": {}
+        }
+      },
+      {
+        "before": 5,
+        "name": "cut5",
+        "order": [
+          "t2",
+          "r1",
+          "t1",
+          "c1",
+          "r2",
+          "s1",
+          "r3",
+          "s2",
+          "c2"
+        ],
+        "view": {
+          "releases": {},
+          "take_through": -1,
+          "takes": {
+            "t2": 4
+          },
+          "through": {}
+        }
+      },
+      {
+        "before": 6,
+        "name": "cut6",
+        "order": [
+          "t2",
+          "r1",
+          "t1",
+          "c1",
+          "r2",
+          "s1",
+          "r3",
+          "s2",
+          "c2"
+        ],
+        "view": {
+          "releases": {
+            "r1": [
+              "A",
+              3
+            ]
+          },
+          "take_through": -1,
+          "takes": {
+            "t2": 4
+          },
+          "through": {}
+        }
+      },
+      {
+        "before": 7,
+        "name": "cut7",
+        "order": [
+          "t2",
+          "r1",
+          "t1",
+          "c1",
+          "r2",
+          "s1",
+          "r3",
+          "s2",
+          "c2"
+        ],
+        "view": {
+          "releases": {
+            "r1": [
+              "A",
+              3
+            ]
+          },
+          "take_through": 1,
+          "takes": {
+            "t1": 1,
+            "t2": 4
+          },
+          "through": {}
+        }
+      },
+      {
+        "before": 8,
+        "name": "cut8",
+        "order": [
+          "t2",
+          "r1",
+          "t1",
+          "c1",
+          "r2",
+          "s1",
+          "r3",
+          "s2",
+          "c2"
+        ],
+        "view": {
+          "releases": {
+            "r1": [
+              "A",
+              3
+            ],
+            "r2": [
+              "A",
+              6
+            ]
+          },
+          "take_through": 1,
+          "takes": {
+            "t1": 1,
+            "t2": 4
+          },
+          "through": {
+            "A": 6
+          }
+        }
+      },
+      {
+        "before": 9,
+        "name": "cut9",
+        "order": [
+          "t2",
+          "r1",
+          "t1",
+          "c1",
+          "r2",
+          "s1",
+          "r3",
+          "s2",
+          "c2"
+        ],
+        "view": {
+          "releases": {
+            "r1": [
+              "A",
+              3
+            ],
+            "r2": [
+              "A",
+              6
+            ]
+          },
+          "take_through": 1,
+          "takes": {
+            "t1": 1,
+            "t2": 4
+          },
+          "through": {
+            "A": 6
+          }
+        }
+      },
+      {
+        "before": 10,
+        "name": "cut10",
+        "order": [
+          "t2",
+          "r1",
+          "t1",
+          "c1",
+          "r2",
+          "s1",
+          "r3",
+          "s2",
+          "c2"
+        ],
+        "view": {
+          "releases": {
+            "r1": [
+              "A",
+              3
+            ],
+            "r2": [
+              "A",
+              6
+            ],
+            "r3": [
+              "B",
+              2
+            ]
+          },
+          "take_through": 7,
+          "takes": {
+            "t1": 1,
+            "t2": 4
+          },
+          "through": {
+            "A": 6,
+            "B": 2
+          }
+        }
+      },
+      {
+        "before": 5,
+        "name": "take_order",
+        "order": [
+          "t2",
+          "r1",
+          "c1",
+          "t1",
+          "r2",
+          "s1",
+          "r3",
+          "s2",
+          "c2"
+        ],
+        "view": "invalid"
+      },
+      {
+        "before": 10,
+        "name": "release_order",
+        "order": [
+          "t2",
+          "r1",
+          "t1",
+          "c1",
+          "s1",
+          "r2",
+          "r3",
+          "s2",
+          "c2"
+        ],
+        "view": "invalid"
+      },
+      {
+        "before": 10,
+        "name": "reread",
+        "order": [
+          "t2",
+          "r1",
+          "t1",
+          "c1",
+          "r2",
+          "s1",
+          "r3",
+          "s2",
+          "c2"
+        ],
+        "view": {
+          "releases": {
+            "r1": [
+              "A",
+              3
+            ],
+            "r2": [
+              "A",
+              6
+            ],
+            "r3": [
+              "B",
+              2
+            ]
+          },
+          "take_through": 7,
+          "takes": {
+            "t1": 1,
+            "t2": 4
+          },
+          "through": {
+            "A": 6,
+            "B": 2
+          }
+        }
+      }
+    ]
+  },
+  "totals": {
+    "barrier": 64566,
+    "by_tick": 18108,
+    "inclusive": 32586,
+    "inversion": 202392,
+    "prefix_only": 167322,
+    "trials": 333453,
+    "valid": 66495
+  }
+}
