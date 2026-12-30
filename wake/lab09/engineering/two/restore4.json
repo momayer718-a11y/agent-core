@@ -1,0 +1,114 @@
+{
+  "first": {
+    "missing": 1,
+    "visible": 86,
+    "request": [
+      3,
+      0
+    ],
+    "failed": 2,
+    "offline": [
+      87
+    ],
+    "online": [
+      86
+    ],
+    "local": 1,
+    "unrestricted": 1
+  },
+  "improvement": {
+    "missing": 67,
+    "visible": 312,
+    "request": [
+      0,
+      2
+    ],
+    "failed": 2,
+    "offline": [
+      379
+    ],
+    "online": [
+      313,
+      314
+    ],
+    "local": 3,
+    "unrestricted": 64
+  },
+  "outside_one": {
+    "missing": 67,
+    "visible": 312,
+    "request": [
+      0,
+      2
+    ],
+    "failed": 2,
+    "offline": [
+      379
+    ],
+    "online": [
+      313,
+      314
+    ],
+    "local": 3,
+    "unrestricted": 64
+  },
+  "hardest": {
+    "missing": 255,
+    "visible": 0,
+    "request": [
+      3,
+      0
+    ],
+    "failed": 2,
+    "offline": [
+      87,
+      94,
+      122,
+      143,
+      157,
+      185,
+      206,
+      213
+    ],
+    "online": [
+      84,
+      86,
+      92,
+      95,
+      98,
+      102,
+      103,
+      106,
+      110,
+      111,
+      114,
+      116,
+      124,
+      140,
+      141,
+      156,
+      159,
+      161,
+      165,
+      167,
+      169,
+      172,
+      177,
+      181,
+      183,
+      188,
+      204,
+      205,
+      212,
+      214,
+      229,
+      230,
+      236,
+      244,
+      253,
+      254
+    ],
+    "local": 63,
+    "unrestricted": 63
+  }
+}
