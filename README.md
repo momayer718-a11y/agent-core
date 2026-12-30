@@ -6,6 +6,12 @@ Agent Core 从一份单机执行账本出发，研究怎样用一套协议或命
 
 [运行账本](LEDGER.md) · [研究全景与复算](RESEARCH.md) · [已实现、未实现与路线图](ROADMAP.md) · [逐次研究笔记](fieldnotes/README.md)
 
+## 改掉习惯之前，自己知道什么？
+
+**[本机 0.6 · 决定时的经历](CONTRAST.md)**　运行 `python3 -B -m corework contrast-demo`，再加 `--unheard` 试一次。同一件工作已经完成，本方可能已经知道，也可能暂时收不到结果。工具分开列出最早可见差别、最早行动分歧和审计凭据到齐的时刻，指出哪件工作付出了代价。可以保存旧结果交给下一班复核。
+
+[第六阶段目标](engineering/six/PLAN.md) · [一次误停](engineering/six/FIRST.md) · [同样的过去与相反的选择](engineering/six/SECOND.md)
+
 ## 让一步，两边会都少等吗？
 
 **[本机 0.5.1 · 两种做法的得失](BALANCE.md)**　运行 `python3 -B -m corework balance-demo`，看一份晚到的凭据如何补齐比较。两边各省四拍，仍有两件各慢一拍。可以查看损失落在哪件工作、等待是否移到队列之外、同样的局部经历能否解释不同的行动。两份记录分开提供时，可用 `core pair-balance` 先检查同拍先后等条件。已知不一致与缺证都暂停比较。结果仅供复核。
