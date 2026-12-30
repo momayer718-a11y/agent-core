@@ -1,0 +1,59 @@
+{
+  "all": {
+    "ignore_empty_rows": 149964,
+    "lists": 204205,
+    "lost_common_if_empty": 85662,
+    "minimum_as_common_length": 44456,
+    "missed_join": 40454,
+    "positive_minimum_no_common": 39728,
+    "sum_as_total": 167009
+  },
+  "levels": [
+    {
+      "ignore_empty_rows": 0,
+      "lists": 1,
+      "lost_common_if_empty": 0,
+      "minimum_as_common_length": 0,
+      "missed_join": 0,
+      "positive_minimum_no_common": 0,
+      "sum_as_total": 0
+    },
+    {
+      "ignore_empty_rows": 6,
+      "lists": 21,
+      "lost_common_if_empty": 0,
+      "minimum_as_common_length": 0,
+      "missed_join": 0,
+      "positive_minimum_no_common": 0,
+      "sum_as_total": 0
+    },
+    {
+      "ignore_empty_rows": 216,
+      "lists": 441,
+      "lost_common_if_empty": 180,
+      "minimum_as_common_length": 100,
+      "missed_join": 40,
+      "positive_minimum_no_common": 70,
+      "sum_as_total": 155
+    },
+    {
+      "ignore_empty_rows": 5886,
+      "lists": 9261,
+      "lost_common_if_empty": 4410,
+      "minimum_as_common_length": 2352,
+      "missed_join": 1506,
+      "positive_minimum_no_common": 1932,
+      "sum_as_total": 5997
+    },
+    {
+      "ignore_empty_rows": 143856,
+      "lists": 194481,
+      "lost_common_if_empty": 81072,
+      "minimum_as_common_length": 42004,
+      "missed_join": 38908,
+      "positive_minimum_no_common": 37726,
+      "sum_as_total": 160857
+    }
+  ],
+  "reverse": 100000
+}
