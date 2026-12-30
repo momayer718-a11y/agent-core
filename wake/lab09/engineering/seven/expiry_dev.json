@@ -1,0 +1,4554 @@
+{
+  "full": {
+    "once": {
+      "actions": {
+        "base": {
+          "all_probes": 0,
+          "ending": 192,
+          "items": 29280,
+          "last_error": 96,
+          "miss": 2352,
+          "needs": 14352,
+          "no_need": 0,
+          "opening": 288,
+          "perfect": 0,
+          "probe_miss": 1344,
+          "probe_wrong": 96,
+          "repeat": 480,
+          "short_miss": 96,
+          "sweep": 480,
+          "worlds": 96,
+          "wrong": 96
+        },
+        "inner": {
+          "all_probes": 0,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1572,
+          "needs": 14352,
+          "no_need": 0,
+          "opening": 192,
+          "perfect": 0,
+          "probe_miss": 564,
+          "probe_wrong": 96,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 468,
+          "worlds": 96,
+          "wrong": 96
+        },
+        "keep": {
+          "all_probes": 0,
+          "ending": 192,
+          "items": 29280,
+          "last_error": 96,
+          "miss": 14352,
+          "needs": 14352,
+          "no_need": 0,
+          "opening": 192,
+          "perfect": 0,
+          "probe_miss": 1344,
+          "probe_wrong": 0,
+          "repeat": 480,
+          "short_miss": 96,
+          "sweep": 480,
+          "worlds": 96,
+          "wrong": 0
+        },
+        "locked": {
+          "all_probes": 0,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1008,
+          "needs": 14352,
+          "no_need": 0,
+          "opening": 96,
+          "perfect": 0,
+          "probe_miss": 0,
+          "probe_wrong": 96,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 0,
+          "worlds": 96,
+          "wrong": 96
+        },
+        "outer": {
+          "all_probes": 0,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1572,
+          "needs": 14352,
+          "no_need": 0,
+          "opening": 192,
+          "perfect": 0,
+          "probe_miss": 564,
+          "probe_wrong": 96,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 468,
+          "worlds": 96,
+          "wrong": 96
+        },
+        "point": {
+          "all_probes": 0,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1572,
+          "needs": 14352,
+          "no_need": 0,
+          "opening": 192,
+          "perfect": 0,
+          "probe_miss": 564,
+          "probe_wrong": 96,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 468,
+          "worlds": 96,
+          "wrong": 96
+        },
+        "upper": {
+          "all_probes": 96,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 0,
+          "needs": 14352,
+          "no_need": 0,
+          "opening": 0,
+          "perfect": 96,
+          "probe_miss": 0,
+          "probe_wrong": 0,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 0,
+          "worlds": 96,
+          "wrong": 0
+        }
+      },
+      "end": {
+        "base": {
+          "earliest": 1870,
+          "latest": 2145,
+          "total": 191312
+        },
+        "inner": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        },
+        "keep": {
+          "earliest": 1870,
+          "latest": 2145,
+          "total": 191332
+        },
+        "locked": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        },
+        "outer": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        },
+        "point": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        },
+        "upper": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        }
+      },
+      "fees": {
+        "base": {
+          "A": {
+            "delta": -33328,
+            "equal": 14158,
+            "faster": 15010,
+            "items": 29280,
+            "max": 51,
+            "over6": 9724,
+            "slower": 112,
+            "total": 256424
+          },
+          "B": {
+            "delta": -33328,
+            "equal": 14158,
+            "faster": 15010,
+            "items": 29280,
+            "max": 49,
+            "over6": 6962,
+            "slower": 112,
+            "total": 197864
+          },
+          "C": {
+            "delta": 38096,
+            "equal": 14158,
+            "faster": 3106,
+            "items": 29280,
+            "max": 50,
+            "over6": 8216,
+            "slower": 12016,
+            "total": 241736
+          },
+          "local_A": {
+            "delta": -35712,
+            "equal": 17184,
+            "faster": 12000,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 96,
+            "total": 36624
+          },
+          "local_B": {
+            "delta": -23808,
+            "equal": 17184,
+            "faster": 12000,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 96,
+            "total": 34176
+          }
+        },
+        "inner": {
+          "A": {
+            "delta": -35708,
+            "equal": 13340,
+            "faster": 15828,
+            "items": 29280,
+            "max": 50,
+            "over6": 8864,
+            "slower": 112,
+            "total": 254044
+          },
+          "B": {
+            "delta": -35708,
+            "equal": 13340,
+            "faster": 15828,
+            "items": 29280,
+            "max": 48,
+            "over6": 6946,
+            "slower": 112,
+            "total": 195484
+          },
+          "C": {
+            "delta": 40396,
+            "equal": 13340,
+            "faster": 3144,
+            "items": 29280,
+            "max": 50,
+            "over6": 8012,
+            "slower": 12796,
+            "total": 244036
+          },
+          "local_A": {
+            "delta": -38052,
+            "equal": 16404,
+            "faster": 12780,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 96,
+            "total": 34284
+          },
+          "local_B": {
+            "delta": -25368,
+            "equal": 16404,
+            "faster": 12780,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 96,
+            "total": 32616
+          }
+        },
+        "keep": {
+          "A": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 52,
+            "over6": 19446,
+            "slower": 0,
+            "total": 289752
+          },
+          "B": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 50,
+            "over6": 8100,
+            "slower": 0,
+            "total": 231192
+          },
+          "C": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 50,
+            "over6": 7840,
+            "slower": 0,
+            "total": 203640
+          },
+          "local_A": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 0,
+            "total": 72336
+          },
+          "local_B": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 0,
+            "total": 57984
+          }
+        },
+        "locked": {
+          "A": {
+            "delta": -37452,
+            "equal": 12744,
+            "faster": 16424,
+            "items": 29280,
+            "max": 50,
+            "over6": 8212,
+            "slower": 112,
+            "total": 252300
+          },
+          "B": {
+            "delta": -37452,
+            "equal": 12744,
+            "faster": 16424,
+            "items": 29280,
+            "max": 48,
+            "over6": 6946,
+            "slower": 112,
+            "total": 193740
+          },
+          "C": {
+            "delta": 42036,
+            "equal": 12744,
+            "faster": 3176,
+            "items": 29280,
+            "max": 50,
+            "over6": 7828,
+            "slower": 13360,
+            "total": 245676
+          },
+          "local_A": {
+            "delta": -39744,
+            "equal": 15840,
+            "faster": 13344,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 96,
+            "total": 32592
+          },
+          "local_B": {
+            "delta": -26496,
+            "equal": 15840,
+            "faster": 13344,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 96,
+            "total": 31488
+          }
+        },
+        "outer": {
+          "A": {
+            "delta": -35708,
+            "equal": 13340,
+            "faster": 15828,
+            "items": 29280,
+            "max": 50,
+            "over6": 8864,
+            "slower": 112,
+            "total": 254044
+          },
+          "B": {
+            "delta": -35708,
+            "equal": 13340,
+            "faster": 15828,
+            "items": 29280,
+            "max": 48,
+            "over6": 6946,
+            "slower": 112,
+            "total": 195484
+          },
+          "C": {
+            "delta": 40396,
+            "equal": 13340,
+            "faster": 3144,
+            "items": 29280,
+            "max": 50,
+            "over6": 8012,
+            "slower": 12796,
+            "total": 244036
+          },
+          "local_A": {
+            "delta": -38052,
+            "equal": 16404,
+            "faster": 12780,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 96,
+            "total": 34284
+          },
+          "local_B": {
+            "delta": -25368,
+            "equal": 16404,
+            "faster": 12780,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 96,
+            "total": 32616
+          }
+        },
+        "point": {
+          "A": {
+            "delta": -35708,
+            "equal": 13340,
+            "faster": 15828,
+            "items": 29280,
+            "max": 50,
+            "over6": 8864,
+            "slower": 112,
+            "total": 254044
+          },
+          "B": {
+            "delta": -35708,
+            "equal": 13340,
+            "faster": 15828,
+            "items": 29280,
+            "max": 48,
+            "over6": 6946,
+            "slower": 112,
+            "total": 195484
+          },
+          "C": {
+            "delta": 40396,
+            "equal": 13340,
+            "faster": 3144,
+            "items": 29280,
+            "max": 50,
+            "over6": 8012,
+            "slower": 12796,
+            "total": 244036
+          },
+          "local_A": {
+            "delta": -38052,
+            "equal": 16404,
+            "faster": 12780,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 96,
+            "total": 34284
+          },
+          "local_B": {
+            "delta": -25368,
+            "equal": 16404,
+            "faster": 12780,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 96,
+            "total": 32616
+          }
+        },
+        "upper": {
+          "A": {
+            "delta": -40120,
+            "equal": 11748,
+            "faster": 17532,
+            "items": 29280,
+            "max": 50,
+            "over6": 7900,
+            "slower": 0,
+            "total": 249632
+          },
+          "B": {
+            "delta": -40120,
+            "equal": 11748,
+            "faster": 17532,
+            "items": 29280,
+            "max": 48,
+            "over6": 6930,
+            "slower": 0,
+            "total": 191072
+          },
+          "C": {
+            "delta": 45992,
+            "equal": 11748,
+            "faster": 3180,
+            "items": 29280,
+            "max": 50,
+            "over6": 7900,
+            "slower": 14352,
+            "total": 249632
+          },
+          "local_A": {
+            "delta": -43056,
+            "equal": 14928,
+            "faster": 14352,
+            "items": 29280,
+            "max": 1,
+            "over6": 0,
+            "slower": 0,
+            "total": 29280
+          },
+          "local_B": {
+            "delta": -28704,
+            "equal": 14928,
+            "faster": 14352,
+            "items": 29280,
+            "max": 1,
+            "over6": 0,
+            "slower": 0,
+            "total": 29280
+          }
+        }
+      }
+    },
+    "stay": {
+      "actions": {
+        "base": {
+          "all_probes": 96,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1008,
+          "needs": 14448,
+          "no_need": 0,
+          "opening": 0,
+          "perfect": 0,
+          "probe_miss": 0,
+          "probe_wrong": 0,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 0,
+          "worlds": 96,
+          "wrong": 0
+        },
+        "inner": {
+          "all_probes": 96,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1008,
+          "needs": 14448,
+          "no_need": 0,
+          "opening": 0,
+          "perfect": 0,
+          "probe_miss": 0,
+          "probe_wrong": 0,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 0,
+          "worlds": 96,
+          "wrong": 0
+        },
+        "keep": {
+          "all_probes": 0,
+          "ending": 192,
+          "items": 29280,
+          "last_error": 96,
+          "miss": 14448,
+          "needs": 14448,
+          "no_need": 0,
+          "opening": 288,
+          "perfect": 0,
+          "probe_miss": 1440,
+          "probe_wrong": 0,
+          "repeat": 480,
+          "short_miss": 96,
+          "sweep": 480,
+          "worlds": 96,
+          "wrong": 0
+        },
+        "locked": {
+          "all_probes": 96,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1008,
+          "needs": 14448,
+          "no_need": 0,
+          "opening": 0,
+          "perfect": 0,
+          "probe_miss": 0,
+          "probe_wrong": 0,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 0,
+          "worlds": 96,
+          "wrong": 0
+        },
+        "outer": {
+          "all_probes": 96,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1008,
+          "needs": 14448,
+          "no_need": 0,
+          "opening": 0,
+          "perfect": 0,
+          "probe_miss": 0,
+          "probe_wrong": 0,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 0,
+          "worlds": 96,
+          "wrong": 0
+        },
+        "point": {
+          "all_probes": 96,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1008,
+          "needs": 14448,
+          "no_need": 0,
+          "opening": 0,
+          "perfect": 0,
+          "probe_miss": 0,
+          "probe_wrong": 0,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 0,
+          "worlds": 96,
+          "wrong": 0
+        },
+        "upper": {
+          "all_probes": 96,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 0,
+          "needs": 14448,
+          "no_need": 0,
+          "opening": 0,
+          "perfect": 96,
+          "probe_miss": 0,
+          "probe_wrong": 0,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 0,
+          "worlds": 96,
+          "wrong": 0
+        }
+      },
+      "end": {
+        "base": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        },
+        "inner": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        },
+        "keep": {
+          "earliest": 1870,
+          "latest": 2145,
+          "total": 191332
+        },
+        "locked": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        },
+        "outer": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        },
+        "point": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        },
+        "upper": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        }
+      },
+      "fees": {
+        "base": {
+          "A": {
+            "delta": -38038,
+            "equal": 12730,
+            "faster": 16550,
+            "items": 29280,
+            "max": 50,
+            "over6": 8092,
+            "slower": 0,
+            "total": 251984
+          },
+          "B": {
+            "delta": -38038,
+            "equal": 12730,
+            "faster": 16550,
+            "items": 29280,
+            "max": 48,
+            "over6": 6946,
+            "slower": 0,
+            "total": 193424
+          },
+          "C": {
+            "delta": 42602,
+            "equal": 12730,
+            "faster": 3110,
+            "items": 29280,
+            "max": 50,
+            "over6": 7788,
+            "slower": 13440,
+            "total": 245936
+          },
+          "local_A": {
+            "delta": -40320,
+            "equal": 15840,
+            "faster": 13440,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 0,
+            "total": 32304
+          },
+          "local_B": {
+            "delta": -26880,
+            "equal": 15840,
+            "faster": 13440,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 0,
+            "total": 31296
+          }
+        },
+        "inner": {
+          "A": {
+            "delta": -38038,
+            "equal": 12730,
+            "faster": 16550,
+            "items": 29280,
+            "max": 50,
+            "over6": 8092,
+            "slower": 0,
+            "total": 251984
+          },
+          "B": {
+            "delta": -38038,
+            "equal": 12730,
+            "faster": 16550,
+            "items": 29280,
+            "max": 48,
+            "over6": 6946,
+            "slower": 0,
+            "total": 193424
+          },
+          "C": {
+            "delta": 42602,
+            "equal": 12730,
+            "faster": 3110,
+            "items": 29280,
+            "max": 50,
+            "over6": 7788,
+            "slower": 13440,
+            "total": 245936
+          },
+          "local_A": {
+            "delta": -40320,
+            "equal": 15840,
+            "faster": 13440,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 0,
+            "total": 32304
+          },
+          "local_B": {
+            "delta": -26880,
+            "equal": 15840,
+            "faster": 13440,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 0,
+            "total": 31296
+          }
+        },
+        "keep": {
+          "A": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 52,
+            "over6": 19514,
+            "slower": 0,
+            "total": 290022
+          },
+          "B": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 50,
+            "over6": 8136,
+            "slower": 0,
+            "total": 231462
+          },
+          "C": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 50,
+            "over6": 7828,
+            "slower": 0,
+            "total": 203334
+          },
+          "local_A": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 0,
+            "total": 72624
+          },
+          "local_B": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 0,
+            "total": 58176
+          }
+        },
+        "locked": {
+          "A": {
+            "delta": -38038,
+            "equal": 12730,
+            "faster": 16550,
+            "items": 29280,
+            "max": 50,
+            "over6": 8092,
+            "slower": 0,
+            "total": 251984
+          },
+          "B": {
+            "delta": -38038,
+            "equal": 12730,
+            "faster": 16550,
+            "items": 29280,
+            "max": 48,
+            "over6": 6946,
+            "slower": 0,
+            "total": 193424
+          },
+          "C": {
+            "delta": 42602,
+            "equal": 12730,
+            "faster": 3110,
+            "items": 29280,
+            "max": 50,
+            "over6": 7788,
+            "slower": 13440,
+            "total": 245936
+          },
+          "local_A": {
+            "delta": -40320,
+            "equal": 15840,
+            "faster": 13440,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 0,
+            "total": 32304
+          },
+          "local_B": {
+            "delta": -26880,
+            "equal": 15840,
+            "faster": 13440,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 0,
+            "total": 31296
+          }
+        },
+        "outer": {
+          "A": {
+            "delta": -38038,
+            "equal": 12730,
+            "faster": 16550,
+            "items": 29280,
+            "max": 50,
+            "over6": 8092,
+            "slower": 0,
+            "total": 251984
+          },
+          "B": {
+            "delta": -38038,
+            "equal": 12730,
+            "faster": 16550,
+            "items": 29280,
+            "max": 48,
+            "over6": 6946,
+            "slower": 0,
+            "total": 193424
+          },
+          "C": {
+            "delta": 42602,
+            "equal": 12730,
+            "faster": 3110,
+            "items": 29280,
+            "max": 50,
+            "over6": 7788,
+            "slower": 13440,
+            "total": 245936
+          },
+          "local_A": {
+            "delta": -40320,
+            "equal": 15840,
+            "faster": 13440,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 0,
+            "total": 32304
+          },
+          "local_B": {
+            "delta": -26880,
+            "equal": 15840,
+            "faster": 13440,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 0,
+            "total": 31296
+          }
+        },
+        "point": {
+          "A": {
+            "delta": -38038,
+            "equal": 12730,
+            "faster": 16550,
+            "items": 29280,
+            "max": 50,
+            "over6": 8092,
+            "slower": 0,
+            "total": 251984
+          },
+          "B": {
+            "delta": -38038,
+            "equal": 12730,
+            "faster": 16550,
+            "items": 29280,
+            "max": 48,
+            "over6": 6946,
+            "slower": 0,
+            "total": 193424
+          },
+          "C": {
+            "delta": 42602,
+            "equal": 12730,
+            "faster": 3110,
+            "items": 29280,
+            "max": 50,
+            "over6": 7788,
+            "slower": 13440,
+            "total": 245936
+          },
+          "local_A": {
+            "delta": -40320,
+            "equal": 15840,
+            "faster": 13440,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 0,
+            "total": 32304
+          },
+          "local_B": {
+            "delta": -26880,
+            "equal": 15840,
+            "faster": 13440,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 0,
+            "total": 31296
+          }
+        },
+        "upper": {
+          "A": {
+            "delta": -40390,
+            "equal": 11658,
+            "faster": 17622,
+            "items": 29280,
+            "max": 50,
+            "over6": 7900,
+            "slower": 0,
+            "total": 249632
+          },
+          "B": {
+            "delta": -40390,
+            "equal": 11658,
+            "faster": 17622,
+            "items": 29280,
+            "max": 48,
+            "over6": 6930,
+            "slower": 0,
+            "total": 191072
+          },
+          "C": {
+            "delta": 46298,
+            "equal": 11658,
+            "faster": 3174,
+            "items": 29280,
+            "max": 50,
+            "over6": 7900,
+            "slower": 14448,
+            "total": 249632
+          },
+          "local_A": {
+            "delta": -43344,
+            "equal": 14832,
+            "faster": 14448,
+            "items": 29280,
+            "max": 1,
+            "over6": 0,
+            "slower": 0,
+            "total": 29280
+          },
+          "local_B": {
+            "delta": -28896,
+            "equal": 14832,
+            "faster": 14448,
+            "items": 29280,
+            "max": 1,
+            "over6": 0,
+            "slower": 0,
+            "total": 29280
+          }
+        }
+      }
+    },
+    "ttl12": {
+      "actions": {
+        "base": {
+          "all_probes": 0,
+          "ending": 96,
+          "items": 29280,
+          "last_error": 96,
+          "miss": 1584,
+          "needs": 13584,
+          "no_need": 0,
+          "opening": 192,
+          "perfect": 0,
+          "probe_miss": 576,
+          "probe_wrong": 96,
+          "repeat": 192,
+          "short_miss": 96,
+          "sweep": 192,
+          "worlds": 96,
+          "wrong": 96
+        },
+        "inner": {
+          "all_probes": 0,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1126,
+          "needs": 13584,
+          "no_need": 0,
+          "opening": 96,
+          "perfect": 0,
+          "probe_miss": 118,
+          "probe_wrong": 96,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 118,
+          "worlds": 96,
+          "wrong": 96
+        },
+        "keep": {
+          "all_probes": 0,
+          "ending": 96,
+          "items": 29280,
+          "last_error": 96,
+          "miss": 13584,
+          "needs": 13584,
+          "no_need": 0,
+          "opening": 96,
+          "perfect": 0,
+          "probe_miss": 576,
+          "probe_wrong": 0,
+          "repeat": 192,
+          "short_miss": 96,
+          "sweep": 192,
+          "worlds": 96,
+          "wrong": 0
+        },
+        "locked": {
+          "all_probes": 0,
+          "ending": 96,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1008,
+          "needs": 13584,
+          "no_need": 0,
+          "opening": 192,
+          "perfect": 0,
+          "probe_miss": 0,
+          "probe_wrong": 864,
+          "repeat": 288,
+          "short_miss": 0,
+          "sweep": 288,
+          "worlds": 96,
+          "wrong": 864
+        },
+        "outer": {
+          "all_probes": 0,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1008,
+          "needs": 13584,
+          "no_need": 0,
+          "opening": 96,
+          "perfect": 0,
+          "probe_miss": 0,
+          "probe_wrong": 288,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 192,
+          "worlds": 96,
+          "wrong": 288
+        },
+        "point": {
+          "all_probes": 0,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1188,
+          "needs": 13584,
+          "no_need": 0,
+          "opening": 96,
+          "perfect": 0,
+          "probe_miss": 180,
+          "probe_wrong": 96,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 180,
+          "worlds": 96,
+          "wrong": 96
+        },
+        "upper": {
+          "all_probes": 96,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 0,
+          "needs": 13584,
+          "no_need": 0,
+          "opening": 0,
+          "perfect": 96,
+          "probe_miss": 0,
+          "probe_wrong": 0,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 0,
+          "worlds": 96,
+          "wrong": 0
+        }
+      },
+      "end": {
+        "base": {
+          "earliest": 1870,
+          "latest": 2145,
+          "total": 191312
+        },
+        "inner": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        },
+        "keep": {
+          "earliest": 1870,
+          "latest": 2145,
+          "total": 191332
+        },
+        "locked": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191268
+        },
+        "outer": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        },
+        "point": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        },
+        "upper": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        }
+      },
+      "fees": {
+        "base": {
+          "A": {
+            "delta": -33552,
+            "equal": 14062,
+            "faster": 15106,
+            "items": 29280,
+            "max": 50,
+            "over6": 8828,
+            "slower": 112,
+            "total": 254024
+          },
+          "B": {
+            "delta": -33552,
+            "equal": 14062,
+            "faster": 15106,
+            "items": 29280,
+            "max": 48,
+            "over6": 6962,
+            "slower": 112,
+            "total": 195464
+          },
+          "C": {
+            "delta": 37872,
+            "equal": 14062,
+            "faster": 3202,
+            "items": 29280,
+            "max": 50,
+            "over6": 7960,
+            "slower": 12016,
+            "total": 243944
+          },
+          "local_A": {
+            "delta": -35712,
+            "equal": 17184,
+            "faster": 12000,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 96,
+            "total": 34320
+          },
+          "local_B": {
+            "delta": -23808,
+            "equal": 17184,
+            "faster": 12000,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 96,
+            "total": 32640
+          }
+        },
+        "inner": {
+          "A": {
+            "delta": -34904,
+            "equal": 13606,
+            "faster": 15562,
+            "items": 29280,
+            "max": 50,
+            "over6": 8348,
+            "slower": 112,
+            "total": 252672
+          },
+          "B": {
+            "delta": -34904,
+            "equal": 13606,
+            "faster": 15562,
+            "items": 29280,
+            "max": 48,
+            "over6": 6946,
+            "slower": 112,
+            "total": 194112
+          },
+          "C": {
+            "delta": 39268,
+            "equal": 13606,
+            "faster": 3200,
+            "items": 29280,
+            "max": 50,
+            "over6": 7868,
+            "slower": 12474,
+            "total": 245340
+          },
+          "local_A": {
+            "delta": -37086,
+            "equal": 16726,
+            "faster": 12458,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 96,
+            "total": 32946
+          },
+          "local_B": {
+            "delta": -24724,
+            "equal": 16726,
+            "faster": 12458,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 96,
+            "total": 31724
+          }
+        },
+        "keep": {
+          "A": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 52,
+            "over6": 18906,
+            "slower": 0,
+            "total": 287576
+          },
+          "B": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 50,
+            "over6": 7808,
+            "slower": 0,
+            "total": 229016
+          },
+          "C": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 50,
+            "over6": 7940,
+            "slower": 0,
+            "total": 206072
+          },
+          "local_A": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 0,
+            "total": 70032
+          },
+          "local_B": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 0,
+            "total": 56448
+          }
+        },
+        "locked": {
+          "A": {
+            "delta": -32872,
+            "equal": 12792,
+            "faster": 15464,
+            "items": 29280,
+            "max": 51,
+            "over6": 9108,
+            "slower": 1024,
+            "total": 254704
+          },
+          "B": {
+            "delta": -32872,
+            "equal": 12792,
+            "faster": 15464,
+            "items": 29280,
+            "max": 49,
+            "over6": 6946,
+            "slower": 1024,
+            "total": 196144
+          },
+          "C": {
+            "delta": 37400,
+            "equal": 12792,
+            "faster": 3752,
+            "items": 29280,
+            "max": 50,
+            "over6": 8084,
+            "slower": 12736,
+            "total": 243472
+          },
+          "local_A": {
+            "delta": -35136,
+            "equal": 15840,
+            "faster": 12576,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 864,
+            "total": 34896
+          },
+          "local_B": {
+            "delta": -23424,
+            "equal": 15840,
+            "faster": 12576,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 864,
+            "total": 33024
+          }
+        },
+        "outer": {
+          "A": {
+            "delta": -34676,
+            "equal": 13304,
+            "faster": 15636,
+            "items": 29280,
+            "max": 50,
+            "over6": 8436,
+            "slower": 340,
+            "total": 252900
+          },
+          "B": {
+            "delta": -34676,
+            "equal": 13304,
+            "faster": 15636,
+            "items": 29280,
+            "max": 48,
+            "over6": 6946,
+            "slower": 340,
+            "total": 194340
+          },
+          "C": {
+            "delta": 39052,
+            "equal": 13304,
+            "faster": 3348,
+            "items": 29280,
+            "max": 50,
+            "over6": 7892,
+            "slower": 12628,
+            "total": 245124
+          },
+          "local_A": {
+            "delta": -36864,
+            "equal": 16416,
+            "faster": 12576,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 288,
+            "total": 33168
+          },
+          "local_B": {
+            "delta": -24576,
+            "equal": 16416,
+            "faster": 12576,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 288,
+            "total": 31872
+          }
+        },
+        "point": {
+          "A": {
+            "delta": -34732,
+            "equal": 13660,
+            "faster": 15508,
+            "items": 29280,
+            "max": 50,
+            "over6": 8416,
+            "slower": 112,
+            "total": 252844
+          },
+          "B": {
+            "delta": -34732,
+            "equal": 13660,
+            "faster": 15508,
+            "items": 29280,
+            "max": 48,
+            "over6": 6946,
+            "slower": 112,
+            "total": 194284
+          },
+          "C": {
+            "delta": 39068,
+            "equal": 13660,
+            "faster": 3208,
+            "items": 29280,
+            "max": 50,
+            "over6": 7884,
+            "slower": 12412,
+            "total": 245140
+          },
+          "local_A": {
+            "delta": -36900,
+            "equal": 16788,
+            "faster": 12396,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 96,
+            "total": 33132
+          },
+          "local_B": {
+            "delta": -24600,
+            "equal": 16788,
+            "faster": 12396,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 96,
+            "total": 31848
+          }
+        },
+        "upper": {
+          "A": {
+            "delta": -37944,
+            "equal": 12480,
+            "faster": 16800,
+            "items": 29280,
+            "max": 50,
+            "over6": 7900,
+            "slower": 0,
+            "total": 249632
+          },
+          "B": {
+            "delta": -37944,
+            "equal": 12480,
+            "faster": 16800,
+            "items": 29280,
+            "max": 48,
+            "over6": 6930,
+            "slower": 0,
+            "total": 191072
+          },
+          "C": {
+            "delta": 43560,
+            "equal": 12480,
+            "faster": 3216,
+            "items": 29280,
+            "max": 50,
+            "over6": 7900,
+            "slower": 13584,
+            "total": 249632
+          },
+          "local_A": {
+            "delta": -40752,
+            "equal": 15696,
+            "faster": 13584,
+            "items": 29280,
+            "max": 1,
+            "over6": 0,
+            "slower": 0,
+            "total": 29280
+          },
+          "local_B": {
+            "delta": -27168,
+            "equal": 15696,
+            "faster": 13584,
+            "items": 29280,
+            "max": 1,
+            "over6": 0,
+            "slower": 0,
+            "total": 29280
+          }
+        }
+      }
+    },
+    "ttl16": {
+      "actions": {
+        "base": {
+          "all_probes": 0,
+          "ending": 96,
+          "items": 29280,
+          "last_error": 96,
+          "miss": 1776,
+          "needs": 13776,
+          "no_need": 0,
+          "opening": 192,
+          "perfect": 0,
+          "probe_miss": 768,
+          "probe_wrong": 96,
+          "repeat": 288,
+          "short_miss": 96,
+          "sweep": 288,
+          "worlds": 96,
+          "wrong": 96
+        },
+        "inner": {
+          "all_probes": 0,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1178,
+          "needs": 13776,
+          "no_need": 0,
+          "opening": 96,
+          "perfect": 0,
+          "probe_miss": 170,
+          "probe_wrong": 96,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 170,
+          "worlds": 96,
+          "wrong": 96
+        },
+        "keep": {
+          "all_probes": 0,
+          "ending": 96,
+          "items": 29280,
+          "last_error": 96,
+          "miss": 13776,
+          "needs": 13776,
+          "no_need": 0,
+          "opening": 96,
+          "perfect": 0,
+          "probe_miss": 768,
+          "probe_wrong": 0,
+          "repeat": 288,
+          "short_miss": 96,
+          "sweep": 288,
+          "worlds": 96,
+          "wrong": 0
+        },
+        "locked": {
+          "all_probes": 0,
+          "ending": 96,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1008,
+          "needs": 13776,
+          "no_need": 0,
+          "opening": 192,
+          "perfect": 0,
+          "probe_miss": 0,
+          "probe_wrong": 672,
+          "repeat": 192,
+          "short_miss": 0,
+          "sweep": 192,
+          "worlds": 96,
+          "wrong": 672
+        },
+        "outer": {
+          "all_probes": 0,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1008,
+          "needs": 13776,
+          "no_need": 0,
+          "opening": 96,
+          "perfect": 0,
+          "probe_miss": 0,
+          "probe_wrong": 240,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 144,
+          "worlds": 96,
+          "wrong": 240
+        },
+        "point": {
+          "all_probes": 0,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1284,
+          "needs": 13776,
+          "no_need": 0,
+          "opening": 96,
+          "perfect": 0,
+          "probe_miss": 276,
+          "probe_wrong": 96,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 276,
+          "worlds": 96,
+          "wrong": 96
+        },
+        "upper": {
+          "all_probes": 96,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 0,
+          "needs": 13776,
+          "no_need": 0,
+          "opening": 0,
+          "perfect": 96,
+          "probe_miss": 0,
+          "probe_wrong": 0,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 0,
+          "worlds": 96,
+          "wrong": 0
+        }
+      },
+      "end": {
+        "base": {
+          "earliest": 1870,
+          "latest": 2145,
+          "total": 191312
+        },
+        "inner": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        },
+        "keep": {
+          "earliest": 1870,
+          "latest": 2145,
+          "total": 191332
+        },
+        "locked": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191268
+        },
+        "outer": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        },
+        "point": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        },
+        "upper": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        }
+      },
+      "fees": {
+        "base": {
+          "A": {
+            "delta": -33496,
+            "equal": 14086,
+            "faster": 15082,
+            "items": 29280,
+            "max": 50,
+            "over6": 9052,
+            "slower": 112,
+            "total": 254624
+          },
+          "B": {
+            "delta": -33496,
+            "equal": 14086,
+            "faster": 15082,
+            "items": 29280,
+            "max": 48,
+            "over6": 6962,
+            "slower": 112,
+            "total": 196064
+          },
+          "C": {
+            "delta": 37928,
+            "equal": 14086,
+            "faster": 3178,
+            "items": 29280,
+            "max": 50,
+            "over6": 8024,
+            "slower": 12016,
+            "total": 243392
+          },
+          "local_A": {
+            "delta": -35712,
+            "equal": 17184,
+            "faster": 12000,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 96,
+            "total": 34896
+          },
+          "local_B": {
+            "delta": -23808,
+            "equal": 17184,
+            "faster": 12000,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 96,
+            "total": 33024
+          }
+        },
+        "inner": {
+          "A": {
+            "delta": -35290,
+            "equal": 13476,
+            "faster": 15692,
+            "items": 29280,
+            "max": 50,
+            "over6": 8408,
+            "slower": 112,
+            "total": 252830
+          },
+          "B": {
+            "delta": -35290,
+            "equal": 13476,
+            "faster": 15692,
+            "items": 29280,
+            "max": 48,
+            "over6": 6946,
+            "slower": 112,
+            "total": 194270
+          },
+          "C": {
+            "delta": 39722,
+            "equal": 13476,
+            "faster": 3190,
+            "items": 29280,
+            "max": 50,
+            "over6": 7884,
+            "slower": 12614,
+            "total": 245186
+          },
+          "local_A": {
+            "delta": -37506,
+            "equal": 16586,
+            "faster": 12598,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 96,
+            "total": 33102
+          },
+          "local_B": {
+            "delta": -25004,
+            "equal": 16586,
+            "faster": 12598,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 96,
+            "total": 31828
+          }
+        },
+        "keep": {
+          "A": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 52,
+            "over6": 19042,
+            "slower": 0,
+            "total": 288120
+          },
+          "B": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 50,
+            "over6": 7880,
+            "slower": 0,
+            "total": 229560
+          },
+          "C": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 50,
+            "over6": 7916,
+            "slower": 0,
+            "total": 205464
+          },
+          "local_A": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 0,
+            "total": 70608
+          },
+          "local_B": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 0,
+            "total": 56832
+          }
+        },
+        "locked": {
+          "A": {
+            "delta": -34016,
+            "equal": 12780,
+            "faster": 15704,
+            "items": 29280,
+            "max": 51,
+            "over6": 8884,
+            "slower": 796,
+            "total": 254104
+          },
+          "B": {
+            "delta": -34016,
+            "equal": 12780,
+            "faster": 15704,
+            "items": 29280,
+            "max": 49,
+            "over6": 6946,
+            "slower": 796,
+            "total": 195544
+          },
+          "C": {
+            "delta": 38560,
+            "equal": 12780,
+            "faster": 3608,
+            "items": 29280,
+            "max": 50,
+            "over6": 8020,
+            "slower": 12892,
+            "total": 244024
+          },
+          "local_A": {
+            "delta": -36288,
+            "equal": 15840,
+            "faster": 12768,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 672,
+            "total": 34320
+          },
+          "local_B": {
+            "delta": -24192,
+            "equal": 15840,
+            "faster": 12768,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 672,
+            "total": 32640
+          }
+        },
+        "outer": {
+          "A": {
+            "delta": -35370,
+            "equal": 13163,
+            "faster": 15834,
+            "items": 29280,
+            "max": 50,
+            "over6": 8380,
+            "slower": 283,
+            "total": 252750
+          },
+          "B": {
+            "delta": -35370,
+            "equal": 13163,
+            "faster": 15834,
+            "items": 29280,
+            "max": 48,
+            "over6": 6946,
+            "slower": 283,
+            "total": 194190
+          },
+          "C": {
+            "delta": 39798,
+            "equal": 13163,
+            "faster": 3306,
+            "items": 29280,
+            "max": 50,
+            "over6": 7876,
+            "slower": 12811,
+            "total": 245262
+          },
+          "local_A": {
+            "delta": -37584,
+            "equal": 16272,
+            "faster": 12768,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 240,
+            "total": 33024
+          },
+          "local_B": {
+            "delta": -25056,
+            "equal": 16272,
+            "faster": 12768,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 240,
+            "total": 31776
+          }
+        },
+        "point": {
+          "A": {
+            "delta": -34976,
+            "equal": 13580,
+            "faster": 15588,
+            "items": 29280,
+            "max": 50,
+            "over6": 8528,
+            "slower": 112,
+            "total": 253144
+          },
+          "B": {
+            "delta": -34976,
+            "equal": 13580,
+            "faster": 15588,
+            "items": 29280,
+            "max": 48,
+            "over6": 6946,
+            "slower": 112,
+            "total": 194584
+          },
+          "C": {
+            "delta": 39400,
+            "equal": 13580,
+            "faster": 3192,
+            "items": 29280,
+            "max": 50,
+            "over6": 7916,
+            "slower": 12508,
+            "total": 244864
+          },
+          "local_A": {
+            "delta": -37188,
+            "equal": 16692,
+            "faster": 12492,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 96,
+            "total": 33420
+          },
+          "local_B": {
+            "delta": -24792,
+            "equal": 16692,
+            "faster": 12492,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 96,
+            "total": 32040
+          }
+        },
+        "upper": {
+          "A": {
+            "delta": -38488,
+            "equal": 12296,
+            "faster": 16984,
+            "items": 29280,
+            "max": 50,
+            "over6": 7900,
+            "slower": 0,
+            "total": 249632
+          },
+          "B": {
+            "delta": -38488,
+            "equal": 12296,
+            "faster": 16984,
+            "items": 29280,
+            "max": 48,
+            "over6": 6930,
+            "slower": 0,
+            "total": 191072
+          },
+          "C": {
+            "delta": 44168,
+            "equal": 12296,
+            "faster": 3208,
+            "items": 29280,
+            "max": 50,
+            "over6": 7900,
+            "slower": 13776,
+            "total": 249632
+          },
+          "local_A": {
+            "delta": -41328,
+            "equal": 15504,
+            "faster": 13776,
+            "items": 29280,
+            "max": 1,
+            "over6": 0,
+            "slower": 0,
+            "total": 29280
+          },
+          "local_B": {
+            "delta": -27552,
+            "equal": 15504,
+            "faster": 13776,
+            "items": 29280,
+            "max": 1,
+            "over6": 0,
+            "slower": 0,
+            "total": 29280
+          }
+        }
+      }
+    },
+    "ttl20": {
+      "actions": {
+        "base": {
+          "all_probes": 0,
+          "ending": 96,
+          "items": 29280,
+          "last_error": 96,
+          "miss": 1968,
+          "needs": 13968,
+          "no_need": 0,
+          "opening": 192,
+          "perfect": 0,
+          "probe_miss": 960,
+          "probe_wrong": 96,
+          "repeat": 384,
+          "short_miss": 96,
+          "sweep": 384,
+          "worlds": 96,
+          "wrong": 96
+        },
+        "inner": {
+          "all_probes": 0,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1226,
+          "needs": 13968,
+          "no_need": 0,
+          "opening": 96,
+          "perfect": 0,
+          "probe_miss": 218,
+          "probe_wrong": 96,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 218,
+          "worlds": 96,
+          "wrong": 96
+        },
+        "keep": {
+          "all_probes": 0,
+          "ending": 96,
+          "items": 29280,
+          "last_error": 96,
+          "miss": 13968,
+          "needs": 13968,
+          "no_need": 0,
+          "opening": 96,
+          "perfect": 0,
+          "probe_miss": 960,
+          "probe_wrong": 0,
+          "repeat": 384,
+          "short_miss": 96,
+          "sweep": 384,
+          "worlds": 96,
+          "wrong": 0
+        },
+        "locked": {
+          "all_probes": 0,
+          "ending": 96,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1008,
+          "needs": 13968,
+          "no_need": 0,
+          "opening": 192,
+          "perfect": 0,
+          "probe_miss": 0,
+          "probe_wrong": 480,
+          "repeat": 96,
+          "short_miss": 0,
+          "sweep": 96,
+          "worlds": 96,
+          "wrong": 480
+        },
+        "outer": {
+          "all_probes": 0,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1008,
+          "needs": 13968,
+          "no_need": 0,
+          "opening": 96,
+          "perfect": 0,
+          "probe_miss": 0,
+          "probe_wrong": 192,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 96,
+          "worlds": 96,
+          "wrong": 192
+        },
+        "point": {
+          "all_probes": 0,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 1380,
+          "needs": 13968,
+          "no_need": 0,
+          "opening": 96,
+          "perfect": 0,
+          "probe_miss": 372,
+          "probe_wrong": 96,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 372,
+          "worlds": 96,
+          "wrong": 96
+        },
+        "upper": {
+          "all_probes": 96,
+          "ending": 0,
+          "items": 29280,
+          "last_error": 0,
+          "miss": 0,
+          "needs": 13968,
+          "no_need": 0,
+          "opening": 0,
+          "perfect": 96,
+          "probe_miss": 0,
+          "probe_wrong": 0,
+          "repeat": 0,
+          "short_miss": 0,
+          "sweep": 0,
+          "worlds": 96,
+          "wrong": 0
+        }
+      },
+      "end": {
+        "base": {
+          "earliest": 1870,
+          "latest": 2145,
+          "total": 191312
+        },
+        "inner": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        },
+        "keep": {
+          "earliest": 1870,
+          "latest": 2145,
+          "total": 191332
+        },
+        "locked": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191268
+        },
+        "outer": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        },
+        "point": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        },
+        "upper": {
+          "earliest": 1870,
+          "latest": 2144,
+          "total": 191264
+        }
+      },
+      "fees": {
+        "base": {
+          "A": {
+            "delta": -33440,
+            "equal": 14110,
+            "faster": 15058,
+            "items": 29280,
+            "max": 50,
+            "over6": 9276,
+            "slower": 112,
+            "total": 255224
+          },
+          "B": {
+            "delta": -33440,
+            "equal": 14110,
+            "faster": 15058,
+            "items": 29280,
+            "max": 48,
+            "over6": 6962,
+            "slower": 112,
+            "total": 196664
+          },
+          "C": {
+            "delta": 37984,
+            "equal": 14110,
+            "faster": 3154,
+            "items": 29280,
+            "max": 50,
+            "over6": 8088,
+            "slower": 12016,
+            "total": 242840
+          },
+          "local_A": {
+            "delta": -35712,
+            "equal": 17184,
+            "faster": 12000,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 96,
+            "total": 35472
+          },
+          "local_B": {
+            "delta": -23808,
+            "equal": 17184,
+            "faster": 12000,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 96,
+            "total": 33408
+          }
+        },
+        "inner": {
+          "A": {
+            "delta": -35684,
+            "equal": 13344,
+            "faster": 15824,
+            "items": 29280,
+            "max": 50,
+            "over6": 8464,
+            "slower": 112,
+            "total": 252980
+          },
+          "B": {
+            "delta": -35684,
+            "equal": 13344,
+            "faster": 15824,
+            "items": 29280,
+            "max": 48,
+            "over6": 6946,
+            "slower": 112,
+            "total": 194420
+          },
+          "C": {
+            "delta": 40192,
+            "equal": 13344,
+            "faster": 3178,
+            "items": 29280,
+            "max": 50,
+            "over6": 7900,
+            "slower": 12758,
+            "total": 245048
+          },
+          "local_A": {
+            "delta": -37938,
+            "equal": 16442,
+            "faster": 12742,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 96,
+            "total": 33246
+          },
+          "local_B": {
+            "delta": -25292,
+            "equal": 16442,
+            "faster": 12742,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 96,
+            "total": 31924
+          }
+        },
+        "keep": {
+          "A": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 52,
+            "over6": 19178,
+            "slower": 0,
+            "total": 288664
+          },
+          "B": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 50,
+            "over6": 7952,
+            "slower": 0,
+            "total": 230104
+          },
+          "C": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 50,
+            "over6": 7892,
+            "slower": 0,
+            "total": 204856
+          },
+          "local_A": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 0,
+            "total": 71184
+          },
+          "local_B": {
+            "delta": 0,
+            "equal": 29280,
+            "faster": 0,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 0,
+            "total": 57216
+          }
+        },
+        "locked": {
+          "A": {
+            "delta": -35160,
+            "equal": 12768,
+            "faster": 15944,
+            "items": 29280,
+            "max": 51,
+            "over6": 8660,
+            "slower": 568,
+            "total": 253504
+          },
+          "B": {
+            "delta": -35160,
+            "equal": 12768,
+            "faster": 15944,
+            "items": 29280,
+            "max": 49,
+            "over6": 6946,
+            "slower": 568,
+            "total": 194944
+          },
+          "C": {
+            "delta": 39720,
+            "equal": 12768,
+            "faster": 3464,
+            "items": 29280,
+            "max": 50,
+            "over6": 7956,
+            "slower": 13048,
+            "total": 244576
+          },
+          "local_A": {
+            "delta": -37440,
+            "equal": 15840,
+            "faster": 12960,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 480,
+            "total": 33744
+          },
+          "local_B": {
+            "delta": -24960,
+            "equal": 15840,
+            "faster": 12960,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 480,
+            "total": 32256
+          }
+        },
+        "outer": {
+          "A": {
+            "delta": -36064,
+            "equal": 13022,
+            "faster": 16032,
+            "items": 29280,
+            "max": 50,
+            "over6": 8324,
+            "slower": 226,
+            "total": 252600
+          },
+          "B": {
+            "delta": -36064,
+            "equal": 13022,
+            "faster": 16032,
+            "items": 29280,
+            "max": 48,
+            "over6": 6946,
+            "slower": 226,
+            "total": 194040
+          },
+          "C": {
+            "delta": 40544,
+            "equal": 13022,
+            "faster": 3264,
+            "items": 29280,
+            "max": 50,
+            "over6": 7860,
+            "slower": 12994,
+            "total": 245400
+          },
+          "local_A": {
+            "delta": -38304,
+            "equal": 16128,
+            "faster": 12960,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 192,
+            "total": 32880
+          },
+          "local_B": {
+            "delta": -25536,
+            "equal": 16128,
+            "faster": 12960,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 192,
+            "total": 31680
+          }
+        },
+        "point": {
+          "A": {
+            "delta": -35220,
+            "equal": 13500,
+            "faster": 15668,
+            "items": 29280,
+            "max": 50,
+            "over6": 8640,
+            "slower": 112,
+            "total": 253444
+          },
+          "B": {
+            "delta": -35220,
+            "equal": 13500,
+            "faster": 15668,
+            "items": 29280,
+            "max": 48,
+            "over6": 6946,
+            "slower": 112,
+            "total": 194884
+          },
+          "C": {
+            "delta": 39732,
+            "equal": 13500,
+            "faster": 3176,
+            "items": 29280,
+            "max": 50,
+            "over6": 7948,
+            "slower": 12604,
+            "total": 244588
+          },
+          "local_A": {
+            "delta": -37476,
+            "equal": 16596,
+            "faster": 12588,
+            "items": 29280,
+            "max": 4,
+            "over6": 0,
+            "slower": 96,
+            "total": 33708
+          },
+          "local_B": {
+            "delta": -24984,
+            "equal": 16596,
+            "faster": 12588,
+            "items": 29280,
+            "max": 3,
+            "over6": 0,
+            "slower": 96,
+            "total": 32232
+          }
+        },
+        "upper": {
+          "A": {
+            "delta": -39032,
+            "equal": 12112,
+            "faster": 17168,
+            "items": 29280,
+            "max": 50,
+            "over6": 7900,
+            "slower": 0,
+            "total": 249632
+          },
+          "B": {
+            "delta": -39032,
+            "equal": 12112,
+            "faster": 17168,
+            "items": 29280,
+            "max": 48,
+            "over6": 6930,
+            "slower": 0,
+            "total": 191072
+          },
+          "C": {
+            "delta": 44776,
+            "equal": 12112,
+            "faster": 3200,
+            "items": 29280,
+            "max": 50,
+            "over6": 7900,
+            "slower": 13968,
+            "total": 249632
+          },
+          "local_A": {
+            "delta": -41904,
+            "equal": 15312,
+            "faster": 13968,
+            "items": 29280,
+            "max": 1,
+            "over6": 0,
+            "slower": 0,
+            "total": 29280
+          },
+          "local_B": {
+            "delta": -27936,
+            "equal": 15312,
+            "faster": 13968,
+            "items": 29280,
+            "max": 1,
+            "over6": 0,
+            "slower": 0,
+            "total": 29280
+          }
+        }
+      }
+    }
+  },
+  "order": {
+    "once_asc": {
+      "base": {
+        "all_probes": 0,
+        "ending": 96,
+        "items": 11472,
+        "last_error": 48,
+        "miss": 672,
+        "needs": 5664,
+        "no_need": 0,
+        "opening": 144,
+        "perfect": 0,
+        "probe_miss": 672,
+        "probe_wrong": 48,
+        "repeat": 240,
+        "short_miss": 48,
+        "sweep": 240,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "inner": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 282,
+        "needs": 5664,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 282,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 234,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "keep": {
+        "all_probes": 0,
+        "ending": 96,
+        "items": 11472,
+        "last_error": 48,
+        "miss": 5664,
+        "needs": 5664,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 672,
+        "probe_wrong": 0,
+        "repeat": 240,
+        "short_miss": 48,
+        "sweep": 240,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "locked": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5664,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 0,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "outer": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 282,
+        "needs": 5664,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 282,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 234,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "point": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 282,
+        "needs": 5664,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 282,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 234,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "upper": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5664,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      }
+    },
+    "once_desc": {
+      "base": {
+        "all_probes": 0,
+        "ending": 96,
+        "items": 11472,
+        "last_error": 48,
+        "miss": 672,
+        "needs": 5664,
+        "no_need": 0,
+        "opening": 144,
+        "perfect": 0,
+        "probe_miss": 672,
+        "probe_wrong": 48,
+        "repeat": 240,
+        "short_miss": 48,
+        "sweep": 240,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "inner": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 282,
+        "needs": 5664,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 282,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 234,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "keep": {
+        "all_probes": 0,
+        "ending": 96,
+        "items": 11472,
+        "last_error": 48,
+        "miss": 5664,
+        "needs": 5664,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 672,
+        "probe_wrong": 0,
+        "repeat": 240,
+        "short_miss": 48,
+        "sweep": 240,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "locked": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5664,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 0,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "outer": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 282,
+        "needs": 5664,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 282,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 234,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "point": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 282,
+        "needs": 5664,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 282,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 234,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "upper": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5664,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      }
+    },
+    "stay_asc": {
+      "base": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5712,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "inner": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5712,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "keep": {
+        "all_probes": 0,
+        "ending": 96,
+        "items": 11472,
+        "last_error": 48,
+        "miss": 5712,
+        "needs": 5712,
+        "no_need": 0,
+        "opening": 144,
+        "perfect": 0,
+        "probe_miss": 720,
+        "probe_wrong": 0,
+        "repeat": 240,
+        "short_miss": 48,
+        "sweep": 240,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "locked": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5712,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "outer": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5712,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "point": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5712,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "upper": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5712,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      }
+    },
+    "stay_desc": {
+      "base": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5712,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "inner": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5712,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "keep": {
+        "all_probes": 0,
+        "ending": 96,
+        "items": 11472,
+        "last_error": 48,
+        "miss": 5712,
+        "needs": 5712,
+        "no_need": 0,
+        "opening": 144,
+        "perfect": 0,
+        "probe_miss": 720,
+        "probe_wrong": 0,
+        "repeat": 240,
+        "short_miss": 48,
+        "sweep": 240,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "locked": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5712,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "outer": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5712,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "point": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5712,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "upper": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5712,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      }
+    },
+    "ttl12_asc": {
+      "base": {
+        "all_probes": 0,
+        "ending": 48,
+        "items": 11472,
+        "last_error": 48,
+        "miss": 288,
+        "needs": 5280,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 288,
+        "probe_wrong": 48,
+        "repeat": 96,
+        "short_miss": 48,
+        "sweep": 96,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "inner": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 74,
+        "needs": 5280,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 74,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 74,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "keep": {
+        "all_probes": 0,
+        "ending": 48,
+        "items": 11472,
+        "last_error": 48,
+        "miss": 5280,
+        "needs": 5280,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 288,
+        "probe_wrong": 0,
+        "repeat": 96,
+        "short_miss": 48,
+        "sweep": 96,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "locked": {
+        "all_probes": 0,
+        "ending": 48,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5280,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 0,
+        "probe_wrong": 432,
+        "repeat": 144,
+        "short_miss": 0,
+        "sweep": 144,
+        "worlds": 48,
+        "wrong": 432
+      },
+      "outer": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5280,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 0,
+        "probe_wrong": 96,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 48,
+        "worlds": 48,
+        "wrong": 96
+      },
+      "point": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 90,
+        "needs": 5280,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 90,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 90,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "upper": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5280,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      }
+    },
+    "ttl12_desc": {
+      "base": {
+        "all_probes": 0,
+        "ending": 48,
+        "items": 11472,
+        "last_error": 48,
+        "miss": 288,
+        "needs": 5280,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 288,
+        "probe_wrong": 48,
+        "repeat": 96,
+        "short_miss": 48,
+        "sweep": 96,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "inner": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 44,
+        "needs": 5280,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 44,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 44,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "keep": {
+        "all_probes": 0,
+        "ending": 48,
+        "items": 11472,
+        "last_error": 48,
+        "miss": 5280,
+        "needs": 5280,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 288,
+        "probe_wrong": 0,
+        "repeat": 96,
+        "short_miss": 48,
+        "sweep": 96,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "locked": {
+        "all_probes": 0,
+        "ending": 48,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5280,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 0,
+        "probe_wrong": 432,
+        "repeat": 144,
+        "short_miss": 0,
+        "sweep": 144,
+        "worlds": 48,
+        "wrong": 432
+      },
+      "outer": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5280,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 0,
+        "probe_wrong": 192,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 144,
+        "worlds": 48,
+        "wrong": 192
+      },
+      "point": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 90,
+        "needs": 5280,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 90,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 90,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "upper": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5280,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      }
+    },
+    "ttl16_asc": {
+      "base": {
+        "all_probes": 0,
+        "ending": 48,
+        "items": 11472,
+        "last_error": 48,
+        "miss": 384,
+        "needs": 5376,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 384,
+        "probe_wrong": 48,
+        "repeat": 144,
+        "short_miss": 48,
+        "sweep": 144,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "inner": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 122,
+        "needs": 5376,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 122,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 122,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "keep": {
+        "all_probes": 0,
+        "ending": 48,
+        "items": 11472,
+        "last_error": 48,
+        "miss": 5376,
+        "needs": 5376,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 384,
+        "probe_wrong": 0,
+        "repeat": 144,
+        "short_miss": 48,
+        "sweep": 144,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "locked": {
+        "all_probes": 0,
+        "ending": 48,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5376,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 0,
+        "probe_wrong": 336,
+        "repeat": 96,
+        "short_miss": 0,
+        "sweep": 96,
+        "worlds": 48,
+        "wrong": 336
+      },
+      "outer": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5376,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 0,
+        "probe_wrong": 96,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 48,
+        "worlds": 48,
+        "wrong": 96
+      },
+      "point": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 138,
+        "needs": 5376,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 138,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 138,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "upper": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5376,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      }
+    },
+    "ttl16_desc": {
+      "base": {
+        "all_probes": 0,
+        "ending": 48,
+        "items": 11472,
+        "last_error": 48,
+        "miss": 384,
+        "needs": 5376,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 384,
+        "probe_wrong": 48,
+        "repeat": 144,
+        "short_miss": 48,
+        "sweep": 144,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "inner": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 48,
+        "needs": 5376,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 48,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 48,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "keep": {
+        "all_probes": 0,
+        "ending": 48,
+        "items": 11472,
+        "last_error": 48,
+        "miss": 5376,
+        "needs": 5376,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 384,
+        "probe_wrong": 0,
+        "repeat": 144,
+        "short_miss": 48,
+        "sweep": 144,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "locked": {
+        "all_probes": 0,
+        "ending": 48,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5376,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 0,
+        "probe_wrong": 336,
+        "repeat": 96,
+        "short_miss": 0,
+        "sweep": 96,
+        "worlds": 48,
+        "wrong": 336
+      },
+      "outer": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5376,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 0,
+        "probe_wrong": 144,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 96,
+        "worlds": 48,
+        "wrong": 144
+      },
+      "point": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 138,
+        "needs": 5376,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 138,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 138,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "upper": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5376,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      }
+    },
+    "ttl20_asc": {
+      "base": {
+        "all_probes": 0,
+        "ending": 48,
+        "items": 11472,
+        "last_error": 48,
+        "miss": 480,
+        "needs": 5472,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 480,
+        "probe_wrong": 48,
+        "repeat": 192,
+        "short_miss": 48,
+        "sweep": 192,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "inner": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 170,
+        "needs": 5472,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 170,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 170,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "keep": {
+        "all_probes": 0,
+        "ending": 48,
+        "items": 11472,
+        "last_error": 48,
+        "miss": 5472,
+        "needs": 5472,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 480,
+        "probe_wrong": 0,
+        "repeat": 192,
+        "short_miss": 48,
+        "sweep": 192,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "locked": {
+        "all_probes": 0,
+        "ending": 48,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5472,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 0,
+        "probe_wrong": 240,
+        "repeat": 48,
+        "short_miss": 0,
+        "sweep": 48,
+        "worlds": 48,
+        "wrong": 240
+      },
+      "outer": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5472,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 0,
+        "probe_wrong": 96,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 48,
+        "worlds": 48,
+        "wrong": 96
+      },
+      "point": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 186,
+        "needs": 5472,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 186,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 186,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "upper": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5472,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      }
+    },
+    "ttl20_desc": {
+      "base": {
+        "all_probes": 0,
+        "ending": 48,
+        "items": 11472,
+        "last_error": 48,
+        "miss": 480,
+        "needs": 5472,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 480,
+        "probe_wrong": 48,
+        "repeat": 192,
+        "short_miss": 48,
+        "sweep": 192,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "inner": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 48,
+        "needs": 5472,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 48,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 48,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "keep": {
+        "all_probes": 0,
+        "ending": 48,
+        "items": 11472,
+        "last_error": 48,
+        "miss": 5472,
+        "needs": 5472,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 480,
+        "probe_wrong": 0,
+        "repeat": 192,
+        "short_miss": 48,
+        "sweep": 192,
+        "worlds": 48,
+        "wrong": 0
+      },
+      "locked": {
+        "all_probes": 0,
+        "ending": 48,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5472,
+        "no_need": 0,
+        "opening": 96,
+        "perfect": 0,
+        "probe_miss": 0,
+        "probe_wrong": 240,
+        "repeat": 48,
+        "short_miss": 0,
+        "sweep": 48,
+        "worlds": 48,
+        "wrong": 240
+      },
+      "outer": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5472,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 0,
+        "probe_wrong": 96,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 48,
+        "worlds": 48,
+        "wrong": 96
+      },
+      "point": {
+        "all_probes": 0,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 186,
+        "needs": 5472,
+        "no_need": 0,
+        "opening": 48,
+        "perfect": 0,
+        "probe_miss": 186,
+        "probe_wrong": 48,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 186,
+        "worlds": 48,
+        "wrong": 48
+      },
+      "upper": {
+        "all_probes": 48,
+        "ending": 0,
+        "items": 11472,
+        "last_error": 0,
+        "miss": 0,
+        "needs": 5472,
+        "no_need": 0,
+        "opening": 0,
+        "perfect": 48,
+        "probe_miss": 0,
+        "probe_wrong": 0,
+        "repeat": 0,
+        "short_miss": 0,
+        "sweep": 0,
+        "worlds": 48,
+        "wrong": 0
+      }
+    }
+  },
+  "paired": {
+    "stay_ttl12_1": {
+      "base": 96,
+      "inner": 96,
+      "keep": 96,
+      "locked": 96,
+      "outer": 96,
+      "pairs": 96,
+      "point": 96
+    },
+    "stay_ttl16_1": {
+      "base": 96,
+      "inner": 96,
+      "keep": 96,
+      "locked": 96,
+      "outer": 96,
+      "pairs": 96,
+      "point": 96
+    },
+    "stay_ttl20_1": {
+      "base": 96,
+      "inner": 96,
+      "keep": 96,
+      "locked": 96,
+      "outer": 96,
+      "pairs": 96,
+      "point": 96
+    },
+    "ttl12_once_3": {
+      "base": 96,
+      "inner": 96,
+      "keep": 96,
+      "locked": 96,
+      "outer": 96,
+      "pairs": 96,
+      "point": 96
+    },
+    "ttl16_once_3": {
+      "base": 96,
+      "inner": 96,
+      "keep": 96,
+      "locked": 96,
+      "outer": 96,
+      "pairs": 96,
+      "point": 96
+    },
+    "ttl20_once_3": {
+      "base": 96,
+      "inner": 96,
+      "keep": 96,
+      "locked": 96,
+      "outer": 96,
+      "pairs": 96,
+      "point": 96
+    }
+  },
+  "physical": {
+    "once": {
+      "conflicting_lookups": 1152,
+      "conflicting_trials": 96,
+      "drop_rescue": 96,
+      "empty_all_later_x": 96,
+      "empty_events": 2688,
+      "empty_last": 96,
+      "first_long_wrong": 96,
+      "first_short_wrong": 96,
+      "last_conflict": 96,
+      "no_empty": 0,
+      "no_reset": 0,
+      "training_diff": 0,
+      "trials": 96
+    },
+    "stay": {
+      "conflicting_lookups": 0,
+      "conflicting_trials": 0,
+      "drop_rescue": 0,
+      "empty_all_later_x": 0,
+      "empty_events": 0,
+      "empty_last": 0,
+      "first_long_wrong": 0,
+      "first_short_wrong": 0,
+      "last_conflict": 0,
+      "no_empty": 96,
+      "no_reset": 96,
+      "training_diff": 0,
+      "trials": 96
+    },
+    "ttl12": {
+      "conflicting_lookups": 0,
+      "conflicting_trials": 0,
+      "drop_rescue": 96,
+      "empty_all_later_x": 96,
+      "empty_events": 2688,
+      "empty_last": 96,
+      "first_long_wrong": 96,
+      "first_short_wrong": 96,
+      "last_conflict": 0,
+      "no_empty": 0,
+      "no_reset": 0,
+      "training_diff": 0,
+      "trials": 96
+    },
+    "ttl16": {
+      "conflicting_lookups": 0,
+      "conflicting_trials": 0,
+      "drop_rescue": 96,
+      "empty_all_later_x": 96,
+      "empty_events": 2688,
+      "empty_last": 96,
+      "first_long_wrong": 96,
+      "first_short_wrong": 96,
+      "last_conflict": 0,
+      "no_empty": 0,
+      "no_reset": 0,
+      "training_diff": 0,
+      "trials": 96
+    },
+    "ttl20": {
+      "conflicting_lookups": 0,
+      "conflicting_trials": 0,
+      "drop_rescue": 96,
+      "empty_all_later_x": 96,
+      "empty_events": 2688,
+      "empty_last": 96,
+      "first_long_wrong": 96,
+      "first_short_wrong": 96,
+      "last_conflict": 0,
+      "no_empty": 0,
+      "no_reset": 0,
+      "training_diff": 0,
+      "trials": 96
+    }
+  },
+  "training": {
+    "actions": {
+      "base": {
+        "items": 396,
+        "miss": 63,
+        "needs": 189,
+        "no_need": 0,
+        "perfect": 0,
+        "worlds": 6,
+        "wrong": 0
+      },
+      "inner": {
+        "items": 396,
+        "miss": 63,
+        "needs": 189,
+        "no_need": 0,
+        "perfect": 0,
+        "worlds": 6,
+        "wrong": 0
+      },
+      "keep": {
+        "items": 396,
+        "miss": 189,
+        "needs": 189,
+        "no_need": 0,
+        "perfect": 0,
+        "worlds": 6,
+        "wrong": 0
+      },
+      "locked": {
+        "items": 396,
+        "miss": 63,
+        "needs": 189,
+        "no_need": 0,
+        "perfect": 0,
+        "worlds": 6,
+        "wrong": 0
+      },
+      "outer": {
+        "items": 396,
+        "miss": 63,
+        "needs": 189,
+        "no_need": 0,
+        "perfect": 0,
+        "worlds": 6,
+        "wrong": 0
+      },
+      "point": {
+        "items": 396,
+        "miss": 63,
+        "needs": 189,
+        "no_need": 0,
+        "perfect": 0,
+        "worlds": 6,
+        "wrong": 0
+      },
+      "upper": {
+        "items": 396,
+        "miss": 0,
+        "needs": 189,
+        "no_need": 0,
+        "perfect": 6,
+        "worlds": 6,
+        "wrong": 0
+      }
+    },
+    "end": {
+      "base": {
+        "earliest": 435,
+        "latest": 435,
+        "total": 2610
+      },
+      "inner": {
+        "earliest": 435,
+        "latest": 435,
+        "total": 2610
+      },
+      "keep": {
+        "earliest": 435,
+        "latest": 436,
+        "total": 2614
+      },
+      "locked": {
+        "earliest": 435,
+        "latest": 435,
+        "total": 2610
+      },
+      "outer": {
+        "earliest": 435,
+        "latest": 435,
+        "total": 2610
+      },
+      "point": {
+        "earliest": 435,
+        "latest": 435,
+        "total": 2610
+      },
+      "upper": {
+        "earliest": 435,
+        "latest": 435,
+        "total": 2610
+      }
+    },
+    "fees": {
+      "base": {
+        "A": {
+          "delta": -362,
+          "equal": 255,
+          "faster": 141,
+          "items": 396,
+          "max": 18,
+          "over6": 234,
+          "slower": 0,
+          "total": 3909
+        },
+        "B": {
+          "delta": -362,
+          "equal": 255,
+          "faster": 141,
+          "items": 396,
+          "max": 16,
+          "over6": 205,
+          "slower": 0,
+          "total": 3117
+        },
+        "C": {
+          "delta": 394,
+          "equal": 255,
+          "faster": 15,
+          "items": 396,
+          "max": 16,
+          "over6": 215,
+          "slower": 126,
+          "total": 3531
+        },
+        "local_A": {
+          "delta": -378,
+          "equal": 270,
+          "faster": 126,
+          "items": 396,
+          "max": 4,
+          "over6": 0,
+          "slower": 0,
+          "total": 585
+        },
+        "local_B": {
+          "delta": -252,
+          "equal": 270,
+          "faster": 126,
+          "items": 396,
+          "max": 3,
+          "over6": 0,
+          "slower": 0,
+          "total": 522
+        }
+      },
+      "inner": {
+        "A": {
+          "delta": -362,
+          "equal": 255,
+          "faster": 141,
+          "items": 396,
+          "max": 18,
+          "over6": 234,
+          "slower": 0,
+          "total": 3909
+        },
+        "B": {
+          "delta": -362,
+          "equal": 255,
+          "faster": 141,
+          "items": 396,
+          "max": 16,
+          "over6": 205,
+          "slower": 0,
+          "total": 3117
+        },
+        "C": {
+          "delta": 394,
+          "equal": 255,
+          "faster": 15,
+          "items": 396,
+          "max": 16,
+          "over6": 215,
+          "slower": 126,
+          "total": 3531
+        },
+        "local_A": {
+          "delta": -378,
+          "equal": 270,
+          "faster": 126,
+          "items": 396,
+          "max": 4,
+          "over6": 0,
+          "slower": 0,
+          "total": 585
+        },
+        "local_B": {
+          "delta": -252,
+          "equal": 270,
+          "faster": 126,
+          "items": 396,
+          "max": 3,
+          "over6": 0,
+          "slower": 0,
+          "total": 522
+        }
+      },
+      "keep": {
+        "A": {
+          "delta": 0,
+          "equal": 396,
+          "faster": 0,
+          "items": 396,
+          "max": 18,
+          "over6": 336,
+          "slower": 0,
+          "total": 4271
+        },
+        "B": {
+          "delta": 0,
+          "equal": 396,
+          "faster": 0,
+          "items": 396,
+          "max": 16,
+          "over6": 212,
+          "slower": 0,
+          "total": 3479
+        },
+        "C": {
+          "delta": 0,
+          "equal": 396,
+          "faster": 0,
+          "items": 396,
+          "max": 16,
+          "over6": 208,
+          "slower": 0,
+          "total": 3137
+        },
+        "local_A": {
+          "delta": 0,
+          "equal": 396,
+          "faster": 0,
+          "items": 396,
+          "max": 4,
+          "over6": 0,
+          "slower": 0,
+          "total": 963
+        },
+        "local_B": {
+          "delta": 0,
+          "equal": 396,
+          "faster": 0,
+          "items": 396,
+          "max": 3,
+          "over6": 0,
+          "slower": 0,
+          "total": 774
+        }
+      },
+      "locked": {
+        "A": {
+          "delta": -362,
+          "equal": 255,
+          "faster": 141,
+          "items": 396,
+          "max": 18,
+          "over6": 234,
+          "slower": 0,
+          "total": 3909
+        },
+        "B": {
+          "delta": -362,
+          "equal": 255,
+          "faster": 141,
+          "items": 396,
+          "max": 16,
+          "over6": 205,
+          "slower": 0,
+          "total": 3117
+        },
+        "C": {
+          "delta": 394,
+          "equal": 255,
+          "faster": 15,
+          "items": 396,
+          "max": 16,
+          "over6": 215,
+          "slower": 126,
+          "total": 3531
+        },
+        "local_A": {
+          "delta": -378,
+          "equal": 270,
+          "faster": 126,
+          "items": 396,
+          "max": 4,
+          "over6": 0,
+          "slower": 0,
+          "total": 585
+        },
+        "local_B": {
+          "delta": -252,
+          "equal": 270,
+          "faster": 126,
+          "items": 396,
+          "max": 3,
+          "over6": 0,
+          "slower": 0,
+          "total": 522
+        }
+      },
+      "outer": {
+        "A": {
+          "delta": -362,
+          "equal": 255,
+          "faster": 141,
+          "items": 396,
+          "max": 18,
+          "over6": 234,
+          "slower": 0,
+          "total": 3909
+        },
+        "B": {
+          "delta": -362,
+          "equal": 255,
+          "faster": 141,
+          "items": 396,
+          "max": 16,
+          "over6": 205,
+          "slower": 0,
+          "total": 3117
+        },
+        "C": {
+          "delta": 394,
+          "equal": 255,
+          "faster": 15,
+          "items": 396,
+          "max": 16,
+          "over6": 215,
+          "slower": 126,
+          "total": 3531
+        },
+        "local_A": {
+          "delta": -378,
+          "equal": 270,
+          "faster": 126,
+          "items": 396,
+          "max": 4,
+          "over6": 0,
+          "slower": 0,
+          "total": 585
+        },
+        "local_B": {
+          "delta": -252,
+          "equal": 270,
+          "faster": 126,
+          "items": 396,
+          "max": 3,
+          "over6": 0,
+          "slower": 0,
+          "total": 522
+        }
+      },
+      "point": {
+        "A": {
+          "delta": -362,
+          "equal": 255,
+          "faster": 141,
+          "items": 396,
+          "max": 18,
+          "over6": 234,
+          "slower": 0,
+          "total": 3909
+        },
+        "B": {
+          "delta": -362,
+          "equal": 255,
+          "faster": 141,
+          "items": 396,
+          "max": 16,
+          "over6": 205,
+          "slower": 0,
+          "total": 3117
+        },
+        "C": {
+          "delta": 394,
+          "equal": 255,
+          "faster": 15,
+          "items": 396,
+          "max": 16,
+          "over6": 215,
+          "slower": 126,
+          "total": 3531
+        },
+        "local_A": {
+          "delta": -378,
+          "equal": 270,
+          "faster": 126,
+          "items": 396,
+          "max": 4,
+          "over6": 0,
+          "slower": 0,
+          "total": 585
+        },
+        "local_B": {
+          "delta": -252,
+          "equal": 270,
+          "faster": 126,
+          "items": 396,
+          "max": 3,
+          "over6": 0,
+          "slower": 0,
+          "total": 522
+        }
+      },
+      "upper": {
+        "A": {
+          "delta": -509,
+          "equal": 188,
+          "faster": 208,
+          "items": 396,
+          "max": 16,
+          "over6": 222,
+          "slower": 0,
+          "total": 3762
+        },
+        "B": {
+          "delta": -509,
+          "equal": 188,
+          "faster": 208,
+          "items": 396,
+          "max": 14,
+          "over6": 204,
+          "slower": 0,
+          "total": 2970
+        },
+        "C": {
+          "delta": 625,
+          "equal": 188,
+          "faster": 19,
+          "items": 396,
+          "max": 16,
+          "over6": 222,
+          "slower": 189,
+          "total": 3762
+        },
+        "local_A": {
+          "delta": -567,
+          "equal": 207,
+          "faster": 189,
+          "items": 396,
+          "max": 1,
+          "over6": 0,
+          "slower": 0,
+          "total": 396
+        },
+        "local_B": {
+          "delta": -378,
+          "equal": 207,
+          "faster": 189,
+          "items": 396,
+          "max": 1,
+          "over6": 0,
+          "slower": 0,
+          "total": 396
+        }
+      }
+    }
+  }
+}
