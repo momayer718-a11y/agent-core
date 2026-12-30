@@ -1,0 +1,20 @@
+[
+  {
+    "graphs": 4096,
+    "impossible": 23169,
+    "multiple_complete_examples": 28815,
+    "possible": 39039,
+    "returns": 4,
+    "takes": 3,
+    "tests": 62208
+  },
+  {
+    "graphs": 65536,
+    "impossible": 79080,
+    "multiple_complete_examples": 26168,
+    "possible": 51992,
+    "returns": 4,
+    "takes": 4,
+    "tests": 131072
+  }
+]
