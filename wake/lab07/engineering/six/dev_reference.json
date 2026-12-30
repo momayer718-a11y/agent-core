@@ -1,0 +1,42 @@
+{
+  "controls": {
+    "step_cautious_actual": {
+      "errors": 0,
+      "paired": 0,
+      "stops": 4
+    },
+    "step_relaxed_actual": {
+      "errors": 0,
+      "paired": 2,
+      "stops": 6
+    },
+    "trial_calendar_actual": {
+      "errors": 16,
+      "paired": 0,
+      "stops": 64
+    },
+    "trial_speed_actual": {
+      "errors": 2,
+      "paired": 2,
+      "stops": 4
+    }
+  },
+  "totals": {
+    "action_arms": 800,
+    "cases": 80,
+    "jobs": 1920,
+    "local_decisions": 21120
+  },
+  "visibility": {
+    "any_natural_loss": 8,
+    "distinct": 10,
+    "no_early": 4,
+    "one_receipt_pending": 0,
+    "pairs": 20,
+    "physically_distinct": 10,
+    "same_history": 6,
+    "seen": 10,
+    "seen_no_loss": 2,
+    "seen_with_loss": 8
+  }
+}
