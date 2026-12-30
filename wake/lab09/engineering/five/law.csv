@@ -1,0 +1,11 @@
+stage,class,runs,turned,joint,clean,harmed,shifted,first_gain_same,first_gain_later
+dev,never_split,64,0,0,0,0,0,0,0
+dev,too_late,0,0,0,0,0,0,0,0
+dev,no_repeat,32,32,0,0,32,32,0,0
+dev,immediate,256,256,256,256,0,256,256,0
+dev,later,160,160,160,0,0,160,0,160
+test,never_split,260,0,0,0,0,0,0,0
+test,too_late,148,0,0,0,0,0,0,0
+test,no_repeat,404,404,0,0,404,404,0,0
+test,immediate,3072,3072,3072,3072,0,3072,3072,0
+test,later,2388,2388,2388,0,0,2388,0,2388
