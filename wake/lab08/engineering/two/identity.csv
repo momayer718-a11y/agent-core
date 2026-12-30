@@ -1,0 +1,17 @@
+world,target,method,tp,fp,fn,tn,unanswered_yes,unanswered_no
+A,home,known,25376,0,0,74464,0,0
+A,home,paired,25376,0,0,74464,0,0
+A,home,same_print,25376,40136,0,34328,0,0
+A,home,unanimous,14685,0,0,64252,10691,10212
+A,stayed,known,0,0,0,99840,0,0
+A,stayed,paired,0,0,0,99840,0,0
+A,stayed,same_print,0,65512,0,34328,0,0
+A,stayed,unanimous,0,0,0,99816,0,24
+B,home,known,24897,0,0,74943,0,0
+B,home,paired,14685,10691,10212,64252,0,0
+B,home,same_print,24897,40615,0,34328,0,0
+B,home,unanimous,14685,0,0,64252,10212,10691
+B,stayed,known,24,0,0,99816,0,0
+B,stayed,paired,0,0,24,99816,0,0
+B,stayed,same_print,24,65488,0,34328,0,0
+B,stayed,unanimous,0,0,0,99816,24,0
