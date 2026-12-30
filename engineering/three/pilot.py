@@ -55,6 +55,7 @@ class Desk:
             [sys.executable, "-B", "-m", "corework", "compare", str(f)],
             text=True,
             capture_output=True,
+            check=False,
             timeout=30,
         )
         if response.returncode == 0:

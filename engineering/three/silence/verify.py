@@ -32,7 +32,8 @@ def check():
     assert tables == [{2:{True},3:{True},4:{False},6:{False}},
                       {2:{True},3:{True},5:{False},7:{False}}]
     decide = {k: belts.policy(k, tables) for k in belts.RULES}
-    see = lambda k,v,w: next(belts.trace([(v,w)], decide[k]))
+    def see(k, v, w):
+        return next(belts.trace([(v,w)], decide[k]))
     assert see('stop',6,2) == see('stop',6,6) == ((2,3),False,None)
     assert see('all',6,2)[2] is False and see('all',6,6)[2] is True
     assert see('table12',4,4)[2] is False and see('table12',5,5)[2] is True
