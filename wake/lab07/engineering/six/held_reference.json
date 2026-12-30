@@ -1,0 +1,39 @@
+{
+  "controls": {
+    "checked_calendar_actual": {
+      "errors": 720,
+      "paired": 0,
+      "stops": 2880
+    },
+    "checked_cautious_actual": {
+      "errors": 0,
+      "paired": 0,
+      "stops": 216
+    },
+    "checked_relaxed_actual": {
+      "errors": 64,
+      "paired": 32,
+      "stops": 504
+    }
+  },
+  "totals": {
+    "action_arms": 38880,
+    "cases": 5184,
+    "jobs": 165888,
+    "local_decisions": 1410048
+  },
+  "visibility": {
+    "any_natural_loss": 432,
+    "distinct": 248,
+    "late": 88,
+    "no_early": 216,
+    "no_next": 360,
+    "one_receipt_pending": 48,
+    "pairs": 1296,
+    "physically_distinct": 504,
+    "same_history": 384,
+    "seen": 248,
+    "seen_no_loss": 32,
+    "seen_with_loss": 216
+  }
+}
