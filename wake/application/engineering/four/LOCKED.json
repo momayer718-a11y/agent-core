@@ -1,0 +1,41 @@
+{
+  "calibration": {
+    "queue": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "slots": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "capacity": 3,
+  "max_offer": 2,
+  "names": [
+    "J",
+    "K"
+  ],
+  "old": 1,
+  "rules": {
+    "all_spans": [
+      "span",
+      0
+    ],
+    "allow_one": [
+      "span",
+      1
+    ],
+    "allow_two": [
+      "span",
+      2
+    ],
+    "single": [
+      "point",
+      0
+    ]
+  }
+}
