@@ -1,0 +1,10 @@
+device,feedback,runs,first_options,first_fixed,maybe_clean,hidden_loss,earlier_hidden,narrower,naive_width,paired_width,naive_positive,naive_negative,naive_tie,naive_ambiguous,paired_positive,paired_negative,paired_tie,paired_ambiguous
+local,full,4104,4104,4104,96,0,0,0,0,0,3408,48,648,0,3408,48,648,0
+local,lost,4104,69768,0,4104,4008,0,2016,27648,22080,0,0,24,4080,0,0,24,4080
+local,stripe,4104,23176,0,336,240,1764,1344,13824,11040,0,0,24,4080,264,0,72,3768
+rank,full,4104,4104,4104,240,0,0,0,0,0,2568,360,1176,0,2568,360,1176,0
+rank,lost,4104,69768,0,4104,3864,0,2016,27648,22080,0,0,24,4080,0,0,24,4080
+rank,stripe,4104,25088,0,600,360,1572,1344,13824,11040,0,0,24,4080,192,0,72,3840
+silent,full,384,384,384,0,0,0,0,0,0,0,0,384,0,0,0,384,0
+silent,lost,384,6528,0,384,384,0,0,0,0,0,0,384,0,0,0,384,0
+silent,stripe,384,2688,16,192,192,0,0,0,0,0,0,384,0,0,0,384,0
