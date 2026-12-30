@@ -1,0 +1,9 @@
+world,left,right,runs,same_through_request,different_answer,no_error_in_either
+pan_coded,physical,meter,6561,6561,5265,1296
+pan_coded,hidden,quiet,6561,6561,5265,1296
+pan_plain,physical,meter,6561,6561,5265,1296
+pan_plain,hidden,quiet,6561,6561,5265,1296
+wheel_coded,physical,meter,6561,6561,5265,1296
+wheel_coded,hidden,quiet,6561,6561,5265,1296
+wheel_plain,physical,meter,6561,6561,5265,1296
+wheel_plain,hidden,quiet,6561,6561,5265,1296
