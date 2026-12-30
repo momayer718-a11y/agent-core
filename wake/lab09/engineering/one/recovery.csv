@@ -1,0 +1,8 @@
+case,epochs,request,allowed,reason
+complete_before,1Y,1,1,granted
+partial_after,1Y,1,1,granted
+full_after,1Y.2N,1,0,stale_epoch
+revocation_itself,1Y.2N,2,0,revoked
+replayed_old,2N.1Y.1Y,1,0,stale_epoch
+new_authority_old_request,1Y.2N.3Y,1,0,stale_epoch
+new_authority_new_request,1Y.2N.3Y,3,1,granted
