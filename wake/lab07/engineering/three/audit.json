@@ -1,0 +1,45 @@
+{
+  "census": [
+    {
+      "all_required_over": 0,
+      "any_member_under": 0,
+      "cycles_checked": 0,
+      "nodes": 1,
+      "plans": 1,
+      "snapshots": 2,
+      "union_of_singletons_under": 0
+    },
+    {
+      "all_required_over": 0,
+      "any_member_under": 0,
+      "cycles_checked": 1,
+      "nodes": 2,
+      "plans": 3,
+      "snapshots": 12,
+      "union_of_singletons_under": 0
+    },
+    {
+      "all_required_over": 36,
+      "any_member_under": 24,
+      "cycles_checked": 451,
+      "nodes": 3,
+      "plans": 61,
+      "snapshots": 488,
+      "union_of_singletons_under": 6
+    },
+    {
+      "all_required_over": 95256,
+      "any_member_under": 50688,
+      "cycles_checked": 0,
+      "nodes": 4,
+      "plans": 30111,
+      "snapshots": 481776,
+      "union_of_singletons_under": 21360
+    }
+  ],
+  "stress": {
+    "chain": 100000,
+    "cycle_with_bypass_rejected": true,
+    "width": 20000
+  }
+}
