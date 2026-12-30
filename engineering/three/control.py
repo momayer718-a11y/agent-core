@@ -71,9 +71,9 @@ def sums(queries, wrong, signal, unknown):
     if caught:
         head = 1 + max((k for k in range(first) if (q, k) not in signal), default=-1)
     rate = {
-        k: Fraction(len(I & skipped), len(I))
+        k: Fraction(len(indexes & skipped), len(indexes))
         for k in set(queries)
-        for I in [{j for j, x in enumerate(queries) if x == k}]
+        for indexes in [{j for j, x in enumerate(queries) if x == k}]
     }
     return dict(
         jobs=n,
