@@ -1,0 +1,100 @@
+[
+  {
+    "label": "刚接到计划，八项均未开始",
+    "rows": [
+      {"id": "journal", "title": "保存计划和操作记录", "depends": [], "state": "todo", "reason": ""},
+      {"id": "grants", "title": "核对本轮授权", "depends": [], "state": "todo", "reason": ""},
+      {"id": "catalog", "title": "检查可用能力", "depends": [], "state": "todo", "reason": ""},
+      {"id": "impact", "title": "列出受变更影响的工作", "depends": ["journal"], "state": "todo", "reason": ""},
+      {"id": "signals", "title": "整理隐性依赖候选", "depends": ["journal"], "state": "todo", "reason": ""},
+      {"id": "receipts", "title": "核对样件的收件结果", "depends": ["journal", "grants"], "state": "todo", "reason": ""},
+      {"id": "handoff", "title": "确定后续工作顺序", "depends": ["receipts", "catalog", "impact", "signals"], "state": "todo", "reason": ""},
+      {"id": "terminal", "title": "生成中文交接清单", "depends": ["handoff"], "state": "todo", "reason": ""}
+    ],
+    "summary": {"complete": false, "next": ["journal", "grants", "catalog"], "hold": ["impact", "signals", "receipts", "handoff", "terminal"], "reusable": [], "review": []}
+  },
+  {
+    "label": "换宿主时原交付缺少回执，另有产物待核",
+    "rows": [
+      {"id": "journal", "title": "保存计划和操作记录", "depends": [], "state": "verified", "reason": ""},
+      {"id": "grants", "title": "核对本轮授权", "depends": [], "state": "verified", "reason": ""},
+      {"id": "catalog", "title": "检查可用能力", "depends": [], "state": "blocked", "reason": "缺少能力测试记录"},
+      {"id": "impact", "title": "列出受变更影响的工作", "depends": ["journal"], "state": "submitted", "reason": "影响清单已交，尚待独立核验"},
+      {"id": "signals", "title": "整理隐性依赖候选", "depends": ["journal"], "state": "todo", "reason": ""},
+      {"id": "receipts", "title": "核对样件的收件结果", "depends": ["journal", "grants"], "state": "unknown", "reason": "原交付结束前连接中断，未收到回执"},
+      {"id": "handoff", "title": "确定后续工作顺序", "depends": ["receipts", "catalog", "impact", "signals"], "state": "todo", "reason": ""},
+      {"id": "terminal", "title": "生成中文交接清单", "depends": ["handoff"], "state": "todo", "reason": ""}
+    ],
+    "summary": {"complete": false, "next": ["signals"], "hold": ["catalog", "receipts", "handoff", "terminal"], "reusable": ["journal", "grants"], "review": ["impact"]}
+  },
+  {
+    "label": "独立事项已处理，只剩原交付结果未明及后续工作",
+    "rows": [
+      {"id": "journal", "title": "保存计划和操作记录", "depends": [], "state": "verified", "reason": ""},
+      {"id": "grants", "title": "核对本轮授权", "depends": [], "state": "verified", "reason": ""},
+      {"id": "catalog", "title": "检查可用能力", "depends": [], "state": "verified", "reason": ""},
+      {"id": "impact", "title": "列出受变更影响的工作", "depends": ["journal"], "state": "verified", "reason": ""},
+      {"id": "signals", "title": "整理隐性依赖候选", "depends": ["journal"], "state": "verified", "reason": ""},
+      {"id": "receipts", "title": "核对样件的收件结果", "depends": ["journal", "grants"], "state": "unknown", "reason": "接收处尚无可核对的结果"},
+      {"id": "handoff", "title": "确定后续工作顺序", "depends": ["receipts", "catalog", "impact", "signals"], "state": "todo", "reason": ""},
+      {"id": "terminal", "title": "生成中文交接清单", "depends": ["handoff"], "state": "todo", "reason": ""}
+    ],
+    "summary": {"complete": false, "next": [], "hold": ["receipts", "handoff", "terminal"], "reusable": ["journal", "grants", "catalog", "impact", "signals"], "review": []}
+  },
+  {
+    "label": "收件证据已交，等待独立核验",
+    "rows": [
+      {"id": "journal", "title": "保存计划和操作记录", "depends": [], "state": "verified", "reason": ""},
+      {"id": "grants", "title": "核对本轮授权", "depends": [], "state": "verified", "reason": ""},
+      {"id": "catalog", "title": "检查可用能力", "depends": [], "state": "verified", "reason": ""},
+      {"id": "impact", "title": "列出受变更影响的工作", "depends": ["journal"], "state": "verified", "reason": ""},
+      {"id": "signals", "title": "整理隐性依赖候选", "depends": ["journal"], "state": "verified", "reason": ""},
+      {"id": "receipts", "title": "核对样件的收件结果", "depends": ["journal", "grants"], "state": "submitted", "reason": "已有独立收件凭据，尚待核验"},
+      {"id": "handoff", "title": "确定后续工作顺序", "depends": ["receipts", "catalog", "impact", "signals"], "state": "todo", "reason": ""},
+      {"id": "terminal", "title": "生成中文交接清单", "depends": ["handoff"], "state": "todo", "reason": ""}
+    ],
+    "summary": {"complete": false, "next": [], "hold": ["handoff", "terminal"], "reusable": ["journal", "grants", "catalog", "impact", "signals"], "review": ["receipts"]}
+  },
+  {
+    "label": "收件核验通过，可以接续",
+    "rows": [
+      {"id": "journal", "title": "保存计划和操作记录", "depends": [], "state": "verified", "reason": ""},
+      {"id": "grants", "title": "核对本轮授权", "depends": [], "state": "verified", "reason": ""},
+      {"id": "catalog", "title": "检查可用能力", "depends": [], "state": "verified", "reason": ""},
+      {"id": "impact", "title": "列出受变更影响的工作", "depends": ["journal"], "state": "verified", "reason": ""},
+      {"id": "signals", "title": "整理隐性依赖候选", "depends": ["journal"], "state": "verified", "reason": ""},
+      {"id": "receipts", "title": "核对样件的收件结果", "depends": ["journal", "grants"], "state": "verified", "reason": ""},
+      {"id": "handoff", "title": "确定后续工作顺序", "depends": ["receipts", "catalog", "impact", "signals"], "state": "todo", "reason": ""},
+      {"id": "terminal", "title": "生成中文交接清单", "depends": ["handoff"], "state": "todo", "reason": ""}
+    ],
+    "summary": {"complete": false, "next": ["handoff"], "hold": ["terminal"], "reusable": ["journal", "grants", "catalog", "impact", "signals", "receipts"], "review": []}
+  },
+  {
+    "label": "所有产物均已核验",
+    "rows": [
+      {"id": "journal", "title": "保存计划和操作记录", "depends": [], "state": "verified", "reason": ""},
+      {"id": "grants", "title": "核对本轮授权", "depends": [], "state": "verified", "reason": ""},
+      {"id": "catalog", "title": "检查可用能力", "depends": [], "state": "verified", "reason": ""},
+      {"id": "impact", "title": "列出受变更影响的工作", "depends": ["journal"], "state": "verified", "reason": ""},
+      {"id": "signals", "title": "整理隐性依赖候选", "depends": ["journal"], "state": "verified", "reason": ""},
+      {"id": "receipts", "title": "核对样件的收件结果", "depends": ["journal", "grants"], "state": "verified", "reason": ""},
+      {"id": "handoff", "title": "确定后续工作顺序", "depends": ["receipts", "catalog", "impact", "signals"], "state": "verified", "reason": ""},
+      {"id": "terminal", "title": "生成中文交接清单", "depends": ["handoff"], "state": "verified", "reason": ""}
+    ],
+    "summary": {"complete": true, "next": [], "hold": [], "reusable": ["journal", "grants", "catalog", "impact", "signals", "receipts", "handoff", "terminal"], "review": []}
+  },
+  {
+    "label": "后来发现授权记录冲突，影响清单也已失效",
+    "rows": [
+      {"id": "journal", "title": "保存计划和操作记录", "depends": [], "state": "verified", "reason": ""},
+      {"id": "grants", "title": "核对本轮授权", "depends": [], "state": "conflict", "reason": "同一代存在相反记录"},
+      {"id": "catalog", "title": "检查可用能力", "depends": [], "state": "verified", "reason": ""},
+      {"id": "impact", "title": "列出受变更影响的工作", "depends": ["journal"], "state": "stale", "reason": "变更范围已经调整"},
+      {"id": "signals", "title": "整理隐性依赖候选", "depends": ["journal"], "state": "verified", "reason": ""},
+      {"id": "receipts", "title": "核对样件的收件结果", "depends": ["journal", "grants"], "state": "verified", "reason": "只保留了上轮核验记录"},
+      {"id": "handoff", "title": "确定后续工作顺序", "depends": ["receipts", "catalog", "impact", "signals"], "state": "verified", "reason": ""},
+      {"id": "terminal", "title": "生成中文交接清单", "depends": ["handoff"], "state": "verified", "reason": ""}
+    ],
+    "summary": {"complete": false, "next": ["impact"], "hold": ["grants", "receipts", "handoff", "terminal"], "reusable": ["journal", "catalog", "signals"], "review": []}
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "acceptance": {
+    "focus": [
+      "journal",
+      "impact",
+      "receipts",
+      "receipts",
+      "handoff",
+      null,
+      "impact"
+    ],
+    "old_consistent_snapshot": "accepted",
+    "old_summary_new_rows": "rejected",
+    "unknown_next_swap": "rejected"
+  },
+  "sizes": [
+    {
+      "complete": 1,
+      "dag": 1,
+      "duplicate": 7,
+      "inverted": 7,
+      "misplaced": 21,
+      "missing": 7,
+      "valid": 7
+    },
+    {
+      "complete": 3,
+      "cycles": 1,
+      "dag": 3,
+      "duplicate": 294,
+      "inverted": 147,
+      "misplaced": 882,
+      "missing": 294,
+      "swaps": 88,
+      "unknown_promoted": 8,
+      "valid": 147
+    },
+    {
+      "complete": 25,
+      "cycles": 39,
+      "dag": 25,
+      "duplicate": 25725,
+      "inverted": 8575,
+      "misplaced": 77175,
+      "missing": 25725,
+      "shallow_error": 144,
+      "shallow_next": 72,
+      "shallow_reusable": 36,
+      "shallow_review": 36,
+      "swaps": 12540,
+      "unknown_promoted": 1056,
+      "valid": 8575
+    }
+  ],
+  "total": {
+    "complete": 29,
+    "cycles": 40,
+    "dag": 29,
+    "duplicate": 26026,
+    "inverted": 8729,
+    "misplaced": 78078,
+    "missing": 26026,
+    "shallow_error": 144,
+    "shallow_next": 72,
+    "shallow_reusable": 36,
+    "shallow_review": 36,
+    "swaps": 12628,
+    "unknown_promoted": 1064,
+    "valid": 8729
+  }
+}
