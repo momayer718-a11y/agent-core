@@ -1,0 +1,4 @@
+rule,cases,idle,no_opportunity,no_habit,harmed,improved,same,harm_with_lower_total,congestion,size,old,moves,jams,openings,possible,applied,harmful,flat,missed,edge,both_single,erased,slower,faster,change,success,diff_erase,added_erase,removed_erase,diff_swap,added_swap,removed_swap,diff_opposite,added_opposite,removed_opposite,diff_early,added_early,removed_early
+bar,13824,11136,12480,4608,1344,1344,11136,0,1344,138240,9216,5376,1344,4032,2688,2688,2688,0,0,804,1884,2688,4032,9184,-1568,472,2688,0,2688,3552,1776,1776,2880,192,1944,4320,1632,0
+spring,13824,11808,12480,4608,672,1344,11808,0,1344,138240,9216,4032,0,4032,2688,2688,1344,0,0,600,1416,2016,1344,8736,-8736,472,2016,0,2016,2976,1488,1488,2136,120,1536,3264,1248,0
+short,13824,12024,12480,4608,600,1200,12024,0,1200,138240,9216,3600,0,4032,2688,2400,1200,0,288,540,1260,1800,1200,7800,-7800,420,1800,0,1800,3024,1512,1512,1872,72,1464,2880,1080,0
