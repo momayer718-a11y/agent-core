@@ -1,0 +1,54 @@
+{
+  "desk": {
+    "conflict": [
+      "birch",
+      "oak"
+    ],
+    "first": "ambiguous",
+    "late": "consistent",
+    "minimal": [
+      [
+        "inlet"
+      ]
+    ],
+    "pending": [
+      "birch",
+      "oak"
+    ],
+    "received": [
+      33,
+      35
+    ],
+    "sides": {
+      "A": {
+        "change": -2,
+        "late": -1,
+        "worst": -2
+      },
+      "B": {
+        "change": 0,
+        "late": 0,
+        "worst": 0
+      },
+      "C": {
+        "change": 1,
+        "late": 1,
+        "worst": 0
+      }
+    },
+    "slower": [
+      "c"
+    ],
+    "then": "ambiguous",
+    "without": {
+      "birch": "ambiguous",
+      "elm": "unseen",
+      "lime": "consistent"
+    }
+  },
+  "writers": {
+    "cuts_per_copy": 2,
+    "different_success": 1,
+    "same_success": 2
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "cuts": [
+    {
+      "available": 126,
+      "clash": [
+        "r24",
+        "r108"
+      ],
+      "pending": [
+        "r9"
+      ],
+      "state": "conflict"
+    },
+    {
+      "available": 127,
+      "clash": [
+        "r24",
+        "r108"
+      ],
+      "pending": [],
+      "state": "conflict"
+    }
+  ],
+  "history": "e9a780718e98a8a0ab41be1062139a6012e3349c6a7924b6214fb6e860234db3",
+  "messages": 128,
+  "pressure": 526,
+  "received": [
+    511,
+    512
+  ],
+  "straight": 58
+}
