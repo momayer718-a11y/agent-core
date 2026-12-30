@@ -1,0 +1,104 @@
+{
+  "handoff": {
+    "affected": "cedar2",
+    "conflicts": {
+      "depth": 16,
+      "first": {
+        "jobs": [
+          "cedar1",
+          "reed1"
+        ],
+        "recent": []
+      },
+      "groups": 5,
+      "min_disagreements": 1,
+      "repeated": 1
+    },
+    "cuts": [
+      11,
+      12
+    ],
+    "horizon": {
+      "arrived": [
+        "cedar1",
+        "cedar2",
+        "cedar3"
+      ],
+      "at": 24,
+      "delayed": false,
+      "eligible": true,
+      "id": "cedar3",
+      "recent": [
+        [
+          1,
+          2
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "returned": [
+        "cedar1",
+        "cedar2"
+      ]
+    },
+    "older_preserved": true,
+    "rejected": 7,
+    "retried": true,
+    "scores": {
+      "base": {
+        "cedar": {
+          "late": 0,
+          "total": 12,
+          "worst": 4
+        },
+        "reed": {
+          "late": 3,
+          "total": 15,
+          "worst": 5
+        }
+      },
+      "trial": {
+        "cedar": {
+          "late": 1,
+          "total": 10,
+          "worst": 7
+        },
+        "reed": {
+          "late": 0,
+          "total": 5,
+          "worst": 3
+        }
+      }
+    },
+    "verdict": {
+      "better": [
+        "reed"
+      ],
+      "clean_joint": false,
+      "cleared_no_later": true,
+      "end_delta": -2,
+      "harmed": [
+        "cedar"
+      ],
+      "joint": false,
+      "net": 12,
+      "neutral": [],
+      "no_slower": false
+    }
+  },
+  "processes": {
+    "accepted": 1,
+    "conflicts": 1,
+    "interruptions": [
+      "before_commit",
+      "after_commit"
+    ],
+    "recoveries": [
+      2,
+      3
+    ],
+    "retried": true
+  }
+}

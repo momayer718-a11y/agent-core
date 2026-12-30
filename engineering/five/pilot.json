@@ -1,0 +1,1319 @@
+{
+  "cases": {
+    "dock-fresh-aligned": {
+      "days": [
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "d7e1b3199137c4eafcf674bd5cc7517be0b4cb94953304eab3774e854edb0d29",
+          "harmed": 0,
+          "held": 48,
+          "intentions": "522be969ffd36cf4300c9a8749247e74d4253da18eb319e507612b8ffe90054f",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 0,
+          "seed": 63001,
+          "slower": 40
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "f8784f5b2540c06041f999120734639950367269ee99b318af7c7fc467a6e517",
+          "harmed": 0,
+          "held": 61,
+          "intentions": "d47958b70a26893c056ff5229ea79e15cac97ecbc5b1e612525b1cc7a1955561",
+          "joint": 1,
+          "loss_days": 1,
+          "saved": 101,
+          "seed": 63002,
+          "slower": 34
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "d4689660df4a452e7f546d37f7e4af0f4247df5546c331df148701c9904c916e",
+          "harmed": 0,
+          "held": 61,
+          "intentions": "137f3f27103cf1bffdaa2b19997a8b32a1fd9951898e2bed52c8ab2aceea6943",
+          "joint": 1,
+          "loss_days": 1,
+          "saved": 53,
+          "seed": 63003,
+          "slower": 42
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 1,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "3b3ecee87c23a36d765cfe2b26136c3c4e4c59d8c36a8318c1711efcbe188033",
+          "harmed": 1,
+          "held": 55,
+          "intentions": "4ed4d4b610013ca3f5a1a7a6aef70db353086ee2d209ca3c849940dd2b5926c0",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -37,
+          "seed": 63004,
+          "slower": 52
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 1,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "f041b7af5cdfdfe017665d4f226e0b6427ee8e9df5a55bef5f362e29caf0b52c",
+          "harmed": 1,
+          "held": 62,
+          "intentions": "5402e234059d41337790405b4431db49fc913842c620160b6de0693ab68181ae",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 10,
+          "seed": 63005,
+          "slower": 50
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "289a9b4c252a2e4e7829807e4a0f415844dece6bdcf467978c18b4137da0e841",
+          "harmed": 0,
+          "held": 52,
+          "intentions": "c97c25eff1e3ba985b534158537e1e22ba0f35ecd1d59b9e0bb23944579e3658",
+          "joint": 1,
+          "loss_days": 1,
+          "saved": 56,
+          "seed": 63006,
+          "slower": 34
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "91f2c1e242c05e92c4e226d1a1e1da9c9d52c90d8769d3cb46472c31afe01e71",
+          "harmed": 1,
+          "held": 59,
+          "intentions": "b5f2163c53ea3a1a2b0a8540c1891adc2c06ab1437b20c96af324100338de502",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 7,
+          "seed": 63007,
+          "slower": 48
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "25b4a2ca89e9976063e650102a0ae1b68e4b41f033820f0b222619d4a4b071b5",
+          "harmed": 0,
+          "held": 62,
+          "intentions": "2f36974163146e484d30642e0147c00f2a653ad2ab22efa9b654e1eb7cff9be9",
+          "joint": 1,
+          "loss_days": 1,
+          "saved": 46,
+          "seed": 63008,
+          "slower": 44
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "324024013bbfc8f9c369ca589bd0cc828c133caab5f875ad55959fd7b8d067cf",
+          "harmed": 0,
+          "held": 63,
+          "intentions": "6e9a7e38a3f1420aaa733ea702096b2833615a5d0d9e71a59d28254792813fb1",
+          "joint": 1,
+          "loss_days": 1,
+          "saved": 63,
+          "seed": 63009,
+          "slower": 42
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "ae2abd188c9bcfdc80a9e8b3db924feb6cbffcc64ae99843e1fbf962f8ae9b8f",
+          "harmed": 1,
+          "held": 62,
+          "intentions": "708d97714be2aaf11d6c5ab8139fca2486b0e641fa973ffe979f4a0b0b853580",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -86,
+          "seed": 63010,
+          "slower": 66
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "98bd58c02b6b4fddf1e40b31ef96e03ee7ab68667921e545e8ef6103e398fee9",
+          "harmed": 1,
+          "held": 65,
+          "intentions": "a7739341ce34cf43aded0982b389f00553ce03389c4aac4cf2f48c245aded601",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 49,
+          "seed": 63011,
+          "slower": 46
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 1,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "332cd33645d29726625cb404d830f6c897e823e14be7208031aee6840e6b384c",
+          "harmed": 0,
+          "held": 65,
+          "intentions": "8a81a05664ec634b53abc5a1aa2044fc492e19bff987701c04bd35b75f71952b",
+          "joint": 1,
+          "loss_days": 1,
+          "saved": 25,
+          "seed": 63012,
+          "slower": 50
+        }
+      ],
+      "sums": {
+        "appear_inconsistent": 3,
+        "clean": 0,
+        "days": 12,
+        "harmed": 5,
+        "held": 715,
+        "joint": 6,
+        "saved": 287,
+        "slower": 548,
+        "unexplained": 3
+      }
+    },
+    "dock-lasting-aligned": {
+      "days": [
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "a7dd54eb42bdb5cb167eff866ed4981c52ae7dedcd9fd49f6685439c5c7938c8",
+          "harmed": 0,
+          "held": 59,
+          "intentions": "f0ca35a700e66b95391344685842b1855c4ba01d6b7dbf98529003e49a97dbe9",
+          "joint": 1,
+          "loss_days": 1,
+          "saved": 79,
+          "seed": 63001,
+          "slower": 36
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "86708bb2e2c611e32d913c0cab9db7922c23c122e2abadcc8d1cc75f1b5101ca",
+          "harmed": 0,
+          "held": 55,
+          "intentions": "2ddc507e08f32692dae7e1f070ae4b68b2eed3db3491d853f1c4806812c38ead",
+          "joint": 1,
+          "loss_days": 1,
+          "saved": 107,
+          "seed": 63002,
+          "slower": 28
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "49327fcac7784da445072f79179d68468addbec8296a2889bcdd3351a6de192f",
+          "harmed": 1,
+          "held": 14,
+          "intentions": "f39559a40af5220065b04d9697e8dd467f757349b83b826a732aabc691fca89e",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -26,
+          "seed": 63003,
+          "slower": 16
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 1,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "ffc6454de02c0362d1afc93d05361c5556346053733f8a7a29be5d3ac875ae55",
+          "harmed": 0,
+          "held": 26,
+          "intentions": "bcf34c0c9632cdd7ec54ea6c812ab99bac3ab9012026007479f37793dc16fbe0",
+          "joint": 1,
+          "loss_days": 1,
+          "saved": 34,
+          "seed": 63004,
+          "slower": 16
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "8879b875eaeb2315b8d35671970540adfc514d50cc8647c7ef481ceb445e1c50",
+          "harmed": 1,
+          "held": 60,
+          "intentions": "9a9d328783f518308890ca0ba68b172b42cd70a89d0edf1c78cf05adc2e9acc2",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 48,
+          "seed": 63005,
+          "slower": 42
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "43d9e7b2383152fa1ef854d397384eb300bc0690ee66cfdb35a6b05168591a11",
+          "harmed": 1,
+          "held": 32,
+          "intentions": "a61058ee101395d8804492f3d1af5d59e97ed8f8c441c66ca951383bfca21617",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 40,
+          "seed": 63006,
+          "slower": 20
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "3f7b9c2c651039fbb93f83fcdf17a734a4c4d3c64f86145c7bab60e5b59ba543",
+          "harmed": 1,
+          "held": 60,
+          "intentions": "1d8c2ca058077b48272c2a73d5c31684b5f3b44e2593c27a08b50050423cdd62",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 72,
+          "seed": 63007,
+          "slower": 38
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "4ee8646cc45e48874ff3702c0e1775f2bf7aa664ba249514386e071482d92fae",
+          "harmed": 0,
+          "held": 48,
+          "intentions": "e3edcfacf0aeec498a668c95e04168c00e18364a46b9e9873b5a898311ce9360",
+          "joint": 1,
+          "loss_days": 1,
+          "saved": 96,
+          "seed": 63008,
+          "slower": 24
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "df692b2e98288d398aa204742190db8ddfb6758a0252e767c2dcd485d9300265",
+          "harmed": 1,
+          "held": 78,
+          "intentions": "db69011fdbf3e9e7a35dc8dab5b8fcf26a4db36b3f359e9e716cebb156bd1e8c",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 114,
+          "seed": 63009,
+          "slower": 46
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "fc0a195f6d1e0f208f1de1b89ef2f3ba35f114326957b1081fe193c937a3bb57",
+          "harmed": 1,
+          "held": 48,
+          "intentions": "961cdb3b80b752fef443d166f2e4af7906714d1a5e4e2da71c693e31d583aef4",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 96,
+          "seed": 63010,
+          "slower": 24
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "04df0b57e7e6355fa1c63f41ba07e2cf4b29f237661933fc5d969390a78b2ab4",
+          "harmed": 0,
+          "held": 44,
+          "intentions": "81ea109db8015aa06613d8710c17e68a27add27efc177a38ccc092c3420d0470",
+          "joint": 1,
+          "loss_days": 1,
+          "saved": 148,
+          "seed": 63011,
+          "slower": 12
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "60ad15d63c3f54aac8c233dbefc62340354e442f1a21bd173fd21f7fc00d4d80",
+          "harmed": 1,
+          "held": 54,
+          "intentions": "f23233c7e918285525b3e4e251c0f0eb4dee114e0ad80db5646294e1394444ef",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 78,
+          "seed": 63012,
+          "slower": 32
+        }
+      ],
+      "sums": {
+        "appear_inconsistent": 1,
+        "clean": 0,
+        "days": 12,
+        "harmed": 7,
+        "held": 578,
+        "joint": 5,
+        "saved": 886,
+        "slower": 334,
+        "unexplained": 1
+      }
+    },
+    "dock-lasting-offset": {
+      "days": [
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "afe36ab452fd7ecaa9be363d4d06fd2b1bd9a63fb83eb9b3f550197140b1df11",
+          "harmed": 1,
+          "held": 62,
+          "intentions": "ae41ac0ccde46f1df3a447a830b2213c089e27ad724a10246e28b569364438bf",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -50,
+          "seed": 63001,
+          "slower": 60
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "16aaee590ce197e3dab25bc93c9d1265d35736a79099afb2c283af3d07320c2c",
+          "harmed": 1,
+          "held": 61,
+          "intentions": "a174372d13e011185fe207584b84d2d8d09ebbb656524e87b0223e1028cc9b64",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -1,
+          "seed": 63002,
+          "slower": 51
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "7ec99680d11de48a79f276363fedf62631329e357183f83321ea02b20b689d02",
+          "harmed": 1,
+          "held": 33,
+          "intentions": "9b76321b20457f832c5aecb92196b36f245151ee759c60f41dbbb9c2c3a8d72b",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -33,
+          "seed": 63003,
+          "slower": 33
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 1,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "495ed63dde498fc3800bc5b31afcf5fd77e7b550f2814063204712fad1bdb38a",
+          "harmed": 1,
+          "held": 41,
+          "intentions": "6016f12fa6b69c649a0f398201be2d2869433820e9844c12338dfcfa59be04d1",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -29,
+          "seed": 63004,
+          "slower": 39
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "c1cbbd1d5e5cb3bd2074dd1141ced832170c8d34af414255dc424a0edba4e87a",
+          "harmed": 1,
+          "held": 68,
+          "intentions": "c92196862ed1e81dd17745031de999f205209ee761ae54893d136547bbfdd222",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -50,
+          "seed": 63005,
+          "slower": 65
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "e9663eadddcf7c0a3c79a24916826a1d7620a1b83e06110cbf849fcb579c92a0",
+          "harmed": 1,
+          "held": 53,
+          "intentions": "0f3d305462b2e7ed13de3c6595baeae03e21e0310b5c97e78ca9103e21816b25",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -23,
+          "seed": 63006,
+          "slower": 48
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "d36613f3779adcce70d6b8ea00ff87c616f8ae1b33b350712d8cfb848961bf21",
+          "harmed": 1,
+          "held": 72,
+          "intentions": "376476885ce8166751a145b3d79407650c273e24c433a6a23f85655b39f4025c",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -18,
+          "seed": 63007,
+          "slower": 63
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "e117ee06564948ec324e9c88d3afd988ce6da63fc675857f4a5a28d13eff91fb",
+          "harmed": 1,
+          "held": 61,
+          "intentions": "d4a43558c2b210c3652163244578714dfc05fc9b0155640c8a9135096d26d1e4",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -1,
+          "seed": 63008,
+          "slower": 51
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "ac5d93c9d083ed8e9243f149ec1812722f92b3e537ae31b3d5863c436f48f10f",
+          "harmed": 1,
+          "held": 82,
+          "intentions": "bc89dc47134cf6fa5fc588340431d1211baefd961207ade4e9ae8959157f48d8",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -22,
+          "seed": 63009,
+          "slower": 72
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "7f9ce5def9bab6a0fa6205c61ae46905c11640a191047fb45d32eef386a1e779",
+          "harmed": 1,
+          "held": 62,
+          "intentions": "f437d720fec139953b7504443ea146c4f59c2318343514bed7b8e3d09b1c3988",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 28,
+          "seed": 63010,
+          "slower": 47
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "05d7931e66a05d74fcc8666bd56abcaa7437eb147d1c99e9d256e3f6e8ab068f",
+          "harmed": 1,
+          "held": 61,
+          "intentions": "6a3942268dbd12fe05c46e121187d98e06ebdf537f5c2b740f3522951691376a",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -79,
+          "seed": 63011,
+          "slower": 64
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "d8ba875169a513504d04b117d5a057683e2f0b10d45e7e468705125de7cb4856",
+          "harmed": 1,
+          "held": 62,
+          "intentions": "1882cf9d658bc91e4a212baf7ff85e6d1cd341e7eed3ed1e4ecabf7bc5468dce",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -80,
+          "seed": 63012,
+          "slower": 65
+        }
+      ],
+      "sums": {
+        "appear_inconsistent": 1,
+        "clean": 0,
+        "days": 12,
+        "harmed": 12,
+        "held": 718,
+        "joint": 0,
+        "saved": -358,
+        "slower": 658,
+        "unexplained": 1
+      }
+    },
+    "gate-fresh-aligned": {
+      "days": [
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "1abbe074a59767d6d00550e327e00b08dffdccca14ca5d9d4adfc50176dd2188",
+          "harmed": 1,
+          "held": 47,
+          "intentions": "5970398948add0db9bf1ca25cc2a53231afe00a12c576dba492f71172e02ffe1",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 2,
+          "seed": 63001,
+          "slower": 40
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "ea9ee58080a24c8fab66fe2fbbe50b21da996afe7d62462ef20f2e3ee0d72dc4",
+          "harmed": 0,
+          "held": 61,
+          "intentions": "300b61a1a79f9b30c67a4f509de4d51f8d0f79b47d5e80a022b7e7cc806216fb",
+          "joint": 1,
+          "loss_days": 1,
+          "saved": 100,
+          "seed": 63002,
+          "slower": 38
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "49c11c2c014521c3019626c6b3f9d26d17ac0acd5152c07c6c414f8f65941461",
+          "harmed": 1,
+          "held": 61,
+          "intentions": "137f3f27103cf1bffdaa2b19997a8b32a1fd9951898e2bed52c8ab2aceea6943",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 72,
+          "seed": 63003,
+          "slower": 42
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 1,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "84a14b8d2503aff9d31b9411c7f7ec0c7d8c0b66b782fd4bfe9d743f19039552",
+          "harmed": 1,
+          "held": 54,
+          "intentions": "9b8648291943579ed73e58cf0905449da755558263731f7f85186b51afcd4460",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -54,
+          "seed": 63004,
+          "slower": 54
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "9044d3235adcf1bbe8f65901f8aba1e79f5004a646450903e043b475f5f0b133",
+          "harmed": 1,
+          "held": 61,
+          "intentions": "fc394dc27ce5c0d919686dc0fe9646036b4c4ade4b4e3fb057c0d21f955b87af",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 16,
+          "seed": 63005,
+          "slower": 50
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "05ba4ab7d6d532a02057fc04fd4587bed5e341a493339c4f1830e5b28cba3e25",
+          "harmed": 1,
+          "held": 53,
+          "intentions": "57612975e629043d071a189cd0d15aead5f04a07de64916da032892e996d91c5",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 10,
+          "seed": 63006,
+          "slower": 44
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "3b2bcb48b45844c053be446afca2dd5763f5347d838538e0263fa7943225c40f",
+          "harmed": 1,
+          "held": 60,
+          "intentions": "e97d293eed5d10adfbb3e945ef383a3f4908c401c8cb12a1d9b8f775103a96f9",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -18,
+          "seed": 63007,
+          "slower": 54
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "d6de142a39abcb42bfc4743602e424c1b777e17d2871dc37e31e38de5f3f5445",
+          "harmed": 1,
+          "held": 62,
+          "intentions": "e036ac2f82afaaa4709f46440bf916abb7f069d75cdcbe019f276bdf5e6a1cb4",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 22,
+          "seed": 63008,
+          "slower": 50
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "426b7502898a9b6041a058451ac51c7315410c43126f92756fb32b04ee849adf",
+          "harmed": 1,
+          "held": 65,
+          "intentions": "1f951760a3d2f189e5e197901b6673d5176127ded0be6b723878e69a566665bc",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 12,
+          "seed": 63009,
+          "slower": 54
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "d15d95c5d0ffdfb7ccee02c12dcd029c00dc1b5ced80a0bd983ecc9983afc2c7",
+          "harmed": 1,
+          "held": 62,
+          "intentions": "6410b0ae379574aead3fce692654fb85a2409a544ec943931687799ab22c6726",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -48,
+          "seed": 63010,
+          "slower": 60
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "fd1148900a1dbde4e13a28fa79dd53a687a50ffc8a1ae60a7014a47f70d34bbb",
+          "harmed": 1,
+          "held": 65,
+          "intentions": "47a086d68517a0c9932c63d08c3bce64dbc3ca613bcb69d0ac281ef4c2d49eee",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 68,
+          "seed": 63011,
+          "slower": 46
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "6d668c6edbdfbf6f5eccb3e4e552f07d983a27f8992a68413db646bf0ef3aa55",
+          "harmed": 1,
+          "held": 63,
+          "intentions": "a198896edb9808e49dfedb0f486192e5854e1ac68c509616662862fd968f11f4",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -42,
+          "seed": 63012,
+          "slower": 60
+        }
+      ],
+      "sums": {
+        "appear_inconsistent": 1,
+        "clean": 0,
+        "days": 12,
+        "harmed": 11,
+        "held": 714,
+        "joint": 1,
+        "saved": 140,
+        "slower": 592,
+        "unexplained": 1
+      }
+    },
+    "gate-lasting-aligned": {
+      "days": [
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 2,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "9ee713e83682120a16f5a45fdb8557fe85b654fa129eb67585372d1f27940189",
+          "harmed": 0,
+          "held": 55,
+          "intentions": "4cdf0d99b542b85fd3047795529bf9061cfc99e3cf35bed0ced3a4986e99d972",
+          "joint": 1,
+          "loss_days": 1,
+          "saved": 204,
+          "seed": 63001,
+          "slower": 18
+        },
+        {
+          "clean": 1,
+          "conflicts": {
+            "omitted": 1,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "23128ca554e5f6695928e1cd7580181f23c4d0c8a140899437a58e068718d1d6",
+          "harmed": 0,
+          "held": 53,
+          "intentions": "8bb3d8b5c69ce6d681a9134cbf939e0c5935662401b12fcc48dc51b6a3cb4510",
+          "joint": 1,
+          "loss_days": 0,
+          "saved": 318,
+          "seed": 63002,
+          "slower": 0
+        },
+        {
+          "clean": 1,
+          "conflicts": {
+            "omitted": 2,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "0f33cafd4c0b60a8e98be00f449abc5247e57da50e0f524b65b3d8323a8a18f8",
+          "harmed": 0,
+          "held": 11,
+          "intentions": "89f99cf1fc28d6534d83b84a1fcab8ffef7a2f8d46a9a7a3d61bdb40f4698b4e",
+          "joint": 1,
+          "loss_days": 0,
+          "saved": 66,
+          "seed": 63003,
+          "slower": 0
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 3,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "f19410b1490ba18f1822de0ab4afb692d8a2c6a93d4b69aacf1157334623924d",
+          "harmed": 0,
+          "held": 24,
+          "intentions": "3a41a6ef4fa9defecf135ea81516391939431862df0fa1149aed92b3b46bedb7",
+          "joint": 1,
+          "loss_days": 1,
+          "saved": 88,
+          "seed": 63004,
+          "slower": 8
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 3,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "041e310be5a6fcdb0e5a448b65d20ed63e1a0c2f91b9f912df66b1caab393c61",
+          "harmed": 1,
+          "held": 57,
+          "intentions": "431ee90a4d15af63593ba818c6a9b1e4c0d07cab372aad84537752dd7c0473ab",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 286,
+          "seed": 63005,
+          "slower": 8
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 2,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "4fef36c98d507cef90b235a87d4f0e8a084fd2c2798dfab962ecd63bd761ffdc",
+          "harmed": 1,
+          "held": 28,
+          "intentions": "68c422a912e556b345312eb6b95f1cfe7fd4dd789ab8631f6d7c379db561581b",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 140,
+          "seed": 63006,
+          "slower": 4
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 1,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "7a16754852288aad016b6dc2b2856d10501effa85f582309eefa0c545e6858ce",
+          "harmed": 1,
+          "held": 59,
+          "intentions": "f298068262a1b4ad4958cba73e621a358870ec73017b2a2918454402c70a43a1",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 340,
+          "seed": 63007,
+          "slower": 2
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 2,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "a9d6cb0c71842a85eafdc1b488dff6d22a6ac48290c0d3702ced902a0ecb8384",
+          "harmed": 0,
+          "held": 46,
+          "intentions": "8e3cf747891bc8d11dd005ea0347efccf2fda07c1271d0971c2736a9b9b238af",
+          "joint": 1,
+          "loss_days": 1,
+          "saved": 248,
+          "seed": 63008,
+          "slower": 4
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 1,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "582c2b89211572a79b92c576b679c45d511c4d3aa4688c849c764113d15ead2a",
+          "harmed": 1,
+          "held": 79,
+          "intentions": "8a3bd8479de8629c55386424a1d137e3b168cef27f01bbe9f7c8f871c4d86b93",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 432,
+          "seed": 63009,
+          "slower": 6
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 1,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "6d8203196716dadd4613af88f99f3edb91f8041a9bc953fbf376176c2d9e4474",
+          "harmed": 1,
+          "held": 48,
+          "intentions": "aea5ffe62838fecb6261734861ea14d18e5e7ad090588b223d4d2afc12c7ce68",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 260,
+          "seed": 63010,
+          "slower": 4
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 3,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "6bd8320f13215e84bf123e0a2e06a94f107069117b38d12208944438c11d080f",
+          "harmed": 0,
+          "held": 44,
+          "intentions": "3b0b525dd5a4b67f93a25d4655d780cbaae0c9a9ecb210343a639cce789e99e2",
+          "joint": 1,
+          "loss_days": 1,
+          "saved": 250,
+          "seed": 63011,
+          "slower": 2
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 1,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "ec91f8062117cdc035812fd5151e7d7ee3a8834425a22b98b8f12132f0e36b4d",
+          "harmed": 1,
+          "held": 56,
+          "intentions": "457858ab90486207e9cec9be8cdda2b94475de258e5dfb89c92b2d509c42e14e",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 322,
+          "seed": 63012,
+          "slower": 2
+        }
+      ],
+      "sums": {
+        "appear_inconsistent": 12,
+        "clean": 2,
+        "days": 12,
+        "harmed": 6,
+        "held": 560,
+        "joint": 6,
+        "saved": 2954,
+        "slower": 58,
+        "unexplained": 22
+      }
+    },
+    "gate-lasting-offset": {
+      "days": [
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "216cd5d387c1ab240e2a12464e0a0149c3a56a75725e14fa0c4f8395c49931b5",
+          "harmed": 1,
+          "held": 59,
+          "intentions": "4430a105384d24e3fd418c824712cc965d4b6698508d503eca7334a247853c97",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -52,
+          "seed": 63001,
+          "slower": 58
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "d5b5a889cf378f8fd4b8aacf76cd5f704cd30b570acea200c86763c10ddb4179",
+          "harmed": 1,
+          "held": 61,
+          "intentions": "a174372d13e011185fe207584b84d2d8d09ebbb656524e87b0223e1028cc9b64",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 9,
+          "seed": 63002,
+          "slower": 51
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 1,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "eb7a75cb02cbd8d0e6e836a30acf42e1e1d2e9013278d2a9976ffc23b63f17a6",
+          "harmed": 1,
+          "held": 31,
+          "intentions": "2153c847772b9fed8c71e3d5b4057416d95b543c3ca69da142d35ddde51a2cb8",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -31,
+          "seed": 63003,
+          "slower": 31
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 1,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "3c6df781f339bfe8a74f28e874b4d7886bbf885bbf75632467af632b35dae753",
+          "harmed": 1,
+          "held": 41,
+          "intentions": "6016f12fa6b69c649a0f398201be2d2869433820e9844c12338dfcfa59be04d1",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -27,
+          "seed": 63004,
+          "slower": 39
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "ac2c876e548375cc7e2973bf2cd7ba55b5be1b07654490d53a427bc20cb8fcba",
+          "harmed": 1,
+          "held": 66,
+          "intentions": "186255cdaed5571797ebe0a1cc809f3fa6eca078f32f91d99e4417b906e0c8b1",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -17,
+          "seed": 63005,
+          "slower": 59
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "fbe45e8e3870661c7523772c894b2c8037b2e8324376ccdfb0612ca842dcad25",
+          "harmed": 1,
+          "held": 52,
+          "intentions": "b74ee17e934ecb81339770131ee48e82d8572e5a323de6a270d745e3ef51eec3",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -38,
+          "seed": 63006,
+          "slower": 50
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "c202ad36c6221b1ded56f4fc6098fea3a3a4ea060b88d390995032ea743c3498",
+          "harmed": 1,
+          "held": 72,
+          "intentions": "fd76cc4350ca374ffbcb2d609d5b7f276a053443ddd68d3bc4b80482809eb33b",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -9,
+          "seed": 63007,
+          "slower": 63
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "9f313f0bc145ec124d6bbcc50c873328cdd1926f68dc237c621173de2e9d0eab",
+          "harmed": 1,
+          "held": 61,
+          "intentions": "63150334c432a0fabe4c199b2518a8e0503208bed79127be188204d79b6deb5b",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -5,
+          "seed": 63008,
+          "slower": 53
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "317b23bb12908f972b4e762cfa68984c93b8f59c9ca2b807d8ee71df1d575709",
+          "harmed": 1,
+          "held": 82,
+          "intentions": "bc89dc47134cf6fa5fc588340431d1211baefd961207ade4e9ae8959157f48d8",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -12,
+          "seed": 63009,
+          "slower": 72
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "9271e7c98bc9623d83af555e305a079bd3187d9e9e13fb2efbfd76a08b67083a",
+          "harmed": 1,
+          "held": 60,
+          "intentions": "238660d7b60009e65bea48cd995700c77fe528a46b380c3f4577cd547d377fd1",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": 31,
+          "seed": 63010,
+          "slower": 47
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "aad83c38227e853c9c5ce2f9cf16c67a50196099fe067984a0b38cc4b4da3feb",
+          "harmed": 1,
+          "held": 61,
+          "intentions": "6a3942268dbd12fe05c46e121187d98e06ebdf537f5c2b740f3522951691376a",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -82,
+          "seed": 63011,
+          "slower": 64
+        },
+        {
+          "clean": 0,
+          "conflicts": {
+            "omitted": 0,
+            "true": 0
+          },
+          "days": 1,
+          "evidence": "d49b3a1ec70ba2b74d3f4c0713bf6ae47d1a78bc510c18c2aa7e563b54caedba",
+          "harmed": 1,
+          "held": 62,
+          "intentions": "1882cf9d658bc91e4a212baf7ff85e6d1cd341e7eed3ed1e4ecabf7bc5468dce",
+          "joint": 0,
+          "loss_days": 1,
+          "saved": -83,
+          "seed": 63012,
+          "slower": 65
+        }
+      ],
+      "sums": {
+        "appear_inconsistent": 2,
+        "clean": 0,
+        "days": 12,
+        "harmed": 12,
+        "held": 708,
+        "joint": 0,
+        "saved": -316,
+        "slower": 652,
+        "unexplained": 2
+      }
+    }
+  },
+  "overload": true
+}
