@@ -1,0 +1,36 @@
+{
+  "hidden": {
+    "cases": 22329,
+    "choices": 8648,
+    "coverage_first_loss": 243,
+    "coverage_over": 27720,
+    "coverage_wait_loss": 258,
+    "exclusive_first_loss": 237,
+    "exclusive_over": 19988,
+    "exclusive_wait_loss": 267,
+    "first_trials": 31969,
+    "more_roots": 2959,
+    "new_root": 19988,
+    "orders": 35309,
+    "shared_also_shows_new_root": 1460,
+    "unreleased_private_items": 38758,
+    "varying_wait": 2820
+  },
+  "visible": {
+    "cases": 10438,
+    "choices": 5033,
+    "coverage_first_loss": 6,
+    "coverage_over": 3132,
+    "coverage_wait_loss": 6,
+    "exclusive_first_loss": 0,
+    "exclusive_over": 0,
+    "exclusive_wait_loss": 49,
+    "first_trials": 16464,
+    "more_roots": 0,
+    "new_root": 0,
+    "orders": 20361,
+    "shared_also_shows_new_root": 0,
+    "unreleased_private_items": 0,
+    "varying_wait": 2629
+  }
+}
