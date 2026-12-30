@@ -1,0 +1,46 @@
+{
+  "gap_meter": {
+    "counts": {
+      "exact_repeats": 81,
+      "hurt": 24,
+      "joint": 0,
+      "physical": 27,
+      "unchanged": 3,
+      "waits": 24
+    },
+    "exceptions": []
+  },
+  "gap_press": {
+    "counts": {
+      "exact_repeats": 81,
+      "hurt": 0,
+      "joint": 24,
+      "physical": 27,
+      "unchanged": 3,
+      "waits": 414
+    },
+    "exceptions": []
+  },
+  "pool_meter": {
+    "counts": {
+      "exact_repeats": 81,
+      "hurt": 24,
+      "joint": 0,
+      "physical": 27,
+      "unchanged": 3,
+      "waits": 24
+    },
+    "exceptions": []
+  },
+  "pool_press": {
+    "counts": {
+      "exact_repeats": 81,
+      "hurt": 0,
+      "joint": 24,
+      "physical": 27,
+      "unchanged": 3,
+      "waits": 414
+    },
+    "exceptions": []
+  }
+}
