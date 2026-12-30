@@ -1,0 +1,777 @@
+{
+  "paired": {
+    "alias_to_repair": {
+      "both": 386,
+      "changed_prefix_status": 0,
+      "gained": 254,
+      "gained_with_same_prefix": 0,
+      "lost": 0,
+      "neither": 23360
+    },
+    "clean_to_alias": {
+      "both": 386,
+      "changed_prefix_status": 0,
+      "gained": 0,
+      "gained_with_same_prefix": 0,
+      "lost": 254,
+      "neither": 23360
+    },
+    "clean_to_separate": {
+      "both": 640,
+      "changed_prefix_status": 0,
+      "gained": 0,
+      "gained_with_same_prefix": 0,
+      "lost": 0,
+      "neither": 23360
+    },
+    "same_clean_and_separate_scopes": true,
+    "steady6_to_drift6": {
+      "both": 40,
+      "changed_prefix_status": 0,
+      "gained": 388,
+      "gained_with_same_prefix": 388,
+      "lost": 898,
+      "neither": 5874
+    }
+  },
+  "rechecked": {
+    "alias": {
+      "early": 386,
+      "examples": {
+        "withdrawn": {
+          "case": 61,
+          "first": 17,
+          "graph": 7,
+          "normal": [
+            244,
+            8,
+            3,
+            224,
+            20,
+            134,
+            208,
+            3,
+            112,
+            136,
+            3,
+            96,
+            236,
+            152,
+            80,
+            202,
+            112
+          ],
+          "normal_case": 51,
+          "normal_scope_before": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "observed": [
+            244,
+            8,
+            3,
+            224,
+            20,
+            134,
+            208,
+            3,
+            112,
+            136,
+            3,
+            96,
+            236,
+            135,
+            80,
+            202,
+            0
+          ],
+          "requests": [
+            20,
+            39,
+            38,
+            37,
+            36,
+            35,
+            34,
+            33,
+            32,
+            31,
+            30,
+            29,
+            28,
+            27,
+            26,
+            25,
+            24
+          ],
+          "same_prefix": false,
+          "scope_before": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            594229,
+            524580,
+            0
+          ],
+          "suspect_slot": 4
+        }
+      },
+      "first_losses": 24000,
+      "held_despite_identical_prefix": 0,
+      "missed_distinct_prefix": 254,
+      "paired_at_loss": {
+        "both": 0,
+        "fault_only": 386,
+        "neither": 23614,
+        "normal_only": 0
+      },
+      "primary": "reopen",
+      "scope_sha256": "ad3b9f9b6843e7c702dfe70395a1e3274e99bbebceeabf9fdb2ebc25b570b0ee",
+      "unique_normal_stops_at_loss": 0
+    },
+    "clean": {
+      "early": 640,
+      "examples": {
+        "visible_before_loss": {
+          "case": 44,
+          "first": 17,
+          "graph": 7,
+          "normal": [
+            240,
+            8,
+            2,
+            224,
+            16,
+            6,
+            192,
+            1,
+            112,
+            128,
+            3,
+            96,
+            232,
+            24,
+            64,
+            200,
+            48
+          ],
+          "normal_case": 34,
+          "normal_scope_before": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "observed": [
+            240,
+            8,
+            2,
+            224,
+            16,
+            6,
+            192,
+            1,
+            112,
+            128,
+            3,
+            96,
+            232,
+            7,
+            64,
+            200,
+            0
+          ],
+          "requests": [
+            0,
+            19,
+            18,
+            17,
+            16,
+            15,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4
+          ],
+          "same_prefix": false,
+          "scope_before": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            594229,
+            594229,
+            69649
+          ],
+          "suspect_slot": 4
+        }
+      },
+      "first_losses": 24000,
+      "held_despite_identical_prefix": 0,
+      "missed_distinct_prefix": 0,
+      "paired_at_loss": {
+        "both": 0,
+        "fault_only": 640,
+        "neither": 23360,
+        "normal_only": 0
+      },
+      "primary": "reopen",
+      "scope_sha256": "148c655fc41faac9d396133813ec5edc4b5364844ca8f07353ff8e0624b52139",
+      "unique_normal_stops_at_loss": 0
+    },
+    "drift6": {
+      "early": 428,
+      "examples": {
+        "both_despite_difference": {
+          "case": 613,
+          "first": 2,
+          "graph": 0,
+          "normal": [
+            226,
+            896
+          ],
+          "normal_case": 598,
+          "normal_scope_before": [
+            0,
+            847621417
+          ],
+          "observed": [
+            30,
+            0
+          ],
+          "requests": [
+            6,
+            5
+          ],
+          "same_prefix": false,
+          "scope_before": [
+            0,
+            847621417
+          ],
+          "suspect_slot": 7
+        },
+        "false_alarm_twin": {
+          "case": 82,
+          "first": 3,
+          "graph": 0,
+          "normal": [
+            1984,
+            1312,
+            200
+          ],
+          "normal_case": 69,
+          "normal_scope_before": [
+            0,
+            954711600,
+            279428144
+          ],
+          "observed": [
+            1984,
+            1312,
+            0
+          ],
+          "requests": [
+            30,
+            59,
+            58
+          ],
+          "same_prefix": true,
+          "scope_before": [
+            0,
+            954711600,
+            279428144
+          ],
+          "suspect_slot": 6
+        },
+        "fault_only": {
+          "case": 1046,
+          "first": 2,
+          "graph": 1,
+          "normal": [
+            96,
+            1569
+          ],
+          "normal_case": 1035,
+          "normal_scope_before": [
+            0,
+            0
+          ],
+          "observed": [
+            94,
+            0
+          ],
+          "requests": [
+            41,
+            42
+          ],
+          "same_prefix": false,
+          "scope_before": [
+            0,
+            838930696
+          ],
+          "suspect_slot": 5
+        },
+        "normal_only": {
+          "case": 1048,
+          "first": 3,
+          "graph": 0,
+          "normal": [
+            96,
+            7,
+            2016
+          ],
+          "normal_case": 1035,
+          "normal_scope_before": [
+            0,
+            0,
+            591012245
+          ],
+          "observed": [
+            94,
+            7,
+            0
+          ],
+          "requests": [
+            41,
+            42,
+            43
+          ],
+          "same_prefix": false,
+          "scope_before": [
+            0,
+            814030856,
+            0
+          ],
+          "suspect_slot": 6
+        }
+      },
+      "first_losses": 7200,
+      "held_despite_identical_prefix": 388,
+      "missed_distinct_prefix": 898,
+      "paired_at_loss": {
+        "both": 427,
+        "fault_only": 1,
+        "neither": 6771,
+        "normal_only": 1
+      },
+      "primary": "packet",
+      "scope_sha256": "439388b2c45888e51fe4f70fc2a5d226be5bd28bfae630e973af569e060cf396",
+      "unique_normal_stops_at_loss": 161
+    },
+    "first_undirected": {
+      "early": 0,
+      "examples": {},
+      "first_losses": 2880,
+      "held_despite_identical_prefix": 0,
+      "missed_distinct_prefix": 0,
+      "paired_at_loss": {
+        "both": 0,
+        "fault_only": 0,
+        "neither": 2880,
+        "normal_only": 0
+      },
+      "primary": "common",
+      "scope_sha256": "7fa4604dcf1dd05e8f26360947de4e5e881081daf53740fc5f2ad6664ff76fb9",
+      "unique_normal_stops_at_loss": 0
+    },
+    "first_workshop": {
+      "early": 103,
+      "examples": {
+        "change_at_request": {
+          "case": 6,
+          "first": 6,
+          "graph": 0,
+          "normal": [
+            3,
+            5,
+            9,
+            6,
+            10,
+            12
+          ],
+          "normal_case": 0,
+          "normal_scope_before": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "observed": [
+            3,
+            5,
+            9,
+            6,
+            10,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "same_prefix": true,
+          "scope_before": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "suspect_slot": 2
+        }
+      },
+      "first_losses": 320,
+      "held_despite_identical_prefix": 0,
+      "missed_distinct_prefix": 0,
+      "paired_at_loss": {
+        "both": 0,
+        "fault_only": 103,
+        "neither": 217,
+        "normal_only": 0
+      },
+      "primary": "common",
+      "scope_sha256": "2ec6676abb83a86579d1717b6974b01c358db62554b82c3e259df7927b5c2064",
+      "unique_normal_stops_at_loss": 0
+    },
+    "repair": {
+      "early": 640,
+      "examples": {},
+      "first_losses": 24000,
+      "held_despite_identical_prefix": 0,
+      "missed_distinct_prefix": 0,
+      "paired_at_loss": {
+        "both": 0,
+        "fault_only": 640,
+        "neither": 23360,
+        "normal_only": 0
+      },
+      "primary": "packet",
+      "scope_sha256": "3664b106da62ea0a2a0f146952a3a48dbf72275bf4361417d73ce3fd782df1b2",
+      "unique_normal_stops_at_loss": 0
+    },
+    "second_directed": {
+      "early": 252,
+      "examples": {
+        "visible_before_loss": {
+          "case": 6,
+          "first": 9,
+          "graph": 3,
+          "normal": [
+            1,
+            3,
+            7,
+            16,
+            2,
+            6,
+            12,
+            32,
+            4
+          ],
+          "normal_case": 0,
+          "normal_scope_before": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "observed": [
+            1,
+            3,
+            7,
+            16,
+            2,
+            6,
+            48,
+            32,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "same_prefix": false,
+          "scope_before": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3876,
+            3876
+          ],
+          "suspect_slot": 2
+        }
+      },
+      "first_losses": 5376,
+      "held_despite_identical_prefix": 0,
+      "missed_distinct_prefix": 0,
+      "paired_at_loss": {
+        "both": 0,
+        "fault_only": 252,
+        "neither": 5124,
+        "normal_only": 0
+      },
+      "primary": "reopen",
+      "scope_sha256": "febea9e18907e047d81957e72623de048b8754463eafdc6e3cc3392f3036da0f",
+      "unique_normal_stops_at_loss": 0
+    },
+    "second_undirected": {
+      "early": 0,
+      "examples": {},
+      "first_losses": 2880,
+      "held_despite_identical_prefix": 0,
+      "missed_distinct_prefix": 0,
+      "paired_at_loss": {
+        "both": 0,
+        "fault_only": 0,
+        "neither": 2880,
+        "normal_only": 0
+      },
+      "primary": "reopen",
+      "scope_sha256": "1946dcf8179515b306ebfa3a04ff243b3e20caedb07522b79275738ad4a5ca2f",
+      "unique_normal_stops_at_loss": 0
+    },
+    "second_workshop": {
+      "early": 103,
+      "examples": {
+        "change_at_request": {
+          "case": 6,
+          "first": 6,
+          "graph": 0,
+          "normal": [
+            3,
+            5,
+            9,
+            6,
+            10,
+            12
+          ],
+          "normal_case": 0,
+          "normal_scope_before": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "observed": [
+            3,
+            5,
+            9,
+            6,
+            10,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "same_prefix": true,
+          "scope_before": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "suspect_slot": 2
+        }
+      },
+      "first_losses": 320,
+      "held_despite_identical_prefix": 0,
+      "missed_distinct_prefix": 0,
+      "paired_at_loss": {
+        "both": 0,
+        "fault_only": 103,
+        "neither": 217,
+        "normal_only": 0
+      },
+      "primary": "reopen",
+      "scope_sha256": "f3da023fccf4256c1e30e1ae8755264e52da856282c1f8d8cc72267e36b3c2d1",
+      "unique_normal_stops_at_loss": 0
+    },
+    "separate": {
+      "early": 640,
+      "examples": {},
+      "first_losses": 24000,
+      "held_despite_identical_prefix": 0,
+      "missed_distinct_prefix": 0,
+      "paired_at_loss": {
+        "both": 0,
+        "fault_only": 640,
+        "neither": 23360,
+        "normal_only": 0
+      },
+      "primary": "reopen",
+      "scope_sha256": "148c655fc41faac9d396133813ec5edc4b5364844ca8f07353ff8e0624b52139",
+      "unique_normal_stops_at_loss": 0
+    },
+    "steady6": {
+      "early": 938,
+      "examples": {
+        "visible_before_loss": {
+          "case": 381,
+          "first": 10,
+          "graph": 0,
+          "normal": [
+            1538,
+            960,
+            225,
+            38,
+            1025,
+            528,
+            896,
+            104,
+            1824,
+            1988
+          ],
+          "normal_case": 368,
+          "normal_scope_before": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "observed": [
+            1538,
+            960,
+            29,
+            38,
+            1025,
+            528,
+            896,
+            30,
+            1824,
+            0
+          ],
+          "requests": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "same_prefix": false,
+          "scope_before": [
+            0,
+            0,
+            0,
+            847621417,
+            847621417,
+            847621161,
+            847621161,
+            847620137,
+            814030856,
+            814030856
+          ],
+          "suspect_slot": 6
+        }
+      },
+      "first_losses": 7200,
+      "held_despite_identical_prefix": 0,
+      "missed_distinct_prefix": 0,
+      "paired_at_loss": {
+        "both": 0,
+        "fault_only": 938,
+        "neither": 6262,
+        "normal_only": 0
+      },
+      "primary": "packet",
+      "scope_sha256": "56099a7f7903632f89acc539bd64b528e1238f6f743fd7259d16235082d63e0f",
+      "unique_normal_stops_at_loss": 0
+    }
+  }
+}
