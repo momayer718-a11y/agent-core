@@ -1,0 +1,11 @@
+device,depth,prefixes,classes,missing_arcs,conflicting_arcs,replay_errors,first_prefix,second_prefix,action,chosen
+shift,1,1365,6,0,8,-1,2,20,0,0
+shift,2,341,8,0,0,0,,,,1
+shift,3,85,8,16,0,-1,,,,0
+shift,4,21,4,8,0,-1,,,,0
+shift,5,5,2,4,0,-1,,,,0
+stock,1,1365,5,0,0,0,,,,1
+stock,2,341,5,4,0,-1,,,,0
+stock,3,85,4,4,0,-1,,,,0
+stock,4,21,3,4,0,-1,,,,0
+stock,5,5,2,4,0,-1,,,,0
