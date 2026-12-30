@@ -1,0 +1,220 @@
+{
+  "totals": {
+    "empty": 13376,
+    "trials": 33684,
+    "inclusive": 15132,
+    "one": 8948,
+    "event": 10760,
+    "conflict": 3568,
+    "two": 7792,
+    "last_arrival": 6456
+  },
+  "first_differences": {
+    "inclusive": {
+      "records": [
+        {
+          "source": "A",
+          "tick": 0,
+          "seen": 0,
+          "value": -1
+        }
+      ],
+      "cutoff": 0,
+      "proper": {},
+      "other": {
+        "A": {
+          "source": "A",
+          "tick": 0,
+          "seen": 0,
+          "value": -1
+        }
+      }
+    },
+    "event": {
+      "records": [
+        {
+          "source": "A",
+          "tick": 0,
+          "seen": 1,
+          "value": -1
+        }
+      ],
+      "cutoff": 1,
+      "proper": {},
+      "other": {
+        "A": {
+          "source": "A",
+          "tick": 0,
+          "seen": 1,
+          "value": -1
+        }
+      }
+    },
+    "last_arrival": {
+      "records": [
+        {
+          "source": "A",
+          "tick": 0,
+          "seen": 0,
+          "value": -1
+        },
+        {
+          "source": "A",
+          "tick": 0,
+          "seen": 1,
+          "value": -1
+        }
+      ],
+      "cutoff": 2,
+      "proper": {
+        "A": {
+          "source": "A",
+          "tick": 0,
+          "seen": 0,
+          "value": -1
+        }
+      },
+      "other": {
+        "A": {
+          "source": "A",
+          "tick": 0,
+          "seen": 1,
+          "value": -1
+        }
+      }
+    }
+  },
+  "fresh": {
+    "records": [
+      {
+        "source": "A",
+        "tick": 6,
+        "seen": 8,
+        "value": 4
+      },
+      {
+        "source": "B",
+        "tick": 1,
+        "seen": 11,
+        "value": -8
+      },
+      {
+        "source": "A",
+        "tick": 2,
+        "seen": 5,
+        "value": 0
+      },
+      {
+        "source": "A",
+        "tick": 2,
+        "seen": 3,
+        "value": 1
+      },
+      {
+        "source": "A",
+        "tick": 6,
+        "seen": 10,
+        "value": 4
+      },
+      {
+        "source": "B",
+        "tick": 3,
+        "seen": 4,
+        "value": -3
+      }
+    ],
+    "reads": [
+      {
+        "cutoff": 3,
+        "result": {}
+      },
+      {
+        "cutoff": 4,
+        "result": {
+          "A": {
+            "source": "A",
+            "tick": 2,
+            "seen": 3,
+            "value": 1
+          }
+        }
+      },
+      {
+        "cutoff": 5,
+        "result": {
+          "A": {
+            "source": "A",
+            "tick": 2,
+            "seen": 3,
+            "value": 1
+          },
+          "B": {
+            "source": "B",
+            "tick": 3,
+            "seen": 4,
+            "value": -3
+          }
+        }
+      },
+      {
+        "cutoff": 6,
+        "result": "conflict"
+      },
+      {
+        "cutoff": 8,
+        "result": "conflict"
+      },
+      {
+        "cutoff": 9,
+        "result": {
+          "A": {
+            "source": "A",
+            "tick": 6,
+            "seen": 8,
+            "value": 4
+          },
+          "B": {
+            "source": "B",
+            "tick": 3,
+            "seen": 4,
+            "value": -3
+          }
+        }
+      },
+      {
+        "cutoff": 11,
+        "result": {
+          "A": {
+            "source": "A",
+            "tick": 6,
+            "seen": 8,
+            "value": 4
+          },
+          "B": {
+            "source": "B",
+            "tick": 3,
+            "seen": 4,
+            "value": -3
+          }
+        }
+      },
+      {
+        "cutoff": 12,
+        "result": {
+          "A": {
+            "source": "A",
+            "tick": 6,
+            "seen": 8,
+            "value": 4
+          },
+          "B": {
+            "source": "B",
+            "tick": 3,
+            "seen": 4,
+            "value": -3
+          }
+        }
+      }
+    ]
+  }
+}
