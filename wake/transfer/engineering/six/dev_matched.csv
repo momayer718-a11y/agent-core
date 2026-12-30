@@ -1,0 +1,5 @@
+scope,n,live_up,fixed_up,both_up,live_only,fixed_only,neither,live_worse,live_better,live_same,pulse_up,pulse_down,live_harm,fixed_harm,pulse_harm,three_up,increasing,three_down,three_gain,a_c_gain_d_e_lose,net_l,net_f,net_p
+act,1408,484,604,451,33,153,771,334,492,582,549,786,894,716,881,12,0,22,22,23,-6596,-5273,-3223
+all,5120,484,604,451,33,153,4483,334,492,4294,549,786,894,716,881,12,0,22,22,23,-6596,-5273,-3223
+miss,704,443,596,443,0,153,108,64,281,359,443,224,407,260,407,0,0,2,2,0,-619,1006,-619
+valid,704,41,8,8,33,0,663,270,211,223,106,562,487,456,474,12,0,20,20,23,-5977,-6279,-2604
