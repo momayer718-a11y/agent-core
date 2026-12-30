@@ -1,0 +1,339 @@
+{
+  "costs": {
+    "both": {
+      "a_late": 51,
+      "a_saved_late": 246,
+      "a_saved_total": 1498,
+      "a_saved_worst": 0,
+      "a_slower": 1,
+      "a_total": 6600,
+      "a_worst": 168,
+      "b_late": 51,
+      "b_saved_late": 246,
+      "b_saved_total": 492,
+      "b_saved_worst": 0,
+      "b_slower": 1,
+      "b_total": 1446,
+      "b_worst": 48,
+      "clean": 11,
+      "finish": -28,
+      "joint": 12,
+      "later": 0,
+      "loss": 1
+    },
+    "exact": {
+      "a_late": 49,
+      "a_saved_late": 248,
+      "a_saved_total": 1514,
+      "a_saved_worst": 0,
+      "a_slower": 1,
+      "a_total": 6584,
+      "a_worst": 168,
+      "b_late": 49,
+      "b_saved_late": 248,
+      "b_saved_total": 496,
+      "b_saved_worst": 0,
+      "b_slower": 1,
+      "b_total": 1442,
+      "b_worst": 48,
+      "clean": 11,
+      "finish": -28,
+      "joint": 12,
+      "later": 0,
+      "loss": 1
+    },
+    "minimal": {
+      "a_late": 53,
+      "a_saved_late": 244,
+      "a_saved_total": 1480,
+      "a_saved_worst": 0,
+      "a_slower": 0,
+      "a_total": 6618,
+      "a_worst": 168,
+      "b_late": 53,
+      "b_saved_late": 244,
+      "b_saved_total": 488,
+      "b_saved_worst": 0,
+      "b_slower": 0,
+      "b_total": 1450,
+      "b_worst": 48,
+      "clean": 12,
+      "finish": -28,
+      "joint": 12,
+      "later": 0,
+      "loss": 0
+    },
+    "rotate": {
+      "a_late": 62,
+      "a_saved_late": 235,
+      "a_saved_total": 1432,
+      "a_saved_worst": 0,
+      "a_slower": 1,
+      "a_total": 6666,
+      "a_worst": 168,
+      "b_late": 62,
+      "b_saved_late": 235,
+      "b_saved_total": 470,
+      "b_saved_worst": 0,
+      "b_slower": 1,
+      "b_total": 1468,
+      "b_worst": 48,
+      "clean": 11,
+      "finish": -28,
+      "joint": 12,
+      "later": 0,
+      "loss": 1
+    },
+    "short": {
+      "a_late": 49,
+      "a_saved_late": 248,
+      "a_saved_total": 1514,
+      "a_saved_worst": 0,
+      "a_slower": 1,
+      "a_total": 6584,
+      "a_worst": 168,
+      "b_late": 49,
+      "b_saved_late": 248,
+      "b_saved_total": 496,
+      "b_saved_worst": 0,
+      "b_slower": 1,
+      "b_total": 1442,
+      "b_worst": 48,
+      "clean": 11,
+      "finish": -28,
+      "joint": 12,
+      "later": 0,
+      "loss": 1
+    },
+    "stop": {
+      "a_late": 72,
+      "a_saved_late": 225,
+      "a_saved_total": 1372,
+      "a_saved_worst": 0,
+      "a_slower": 1,
+      "a_total": 6726,
+      "a_worst": 168,
+      "b_late": 72,
+      "b_saved_late": 225,
+      "b_saved_total": 450,
+      "b_saved_worst": 0,
+      "b_slower": 1,
+      "b_total": 1488,
+      "b_worst": 48,
+      "clean": 11,
+      "finish": -28,
+      "joint": 11,
+      "later": 0,
+      "loss": 1
+    }
+  },
+  "counts": {
+    "both": {
+      "again": 0,
+      "days": 12,
+      "errors": 1,
+      "exact_closed_harm": 1,
+      "first": 1,
+      "forks": 32,
+      "joint": 247,
+      "missed": 38,
+      "moves": 257,
+      "none": 0,
+      "novel_closed_extra": 4,
+      "novel_closed_harm": 3,
+      "novel_closed_joint": 7,
+      "novel_day": 1,
+      "opportunities": 285,
+      "same_closed_harm": 1,
+      "seen_closed_joint": 1
+    },
+    "exact": {
+      "again": 0,
+      "days": 12,
+      "errors": 1,
+      "first": 1,
+      "joint": 249,
+      "missed": 36,
+      "moves": 261,
+      "none": 0,
+      "opportunities": 285
+    },
+    "minimal": {
+      "again": 0,
+      "days": 12,
+      "errors": 0,
+      "first": 0,
+      "joint": 244,
+      "missed": 41,
+      "moves": 252,
+      "none": 0,
+      "opportunities": 285
+    },
+    "rotate": {
+      "again": 0,
+      "days": 12,
+      "errors": 1,
+      "first": 1,
+      "joint": 236,
+      "missed": 49,
+      "moves": 246,
+      "none": 0,
+      "opportunities": 285
+    },
+    "short": {
+      "again": 0,
+      "days": 12,
+      "errors": 1,
+      "first": 1,
+      "joint": 249,
+      "missed": 36,
+      "moves": 261,
+      "none": 0,
+      "opportunities": 285
+    },
+    "stop": {
+      "again": 0,
+      "days": 12,
+      "errors": 1,
+      "first": 1,
+      "joint": 226,
+      "missed": 59,
+      "moves": 236,
+      "none": 0,
+      "opportunities": 285
+    }
+  },
+  "examples": {
+    "failure": {
+      "at": 12,
+      "edits": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          4,
+          0,
+          2
+        ],
+        [
+          5,
+          0,
+          2
+        ],
+        [
+          6,
+          0,
+          2
+        ],
+        [
+          7,
+          0,
+          2
+        ],
+        [
+          8,
+          0,
+          2
+        ],
+        [
+          9,
+          0,
+          2
+        ],
+        [
+          10,
+          0,
+          2
+        ],
+        [
+          11,
+          0,
+          2
+        ],
+        [
+          12,
+          0,
+          2
+        ],
+        [
+          13,
+          0,
+          2
+        ],
+        [
+          14,
+          0,
+          2
+        ],
+        [
+          15,
+          0,
+          2
+        ]
+      ],
+      "row": [
+        8,
+        0,
+        8,
+        12,
+        14,
+        8,
+        10,
+        12
+      ],
+      "seed": 1308,
+      "serial": [
+        3,
+        4
+      ],
+      "values": [
+        4,
+        4,
+        4,
+        4,
+        2
+      ]
+    }
+  },
+  "first": 1301,
+  "hashes": [
+    "9837cc8d72574deb02a34974ff2f30813a148ebbf7911d724e32a5945448e555",
+    "3f9b425e2d78ecb8b30ddf7796eb38654c798d3233e83e3956d77361b788e793",
+    "1e50305fdbb1f48a0da750973066bd8d1bc95086b3cd9201d8ad2d7c3707501f",
+    "adba0a1fa31febddb4f2ca2bceb7eae2e966a730baa853ec2862c34090f04daa",
+    "985dbc7edff7fbc527f859de849d8614d50690a38d8a3d1b7ae4b32763564505",
+    "0563caeb83f9ed91a5af0741aa1e2c99f78d8d4e41e5d3d979d6c752baa92c5e",
+    "1273b59c5841abbf92c34ed9226d9baf62ed38715766a9197d00623c5722afbc",
+    "713674af89bd5f3135ef599f97ec82ff34ff49b5a9f9febeea84510837497c43",
+    "4d18a19deacead2c94feebb1c4b1c4512f0b9aa44706ea50e530073de6e0ecab",
+    "5b15f873ed5e3102d34349b32f9a9287dcb96dc62754321f57f52d76ebe1f921",
+    "66979d4997f69fddf7b6d4f396b3e61cf5418790840b947c061762c96e0d3754",
+    "bd50be5e12c22baae01d1f0140f084cc4b1e3a7a7d5b088987f1256e584b4818"
+  ],
+  "last": 1312,
+  "passed": false,
+  "tests": {
+    "actual": false,
+    "gain": true,
+    "loss": false,
+    "protection": true,
+    "repeat": false
+  }
+}
