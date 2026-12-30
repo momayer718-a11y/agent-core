@@ -1,0 +1,72 @@
+[
+  {"label": "两处根阻塞，说明仍可校对", "rows": [
+    {"id": "wrap", "title": "归档本次交付", "state": "todo", "roots": ["seal", "ack"], "missing": {}, "reason": ""},
+    {"id": "index", "title": "整理收件索引", "state": "todo", "roots": ["ack"], "missing": {}, "reason": ""},
+    {"id": "ack", "title": "核对接收侧记录", "state": "unknown", "roots": ["ack"], "missing": {"west": [[2, 2]], "east": [[1, 1], [3, 3]]}, "reason": ""},
+    {"id": "seal", "title": "核对独立凭据", "state": "unknown", "roots": ["seal"], "missing": {"north": [[1, 1]]}, "reason": ""},
+    {"id": "notes", "title": "校对无关说明", "state": "todo", "roots": ["notes"], "missing": {}, "reason": ""}
+  ]},
+  {"label": "收件已核实，归档仍等另一份凭据", "rows": [
+    {"id": "wrap", "title": "归档本次交付", "state": "todo", "roots": ["seal"], "missing": {}, "reason": ""},
+    {"id": "index", "title": "整理收件索引", "state": "todo", "roots": ["index"], "missing": {}, "reason": ""},
+    {"id": "ack", "title": "核对接收侧记录", "state": "verified", "roots": [], "missing": {}, "reason": ""},
+    {"id": "seal", "title": "核对独立凭据", "state": "unknown", "roots": ["seal"], "missing": {"north": [[1, 1]]}, "reason": ""},
+    {"id": "notes", "title": "校对无关说明", "state": "todo", "roots": ["notes"], "missing": {}, "reason": ""}
+  ]},
+  {"label": "同一版本的最后一条迟到记录已核实", "rows": [
+    {"id": "wrap", "title": "归档本次交付", "state": "todo", "roots": ["wrap"], "missing": {}, "reason": ""},
+    {"id": "index", "title": "整理收件索引", "state": "todo", "roots": ["index"], "missing": {}, "reason": ""},
+    {"id": "ack", "title": "核对接收侧记录", "state": "verified", "roots": [], "missing": {}, "reason": ""},
+    {"id": "seal", "title": "核对独立凭据", "state": "verified", "roots": [], "missing": {}, "reason": ""},
+    {"id": "notes", "title": "校对无关说明", "state": "todo", "roots": ["notes"], "missing": {}, "reason": ""}
+  ]},
+  {"label": "重复读取同一凭据", "rows": [
+    {"id": "wrap", "title": "归档本次交付", "state": "todo", "roots": ["wrap"], "missing": {}, "reason": ""},
+    {"id": "index", "title": "整理收件索引", "state": "todo", "roots": ["index"], "missing": {}, "reason": ""},
+    {"id": "ack", "title": "核对接收侧记录", "state": "verified", "roots": [], "missing": {}, "reason": ""},
+    {"id": "seal", "title": "核对独立凭据", "state": "verified", "roots": [], "missing": {}, "reason": ""},
+    {"id": "notes", "title": "校对无关说明", "state": "todo", "roots": ["notes"], "missing": {}, "reason": ""}
+  ]},
+  {"label": "记录齐全但没有匹配效果", "rows": [
+    {"id": "wrap", "title": "归档本次交付", "state": "todo", "roots": ["ack"], "missing": {}, "reason": ""},
+    {"id": "index", "title": "整理收件索引", "state": "todo", "roots": ["ack"], "missing": {}, "reason": ""},
+    {"id": "ack", "title": "核对接收侧记录", "state": "unknown", "roots": ["ack"], "missing": {}, "reason": "同一交付仍无匹配的结果"},
+    {"id": "seal", "title": "核对独立凭据", "state": "verified", "roots": [], "missing": {}, "reason": ""},
+    {"id": "notes", "title": "校对无关说明", "state": "todo", "roots": ["notes"], "missing": {}, "reason": ""}
+  ]},
+  {"label": "重复作用", "rows": [
+    {"id": "wrap", "title": "归档本次交付", "state": "todo", "roots": ["ack"], "missing": {}, "reason": ""},
+    {"id": "index", "title": "整理收件索引", "state": "todo", "roots": ["ack"], "missing": {}, "reason": ""},
+    {"id": "ack", "title": "核对接收侧记录", "state": "conflict", "roots": ["ack"], "missing": {}, "reason": "查到两个不同效果"},
+    {"id": "seal", "title": "核对独立凭据", "state": "verified", "roots": [], "missing": {}, "reason": ""},
+    {"id": "notes", "title": "校对无关说明", "state": "todo", "roots": ["notes"], "missing": {}, "reason": ""}
+  ]},
+  {"label": "收件处不符", "rows": [
+    {"id": "wrap", "title": "归档本次交付", "state": "todo", "roots": ["ack"], "missing": {}, "reason": ""},
+    {"id": "index", "title": "整理收件索引", "state": "todo", "roots": ["ack"], "missing": {}, "reason": ""},
+    {"id": "ack", "title": "核对接收侧记录", "state": "conflict", "roots": ["ack"], "missing": {}, "reason": "目标与约定不符"},
+    {"id": "seal", "title": "核对独立凭据", "state": "verified", "roots": [], "missing": {}, "reason": ""},
+    {"id": "notes", "title": "校对无关说明", "state": "todo", "roots": ["notes"], "missing": {}, "reason": ""}
+  ]},
+  {"label": "授权失效", "rows": [
+    {"id": "wrap", "title": "归档本次交付", "state": "todo", "roots": ["ack"], "missing": {}, "reason": ""},
+    {"id": "index", "title": "整理收件索引", "state": "todo", "roots": ["ack"], "missing": {}, "reason": ""},
+    {"id": "ack", "title": "核对接收侧记录", "state": "blocked", "roots": ["ack"], "missing": {}, "reason": "本轮读取权限已撤回"},
+    {"id": "seal", "title": "核对独立凭据", "state": "verified", "roots": [], "missing": {}, "reason": ""},
+    {"id": "notes", "title": "校对无关说明", "state": "todo", "roots": ["notes"], "missing": {}, "reason": ""}
+  ]},
+  {"label": "版本切换", "rows": [
+    {"id": "wrap", "title": "归档本次交付", "state": "todo", "roots": ["ack"], "missing": {}, "reason": ""},
+    {"id": "index", "title": "整理收件索引", "state": "todo", "roots": ["ack"], "missing": {}, "reason": ""},
+    {"id": "ack", "title": "核对接收侧记录", "state": "stale", "roots": ["ack"], "missing": {}, "reason": "旧版核验不能用于新版"},
+    {"id": "seal", "title": "核对独立凭据", "state": "verified", "roots": [], "missing": {}, "reason": ""},
+    {"id": "notes", "title": "校对无关说明", "state": "todo", "roots": ["notes"], "missing": {}, "reason": ""}
+  ]},
+  {"label": "独立复核未完成", "rows": [
+    {"id": "wrap", "title": "归档本次交付", "state": "todo", "roots": ["ack"], "missing": {}, "reason": ""},
+    {"id": "index", "title": "整理收件索引", "state": "todo", "roots": ["ack"], "missing": {}, "reason": ""},
+    {"id": "ack", "title": "核对接收侧记录", "state": "submitted", "roots": ["ack"], "missing": {}, "reason": "收件凭据已交，等待独立核验"},
+    {"id": "seal", "title": "核对独立凭据", "state": "verified", "roots": [], "missing": {}, "reason": ""},
+    {"id": "notes", "title": "校对无关说明", "state": "todo", "roots": ["notes"], "missing": {}, "reason": ""}
+  ]}
+]
