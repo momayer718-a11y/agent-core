@@ -1,0 +1,57 @@
+{
+  "checked": {
+    "seats": {
+      "arms": [
+        67,
+        732
+      ],
+      "balanced_rows": 2438,
+      "exact_by_capacity": {
+        "3": 1,
+        "4": 3,
+        "5": 3,
+        "6": 1
+      },
+      "partitions": 203,
+      "scope_cells": [
+        792,
+        48024,
+        20220
+      ],
+      "timings": 12,
+      "winners": {
+        "joint": 18,
+        "overlap": 0,
+        "single": 8,
+        "ternary": 6
+      }
+    },
+    "stock": {
+      "arms": [
+        67,
+        732
+      ],
+      "balanced_rows": 2438,
+      "exact_by_capacity": {
+        "3": 1,
+        "4": 3,
+        "5": 3,
+        "6": 1
+      },
+      "partitions": 203,
+      "scope_cells": [
+        792,
+        48024,
+        20220
+      ],
+      "timings": 12,
+      "winners": {
+        "joint": 18,
+        "overlap": 0,
+        "single": 8,
+        "ternary": 6
+      }
+    }
+  },
+  "log_rows": 44
+}
