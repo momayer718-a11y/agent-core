@@ -1,0 +1,5 @@
+policy,pairs,first_errors,first_hits,watch_refreshes,second_hits,false_yes,false_no
+renew,41472,0,13986,13986,14058,0,0
+on_flip,41472,0,13986,9234,13986,409,450
+pivotal_hit,41472,0,9234,9234,9234,828,900
+pivotal_always,41472,0,9234,41472,9234,0,0

@@ -1,0 +1,5 @@
+policy,wrong_answer,start,a,b,watch,hit_a,renewed,middle,watch_after,hit_b,end
+on_flip,0,1,r11,r22,146,1,0,17,146,0,273
+on_flip,1,118,r01,r02,98,1,0,116,98,0,112
+pivotal_hit,0,1,r11,r22,0,0,0,17,0,0,273
+pivotal_hit,1,118,r01,r02,64,0,0,116,64,0,112
