@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="674" viewBox="0 0 1280 674">
+<title>撤销可能留在哪里，故障会让核对多走几步</title>
+<desc>左图三处都报第一代，仍可能漏掉写在一和二的撤销。右图点二失联，已知时只需两次尝试，走到才发现时这条路线要五次。</desc>
+<rect width="1280" height="674" fill="#fafbf9"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="44" y="57" fill="#152f3c" font-size="35" font-weight="700" text-anchor="start">只读到旧授权，什么时候能停？</text>
+<circle cx="716" cy="46" r="10" fill="#d8f1e9" stroke="#006e63" stroke-width="3"/>
+<text x="738" y="53" fill="#4a6471" font-size="20" font-weight="500" text-anchor="start">已读到第一代</text>
+<circle cx="940" cy="46" r="10" fill="#fce1d9" stroke="#a73722" stroke-width="3"/>
+<text x="962" y="53" fill="#4a6471" font-size="20" font-weight="500" text-anchor="start">失联</text>
+<circle cx="1096" cy="46" r="10" fill="#f1f4f5" stroke="#4a6471" stroke-width="3"/>
+<text x="1118" y="53" fill="#4a6471" font-size="20" font-weight="500" text-anchor="start">未读</text>
+<line x1="44" y1="87" x2="1236" y2="87" stroke="#b6c8cd" stroke-width="2" stroke-linecap="round"/>
+<line x1="622" y1="112" x2="622" y2="580" stroke="#b6c8cd" stroke-width="2" stroke-linecap="round"/>
+<text x="44" y="137" fill="#152f3c" font-size="27" font-weight="700" text-anchor="start">读到三票，仍会漏掉撤销</text>
+<text x="44" y="175" fill="#4a6471" font-size="20" font-weight="400" text-anchor="start">五点图，撤销会写在两个相邻点上。</text>
+<line x1="260" y1="334" x2="400" y2="334" stroke="#a73722" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 9"/>
+<line x1="260" y1="334" x2="114" y2="253" stroke="#006e63" stroke-width="4" stroke-linecap="round"/>
+<line x1="260" y1="334" x2="114" y2="415" stroke="#006e63" stroke-width="4" stroke-linecap="round"/>
+<line x1="400" y1="334" x2="536" y2="334" stroke="#a73722" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 9"/>
+<circle cx="260" cy="334" r="24" fill="#d8f1e9" stroke="#006e63" stroke-width="3"/>
+<text x="260" y="342" fill="#006e63" font-size="24" font-weight="700" text-anchor="middle">0</text>
+<circle cx="400" cy="334" r="24" fill="#fce1d9" stroke="#a73722" stroke-width="3"/>
+<text x="400" y="342" fill="#a73722" font-size="24" font-weight="700" text-anchor="middle">1</text>
+<circle cx="536" cy="334" r="24" fill="#f1f4f5" stroke="#4a6471" stroke-width="3"/>
+<text x="536" y="342" fill="#4a6471" font-size="24" font-weight="700" text-anchor="middle">2</text>
+<circle cx="114" cy="253" r="24" fill="#d8f1e9" stroke="#006e63" stroke-width="3"/>
+<text x="114" y="261" fill="#006e63" font-size="24" font-weight="700" text-anchor="middle">3</text>
+<circle cx="114" cy="415" r="24" fill="#d8f1e9" stroke="#006e63" stroke-width="3"/>
+<text x="114" y="423" fill="#006e63" font-size="24" font-weight="700" text-anchor="middle">4</text>
+<text x="260" y="295" fill="#4a6471" font-size="18" font-weight="500" text-anchor="middle">起点</text>
+<text x="466" y="397" fill="#a73722" font-size="18" font-weight="600" text-anchor="middle">可能同时留有撤销</text>
+<line x1="400" y1="364" x2="400" y2="372" stroke="#a73722" stroke-width="2" stroke-linecap="round"/>
+<line x1="400" y1="372" x2="536" y2="372" stroke="#a73722" stroke-width="2" stroke-linecap="round"/>
+<line x1="536" y1="364" x2="536" y2="372" stroke="#a73722" stroke-width="2" stroke-linecap="round"/>
+<text x="44" y="504" fill="#006e63" font-size="22" font-weight="600" text-anchor="start">0、3、4 的回答完全相同。</text>
+<text x="44" y="542" fill="#4a6471" font-size="20" font-weight="400" text-anchor="start">点 1 失联，点 2 无法抵达。</text>
+<text x="44" y="575" fill="#4a6471" font-size="20" font-weight="400" text-anchor="start">把失联点从原图删掉，会错误排除 1 与 2。</text>
+<text x="666" y="137" fill="#152f3c" font-size="27" font-weight="700" text-anchor="start">知道故障位置，五次尝试可减到两次</text>
+<text x="666" y="175" fill="#4a6471" font-size="20" font-weight="400" text-anchor="start">七点图，撤销会写在四个连通点上。</text>
+<line x1="943" y1="239" x2="800" y2="287" stroke="#006e63" stroke-width="4" stroke-linecap="round"/>
+<line x1="943" y1="239" x2="1086" y2="287" stroke="#006e63" stroke-width="4" stroke-linecap="round"/>
+<line x1="1086" y1="404" x2="800" y2="404" stroke="#a73722" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 9"/>
+<line x1="1086" y1="404" x2="1086" y2="287" stroke="#006e63" stroke-width="4" stroke-linecap="round"/>
+<line x1="1086" y1="404" x2="1190" y2="404" stroke="#b6c8cd" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="404" x2="800" y2="287" stroke="#a73722" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 9"/>
+<line x1="800" y1="404" x2="697" y2="404" stroke="#a73722" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 9"/>
+<circle cx="943" cy="239" r="24" fill="#d8f1e9" stroke="#006e63" stroke-width="3"/>
+<text x="943" y="247" fill="#006e63" font-size="24" font-weight="700" text-anchor="middle">0</text>
+<circle cx="1086" cy="404" r="24" fill="#d8f1e9" stroke="#006e63" stroke-width="3"/>
+<text x="1086" y="412" fill="#006e63" font-size="24" font-weight="700" text-anchor="middle">1</text>
+<circle cx="800" cy="404" r="24" fill="#fce1d9" stroke="#a73722" stroke-width="3"/>
+<text x="800" y="412" fill="#a73722" font-size="24" font-weight="700" text-anchor="middle">2</text>
+<circle cx="800" cy="287" r="24" fill="#d8f1e9" stroke="#006e63" stroke-width="3"/>
+<text x="800" y="295" fill="#006e63" font-size="24" font-weight="700" text-anchor="middle">3</text>
+<circle cx="697" cy="404" r="24" fill="#f1f4f5" stroke="#4a6471" stroke-width="3"/>
+<text x="697" y="412" fill="#4a6471" font-size="24" font-weight="700" text-anchor="middle">4</text>
+<circle cx="1086" cy="287" r="24" fill="#d8f1e9" stroke="#006e63" stroke-width="3"/>
+<text x="1086" y="295" fill="#006e63" font-size="24" font-weight="700" text-anchor="middle">5</text>
+<circle cx="1190" cy="404" r="24" fill="#f1f4f5" stroke="#4a6471" stroke-width="3"/>
+<text x="1190" y="412" fill="#4a6471" font-size="24" font-weight="700" text-anchor="middle">6</text>
+<text x="943" y="298" fill="#4a6471" font-size="18" font-weight="500" text-anchor="middle">起点</text>
+<text x="665" y="489" fill="#4a6471" font-size="20" font-weight="400" text-anchor="start">事先知道点 2 失联</text>
+<text x="1198" y="489" fill="#006e63" font-size="22" font-weight="700" text-anchor="end">2 次</text>
+<text x="665" y="520" fill="#006e63" font-size="22" font-weight="600" text-anchor="start">0 → 5 → 1</text>
+<text x="665" y="557" fill="#4a6471" font-size="20" font-weight="400" text-anchor="start">到点 3 才尝试读取点 2</text>
+<text x="1198" y="557" fill="#a73722" font-size="22" font-weight="700" text-anchor="end">5 次</text>
+<text x="665" y="588" fill="#a73722" font-size="21" font-weight="600" text-anchor="start">0 → 3 → 试读 2 失败，仍在 3 → 0 → 5 → 1</text>
+<line x1="44" y1="612" x2="1236" y2="612" stroke="#b6c8cd" stroke-width="2" stroke-linecap="round"/>
+<text x="44" y="651" fill="#152f3c" font-size="20" font-weight="500" text-anchor="start">判断时保留故障前的接线。去掉已读点后，若还有能容纳整次撤销的连通块，就不能确认旧授权仍然有效。</text>
+</g>
+</svg>
