@@ -22,7 +22,7 @@ def parser():
         allow_abbrev=False,
         description="Agent Core · 本机工作清单与交接。只记录、核对和建议，不触发业务动作。",
     )
-    p.add_argument("--version", action="version", version="%(prog)s 0.4.1")
+    p.add_argument("--version", action="version", version="%(prog)s 0.4.2")
     p.add_argument("--root", default=".", help="受信任的本机工作区，默认为当前目录")
     p.add_argument("--since", help="核对外部保存的日志检查点，拒绝缺失或分叉的历史")
     commands = p.add_subparsers(dest="action", required=True)

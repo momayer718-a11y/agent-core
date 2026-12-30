@@ -9,6 +9,7 @@ from collections import Counter
 from .chronicle import as_seen
 from .commonline import stable
 from .contract import fields, fingerprint, identifier, require
+from .exitlag import explain_exit, inspect_exit
 from .guard import advice, tick
 from .meterlag import assess, explain
 from .pairproof import witness
@@ -174,7 +175,7 @@ def _mixed(options, sources, gaps, complete, focus):
     }
 
 
-def trace(case, before, *, focus=None, max_lag=None):
+def trace(case, before, *, focus=None, max_lag=None, exit_lag=None):
     """Rebuild all explanations for an as-of prefix. All intervals are inclusive."""
     fields(case, "windows", "events")
     windows = case["windows"]
@@ -208,6 +209,19 @@ def trace(case, before, *, focus=None, max_lag=None):
         check["state"] = _state(check["sources"], check["complete"], not view["takes"])
         check["survives"] = fixed["state"] == check["state"] == "unique"
         result["lag_check"] = check
+    if exit_lag is not None:
+        joint = inspect_exit(
+            view, windows, closed, max_lag if max_lag is not None else 0, exit_lag
+        )
+        joint["state"] = _state(joint["sources"], joint["complete"], not view["takes"])
+        joint["survives"] = fixed["state"] == joint["state"] == "unique"
+        prior = result.get("lag_check", fixed)["sources"]
+        require(
+            set(prior)
+            == {s for s, item in joint["by_source"].items() if item["min_exit_wait"] == 0},
+            "exit check disagrees at zero",
+        )
+        result["exit_check"] = joint
     return result
 
 
@@ -261,4 +275,6 @@ def describe(result):
             )
     if "lag_check" in result:
         text.extend(explain(result["lag_check"]))
+    if "exit_check" in result:
+        text.extend(explain_exit(result["exit_check"]))
     return "\n".join(text)
