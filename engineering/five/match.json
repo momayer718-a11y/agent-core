@@ -1,0 +1,66 @@
+{
+  "cycle": {
+    "no_order_unknown": 576,
+    "original": 576,
+    "paired_or_shifted": {
+      "count": 576,
+      "equal_order": 72,
+      "false_gain": 12,
+      "hidden_gain": 80,
+      "paired": 104,
+      "paired_net": 486,
+      "reported": 36,
+      "reported_net": 486
+    },
+    "withheld": {
+      "count": 504,
+      "formerly_false": 12,
+      "formerly_hidden": 80,
+      "real_joint": 104
+    }
+  },
+  "grid": {
+    "no_order_unknown": 576,
+    "original": 576,
+    "paired_or_shifted": {
+      "count": 9216,
+      "equal_order": 1512,
+      "false_gain": 241,
+      "hidden_gain": 1410,
+      "paired": 1664,
+      "paired_net": 7776,
+      "reported": 495,
+      "reported_net": 7776
+    },
+    "withheld": {
+      "count": 7704,
+      "formerly_false": 241,
+      "formerly_hidden": 1410,
+      "real_joint": 1560
+    }
+  },
+  "rejoin": {
+    "all_verdicts_match": true,
+    "counts": {
+      "base": 576,
+      "clean_joint": 0,
+      "compared": 576,
+      "complete": 576,
+      "equivalent": 288,
+      "harmed": 154,
+      "incomplete": 0,
+      "joint": 104,
+      "net": 486,
+      "over_capacity": 0,
+      "trial": 576,
+      "unique": 288,
+      "unresolved_base": 0,
+      "unresolved_trial": 0
+    },
+    "multiplicities": {
+      "1": 288,
+      "3": 36,
+      "5": 36
+    }
+  }
+}

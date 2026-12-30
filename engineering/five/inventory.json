@@ -1,5 +1,5 @@
 {
-  "product": "e2a2689eeb49ce9ed0a6f8ac4ce0162b6a966c86",
+  "product": "c67e2d595d2b52f6aad229205f945df4c01fdfa9",
   "lines": {
     "07": {
       "branch": "research/wake-07",
@@ -663,5 +663,6 @@
         "versions.csv": "745280508ec3f3c035e4f14518f65d624c30f213dcc0714846387585cc17844a"
       }
     }
-  }
+  },
+  "initial_product": "e2a2689eeb49ce9ed0a6f8ac4ce0162b6a966c86"
 }

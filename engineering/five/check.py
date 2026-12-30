@@ -42,6 +42,8 @@ def check():
     manifest = json.loads((HERE / "inventory.json").read_text(encoding="utf-8"))
     product = manifest["product"]
     validate_id(product)
+    initial = manifest["initial_product"]
+    validate_id(initial)
     zones = manifest["lines"]
     ensure(zones.keys() == MODULES.keys(), "work areas")
     baseline = json.loads((HERE / "../four/inventory.json").read_text(encoding="utf-8"))
@@ -233,8 +235,8 @@ def check():
     left, right = main_base, other_base
     for index, (public, peer, names) in enumerate(fixed):
         if index == 6:
-            ensure(paths("rev-parse", product + "^") == [left], "release position")
-            left = product
+            ensure(paths("rev-parse", initial + "^") == [left], "release position")
+            left = initial
         ensure(
             paths("rev-parse", public + "^") == [left]
             and paths("rev-parse", peer + "^") == [right],
@@ -259,6 +261,37 @@ def check():
                 "registered inputs, code and observations",
             )
         left, right = public, peer
+    release_parent = "f711e7bf6c872f45c724f9a61a856553d39062d7"
+    other_parent = "8020854586137d7babdced7be66b4cace36921e8"
+    ensure(paths("rev-parse", release_parent + "^") == [left], "original integration")
+    ensure(paths("rev-parse", other_parent + "^") == [right], "research integration")
+    ensure(paths("rev-parse", product + "^") == [release_parent], "patch order")
+    ensure(
+        git("rev-parse", release_parent + ":engineering/five")
+        == git("rev-parse", other_parent + ":engineering/five"),
+        "same initial integration",
+    )
+    original_pins = json.loads(git("show", release_parent + ":engineering/five/inventory.json"))
+    ensure(
+        original_pins["product"] == initial and original_pins["lines"] == zones,
+        "same eight original versions",
+    )
+    ensure(
+        paths("diff", "--name-only", release_parent, product)
+        == [
+            "BALANCE.md",
+            "README.md",
+            "WORKSPACE.md",
+            "corework/balancecli.py",
+            "corework/cli.py",
+            "corework/pairing.py",
+            "pyproject.toml",
+            "tests/test_balancebook.py",
+            "tests/test_pairing.py",
+        ],
+        "exact 0.5.1 patch",
+    )
+    left, right = product, other_parent
     is_main = bool(paths("ls-tree", "--name-only", "HEAD", "BALANCE.md"))
     base = main_base if is_main else other_base
     tip = left if is_main else right
