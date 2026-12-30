@@ -1,0 +1,114 @@
+{
+  "totals": {
+    "views": 65280,
+    "witnessed": 81360,
+    "required_in_truth": 183600,
+    "hidden_required": 102240,
+    "no_pairs": 19266,
+    "complete": 13548
+  },
+  "by_visible_rows": {
+    "1": {
+      "views": 2048,
+      "witnessed": 0,
+      "required_in_truth": 5760,
+      "hidden_required": 5760,
+      "no_pairs": 2048,
+      "complete": 16
+    },
+    "2": {
+      "views": 7168,
+      "witnessed": 1536,
+      "required_in_truth": 20160,
+      "hidden_required": 18624,
+      "no_pairs": 5632,
+      "complete": 80
+    },
+    "3": {
+      "views": 14336,
+      "witnessed": 9216,
+      "required_in_truth": 40320,
+      "hidden_required": 31104,
+      "no_pairs": 6656,
+      "complete": 352
+    },
+    "4": {
+      "views": 17920,
+      "witnessed": 21888,
+      "required_in_truth": 50400,
+      "hidden_required": 28512,
+      "no_pairs": 3648,
+      "complete": 2028
+    },
+    "5": {
+      "views": 14336,
+      "witnessed": 26112,
+      "required_in_truth": 40320,
+      "hidden_required": 14208,
+      "no_pairs": 1024,
+      "complete": 4688
+    },
+    "6": {
+      "views": 7168,
+      "witnessed": 16512,
+      "required_in_truth": 20160,
+      "hidden_required": 3648,
+      "no_pairs": 224,
+      "complete": 4384
+    },
+    "7": {
+      "views": 2048,
+      "witnessed": 5376,
+      "required_in_truth": 5760,
+      "hidden_required": 384,
+      "no_pairs": 32,
+      "complete": 1744
+    },
+    "8": {
+      "views": 256,
+      "witnessed": 720,
+      "required_in_truth": 720,
+      "hidden_required": 0,
+      "no_pairs": 2,
+      "complete": 256
+    }
+  },
+  "controls": {
+    "hidden_timer": {
+      "runs": 2,
+      "distinct_inputs": 2,
+      "contradictions": [],
+      "pairs": {
+        "switch": [
+          "a",
+          "b"
+        ]
+      },
+      "unresolved": []
+    },
+    "always_synchronous": {
+      "runs": 2,
+      "distinct_inputs": 2,
+      "contradictions": [],
+      "pairs": {},
+      "unresolved": [
+        "switch",
+        "timer"
+      ]
+    },
+    "changed_rule": {
+      "runs": 3,
+      "distinct_inputs": 2,
+      "contradictions": [
+        [
+          "a",
+          "c"
+        ]
+      ],
+      "pairs": {},
+      "unresolved": [
+        "switch"
+      ]
+    }
+  }
+}
