@@ -89,6 +89,33 @@ core audit-trace book --check "$(pin < cut6.json)" --cut 6 --text
 
 `timeline` 分开记录首次只剩一个候选、首次收齐且只剩一个、首次没有任何固定来源的截止拍。这些时间只精确到实际登记的截止拍。`audit-trace` 会重建并核对全本，然后只展示指定的旧截面。`--check` 接受所选历史内的检查点，更晚或异本的检查点会报错。把回执保存在同一本可改写的目录里不能防篡改。检查点不能证明传感器真实。
 
+## 返还表本身晚亮几拍，会影响结论吗？
+
+从 0.4.1 起，可用 `--max-lag` 另查整批固定来源假设。比如两条线通常都在取用后 4 到 7 拍腾空。第 59 拍取走一件，左表第 69 拍亮，右表第 64 拍亮。原先只剩右线。如果左表可能晚亮 3 拍，真实腾空就可能在第 66 拍。左线重新成为候选。
+
+```sh
+cat > lamps.json <<'END'
+{
+  "windows":{"L":[4,7],"R":[4,7]},
+  "events":[
+    {"op":"take","id":"part","tick":59,"seen":59},
+    {"op":"release","id":"r","tick":64,"seen":64,"source":"R"},
+    {"op":"release","id":"l","tick":69,"seen":69,"source":"L"},
+    {"op":"seal","id":"sl","tick":84,"seen":84,"source":"L"},
+    {"op":"seal","id":"sr","tick":84,"seen":84,"source":"R"},
+    {"op":"close","id":"end","tick":84,"seen":84}
+  ]
+}
+END
+core trace lamps.json --before 85 --max-lag 8 --text
+core audit-trace book --check "$(pin < cut6.json)" --cut 6 --max-lag 2 --text
+```
+
+- 这次把 `release.tick` 当作表亮的时刻。每份返还从实际发生到表亮可各自多等 0 至指定拍数，表亮后到收到通知还可继续等。`seal` 只保证已收齐相应时刻前亮起的表。取用时刻仍按原记录。若取用处也排队、发生过换线或传感器错接，下面的判断可能出错。
+- 原判断及其检查点不动，额外输出 `lag_check`。`by_source` 按来源给出整批能够成立所需的最小延迟上限和一套配对。`possible_return_tick`、`possible_lag` 是使解释成立的假定。`observed` 为假表示连表的读数都未收到。`first_addition` 是新来源第一次变得可行所需的上限，在指定范围内无此情况时为空。
+- `survives` 仅在原固定来源唯一，放宽后时段仍然收齐且来源还是唯一时为真。原来矛盾、放宽后才有某个解释时也不自动采纳。这里每份返还可各自推迟，未要求所有表慢相同的拍数。不要从最小拍数倒推某块表真的延迟过。
+- 命令只读。Python 的 `trace` 和 `inspect_trace` 也接受关键字 `max_lag`。省略时保持 0.4.0 的回读，旧本无需升级。
+
 ## 输入约定与边界
 
 - `take` 为取用，`release` 为一次可独占的返还。`source` 只用于 `release` 和 `seal`。`close` 声明取用已收齐到该行的 `tick`，`seal` 对指定来源的返还作同样声明，都含末拍。声明必须来自能确认覆盖范围的环节。没有依据时省略声明，程序保留未决。
@@ -97,4 +124,4 @@ core audit-trace book --check "$(pin < cut6.json)" --cut 6 --text
 - 来源名和全表唯一的事件名各限 1 至 64 个 ASCII 字符，字母或数字起头，后续可含点、短横线和下划线。一次最多 16 个来源，4,096 行记录，截止前 128 次取用及 512 次返还。每本最多 128 个截止拍。只适合小规模离线核对。
 - 单独使用受信本机空目录。保存 `trace.sqlite`，不与工作账本或预警本混用。新截止拍严格递增，追加事件的 `seen` 必须落在上次截止拍起至本次截止拍之前。原检查点、原截止拍、原输入可以安全重试，返回当时的回执。不同内容冲突时先核对历史。重试标记只说明调用开始读取时是否已有该项，不表示外部动作可重做。数据库或历史有疑问时停写，保留现场。
 - 输入错误或读取失败的命令退出码为 2。矛盾、未决和多个解释都是有效的核对结果，命令正常返回。看 `fixed.state` 和 `mixed.feasible`，不能用退出码决定业务动作。命令只读写显式指定的本机文件，不触发外部工作。
-- Python 入口为 `corework.trace.trace(case, before, focus=None)`，其中 `focus` 只能按关键字提供。`corework.tracebook` 提供 `open_trace`、`extend_trace` 和 `inspect_trace`。事件结构与上述 JSON 相同。所有结果只供建议，`execution_authorized` 始终为假。
+- Python 入口为 `corework.trace.trace(case, before, focus=None, max_lag=None)`，其中 `focus` 和 `max_lag` 只能按关键字提供。`corework.tracebook` 提供 `open_trace`、`extend_trace` 和 `inspect_trace`。事件结构与上述 JSON 相同。所有结果只供建议，`execution_authorized` 始终为假。

@@ -18,6 +18,7 @@ def register(add):
     check.add_argument("--before", type=int, required=True, help="仅用在这拍之前收到的记录")
     check.add_argument("--focus", help="为指定取用逐来源给出完整解释")
     check.add_argument("--text", action="store_true", help="显示中文摘要，省略分配细节")
+    check.add_argument("--max-lag", type=int, help="允许每份返还读数最多报晚几拍，另查整批归属")
     demo = add("trace-demo", "在临时目录演示一次等待、补证与推翻")
     demo.add_argument("--json", action="store_true")
     start = add("open-trace", "在独立目录固定来源与延迟范围")
@@ -33,6 +34,7 @@ def register(add):
     audit.add_argument("--check", help="核对在该时点已独立保存的检查点")
     audit.add_argument("--cut", type=int, help="只展示此前已保存的截止拍")
     audit.add_argument("--focus", help="为指定取用逐来源给出完整解释")
+    audit.add_argument("--max-lag", type=int, help="在选中的历史上复核返还表延迟")
     audit.add_argument("--text", action="store_true", help="显示中文摘要，省略分配细节")
 
 
@@ -130,7 +132,7 @@ def dispatch(a):
     if a.action == "trace-demo":
         return demo(a.json)
     if a.action == "trace":
-        result = trace(load_json(a.case), a.before, focus=a.focus)
+        result = trace(load_json(a.case), a.before, focus=a.focus, max_lag=a.max_lag)
         return describe(result) if a.text else result
     if a.action == "open-trace":
         rules = load_json(a.rules)
@@ -139,5 +141,5 @@ def dispatch(a):
     if a.action == "extend-trace":
         return extend_trace(a.book, a.at, load_json(a.events), a.before)
     require(a.action == "audit-trace", "unknown trace command")
-    result = inspect_trace(a.book, check=a.check, cut=a.cut, focus=a.focus)
+    result = inspect_trace(a.book, check=a.check, cut=a.cut, focus=a.focus, max_lag=a.max_lag)
     return show(result) if a.text else result

@@ -10,6 +10,7 @@ from .chronicle import as_seen
 from .commonline import stable
 from .contract import fields, fingerprint, identifier, require
 from .guard import advice, tick
+from .meterlag import assess, explain
 from .pairproof import witness
 from .sourceview import render
 from .support import support
@@ -173,7 +174,7 @@ def _mixed(options, sources, gaps, complete, focus):
     }
 
 
-def trace(case, before, *, focus=None):
+def trace(case, before, *, focus=None, max_lag=None):
     """Rebuild all explanations for an as-of prefix. All intervals are inclusive."""
     fields(case, "windows", "events")
     windows = case["windows"]
@@ -189,7 +190,7 @@ def trace(case, before, *, focus=None):
         all(set(fixed["sources"]) <= set(item["sources"]) for item in mixed["items"].values()),
         "inconsistent source sets",
     )
-    return advice(
+    result = advice(
         schema=VERSION,
         version=version,
         before=before,
@@ -202,6 +203,12 @@ def trace(case, before, *, focus=None):
         mixed=mixed,
         causal_proof=False,
     )
+    if max_lag is not None:
+        check = assess(view, windows, fixed, closed, max_lag)
+        check["state"] = _state(check["sources"], check["complete"], not view["takes"])
+        check["survives"] = fixed["state"] == check["state"] == "unique"
+        result["lag_check"] = check
+    return result
 
 
 def describe(result):
@@ -252,4 +259,6 @@ def describe(result):
                     f"{q}（{'、'.join(names)}）" for q, names in pending.items() if names
                 )
             )
+    if "lag_check" in result:
+        text.extend(explain(result["lag_check"]))
     return "\n".join(text)

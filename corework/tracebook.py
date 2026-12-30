@@ -173,7 +173,7 @@ def extend_trace(directory, at, events, before):
     return _append(path, state, digest(at), {"op": "cut", "before": before, "events": events})
 
 
-def inspect_trace(directory, *, check=None, cut=None, focus=None):
+def inspect_trace(directory, *, check=None, cut=None, focus=None, max_lag=None):
     """Verify the whole book, then expose only a chosen recorded prefix."""
     state = _load(_path(directory))
     require(state.seq, "no initialized trace")
@@ -193,9 +193,9 @@ def inspect_trace(directory, *, check=None, cut=None, focus=None):
     info = None
     if state.cuts:
         case = {"windows": state.windows, "events": state.events}
-        info = trace(case, state.cuts[-1]["before"], focus=focus)
+        info = trace(case, state.cuts[-1]["before"], focus=focus, max_lag=max_lag)
     else:
-        require(focus is None, "no take in this trace")
+        require(focus is None and max_lag is None, "no recorded cut in this trace")
     return advice(
         seq=seq,
         checkpoint=head,
