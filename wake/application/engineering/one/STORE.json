@@ -1,0 +1,20 @@
+{
+    "journal_first": {
+        "held": 0,
+        "locked_append_exit": 5,
+        "new_rows": 3,
+        "old_events": 5,
+        "recovered_seq": 2,
+        "state": "finished",
+        "used": 2
+    },
+    "store_first": {
+        "held": 0,
+        "locked_append_exit": 5,
+        "new_rows": 3,
+        "old_events": 5,
+        "recovered_seq": 2,
+        "state": "finished",
+        "used": 2
+    }
+}
