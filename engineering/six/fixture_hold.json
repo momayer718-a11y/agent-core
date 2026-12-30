@@ -1,0 +1,1428 @@
+{
+  "by_settings": {
+    "4.17.1.0": {
+      "no_habit": 84,
+      "not_reused": 18,
+      "passed": 6
+    },
+    "4.17.1.1": {
+      "no_habit": 84,
+      "not_reused": 12,
+      "passed": 6,
+      "released_in_stay": 6
+    },
+    "4.17.1.2": {
+      "no_habit": 84,
+      "not_reused": 6,
+      "passed": 6,
+      "released_in_stay": 12
+    },
+    "4.17.1.3": {
+      "no_habit": 84,
+      "passed": 6,
+      "released_in_stay": 18
+    },
+    "4.17.2.0": {
+      "no_habit": 84,
+      "not_reused": 12,
+      "passed": 12
+    },
+    "4.17.2.1": {
+      "no_habit": 84,
+      "not_reused": 6,
+      "passed": 12,
+      "released_in_stay": 6
+    },
+    "4.17.2.2": {
+      "no_habit": 84,
+      "passed": 12,
+      "released_in_stay": 12
+    },
+    "4.17.2.3": {
+      "no_habit": 84,
+      "passed": 6,
+      "released_in_stay": 18
+    },
+    "4.17.3.0": {
+      "no_habit": 84,
+      "not_reused": 6,
+      "passed": 18
+    },
+    "4.17.3.1": {
+      "no_habit": 84,
+      "passed": 18,
+      "released_in_stay": 6
+    },
+    "4.17.3.2": {
+      "no_habit": 84,
+      "passed": 12,
+      "released_in_stay": 12
+    },
+    "4.17.3.3": {
+      "no_habit": 84,
+      "passed": 6,
+      "released_in_stay": 18
+    },
+    "4.22.1.0": {
+      "no_habit": 114,
+      "not_reused": 18,
+      "passed": 6
+    },
+    "4.22.1.1": {
+      "no_habit": 114,
+      "not_reused": 12,
+      "passed": 6,
+      "released_in_stay": 6
+    },
+    "4.22.1.2": {
+      "no_habit": 114,
+      "not_reused": 6,
+      "passed": 6,
+      "released_in_stay": 12
+    },
+    "4.22.1.3": {
+      "no_habit": 114,
+      "passed": 6,
+      "released_in_stay": 18
+    },
+    "4.22.2.0": {
+      "no_habit": 114,
+      "not_reused": 12,
+      "passed": 12
+    },
+    "4.22.2.1": {
+      "no_habit": 114,
+      "not_reused": 6,
+      "passed": 12,
+      "released_in_stay": 6
+    },
+    "4.22.2.2": {
+      "no_habit": 114,
+      "passed": 12,
+      "released_in_stay": 12
+    },
+    "4.22.2.3": {
+      "no_habit": 114,
+      "passed": 6,
+      "released_in_stay": 18
+    },
+    "4.22.3.0": {
+      "no_habit": 114,
+      "not_reused": 6,
+      "passed": 18
+    },
+    "4.22.3.1": {
+      "no_habit": 114,
+      "passed": 18,
+      "released_in_stay": 6
+    },
+    "4.22.3.2": {
+      "no_habit": 114,
+      "passed": 12,
+      "released_in_stay": 12
+    },
+    "4.22.3.3": {
+      "no_habit": 114,
+      "passed": 6,
+      "released_in_stay": 18
+    },
+    "5.21.1.0": {
+      "no_habit": 102,
+      "not_reused": 24,
+      "passed": 6
+    },
+    "5.21.1.1": {
+      "no_habit": 102,
+      "not_reused": 18,
+      "passed": 6,
+      "released_in_stay": 6
+    },
+    "5.21.1.2": {
+      "no_habit": 102,
+      "not_reused": 12,
+      "passed": 6,
+      "released_in_stay": 12
+    },
+    "5.21.1.3": {
+      "no_habit": 102,
+      "not_reused": 6,
+      "passed": 6,
+      "released_in_stay": 18
+    },
+    "5.21.1.4": {
+      "no_habit": 102,
+      "passed": 6,
+      "released_in_stay": 24
+    },
+    "5.21.2.0": {
+      "no_habit": 102,
+      "not_reused": 18,
+      "passed": 12
+    },
+    "5.21.2.1": {
+      "no_habit": 102,
+      "not_reused": 12,
+      "passed": 12,
+      "released_in_stay": 6
+    },
+    "5.21.2.2": {
+      "no_habit": 102,
+      "not_reused": 6,
+      "passed": 12,
+      "released_in_stay": 12
+    },
+    "5.21.2.3": {
+      "no_habit": 102,
+      "passed": 12,
+      "released_in_stay": 18
+    },
+    "5.21.2.4": {
+      "no_habit": 102,
+      "passed": 6,
+      "released_in_stay": 24
+    },
+    "5.21.3.0": {
+      "no_habit": 102,
+      "not_reused": 12,
+      "passed": 18
+    },
+    "5.21.3.1": {
+      "no_habit": 102,
+      "not_reused": 6,
+      "passed": 18,
+      "released_in_stay": 6
+    },
+    "5.21.3.2": {
+      "no_habit": 102,
+      "passed": 18,
+      "released_in_stay": 12
+    },
+    "5.21.3.3": {
+      "no_habit": 102,
+      "passed": 12,
+      "released_in_stay": 18
+    },
+    "5.21.3.4": {
+      "no_habit": 102,
+      "passed": 6,
+      "released_in_stay": 24
+    },
+    "5.21.4.0": {
+      "no_habit": 102,
+      "not_reused": 6,
+      "passed": 24
+    },
+    "5.21.4.1": {
+      "no_habit": 102,
+      "passed": 24,
+      "released_in_stay": 6
+    },
+    "5.21.4.2": {
+      "no_habit": 102,
+      "passed": 18,
+      "released_in_stay": 12
+    },
+    "5.21.4.3": {
+      "no_habit": 102,
+      "passed": 12,
+      "released_in_stay": 18
+    },
+    "5.21.4.4": {
+      "no_habit": 102,
+      "passed": 6,
+      "released_in_stay": 24
+    },
+    "5.27.1.0": {
+      "no_habit": 138,
+      "not_reused": 24,
+      "passed": 6
+    },
+    "5.27.1.1": {
+      "no_habit": 138,
+      "not_reused": 18,
+      "passed": 6,
+      "released_in_stay": 6
+    },
+    "5.27.1.2": {
+      "no_habit": 138,
+      "not_reused": 12,
+      "passed": 6,
+      "released_in_stay": 12
+    },
+    "5.27.1.3": {
+      "no_habit": 138,
+      "not_reused": 6,
+      "passed": 6,
+      "released_in_stay": 18
+    },
+    "5.27.1.4": {
+      "no_habit": 138,
+      "passed": 6,
+      "released_in_stay": 24
+    },
+    "5.27.2.0": {
+      "no_habit": 138,
+      "not_reused": 18,
+      "passed": 12
+    },
+    "5.27.2.1": {
+      "no_habit": 138,
+      "not_reused": 12,
+      "passed": 12,
+      "released_in_stay": 6
+    },
+    "5.27.2.2": {
+      "no_habit": 138,
+      "not_reused": 6,
+      "passed": 12,
+      "released_in_stay": 12
+    },
+    "5.27.2.3": {
+      "no_habit": 138,
+      "passed": 12,
+      "released_in_stay": 18
+    },
+    "5.27.2.4": {
+      "no_habit": 138,
+      "passed": 6,
+      "released_in_stay": 24
+    },
+    "5.27.3.0": {
+      "no_habit": 138,
+      "not_reused": 12,
+      "passed": 18
+    },
+    "5.27.3.1": {
+      "no_habit": 138,
+      "not_reused": 6,
+      "passed": 18,
+      "released_in_stay": 6
+    },
+    "5.27.3.2": {
+      "no_habit": 138,
+      "passed": 18,
+      "released_in_stay": 12
+    },
+    "5.27.3.3": {
+      "no_habit": 138,
+      "passed": 12,
+      "released_in_stay": 18
+    },
+    "5.27.3.4": {
+      "no_habit": 138,
+      "passed": 6,
+      "released_in_stay": 24
+    },
+    "5.27.4.0": {
+      "no_habit": 138,
+      "not_reused": 6,
+      "passed": 24
+    },
+    "5.27.4.1": {
+      "no_habit": 138,
+      "passed": 24,
+      "released_in_stay": 6
+    },
+    "5.27.4.2": {
+      "no_habit": 138,
+      "passed": 18,
+      "released_in_stay": 12
+    },
+    "5.27.4.3": {
+      "no_habit": 138,
+      "passed": 12,
+      "released_in_stay": 18
+    },
+    "5.27.4.4": {
+      "no_habit": 138,
+      "passed": 6,
+      "released_in_stay": 24
+    },
+    "6.25.1.0": {
+      "no_habit": 120,
+      "not_reused": 30,
+      "passed": 6
+    },
+    "6.25.1.1": {
+      "no_habit": 120,
+      "not_reused": 24,
+      "passed": 6,
+      "released_in_stay": 6
+    },
+    "6.25.1.2": {
+      "no_habit": 120,
+      "not_reused": 18,
+      "passed": 6,
+      "released_in_stay": 12
+    },
+    "6.25.1.3": {
+      "no_habit": 120,
+      "not_reused": 12,
+      "passed": 6,
+      "released_in_stay": 18
+    },
+    "6.25.1.4": {
+      "no_habit": 120,
+      "not_reused": 6,
+      "passed": 6,
+      "released_in_stay": 24
+    },
+    "6.25.1.5": {
+      "no_habit": 120,
+      "passed": 6,
+      "released_in_stay": 30
+    },
+    "6.25.2.0": {
+      "no_habit": 120,
+      "not_reused": 24,
+      "passed": 12
+    },
+    "6.25.2.1": {
+      "no_habit": 120,
+      "not_reused": 18,
+      "passed": 12,
+      "released_in_stay": 6
+    },
+    "6.25.2.2": {
+      "no_habit": 120,
+      "not_reused": 12,
+      "passed": 12,
+      "released_in_stay": 12
+    },
+    "6.25.2.3": {
+      "no_habit": 120,
+      "not_reused": 6,
+      "passed": 12,
+      "released_in_stay": 18
+    },
+    "6.25.2.4": {
+      "no_habit": 120,
+      "passed": 12,
+      "released_in_stay": 24
+    },
+    "6.25.2.5": {
+      "no_habit": 120,
+      "passed": 6,
+      "released_in_stay": 30
+    },
+    "6.25.3.0": {
+      "no_habit": 120,
+      "not_reused": 18,
+      "passed": 18
+    },
+    "6.25.3.1": {
+      "no_habit": 120,
+      "not_reused": 12,
+      "passed": 18,
+      "released_in_stay": 6
+    },
+    "6.25.3.2": {
+      "no_habit": 120,
+      "not_reused": 6,
+      "passed": 18,
+      "released_in_stay": 12
+    },
+    "6.25.3.3": {
+      "no_habit": 120,
+      "passed": 18,
+      "released_in_stay": 18
+    },
+    "6.25.3.4": {
+      "no_habit": 120,
+      "passed": 12,
+      "released_in_stay": 24
+    },
+    "6.25.3.5": {
+      "no_habit": 120,
+      "passed": 6,
+      "released_in_stay": 30
+    },
+    "6.25.4.0": {
+      "no_habit": 120,
+      "not_reused": 12,
+      "passed": 24
+    },
+    "6.25.4.1": {
+      "no_habit": 120,
+      "not_reused": 6,
+      "passed": 24,
+      "released_in_stay": 6
+    },
+    "6.25.4.2": {
+      "no_habit": 120,
+      "passed": 24,
+      "released_in_stay": 12
+    },
+    "6.25.4.3": {
+      "no_habit": 120,
+      "passed": 18,
+      "released_in_stay": 18
+    },
+    "6.25.4.4": {
+      "no_habit": 120,
+      "passed": 12,
+      "released_in_stay": 24
+    },
+    "6.25.4.5": {
+      "no_habit": 120,
+      "passed": 6,
+      "released_in_stay": 30
+    },
+    "6.25.5.0": {
+      "no_habit": 120,
+      "not_reused": 6,
+      "passed": 30
+    },
+    "6.25.5.1": {
+      "no_habit": 120,
+      "passed": 30,
+      "released_in_stay": 6
+    },
+    "6.25.5.2": {
+      "no_habit": 120,
+      "passed": 24,
+      "released_in_stay": 12
+    },
+    "6.25.5.3": {
+      "no_habit": 120,
+      "passed": 18,
+      "released_in_stay": 18
+    },
+    "6.25.5.4": {
+      "no_habit": 120,
+      "passed": 12,
+      "released_in_stay": 24
+    },
+    "6.25.5.5": {
+      "no_habit": 120,
+      "passed": 6,
+      "released_in_stay": 30
+    },
+    "6.32.1.0": {
+      "no_habit": 162,
+      "not_reused": 30,
+      "passed": 6
+    },
+    "6.32.1.1": {
+      "no_habit": 162,
+      "not_reused": 24,
+      "passed": 6,
+      "released_in_stay": 6
+    },
+    "6.32.1.2": {
+      "no_habit": 162,
+      "not_reused": 18,
+      "passed": 6,
+      "released_in_stay": 12
+    },
+    "6.32.1.3": {
+      "no_habit": 162,
+      "not_reused": 12,
+      "passed": 6,
+      "released_in_stay": 18
+    },
+    "6.32.1.4": {
+      "no_habit": 162,
+      "not_reused": 6,
+      "passed": 6,
+      "released_in_stay": 24
+    },
+    "6.32.1.5": {
+      "no_habit": 162,
+      "passed": 6,
+      "released_in_stay": 30
+    },
+    "6.32.2.0": {
+      "no_habit": 162,
+      "not_reused": 24,
+      "passed": 12
+    },
+    "6.32.2.1": {
+      "no_habit": 162,
+      "not_reused": 18,
+      "passed": 12,
+      "released_in_stay": 6
+    },
+    "6.32.2.2": {
+      "no_habit": 162,
+      "not_reused": 12,
+      "passed": 12,
+      "released_in_stay": 12
+    },
+    "6.32.2.3": {
+      "no_habit": 162,
+      "not_reused": 6,
+      "passed": 12,
+      "released_in_stay": 18
+    },
+    "6.32.2.4": {
+      "no_habit": 162,
+      "passed": 12,
+      "released_in_stay": 24
+    },
+    "6.32.2.5": {
+      "no_habit": 162,
+      "passed": 6,
+      "released_in_stay": 30
+    },
+    "6.32.3.0": {
+      "no_habit": 162,
+      "not_reused": 18,
+      "passed": 18
+    },
+    "6.32.3.1": {
+      "no_habit": 162,
+      "not_reused": 12,
+      "passed": 18,
+      "released_in_stay": 6
+    },
+    "6.32.3.2": {
+      "no_habit": 162,
+      "not_reused": 6,
+      "passed": 18,
+      "released_in_stay": 12
+    },
+    "6.32.3.3": {
+      "no_habit": 162,
+      "passed": 18,
+      "released_in_stay": 18
+    },
+    "6.32.3.4": {
+      "no_habit": 162,
+      "passed": 12,
+      "released_in_stay": 24
+    },
+    "6.32.3.5": {
+      "no_habit": 162,
+      "passed": 6,
+      "released_in_stay": 30
+    },
+    "6.32.4.0": {
+      "no_habit": 162,
+      "not_reused": 12,
+      "passed": 24
+    },
+    "6.32.4.1": {
+      "no_habit": 162,
+      "not_reused": 6,
+      "passed": 24,
+      "released_in_stay": 6
+    },
+    "6.32.4.2": {
+      "no_habit": 162,
+      "passed": 24,
+      "released_in_stay": 12
+    },
+    "6.32.4.3": {
+      "no_habit": 162,
+      "passed": 18,
+      "released_in_stay": 18
+    },
+    "6.32.4.4": {
+      "no_habit": 162,
+      "passed": 12,
+      "released_in_stay": 24
+    },
+    "6.32.4.5": {
+      "no_habit": 162,
+      "passed": 6,
+      "released_in_stay": 30
+    },
+    "6.32.5.0": {
+      "no_habit": 162,
+      "not_reused": 6,
+      "passed": 30
+    },
+    "6.32.5.1": {
+      "no_habit": 162,
+      "passed": 30,
+      "released_in_stay": 6
+    },
+    "6.32.5.2": {
+      "no_habit": 162,
+      "passed": 24,
+      "released_in_stay": 12
+    },
+    "6.32.5.3": {
+      "no_habit": 162,
+      "passed": 18,
+      "released_in_stay": 18
+    },
+    "6.32.5.4": {
+      "no_habit": 162,
+      "passed": 12,
+      "released_in_stay": 24
+    },
+    "6.32.5.5": {
+      "no_habit": 162,
+      "passed": 6,
+      "released_in_stay": 30
+    }
+  },
+  "costs": {
+    "gone": {
+      "a_late": 1560,
+      "a_saved_late": 0,
+      "a_saved_total": 37800,
+      "a_saved_worst": 0,
+      "a_slower": 0,
+      "a_total": 211440,
+      "a_worst": 25200,
+      "b_late": 0,
+      "b_saved_late": 0,
+      "b_saved_total": 0,
+      "b_saved_worst": 0,
+      "b_slower": 0,
+      "b_total": 142800,
+      "b_worst": 16800,
+      "days": 1560,
+      "end_change": 0,
+      "later_end": 0,
+      "loss": 0
+    },
+    "stay": {
+      "a_late": 2616,
+      "a_saved_late": 0,
+      "a_saved_total": 0,
+      "a_saved_worst": 0,
+      "a_slower": 0,
+      "a_total": 254100,
+      "a_worst": 25200,
+      "b_late": 0,
+      "b_saved_late": 0,
+      "b_saved_total": 0,
+      "b_saved_worst": 0,
+      "b_slower": 0,
+      "b_total": 142800,
+      "b_worst": 16800,
+      "days": 1560,
+      "end_change": 0,
+      "later_end": 0,
+      "loss": 0
+    },
+    "temporary": {
+      "a_late": 3120,
+      "a_saved_late": -1560,
+      "a_saved_total": -8400,
+      "a_saved_worst": 0,
+      "a_slower": 1560,
+      "a_total": 257640,
+      "a_worst": 25200,
+      "b_late": 0,
+      "b_saved_late": 0,
+      "b_saved_total": -8400,
+      "b_saved_worst": 0,
+      "b_slower": 1560,
+      "b_total": 151200,
+      "b_worst": 16800,
+      "days": 1560,
+      "end_change": 0,
+      "later_end": 0,
+      "loss": 1560
+    },
+    "twice": {
+      "a_late": 1560,
+      "a_saved_late": 0,
+      "a_saved_total": 29400,
+      "a_saved_worst": 0,
+      "a_slower": 0,
+      "a_total": 217080,
+      "a_worst": 25200,
+      "b_late": 0,
+      "b_saved_late": 0,
+      "b_saved_total": 0,
+      "b_saved_worst": 0,
+      "b_slower": 0,
+      "b_total": 142800,
+      "b_worst": 16800,
+      "days": 1560,
+      "end_change": 0,
+      "later_end": 0,
+      "loss": 0
+    }
+  },
+  "counts": {
+    "arrival_hurt": 1560,
+    "combined_free": 504,
+    "count": 19572,
+    "early_only": 372,
+    "expected_free": 504,
+    "free_mismatch": 0,
+    "interior": 360,
+    "next_harm": 1560,
+    "no_habit": 15636,
+    "not_reused": 780,
+    "off_prediction": 0,
+    "paid_exact": 372,
+    "passed": 1560,
+    "released_in_stay": 1596,
+    "twice_after": 1560,
+    "twice_reuse": 0
+  },
+  "digest": "f8fcf17d5c88d976903a40024277bb2ce6938844f116767be7ece64d195f1bd9",
+  "examples": {
+    "arrival": {
+      "block": 4,
+      "early": 1,
+      "fixed": [
+        1,
+        0
+      ],
+      "ordinary": [
+        1,
+        0
+      ],
+      "period": 17,
+      "settling": 10,
+      "shorter": 0,
+      "target": 9,
+      "trace": {
+        "gone": [
+          [
+            [
+              152,
+              4,
+              156,
+              156,
+              160
+            ],
+            [
+              162,
+              0,
+              162,
+              162,
+              166
+            ]
+          ],
+          [
+            [
+              170,
+              0,
+              170,
+              170,
+              174
+            ],
+            [
+              179,
+              0,
+              179,
+              179,
+              183
+            ]
+          ],
+          [
+            [
+              187,
+              0,
+              187,
+              187,
+              191
+            ],
+            [
+              196,
+              0,
+              196,
+              196,
+              200
+            ]
+          ]
+        ],
+        "stay": [
+          [
+            [
+              152,
+              4,
+              156,
+              157,
+              161
+            ],
+            [
+              153,
+              0,
+              153,
+              153,
+              157
+            ]
+          ],
+          [
+            [
+              170,
+              4,
+              174,
+              174,
+              178
+            ],
+            [
+              170,
+              0,
+              170,
+              170,
+              174
+            ]
+          ],
+          [
+            [
+              187,
+              4,
+              191,
+              191,
+              195
+            ],
+            [
+              187,
+              0,
+              187,
+              187,
+              191
+            ]
+          ]
+        ],
+        "temporary": [
+          [
+            [
+              152,
+              4,
+              156,
+              156,
+              160
+            ],
+            [
+              162,
+              0,
+              162,
+              162,
+              166
+            ]
+          ],
+          [
+            [
+              170,
+              0,
+              170,
+              178,
+              182
+            ],
+            [
+              170,
+              0,
+              170,
+              174,
+              178
+            ]
+          ],
+          [
+            [
+              187,
+              4,
+              191,
+              191,
+              195
+            ],
+            [
+              187,
+              0,
+              187,
+              187,
+              191
+            ]
+          ]
+        ],
+        "twice": [
+          [
+            [
+              152,
+              4,
+              156,
+              156,
+              160
+            ],
+            [
+              162,
+              0,
+              162,
+              162,
+              166
+            ]
+          ],
+          [
+            [
+              169,
+              4,
+              173,
+              173,
+              177
+            ],
+            [
+              179,
+              0,
+              179,
+              179,
+              183
+            ]
+          ],
+          [
+            [
+              187,
+              0,
+              187,
+              187,
+              191
+            ],
+            [
+              196,
+              0,
+              196,
+              196,
+              200
+            ]
+          ]
+        ]
+      }
+    },
+    "interior": {
+      "block": 4,
+      "early": 3,
+      "fixed": [
+        3,
+        0
+      ],
+      "ordinary": [
+        3,
+        0
+      ],
+      "period": 17,
+      "settling": 11,
+      "shorter": 0,
+      "target": 9,
+      "trace": {
+        "gone": [
+          [
+            [
+              150,
+              4,
+              154,
+              154,
+              158
+            ],
+            [
+              162,
+              0,
+              162,
+              162,
+              166
+            ]
+          ],
+          [
+            [
+              170,
+              0,
+              170,
+              170,
+              174
+            ],
+            [
+              179,
+              0,
+              179,
+              179,
+              183
+            ]
+          ],
+          [
+            [
+              187,
+              0,
+              187,
+              187,
+              191
+            ],
+            [
+              196,
+              0,
+              196,
+              196,
+              200
+            ]
+          ]
+        ],
+        "stay": [
+          [
+            [
+              150,
+              4,
+              154,
+              157,
+              161
+            ],
+            [
+              153,
+              0,
+              153,
+              153,
+              157
+            ]
+          ],
+          [
+            [
+              170,
+              4,
+              174,
+              174,
+              178
+            ],
+            [
+              170,
+              0,
+              170,
+              170,
+              174
+            ]
+          ],
+          [
+            [
+              187,
+              4,
+              191,
+              191,
+              195
+            ],
+            [
+              187,
+              0,
+              187,
+              187,
+              191
+            ]
+          ]
+        ],
+        "temporary": [
+          [
+            [
+              150,
+              4,
+              154,
+              154,
+              158
+            ],
+            [
+              162,
+              0,
+              162,
+              162,
+              166
+            ]
+          ],
+          [
+            [
+              170,
+              0,
+              170,
+              178,
+              182
+            ],
+            [
+              170,
+              0,
+              170,
+              174,
+              178
+            ]
+          ],
+          [
+            [
+              187,
+              4,
+              191,
+              191,
+              195
+            ],
+            [
+              187,
+              0,
+              187,
+              187,
+              191
+            ]
+          ]
+        ],
+        "twice": [
+          [
+            [
+              150,
+              4,
+              154,
+              154,
+              158
+            ],
+            [
+              162,
+              0,
+              162,
+              162,
+              166
+            ]
+          ],
+          [
+            [
+              167,
+              4,
+              171,
+              171,
+              175
+            ],
+            [
+              179,
+              0,
+              179,
+              179,
+              183
+            ]
+          ],
+          [
+            [
+              187,
+              0,
+              187,
+              187,
+              191
+            ],
+            [
+              196,
+              0,
+              196,
+              196,
+              200
+            ]
+          ]
+        ]
+      }
+    },
+    "no_extra": {
+      "block": 4,
+      "early": 1,
+      "fixed": [
+        1,
+        0
+      ],
+      "ordinary": [
+        0,
+        -1
+      ],
+      "period": 17,
+      "settling": 11,
+      "shorter": 1,
+      "target": 9,
+      "trace": {
+        "gone": [
+          [
+            [
+              152,
+              4,
+              156,
+              156,
+              159
+            ],
+            [
+              162,
+              0,
+              162,
+              162,
+              166
+            ]
+          ],
+          [
+            [
+              170,
+              0,
+              170,
+              170,
+              174
+            ],
+            [
+              179,
+              0,
+              179,
+              179,
+              183
+            ]
+          ],
+          [
+            [
+              187,
+              0,
+              187,
+              187,
+              191
+            ],
+            [
+              196,
+              0,
+              196,
+              196,
+              200
+            ]
+          ]
+        ],
+        "stay": [
+          [
+            [
+              152,
+              4,
+              156,
+              157,
+              160
+            ],
+            [
+              153,
+              0,
+              153,
+              153,
+              157
+            ]
+          ],
+          [
+            [
+              170,
+              4,
+              174,
+              174,
+              178
+            ],
+            [
+              170,
+              0,
+              170,
+              170,
+              174
+            ]
+          ],
+          [
+            [
+              187,
+              4,
+              191,
+              191,
+              195
+            ],
+            [
+              187,
+              0,
+              187,
+              187,
+              191
+            ]
+          ]
+        ],
+        "temporary": [
+          [
+            [
+              152,
+              4,
+              156,
+              156,
+              159
+            ],
+            [
+              162,
+              0,
+              162,
+              162,
+              166
+            ]
+          ],
+          [
+            [
+              170,
+              0,
+              170,
+              178,
+              182
+            ],
+            [
+              170,
+              0,
+              170,
+              174,
+              178
+            ]
+          ],
+          [
+            [
+              187,
+              4,
+              191,
+              191,
+              195
+            ],
+            [
+              187,
+              0,
+              187,
+              187,
+              191
+            ]
+          ]
+        ],
+        "twice": [
+          [
+            [
+              152,
+              4,
+              156,
+              156,
+              159
+            ],
+            [
+              162,
+              0,
+              162,
+              162,
+              166
+            ]
+          ],
+          [
+            [
+              169,
+              4,
+              173,
+              173,
+              176
+            ],
+            [
+              179,
+              0,
+              179,
+              179,
+              183
+            ]
+          ],
+          [
+            [
+              187,
+              0,
+              187,
+              187,
+              191
+            ],
+            [
+              196,
+              0,
+              196,
+              196,
+              200
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  "passed": true,
+  "sample": "hold",
+  "tests": {
+    "interior": true,
+    "interval": true,
+    "materials": true,
+    "price": true,
+    "temporary": true
+  }
+}
