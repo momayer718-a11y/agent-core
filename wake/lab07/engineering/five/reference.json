@@ -1,0 +1,198 @@
+{
+  "carry": {
+    "meter": {
+      "common": 0,
+      "erased_delay": 96,
+      "hurt": 108,
+      "independent": 0,
+      "jobs": 4320,
+      "joint": 0,
+      "replaced": 200,
+      "replays": 512,
+      "rotation_pairs": 38988,
+      "same": 0,
+      "scenes": 108
+    },
+    "opposite": 56,
+    "press": {
+      "common": 304,
+      "erased_delay": 96,
+      "hurt": 92,
+      "independent": 8854,
+      "jobs": 4320,
+      "joint": 16,
+      "replaced": 200,
+      "replays": 512,
+      "rotation_pairs": 38988,
+      "same": 0,
+      "scenes": 108
+    }
+  },
+  "clear": {
+    "meter": {
+      "common": 0,
+      "erased_delay": 96,
+      "hurt": 108,
+      "independent": 0,
+      "jobs": 4320,
+      "joint": 0,
+      "replaced": 200,
+      "replays": 512,
+      "rotation_pairs": 38988,
+      "same": 0,
+      "scenes": 108
+    },
+    "opposite": 22,
+    "press": {
+      "common": 304,
+      "erased_delay": 96,
+      "hurt": 92,
+      "independent": 7258,
+      "jobs": 4320,
+      "joint": 16,
+      "replaced": 200,
+      "replays": 512,
+      "rotation_pairs": 38988,
+      "same": 0,
+      "scenes": 108
+    }
+  },
+  "gap": {
+    "meter": {
+      "common": 0,
+      "erased_delay": 96,
+      "hurt": 96,
+      "independent": 0,
+      "jobs": 4320,
+      "joint": 0,
+      "replaced": 96,
+      "replays": 408,
+      "rotation_pairs": 38988,
+      "same": 12,
+      "scenes": 108
+    },
+    "opposite": 96,
+    "press": {
+      "common": 1824,
+      "erased_delay": 96,
+      "hurt": 0,
+      "independent": 34656,
+      "jobs": 4320,
+      "joint": 96,
+      "replaced": 96,
+      "replays": 408,
+      "rotation_pairs": 38988,
+      "same": 12,
+      "scenes": 108
+    }
+  },
+  "held_gap": {
+    "meter": {
+      "common": 0,
+      "error_bound": 0,
+      "history_groups": 27588,
+      "hurt": 2328,
+      "independent": 0,
+      "jobs": 122880,
+      "joint": 0,
+      "replaced": 2448,
+      "replays": 7568,
+      "rotation_pairs": 1354240,
+      "same": 232,
+      "scenes": 2560
+    },
+    "opposite": 1888,
+    "press": {
+      "common": 18028,
+      "error_bound": 8128,
+      "history_groups": 28116,
+      "hurt": 1512,
+      "independent": 805984,
+      "jobs": 122880,
+      "joint": 816,
+      "replaced": 2448,
+      "replays": 7568,
+      "rotation_pairs": 1354240,
+      "same": 232,
+      "scenes": 2560
+    }
+  },
+  "held_pool": {
+    "meter": {
+      "common": 0,
+      "error_bound": 0,
+      "history_groups": 27588,
+      "hurt": 128,
+      "independent": 0,
+      "jobs": 122880,
+      "joint": 0,
+      "replaced": 128,
+      "replays": 5248,
+      "rotation_pairs": 1354240,
+      "same": 2432,
+      "scenes": 2560
+    },
+    "opposite": 128,
+    "press": {
+      "common": 2944,
+      "error_bound": 7808,
+      "history_groups": 28644,
+      "hurt": 0,
+      "independent": 67712,
+      "jobs": 122880,
+      "joint": 128,
+      "replaced": 128,
+      "replays": 5248,
+      "rotation_pairs": 1354240,
+      "same": 2432,
+      "scenes": 2560
+    }
+  },
+  "pool": {
+    "meter": {
+      "common": 0,
+      "erased_delay": 96,
+      "hurt": 96,
+      "independent": 0,
+      "jobs": 4320,
+      "joint": 0,
+      "replaced": 96,
+      "replays": 408,
+      "rotation_pairs": 38988,
+      "same": 12,
+      "scenes": 108
+    },
+    "opposite": 96,
+    "press": {
+      "common": 1824,
+      "erased_delay": 96,
+      "hurt": 0,
+      "independent": 34656,
+      "jobs": 4320,
+      "joint": 96,
+      "replaced": 96,
+      "replays": 408,
+      "rotation_pairs": 38988,
+      "same": 12,
+      "scenes": 108
+    }
+  },
+  "substitution": {
+    "cross": 12,
+    "meter": {
+      "copies": 5120,
+      "followed": 5896,
+      "probes": 5896,
+      "quick_joint": 0,
+      "slow_joint": 0
+    },
+    "press": {
+      "copies": 5120,
+      "followed": 5544,
+      "probes": 5544,
+      "quick_joint": 816,
+      "slow_joint": 1616
+    },
+    "within": 4
+  }
+}

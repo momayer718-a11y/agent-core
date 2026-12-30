@@ -1,0 +1,22 @@
+{
+  "held_gap_meter": {
+    "distinct": 27590,
+    "observations": 122880,
+    "waits": 1316
+  },
+  "held_gap_press": {
+    "distinct": 28118,
+    "observations": 122880,
+    "waits": 3924
+  },
+  "held_pool_meter": {
+    "distinct": 27590,
+    "observations": 122880,
+    "waits": 64
+  },
+  "held_pool_press": {
+    "distinct": 28646,
+    "observations": 122880,
+    "waits": 1120
+  }
+}
