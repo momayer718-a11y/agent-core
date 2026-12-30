@@ -1,0 +1,275 @@
+{
+  "contacts": {
+    "counts": {
+      "ambiguous": 75,
+      "consistent": 1249,
+      "cost_flat": 726,
+      "cost_gain": 2160,
+      "cost_harm": 1210,
+      "global_conflict": 1390,
+      "inside_consistent": 791,
+      "inside_opposed": 599,
+      "opposed": 1352,
+      "rows": 4096,
+      "supported_flat": 195,
+      "supported_gain": 1049,
+      "supported_harm": 5,
+      "unseen": 1420
+    },
+    "examples": {
+      "elsewhere": {
+        "change": [
+          -4,
+          0
+        ],
+        "id": 78,
+        "outcome": "gain",
+        "prior": "conflict",
+        "seed": 85001,
+        "values": [
+          0,
+          5
+        ],
+        "witness": {
+          "columns": [
+            "left_pad",
+            "right_pad"
+          ],
+          "matches": [
+            "r68"
+          ],
+          "necessary": {
+            "left_pad": "r2",
+            "right_pad": "r18"
+          }
+        }
+      },
+      "harm": {
+        "change": [
+          2,
+          2
+        ],
+        "id": 24,
+        "outcome": "harm",
+        "prior": "unseen",
+        "seed": 85007,
+        "values": [
+          7,
+          4
+        ],
+        "witness": {
+          "columns": [
+            "right_pad"
+          ],
+          "matches": [
+            "r16",
+            "r21"
+          ],
+          "necessary": {
+            "right_pad": "r1"
+          }
+        }
+      }
+    }
+  },
+  "delayed": {
+    "counts": {
+      "ambiguous": 75,
+      "consistent": 1249,
+      "cost_flat": 726,
+      "cost_gain": 2160,
+      "cost_harm": 1210,
+      "global_conflict": 1390,
+      "inside_consistent": 791,
+      "inside_opposed": 599,
+      "opposed": 1352,
+      "rows": 4096,
+      "supported_flat": 195,
+      "supported_gain": 1049,
+      "supported_harm": 5,
+      "unseen": 1420
+    },
+    "examples": {
+      "elsewhere": {
+        "change": [
+          -4,
+          0
+        ],
+        "id": 78,
+        "outcome": "gain",
+        "prior": "conflict",
+        "seed": 85001,
+        "values": [
+          0,
+          5,
+          null
+        ],
+        "witness": {
+          "columns": [
+            "left_pad",
+            "right_pad"
+          ],
+          "matches": [
+            "r68"
+          ],
+          "necessary": {
+            "left_pad": "r2",
+            "right_pad": "r18"
+          }
+        }
+      },
+      "harm": {
+        "change": [
+          2,
+          2
+        ],
+        "id": 24,
+        "outcome": "harm",
+        "prior": "unseen",
+        "seed": 85007,
+        "values": [
+          7,
+          4,
+          null
+        ],
+        "witness": {
+          "columns": [
+            "right_pad"
+          ],
+          "matches": [
+            "r16",
+            "r21"
+          ],
+          "necessary": {
+            "right_pad": "r1"
+          }
+        }
+      }
+    }
+  },
+  "five": {
+    "counts": {
+      "ambiguous": 5880,
+      "conflict": 3870,
+      "consistent": 14933,
+      "cost_gain": 18912,
+      "cost_harm": 9760,
+      "global_conflict": 27648,
+      "inside_ambiguous": 5880,
+      "inside_conflict": 3870,
+      "inside_consistent": 14421,
+      "inside_opposed": 2824,
+      "inside_unseen": 653,
+      "opposed": 2824,
+      "rows": 28672,
+      "supported_gain": 13894,
+      "supported_harm": 1039,
+      "unseen": 1165
+    },
+    "examples": {
+      "elsewhere": {
+        "change": [
+          -6,
+          -2
+        ],
+        "id": 10,
+        "outcome": "gain",
+        "prior": "conflict",
+        "seed": 81001,
+        "values": [
+          2,
+          4,
+          2,
+          4,
+          4
+        ],
+        "witness": {
+          "columns": [
+            "a"
+          ],
+          "matches": [
+            "r9"
+          ],
+          "necessary": {
+            "a": "r2"
+          }
+        }
+      },
+      "harm": {
+        "change": [
+          2,
+          2
+        ],
+        "id": 2,
+        "outcome": "harm",
+        "prior": "consistent",
+        "seed": 81001,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "witness": {
+          "columns": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e"
+          ],
+          "matches": [
+            "r1"
+          ],
+          "necessary": null
+        }
+      }
+    }
+  },
+  "leaked": {
+    "counts": {
+      "ambiguous": 945,
+      "consistent": 1297,
+      "cost_flat": 726,
+      "cost_gain": 2160,
+      "cost_harm": 1210,
+      "opposed": 1299,
+      "rows": 4096,
+      "supported_flat": 227,
+      "supported_gain": 992,
+      "supported_harm": 78,
+      "unseen": 555
+    },
+    "examples": {
+      "harm": {
+        "change": [
+          2,
+          2
+        ],
+        "id": 50,
+        "outcome": "harm",
+        "prior": "unseen",
+        "seed": 85001,
+        "values": [
+          6,
+          5,
+          14
+        ],
+        "witness": {
+          "columns": [
+            "left_pad",
+            "occupancy"
+          ],
+          "matches": [
+            "r28"
+          ],
+          "necessary": {
+            "left_pad": "r17",
+            "occupancy": "r7"
+          }
+        }
+      }
+    }
+  }
+}
