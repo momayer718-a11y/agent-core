@@ -1,0 +1,33 @@
+{
+  "mixed": [],
+  "singleton_only": [
+    "newest",
+    "oldest"
+  ],
+  "training": {
+    "A": {
+      "counts": {
+        "overlap": 24,
+        "single": 6,
+        "undecided": 6,
+        "unique": 24
+      },
+      "frozen": [
+        "oldest"
+      ],
+      "runs": 30
+    },
+    "B": {
+      "counts": {
+        "overlap": 24,
+        "single": 6,
+        "undecided": 6,
+        "unique": 24
+      },
+      "frozen": [
+        "newest"
+      ],
+      "runs": 30
+    }
+  }
+}
