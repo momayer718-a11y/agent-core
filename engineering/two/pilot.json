@@ -1,0 +1,79 @@
+{
+  "source_sha256": {
+    "07": "16ceb24b9e6b65d6819fdeffb28f7c2789126d6935e1d7eded481c7f86fb16da",
+    "08": "48fab0293e84691fb80f39a6431a8d5e63b794da6522ab80b44ae7082e61e4db",
+    "09": "7d811e096b707904d380313b8e1bd2743d0e02845f37b54d2a25c06fd602010d",
+    "10": "b244312ef537588ace387c8e3b4f8a393dcfd3521046041f9b8ddc5e02605324",
+    "11": "bbade12bea94b0f958e8e8be60ff25f4f0035b27ceb0993daad44889500300b1",
+    "E1": "08c45b14611bcf54e83fa3e5097a45e9083108e695be3dd6be560c7d015a5fad",
+    "E2": "8fa160763742f57c2e1ae9710a62ae64743ec0ab203f198fad8f0b32f253e235",
+    "E3": "d1705783b973558ab223430faba788d3ea425618072b56b59a7f60125a702a2e",
+    "integration": "00e092848ba23e2509ad9d72931a0d0793021decfbf1748d6b10b29203bffabe"
+  },
+  "rows_per_delivery": {
+    "archive": 1,
+    "inspection": 2
+  },
+  "child_exit_codes": [
+    71,
+    72
+  ],
+  "unindexed_block_accepted": false,
+  "lost_ack_replayed": true,
+  "loss": {
+    "missing": {
+      "inspection": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    "integration_roots": [
+      "08"
+    ],
+    "reusable": [
+      "07",
+      "09",
+      "10",
+      "11",
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "independent_revision_in_copy": 2
+  },
+  "recovery": {
+    "new_submissions": 0,
+    "total_submissions": 9,
+    "reused": [
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "E1",
+      "E2",
+      "E3",
+      "integration"
+    ],
+    "same_as_reverse_order_cold_start": true
+  },
+  "while_missing": {
+    "advice": "y",
+    "access_granted": false,
+    "recovery_unchanged": true
+  },
+  "faults_in_separate_copies": {
+    "target": "conflict",
+    "revision": "conflict",
+    "effect": "conflict",
+    "digest": "conflict",
+    "shared_effect_roots": [
+      "07",
+      "08"
+    ],
+    "new_receiver_epoch": "stale",
+    "old_ticket": "rejected"
+  }
+}
